@@ -1,0 +1,668 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "sample-memo",
+ "memoItems": [
+  {
+   "id": "sample-one-word-substitution-01",
+   "topic": "one-word-substitution",
+   "order": 1,
+   "item": "One who knows everything",
+   "answer": "Omniscient",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-one-word-substitution-02",
+   "topic": "one-word-substitution",
+   "order": 2,
+   "item": "One who can speak two languages",
+   "answer": "Bilingual",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-one-word-substitution-03",
+   "topic": "one-word-substitution",
+   "order": 3,
+   "item": "One who does not believe in God",
+   "answer": "Atheist",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-one-word-substitution-04",
+   "topic": "one-word-substitution",
+   "order": 4,
+   "item": "A place where bees are kept",
+   "answer": "Apiary",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-one-word-substitution-05",
+   "topic": "one-word-substitution",
+   "order": 5,
+   "item": "Killing of one's own mother",
+   "answer": "Matricide",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-idioms-01",
+   "topic": "idioms",
+   "order": 1,
+   "item": "A bolt from the blue",
+   "answer": "হঠাৎ অপ্রত্যাশিত ঘটনা",
+   "extra": "a sudden, unexpected event",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-idioms-02",
+   "topic": "idioms",
+   "order": 2,
+   "item": "At sixes and sevens",
+   "answer": "বিশৃঙ্খল অবস্থায়",
+   "extra": "in disorder",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-idioms-03",
+   "topic": "idioms",
+   "order": 3,
+   "item": "Bad blood",
+   "answer": "শত্রুতা",
+   "extra": "enmity",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-idioms-04",
+   "topic": "idioms",
+   "order": 4,
+   "item": "Once in a blue moon",
+   "answer": "কালেভদ্রে",
+   "extra": "very rarely",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-idioms-05",
+   "topic": "idioms",
+   "order": 5,
+   "item": "To smell a rat",
+   "answer": "কোনো কিছুতে সন্দেহ করা",
+   "extra": "to suspect something wrong",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-synonym-01",
+   "topic": "bn-synonym",
+   "order": 1,
+   "item": "অগ্নি",
+   "answer": "অনল, পাবক, বহ্নি, হুতাশন",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-synonym-02",
+   "topic": "bn-synonym",
+   "order": 2,
+   "item": "আকাশ",
+   "answer": "অম্বর, গগন, নভঃ, ব্যোম",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-synonym-03",
+   "topic": "bn-synonym",
+   "order": 3,
+   "item": "চন্দ্র",
+   "answer": "শশী, সুধাংশু, হিমাংশু, নিশাকর",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-synonym-04",
+   "topic": "bn-synonym",
+   "order": 4,
+   "item": "সূর্য",
+   "answer": "রবি, দিবাকর, ভানু, তপন",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-synonym-05",
+   "topic": "bn-synonym",
+   "order": 5,
+   "item": "পৃথিবী",
+   "answer": "ধরা, ধরণী, বসুধা, মেদিনী",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-antonym-01",
+   "topic": "bn-antonym",
+   "order": 1,
+   "item": "আদি",
+   "answer": "অন্ত",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-antonym-02",
+   "topic": "bn-antonym",
+   "order": 2,
+   "item": "উত্থান",
+   "answer": "পতন",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-antonym-03",
+   "topic": "bn-antonym",
+   "order": 3,
+   "item": "কৃতজ্ঞ",
+   "answer": "কৃতঘ্ন",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-antonym-04",
+   "topic": "bn-antonym",
+   "order": 4,
+   "item": "সুলভ",
+   "answer": "দুর্লভ",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-antonym-05",
+   "topic": "bn-antonym",
+   "order": 5,
+   "item": "আবির্ভাব",
+   "answer": "তিরোভাব",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-spelling-01",
+   "topic": "bn-spelling",
+   "order": 1,
+   "item": "উজ্জ্বল",
+   "answer": "শুদ্ধ বানান",
+   "extra": "সাধারণ ভুল: উজ্জল",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-spelling-02",
+   "topic": "bn-spelling",
+   "order": 2,
+   "item": "মুমূর্ষু",
+   "answer": "শুদ্ধ বানান",
+   "extra": "সাধারণ ভুল: মূমুর্ষু",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-spelling-03",
+   "topic": "bn-spelling",
+   "order": 3,
+   "item": "দুরবস্থা",
+   "answer": "শুদ্ধ বানান",
+   "extra": "সাধারণ ভুল: দূরাবস্থা",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-spelling-04",
+   "topic": "bn-spelling",
+   "order": 4,
+   "item": "সমীচীন",
+   "answer": "শুদ্ধ বানান",
+   "extra": "সাধারণ ভুল: সমিচীন",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-spelling-05",
+   "topic": "bn-spelling",
+   "order": 5,
+   "item": "পুরস্কার",
+   "answer": "শুদ্ধ বানান",
+   "extra": "সাধারণ ভুল: পুরষ্কার",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-bagdhara-01",
+   "topic": "bn-bagdhara",
+   "order": 1,
+   "item": "অকাল কুষ্মাণ্ড",
+   "answer": "অপদার্থ, অকেজো",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-bagdhara-02",
+   "topic": "bn-bagdhara",
+   "order": 2,
+   "item": "অক্কা পাওয়া",
+   "answer": "মারা যাওয়া",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-bagdhara-03",
+   "topic": "bn-bagdhara",
+   "order": 3,
+   "item": "কলুর বলদ",
+   "answer": "একটানা খাটুনি করে এমন লোক",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-bagdhara-04",
+   "topic": "bn-bagdhara",
+   "order": 4,
+   "item": "গোবর গণেশ",
+   "answer": "মূর্খ, অপদার্থ",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-bagdhara-05",
+   "topic": "bn-bagdhara",
+   "order": 5,
+   "item": "ঢাকের কাঠি",
+   "answer": "মোসাহেব, তোষামোদকারী",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-one-word-01",
+   "topic": "bn-one-word",
+   "order": 1,
+   "item": "যা পূর্বে ছিল এখন নেই",
+   "answer": "ভূতপূর্ব",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-one-word-02",
+   "topic": "bn-one-word",
+   "order": 2,
+   "item": "যে নারীর স্বামী বিদেশে থাকে",
+   "answer": "প্রোষিতভর্তৃকা",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-one-word-03",
+   "topic": "bn-one-word",
+   "order": 3,
+   "item": "যা জলে চরে",
+   "answer": "জলচর",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-one-word-04",
+   "topic": "bn-one-word",
+   "order": 4,
+   "item": "যা সহজে লাভ করা যায়",
+   "answer": "সুলভ",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-one-word-05",
+   "topic": "bn-one-word",
+   "order": 5,
+   "item": "যিনি বক্তৃতা দানে পটু",
+   "answer": "বাগ্মী",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-sandhi-01",
+   "topic": "bn-sandhi",
+   "order": 1,
+   "item": "বিদ্যালয়",
+   "answer": "বিদ্যা + আলয়",
+   "extra": "স্বরসন্ধি",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-sandhi-02",
+   "topic": "bn-sandhi",
+   "order": 2,
+   "item": "হিমালয়",
+   "answer": "হিম + আলয়",
+   "extra": "স্বরসন্ধি",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-sandhi-03",
+   "topic": "bn-sandhi",
+   "order": 3,
+   "item": "গণেশ",
+   "answer": "গণ + ঈশ",
+   "extra": "স্বরসন্ধি",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-sandhi-04",
+   "topic": "bn-sandhi",
+   "order": 4,
+   "item": "সংগীত",
+   "answer": "সম্ + গীত",
+   "extra": "ব্যঞ্জনসন্ধি",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-sandhi-05",
+   "topic": "bn-sandhi",
+   "order": 5,
+   "item": "নমস্কার",
+   "answer": "নমঃ + কার",
+   "extra": "বিসর্গসন্ধি",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-samas-01",
+   "topic": "bn-samas",
+   "order": 1,
+   "item": "সিংহাসন",
+   "answer": "সিংহ চিহ্নিত আসন",
+   "extra": "মধ্যপদলোপী কর্মধারয়",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-samas-02",
+   "topic": "bn-samas",
+   "order": 2,
+   "item": "নীলপদ্ম",
+   "answer": "নীল যে পদ্ম",
+   "extra": "কর্মধারয়",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-samas-03",
+   "topic": "bn-samas",
+   "order": 3,
+   "item": "ত্রিভুজ",
+   "answer": "তিন ভুজের সমাহার",
+   "extra": "দ্বিগু সমাস",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-samas-04",
+   "topic": "bn-samas",
+   "order": 4,
+   "item": "মা-বাবা",
+   "answer": "মা ও বাবা",
+   "extra": "দ্বন্দ্ব সমাস",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-samas-05",
+   "topic": "bn-samas",
+   "order": 5,
+   "item": "দেশসেবা",
+   "answer": "দেশের সেবা",
+   "extra": "ষষ্ঠী তৎপুরুষ",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-karak-01",
+   "topic": "bn-karak",
+   "order": 1,
+   "item": "কারক কত প্রকার?",
+   "answer": "ছয় প্রকার",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-karak-02",
+   "topic": "bn-karak",
+   "order": 2,
+   "item": "“রাজা দরিদ্রকে ধন দিলেন” — ‘দরিদ্রকে’",
+   "answer": "সম্প্রদান কারক",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-karak-03",
+   "topic": "bn-karak",
+   "order": 3,
+   "item": "“গাছ থেকে পাতা পড়ে” — ‘গাছ থেকে’",
+   "answer": "অপাদান কারক",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-karak-04",
+   "topic": "bn-karak",
+   "order": 4,
+   "item": "“তিলে তেল আছে” — ‘তিলে’",
+   "answer": "অধিকরণ কারক",
+   "extra": "ব্যাপ্তিসূচক অধিকরণ",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-karak-05",
+   "topic": "bn-karak",
+   "order": 5,
+   "item": "“কলম দিয়ে লেখ” — ‘কলম দিয়ে’",
+   "answer": "করণ কারক",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-bachya-01",
+   "topic": "bn-bachya",
+   "order": 1,
+   "item": "বাচ্য কত প্রকার?",
+   "answer": "চার প্রকার",
+   "extra": "কর্তৃবাচ্য, কর্মবাচ্য, ভাববাচ্য, কর্মকর্তৃবাচ্য",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-bachya-02",
+   "topic": "bn-bachya",
+   "order": 2,
+   "item": "“আমি ভাত খাই”",
+   "answer": "কর্তৃবাচ্য",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-bachya-03",
+   "topic": "bn-bachya",
+   "order": 3,
+   "item": "“পুলিশ দ্বারা চোর ধৃত হয়েছে”",
+   "answer": "কর্মবাচ্য",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-bachya-04",
+   "topic": "bn-bachya",
+   "order": 4,
+   "item": "“আমার খাওয়া হলো”",
+   "answer": "ভাববাচ্য",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-bachya-05",
+   "topic": "bn-bachya",
+   "order": 5,
+   "item": "“বাঁশি বাজে”",
+   "answer": "কর্মকর্তৃবাচ্য",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-ukti-01",
+   "topic": "bn-ukti",
+   "order": 1,
+   "item": "উক্তি কত প্রকার?",
+   "answer": "দুই প্রকার: প্রত্যক্ষ ও পরোক্ষ",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-ukti-02",
+   "topic": "bn-ukti",
+   "order": 2,
+   "item": "বক্তার কথা হুবহু উদ্ধৃত করা হলে",
+   "answer": "প্রত্যক্ষ উক্তি",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-ukti-03",
+   "topic": "bn-ukti",
+   "order": 3,
+   "item": "বক্তার কথা অন্যের জবানিতে রূপান্তর করে বললে",
+   "answer": "পরোক্ষ উক্তি",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-ukti-04",
+   "topic": "bn-ukti",
+   "order": 4,
+   "item": "প্রত্যক্ষ উক্তিতে বক্তার কথা যে চিহ্নের ভেতরে থাকে",
+   "answer": "উদ্ধরণ চিহ্ন (\" \")",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-paribhashik-01",
+   "topic": "bn-paribhashik",
+   "order": 1,
+   "item": "Ordinance",
+   "answer": "অধ্যাদেশ",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-paribhashik-02",
+   "topic": "bn-paribhashik",
+   "order": 2,
+   "item": "Allegation",
+   "answer": "অভিযোগ",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-paribhashik-03",
+   "topic": "bn-paribhashik",
+   "order": 3,
+   "item": "Treaty",
+   "answer": "সন্ধি",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-paribhashik-04",
+   "topic": "bn-paribhashik",
+   "order": 4,
+   "item": "Bibliography",
+   "answer": "গ্রন্থপঞ্জি",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  },
+  {
+   "id": "sample-bn-paribhashik-05",
+   "topic": "bn-paribhashik",
+   "order": 5,
+   "item": "Embargo",
+   "answer": "নিষেধাজ্ঞা",
+   "sourcePage": "নমুনা — বই থেকে নয়",
+   "confidence": "high",
+   "sample": true
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+package com.maruf.bcsprostuti.backup
+
+import android.content.Context
+import androidx.room.withTransaction
+import com.maruf.bcsprostuti.BuildConfig
+import com.maruf.bcsprostuti.data.AppDatabase
+import com.maruf.bcsprostuti.data.Chapter
+import com.maruf.bcsprostuti.data.DayPlan
+import com.maruf.bcsprostuti.data.ExamAttempt
+import com.maruf.bcsprostuti.data.KvEntry
+import com.maruf.bcsprostuti.data.MemoItem
+import com.maruf.bcsprostuti.data.MistakeItem
+import com.maruf.bcsprostuti.data.Question
+import com.maruf.bcsprostuti.data.Subject
+import com.maruf.bcsprostuti.data.TaskEntity
+import com.maruf.bcsprostuti.data.TrackState
+import com.maruf.bcsprostuti.data.VocabProgress
+import com.maruf.bcsprostuti.data.VocabWord
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
+import java.io.File
+import java.time.Instant
+
+/** Full JSON dump of the database (progress + content). Format "bcs-backup/1", documented in CLAUDE.md. */
+@Serializable
+data class BackupFile(
+    val schema: String = "bcs-backup/1",
+    val exportedAt: String = "",
+    val appVersion: String = "",
+    val dbVersion: Int = 0,
+    val tasks: List<TaskEntity> = emptyList(),
+    val dayPlans: List<DayPlan> = emptyList(),
+    val tracks: List<TrackState> = emptyList(),
+    val vocabProgress: List<VocabProgress> = emptyList(),
+    val exams: List<ExamAttempt> = emptyList(),
+    val mistakes: List<MistakeItem> = emptyList(),
+    val kv: List<KvEntry> = emptyList(),
+    val subjects: List<Subject> = emptyList(),
+    val chapters: List<Chapter> = emptyList(),
+    val memoItems: List<MemoItem> = emptyList(),
+    val vocab: List<VocabWord> = emptyList(),
+    val questions: List<Question> = emptyList(),
+)
+
+class BackupManager(private val context: Context, private val db: AppDatabase) {
+    private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true; prettyPrint = false }
+
+    suspend fun export(): String {
+        val c = db.content()
+        val file = db.withTransaction {
+            BackupFile(
+                exportedAt = Instant.now().toString(),
+                appVersion = "${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})",
+                dbVersion = AppDatabase.VERSION,
+                tasks = db.tasks().all(),
+                dayPlans = db.dayPlans().all(),
+                tracks = db.tracks().all(),
+                vocabProgress = db.vocabProgress().all(),
+                exams = db.exams().all(),
+                mistakes = db.mistakes().all(),
+                kv = db.kv().all(),
+                subjects = c.allSubjects(),
+                chapters = c.allChapters(),
+                memoItems = c.allMemo(),
+                vocab = c.allVocab(),
+                questions = c.allQuestions(),
+            )
+        }
+        return json.encodeToString(BackupFile.serializer(), file)
+    }
+
+    /** Replaces everything with the backup's contents. Throws if the file is not a valid backup. */
+    suspend fun restore(text: String): BackupFile {
+        val b = json.decodeFromString(BackupFile.serializer(), text)
+        require(b.schema.startsWith("bcs-backup")) { "এটি ব্যাকআপ ফাইল নয়" }
+        val c = db.content()
+        db.withTransaction {
+            db.tasks().clear(); db.dayPlans().clear(); db.tracks().clear(); db.vocabProgress().clear()
+            db.exams().clear(); db.mistakes().clear(); db.kv().clear()
+            c.clearSubjects(); c.clearChapters(); c.clearMemo(); c.clearVocab(); c.clearQuestions()
+
+            c.upsertSubjects(b.subjects); c.upsertChapters(b.chapters); c.upsertMemo(b.memoItems)
+            c.upsertVocab(b.vocab); c.upsertQuestions(b.questions)
+            db.tasks().insertAll(b.tasks); db.dayPlans().upsertAll(b.dayPlans); db.tracks().upsertAll(b.tracks)
+            db.vocabProgress().upsertAll(b.vocabProgress); db.exams().insertAll(b.exams)
+            db.mistakes().upsertAll(b.mistakes); db.kv().putAll(b.kv)
+        }
+        return b
+    }
+
+    /** Internal copy used by scripts/install.sh (pulled with `adb exec-out run-as`). Keeps the last 10. */
+    suspend fun writeInternal(): File {
+        val dir = File(context.filesDir, "backups").apply { mkdirs() }
+        val text = export()
+        val stamped = File(dir, "backup-${System.currentTimeMillis()}.json")
+        stamped.writeText(text)
+        File(dir, "latest.json").writeText(text)
+        dir.listFiles { f -> f.name.startsWith("backup-") }?.sortedByDescending { it.name }?.drop(10)?.forEach { it.delete() }
+        return stamped
+    }
+}

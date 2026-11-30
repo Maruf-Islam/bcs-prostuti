@@ -1,0 +1,224 @@
+# CLAUDE.md — বিসিএস প্রস্তুতি (BCS Prostuti) Android app
+
+Personal, offline Android study app for one user (Maruf) preparing for the BCS preliminary (200 marks, 10 subjects).
+**Goal #1: make it easy to stick to the daily routine and finish every day's tasks.** When unsure, choose whatever makes the
+daily checklist faster to open, clearer to read and harder to ignore. **Goal #2: easy, safe frequent updates.**
+The original full spec is `BCS_Prostuti_App_Prompt.md` (phases 1–9). Decisions taken on ambiguities: `DECISIONS.md`.
+
+## Ground rules for every change
+- UI text in **Bangla**; every number shown via `core/Bn.kt` (Bangla digits). English content stays English.
+- **Content lives in `content/`**, never in Kotlin. Routine rules/defaults live in `content/config.json`.
+- **Never lose data**: every Room schema change = bump `AppDatabase.VERSION` + add a `Migration` to `Migrations.ALL`
+  + a migration test. Never `fallbackToDestructiveMigration`. Imports are upserts and never touch progress tables.
+- Every change that adds a setting, schema field, content type or script **updates this file in the same commit**.
+- Add one Bangla line under `## অপ্রকাশিত` in `CHANGELOG.md`, commit, then run `scripts/update.sh`.
+- Phases 6–9 features hide behind feature flags (`config.json → features` + `settings.features`).
+- Commit messages: clear, in English or Bangla. Never commit books/PDFs/photos, `backups/`, keystores, `local.properties`.
+- Kotlin gotcha: never write a slash followed by a star (e.g. a glob like `content/` + `*.json`) inside a `/* … */`
+  comment. Kotlin nests block comments, so the rest of the file silently becomes a comment (once it hid
+  the whole `dependencies {}` block of `app/build.gradle.kts`). Use `//` comments for paths and globs.
+
+## Build / install / update (Arch Linux)
+| Command | What it does |
+|---|---|
+| `scripts/build.sh` | validate content + `./gradlew assembleDebug` |
+| `scripts/test.sh` | `validate.py` + `./gradlew testDebugUnitTest` |
+| `scripts/install.sh` | backup from phone → `adb install -r` |
+| `scripts/update.sh` | **the one command**: backup → tests → bump version + CHANGELOG → build → install (USB or saved Wi-Fi) → verify launch → commit + tag `vX.Y` → GitHub push + Release with APK. Flags: `--major`, `--no-bump`, `--no-push` |
+| `scripts/backup.sh` | phone → `backups/backup-<time>-v<ver>.json` (via adb broadcast + `run-as`) |
+| `scripts/restore.sh FILE` | push a backup JSON back into the app (replaces data; asks first) |
+| `scripts/rollback.sh vX.Y` | build an older tag in a worktree and install it (handles DB downgrade via reinstall + restore) |
+| `scripts/release.sh` | push + tag + `gh release create` with `release-apks/bcs-prostuti-vX.Y.apk` |
+| `scripts/push-content.sh [group…]` | validate, merge `content/<group>/*.json` into `build/packs/pack-<group>-<date>.json`, `adb push` to `/sdcard/Download/bcs-packs/` |
+| `scripts/validate.py [FILE…] [--fix-nfc]` | schema + sanity checks of all content (exit 1 on error) |
+| `scripts/wifi.sh pair IP:PORT CODE` / `connect IP:PORT` | wireless debugging; the address is saved in `scripts/.adb-wifi` |
+| `scripts/bump_version.py` | used by update.sh (versionCode+1, versionName X.Y+1, CHANGELOG section) |
+
+- JDK: scripts use `/usr/lib/jvm/java-21-openjdk` (system default is 27 — too new for AGP). Don't run bare `./gradlew`
+  without `source scripts/env.sh` first.
+- SDK: `~/Android/Sdk` (cmdline-tools/latest, platforms;android-37.0, build-tools;37.0.0, platform-tools).
+- Versions: Gradle 9.9.3, AGP 9.5.3 (built-in Kotlin), Kotlin 2.4.21, KSP 2.3.14, Compose BOM 2026.11.01, Room 2.8.5,
+  WorkManager 2.12.0. compileSdk/targetSdk 37, minSdk 26. Versions in `gradle/libs.versions.toml`.
+- Laptop has ~8 GB RAM: `gradle.properties` caps the daemon at 2 GB and compiles Kotlin in-process.
+- Package / applicationId: `com.maruf.bcsprostuti`. Version in `version.properties` (never edit by hand).
+- GitHub: private repo `bcs-prostuti`; confirm the login with `gh api user --jq .login`.
+
+## Folder layout
+```
+app/src/main/java/com/maruf/bcsprostuti/
+  BcsApp.kt, AppContainer.kt (manual DI + routineTick), MainActivity.kt (always opens on আজ)
+  core/      Bn (Bangla digits/dates), DayClock (day in Asia/Dhaka, never moves backwards)
+  data/      Entities, Daos, AppDatabase (+ Migrations), Converters
+  content/   AppConfig (config.json model), ConfigRepository, ContentParser (pure), ContentImporter (Room upserts)
+  settings/  Knobs (all tunables) + KnobsResolver, SettingsRepository, SettingsScreen/VM, Setup (permission checklist)
+  plan/      PlanEngine (PURE day generator), PlanRepository (rollover, tick, split, catch-up, close-out, load balance)
+  tasks/     TodayScreen/VM, TaskDetailScreen/VM
+  notify/    Notifier, AlarmScheduler (exact alarms), Reminders (texts), Receivers (alarm, boot, SafetyNetWorker)
+  stats/     Stats (consistency, streak with 1-day grace), ProgressScreen/VM
+  backup/    BackupManager (JSON dump/restore), BackupReceiver (adb-only, DUMP permission)
+  exam/      (Phase 3)   mistakes/ (Phase 4)   widget/ (Phase 5)   ui/ (theme, ornaments, AppRoot, WhatsNew)
+app/schemas/          exported Room schemas (commit them!)
+content/              config.json, vocab/, memo/, <subject-id>/toc.json + ch-XX.json, questions/, mistakes/,
+                      INGEST_LOG.md, REVIEW.md   (folders starting with "_" e.g. content/_work/ are ignored)
+scripts/              see table above
+backups/              phone backups (gitignored)
+```
+Book/source folders in the repo root (`Bangla/`, `English/`, …, `Question Bank/`, `Topic of each chapters.pdf`) are
+**local only** (gitignored, possibly copyrighted).
+
+## How a day is built (Section 3 of the spec)
+`PlanEngine.plan(PlanInput) -> PlanOutput` is pure; `PlanRepository.ensureToday()` runs it once per day (idempotent).
+- **Tracks**: each task occupies a track: `vocab`, `memo:<topicId>`, `grammar`, `lit:bn`/`lit:en`, `subject:<id>`.
+  **A track with an open task gets no new task** — the unticked one is carried over as বকেয়া. So days never pile up,
+  and the max open list is ~14 tasks.
+- A. Vocab (mandatory): next `vocabPerDay` words in (listId, sortOrder) order; cursor in track `vocab` (or `vocab:sample`).
+  When exhausted, tops up with review words (most-missed, then least-recently shown — `vocab_progress`).
+- B. Memo (mandatory): `memoTopicsPerDay` topics minus open memo tasks; picks least-recently-assigned
+  (+ bonus for exam score < `weakScoreThreshold`, Phase 3). Items: next `memoItemsPerTask`, wrap only after the pool is
+  exhausted. Sample items are used only while a topic has no real items (separate cursor `memo:<id>:sample`).
+  Sub-tasks: "মুখস্থ করুন", "পরীক্ষা: নিজেকে যাচাই".
+- C. Grammar (mandatory): `grammarTopics[cursor % n]`. D. Literature (mandatory): alternates বাংলা/English by which side
+  was assigned less recently. Sub-tasks: "নোট পড়ুন" + exam.
+- E. `bangladeshSubject`: one chapter/day. F. `flexibleSubjects`: `subjectsPerDay` (0 = all) in rotation (`flex-rotation`
+  cursor); open ones count toward the limit. No chapters known yet → generic "অধ্যায় N".
+- **Cursor advances only on tick** for GRAMMAR / LITERATURE / CHAPTER (`PlanEngine.cursorAfterStatusChange`; unticking
+  reverts it if nothing moved past). Vocab/memo cursors advance at assignment (the task keeps its item ids).
+- Chapters with a page range longer than `splitPagesOver` get page sub-tasks of `chunkPages`. Any task without sub-tasks
+  can be split by the user ("ছোট ধাপে ভাগ করুন"). Parent is done ⇔ all sub-tasks done.
+- **Rollover**: exact alarm at 00:00:30 in `knobs.timezone` (Asia/Dhaka) + on app open/boot/worker. Finalizes earlier
+  days' `DayPlan` snapshot, refreshes `carriedDays`, generates today. Missed days are not back-filled (shown as missed).
+  `plan.lastPlannedDay` guards against the device clock going backwards.
+- Day list (`TaskDao.observeDay`): parents with `createdDay <= day AND (OPEN OR doneDay >= day)`. Groups on আজ:
+  আগে করুন (pinned by close-out) → বকেয়া (createdDay < today) → আবশ্যিক → অন্যান্য.
+- Warnings: age 1 amber, 2 orange, ≥ `overdueRedDays` (3) red + persistent notification. Catch-up banner when open
+  বকেয়া ≥ `backlogThreshold`: deletes today's *untouched* flexible tasks and marks `DayPlan.catchUp`.
+- "সম্পূর্ণ" = all mandatory tasks on that day's list ticked (or, if none, all tasks).
+- Streak: one missed day doesn't break it; two in a row do. Consistency: "শেষ ৭ দিনের মধ্যে ৫ দিন".
+- Load balancing: last `loadBalanceDays` finished days all had unticked tasks → banner suggests fewer subjects/items.
+  **Never changed without the user tapping "কমান".**
+- Close-out card after `eveningTime` (or when all done): "কাল কোনটা আগে করবেন?" → `task.pinnedDay = today+1`.
+
+## Notifications
+Channels `routine` and `overdue`. Alarms (`AlarmScheduler`, `setExactAndAllowWhileIdle`, `USE_EXACT_ALARM`):
+ROLLOVER 00:00:30, MORNING `morningTime`, AFTERNOON `afternoonTime` (if `afternoonNudge`), EVENING `eveningTime`.
+Morning always (if anything open); afternoon/evening only if something is unticked, text names what's left.
+Re-armed after every fire, on boot/package-replaced/time-change (`BootReceiver`) and by `SafetyNetWorker` (every 3 h).
+Texts are templates in `config.json → texts` (`{total}`, `{overdue}`, `{left}`, `{names}`, `{count}`, `{days}`).
+Phase 4 adds the 24 hourly MCQs (quiet hours `quietStart`–`quietEnd`, already in settings).
+
+## Settings (`settings/Knobs.kt`)
+Defaults = `config.json → settings`; the user's in-app changes are stored as **overrides** (only changed keys) in
+`kv["settings.overrides"]`, so editing a default in config.json changes it unless the user overrode that key.
+| key | default | meaning |
+|---|---|---|
+| examDate | null | "YYYY-MM-DD", countdown on আজ |
+| timezone | Asia/Dhaka | day boundary |
+| morningTime / afternoonTime / eveningTime | 07:00 / 15:00 / 21:00 | "HH:mm" |
+| afternoonNudge | true | |
+| quietStart / quietEnd | 00:00 / 06:00 | Phase 4 MCQ quiet hours |
+| vocabPerDay | 5 | |
+| memoTopicsPerDay | 3 | |
+| memoItemsPerTask | 7 | clamped 5–10 |
+| examQuestions | 10 | Phase 3 |
+| subjectsPerDay | 0 | 0 = all flexible subjects |
+| splitPagesOver / chunkPages | 15 / 10 | page sub-tasks |
+| backlogThreshold | 10 | catch-up banner |
+| loadBalanceDays | 3 | |
+| overdueRedDays | 3 | red + persistent notification |
+| weakScoreThreshold | 0.6 | Phase 3 rotation bonus |
+| theme | system | system/light/dark |
+| features | {mock, flashcards, currentAffairs, studyTimer, weeklyReport, restDay, writtenNotebook: false} | flags |
+
+## Database (Room, `bcs.db`, version 1) — exact schemas
+CONTENT tables (upserted from content/, may be overwritten):
+- `subject(id PK, name, shortName, marks, sortOrder, kind)` — synced from config.json.
+- `chapter(id PK, subjectId, sortOrder, title, notes(markdown), sourceBook?, pageStart?, pageEnd?, topicId?)`
+  `topicId` null = book chapter (rotation). Topic notes use `grammar:<id>`, `lit:bn:<id>`, `lit:en:<id>`, `memo:<id>`.
+- `memo_item(id PK, topicId, sortOrder, item, answer, extra?, sourcePage?, confidence, sample)`
+- `vocab_word(id PK, listId, sortOrder, word, meaningBn, synonyms[json], antonyms[json], sample)`
+- `question(id PK, subject(exact name), topic, chapterId?, question, options[json], answer, explanation, source, bcs?, answerSource, confidence)`
+
+PROGRESS tables (user data — only the app writes them):
+- `day_plan(day PK epochDay, generatedAt, catchUp, finalized, total, done, mandatoryTotal, mandatoryDone, complete)`
+- `task(id PK auto, parentId?, type VOCAB|MEMO|GRAMMAR|LITERATURE|CHAPTER|SUB, trackKey, ref, items[json], title,
+  subtitle, mandatory, status OPEN|DONE, createdDay, doneDay?, doneAt?, carriedDays, pinnedDay?, cursorValue?, sortOrder)`
+- `track_state(trackKey PK, cursor, lastAssignedDay?, cycle)`
+- `vocab_progress(wordId PK, shownCount, missCount, lastShownDay?)`
+- `exam_attempt(id PK auto, kind, refId, subject, topic, startedAt, finishedAt?, total, correct, wrong, skipped, score, answersJson)` (Phase 3)
+- `mistake(id PK, subject, topic, question, options[json], answer, myAnswer, explanation, source, answerSource, addedAt,
+  streak, reviews, wrongCount, lastReviewed?, normKey)` (Phase 4; same fields as the web mistake bank)
+- `kv(key PK, value)` — settings overrides, imported config, lastPlannedDay, closeOutDay, whatsnew, content stamp…
+
+### Schema changes (checklist)
+1. Change the entity; bump `AppDatabase.VERSION` to N.
+2. Add `Migration(N-1, N)` to `Migrations.ALL` (plain SQL `ALTER TABLE … ADD COLUMN … DEFAULT …` / `CREATE TABLE …`).
+3. Build once so KSP exports `app/schemas/.../N.json`; commit it.
+4. Add a migration test. First time: add `testImplementation("androidx.room:room-testing")` + Robolectric
+   (`org.robolectric:robolectric`, `androidx.test:core`), `android.testOptions.unitTests.isIncludeAndroidResources = true`,
+   add `app/schemas` to test assets, and write `MigrationTestHelper` test: create DB at N-1 with sample rows, run
+   `runMigrationsAndValidate(N, true, *Migrations.ALL)`, assert rows survive.
+5. `MigrationGuardTest` fails if a version has no migration path.
+6. Update BackupManager if a table was added, and the schema list above.
+
+## Content formats (all UTF-8, Unicode NFC — `validate.py --fix-nfc` fixes)
+Every content JSON is an envelope: `{"schema":"bcs-content/1","pack":"<name>", <sections>}` with any of:
+```jsonc
+"chapters":  [{"id":"bangladesh-ch-03","subject":"bangladesh" /* id or exact name */,"order":3,"title":"…",
+               "notes":"markdown","sourceBook":"…","pageStart":101,"pageEnd":140,"topicId":null}],
+"memoItems": [{"id":"bn-samas-0001","topic":"bn-samas","order":1,"item":"সিংহাসন","answer":"সিংহ চিহ্নিত আসন",
+               "extra":"মধ্যপদলোপী কর্মধারয়","sourcePage":"বই, পৃ. ১২৩","confidence":"high","sample":false}],
+"vocab":     [{"word":"Abate","meaning_bn":"হ্রাস পাওয়া","synonyms":["subside"],"antonyms":["intensify"],"order":1}],
+"questions": [{"id":"bcs44-bn-012","subject":"বাংলা ভাষা ও সাহিত্য","topic":"সমাস","chapterId":null,
+               "question":"…","options":["…","…","…","…"],"answer":"exact option text",
+               "explanation":"২-৩ লাইনের বাংলা ব্যাখ্যা","source":"৪৪তম বিসিএস","bcs":44,
+               "answerSource":"বই + পৃষ্ঠা","confidence":"high"}]
+```
+- **Vocab CSV** (`content/vocab/*.csv`): header `word,meaning_bn,synonyms,antonyms`; lists separated by `;` or `|`.
+  listId = file name. Words are taken in file order; **append new words at the end** (don't insert in the middle).
+  Vocab id defaults to `v-<slug(word)>`.
+- Memo `topic` must be a `config.json → memoTopics[].id`. Subjects in questions use the **exact** names:
+  বাংলা ভাষা ও সাহিত্য · English Language & Literature · বাংলাদেশ বিষয়াবলি · আন্তর্জাতিক বিষয়াবলি ·
+  ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা · সাধারণ বিজ্ঞান · কম্পিউটার ও তথ্যপ্রযুক্তি · গাণিতিক যুক্তি · মানসিক দক্ষতা ·
+  নৈতিকতা, মূল্যবোধ ও সুশাসন
+- IDs are **stable forever** (upsert key). Suggested: `<subjectId>-ch-XX`, `<topicId>-NNNN`, `bcs<NN>-<subj>-<NNN>`.
+- `sample: true` = seed content (not from a book); ignored once real items exist for that topic/list.
+- `config.json` (`bcs-config/1`): raise `"version"` when changing it. Subject ids: bangla, english, bangladesh,
+  international, geography, science, ict, math, mental, ethics.
+- Backup file (`bcs-backup/1`): all tables as arrays (see `BackupManager.BackupFile`).
+- Web mistake-bank export (Phase 4): array of `{id, subject, topic, question, options[], answer, myAnswer, explanation,
+  source, answerSource, addedAt, streak, reviews, wrongCount, lastReviewed}`; SRS intervals `[1,1,3,7,21]` days by
+  streak, mastered at streak ≥ 3, statuses নতুন / রিভিশন চলছে / আয়ত্তে, option letters ক খ গ ঘ.
+
+How content reaches the phone: (1) everything in `content/` is bundled into the APK (`bundleContent` Gradle task) and
+imported once after every install/update; (2) `scripts/push-content.sh` + Settings → কনটেন্ট → ফাইল থেকে ইমপোর্ট;
+(Phase 2: SAF folder import + "Claude দিয়ে যোগ করুন" paste screen).
+
+## Content ingestion rules (Phase 2 — accuracy is critical)
+1. **Never ingest a whole book at once.** First build `content/<subject-id>/toc.json` (chapters with page ranges, no notes)
+   from the book's table of contents and **show it to Maruf to confirm**. Then process one chapter at a time.
+2. Per chapter: `pdftotext -f <first> -l <last> -layout book.pdf -` (scanned pages: `tesseract -l ben+eng` — **ask
+   first**; `ben` traineddata is not installed yet: `sudo pacman -S tesseract-data-ben tesseract-data-eng`) → read the
+   text **fully** → write `content/<subject-id>/ch-XX.json` (chapter notes + memoItems + questions) → `scripts/validate.py`
+   → append a line to `content/INGEST_LOG.md` (chapter, pages, item counts, problems).
+3. **Do not invent facts.** Every item/question must come from the source text with `answerSource`/`sourcePage`
+   (book + page). OCR unclear, or the book contradicts a well-known fact or another source → `"confidence":"low"` and
+   list it in `content/REVIEW.md`. Never silently "fix" it.
+4. Keep the original Bangla spelling; NFC-normalise; spot-check 5 random items per chapter against the PDF page before
+   marking a chapter done in INGEST_LOG.md.
+5. Question banks: tag `bcs` number + year where available, map subject/topic to the syllabus, de-duplicate across sources
+   (normalised question text).
+6. Syllabus: transcribe into `content/syllabus.json` (subject → topics → subtopics, marks), confirm with Maruf.
+   (`Topic of each chapters.pdf` in the repo root is a likely source.)
+7. Near a context limit: stop at a chapter boundary and record in INGEST_LOG.md exactly where to resume.
+8. Current-affairs MCQ workflow (Phase 8): turn a month's notes into `questions` in the schema above, with `lastVerified`.
+
+## Testing
+`./gradlew testDebugUnitTest` (via `scripts/test.sh`): PlanEngineTest (rotation, cursor-on-tick, carry-over, catch-up,
+subjects/day, vocab/memo no-repeat, sample vs real, page split), DayClockTest (Dhaka day, device TZ change, DST,
+clock going backwards), StatsTest, ContentTest (CSV, NFC, bad questions, bundled config = mistake-bank names & 200
+marks, bundled content valid, settings merge/diff), MigrationGuardTest. Add tests with every feature.
+
+## Phase status
+- [x] Phase 1 — core routine (this version)
+- [ ] 2 content pipeline · [ ] 3 exams · [ ] 4 hourly MCQs + mistake bank · [ ] 5 widget + polish
+- [ ] 6 exam strategy · [ ] 7 memory aids · [ ] 8 current affairs · [ ] 9 habit + focus

@@ -1,0 +1,131 @@
+package com.maruf.bcsprostuti.content
+
+import com.maruf.bcsprostuti.settings.Knobs
+import com.maruf.bcsprostuti.settings.KnobsResolver
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.jsonObject
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.io.File
+
+class ContentTest {
+    private val root = File(System.getProperty("user.dir")!!).let { if (File(it, "content").exists()) it else it.parentFile!! }
+
+    @Test
+    fun vocabCsvWithQuotesAndListSeparators() {
+        val csv = "﻿word,meaning_bn,synonyms,antonyms\r\n" +
+            "Abate,\"কমা, হ্রাস পাওয়া\",subside;lessen|decline,intensify\n" +
+            "\"Say \"\"hi\"\"\",অভিবাদন,,\n\n"
+        val r = ContentParser.parse("vocab/my-words.csv", csv) as ParsedFile.Content
+        assertEquals(2, r.vocab.size)
+        val a = r.vocab[0]
+        assertEquals("Abate", a.word)
+        assertEquals("কমা, হ্রাস পাওয়া", a.meaningBn)
+        assertEquals(listOf("subside", "lessen", "decline"), a.synonyms)
+        assertEquals("my-words", a.listId)
+        assertEquals("Say \"hi\"", r.vocab[1].word)
+        assertEquals(0, a.sortOrder)
+    }
+
+    @Test
+    fun banglaTextIsNfcNormalised() {
+        // ো written as ে + া (decomposed) must become the single code point U+09CB
+        val decomposed = "কো"
+        val json = """{"schema":"bcs-content/1","memoItems":[{"id":"x","topic":"bn-samas","item":"$decomposed","answer":"a"}]}"""
+        val r = ContentParser.parse("x.json", json) as ParsedFile.Content
+        assertEquals("কো", r.memo.single().item)
+    }
+
+    @Test
+    fun badQuestionsAreSkippedAndReported() {
+        val json = """
+            {"schema":"bcs-content/1","questions":[
+              {"id":"q1","subject":"বাংলা ভাষা ও সাহিত্য","topic":"সমাস","question":"Q?","options":["ক","খ","গ","ঘ"],"answer":"ক"},
+              {"id":"q2","subject":"বাংলা ভাষা ও সাহিত্য","topic":"সমাস","question":"Q2?","options":["ক","খ","গ","ঘ"],"answer":"ঙ"},
+              {"id":"q1","subject":"x","question":"dup","options":[],"answer":"y"}
+            ]}
+        """.trimIndent()
+        val r = ContentParser.parse("q.json", json) as ParsedFile.Content
+        assertEquals(listOf("q1"), r.questions.map { it.id })
+        assertEquals(2, r.problems.size)
+    }
+
+    @Test
+    fun chapterSubjectNameMapsToId() {
+        val json = """{"schema":"bcs-content/1","chapters":[{"id":"bd-01","subject":"বাংলাদেশ বিষয়াবলি","order":1,"title":"সংবিধান","pageStart":1,"pageEnd":30}]}"""
+        val r = ContentParser.parse("c.json", json, mapOf("বাংলাদেশ বিষয়াবলি" to "bangladesh")) as ParsedFile.Content
+        assertEquals("bangladesh", r.chapters.single().subjectId)
+    }
+
+    @Test
+    fun recognisesConfigAndMistakeFormats() {
+        assertTrue(ContentParser.parse("config.json", """{"schema":"bcs-config/1"}""") is ParsedFile.Config)
+        val mistakes = """[{"id":"a","subject":"s","question":"q","answer":"x","myAnswer":"y","wrongCount":1}]"""
+        assertTrue(ContentParser.parse("m.json", mistakes) is ParsedFile.Unsupported)
+        assertTrue(ContentParser.parse("bad.json", "{oops") is ParsedFile.Unsupported)
+    }
+
+    @Test
+    fun bundledConfigMatchesMistakeBankAndMarks() {
+        val cfg = AppConfig.parse(File(root, "content/config.json").readText())
+        val names = listOf(
+            "বাংলা ভাষা ও সাহিত্য", "English Language & Literature", "বাংলাদেশ বিষয়াবলি", "আন্তর্জাতিক বিষয়াবলি",
+            "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা", "সাধারণ বিজ্ঞান", "কম্পিউটার ও তথ্যপ্রযুক্তি", "গাণিতিক যুক্তি",
+            "মানসিক দক্ষতা", "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+        )
+        assertEquals(names, cfg.subjects.map { it.name })
+        assertEquals(200, cfg.subjects.sumOf { it.marks })
+        assertEquals(13, cfg.memoTopics.size)
+        val ids = cfg.subjects.map { it.id }.toSet()
+        assertTrue(cfg.flexibleSubjects.all { it in ids })
+        assertTrue(cfg.bangladeshSubject in ids)
+        assertEquals(cfg.memoTopics.size, cfg.memoTopics.map { it.id }.toSet().size)
+        assertEquals(cfg.grammarTopics.size, cfg.grammarTopics.map { it.id }.toSet().size)
+        // settings block decodes into Knobs without falling back
+        val k = KnobsResolver.resolve(cfg.settings, JsonObject(emptyMap()))
+        assertEquals("Asia/Dhaka", k.timezone)
+        assertEquals(cfg.features.map { it.id }.toSet(), k.features.keys)
+    }
+
+    @Test
+    fun bundledSampleContentIsValid() {
+        val cfg = AppConfig.parse(File(root, "content/config.json").readText())
+        val topics = cfg.memoTopics.map { it.id }.toSet()
+        File(root, "content").walkTopDown().filter { it.isFile && (it.extension == "json" || it.extension == "csv") && it.name != "config.json" }
+            .forEach { f ->
+                val r = ContentParser.parse(f.name, f.readText()) as ParsedFile.Content
+                assertTrue("${f.name}: ${r.problems}", r.problems.isEmpty())
+                assertTrue("${f.name}: unknown memo topic", r.memo.all { it.topicId in topics })
+            }
+    }
+
+    @Test
+    fun knobsOverridesMergeAndDiff() {
+        val defaults = KnobsResolver.json.parseToJsonElement("""{"morningTime":"07:00","features":{"mock":false,"flashcards":false}}""").jsonObject
+        val overrides = KnobsResolver.json.parseToJsonElement("""{"morningTime":"06:30","features":{"mock":true}}""").jsonObject
+        val k = KnobsResolver.resolve(defaults, overrides)
+        assertEquals("06:30", k.morningTime)
+        assertEquals(mapOf("mock" to true, "flashcards" to false), k.features)
+
+        val base = Knobs()
+        val diff = KnobsResolver.diff(base, base.copy(subjectsPerDay = 3))
+        assertEquals(setOf("subjectsPerDay"), diff.keys)
+        assertEquals(JsonPrimitive(3), diff["subjectsPerDay"])
+    }
+
+    @Test
+    fun knobsAreClamped() {
+        val k = Knobs(memoItemsPerTask = 50, vocabPerDay = -2).sanitized()
+        assertEquals(10, k.memoItemsPerTask)
+        assertEquals(0, k.vocabPerDay)
+    }
+
+    @Test
+    fun textTemplates() {
+        val cfg = AppConfig(texts = mapOf("eveningTitle" to "আবশ্যিক {left}টি বাকি"))
+        assertEquals("আবশ্যিক ২টি বাকি", cfg.text("eveningTitle", "left" to "২"))
+        assertTrue(cfg.text("morningTitle", "total" to "৫").contains("৫"))
+    }
+}

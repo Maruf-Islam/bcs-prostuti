@@ -1,0 +1,115 @@
+package com.maruf.bcsprostuti.content
+
+import android.content.Context
+import android.content.pm.PackageManager
+import android.os.Build
+import androidx.room.withTransaction
+import com.maruf.bcsprostuti.data.AppDatabase
+import com.maruf.bcsprostuti.data.KvEntry
+import com.maruf.bcsprostuti.data.Subject
+
+/**
+ * Imports content idempotently (upsert by id). Never deletes anything and never touches progress tables.
+ * Bundled content (assets/content) is re-imported once after every install/update of the APK.
+ */
+class ContentImporter(
+    private val context: Context,
+    private val db: AppDatabase,
+    private val configRepo: ConfigRepository,
+) {
+    data class Report(
+        val files: Int = 0,
+        val chapters: Int = 0,
+        val memo: Int = 0,
+        val vocab: Int = 0,
+        val questions: Int = 0,
+        val config: Boolean = false,
+        val problems: List<String> = emptyList(),
+    ) {
+        operator fun plus(o: Report) = Report(
+            files + o.files, chapters + o.chapters, memo + o.memo, vocab + o.vocab, questions + o.questions,
+            config || o.config, problems + o.problems,
+        )
+
+        val summary: String
+            get() = buildList {
+                if (config) add("কনফিগ")
+                if (chapters > 0) add("অধ্যায় $chapters")
+                if (memo > 0) add("মুখস্থ আইটেম $memo")
+                if (vocab > 0) add("শব্দ $vocab")
+                if (questions > 0) add("প্রশ্ন $questions")
+            }.joinToString(", ").ifEmpty { "নতুন কিছু নেই" }
+    }
+
+    /** Upserts subjects from config.json so names/marks stay in sync. */
+    suspend fun syncSubjects() {
+        val cfg = configRepo.config.value
+        db.content().upsertSubjects(cfg.subjects.mapIndexed { i, s -> Subject(s.id, s.name, s.short, s.marks, i, s.kind) })
+    }
+
+    suspend fun importBundledIfNeeded(): Report? {
+        val stamp = apkStamp()
+        if (db.kv().get(KEY_BUNDLED)?.value == stamp) return null
+        val report = importBundled()
+        db.kv().put(KvEntry(KEY_BUNDLED, stamp))
+        return report
+    }
+
+    suspend fun importBundled(): Report {
+        val files = listAssets("content").sortedWith(compareBy({ !it.endsWith("config.json") }, { it }))
+        var report = Report()
+        for (path in files) {
+            val text = context.assets.open(path).bufferedReader().use { it.readText() }
+            report += importText(path.removePrefix("content/"), text)
+        }
+        syncSubjects()
+        return report
+    }
+
+    suspend fun importText(fileName: String, text: String): Report {
+        val subjectIds = configRepo.config.value.subjects.associate { it.name to it.id }
+        return when (val parsed = ContentParser.parse(fileName, text, subjectIds)) {
+            is ParsedFile.Config -> {
+                configRepo.importConfig(parsed.text)
+                syncSubjects()
+                Report(files = 1, config = true)
+            }
+            is ParsedFile.Unsupported -> Report(files = 1, problems = listOf("$fileName: ${parsed.reason}"))
+            is ParsedFile.Content -> {
+                db.withTransaction {
+                    val c = db.content()
+                    if (parsed.chapters.isNotEmpty()) c.upsertChapters(parsed.chapters)
+                    if (parsed.memo.isNotEmpty()) c.upsertMemo(parsed.memo)
+                    if (parsed.vocab.isNotEmpty()) c.upsertVocab(parsed.vocab)
+                    if (parsed.questions.isNotEmpty()) c.upsertQuestions(parsed.questions)
+                }
+                Report(
+                    files = 1, chapters = parsed.chapters.size, memo = parsed.memo.size, vocab = parsed.vocab.size,
+                    questions = parsed.questions.size, problems = parsed.problems.map { "$fileName: $it" },
+                )
+            }
+        }
+    }
+
+    private fun listAssets(dir: String): List<String> {
+        val names = context.assets.list(dir) ?: return emptyList()
+        return names.flatMap { name ->
+            val path = "$dir/$name"
+            if (name.endsWith(".json") || name.endsWith(".csv")) listOf(path) else listAssets(path)
+        }
+    }
+
+    private fun apkStamp(): String {
+        val pm = context.packageManager
+        val info = if (Build.VERSION.SDK_INT >= 33) {
+            pm.getPackageInfo(context.packageName, PackageManager.PackageInfoFlags.of(0))
+        } else {
+            @Suppress("DEPRECATION") pm.getPackageInfo(context.packageName, 0)
+        }
+        return "${info.lastUpdateTime}"
+    }
+
+    companion object {
+        const val KEY_BUNDLED = "content.bundledStamp"
+    }
+}

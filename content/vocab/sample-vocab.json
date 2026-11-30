@@ -1,0 +1,21 @@
+{
+  "schema": "bcs-content/1",
+  "pack": "sample-vocab",
+  "vocab": [
+    { "word": "Abandon", "meaning_bn": "পরিত্যাগ করা", "synonyms": ["desert", "forsake", "leave"], "antonyms": ["keep", "retain"], "sample": true },
+    { "word": "Benevolent", "meaning_bn": "দয়ালু, পরোপকারী", "synonyms": ["kind", "charitable", "generous"], "antonyms": ["malevolent", "cruel"], "sample": true },
+    { "word": "Candid", "meaning_bn": "অকপট, স্পষ্টবাদী", "synonyms": ["frank", "open", "honest"], "antonyms": ["evasive", "guarded"], "sample": true },
+    { "word": "Diligent", "meaning_bn": "পরিশ্রমী, অধ্যবসায়ী", "synonyms": ["industrious", "hardworking"], "antonyms": ["lazy", "idle"], "sample": true },
+    { "word": "Eloquent", "meaning_bn": "বাগ্মী, সুবক্তা", "synonyms": ["articulate", "fluent", "expressive"], "antonyms": ["inarticulate"], "sample": true },
+    { "word": "Frugal", "meaning_bn": "মিতব্যয়ী", "synonyms": ["thrifty", "economical"], "antonyms": ["extravagant", "wasteful"], "sample": true },
+    { "word": "Gregarious", "meaning_bn": "মিশুক, সঙ্গপ্রিয়", "synonyms": ["sociable", "outgoing"], "antonyms": ["unsociable", "reserved"], "sample": true },
+    { "word": "Hostile", "meaning_bn": "শত্রুভাবাপন্ন, বৈরী", "synonyms": ["unfriendly", "antagonistic"], "antonyms": ["friendly", "amicable"], "sample": true },
+    { "word": "Inevitable", "meaning_bn": "অনিবার্য", "synonyms": ["unavoidable", "certain"], "antonyms": ["avoidable", "uncertain"], "sample": true },
+    { "word": "Jubilant", "meaning_bn": "উল্লসিত", "synonyms": ["joyful", "elated", "exultant"], "antonyms": ["sorrowful", "dejected"], "sample": true },
+    { "word": "Lethargic", "meaning_bn": "অলস, নিস্তেজ", "synonyms": ["sluggish", "inactive"], "antonyms": ["energetic", "active"], "sample": true },
+    { "word": "Meticulous", "meaning_bn": "অতি যত্নশীল, খুঁতখুঁতে", "synonyms": ["careful", "precise", "scrupulous"], "antonyms": ["careless", "sloppy"], "sample": true },
+    { "word": "Obsolete", "meaning_bn": "অপ্রচলিত, সেকেলে", "synonyms": ["outdated", "antiquated"], "antonyms": ["current", "modern"], "sample": true },
+    { "word": "Prudent", "meaning_bn": "বিচক্ষণ", "synonyms": ["wise", "judicious", "sensible"], "antonyms": ["imprudent", "rash"], "sample": true },
+    { "word": "Reluctant", "meaning_bn": "অনিচ্ছুক", "synonyms": ["unwilling", "hesitant"], "antonyms": ["willing", "eager"], "sample": true }
+  ]
+}

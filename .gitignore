@@ -1,0 +1,59 @@
+# ---- Source books, syllabus photos, question-bank scans: LOCAL ONLY (may be copyrighted) ----
+/Bangla/
+/Bangladesh Affairs/
+/English/
+/Ethics/
+/General Science/
+/Geography/
+/ICT/
+/Int. Affairs/
+/Math and Mental Ability/
+/Question Bank/
+/sources/
+*.pdf
+*.PDF
+*.djvu
+*.epub
+# syllabus photos / scans anywhere outside app resources
+/*.jpg
+/*.jpeg
+/*.png
+/*.heic
+/content/**/*.jpg
+/content/**/*.jpeg
+/content/**/*.png
+/content/**/*.heic
+/content/_work/
+
+# ---- Personal data ----
+/backups/
+*.backup.json
+
+# ---- Secrets / machine-specific ----
+local.properties
+*.jks
+*.keystore
+keystore.properties
+.env
+
+# ---- Build outputs ----
+.gradle/
+.kotlin/
+build/
+/app/build/
+/release-apks/
+*.apk
+*.aab
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ---- IDE ----
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# adb Wi-Fi address and rollback worktrees
+/scripts/.adb-wifi
+/.rollback/

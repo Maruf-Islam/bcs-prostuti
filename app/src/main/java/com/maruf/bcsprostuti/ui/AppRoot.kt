@@ -1,0 +1,167 @@
+package com.maruf.bcsprostuti.ui
+
+import android.Manifest
+import android.content.pm.PackageManager
+import android.os.Build
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.DateRange
+import androidx.compose.material.icons.filled.Edit
+import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material.icons.filled.Warning
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
+import androidx.core.content.ContextCompat
+import androidx.lifecycle.viewmodel.compose.viewModel
+import androidx.lifecycle.viewmodel.initializer
+import androidx.lifecycle.viewmodel.viewModelFactory
+import androidx.navigation.NavGraph.Companion.findStartDestination
+import androidx.navigation.NavType
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.currentBackStackEntryAsState
+import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navArgument
+import com.maruf.bcsprostuti.AppContainer
+import com.maruf.bcsprostuti.BuildConfig
+import com.maruf.bcsprostuti.core.Bn
+import com.maruf.bcsprostuti.exam.ExamScreen
+import com.maruf.bcsprostuti.mistakes.MistakeScreen
+import com.maruf.bcsprostuti.settings.SettingsScreen
+import com.maruf.bcsprostuti.settings.SettingsViewModel
+import com.maruf.bcsprostuti.settings.SetupChecklist
+import com.maruf.bcsprostuti.stats.ProgressScreen
+import com.maruf.bcsprostuti.stats.ProgressViewModel
+import com.maruf.bcsprostuti.tasks.TaskDetailScreen
+import com.maruf.bcsprostuti.tasks.TaskDetailViewModel
+import com.maruf.bcsprostuti.tasks.TodayScreen
+import com.maruf.bcsprostuti.tasks.TodayViewModel
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+private data class Tab(val route: String, val label: String, val icon: ImageVector)
+
+private val TABS = listOf(
+    Tab("today", "আজ", Icons.Filled.Home),
+    Tab("exams", "পরীক্ষা", Icons.Filled.Edit),
+    Tab("mistakes", "ভুল প্রশ্ন", Icons.Filled.Warning),
+    Tab("progress", "অগ্রগতি", Icons.Filled.DateRange),
+    Tab("settings", "সেটিংস", Icons.Filled.Settings),
+)
+
+@Composable
+fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
+    val nav = rememberNavController()
+    val entry by nav.currentBackStackEntryAsState()
+    val route = entry?.destination?.route
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    var whatsNew by remember { mutableStateOf<String?>(null) }
+
+    // Always come back to আজ when opened from a notification.
+    LaunchedEffect(Unit) {
+        openToday.collect {
+            nav.navigate("today") {
+                popUpTo(nav.graph.findStartDestination().id) { inclusive = false }
+                launchSingleTop = true
+            }
+        }
+    }
+
+    // "নতুন কী" once after an update.
+    LaunchedEffect(Unit) { whatsNew = withContext(Dispatchers.IO) { WhatsNew.pending(c) } }
+
+    // Ask for notification permission on first open (Android 13+).
+    val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { }
+    LaunchedEffect(Unit) {
+        if (Build.VERSION.SDK_INT >= 33 &&
+            ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+        ) permission.launch(Manifest.permission.POST_NOTIFICATIONS)
+    }
+
+    Scaffold(
+        containerColor = MaterialTheme.colorScheme.background,
+        bottomBar = {
+            if (TABS.any { it.route == route }) {
+                NavigationBar(containerColor = MaterialTheme.colorScheme.surfaceContainerLow) {
+                    TABS.forEach { tab ->
+                        NavigationBarItem(
+                            selected = route == tab.route,
+                            onClick = {
+                                nav.navigate(tab.route) {
+                                    popUpTo(nav.graph.findStartDestination().id) { saveState = true }
+                                    launchSingleTop = true
+                                    restoreState = true
+                                }
+                            },
+                            icon = { Icon(tab.icon, contentDescription = null) },
+                            label = { Text(tab.label, style = MaterialTheme.typography.labelSmall) },
+                            colors = NavigationBarItemDefaults.colors(indicatorColor = MaterialTheme.colorScheme.primaryContainer),
+                        )
+                    }
+                }
+            }
+        },
+    ) { padding ->
+        NavHost(nav, startDestination = "today", modifier = Modifier.padding(padding)) {
+            composable("today") {
+                val vm: TodayViewModel = viewModel(factory = viewModelFactory { initializer { TodayViewModel(c) } })
+                TodayScreen(vm, onOpenTask = { nav.navigate("task/$it") }, setupCard = { SetupChecklist(compact = true) })
+            }
+            composable("task/{id}", arguments = listOf(navArgument("id") { type = NavType.LongType })) { e ->
+                val id = e.arguments?.getLong("id") ?: 0L
+                val vm: TaskDetailViewModel = viewModel(factory = viewModelFactory { initializer { TaskDetailViewModel(c, id) } })
+                TaskDetailScreen(vm, onBack = { nav.popBackStack() })
+            }
+            composable("exams") { ExamScreen() }
+            composable("mistakes") { MistakeScreen() }
+            composable("progress") {
+                val vm: ProgressViewModel = viewModel(factory = viewModelFactory { initializer { ProgressViewModel(c) } })
+                ProgressScreen(vm)
+            }
+            composable("settings") {
+                val vm: SettingsViewModel = viewModel(factory = viewModelFactory { initializer { SettingsViewModel(c) } })
+                SettingsScreen(vm, onShowWhatsNew = {
+                    scope.launch { whatsNew = withContext(Dispatchers.IO) { WhatsNew.current(c) } }
+                })
+            }
+        }
+    }
+
+    whatsNew?.let { text ->
+        AlertDialog(
+            onDismissRequest = { whatsNew = null },
+            title = { Text("নতুন কী — সংস্করণ ${Bn.digits(BuildConfig.VERSION_NAME)}") },
+            text = {
+                androidx.compose.foundation.layout.Column(Modifier.verticalScroll(rememberScrollState())) {
+                    com.maruf.bcsprostuti.ui.components.MarkdownText(text)
+                }
+            },
+            confirmButton = { TextButton(onClick = { whatsNew = null }) { Text("ঠিক আছে") } },
+        )
+    }
+}
