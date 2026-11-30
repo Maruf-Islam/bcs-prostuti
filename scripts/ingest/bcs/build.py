@@ -6,15 +6,26 @@ sys.path.insert(0, HERE)
 cfg = json.load(open(os.path.join(ROOT, "content/config.json")))
 NAMES = {s["id"]: s["name"] for s in cfg["subjects"]}
 L = "কখগঘ"
+# one topic list per subject across all sources: English topics use the Expert book's chapter names
+ALIAS = {
+    "Gender (Noun & Pronoun)": "Gender", "Substitution / Single Words": "Substitution", "Clause (Kinds & Identifications)": "Clause",
+    "Narration / Speech": "Narration", "Verb (in details)": "Verb", "Non-finite Verb": "Verb",
+    "Vocabulary / Synonym & Antonym": "Vocabulary", "Number (Singular & Plural)": "Number",
+}
 n = lambda s: unicodedata.normalize("NFC", s)
 def main(modname):
     m = importlib.import_module(modname)
-    rows = [(r, "high", "") for r in m.Q] + [((k,) + v[:6], "low", v[6]) for k, v in getattr(m, "LOW", {}).items()]
+    # Q rows: (no, subject, topic, question, options, answerLetter, ref[, explanation])
+    rows = [(r[:7], "high", r[7] if len(r) > 7 else "") for r in m.Q] + [((k,) + v[:6], "low", v[6]) for k, v in getattr(m, "LOW", {}).items()]
+    book = getattr(m, "BOOK", "অগ্রদূত Recent Job Solution")
+    nums = [r[0][0] for r in rows]
+    assert len(nums) == len(set(nums)), "duplicate question numbers"
     out = []
     for (no, subj, topic, q, opts, ans, ref), conf, expl in sorted(rows, key=lambda x: x[0][0]):
-        out.append({"id": f"{modname}-{no:03d}", "subject": NAMES[subj], "topic": n(topic), "question": n(q),
+        assert len(opts) == 4 and ans in L, (no, opts, ans)
+        out.append({"id": f"{modname}-{no:03d}", "subject": NAMES[subj], "topic": n(ALIAS.get(topic, topic)), "question": n(q),
                     "options": [n(o) for o in opts], "answer": n(opts[L.index(ans)]), "explanation": n(expl),
-                    "source": m.EXAM, "bcs": m.BCS, "answerSource": n(ref) if ref else f"{m.EXAM} প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+                    "source": m.EXAM, "bcs": m.BCS, "answerSource": n(ref) if ref else f"{m.EXAM} প্রশ্ন ও সমাধান ({book})",
                     "confidence": conf})
     os.makedirs(os.path.join(ROOT, "content/questions/bcs"), exist_ok=True)
     path = os.path.join(ROOT, f"content/questions/bcs/{modname}.json")

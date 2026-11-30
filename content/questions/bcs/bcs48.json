@@ -1,0 +1,1788 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "bcs48",
+ "questions": [
+  {
+   "id": "bcs48-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "ফররুখ আহমদের 'সাত সাগরের মাঝি' কত সালে প্রকাশিত হয়?",
+   "options": [
+    "১৯০৫",
+    "১৯৪০",
+    "১৯৪৪",
+    "১৯৫৫"
+   ],
+   "answer": "১৯৪৪",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলা; ১৫তম সংস্করণ, পৃ. ২৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-002",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "কোন দেশের গৃহযুদ্ধের কারণে ইউরোপজুড়ে অভিবাসী সংকট সৃষ্টি হয়েছে?",
+   "options": [
+    "সিরিয়া",
+    "লেবানন",
+    "আফগানিস্তান",
+    "ইরাক"
+   ],
+   "answer": "সিরিয়া",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-003",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "পরিবেশ ও দূষণ",
+   "question": "কোন ঘটনার কারণে ধরিত্রী দিবসের সূচনা হয়?",
+   "options": [
+    "ব্যাপক বায়ু দূষণ",
+    "জলবায়ু পরিবর্তন",
+    "ব্যাপক তেল নিঃসরণ",
+    "পারমাণবিক বিস্ফোরণ"
+   ],
+   "answer": "জলবায়ু পরিবর্তন",
+   "explanation": "বইয়ের উত্তর 'খ'। তবে সুপরিচিত তথ্য: ১৯৬৯ সালের সান্তা বারবারা তেল নিঃসরণের প্রেক্ষিতে ১৯৭০ সালে ধরিত্রী দিবসের সূচনা (গ)। যাচাই করুন।",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs48-004",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "x + 1/x = 2 হলে x⁴ + 1/x⁴ এর মান-",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "1/2"
+   ],
+   "answer": "2",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৫০৬ এর ৬৭ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-005",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "টেকসই উন্নয়ন",
+   "question": "টেকসই উন্নয়ন লক্ষ্য (এসডিজি) অর্জনে নিচের কোনটির গুরুত্ব সবচেয়ে বেশী?",
+   "options": [
+    "সক্ষমতা তৈরি",
+    "অংশীদারিত্ব",
+    "সমতা বিধান",
+    "উপরের সবগুলো"
+   ],
+   "answer": "সমতা বিধান",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-006",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Doctor Faustus is-",
+   "options": [
+    "a comedy",
+    "a tragedy",
+    "a historical novel",
+    "an absurd play"
+   ],
+   "answer": "a tragedy",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৯০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "এককথায় প্রকাশ",
+   "question": "'যে আলোতে কুমুদ ফোটে'- এককথায় কী হবে?",
+   "options": [
+    "কুমুদিন",
+    "কৌমুদী",
+    "প্রভাবতী",
+    "বিভা"
+   ],
+   "answer": "কৌমুদী",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলা; ১৫তম সংস্করণ, পৃ. ৬১১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-008",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সেট",
+   "question": "নিচের কোনটি যেকোনো সেটের উপসেট?",
+   "options": [
+    "∅",
+    "(∅)",
+    "{∅}",
+    "{0}"
+   ],
+   "answer": "∅",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৬৭০ এর ৯ নম্বর",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-009",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান",
+   "question": "কোনটি উন্নয়ন কার্যক্রমে ঋণ সহয়তাদানকারী সংস্থা?",
+   "options": [
+    "ইউরোপীয় ইউনিয়ন",
+    "এশীয় উন্নয়ন ব্যাংক",
+    "বিশ্বব্যাংক",
+    "উপরের সবগুলো"
+   ],
+   "answer": "উপরের সবগুলো",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-010",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "John Keats wrote-",
+   "options": [
+    "Ode to the West Wind",
+    "Ode on a Grecian urn",
+    "Tintern Abbey",
+    "The Ancient Mariner"
+   ],
+   "answer": "Ode on a Grecian urn",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৯১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-011",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive form of the sentence, \"Who did the work?\" is -",
+   "options": [
+    "By whom the work was done?",
+    "Whom had the work done by?",
+    "By whom was the word done?",
+    "Who was the work done?"
+   ],
+   "answer": "By whom was the word done?",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৮২০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-012",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভাষা আন্দোলন",
+   "question": "নিচের কোন প্রতিষ্ঠান বাংলাদেশের ২১ শে ফেব্রুয়ারির শহিদ দিবসকে 'আন্তর্জাতিক মাতৃভাষা দিবস' হিসেবে স্বীকৃতি প্রদান করে?",
+   "options": [
+    "ইউনিসেফ",
+    "ইউনেসকো",
+    "ইউএন",
+    "এডিবি"
+   ],
+   "answer": "ইউনেসকো",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-013",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "কোন শব্দে দ্বিস্বরধ্বনি রয়েছে?",
+   "options": [
+    "তিসি",
+    "মালি",
+    "লাউ",
+    "মেয়ে"
+   ],
+   "answer": "লাউ",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলা; ১৫তম সংস্করণ, পৃ. ৩৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-014",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "কমনওয়েলথ কোন ধরনের দেশ নিয়ে গঠিত?",
+   "options": [
+    "ইংরেজ শাসন থেকে স্বাধীনতাপ্রাপ্ত দেশসমূহ",
+    "তেল উৎপাদনকারী দেশসমূহ",
+    "এশিয়া ও ইউরোপের দেশসমূহ",
+    "স্বল্প উন্নত দেশসমূহ"
+   ],
+   "answer": "ইংরেজ শাসন থেকে স্বাধীনতাপ্রাপ্ত দেশসমূহ",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-015",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "বাংলাদেশের কর্ণফুলি নদীর উৎপত্তিস্থল কোথায়?",
+   "options": [
+    "লুসাই পাহাড়",
+    "সিকিমের পার্বত্য অঞ্চল",
+    "তিব্বতের মানোস সরোবর",
+    "নাগা-মনিপুর অঞ্চলের বোরাক নদী"
+   ],
+   "answer": "লুসাই পাহাড়",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ১৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-016",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "She succeeded ... her good work.",
+   "options": [
+    "because",
+    "since",
+    "because of",
+    "as"
+   ],
+   "answer": "because of",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ১৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-017",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "He resembles like his father",
+    "He resembles with his father.",
+    "He resembles his father.",
+    "He resembles similar to his father."
+   ],
+   "answer": "He resembles his father.",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৫৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-018",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who composed 'Paradise Lost'?",
+   "options": [
+    "John Donne",
+    "John Keats",
+    "John Dryden",
+    "John Milton"
+   ],
+   "answer": "John Milton",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৯০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-019",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "প্রত্যয়",
+   "question": "প্রত্যয়যোগে গঠিত শব্দ কোনটি?",
+   "options": [
+    "ডাক্তারখানা",
+    "অনুগমন",
+    "দিলখোলা",
+    "সম্রাট"
+   ],
+   "answer": "ডাক্তারখানা",
+   "explanation": "বইয়ের উত্তর 'ক'। বইয়ের ব্যাখ্যা: ডাক্তারখানা (ডাক্তার+খানা), অনুগমন (অনু+√গম্‌+অন) ও সম্রাট (সম+√রাজ্‌+ক্বিপ্‌) তিনটিই প্রত্যয়যোগে গঠিত — একাধিক উত্তর।",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs48-020",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ত্রিকোণমিতি",
+   "question": "একটি গাছের পাদদেশ হতে 26√3 মিটার দূরে একটি স্থানে গাছটি শীর্ষের উন্নতি কোণ 30° হলে, গাছটির উচ্চতা কত মিটার?",
+   "options": [
+    "√3/26",
+    "26/√3",
+    "26",
+    "78"
+   ],
+   "answer": "26",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৮৭৮ এর ৮৪ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-021",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাক্য",
+   "question": "'তিনি কথা বললেন না।'- বাক্যটির অস্তিবাচক রূপ কী হবে?",
+   "options": [
+    "তিনি কথা বলতে চাইলেন না।",
+    "তিনি কথা না বলে থাকতে পারলেন না।",
+    "তিনি নীরব থাকতে চেষ্টা করলেন।",
+    "তিনি চুপ করে থাকলেন।"
+   ],
+   "answer": "তিনি চুপ করে থাকলেন।",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-022",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ব্রিটিশ আমল ও স্বাধীনতা আন্দোলন",
+   "question": "'টঙ্ক (Tonk) আন্দোলন' কি?",
+   "options": [
+    "সাঁওতাল বিদ্রোহ",
+    "কৃষক আন্দোলন",
+    "প্রাকৃতিক সম্পদ রক্ষার আন্দোলন",
+    "কোনটিই নয়"
+   ],
+   "answer": "কৃষক আন্দোলন",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-023",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "'অন্তর্ভুক্তিমূলক' শব্দ উচ্চারণে কয়টি অক্ষর পাওয়া যায়?",
+   "options": [
+    "৫",
+    "৬",
+    "৭",
+    "৮"
+   ],
+   "answer": "৬",
+   "explanation": "অন্‌+তর্‌+ভুক্‌+তি+মূ+লক্‌ = অন্তর্ভুক্তিমূলক।",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-024",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাক্যশুদ্ধি",
+   "question": "শুদ্ধ বাক্য কোনটি?",
+   "options": [
+    "সারা দেশব্যাপী দিবসটি উদ্‌যাপন করা হবে।",
+    "সারা দেশে দিবসটি উদ্যাপন করা হবে।",
+    "দেশব্যাপী দিবসটি উদ্যাপন করা হবে।",
+    "সারা দেশে দিবসটি উদ্‌যাপন করা হবে।"
+   ],
+   "answer": "সারা দেশে দিবসটি উদ্‌যাপন করা হবে।",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-025",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "What is the meaning of 'French leave'?",
+   "options": [
+    "Leave on holidays",
+    "spending time in France",
+    "Leave without permission",
+    "Emergency leave"
+   ],
+   "answer": "Leave without permission",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৬৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-026",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "'ইউসুফ-জোলেখা'র কবি শাহ মুহম্মদ সগীরের জন্ম কোথায়?",
+   "options": [
+    "বগুড়া",
+    "সিলেট",
+    "নদীয়া",
+    "চট্টগ্রাম"
+   ],
+   "answer": "চট্টগ্রাম",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-028",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অসমতা",
+   "question": "|3x − 4| ≤ 2 এর সমাধান",
+   "options": [
+    "2/3 ≤ x ≤ 2",
+    "2/3 ≤ x < 2",
+    "2/3 < x ≤ 2",
+    "2/3 < x < 2"
+   ],
+   "answer": "2/3 ≤ x ≤ 2",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৬০৩ এর ২১ নম্বর",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-029",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রাচীন জনপদ",
+   "question": "বাংলাদেশের প্রাচীনতম জনপদ কোনটি?",
+   "options": [
+    "মহাস্থানগড়",
+    "পাহাড়পুর",
+    "ময়নামতি",
+    "উয়ারীবটেশ্বর"
+   ],
+   "answer": "মহাস্থানগড়",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-030",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "মার্কিন যুক্তরাষ্ট্রের আইনসভার নাম কি?",
+   "options": [
+    "পার্লামেন্ট",
+    "কংগ্রেস",
+    "সিনেট",
+    "কোনটিই নয়"
+   ],
+   "answer": "কংগ্রেস",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ১৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-031",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "রাজনীতি ও শাসনব্যবস্থা",
+   "question": "বাংলাদেশের সংসদীয় সরকার ব্যবস্থায় নিয়মতান্ত্রিক প্রধান কে?",
+   "options": [
+    "প্রধানমন্ত্রী",
+    "রাষ্ট্রপতি",
+    "স্পিকার",
+    "সংসদ সচিব"
+   ],
+   "answer": "রাষ্ট্রপতি",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৩৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-032",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ধারা",
+   "question": "১, ৪, ৯, ১৬, ২৫, …. অনুক্রমটির পরবর্তী সংখ্যাটি কত?",
+   "options": [
+    "৬৬",
+    "৪৯",
+    "৩৬",
+    "৩৪"
+   ],
+   "answer": "৩৬",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৬৬১ এর ১৩৯ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-033",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "প্রথম বিশ্বযুদ্ধের সমাপ্তিতে কোন চুক্তি স্বাক্ষরিত হয়?",
+   "options": [
+    "সেভার্স চুক্তি",
+    "লুজেন (Lausanne) চুক্তি",
+    "ভার্সাই চুক্তি",
+    "প্যারিস চুক্তি"
+   ],
+   "answer": "ভার্সাই চুক্তি",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ১৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-034",
+   "subject": "English Language & Literature",
+   "topic": "Adverb",
+   "question": "She works <u>hard</u>. What part of speech is the underlined word?",
+   "options": [
+    "Adjective",
+    "Adverb",
+    "Verb",
+    "Noun"
+   ],
+   "answer": "Adverb",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ১৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-035",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "The synonym of the word 'spectacular' is-",
+   "options": [
+    "ugly",
+    "spacious",
+    "spatial",
+    "breathtaking"
+   ],
+   "answer": "breathtaking",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-036",
+   "subject": "English Language & Literature",
+   "topic": "Structural Sentences (Simple-Complex-Compound)",
+   "question": "What type of sentence is 'Do or die.'",
+   "options": [
+    "Complex",
+    "Simple",
+    "Compound",
+    "Exclamatory"
+   ],
+   "answer": "Compound",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৪৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-037",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বাস্তব সংখ্যা",
+   "question": "√(9/4) সংখ্যাটি",
+   "options": [
+    "স্বাভাবিক সংখ্যা",
+    "মূলদ সংখ্যা",
+    "অমূলদ সংখ্যা",
+    "জটিল সংখ্যা"
+   ],
+   "answer": "মূলদ সংখ্যা",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ২৫ এর ১২৪ নম্বর",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-038",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "রোহিঙ্গা সংকট",
+   "question": "জাতিসংঘের কোন সংস্থা বাংলাদেশ ও মায়ানমারের মধ্যকার রোহিঙ্গা বিষয়ে মধ্যস্থতা করছে?",
+   "options": [
+    "ইউএনডিপি",
+    "ইউনিসেফ",
+    "ইউএনএইচসিআর",
+    "ইউনেস্কো"
+   ],
+   "answer": "ইউএনএইচসিআর",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ১০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-039",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "ধাতু",
+   "question": "ক্রিয়াপদের মূল অংশকে কী বলে?",
+   "options": [
+    "কর্ম",
+    "ধাতু",
+    "প্রত্যয়",
+    "বিভক্তি"
+   ],
+   "answer": "ধাতু",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলা; ১৫তম সংস্করণ, পৃ. ৪৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-040",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "কোন ইউরোপীয় ভারতে আসার জলপথ আবিষ্কার করেন?",
+   "options": [
+    "ফ্রান্সিস ড্রেক",
+    "ফার্ডিনান্ড ম্যাগেলান",
+    "ভাস্কো-ডা-গামা",
+    "ক্রিস্টোফার কলম্বাস"
+   ],
+   "answer": "ভাস্কো-ডা-গামা",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-041",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "কোডিং-ডিকোডিং",
+   "question": "যদি P = 16 এবং TAP = 37 হয় তবে CUP = কত?",
+   "options": [
+    "40",
+    "38",
+    "36",
+    "39"
+   ],
+   "answer": "40",
+   "explanation": "বর্ণের অবস্থান: T(20)+A(1)+P(16) = 37; C(3)+U(21)+P(16) = 40।",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৮৯৩ এর ৬৬ নম্বর",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-042",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "কোন রাষ্ট্রের আইনসভা দ্বি-কক্ষ বিশিষ্ট?",
+   "options": [
+    "যুক্তরাষ্ট্র",
+    "ভারত",
+    "যুক্তরাজ্য",
+    "উপরের সবগুলো"
+   ],
+   "answer": "উপরের সবগুলো",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ১৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-043",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "বাংলাদেশের সিভিল সার্ভিস (বিসিএস) পরীক্ষা সর্বপ্রথম কত সালে শুরু হয়েছিল?",
+   "options": [
+    "১৯৭৩",
+    "১৯৭৪",
+    "১৯৭৫",
+    "১৯৭৬"
+   ],
+   "answer": "১৯৭৩",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-044",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "'সাফটা' (SAFTA) চুক্তি কত সালে সম্পাদিত হয়?",
+   "options": [
+    "১৯৯৮",
+    "২০০২",
+    "২০০৪",
+    "২০০৯"
+   ],
+   "answer": "২০০৪",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-045",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Charles Dickens was an English-",
+   "options": [
+    "poet",
+    "playwright",
+    "politician",
+    "novelist"
+   ],
+   "answer": "novelist",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৯২০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-046",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশের পোশাক সর্বাধিক কোন দেশে রপ্তানী করা হয়?",
+   "options": [
+    "যুক্তরাষ্ট্র",
+    "যুক্তরাজ্য",
+    "ফ্রান্স",
+    "জার্মানি"
+   ],
+   "answer": "যুক্তরাষ্ট্র",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৩২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-047",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সাম্প্রতিক বাংলাদেশ",
+   "question": "বর্তমান অন্তবর্তীকালীন সরকার কখন গঠিত হয়?",
+   "options": [
+    "০৮ আগস্ট, ২০২৪",
+    "১০ আগস্ট, ২০২৪",
+    "১২ আগস্ট, ২০২৪",
+    "০৫ আগস্ট, ২০২৪"
+   ],
+   "answer": "০৮ আগস্ট, ২০২৪",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৩৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-048",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "He as well as his parents ... spending vacation abroad.",
+   "options": [
+    "are",
+    "is",
+    "will",
+    "can"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৪০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-049",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "Transparancy শব্দের বাংলা পরিভাষা কী?",
+   "options": [
+    "যথার্থতা",
+    "নির্ভরযোগ্যতা",
+    "স্বচ্ছতা",
+    "দুর্নীতিদমন"
+   ],
+   "answer": "স্বচ্ছতা",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলা; ১৫তম সংস্করণ, পৃ. ৬৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-050",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "These books ... me.",
+   "options": [
+    "belongs to",
+    "belong to",
+    "are belonged by",
+    "belongs by"
+   ],
+   "answer": "belong to",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ২২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-051",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "রাজনীতি ও শাসনব্যবস্থা",
+   "question": "বাংলাদেশে কখন প্রথম প্রেসিডেন্ট পদ্ধতির সরকার গঠিত হয়?",
+   "options": [
+    "১৯৭১",
+    "১৯৭২",
+    "১৯৭৫",
+    "১৯৮০"
+   ],
+   "answer": "১৯৭১",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ১১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-052",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "কোনটি অশুদ্ধ বানান?",
+   "options": [
+    "Pneumonia",
+    "Dyspepsia",
+    "Gastitria",
+    "Diarrhoea"
+   ],
+   "answer": "Gastitria",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৭৬৭, ৭৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-053",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "... others is a great deed.",
+   "options": [
+    "To help",
+    "Help",
+    "To helping",
+    "To have helped"
+   ],
+   "answer": "To help",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৪০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-054",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "আইসিটি পরিচিতি",
+   "question": "কে প্রথম 'গ্লোবাল ভিলেজ' ধারাটির উপস্থাপন করেন?",
+   "options": [
+    "হার্বার্ট মার্শাল ম্যাকলুহান",
+    "রবার্ট কিংসলে",
+    "হেনরি জি. ম্যাকমিলান",
+    "ডব্লিউ জি. পেরি"
+   ],
+   "answer": "হার্বার্ট মার্শাল ম্যাকলুহান",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ১৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-055",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Lord of the Flies was written by ...",
+   "options": [
+    "William Shakespeare",
+    "William Wordsworth",
+    "William Golding",
+    "T.S Eliot"
+   ],
+   "answer": "William Golding",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৯২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-056",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "স্থানাঙ্ক জ্যামিতি",
+   "question": "A(1, −1), B(2, 2) এবং C(4, t) বিন্দুত্রয় সমরেখ হলে t এর মান-",
+   "options": [
+    "8",
+    "6",
+    "4",
+    "7"
+   ],
+   "answer": "8",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৮৫৮ এর ১৬ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-057",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Do you know the solution ... the problem?",
+   "options": [
+    "of",
+    "for",
+    "about",
+    "to"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ২৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-058",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "ইসরায়েল ও ইরানের মধ্যে চলমান সংঘাতের কারণ কোনটি?",
+   "options": [
+    "বাণিজ্যিক",
+    "পারমাণবিক শক্তি",
+    "অর্থনৈতিক",
+    "কোনটিই নয়"
+   ],
+   "answer": "পারমাণবিক শক্তি",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-059",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "বাংলাদেশের সংবিধানের নাম কি?",
+   "options": [
+    "বাংলাদেশের সংবিধান",
+    "বাংলাদেশের সাংবিধানিক বিধিমালা",
+    "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান",
+    "প্রজাতন্ত্র বাংলাদেশের সংবিধান"
+   ],
+   "answer": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৩৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-060",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "স্থানাঙ্ক জ্যামিতি",
+   "question": "x − 2y − 10 = 0 এবং 2x + y − 3 = 0 রেখাদ্বয়ের ঢালদ্বয়ের গুণফল",
+   "options": [
+    "−2",
+    "2",
+    "−3",
+    "−1"
+   ],
+   "answer": "−1",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৮৫৭ এর ১১ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-061",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "ভূ-রাজনীতি",
+   "question": "চীনের 'ওয়ান বেল্ট ওয়ান রোড' প্রকল্প কোন দেশসমূহের মধ্যে সংযোগ বৃদ্ধি করবে?",
+   "options": [
+    "এশিয়া, ইউরোপ, আমেরিকা",
+    "এশিয়া, আফ্রিকা, আরব",
+    "এশিয়া, অস্ট্রেলিয়া, আফ্রিকা",
+    "এশিয়া, ইউরোপ, আফ্রিকা"
+   ],
+   "answer": "এশিয়া, ইউরোপ, আফ্রিকা",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৩১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-062",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমার্থক শব্দ",
+   "question": "'আফতাব' শব্দের সমার্থক শব্দ কোনটি?",
+   "options": [
+    "অর্ণব",
+    "রাতুল",
+    "অর্ক",
+    "জলধি"
+   ],
+   "answer": "অর্ক",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলা; ১৫তম সংস্করণ, পৃ. ৫০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-063",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "What does the idiom \"take someone to task\" mean?",
+   "options": [
+    "To give someone a task to do",
+    "To praise someone for his task",
+    "To rebuke someone",
+    "To appoint someone"
+   ],
+   "answer": "To rebuke someone",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৬৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-064",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "১৯৭১ সালে সর্বপ্রথম কোন পত্রিকা পাকিস্তানী বাহিনীর গণহত্যার উপর ব্রিটিশ সাংবাদিক সাইমন ড্রিং এর প্রতিবেদন প্রকাশ করে?",
+   "options": [
+    "নিউইয়র্ক টাইমস",
+    "ডেইলি মেইল",
+    "ডেইলি টেলিগ্রাফ",
+    "দ্য ইনডিপেনডেন্ট"
+   ],
+   "answer": "ডেইলি টেলিগ্রাফ",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ১৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-065",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশের মোট দেশজ উৎপাদন (জিডিপি) এর জন্য অর্থনীতিকে মোট কতটি প্রধান খাতে বিভক্ত করা হয়?",
+   "options": [
+    "০৫টি",
+    "১০টি",
+    "১৫টি",
+    "২০টি"
+   ],
+   "answer": "১৫টি",
+   "explanation": "বইয়ের টীকা: বর্তমানে ১৯টি।",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-066",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Choose the correct spelling.",
+   "options": [
+    "Repeatition",
+    "Repeatation",
+    "Repetition",
+    "Ripitetion"
+   ],
+   "answer": "Repetition",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৩৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-067",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I love reading books and ... football.",
+   "options": [
+    "to play",
+    "play",
+    "palying",
+    "to have played"
+   ],
+   "answer": "palying",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৫৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-068",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক দিবস",
+   "question": "আন্তর্জাতিক ওজোন দিবস (International Day for the Prevention of the Ozone Layer) কত তারিখে পালিত হয়?",
+   "options": [
+    "২২ জুলাই",
+    "২৮ জুলাই",
+    "১৭ আগস্ট",
+    "১৬ সেপ্টেম্বর"
+   ],
+   "answer": "১৬ সেপ্টেম্বর",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-069",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "মুক্তিযুদ্ধ চলাকালীন সময়ে প্রবাসী গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের অস্থায়ী সচিবালয় (সদর দপ্তর) কোথায় ছিল?",
+   "options": [
+    "মুজিবনগর",
+    "থিয়েটার রোড, কলকাতা",
+    "করিমগঞ্জ",
+    "বেনাপোল"
+   ],
+   "answer": "থিয়েটার রোড, কলকাতা",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ১১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-070",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "শিল্প ও বাণিজ্য",
+   "question": "নিচের কোনটি বাংলাদেশের শিল্প সংক্রান্ত অর্থনৈতিক কর্মকাণ্ড নয়?",
+   "options": [
+    "মাছ চাষ",
+    "বস্ত্র",
+    "পাট",
+    "সিমেন্ট"
+   ],
+   "answer": "মাছ চাষ",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-071",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পদ প্রকরণ",
+   "question": "বাক্যের অন্তর্গত শব্দের পারস্পরিক সম্পর্ক ব্যাকরণের কোন অংশে আলোচিত হয়?",
+   "options": [
+    "সন্ধি",
+    "পদ",
+    "কাল",
+    "কারক"
+   ],
+   "answer": "পদ",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-072",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "বর্তমান বিশ্বের কতটি দেশ জাতিসংঘের সদস্য?",
+   "options": [
+    "১৮৩",
+    "১৮৮",
+    "১৯৩",
+    "১৯৭"
+   ],
+   "answer": "১৯৩",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-073",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "এশীয় দেশসমূহের মধ্যে কোনটি বিশ্বের উন্নত দেশ?",
+   "options": [
+    "চীন",
+    "ভারত",
+    "জাপান",
+    "সিঙ্গাপুর"
+   ],
+   "answer": "জাপান",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-074",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "দ্বিরুক্ত শব্দ",
+   "question": "অনুভূতিজাত দ্বিরুক্ত শব্দ কোনটি?",
+   "options": [
+    "ছমছম",
+    "ঝমঝম",
+    "টিকটিক",
+    "ঠিক ঠিক"
+   ],
+   "answer": "ছমছম",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলা; ১৫তম সংস্করণ, পৃ. ৪১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-075",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: কাজী নজরুল ইসলাম",
+   "question": "'আজ চারদিন হতে ধনিক বণিক শোষণকারীর জাত, ও ভাই জোঁকের মতন শুষছে রক্ত, কাড়ছে থালার ভাত।'- কার লেখা?",
+   "options": [
+    "রবীন্দ্রনাথ ঠাকুর",
+    "কাজী নজরুল ইসলাম",
+    "গোলাম মোস্তফা",
+    "সত্যেন্দ্রনাথ দত্ত"
+   ],
+   "answer": "কাজী নজরুল ইসলাম",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-076",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সেট",
+   "question": "যদি U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}, P = {1, 2, 5} এবং Q = {6, 7} হয় তবে P ∩ Q' এর মান কত?",
+   "options": [
+    "P",
+    "Q",
+    "Q'",
+    "P'"
+   ],
+   "answer": "P",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৬৭৩ এর ৪১ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-077",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "কোন বানানটি প্রমিত?",
+   "options": [
+    "পশ্চাদপদ",
+    "পশ্চাৎগামী",
+    "পশ্চাদ্‌ভূমি",
+    "পশ্চাৎবর্তী"
+   ],
+   "answer": "পশ্চাদ্‌ভূমি",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-078",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "স্বাস্থ্য",
+   "question": "বিশ্বস্বাস্থ্য সংস্থা কত সালে বাংলাদেশকে পোলিও মুক্ত ঘোষণা করে?",
+   "options": [
+    "১৯৯৮",
+    "২০০৪",
+    "২০১৪",
+    "২০১৯"
+   ],
+   "answer": "২০১৪",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-079",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমাস",
+   "question": "বাংলা অব্যয়ীভাব সমাসের উদাহরণ ব্যাকরণের কোন অংশের অন্তর্ভুক্ত করা যায়?",
+   "options": [
+    "সন্ধি",
+    "উপসর্গ",
+    "কারক",
+    "প্রত্যয়"
+   ],
+   "answer": "উপসর্গ",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-080",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "জাতিসংঘ কবে আনুষ্ঠানিকভাবে আত্মপ্রকাশ করে?",
+   "options": [
+    "২৪ অক্টোবর, ১৯৪৫",
+    "২৮ নভেম্বর, ১৯৪৩",
+    "২৮ জানুয়ারি, ১৯৪৩",
+    "২৪ ডিসেম্বর, ১৯৪৫"
+   ],
+   "answer": "২৪ অক্টোবর, ১৯৪৫",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-081",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশের জাতীয় আয়ের (জিডিপি-র) কত শতাংশ কৃষি থেকে আসে?",
+   "options": [
+    "১২.৪০%",
+    "১২.৮৯%",
+    "১৩.০২%",
+    "১৩.৩৫%"
+   ],
+   "answer": "১৩.৩৫%",
+   "explanation": "বইয়ের ব্যাখ্যা: অর্থনৈতিক সমীক্ষা ২০১৯ অনুযায়ী ১৩.৩৫ শতাংশ; অর্থনৈতিক সমীক্ষা ২০২৪ অনুযায়ী ১১.৩০ শতাংশ।",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-082",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন",
+   "question": "বাংলাদেশ ১৯৭৪ সালে জাতিসংঘের কততম সদস্য রাষ্ট্র হিসেবে অন্তর্ভুক্ত হয়?",
+   "options": [
+    "১২৬তম",
+    "১৩০তম",
+    "১৩৬তম",
+    "১৩৯তম"
+   ],
+   "answer": "১৩৬তম",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ১৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-083",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "বাংলাদেশের সংবিধানের কত নং অনুচ্ছেদে চিন্তা, বিবেক ও বাকস্বাধীনতা নাগরিকের মৌলিক অধিকার হিসেবে স্বীকৃত?",
+   "options": [
+    "১৫",
+    "২৭",
+    "৩৭",
+    "৩৯"
+   ],
+   "answer": "৩৯",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৩৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-084",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অনুপাত ও সমানুপাত",
+   "question": "একটি দণ্ডের A প্রান্তে 6 কেজি ওজন এবং B প্রান্তে 4 কেজি ওজন ঝুলানো; লব্ধি C বিন্দুতে, যেখানে AC = 6 মিটার। BC এর মান কত? (বইয়ে চিত্রসহ)",
+   "options": [
+    "9 মিটার",
+    "6 মিটার",
+    "4 মিটার",
+    "3 মিটার"
+   ],
+   "answer": "9 মিটার",
+   "explanation": "6 × 6 = 4 × BC ⇒ BC = 9 মিটার।",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-085",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পদ প্রকরণ",
+   "question": "কোনটি বিশেষণ?",
+   "options": [
+    "সৎ",
+    "একতা",
+    "দর্শন",
+    "জনতা"
+   ],
+   "answer": "সৎ",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলা; ১৫তম সংস্করণ, পৃ. ৫৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-086",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "দ্বিঘাত সমীকরণ ও রাশি",
+   "question": "K এর মান কত হলে Kx² + 3x + 4 রাশিটি পূর্ণবর্গ হবে?",
+   "options": [
+    "−16/9",
+    "−9/16",
+    "9/16",
+    "16/9"
+   ],
+   "answer": "9/16",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৫৯৭ এর ২৩৫ নম্বর",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-087",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "ছন্দ",
+   "question": "ছড়ার ছন্দকে কী বলে?",
+   "options": [
+    "স্বরবৃত্ত",
+    "মাত্রাবৃত্ত",
+    "অক্ষরবৃত্ত",
+    "গদ্যছন্দ"
+   ],
+   "answer": "স্বরবৃত্ত",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলা; ১৫তম সংস্করণ, পৃ. ৬৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-088",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "পরিবেশ ও দূষণ",
+   "question": "একটি দেশের মোট আয়তনের কত শতাংশ বনভূমি থাকা প্রয়োজন?",
+   "options": [
+    "১৫-২০%",
+    "২০-২৫%",
+    "৩০-৩৫%",
+    "৩৫-৪০%"
+   ],
+   "answer": "২০-২৫%",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-089",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "ইসমাইল হোসেন সিরাজীর কোন কাব্যটি বাজেয়াপ্ত হয়?",
+   "options": [
+    "অনল প্রবাহ",
+    "আকাঙ্ক্ষা",
+    "উদ্বোধন",
+    "নব উদ্দীপনা"
+   ],
+   "answer": "অনল প্রবাহ",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলা; ১৫তম সংস্করণ, পৃ. ১৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-090",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লগারিদম",
+   "question": "যদি log₁₀x = −3 হয়, তবে x এর মান কত?",
+   "options": [
+    "0.1",
+    "0.01",
+    "0.001",
+    "0.0001"
+   ],
+   "answer": "0.001",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৬২৫ এর ৯৪ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-091",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ঘনবস্তু",
+   "question": "একটি চৌবাচ্চার দৈর্ঘ্য, প্রস্থ ও উচ্চতা যথাক্রমে ৩ মিটার, ৪ মিটার ও ৫ মিটার হলে, এতে কত লিটার বিশুদ্ধ পানি ধরবে?",
+   "options": [
+    "৬০০০০০",
+    "৬০০০০",
+    "৬০০০",
+    "৬০০"
+   ],
+   "answer": "৬০০০০",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৮৪৭ এর ১৬ নম্বর",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-092",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "1/(x − 1) + 2/(x − 2) = 3/(x − 3) এর সমাধান",
+   "options": [
+    "3/2",
+    "2/3",
+    "5/2",
+    "2/5"
+   ],
+   "answer": "3/2",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৫৯৪ এর ১৮৫ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-093",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Where have you born?",
+    "Where are you born?",
+    "Where were you born?",
+    "Where did you born?"
+   ],
+   "answer": "Where were you born?",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৫৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-094",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অনুপাত ও সমানুপাত",
+   "question": "যদি x : y = 4 : 3, y : z = 5 : 4 এবং x = 200 হয়, তবে z এর মান কত?",
+   "options": [
+    "100/3",
+    "800/3",
+    "150",
+    "120"
+   ],
+   "answer": "120",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৩১১ এর ৪৩ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-095",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "'শ্রীকৃষ্ণকীর্তন' কাব্যের প্রথম খণ্ডের নাম কী?",
+   "options": [
+    "জন্মখণ্ড",
+    "তাম্বুলখণ্ড",
+    "দানখন্ড",
+    "রাধাবিরহ"
+   ],
+   "answer": "জন্মখণ্ড",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলা; ১৫তম সংস্করণ, পৃ. ২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-096",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "বাংলামতি কি?",
+   "options": [
+    "এক প্রকার ধান",
+    "এক প্রকার গম",
+    "একক প্রকার আম",
+    "একটি নদীর নাম"
+   ],
+   "answer": "এক প্রকার ধান",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "৪৮তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-097",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লগারিদম",
+   "question": "log2 + log4 + log8 + …. ধারাটির অষ্টম পদ কোনটি?",
+   "options": [
+    "log 256",
+    "log 128",
+    "log 64",
+    "log 32"
+   ],
+   "answer": "log 256",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৬২৫ এর ৬৮ নম্বর",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-098",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশ সরকারের আয়ের উৎস কোনটি?",
+   "options": [
+    "আবগারি শুল্ক",
+    "মূল্য সংযোজন কর",
+    "জরিমানা ও শাস্তিমূলক ফি",
+    "উপরের সবগুলো"
+   ],
+   "answer": "উপরের সবগুলো",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-099",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "অক্টোবর সমাজতান্ত্রিক বিপ্লব কত খ্রিস্টাব্দে সংঘটিত হয়?",
+   "options": [
+    "১৯১৭",
+    "১৮৫৭",
+    "১৮৪৯",
+    "১৭৫৭"
+   ],
+   "answer": "১৯১৭",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs48-100",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ভগ্নাংশ",
+   "question": "২ ঘণ্টা ৪০ মিনিট ৬ ঘণ্টার কত অংশ?",
+   "options": [
+    "১/৬",
+    "১/৫",
+    "৪/৯",
+    "১/২"
+   ],
+   "answer": "৪/৯",
+   "explanation": "",
+   "source": "৪৮তম বিসিএস (বিশেষ)",
+   "bcs": 48,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ১১৫ এর ১১৫ নম্বর",
+   "confidence": "high"
+  }
+ ]
+}

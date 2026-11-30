@@ -545,7 +545,7 @@
   {
    "id": "bcs50-031",
    "subject": "English Language & Literature",
-   "topic": "Vocabulary / Synonym & Antonym",
+   "topic": "Vocabulary",
    "question": "What is the antonym of 'percipience'?",
    "options": [
     "shrewdness",
@@ -743,7 +743,7 @@
   {
    "id": "bcs50-042",
    "subject": "English Language & Literature",
-   "topic": "Vocabulary / Synonym & Antonym",
+   "topic": "Vocabulary",
    "question": "A synonym of the word 'crepuscular' is-",
    "options": [
     "nocturnal",
@@ -1571,7 +1571,7 @@
   {
    "id": "bcs50-089",
    "subject": "English Language & Literature",
-   "topic": "Substitution / Single Words",
+   "topic": "Substitution",
    "question": "A very large building in which aircraft are housed is called a/an-",
    "options": [
     "terminal",
@@ -2219,7 +2219,7 @@
   {
    "id": "bcs50-125",
    "subject": "English Language & Literature",
-   "topic": "Gender (Noun & Pronoun)",
+   "topic": "Gender",
    "question": "What gender is the word 'monarch'?",
    "options": [
     "masculine",
@@ -2273,7 +2273,7 @@
   {
    "id": "bcs50-128",
    "subject": "English Language & Literature",
-   "topic": "Verb (in details)",
+   "topic": "Verb",
    "question": "Which functions both as a transitive and an intransitive verb?",
    "options": [
     "sleep",
@@ -2363,7 +2363,7 @@
   {
    "id": "bcs50-133",
    "subject": "English Language & Literature",
-   "topic": "Narration / Speech",
+   "topic": "Narration",
    "question": "'Helena said I took the laptop home with me.' Its indirect form is-",
    "options": [
     "Helena said that she took the laptop home her.",
@@ -2543,7 +2543,7 @@
   {
    "id": "bcs50-143",
    "subject": "English Language & Literature",
-   "topic": "Clause (Kinds & Identifications)",
+   "topic": "Clause",
    "question": "The book <u>that she recommended</u> turned out to be very helpful. Here the underlined clause is a-",
    "options": [
     "relative clause",
@@ -3479,7 +3479,7 @@
   {
    "id": "bcs50-195",
    "subject": "English Language & Literature",
-   "topic": "Non-finite Verb",
+   "topic": "Verb",
    "question": "'It is no good falling in love at first sight'. Here the word \"falling\" is a/an-",
    "options": [
     "participle",
