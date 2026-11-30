@@ -44,10 +44,10 @@ interface ContentDao {
 
     @Query("SELECT * FROM vocab_word WHERE id IN (:ids)") suspend fun vocabWords(ids: List<String>): List<VocabWord>
 
-    @Query("SELECT * FROM question WHERE subject IN (:subjects) AND options != '[]'")
+    @Query("SELECT * FROM question WHERE subject IN (:subjects) AND options != '[]' AND confidence = 'high'")
     suspend fun mcqForSubjects(subjects: List<String>): List<Question>
 
-    @Query("SELECT * FROM question WHERE options != '[]'") suspend fun allMcq(): List<Question>
+    @Query("SELECT * FROM question WHERE options != '[]' AND confidence = 'high'") suspend fun allMcq(): List<Question>
 
     @Query("SELECT subject AS `key`, COUNT(*) AS n FROM question GROUP BY subject")
     fun observeQuestionCounts(): Flow<List<CountRow>>

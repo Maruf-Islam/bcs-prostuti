@@ -30,3 +30,11 @@ Per chapter: ch03 Noun: 163 ✓, 69 pending; ch04 Determiners & their usages wit
 ch53 Vocabulary (synonym/antonym tables, 0 parsed), ch19/18 Prepositions, ch24 Interchange, ch46 Pin-Point Error (underlined
 segments A–D in the sentence), ch42 Narration, ch64 Analogy (A:B pairs). Re-run `python3 scripts/ingest/build_expert.py <n>`
 after improving `parse_mcq.py`; never import guesses.
+
+| 2026-12-01 | content/questions/ovizatri-atm/paribhashik-p152-157.json | অভিযাত্রী ATM এক টানা মুখস্থ, PDF pp. 28–30 (printed ১৫২, ১৫৬, ১৫৭) | 47 MCQ (BCS 8, PSC/others 7, bank 24, university 8) | OCR (tesseract ben+eng) far too noisy for answers/options → every question transcribed from the page image; 1 low (Semantics, book key vs common answer), 1 skipped (Gratuity B&C) → REVIEW.md | all 47 read from images ✓ |
+
+**RESUME HERE (Ovizatri ATM):** the PDF is a set of "এক টানা মুখস্থ" topics, each = A–Z list + previous-exam MCQs:
+পারিভাষিক শব্দ PDF 1–30 (list 2–26, BCS written 27, MCQ 28–30 ✓ done), বাগধারা from PDF 31 (list; MCQ pages at its end), further topics
+after that (see first line of content/_work/ocr/<slug>/p-NNN.txt). Method: find MCQ pages → read each page IMAGE (OCR text only as
+a typing aid) → scripts/ingest/ovizatri/<pages>.py → validate. Lists (term → meaning) can later become memo items for the
+পারিভাষিক শব্দ / বাগধারা memo topics — also from images, not raw OCR.

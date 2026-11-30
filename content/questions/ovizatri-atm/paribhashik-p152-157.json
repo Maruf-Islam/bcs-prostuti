@@ -1,0 +1,813 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "ovizatri-atm-paribhashik-p152-157",
+ "questions": [
+  {
+   "id": "ovizatri-paribhashik-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Attested’- এর বাংলা পরিভাষা কোনটি?",
+   "options": [
+    "সত্যায়িত",
+    "প্রত্যয়িত",
+    "সত্যায়ন",
+    "সংলগ্ন/সংলাগ"
+   ],
+   "answer": "সত্যায়িত",
+   "explanation": "বাংলা একাডেমি কর্তৃক প্রকাশিত ‘প্রশাসনিক পরিভাষা’ বইয়ে ‘Attested’ এর পরিভাষা দেওয়া হয়েছে সত্যায়িত। অন্যদিকে, ‘Certified’ অর্থ প্রত্যয়িত/ প্রত্যায়িত।",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫২",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "ovizatri-paribhashik-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Null and Void’-এর বাংলা পরিভাষা কোনটি?",
+   "options": [
+    "বাতিল",
+    "পালাবদল",
+    "মামুলি",
+    "নিরপেক্ষ"
+   ],
+   "answer": "বাতিল",
+   "explanation": "",
+   "source": "৩৮তম; ৩৬তম বিসিএস",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫২",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "ovizatri-paribhashik-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Custom’ শব্দের পরিভাষা কোনটি যথার্থ?",
+   "options": [
+    "আইন",
+    "প্রথা",
+    "শুল্ক",
+    "রাজস্বনীতি"
+   ],
+   "answer": "প্রথা",
+   "explanation": "",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫২",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "ovizatri-paribhashik-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Consumer goods’-এর উপযুক্ত বাংলা পরিভাষা কী?",
+   "options": [
+    "ভোক্তার কল্যাণ",
+    "ক্রয়কৃত পণ্য",
+    "ভোগ্যপণ্য",
+    "ক্রেতার গুণাগুণ"
+   ],
+   "answer": "ভোগ্যপণ্য",
+   "explanation": "",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫২",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "ovizatri-paribhashik-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Excise duty’-র পরিভাষা কোনটি?",
+   "options": [
+    "অতিরিক্ত কর",
+    "আবগারি শুল্ক",
+    "অর্পিত দায়িত্ব",
+    "অতিরিক্ত কর্তব্য"
+   ],
+   "answer": "আবগারি শুল্ক",
+   "explanation": "",
+   "source": "৩৩তম বিসিএস",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫২",
+   "confidence": "high",
+   "bcs": 33
+  },
+  {
+   "id": "ovizatri-paribhashik-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Subconscious’ শব্দটির বাংলা পারিভাষিক শব্দ হলো–",
+   "options": [
+    "অর্ধচেতন",
+    "অবচেতন",
+    "চেতনাহীন",
+    "চেতনাপ্রবাহ"
+   ],
+   "answer": "অবচেতন",
+   "explanation": "",
+   "source": "৩২তম বিসিএস",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫২",
+   "confidence": "high",
+   "bcs": 32
+  },
+  {
+   "id": "ovizatri-paribhashik-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Quarterly’ শব্দের অর্থ কী?",
+   "options": [
+    "সাপ্তাহিক",
+    "পাক্ষিক",
+    "ষান্মাসিক",
+    "ত্রৈমাসিক"
+   ],
+   "answer": "ত্রৈমাসিক",
+   "explanation": "",
+   "source": "৩২তম বিসিএস",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫২",
+   "confidence": "high",
+   "bcs": 32
+  },
+  {
+   "id": "ovizatri-paribhashik-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Anatomy’ শব্দের অর্থ–",
+   "options": [
+    "সাদৃশ্য",
+    "স্নায়ুতন্ত্র",
+    "শারীরবিদ্যা",
+    "অঙ্গ-সঞ্চালন"
+   ],
+   "answer": "শারীরবিদ্যা",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫২",
+   "confidence": "high",
+   "bcs": 30
+  },
+  {
+   "id": "ovizatri-paribhashik-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Philology’ শব্দের পরিভাষা কোনটি?",
+   "options": [
+    "দর্শনবিদ্যা",
+    "ভাষাবিদ্যা",
+    "মনোবিদ্যা",
+    "ধ্বনিবিদ্যা"
+   ],
+   "answer": "ভাষাবিদ্যা",
+   "explanation": "",
+   "source": "উপজেলা/ আরবান প্রোগ্রাম কো-অর্ডিনেটর ২০২০",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-010",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Heavenly body’ - এর বাংলা পরিভাষা কোনটি?",
+   "options": [
+    "স্বীয় দেহ",
+    "জ্যোতিষ্ক",
+    "প্রেরিত দূত",
+    "ভারী দেহ"
+   ],
+   "answer": "জ্যোতিষ্ক",
+   "explanation": "",
+   "source": "দুর্যোগ ব্যবস্থাপনা ও ত্রাণ মন্ত্রণালয়ের নিয়োগ পরীক্ষা; অডিটর - ২০১৯",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-011",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Turn Down’- এর বাংলা পরিভাষা কোনটি?",
+   "options": [
+    "উল্টে দেওয়া",
+    "প্রত্যাখ্যান করা",
+    "বাদ দেয়া",
+    "বৈধতা দেয়া"
+   ],
+   "answer": "প্রত্যাখ্যান করা",
+   "explanation": "",
+   "source": "দুর্যোগ ব্যবস্থাপনা অধিদপ্তরের নিয়োগ পরীক্ষা; অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক ২০১৯",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-012",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Semantics’ এর বাংলা পরিভাষা-",
+   "options": [
+    "ধ্বনিতত্ত্ব",
+    "রূপতত্ত্ব",
+    "বাক্যতত্ত্ব",
+    "অর্থতত্ত্ব"
+   ],
+   "answer": "বাক্যতত্ত্ব",
+   "explanation": "বইয়ের উত্তর-কী অনুযায়ী (C)। সাধারণভাবে Semantics = অর্থতত্ত্ব — যাচাই করুন (REVIEW.md)।",
+   "source": "দুর্যোগ ব্যবস্থাপনা অধিদপ্তরের নিয়োগ পরীক্ষা; অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক ২০১৯",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫২",
+   "confidence": "low"
+  },
+  {
+   "id": "ovizatri-paribhashik-013",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Manuscript’ এর বাংলা পরিশব্দ।",
+   "options": [
+    "শ্বেতপত্র",
+    "পাণ্ডুলিপি",
+    "নিশ্চয়",
+    "ইশতেহার"
+   ],
+   "answer": "পাণ্ডুলিপি",
+   "explanation": "",
+   "source": "বাংলাদেশ বেতার; সহ-সম্পাদক - ২০১৯",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-014",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "“yellow dog”- এর সঠিক বাংলা কোনটি?",
+   "options": [
+    "অসহায় ব্যক্তি",
+    "দুর্বল ব্যক্তি",
+    "হীন ব্যক্তি",
+    "দুশ্চরিত্র ব্যক্তি"
+   ],
+   "answer": "হীন ব্যক্তি",
+   "explanation": "",
+   "source": "বাংলাদেশ বেতার; সহ-সম্পাদক - ২০১৯",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-015",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "“Prothesis” - এর বাংলা প্রতিশব্দ কী?",
+   "options": [
+    "ধ্বনিসংযুক্তি",
+    "স্বরভক্তি",
+    "আদি স্বরাগম",
+    "বিপ্রকর্ষ"
+   ],
+   "answer": "আদি স্বরাগম",
+   "explanation": "",
+   "source": "বাংলাদেশ বেতার; সহ-সম্পাদক - ২০১৯",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-016",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Morphology’ এর সমার্থক বাংলা প্রতিশব্দ হলো:",
+   "options": [
+    "ধ্বনিতত্ত্ব",
+    "শব্দতত্ত্ব",
+    "বাক্যতত্ত্ব",
+    "অর্থতত্ত্ব"
+   ],
+   "answer": "শব্দতত্ত্ব",
+   "explanation": "",
+   "source": "Sonali & Janata Bank Officer (IT) 2020",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-017",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘পরিভাষা’ শব্দের অর্থ কি?",
+   "options": [
+    "ব্যঞ্জনাত্মক",
+    "সংক্ষেপণার্থ",
+    "রক্ষণাত্মক",
+    "সম্মানার্থক"
+   ],
+   "answer": "সংক্ষেপণার্থ",
+   "explanation": "",
+   "source": "BSC Senior Officer 2018 (Cancelled)",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-018",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘বহুকেন্দ্রিক’ এর ইংরেজি কি?",
+   "options": [
+    "Ethnocentric",
+    "Geocentric",
+    "Regiocentric",
+    "Polycentric"
+   ],
+   "answer": "Polycentric",
+   "explanation": "",
+   "source": "BSC Senior Officer 2018 (Cancelled)",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-019",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Jingling of anklet’ এর বাংলা কি?",
+   "options": [
+    "জুতার গটগট",
+    "পালের পতপত",
+    "নুপুরের ঝুনঝুনু",
+    "ঢাকের গুড়গুড়"
+   ],
+   "answer": "নুপুরের ঝুনঝুনু",
+   "explanation": "",
+   "source": "BSC Senior Officer 2018 (Cancelled)",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-020",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘এপিটাফ’ শব্দের অর্থ-",
+   "options": [
+    "শোক কবিতা",
+    "গীতিকা",
+    "সমাধি-লিপি",
+    "মানপত্র"
+   ],
+   "answer": "সমাধি-লিপি",
+   "explanation": "",
+   "source": "Probashi Kallyan Bank Executive Officer (Cash) 2018",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-021",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Notification’ শব্দের বাংলা পরিভাষা-",
+   "options": [
+    "বিজ্ঞপ্তি",
+    "পরিপত্র",
+    "প্রজ্ঞাপন",
+    "বিবরণী"
+   ],
+   "answer": "প্রজ্ঞাপন",
+   "explanation": "",
+   "source": "Janta Bank Ltd. Executive Officer 2017",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-022",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Retrospective’ শব্দের বাংলা পরিভাষা-",
+   "options": [
+    "ক্রমান্বয়ে",
+    "ভূতাপেক্ষ",
+    "সশ্রদ্ধ",
+    "অবদমনীয়"
+   ],
+   "answer": "ভূতাপেক্ষ",
+   "explanation": "",
+   "source": "Janta Bank Ltd. Executive Officer (Afternoon) 2017",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-023",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘ন্যায়পাল’ এর ইংরেজি শব্দ কি?",
+   "options": [
+    "Ombudsman",
+    "Omibus",
+    "Justice",
+    "Ombusman"
+   ],
+   "answer": "Ombudsman",
+   "explanation": "",
+   "source": "Probashi Kallyan Bank Executive Officer 2018",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-024",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘অধ্যাদেশ’ এর ইংরেজি প্রতিশব্দ কি?",
+   "options": [
+    "Ordain",
+    "Order",
+    "Ordinance",
+    "Law"
+   ],
+   "answer": "Ordinance",
+   "explanation": "",
+   "source": "Probashi Kallyan Bank Executive Officer (General) 2017",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-025",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Excise duty’ এর বাংলা কি?",
+   "options": [
+    "অতিরিক্ত কর",
+    "অতিরিক্ত দায়িত্ব",
+    "অর্পিত দায়িত্ব",
+    "আবগারি শুল্ক"
+   ],
+   "answer": "আবগারি শুল্ক",
+   "explanation": "",
+   "source": "Probashi Kallyan Bank Executive Officer 2017",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-026",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "বিভিন্ন অর্থের ধারক ‘duty’ শব্দের অর্থ হিসেবে নিচের কোনটি অশুদ্ধ?",
+   "options": [
+    "কর্তব্য",
+    "শুল্ক",
+    "রুটিন",
+    "কার্য"
+   ],
+   "answer": "রুটিন",
+   "explanation": "",
+   "source": "Bangladesh House Building Finance Corporation (BHBFC) Officer 2017",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-027",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Depreciation’-এর গ্রহণযোগ্য বাংলা পরিভাষা-",
+   "options": [
+    "অগ্রহণযোগ্যতা",
+    "ক্ষয়িষ্ণুতা",
+    "অবচয়",
+    "পতন"
+   ],
+   "answer": "অবচয়",
+   "explanation": "",
+   "source": "Janta Bank Ltd. Executive Officer (Afternoon) 2017, Pubali Bank Ltd. Trainee Assistant Teller 2017",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-028",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Puritanism’ শব্দের বাংলা পরিভাষা-",
+   "options": [
+    "অতিশুদ্ধবাদ",
+    "অতিনৈতিকতা",
+    "নীতিবাদ",
+    "নীতিবাগীশ"
+   ],
+   "answer": "অতিনৈতিকতা",
+   "explanation": "",
+   "source": "Pubali Bank Ltd. Senior officer 2017",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-029",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Parasite’ শব্দের বাংলা পরিভাষা-",
+   "options": [
+    "পারদর্শী",
+    "পরমুখাপেক্ষী",
+    "পরগাছা",
+    "পরদেশি"
+   ],
+   "answer": "পরগাছা",
+   "explanation": "",
+   "source": "Pubali Bank Ltd. Trainee Assistant Teller 2017",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-030",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "নিচের কোনটির গ্রহণযোগ্য বাংলা পরিভাষা তৈরি হয়নি?",
+   "options": [
+    "green room",
+    "pass-word",
+    "municipality",
+    "parcel"
+   ],
+   "answer": "parcel",
+   "explanation": "",
+   "source": "Pubali Bank Ltd. Trainee Assistant Teller 2017",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-031",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Morphology’ এর বঙ্গানুবাদ হল-",
+   "options": [
+    "রূপতত্ত্ব",
+    "অর্থতত্ত্ব",
+    "ধ্বনিতত্ত্ব",
+    "বাক্যতত্ত্ব"
+   ],
+   "answer": "রূপতত্ত্ব",
+   "explanation": "",
+   "source": "Bangladesh Bank Officer (Cash) 2016",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-032",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Lease’ এর পরিভাষা -",
+   "options": [
+    "বন্ধক",
+    "জামানত",
+    "ইজারা",
+    "আমানত"
+   ],
+   "answer": "ইজারা",
+   "explanation": "",
+   "source": "Janta Bank Ltd. Assistant Executive Officer (Teller) 2015",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-033",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Transliteration’ এর পরিভাষা -",
+   "options": [
+    "অনুবাদকরণ",
+    "বর্ণীকরণ",
+    "বর্ণান্তর",
+    "প্রতিবর্ণীকরণ"
+   ],
+   "answer": "প্রতিবর্ণীকরণ",
+   "explanation": "",
+   "source": "Bangladesh Bank AD 2014",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-034",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Filing’ শব্দের বাংলা পরিভাষা -",
+   "options": [
+    "নথি রক্ষা",
+    "নথি খাতা",
+    "নথিভুক্তি",
+    "নথি দাখিল"
+   ],
+   "answer": "নথিভুক্তি",
+   "explanation": "",
+   "source": "Rupali Bank Officer 2013",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-035",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Surgeon’ এর পরিভাষা-",
+   "options": [
+    "শল্য চিকিৎসক",
+    "দন্ত চিকিৎসক",
+    "অস্থি চিকিৎসক",
+    "ভেষজ চিকিৎসক"
+   ],
+   "answer": "শল্য চিকিৎসক",
+   "explanation": "",
+   "source": "বাংলাদেশ ব্যাংক ক্যাশ অফিসার ২০১১",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-036",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘অম্লজান’– এর ইংরেজি কি?",
+   "options": [
+    "Oxygen",
+    "Hydrogen",
+    "Antacid",
+    "Acerbic"
+   ],
+   "answer": "Oxygen",
+   "explanation": "",
+   "source": "জনতা ব্যাংক লি. সিনিয়র অফিসার ২০১১",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-037",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Hybrid’ শব্দের বাংলা পরিভাষা কি?",
+   "options": [
+    "উচ্চফলনশীল",
+    "কৃত্রিম প্রজনন",
+    "উন্নত ফসল",
+    "সঙ্কর"
+   ],
+   "answer": "সঙ্কর",
+   "explanation": "",
+   "source": "অগ্রণী ব্যাংক লি. অফিসার ২০১১",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-038",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Indigenous’ শব্দটির অর্থ–",
+   "options": [
+    "মেধাবী",
+    "আনাড়ী",
+    "স্বদেশী",
+    "বিদেশী"
+   ],
+   "answer": "স্বদেশী",
+   "explanation": "",
+   "source": "অগ্রণী ব্যাংক লি. সিনিয়র অফিসার ২০১১",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-039",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Bottom of the line’ বলতে বোঝায়–",
+   "options": [
+    "কাজটি শেষ করা উচিত",
+    "আসল কথা হলো",
+    "প্রারম্ভ করা হলো",
+    "দীর্ঘসূত্রতার মাধ্যমে কাজ করা"
+   ],
+   "answer": "আসল কথা হলো",
+   "explanation": "",
+   "source": "অগ্রণী ব্যাংক লি. সিনিয়র অফিসার ২০১১",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-040",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Dilemma’ শব্দের বাংলা পরিভাষা -",
+   "options": [
+    "ঢিলেমি",
+    "মতান্তর",
+    "উভয় সংকট",
+    "তর্ক-বিতর্ক"
+   ],
+   "answer": "উভয় সংকট",
+   "explanation": "",
+   "source": "ঢাবি, D ইউনিট ২০১৯-২০",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-041",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "নিচের কোনটি ‘Incumbent’ শব্দটির পারিভাষিক শব্দ?",
+   "options": [
+    "প্রারম্ভিক",
+    "পদধারী",
+    "অনিয়মিত",
+    "সনাক্ত"
+   ],
+   "answer": "পদধারী",
+   "explanation": "",
+   "source": "জাবি, E ইউনিট ২০১৯-২০",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-042",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "নিচের কোনটি ‘Deed’ শব্দটির পারিভাষিক শব্দ?",
+   "options": [
+    "ঋণ",
+    "দলিল",
+    "আমানত",
+    "নকশা"
+   ],
+   "answer": "দলিল",
+   "explanation": "",
+   "source": "জাবি, E ইউনিট ২০১৯-২০",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-043",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "নিচের কোনটি ‘Catalogue’ শব্দটির পারিভাষিক শব্দ?",
+   "options": [
+    "তালিকা",
+    "সনদ",
+    "নির্দেশক",
+    "নগদ"
+   ],
+   "answer": "তালিকা",
+   "explanation": "",
+   "source": "জাবি, E ইউনিট ২০১৯-২০",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-044",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Cess’ শব্দের পারিভাষিক রূপ হলো-",
+   "options": [
+    "আদমশুমারি",
+    "উপকর",
+    "পুস্তিকা",
+    "পদালি"
+   ],
+   "answer": "উপকর",
+   "explanation": "",
+   "source": "জাবি, F ইউনিট ২০১৯-২০",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-045",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Suite’ শব্দের পারিভাষিক রূপ হলো?",
+   "options": [
+    "প্রকোষ্ঠ",
+    "মামলা",
+    "পরিকল্প",
+    "লিপি"
+   ],
+   "answer": "প্রকোষ্ঠ",
+   "explanation": "",
+   "source": "জাবি, F ইউনিট ২০১৯-২০",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-046",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Littoral’ শব্দের পারিভাষিক রূপ হলো-",
+   "options": [
+    "তৃণমূল",
+    "প্রান্তিক",
+    "উপকূলবর্তী",
+    "আদিবাসী"
+   ],
+   "answer": "উপকূলবর্তী",
+   "explanation": "",
+   "source": "জাবি, F ইউনিট ২০১৯-২০",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "ovizatri-paribhashik-047",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Folio’ শব্দের পারিভাষিক রূপ হলো-",
+   "options": [
+    "প্রাণিকুল",
+    "পাতা",
+    "পদনাম",
+    "নথি"
+   ],
+   "answer": "পাতা",
+   "explanation": "",
+   "source": "জাবি, F ইউনিট ২০১৯-২০",
+   "answerSource": "অভিযাত্রী ATM এক টানা মুখস্থ (পারিভাষিক শব্দ), পৃ. ১৫৭",
+   "confidence": "high"
+  }
+ ]
+}
