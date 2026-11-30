@@ -32,12 +32,12 @@ if [ "$old_db" -lt "$now_db" ]; then
   c_warn "সরাসরি বসালে অ্যাপ খুলবে না। পথ: অ্যাপ মুছে $TAG ইনস্টল → সর্বশেষ ব্যাকআপ রিস্টোর।"
   read -r -p "এভাবে করবেন? (yes লিখুন) " ans
   [ "$ans" = "yes" ] || { echo "বাতিল"; exit 1; }
-  adb uninstall "$PKG"
-  adb install "$OLD_APK"
+  adb uninstall --user 0 "$PKG"
+  adb_install "$OLD_APK"
   adb shell am start -W -n "$PKG/.MainActivity" >/dev/null; sleep 3
   [ -n "$latest_backup" ] && echo yes | "$ROOT/scripts/restore.sh" "$latest_backup"
 else
-  adb install -r -d "$OLD_APK"
+  adb_install -r -d "$OLD_APK"
 fi
 git worktree remove --force "$WT" >/dev/null 2>&1 || true
 c_ok "ফোনে এখন $TAG। (কোড ঠিক করে আবার update.sh চালালে নতুন সংস্করণে ফিরে আসবে)"

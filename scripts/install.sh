@@ -12,5 +12,5 @@ if [ "${1:-}" != "--skip-backup" ]; then
 fi
 
 step "ইনস্টল"
-adb install -r "$APK"
+adb_install -r "$APK"
 c_ok "ইনস্টল হয়েছে: v$(version_name)"

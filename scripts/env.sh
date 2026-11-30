@@ -58,4 +58,6 @@ ensure_device() {
   fi
 }
 
-app_installed() { adb shell pm list packages "$PKG" 2>/dev/null | grep -q "package:$PKG\$"; }
+# --user 0: Samsung Secure Folder (user 150) is off-limits to adb, so always target the main user.
+app_installed() { adb shell pm list packages --user 0 "$PKG" 2>/dev/null | grep -q "package:$PKG\$"; }
+adb_install() { adb install --user 0 "$@"; }

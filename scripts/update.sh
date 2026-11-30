@@ -52,7 +52,7 @@ step "৫/৭ বিল্ড"
 ./gradlew assembleDebug
 
 step "৬/৭ ইনস্টল"
-adb install -r "$APK"
+adb_install -r "$APK"
 
 step "৭/৭ চালু হচ্ছে কিনা"
 adb shell am force-stop "$PKG"
