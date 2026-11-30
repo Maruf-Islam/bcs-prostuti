@@ -98,6 +98,13 @@ class MistakeViewModel(private val c: AppContainer) : ViewModel() {
 
     fun setFilter(s: String?) { filter.value = s }
 
+    /** Answered in the list by tapping an option: counts as a revision (SRS step), like the review quiz. */
+    fun answer(m: MistakeItem, chosen: String) {
+        viewModelScope.launch(Dispatchers.IO) {
+            c.exams.recordTap(com.maruf.bcsprostuti.exam.QuizBuilder.fromMistake(m), chosen, "ভুল প্রশ্ন")
+        }
+    }
+
     fun import(uri: Uri) {
         viewModelScope.launch(Dispatchers.IO) {
             message.value = runCatching {
@@ -132,7 +139,7 @@ fun MistakeScreen(vm: MistakeViewModel, onStartReview: (taskId: Long) -> Unit) {
     LaunchedEffect(msg) { msg?.let { snackbar.showSnackbar(it); vm.message.value = null } }
     val importer = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { it?.let(vm::import) }
     val exporter = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { it?.let(vm::export) }
-    var expanded by remember { mutableStateOf<String?>(null) }
+    var showAll by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(false) }
     var subject by remember { mutableStateOf<String?>(null) }
     var topic by remember { mutableStateOf<String?>(null) }
     androidx.activity.compose.BackHandler(enabled = subject != null) { if (topic != null) topic = null else subject = null }
@@ -148,7 +155,7 @@ fun MistakeScreen(vm: MistakeViewModel, onStartReview: (taskId: Long) -> Unit) {
                         style = MaterialTheme.typography.titleMedium,
                     )
                     Text(
-                        "ঠিক হলে পরের রিভিশন পিছিয়ে যায় (১, ১, ৩, ৭, ২১ দিন); টানা ৩ বার ঠিক হলে 'আয়ত্তে'।",
+                        Bn.show("ঠিক হলে পরের রিভিশন পিছিয়ে যায় (১, ১, ৩, ৭, ২১ দিন); টানা ৩ বার ঠিক হলে 'আয়ত্তে'।"),
                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                     Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -180,8 +187,16 @@ fun MistakeScreen(vm: MistakeViewModel, onStartReview: (taskId: Long) -> Unit) {
                 }
                 else -> {
                     item { BackRow("$subject › $topic") { topic = null } }
-                    val shown = ui.all.filter { it.subject == subject && it.topic.ifBlank { "অন্যান্য" } == topic }
-                    items(shown, key = { it.id }) { m -> MistakeRow(m, expanded == m.id) { expanded = if (expanded == m.id) null else m.id } }
+                    // stable order (answering changes due/streak; the list must not jump)
+                    val shown = ui.all.filter { it.subject == subject && it.topic.ifBlank { "অন্যান্য" } == topic }.sortedByDescending { it.addedAt }
+                    item {
+                        Row(Modifier.fillMaxWidth().padding(horizontal = 20.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Text("অপশনে চাপ দিলে রিভিশন হিসেবে গোনা হবে", style = MaterialTheme.typography.labelSmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.weight(1f))
+                            OutlinedButton(onClick = { showAll = !showAll }) { Text(if (showAll) "উত্তর লুকান" else "সব উত্তর দেখুন") }
+                        }
+                    }
+                    items(shown, key = { it.id }) { m -> MistakeRow(m, showAll) { chosen -> vm.answer(m, chosen) } }
                 }
             }
         }
@@ -219,7 +234,7 @@ private fun GroupRow(name: String, count: Int, max: Int, due: Int, onClick: () -
 }
 
 @Composable
-private fun MistakeRow(m: MistakeItem, open: Boolean, onClick: () -> Unit) {
+private fun MistakeRow(m: MistakeItem, showAll: Boolean, onAnswer: (String) -> Unit) {
     val colors = BcsTheme.colors
     val status = Srs.status(m)
     val statusColor = when (status) {
@@ -227,28 +242,21 @@ private fun MistakeRow(m: MistakeItem, open: Boolean, onClick: () -> Unit) {
         Srs.STATUS_NEW -> MaterialTheme.colorScheme.primary
         else -> colors.orange
     }
-    Column(
-        Modifier
-            .fillMaxWidth()
-            .clickable(onClick = onClick)
-            .padding(horizontal = 20.dp, vertical = 10.dp),
-    ) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            StatusPill(status, statusColor)
-            Text("  ${m.topic}", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary, modifier = Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis)
-            if (m.wrongCount > 1) Text("ভুল ×${Bn.num(m.wrongCount)}", style = MaterialTheme.typography.labelMedium, color = colors.red)
-        }
-        Text(m.question, style = MaterialTheme.typography.bodyLarge, maxLines = if (open) Int.MAX_VALUE else 2, overflow = TextOverflow.Ellipsis)
-        if (open) {
-            m.options.forEachIndexed { i, o ->
-                val c = when (o) { m.answer -> colors.success; m.myAnswer -> colors.red; else -> MaterialTheme.colorScheme.onSurface }
-                Text("${Srs.LETTERS.getOrElse(i) { "${i + 1}" }}. $o" + if (o == m.answer) "  ✓" else if (o == m.myAnswer) "  (আপনার উত্তর)" else "",
-                    style = MaterialTheme.typography.bodyMedium, color = c)
+    com.maruf.bcsprostuti.ui.components.McqCard(
+        question = m.question, options = m.options, answer = m.answer, explanation = m.explanation,
+        modifier = Modifier.padding(horizontal = 16.dp),
+        footer = listOf(m.source, m.answerSource).filter { it.isNotBlank() }.joinToString(" · "),
+        revealAll = showAll,
+        note = {
+            Row(Modifier.padding(top = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                StatusPill(status, statusColor)
+                if (m.wrongCount > 1) Text("  ভুল ×${Bn.num(m.wrongCount)}", style = MaterialTheme.typography.labelMedium, color = colors.red)
+                if (showAll && m.myAnswer.isNotBlank() && m.myAnswer != m.answer) {
+                    Text("  আগে দিয়েছিলেন: ${com.maruf.bcsprostuti.ui.components.unmarked(m.myAnswer)}", style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                }
             }
-            if (m.options.isEmpty()) Text("উত্তর: ${m.answer}", style = MaterialTheme.typography.bodyMedium, color = colors.success)
-            if (m.explanation.isNotBlank()) Text(m.explanation, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 4.dp))
-            Text(listOf(m.source, m.answerSource).filter { it.isNotBlank() }.joinToString(" · "), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        }
-    }
+        },
+        onAnswer = { chosen, _ -> onAnswer(chosen) },
+    )
 }
-

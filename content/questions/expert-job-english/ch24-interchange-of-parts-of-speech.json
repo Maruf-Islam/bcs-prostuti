@@ -2447,7 +2447,7 @@
    "id": "expert-ch24-0415-172",
    "subject": "English Language & Literature",
    "topic": "Interchange of Parts of Speech",
-   "question": "The adjective form of ‘sympathy’ is-",
+   "question": "The <u>adjective</u> form of ‘sympathy’ is-",
    "options": [
     "sympathetically",
     "sympathetic",
@@ -2635,7 +2635,7 @@
    "id": "expert-ch24-0416-185",
    "subject": "English Language & Literature",
    "topic": "Interchange of Parts of Speech",
-   "question": "Which is the right adjective form of the word “tyrant”?",
+   "question": "Which is the <u>right adjective</u> form of the word “tyrant”?",
    "options": [
     "tyrannous",
     "tyrannical",
@@ -2927,12 +2927,12 @@
    "topic": "Interchange of Parts of Speech",
    "question": "Which of the following underline word is verb?",
    "options": [
-    "He is dependent to me",
-    "Lean assure you.",
-    "It gave me trouble.",
-    "We stood silently."
+    "He is <u>dependent</u> to me",
+    "Lean <u>assure</u> you.",
+    "It gave <u>me</u> trouble.",
+    "We stood <u>silently.</u>"
    ],
-   "answer": "Lean assure you.",
+   "answer": "Lean <u>assure</u> you.",
    "explanation": "",
    "source": "Medical. ০৯-১০",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১২",
@@ -2993,7 +2993,7 @@
    "id": "expert-ch24-0421-212",
    "subject": "English Language & Literature",
    "topic": "Interchange of Parts of Speech",
-   "question": "The function of the underlined word? “He sleeps sound sleep.”",
+   "question": "The function of the underlined word? “He sleeps sound <u>sleep.”</u>",
    "options": [
     "pronoun",
     "noun",

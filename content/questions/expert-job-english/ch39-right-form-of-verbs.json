@@ -203,7 +203,7 @@
    "id": "expert-ch39-0548-01",
    "subject": "English Language & Literature",
    "topic": "Right Form of Verbs",
-   "question": "No man can --- alone.",
+   "question": "No man <u>can</u> --- alone.",
    "options": [
     "live",
     "lives",
@@ -375,7 +375,7 @@
    "id": "expert-ch39-0549-16",
    "subject": "English Language & Literature",
    "topic": "Right Form of Verbs",
-   "question": "I would rather that she ---- English fluently and impressively.",
+   "question": "I would <u>rather</u> that she ---- English fluently and impressively.",
    "options": [
     "speaks",
     "doesn’t speak",
@@ -392,7 +392,7 @@
    "id": "expert-ch39-0549-17",
    "subject": "English Language & Literature",
    "topic": "Right Form of Verbs",
-   "question": "I would rather that you ---. ( আমি চাই তুমি এই বইটি কিনো )",
+   "question": "I would <u>rather</u> that you ---. ( আমি চাই তুমি এই বইটি কিনো )",
    "options": [
     "bought this book",
     "buy this book",
@@ -426,7 +426,7 @@
    "id": "expert-ch39-0549-18",
    "subject": "English Language & Literature",
    "topic": "Right Form of Verbs",
-   "question": "He would rather that you --- tomorrow. করু ন",
+   "question": "He would <u>rather</u> that you --- tomorrow. করু ন",
    "options": [
     "come",
     "will come",

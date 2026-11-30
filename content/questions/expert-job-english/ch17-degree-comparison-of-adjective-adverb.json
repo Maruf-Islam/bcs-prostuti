@@ -6,7 +6,7 @@
    "id": "expert-ch17-0250-01",
    "subject": "English Language & Literature",
    "topic": "Degree",
-   "question": "The comparative of- \"A string of pearls was not so bright as her teeth.",
+   "question": "The comparative of- \"A string of <u>pearls was</u> not so bright as her teeth.",
    "options": [
     "Her teeth was more brighter than a string of pearls.",
     "Her teeth were brighter than a string of pearls.",
@@ -130,7 +130,7 @@
    "id": "expert-ch17-0251-03",
    "subject": "English Language & Literature",
    "topic": "Degree",
-   "question": "There is much to be said on both sides. ( উভয় পক্ষের কিছু বলার আছে ) এখানে “ both ” শব্দটি",
+   "question": "There is much to be said on <u>both</u> sides. ( উভয় পক্ষের কিছু বলার আছে ) এখানে “ both ” শব্দটি",
    "options": [
     "Positive",
     "Comparative",
@@ -164,7 +164,7 @@
    "id": "expert-ch17-0251-06",
    "subject": "English Language & Literature",
    "topic": "Degree",
-   "question": "Superlative form of the word able is-",
+   "question": "Superlative form of the word <u>able</u> is-",
    "options": [
     "abler",
     "most able",
@@ -198,7 +198,7 @@
    "id": "expert-ch17-0252-08",
    "subject": "English Language & Literature",
    "topic": "Degree",
-   "question": "The superlative degree of “easy” is -",
+   "question": "The superlative degree of <u>“easy”</u> is -",
    "options": [
     "easier",
     "easiest",
@@ -266,7 +266,7 @@
    "id": "expert-ch17-0253-16",
    "subject": "English Language & Literature",
    "topic": "Degree",
-   "question": "Which one is not an example of a comparative degree?",
+   "question": "Which one is <u>not</u> an example of a comparative degree?",
    "options": [
     "much",
     "less",
@@ -283,7 +283,7 @@
    "id": "expert-ch17-0253-17",
    "subject": "English Language & Literature",
    "topic": "Degree",
-   "question": "‘I found the worse condition.’ The underline word is-",
+   "question": "‘I found the <u>worse</u> condition.’ The underline word is-",
    "options": [
     "positive",
     "comparative",
@@ -351,7 +351,7 @@
    "id": "expert-ch17-0253-20",
    "subject": "English Language & Literature",
    "topic": "Degree",
-   "question": "Which one is not a comparative degree?",
+   "question": "Which one is <u>not</u> a comparative degree?",
    "options": [
     "Upper",
     "Less",
@@ -1031,7 +1031,7 @@
    "id": "expert-ch17-0259-73",
    "subject": "English Language & Literature",
    "topic": "Degree",
-   "question": "The weather of Dhaka is ----- Kathmandu.",
+   "question": "<u>The weather</u> of Dhaka is ----- Kathmandu.",
    "options": [
     "as good as or better than",
     "as good as or better than that of",
@@ -1355,7 +1355,7 @@
    "id": "expert-ch17-0262-99",
    "subject": "English Language & Literature",
    "topic": "Degree",
-   "question": "The more you practise speaking , ----- .",
+   "question": "The <u>more</u> you practise speaking , ----- .",
    "options": [
     "you will do it better",
     "do it better",
@@ -1372,7 +1372,7 @@
    "id": "expert-ch17-0262-101",
    "subject": "English Language & Literature",
    "topic": "Degree",
-   "question": "The more you read , the more you learn. Here “More” is an-",
+   "question": "The <u>more</u> you <u>read</u> , the <u>more</u> you learn. Here “More” is an-",
    "options": [
     "adjective",
     "adverb",
@@ -1423,7 +1423,7 @@
    "id": "expert-ch17-0263-104",
    "subject": "English Language & Literature",
    "topic": "Degree",
-   "question": "Cuba is --- sugar-growing areas in the world .",
+   "question": "Cuba is --- sugar-growing <u>areas</u> in the world .",
    "options": [
     "one of the larger",
     "one of the largest",
@@ -1662,7 +1662,7 @@
    "id": "expert-ch17-0265-127",
    "subject": "English Language & Literature",
    "topic": "Degree",
-   "question": "Which of the following is not correct?",
+   "question": "Which of the following is <u>not</u> correct?",
    "options": [
     "hugest",
     "tallest",
@@ -1764,7 +1764,7 @@
    "id": "expert-ch17-0266-131",
    "subject": "English Language & Literature",
    "topic": "Degree",
-   "question": "Water-logging is one of the worst problems in our country. (Positive )",
+   "question": "Water-logging is one of <u>the</u> worst problems in our country. (Positive )",
    "options": [
     "No other problem in our country is as bad as water-logging.",
     "Very few problems in our country are as bad as water-logging.",
@@ -1781,7 +1781,7 @@
    "id": "expert-ch17-0266-133",
    "subject": "English Language & Literature",
    "topic": "Degree",
-   "question": "The Padma is one of the biggest rivers in Bangladesh. (positive)",
+   "question": "The Padma is one of <u>the biggest</u> rivers in Bangladesh. (positive)",
    "options": [
     "Very few river in Bangladesh is as big as the Padma.",
     "Very few rivers in Bangladesh are as big as the Padma.",

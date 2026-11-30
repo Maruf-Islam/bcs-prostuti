@@ -196,11 +196,11 @@ private fun QuestionView(s: QuizUi, vm: QuizViewModel, examStyle: Boolean, onSub
             style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         StitchCard(Modifier.padding(vertical = 10.dp)) {
-            Text("${q.subject} · ${q.topic}", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary)
+            Text(Bn.show("${q.subject} · ${q.topic}"), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary)
             Spacer(Modifier.size(4.dp))
-            Text(q.question, style = MaterialTheme.typography.titleMedium)
+            com.maruf.bcsprostuti.ui.components.MarkedText(q.question, MaterialTheme.typography.titleMedium)
             if (q.source.isNotBlank()) {
-                Text(q.source, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp))
+                Text(Bn.show(q.source), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp))
             }
         }
         q.options.forEachIndexed { i, opt ->
@@ -230,7 +230,7 @@ private fun QuestionView(s: QuizUi, vm: QuizViewModel, examStyle: Boolean, onSub
             ) {
                 Row(Modifier.padding(horizontal = 14.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
                     Text("${Srs.LETTERS.getOrElse(i) { "${i + 1}" }}.", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
-                    Text(opt, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(start = 10.dp))
+                    com.maruf.bcsprostuti.ui.components.MarkedText(opt, MaterialTheme.typography.bodyLarge, Modifier.padding(start = 10.dp))
                 }
             }
         }
@@ -262,14 +262,14 @@ private fun QuestionView(s: QuizUi, vm: QuizViewModel, examStyle: Boolean, onSub
 private fun Explanation(q: QuizQuestion, chosen: String?) {
     val colors = BcsTheme.colors
     Column(Modifier.padding(top = 8.dp)) {
-        Text(
+        com.maruf.bcsprostuti.ui.components.MarkedText(
             if (chosen == q.answer) "সঠিক!" else "সঠিক উত্তর: ${q.answer}",
-            style = MaterialTheme.typography.titleSmall,
+            MaterialTheme.typography.titleSmall,
             color = if (chosen == q.answer) colors.success else colors.red,
         )
-        if (q.explanation.isNotBlank()) Text(q.explanation, style = MaterialTheme.typography.bodyMedium)
+        if (q.explanation.isNotBlank()) com.maruf.bcsprostuti.ui.components.MarkedText(q.explanation, MaterialTheme.typography.bodyMedium)
         if (q.answerSource.isNotBlank()) {
-            Text("সূত্র: ${q.answerSource}", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(Bn.show("সূত্র: ${q.answerSource}"), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
     }
 }
@@ -299,10 +299,10 @@ private fun ResultView(s: QuizUi, score: Score, onBack: () -> Unit) {
         if (wrong.isNotEmpty()) item { Text("যেগুলো ভুল হয়েছে", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 8.dp)) }
         items(wrong, key = { it.key }) { q ->
             StitchCard(Modifier.padding(vertical = 5.dp)) {
-                Text(q.question, style = MaterialTheme.typography.titleSmall)
-                Text("আপনার উত্তর: ${s.chosen[q.key]}", style = MaterialTheme.typography.bodyMedium, color = colors.red)
-                Text("সঠিক: ${q.answer}", style = MaterialTheme.typography.bodyMedium, color = colors.success)
-                if (q.explanation.isNotBlank()) Text(q.explanation, style = MaterialTheme.typography.bodySmall)
+                com.maruf.bcsprostuti.ui.components.MarkedText(q.question, MaterialTheme.typography.titleSmall)
+                com.maruf.bcsprostuti.ui.components.MarkedText("আপনার উত্তর: ${s.chosen[q.key]}", MaterialTheme.typography.bodyMedium, color = colors.red)
+                com.maruf.bcsprostuti.ui.components.MarkedText("সঠিক: ${q.answer}", MaterialTheme.typography.bodyMedium, color = colors.success)
+                if (q.explanation.isNotBlank()) com.maruf.bcsprostuti.ui.components.MarkedText(q.explanation, MaterialTheme.typography.bodySmall)
             }
         }
         item { Spacer(Modifier.size(24.dp)) }

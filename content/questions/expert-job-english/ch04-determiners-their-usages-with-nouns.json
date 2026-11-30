@@ -218,7 +218,7 @@
    "id": "expert-ch04-0046-07",
    "subject": "English Language & Literature",
    "topic": "Determiners & their usages with Nouns",
-   "question": "There are many Coconut trees on ----- side of the road .",
+   "question": "There are many Coconut trees on ----- <u>side</u> of the road .",
    "options": [
     "either",
     "both",
@@ -424,7 +424,7 @@
    "id": "expert-ch04-0048-25",
    "subject": "English Language & Literature",
    "topic": "Determiners & their usages with Nouns",
-   "question": "A lot of food was prepared, but hardly any of it was eaten. ( প্রচুর খাবার তৈরি করা হয়েছিলো কিন্তু খুব কমই খাওয়া হয়েছিল )",
+   "question": "A lot of food was prepared, but <u>hardly any</u> of it was eaten. ( প্রচুর খাবার তৈরি করা হয়েছিলো কিন্তু খুব কমই খাওয়া হয়েছিল )",
    "options": [
     "little",
     "a little",
@@ -714,7 +714,7 @@
    "id": "expert-ch04-0051-52",
    "subject": "English Language & Literature",
    "topic": "Determiners & their usages with Nouns",
-   "question": "There were --- guests than I expected.",
+   "question": "There were --- guests <u>than</u> I expected.",
    "options": [
     "less",
     "lesser",

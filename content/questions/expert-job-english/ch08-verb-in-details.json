@@ -96,7 +96,7 @@
    "id": "expert-ch08-0112-06",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "Reading is an excellent habit. Here, the underlined word is a-",
+   "question": "<u>Reading</u> is an excellent habit. Here, the underlined word is a-",
    "options": [
     "Verbal noun",
     "Participle",
@@ -237,7 +237,7 @@
    "id": "expert-ch08-0113-12",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "There was a small reception following the weeding.",
+   "question": "There was a small reception <u>following</u> the weeding.",
    "options": [
     "Adjective",
     "Adverb",
@@ -272,7 +272,7 @@
    "id": "expert-ch08-0113-14",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "A retired officer lives next door. Here the underlined word is-",
+   "question": "A <u>retired</u> officer lives next door. Here the underlined word is-",
    "options": [
     "Gerund",
     "Adverb",
@@ -850,7 +850,7 @@
    "id": "expert-ch08-0119-47",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "Mother loves me. Here “loves” is-",
+   "question": "Mother <u>loves me.</u> Here “loves” is-",
    "options": [
     "Transitive verb",
     "Intransitive verb",
@@ -884,7 +884,7 @@
    "id": "expert-ch08-0119-49",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "He was born in 1980. Here was born is-",
+   "question": "He <u>was born</u> in 1980. Here <u>was born</u> is-",
    "options": [
     "transitive",
     "intransitive",
@@ -901,7 +901,7 @@
    "id": "expert-ch08-0120-50",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "Identify the underlined items. “What did you tell her?”",
+   "question": "Identify the underlined items. <u>“What</u> did you tell her?”",
    "options": [
     "predicate",
     "question",
@@ -918,7 +918,7 @@
    "id": "expert-ch08-0120-51",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "She presented me a book. The underlined word acts as-",
+   "question": "She presented me <u>a book.</u> The underlined word acts as-",
    "options": [
     "direct object",
     "indirect object",
@@ -1003,7 +1003,7 @@
    "id": "expert-ch08-0122-64",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "‘My mother makes me take the medicine.’ Here makes is- (মা আমাকে ঔষুধ খাওয়ায়)",
+   "question": "‘My mother <u>makes</u> me <u>take</u> the medicine.’ Here <u>makes</u> is- (মা আমাকে ঔষুধ খাওয়ায়)",
    "options": [
     "Auxiliary",
     "Week",
@@ -1736,7 +1736,7 @@
    "id": "expert-ch08-0127-118",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "I slept a sound sleep and felt better. The underlined word is",
+   "question": "I <u>slept</u> a sound sleep and felt better. The underlined word is",
    "options": [
     "inchoative verb",
     "verbs of perception",
@@ -1770,7 +1770,7 @@
    "id": "expert-ch08-0127-121",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "She takes after her mother.",
+   "question": "She <u>takes after</u> her mother.",
    "options": [
     "verbal",
     "idiom",
@@ -1787,7 +1787,7 @@
    "id": "expert-ch08-0127-123",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "The door opened automatically. The verb is here-",
+   "question": "The door <u>opened</u> automatically. The verb is here-",
    "options": [
     "neither transitive nor intransitive",
     "transitive",
@@ -1821,7 +1821,7 @@
    "id": "expert-ch08-0128-125",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "The Underlined Words are- Mother laughs. (প্রাথমিক সহকারী শিক্ষক (ডালিয়া)-১২) River flows. ( নদী বহে)",
+   "question": "The Underlined Words are- Mother <u>laughs.</u> (প্রাথমিক সহকারী শিক্ষক (ডালিয়া)-১২) River <u>flows.</u> ( নদী বহে)",
    "options": [
     "Intransitive",
     "Auxiliary verb",
@@ -1855,7 +1855,7 @@
    "id": "expert-ch08-0128-130",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "The Underlined Words are- He became a politician. (রাঃবিঃ ( A , জোড়) ১৬-১৭) He is called a genius. (পাঃবিঃপ্রঃবিঃ (C- কমার্স) ১৬-১৭ ) Honey tastes sweet.",
+   "question": "The Underlined Words are- He <u>became</u> a politician. (রাঃবিঃ ( A , জোড়) ১৬-১৭) He <u>is called</u> a genius. (পাঃবিঃপ্রঃবিঃ (C- কমার্স) ১৬-১৭ ) Honey <u>tastes</u> sweet.",
    "options": [
     "linking",
     "intransitive",
@@ -1923,7 +1923,7 @@
    "id": "expert-ch08-0128-133",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "The boy/ He went mad.",
+   "question": "The boy/ He <u>went</u> mad.",
    "options": [
     "transitive",
     "intransitive",
@@ -2008,7 +2008,7 @@
    "id": "expert-ch08-0130-138",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "Which of the following is NOT a type of incomplete verb?",
+   "question": "Which of the following is <u>NOT</u> a type of incomplete verb?",
    "options": [
     "auxiliary verb",
     "intransitive verb",
@@ -2418,7 +2418,7 @@
    "id": "expert-ch08-0133-164",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "She --- your letter maybe that’s why she hasn’t replied.",
+   "question": "She --- your letter <u>maybe</u> that’s why she hasn’t replied.",
    "options": [
     "should have got",
     "should get",
@@ -3133,7 +3133,7 @@
    "id": "expert-ch08-0141-229",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "I water the plants/garden . ( আমি চারা গাছে পানি দেন)",
+   "question": "I <u>water</u> the plants/garden . ( আমি চারা গাছে পানি দেন)",
    "options": [
     "noun",
     "verb",
@@ -3167,7 +3167,7 @@
    "id": "expert-ch08-0141-231",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "The girl waters the plants. Here the word ‘water’ is-",
+   "question": "The girl <u>waters</u> the plants. Here the word ‘water’ is-",
    "options": [
     "noun",
     "verb",
@@ -3184,7 +3184,7 @@
    "id": "expert-ch08-0141-233",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "Karim headed the ball. ( করিম বলটি মাথা দিয়ে মারলো )",
+   "question": "Karim <u>headed</u> the ball. ( করিম বলটি মাথা দিয়ে মারলো )",
    "options": [
     "a verb",
     "a pronoun",
@@ -3201,7 +3201,7 @@
    "id": "expert-ch08-0141-234",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "‘The post must be manned immediately.’ Here the underlined word is ---",
+   "question": "‘The post must be <u>manned</u> immediately.’ Here the underlined word is ---",
    "options": [
     "a noun",
     "a verb",
@@ -3218,7 +3218,7 @@
    "id": "expert-ch08-0141-235",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "Muslims fast during Ramadan. ( রমজানে মুসলমানেরা রোজা রাখে) here ‘fast’ is-",
+   "question": "Muslims <u>fast</u> during Ramadan. ( রমজানে মুসলমানেরা রোজা রাখে) here ‘fast’ is-",
    "options": [
     "adjective",
     "adverb",
@@ -3235,7 +3235,7 @@
    "id": "expert-ch08-0141-236",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "He penned ( লিখেছিল ) a good story last year. Here “penned” is used as - (শাবিপ্রবি ০৫-০৬) I cannot right the wrong. ( আমি ভুলকে সঠিক করতে পারি না )",
+   "question": "He penned ( লিখেছিল ) a good story last year. Here “penned” is used as - (শাবিপ্রবি ০৫-০৬) I cannot <u>right</u> the wrong. ( আমি ভুলকে সঠিক করতে পারি না )",
    "options": [
     "Verb",
     "adjective",
@@ -3252,7 +3252,7 @@
    "id": "expert-ch08-0142-239",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "Water the garden. ( বাগানে পানি দাও) the underlined word is- (কুঃবিঃ ( C ) ১৩-১৪) Right the wrong, Here ‘right’ is a/an-",
+   "question": "<u>Water</u> the garden. ( বাগানে পানি দাও) the underlined word is- (কুঃবিঃ ( C ) ১৩-১৪) Right the wrong, Here ‘right’ is a/an-",
    "options": [
     "noun",
     "adjective",
@@ -3269,7 +3269,7 @@
    "id": "expert-ch08-0142-242",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "Can you smell gas? ( তুমি কি গ্যাসের গন্ধ নিতে পারো ) The underlined word is -",
+   "question": "Can you <u>smell</u> gas? ( তুমি কি গ্যাসের গন্ধ নিতে পারো ) The underlined word is -",
    "options": [
     "noun",
     "adjective",
@@ -3303,7 +3303,7 @@
    "id": "expert-ch08-0143-244",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "We want to take legal action against the hoodlum. Here ‘to’ is a/an -",
+   "question": "We <u>want to take</u> legal action against the hoodlum. Here ‘to’ is a/an -",
    "options": [
     "adverb",
     "infinitive maker",
@@ -3423,7 +3423,7 @@
    "id": "expert-ch08-0144-256",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "I walk because walking is a good exercise.",
+   "question": "I <u>walk</u> because <u>walking</u> is a good exercise.",
    "options": [
     "verb-adjective",
     "verb-verb",
@@ -3440,7 +3440,7 @@
    "id": "expert-ch08-0145-257",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "Do you enjoy teaching? The underlined word is a-",
+   "question": "Do you enjoy <u>teaching?</u> The underlined word is a-",
    "options": [
     "a noun",
     "a participle",
@@ -3457,7 +3457,7 @@
    "id": "expert-ch08-0145-258",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "He avoided making the same mistakes again. The underlined word is a/an- ( সে বারবার একই ভুল করা পরিহার করলো )",
+   "question": "He avoided <u>making</u> the same mistakes again. The underlined word is a/an- ( সে বারবার একই ভুল করা পরিহার করলো )",
    "options": [
     "auxiliary",
     "object",
@@ -3559,7 +3559,7 @@
    "id": "expert-ch08-0145-265",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "He is fond of riding. ( সে অশ্বারোহণে আসক্ত ) Here gerund is used as-",
+   "question": "He is fond of <u>riding.</u> ( সে অশ্বারোহণে আসক্ত ) Here gerund is used as-",
    "options": [
     "The subject of verb",
     "The object of verb",
@@ -3576,7 +3576,7 @@
    "id": "expert-ch08-0146-266",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "This is a walking street. The underlined word is a/an-",
+   "question": "This is a <u>walking</u> street. The underlined word is a/an-",
    "options": [
     "gerund",
     "participle",
@@ -3610,7 +3610,7 @@
    "id": "expert-ch08-0146-268",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "‘Life is a walking shadow’. Here ‘walking’ is-",
+   "question": "‘Life is a <u>walking</u> shadow’. Here ‘walking’ is-",
    "options": [
     "noun",
     "adjective",
@@ -3695,7 +3695,7 @@
    "id": "expert-ch08-0147-276",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "When you are in Rajshahi take time to stop --- the Varendra Museum. ( বরেন্দ্র জাদুঘর )",
+   "question": "When you are in Rajshahi take time to stop --- the <u>Varendra Museum.</u> ( বরেন্দ্র জাদুঘর )",
    "options": [
     "having seen",
     "seeing",
@@ -3814,7 +3814,7 @@
    "id": "expert-ch08-0147-285",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "The reading of history is interesting. ােড েক ( ইতিহাসের পড়া আনন্দদায়ক ) ি",
+   "question": "The <u>reading</u> of history is interesting. ােড েক ( ইতিহাসের পড়া আনন্দদায়ক ) ি",
    "options": [
     "verbal noun",
     "gerund ক",
@@ -3866,7 +3866,7 @@
    "id": "expert-ch08-0148-291",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "The girl dancing is my daughter. The underlined word is a-",
+   "question": "The girl <u>dancing</u> is my daughter. The underlined word is a-",
    "options": [
     "Gerund",
     "Participle",
@@ -4004,7 +4004,7 @@
    "id": "expert-ch08-0150-302",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "Do not get into the running train. The underlined word is :",
+   "question": "Do not get into the <u>running</u> train. The underlined word is :",
    "options": [
     "Adjective",
     "verb",
@@ -4021,7 +4021,7 @@
    "id": "expert-ch08-0150-301",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "The rain came pouring down in torrents.",
+   "question": "The rain came <u>pouring</u> down in torrents.",
    "options": [
     "present participle",
     "perfect participle",
@@ -4055,7 +4055,7 @@
    "id": "expert-ch08-0151-304",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "Education is enlightening. ( শিক্ষাই আলো ) Here “enlightening” is:",
+   "question": "Education is <u>enlightening.</u> ( শিক্ষাই আলো ) Here “enlightening” is:",
    "options": [
     "A gerund",
     "A participle",
@@ -4107,7 +4107,7 @@
    "id": "expert-ch08-0151-311",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "There was a small reception following the weeding.",
+   "question": "There was a small reception <u>following</u> the weeding.",
    "options": [
     "Adjective",
     "Adverb",
@@ -4141,7 +4141,7 @@
    "id": "expert-ch08-0151-307",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "The astounded man stared at his winning lottery ticket. Here ‘winning’ is -",
+   "question": "The astounded man stared at his <u>winning</u> lottery ticket. Here ‘winning’ is -",
    "options": [
     "verb",
     "gerund",
@@ -4210,7 +4210,7 @@
    "id": "expert-ch08-0152-315",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "A retired officer lives next door. Here the underlined word is-",
+   "question": "A <u>retired</u> officer lives next door. Here the underlined word is-",
    "options": [
     "Gerund",
     "adverb",
@@ -4227,7 +4227,7 @@
    "id": "expert-ch08-0152-05",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "কোন noun এর পর - কৃত বুঝাতে- P. P. হয়; যেমন: Smoke created by factory- ফ্যাক্টরি দ্বারা তৈরিকৃত ধেঁায়া; a book published in march- মার্চে প্রকাশিত একটি বই- ও passive voice সর্ম্পকে বিস্তারিত বুঝেন।",
+   "question": "কোন noun এর পর - কৃত বুঝাতে- P. P. হয়; যেমন: Smoke <u>created</u> by factory- ফ্যাক্টরি দ্বারা তৈরিকৃত ধেঁায়া; a book <u>published</u> in march- মার্চে প্রকাশিত একটি বই- ও passive voice সর্ম্পকে বিস্তারিত বুঝেন।",
    "options": [
     "verb",
     "adverb",
@@ -4737,7 +4737,7 @@
    "id": "expert-ch08-0157-355",
    "subject": "English Language & Literature",
    "topic": "Verb",
-   "question": "A rolling stone gathers no moss. here ‘rolling’ is used as a/an:",
+   "question": "A <u>rolling</u> stone gathers no moss. here ‘rolling’ is used as a/an:",
    "options": [
     "noun",
     "adjective",

@@ -765,7 +765,7 @@
    "id": "expert-ch50-0713-52",
    "subject": "English Language & Literature",
    "topic": "Corrections",
-   "question": "Which one is a wrong sentence?",
+   "question": "Which one is a <u>wrong</u> sentence?",
    "options": [
     "How long have you been unemployed?",
     "How long do you know her?",
@@ -833,7 +833,7 @@
    "id": "expert-ch50-0714-56",
    "subject": "English Language & Literature",
    "topic": "Corrections",
-   "question": "Which one is an incorrect sentence?",
+   "question": "Which one is an <u>incorrect</u> sentence?",
    "options": [
     "I watched him he eats.",
     "I watched him eating.",
@@ -1241,7 +1241,7 @@
    "id": "expert-ch50-0718-85",
    "subject": "English Language & Literature",
    "topic": "Corrections",
-   "question": "Which of these sentence is incorrect?",
+   "question": "Which of these sentence is <u>incorrect?</u>",
    "options": [
     "We are sitting an exam.",
     "We are taking an exam.",
@@ -1615,7 +1615,7 @@
    "id": "expert-ch50-0724-131",
    "subject": "English Language & Literature",
    "topic": "Corrections",
-   "question": "Which of the following is not a correct sentence?",
+   "question": "Which of the following is <u>not</u> a correct sentence?",
    "options": [
     "He insists that he go there.",
     "The government is going to bring a change.",
@@ -2091,7 +2091,7 @@
    "id": "expert-ch50-0729-170",
    "subject": "English Language & Literature",
    "topic": "Corrections",
-   "question": "Which is the incorrect sentence?",
+   "question": "Which is the <u>incorrect</u> sentence?",
    "options": [
     "The colour of her eyes is blue.",
     "The players in the field are strong.",
@@ -2244,7 +2244,7 @@
    "id": "expert-ch50-0730-182",
    "subject": "English Language & Literature",
    "topic": "Corrections",
-   "question": "Choose the wrong sentence.",
+   "question": "Choose the <u>wrong</u> sentence.",
    "options": [
     "We write in ink.",
     "Neither of us was present.",

@@ -132,7 +132,7 @@ fun ExamScreen(
             StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                 Text("সাপ্তাহিক পরীক্ষা", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
                 if (ui.openWeekly != null) {
-                    Text("এই সপ্তাহে যা পড়েছেন তা থেকে প্রশ্ন · প্রতি ভুলে −০.৫", style = MaterialTheme.typography.bodyMedium)
+                    Text(Bn.show("এই সপ্তাহে যা পড়েছেন তা থেকে প্রশ্ন · প্রতি ভুলে −০.৫"), style = MaterialTheme.typography.bodyMedium)
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
                         Button(onClick = { onStartQuiz(QuizMode.WEEKLY, ui.openWeekly.id, null) }) { Text("এখন পরীক্ষা দিন") }
                     }

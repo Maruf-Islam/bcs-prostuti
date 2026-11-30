@@ -38,6 +38,8 @@ data class Knobs(
     val weakScoreThreshold: Double = 0.6,
     /** "system" | "light" | "dark" */
     val theme: String = "system",
+    /** Show numbers as 0-9 (true) or ০-৯ (false). */
+    val latinDigits: Boolean = true,
     /** Active day-by-day routine (content/routine/<id>.json); "" = generic rotation (Section 3). */
     val routineId: String = "",
     /** "YYYY-MM-DD": the routine's Day 1. */

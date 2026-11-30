@@ -312,7 +312,7 @@
    "id": "expert-ch32-0469-23",
    "subject": "English Language & Literature",
    "topic": "Tag Questions",
-   "question": "He dislikes the word dislike, isn’t he?",
+   "question": "He dislikes the word dislike, <u>isn’t he?</u>",
    "options": [
     "didn’t he",
     "doesn’t he",
@@ -890,7 +890,7 @@
    "id": "expert-ch32-0473-64",
    "subject": "English Language & Literature",
    "topic": "Tag Questions",
-   "question": "Which of the following has incorrect tag?",
+   "question": "Which of the following has <u>incorrect</u> tag?",
    "options": [
     "I am your friend, amn’t I ?",
     "He used to play football, didn’t he?",

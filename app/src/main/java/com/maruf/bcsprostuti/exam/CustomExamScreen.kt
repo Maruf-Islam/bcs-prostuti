@@ -148,7 +148,7 @@ fun CustomExamScreen(vm: CustomExamViewModel, onBack: () -> Unit, onStart: () ->
             item {
                 val total = plan.values.sum()
                 Text(
-                    if (picked.isEmpty()) "কমপক্ষে একটি বিষয় বাছুন" else "মোট ${Bn.num(total)}টি প্রশ্ন হবে · প্রতি ভুলে −০.৫" +
+                    if (picked.isEmpty()) "কমপক্ষে একটি বিষয় বাছুন" else Bn.show("মোট ${Bn.num(total)}টি প্রশ্ন হবে · প্রতি ভুলে −০.৫") +
                         if (total < count) " (বাছাই করা অংশে এর বেশি প্রশ্ন নেই)" else "",
                     style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 12.dp),
                 )

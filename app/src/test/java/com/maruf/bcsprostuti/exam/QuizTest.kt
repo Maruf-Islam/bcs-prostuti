@@ -51,4 +51,17 @@ class QuizTest {
         // a subject with only 5 questions gives its unused share to the other one
         assertEquals(mapOf("bn" to 5, "en" to 45), QuizBuilder.allocate(50, mapOf("bn" to 30, "en" to 30), mapOf("bn" to 5, "en" to 100)))
     }
+
+    @Test
+    fun underlineMarksDontChangeTheMistakeKey() {
+        assertEquals(
+            com.maruf.bcsprostuti.mistakes.Srs.normKey("He worked with all sincerity. The underlined phrase is-"),
+            com.maruf.bcsprostuti.mistakes.Srs.normKey("He worked <u>with all sincerity.</u> The underlined phrase is-"),
+        )
+        com.maruf.bcsprostuti.core.Bn.latin = true
+        val a = com.maruf.bcsprostuti.ui.components.marked("He worked <u>with all sincerity.</u> The phrase is-", androidx.compose.ui.graphics.Color.Red)
+        assertEquals("He worked with all sincerity. The phrase is-", a.text)
+        assertEquals(1, a.spanStyles.size)
+        assertEquals("with all sincerity.", a.text.substring(a.spanStyles[0].start, a.spanStyles[0].end))
+    }
 }

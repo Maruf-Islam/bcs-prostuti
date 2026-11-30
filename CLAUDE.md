@@ -6,7 +6,10 @@ daily checklist faster to open, clearer to read and harder to ignore. **Goal #2:
 The original full spec is `BCS_Prostuti_App_Prompt.md` (phases 1–9). Decisions taken on ambiguities: `DECISIONS.md`.
 
 ## Ground rules for every change
-- UI text in **Bangla**; every number shown via `core/Bn.kt` (Bangla digits). English content stays English.
+- UI text in **Bangla**; every number shown via `core/Bn.kt`. Digits follow the setting `latinDigits` (default **on** = 0-9,
+  user's choice since v1.7 — Bangla ১ looked odd). Text the planner stores (task titles) always uses Bangla digits
+  (`Bn.bnNum`); screens pass stored/content text and literals containing digits through `Bn.show()`.
+  English content stays English.
 - **Content lives in `content/`**, never in Kotlin. Routine rules/defaults live in `content/config.json`.
 - **Never lose data**: every Room schema change = bump `AppDatabase.VERSION` + add a `Migration` to `Migrations.ALL`
   + a migration test. Never `fallbackToDestructiveMigration`. Imports are upserts and never touch progress tables.
@@ -94,6 +97,9 @@ is absolute, day = `cursor % 112`, and from round 2 the subtitle says "রাউ
   splits the count by each subject's BCS marks (largest remainder; a subject short of questions gives its share to
   the others); random high-confidence questions; exam-style, −0.5 per wrong.
 - **Question bank** (পরীক্ষা → প্রশ্নব্যাংক, `bank/QuestionBank.kt`): exam body → subject → topic → questions.
+  Every MCQ (bank + ভুল প্রশ্ন list) is a `McqCard`: answers hidden by default ("সব উত্তর দেখুন" toggles all),
+  options are buttons — a tap shows right/wrong, the correct option and the explanation. Taps go through
+  `ExamRepository.recordTap` (same rules as a quiz: wrong → mistake bank; a mistake answered → SRS step).
 - **Quotes** (`quotes/`): kv `quotes`; a random one on the start splash.
 
 ## How a day is built in rotation mode (Section 3 of the spec)
@@ -157,6 +163,7 @@ Defaults = `config.json → settings`; the user's in-app changes are stored as *
 | overdueRedDays | 3 | red + persistent notification |
 | weakScoreThreshold | 0.6 | Phase 3 rotation bonus |
 | theme | system | system/light/dark |
+| latinDigits | true | numbers as 0-9 (false = ০-৯) |
 | routineId | batch-precision-v4 | "" = rotation mode |
 | routineStart | 2026-12-01 | routine Day 1 (changing it restarts the routine) |
 | weeklyExam / weeklyExamDay / weeklyExamQuestions | true / 5 (Fri) / 25 | Friday exam |
@@ -215,6 +222,10 @@ Every content JSON is an envelope: `{"schema":"bcs-content/1","pack":"<name>", <
   ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা · সাধারণ বিজ্ঞান · কম্পিউটার ও তথ্যপ্রযুক্তি · গাণিতিক যুক্তি · মানসিক দক্ষতা ·
   নৈতিকতা, মূল্যবোধ ও সুশাসন
 - IDs are **stable forever** (upsert key). Suggested: `<subjectId>-ch-XX`, `<topicId>-NNNN`, `bcs<NN>-<subj>-<NNN>`.
+- **Underlined words**: `<u>…</u>` inside `question` / `options` / `answer` (the answer must stay identical to its
+  option). The app shows them underlined + coloured (`ui/components/Mcq.kt → MarkedText`); `Srs.normKey` ignores
+  the tags. Expert PDF: `.venv-ingest/bin/python scripts/ingest/expert_underlines.py` (PyMuPDF venv, gitignored;
+  detector `scripts/ingest/underlines.py`, idempotent). Transcribed scans: write the tags by hand.
 - `sample: true` = seed content (not from a book); ignored once real items exist for that topic/list.
 - `config.json` (`bcs-config/1`): raise `"version"` when changing it. Subject ids: bangla, english, bangladesh,
   international, geography, science, ict, math, mental, ethics.

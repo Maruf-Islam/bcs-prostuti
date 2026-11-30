@@ -60,7 +60,7 @@
    "id": "expert-ch18-0270-04",
    "subject": "English Language & Literature",
    "topic": "Preposition",
-   "question": "‘There was a small reception following the wedding’. The word ‘following’ in the sentence is a/an",
+   "question": "‘There was a small reception <u>following the wedding’.</u> The word ‘following’ in the sentence is a/an",
    "options": [
     "preposition",
     "adjective",
@@ -365,7 +365,7 @@
    "id": "expert-ch18-0272-21",
    "subject": "English Language & Literature",
    "topic": "Preposition",
-   "question": "The walls of the house have been painted --- green .",
+   "question": "The walls <u>of</u> the house have been painted --- green .",
    "options": [
     "by",
     "no preposition",

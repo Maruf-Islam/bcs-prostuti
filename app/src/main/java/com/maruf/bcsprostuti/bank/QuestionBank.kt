@@ -88,6 +88,16 @@ class BankViewModel(
     private val _ui = MutableStateFlow(BankUi())
     val ui: StateFlow<BankUi> = _ui
     val bcsFilter = MutableStateFlow<Int?>(null)
+    /** Taps on this screen: (right, wrong). */
+    val tally = MutableStateFlow(0 to 0)
+
+    /** Tapped an option: wrong answers go to the mistake bank, like in a quiz. */
+    fun answer(q: Question, chosen: String, right: Boolean) {
+        tally.value = tally.value.let { (r, w) -> if (right) (r + 1) to w else r to (w + 1) }
+        viewModelScope.launch(Dispatchers.IO) {
+            c.exams.recordTap(com.maruf.bcsprostuti.exam.QuizBuilder.fromQuestion(q), chosen, "প্রশ্নব্যাংক")
+        }
+    }
 
     init {
         viewModelScope.launch(Dispatchers.IO) {
@@ -131,10 +141,11 @@ fun BankScreen(
 ) {
     val ui by vm.ui.collectAsStateWithLifecycle()
     val bcs by vm.bcsFilter.collectAsStateWithLifecycle()
-    var hide by remember { mutableStateOf(false) }
+    var showAll by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(false) }
+    val tally by vm.tally.collectAsStateWithLifecycle()
     Column(Modifier.fillMaxSize()) {
         TopAppBar(
-            title = { Text(ui.title, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+            title = { Text(Bn.show(ui.title), maxLines = 1, overflow = TextOverflow.Ellipsis) },
             navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "ফিরে যান") } },
             colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background),
             windowInsets = WindowInsets(0, 0, 0, 0),
@@ -151,7 +162,7 @@ fun BankScreen(
                         Modifier.fillMaxWidth().heightIn(min = 56.dp).clickable { onOpen(name) }.padding(horizontal = 20.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
-                        Text(name, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+                        Text(Bn.show(name), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
                         Text("${Bn.num(n)}টি", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.secondary)
                     }
                     HorizontalDivider(Modifier.padding(horizontal = 20.dp), color = MaterialTheme.colorScheme.outlineVariant)
@@ -161,9 +172,15 @@ fun BankScreen(
         }
         val shown = ui.questions.filter { bcs == null || it.bcs == bcs }
         Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text("${Bn.num(shown.size)}টি প্রশ্ন", style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
-            Text("উত্তর লুকান", style = MaterialTheme.typography.labelLarge)
-            Switch(checked = hide, onCheckedChange = { hide = it }, modifier = Modifier.padding(start = 6.dp))
+            Column(Modifier.weight(1f)) {
+                Text("${Bn.num(shown.size)}টি প্রশ্ন", style = MaterialTheme.typography.titleSmall)
+                Text(
+                    if (tally.first + tally.second == 0) "অপশনে চাপ দিয়ে উত্তর যাচাই করুন"
+                    else "সঠিক ${Bn.num(tally.first)} · ভুল ${Bn.num(tally.second)} (ভুলগুলো ভুল প্রশ্নে জমা হয়)",
+                    style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            androidx.compose.material3.OutlinedButton(onClick = { showAll = !showAll }) { Text(if (showAll) "উত্তর লুকান" else "সব উত্তর দেখুন") }
         }
         Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp), horizontalArrangement = Arrangement.End) {
             FilledTonalButton(onClick = onPractice, enabled = shown.isNotEmpty()) { Text("এই টপিকে অনুশীলন") }
@@ -177,32 +194,16 @@ fun BankScreen(
             }
         }
         LazyColumn(contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 40.dp)) {
-            items(shown, key = { it.id }) { q -> QuestionCard(q, hide) }
+            items(shown, key = { it.id }) { q ->
+                com.maruf.bcsprostuti.ui.components.McqCard(
+                    question = q.question, options = q.options, answer = q.answer, explanation = q.explanation,
+                    header = q.source, footer = q.answerSource, revealAll = showAll,
+                    note = if (q.confidence == "low") {
+                        { Text("যাচাই করুন (বইয়ের উত্তর নিয়ে সন্দেহ)", style = MaterialTheme.typography.labelSmall, color = BcsTheme.colors.orange) }
+                    } else null,
+                    onAnswer = { chosen, right -> vm.answer(q, chosen, right) },
+                )
+            }
         }
-    }
-}
-
-@Composable
-private fun QuestionCard(q: Question, hide: Boolean) {
-    val revealed = remember { mutableStateMapOf<String, Boolean>() }
-    val show = !hide || revealed[q.id] == true
-    val colors = BcsTheme.colors
-    StitchCard(Modifier.padding(vertical = 6.dp).clickable { revealed[q.id] = true }) {
-        if (q.source.isNotBlank()) Text(q.source, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.secondary)
-        Text(q.question, style = MaterialTheme.typography.titleSmall)
-        q.options.forEachIndexed { i, o ->
-            val right = show && o == q.answer
-            Text(
-                "${Srs.LETTERS.getOrElse(i) { "${i + 1}" }}. $o" + if (right) "  ✓" else "",
-                style = MaterialTheme.typography.bodyMedium,
-                color = if (right) colors.success else MaterialTheme.colorScheme.onSurface,
-            )
-        }
-        if (q.options.isEmpty() && show) Text("উত্তর: ${q.answer}", style = MaterialTheme.typography.bodyMedium, color = colors.success)
-        if (show && q.explanation.isNotBlank()) {
-            Text(q.explanation, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp))
-        }
-        if (!show) Text("উত্তর দেখতে ট্যাপ করুন", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary)
-        if (q.confidence == "low") Text("যাচাই করুন (বইয়ের উত্তর নিয়ে সন্দেহ)", style = MaterialTheme.typography.labelSmall, color = colors.orange)
     }
 }

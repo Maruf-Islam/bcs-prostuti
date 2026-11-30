@@ -41,7 +41,7 @@
    "id": "expert-ch15-0227-02",
    "subject": "English Language & Literature",
    "topic": "Inversion of Verb & Adverb",
-   "question": "This is clearly a masterpiece. Never I had seen another piece of art so unique.",
+   "question": "This is clearly a masterpiece. <u>Never I had</u> seen another piece of art so unique.",
    "options": [
     "Never I had",
     "I have never not",
@@ -194,7 +194,7 @@
    "id": "expert-ch15-0228-13",
    "subject": "English Language & Literature",
    "topic": "Inversion of Verb & Adverb",
-   "question": "--- have goods returned to us because they are not faulty.",
+   "question": "--- <u>have</u> goods returned to us because they are not faulty.",
    "options": [
     "Seldom we do",
     "Seldom do we ( ত্র্রুটি না থাকার কারণে আমাদের কাছে ফেরতকৃত পণ্য একেবারেই নেই)",
@@ -297,7 +297,7 @@
    "id": "expert-ch15-0230-22",
    "subject": "English Language & Literature",
    "topic": "Inversion of Verb & Adverb",
-   "question": "---- did Babul/Kamal/Arthur realize that there was danger.",
+   "question": "---- did <u>Babul/Kamal/Arthur</u> realize that there was danger.",
    "options": [
     "Upon entering the store",
     "When he had entered the store",
@@ -467,7 +467,7 @@
    "id": "expert-ch15-0231-05",
    "subject": "English Language & Literature",
    "topic": "Inversion of Verb & Adverb",
-   "question": "I usually get up early.",
+   "question": "I <u>usually</u> get up early.",
    "options": [
     "noun",
     "adjective",

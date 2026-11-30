@@ -17,6 +17,7 @@ import com.maruf.bcsprostuti.settings.SettingsRepository
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 
@@ -36,6 +37,11 @@ class AppContainer(val app: Application) {
     val alarms = AlarmScheduler(app)
     val reminders = Reminders(db, plan, config, settings, notifier)
     val backup = BackupManager(app, db)
+
+    init {
+        // digit style for everything (also notifications built in receivers)
+        scope.launch { settings.knobs.collect { com.maruf.bcsprostuti.core.Bn.latin = it.latinDigits } }
+    }
 
     /** Hand-off from the custom-exam builder screen to the quiz screen. */
     @Volatile var pendingCustomExam: com.maruf.bcsprostuti.exam.CustomExamSpec? = null

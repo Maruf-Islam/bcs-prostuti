@@ -91,27 +91,13 @@ class ExamRepository(
     suspend fun finish(mode: String, taskId: Long?, questions: List<QuizQuestion>, chosen: Map<String, String?>, startedAt: Long): Score {
         val score = QuizBuilder.score(questions, chosen)
         val now = Instant.ofEpochMilli(clock.millis())
-        val label = QuizMode.label(mode) + " · " + Bn.date(LocalDate.ofEpochDay(plan.today()))
+        val label = storedLabel(QuizMode.label(mode))
         db.withTransaction {
             val dao = db.mistakes()
             val byKey = dao.byNormKeys(questions.map { Srs.normKey(it.question) }).associateBy { it.normKey }
             for (q in questions) {
                 val c = chosen[q.key] ?: continue
-                val right = c == q.answer
-                val key = Srs.normKey(q.question)
-                val existing = q.mistakeId?.let { dao.get(it) } ?: byKey[key]
-                when {
-                    existing != null -> dao.upsert(Srs.onAnswer(existing, right, now, c))
-                    !right -> dao.upsert(
-                        MistakeItem(
-                            id = Srs.idFor(key), subject = q.subject, topic = q.topic, question = q.question,
-                            options = q.options, answer = q.answer, myAnswer = c, explanation = q.explanation,
-                            source = if (q.source.isBlank()) label else "$label (${q.source})",
-                            answerSource = q.answerSource, addedAt = now.toString(), streak = 0, reviews = 0,
-                            wrongCount = 1, lastReviewed = now.toString(), normKey = key,
-                        ),
-                    )
-                }
+                applyAnswer(dao, q, c, now, label, byKey[Srs.normKey(q.question)])
             }
             val log = questions.map { q -> QuizAnswerLog(q.key, chosen[q.key], chosen[q.key] == q.answer) }
             db.exams().insert(
@@ -125,6 +111,39 @@ class ExamRepository(
         }
         if (taskId != null && taskId > 0) plan.setDone(taskId, true)
         return score
+    }
+
+    /** "<where> · <date>" for a new mistake's source; stored with Bangla digits like all DB text. */
+    private suspend fun storedLabel(where: String) = where + " · " + Bn.bnDigits(Bn.date(LocalDate.ofEpochDay(plan.today())))
+
+    /** Wrong → added to the mistake bank (or wrongCount+1); an existing mistake answered → SRS step. */
+    private suspend fun applyAnswer(
+        dao: com.maruf.bcsprostuti.data.MistakeDao, q: QuizQuestion, c: String, now: Instant, label: String, byKey: MistakeItem?,
+    ) {
+        val right = c == q.answer
+        val key = Srs.normKey(q.question)
+        val existing = q.mistakeId?.let { dao.get(it) } ?: byKey
+        when {
+            existing != null -> dao.upsert(Srs.onAnswer(existing, right, now, c))
+            !right -> dao.upsert(
+                MistakeItem(
+                    id = Srs.idFor(key), subject = q.subject, topic = q.topic, question = q.question,
+                    options = q.options, answer = q.answer, myAnswer = c, explanation = q.explanation,
+                    source = if (q.source.isBlank()) label else "$label (${q.source})",
+                    answerSource = q.answerSource, addedAt = now.toString(), streak = 0, reviews = 0,
+                    wrongCount = 1, lastReviewed = now.toString(), normKey = key,
+                ),
+            )
+        }
+    }
+
+    /** An option tapped outside a quiz (প্রশ্নব্যাংক, ভুল প্রশ্ন): same mistake-bank rules as in a quiz. */
+    suspend fun recordTap(q: QuizQuestion, chosen: String, where: String) {
+        val now = Instant.ofEpochMilli(clock.millis())
+        db.withTransaction {
+            val dao = db.mistakes()
+            applyAnswer(dao, q, chosen, now, storedLabel(where), dao.byNormKeys(listOf(Srs.normKey(q.question))).firstOrNull())
+        }
     }
 
     /** Mark the task done without a quiz (e.g. no questions yet, or an exam taken on paper). */

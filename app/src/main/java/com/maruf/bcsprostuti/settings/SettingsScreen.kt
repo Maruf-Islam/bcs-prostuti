@@ -92,7 +92,7 @@ fun SettingsScreen(vm: SettingsViewModel, onShowWhatsNew: () -> Unit) {
             }
 
             Section("রুটিন") {
-                Row2("Day ১", k.routineStartDay()?.let { Bn.date(LocalDate.ofEpochDay(it)) } ?: "এখনো শুরু হয়নি (আজ ট্যাব থেকে শুরু করুন)") { }
+                Row2(Bn.show("Day ১"), k.routineStartDay()?.let { Bn.date(LocalDate.ofEpochDay(it)) } ?: "এখনো শুরু হয়নি (আজ ট্যাব থেকে শুরু করুন)") { }
                 Text(
                     "একবার শুরু করলে রুটিন চলতেই থাকে; প্রতিটি অংশ টিক দিলে তবেই পরের দিনেরটা আসে, শেষ দিনের পর আবার Day ১ থেকে।",
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -108,7 +108,7 @@ fun SettingsScreen(vm: SettingsViewModel, onShowWhatsNew: () -> Unit) {
                 if (k.afternoonNudge) Row2("বিকেলের সময়", Bn.time(k.afternoon)) { timeEdit = "afternoon" to k.afternoon }
                 Row2("সন্ধ্যার সতর্কতা ও দিনের হিসাব", Bn.time(k.evening)) { timeEdit = "evening" to k.evening }
                 Row2(
-                    "নিরব সময় (২৪ MCQ — ফেজ ৪)",
+                    Bn.show("নিরব সময় (২৪ MCQ — ফেজ ৪)"),
                     "${Bn.time(Knobs.time(k.quietStart, LocalTime.MIDNIGHT))} – ${Bn.time(Knobs.time(k.quietEnd, LocalTime.of(6, 0)))}",
                 ) { timeEdit = "quietStart" to Knobs.time(k.quietStart, LocalTime.MIDNIGHT) }
             }
@@ -147,6 +147,7 @@ fun SettingsScreen(vm: SettingsViewModel, onShowWhatsNew: () -> Unit) {
                         ) { Text(label) }
                     }
                 }
+                SwitchRow("ইংরেজি সংখ্যা (1, 2, 3 — বন্ধ করলে ১, ২, ৩)", k.latinDigits) { v -> vm.update { it.copy(latinDigits = v) } }
             }
 
             Section("ফিচার") {

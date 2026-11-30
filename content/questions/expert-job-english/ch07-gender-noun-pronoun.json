@@ -128,7 +128,7 @@
    "id": "expert-ch07-0102-06",
    "subject": "English Language & Literature",
    "topic": "Gender",
-   "question": "Which one is not a kind of gender?",
+   "question": "Which one is <u>not</u> a kind of gender?",
    "options": [
     "Masculine",
     "Feminine",

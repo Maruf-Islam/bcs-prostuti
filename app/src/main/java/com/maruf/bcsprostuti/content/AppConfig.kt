@@ -42,7 +42,7 @@ data class AppConfig(
     fun text(key: String, vararg args: Pair<String, String>): String {
         var t = texts[key] ?: DEFAULT_TEXTS[key] ?: key
         for ((k, v) in args) t = t.replace("{$k}", v)
-        return t
+        return com.maruf.bcsprostuti.core.Bn.show(t)
     }
 
     companion object {

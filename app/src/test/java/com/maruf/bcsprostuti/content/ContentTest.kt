@@ -132,7 +132,10 @@ class ContentTest {
     @Test
     fun textTemplates() {
         val cfg = AppConfig(texts = mapOf("eveningTitle" to "আবশ্যিক {left}টি বাকি"))
+        com.maruf.bcsprostuti.core.Bn.latin = false
         assertEquals("আবশ্যিক ২টি বাকি", cfg.text("eveningTitle", "left" to "২"))
         assertTrue(cfg.text("morningTitle", "total" to "৫").contains("৫"))
+        com.maruf.bcsprostuti.core.Bn.latin = true
+        assertEquals("আবশ্যিক 2টি বাকি", cfg.text("eveningTitle", "left" to "২"))
     }
 }

@@ -135,7 +135,7 @@ class TodayViewModel(private val c: AppContainer) : ViewModel() {
         val localNow = Instant.ofEpochMilli(now).atZone(k.zone()).toLocalTime()
         val closeOutTime = !localNow.isBefore(k.evening) || (rows.isNotEmpty() && open.isEmpty())
         val closeOut = if (rows.isNotEmpty() && closeOutTime && !c.plan.closeOutDoneFor(day)) {
-            CloseOutUi(rows.filter { it.done }.map { it.task.title }, open)
+            CloseOutUi(rows.filter { it.done }.map { com.maruf.bcsprostuti.core.Bn.show(it.task.title) }, open)
         } else null
 
         return TodayUi(
@@ -156,7 +156,7 @@ class TodayViewModel(private val c: AppContainer) : ViewModel() {
             routineWaiting = c.plan.routineWaiting(),
             routineLabel = c.plan.routinePosition()?.let { (plan, idx) ->
                 val (w, d) = plan.days[idx % plan.size]
-                (if (idx >= plan.size) "রাউন্ড ${com.maruf.bcsprostuti.core.Bn.num(idx / plan.size + 1)} · " else "") + "সপ্তাহ ${com.maruf.bcsprostuti.core.Bn.num(w.week)} · Day ${com.maruf.bcsprostuti.core.Bn.num(d.day)} — ${w.title}"
+                com.maruf.bcsprostuti.core.Bn.show((if (idx >= plan.size) "রাউন্ড ${com.maruf.bcsprostuti.core.Bn.num(idx / plan.size + 1)} · " else "") + "সপ্তাহ ${com.maruf.bcsprostuti.core.Bn.num(w.week)} · Day ${com.maruf.bcsprostuti.core.Bn.num(d.day)} — ${w.title}")
             },
         )
     }

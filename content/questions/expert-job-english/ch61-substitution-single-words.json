@@ -1091,7 +1091,7 @@
    "id": "expert-ch61-0999-50",
    "subject": "English Language & Literature",
    "topic": "Substitution",
-   "question": "A person who knows many foreign languages-",
+   "question": "A person who knows many <u>foreign</u> languages-",
    "options": [
     "Linguist",
     "Grammarian",

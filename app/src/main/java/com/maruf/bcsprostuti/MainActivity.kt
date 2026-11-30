@@ -24,8 +24,10 @@ class MainActivity : ComponentActivity() {
         val container = (application as BcsApp).container
         setContent {
             val knobs by container.settings.knobs.collectAsStateWithLifecycle()
+            com.maruf.bcsprostuti.core.Bn.latin = knobs.latinDigits
             BcsTheme(themeSetting = knobs.theme) {
-                AppRoot(container, openToday)
+                // rebuild every screen when the digit style changes (strings are made once per composition)
+                androidx.compose.runtime.key(knobs.latinDigits) { AppRoot(container, openToday) }
             }
         }
     }

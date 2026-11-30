@@ -203,7 +203,7 @@
    "id": "expert-ch40-0568-03",
    "subject": "English Language & Literature",
    "topic": "Subject-Verb Agreement",
-   "question": "The big room --- air-conditioned. ( বড় রুমটি শিতাতপ নিয়ন্ত্রিত )",
+   "question": "The big <u>room</u> --- air-conditioned. ( বড় রুমটি শিতাতপ নিয়ন্ত্রিত )",
    "options": [
     "is",
     "are",
@@ -782,7 +782,7 @@
    "id": "expert-ch40-0575-54",
    "subject": "English Language & Literature",
    "topic": "Subject-Verb Agreement",
-   "question": "The bed and breakfast --- charming. ( অতিথিসেবা মনোমুগ্ধকর ছিল)",
+   "question": "The <u>bed and breakfast</u> --- charming. ( অতিথিসেবা মনোমুগ্ধকর ছিল)",
    "options": [
     "are",
     "were",
@@ -1259,7 +1259,7 @@
    "id": "expert-ch40-0578-85",
    "subject": "English Language & Literature",
    "topic": "Subject-Verb Agreement",
-   "question": "Her brother along with her parents insist that She remain in school.",
+   "question": "Her brother along with her parents <u>insist</u> that She remain in school.",
    "options": [
     "are insisting",
     "have insisting",
@@ -1344,7 +1344,7 @@
    "id": "expert-ch40-0579-93",
    "subject": "English Language & Literature",
    "topic": "Subject-Verb Agreement",
-   "question": "Neither Mr. Karim nor his friend are invited to speak at the seminar.",
+   "question": "Neither Mr. Karim nor his friend <u>are</u> invited to speak at the seminar.",
    "options": [
     "is invited to speak at the seminar.",
     "are invited to speak at the seminar .",
@@ -1923,7 +1923,7 @@
    "id": "expert-ch40-0583-134",
    "subject": "English Language & Literature",
    "topic": "Subject-Verb Agreement",
-   "question": "It is I who --- to blame. ( আমিই দোষী )",
+   "question": "It is <u>I</u> who --- to blame. ( আমিই দোষী )",
    "options": [
     "was",
     "are",
@@ -2093,7 +2093,7 @@
    "id": "expert-ch40-0585-147",
    "subject": "English Language & Literature",
    "topic": "Subject-Verb Agreement",
-   "question": "One third of the students --- present in the class.",
+   "question": "One third of the <u>students</u> --- present in the class.",
    "options": [
     "is",
     "are",
@@ -2467,7 +2467,7 @@
    "id": "expert-ch40-0588-177",
    "subject": "English Language & Literature",
    "topic": "Subject-Verb Agreement",
-   "question": "---there any car on the street?",
+   "question": "---there any <u>car</u> on the street?",
    "options": [
     "Is",
     "Are",

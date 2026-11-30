@@ -78,7 +78,7 @@
    "id": "expert-ch58-0860-06",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "The condition of most slum dwellers is so miserable that it cannot be described in words.",
+   "question": "The condition of most slum dwellers is so miserable that it cannot <u>be described</u> in words.",
    "options": [
     "beggars description",
     "cuts to the quick",
@@ -186,7 +186,7 @@
    "id": "expert-ch58-0861-13",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "The condition of most slum dwellers is so miserable that it cannot be described in words.",
+   "question": "The condition of most slum dwellers is so miserable that it cannot <u>be described</u> in words.",
    "options": [
     "Beggars description",
     "cuts to the quick",
@@ -510,7 +510,7 @@
    "id": "expert-ch58-0862-33",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "He raised his eyebrow at my explanation.",
+   "question": "He <u>raised his eyebrow</u> at my explanation.",
    "options": [
     "show surprise or disapproval",
     "show agreement",
@@ -546,7 +546,7 @@
    "id": "expert-ch58-0862-36",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "Despite being a brilliant scientist, he does not seem to get his ideas across.",
+   "question": "Despite being a brilliant scientist, he does not <u>seem to get his ideas</u> across.",
    "options": [
     "make his ideas understood",
     "get his ideas down pat",
@@ -564,7 +564,7 @@
    "id": "expert-ch58-0862-37",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "I have seen such a slow coach like you, this small work has taken you three full months. Here “a slow coach” means-",
+   "question": "I have seen such a <u>slow coach</u> like you, this small work has taken you three full months. Here “a <u>slow coach”</u> means-",
    "options": [
     "an irresponsible person",
     "a careless person",
@@ -690,7 +690,7 @@
    "id": "expert-ch58-0863-47",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "It is too difficult to “tolerate” bad temper for long.",
+   "question": "It is too difficult to <u>“tolerate”</u> bad temper for long.",
    "options": [
     "cope up with",
     "put up with",
@@ -813,7 +813,7 @@
    "id": "expert-ch58-0869-06",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "Birds fly at large in the sky. (পাখিরা স্বাধীনভাবে আকাশে উড়ে)",
+   "question": "Birds fly <u>at large</u> in the sky. (পাখিরা স্বাধীনভাবে আকাশে উড়ে)",
    "options": [
     "freely",
     "in high speed",
@@ -830,7 +830,7 @@
    "id": "expert-ch58-0869-03",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "‘Life is not a bed of rose’ means:",
+   "question": "‘Life is <u>not</u> a bed of rose’ means:",
    "options": [
     "None of the above.",
     "Life is a bed of merry gold.",
@@ -898,7 +898,7 @@
    "id": "expert-ch58-0870-11",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "The cricket match proved to be a big draw. (বিশাল আকর্ষণ)",
+   "question": "The cricket match proved to be <u>a big</u> draw. (বিশাল আকর্ষণ)",
    "options": [
     "a keen contest",
     "a huge attraction",
@@ -1136,7 +1136,7 @@
    "id": "expert-ch58-0871-28",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "That piece of land was a bone of contention between the two countries.",
+   "question": "That piece of land was <u>a bone of contention</u> between the two countries.",
    "options": [
     "a matter of dispute",
     "something to negotiate",
@@ -1444,7 +1444,7 @@
    "id": "expert-ch58-0875-56",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "The party was all but over when we arrived .",
+   "question": "The party was <u>all but</u> over when we arrived .",
    "options": [
     "in fact",
     "almost",
@@ -1650,7 +1650,7 @@
    "id": "expert-ch58-0879-74",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "A “Bear market” means that share prices are -",
+   "question": "A <u>“Bear market”</u> means that share prices are -",
    "options": [
     "moving",
     "rising",
@@ -1735,7 +1735,7 @@
    "id": "expert-ch58-0879-76",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "A “bull market” means that share prices are-",
+   "question": "A “bull <u>market”</u> means that share prices are-",
    "options": [
     "rising",
     "moving",
@@ -1821,7 +1821,7 @@
    "id": "expert-ch58-0880-86",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "He was in a brown study and did not seem to catch my point.",
+   "question": "He was in <u>a brown study</u> and did not seem to catch my point.",
    "options": [
     "in his study room",
     "absorbed in reading",
@@ -1889,7 +1889,7 @@
    "id": "expert-ch58-0880-91",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "He works by fits and starts in the office.",
+   "question": "He works by <u>fits and starts</u> in the office.",
    "options": [
     "regularly",
     "slowly",
@@ -2301,7 +2301,7 @@
    "id": "expert-ch58-0883-114",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "The country is progressing by leaps and bounds. Here “by leaps and bounds” means",
+   "question": "The country is progressing <u>by leaps and bounds.</u> Here “by leaps and bounds” means",
    "options": [
     "aimlessly",
     "rapidly",
@@ -2318,7 +2318,7 @@
    "id": "expert-ch58-0883-115",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "‘By leaps and bounds’ means- ( দ্রুত গতিতে )",
+   "question": "<u>‘By leaps and bounds’</u> means- ( দ্রুত গতিতে )",
    "options": [
     "At rapid rates",
     "aimlessly",
@@ -2420,7 +2420,7 @@
    "id": "expert-ch58-0884-128",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "“Bird's eye view” means-",
+   "question": "<u>“Bird's eye view”</u> means-",
    "options": [
     "A view of the sky",
     "Eyes of a flock of birds",
@@ -2437,7 +2437,7 @@
    "id": "expert-ch58-0884-129",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "‘Bird’s eye view’ means-",
+   "question": "<u>‘Bird’s eye view’</u> means-",
    "options": [
     "a cursory glance",
     "a false story",
@@ -2609,7 +2609,7 @@
    "id": "expert-ch58-0887-141",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "I met him after a long time , but he gave me the cold shoulder. (আমি তার সাথে অনেকদিন পর দেখা করলাম কিন্তু সে আমাকে পাত্তাই দিলো না/ অবজ্ঞা করলো)",
+   "question": "I met him after a long time , but he gave me <u>the cold shoulder.</u> (আমি তার সাথে অনেকদিন পর দেখা করলাম কিন্তু সে আমাকে পাত্তাই দিলো না/ অবজ্ঞা করলো)",
    "options": [
     "scolded me",
     "abused me",
@@ -2677,7 +2677,7 @@
    "id": "expert-ch58-0887-146",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "The union threatened a strike but called it off at the last minute.",
+   "question": "The union threatened a strike but <u>called it off</u> at the last minute.",
    "options": [
     "informed",
     "everyone",
@@ -3036,7 +3036,7 @@
    "id": "expert-ch58-0891-179",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "Most of the participants did not expect the victory of a dark horse like him.",
+   "question": "Most of the participants did not expect the victory of a <u>dark horse</u> like him.",
    "options": [
     "A mischievous person",
     "A strong person",
@@ -3053,7 +3053,7 @@
    "id": "expert-ch58-0891-180",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "Who will vote for “a dark horse” like him?",
+   "question": "Who will vote for “a <u>dark horse”</u> like him?",
    "options": [
     "strong man",
     "rich man",
@@ -3189,7 +3189,7 @@
    "id": "expert-ch58-0893-192",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "The phrase to embrace a habit means-",
+   "question": "The phrase <u>to embrace a habit</u> means-",
    "options": [
     "to reject it",
     "to eliminate it",
@@ -3206,7 +3206,7 @@
    "id": "expert-ch58-0894-193",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "Raj and Riaz have never seen eye to eye on positives.",
+   "question": "Raj and Riaz have never seen <u>eye to eye</u> on positives.",
    "options": [
     "adhering the same view",
     "disagreement partly",
@@ -3376,7 +3376,7 @@
    "id": "expert-ch58-0896-206",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "She never stops talking about herself and is full of herself.",
+   "question": "She never stops talking about herself and is <u>full of herself.</u>",
    "options": [
     "is very fat",
     "is too fat",
@@ -3597,7 +3597,7 @@
    "id": "expert-ch58-0899-222",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "Despite being a brilliant scientist, he does not seem to get his ideas across.",
+   "question": "Despite being a brilliant scientist, he does not seem to <u>get his ideas</u> across.",
    "options": [
     "make his ideas understood",
     "get his ideas down pat",
@@ -3906,7 +3906,7 @@
    "id": "expert-ch58-0902-244",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "He is in hot water over the report.",
+   "question": "He is <u>in hot water</u> over the report.",
    "options": [
     "in warm water",
     "clean",
@@ -4025,7 +4025,7 @@
    "id": "expert-ch58-0904-252",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "“Today he is in high spirits.” Idiom টির অর্থ কি? (উদ্যামের সহিত)",
+   "question": "“Today he is <u>in high spirits.”</u> Idiom টির অর্থ কি? (উদ্যামের সহিত)",
    "options": [
     "Joyful",
     "Angry",
@@ -4059,7 +4059,7 @@
    "id": "expert-ch58-0904-255",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "The man did the work in the nick of time.",
+   "question": "The man did the work <u>in the nick of</u> time.",
    "options": [
     "right on time",
     "after deadline",
@@ -4333,7 +4333,7 @@
    "id": "expert-ch58-0908-276",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "All his life he let the grass grow under his feet. The underlined phrase means-",
+   "question": "All his life he <u>let the grass grow under his feet.</u> The underlined phrase means-",
    "options": [
     "hang",
     "around",
@@ -4503,7 +4503,7 @@
    "id": "expert-ch58-0910-293",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "You should try to make good your loss. The underlined phrase means-",
+   "question": "You should try <u>to make good</u> your loss. The underlined phrase means-",
    "options": [
     "be better",
     "to make one’s good",
@@ -4640,7 +4640,7 @@
    "id": "expert-ch58-0912-310",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "He visits us now and again here. ‘Now and again’ stands for- (সে মাঝে মাঝে আমাদের সাথে দেখা করতে আসে)",
+   "question": "He visits us <u>now and again</u> here. ‘Now and again’ stands for- (সে মাঝে মাঝে আমাদের সাথে দেখা করতে আসে)",
    "options": [
     "every day",
     "occasionally",
@@ -4726,7 +4726,7 @@
    "id": "expert-ch58-0914-317",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "The machine is out of order.",
+   "question": "The machine is <u>out of order.</u>",
    "options": [
     "new",
     "good",
@@ -4966,7 +4966,7 @@
    "id": "expert-ch58-0916-338",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "In the sentence “Companies producing goods playing to the gallery to boost their sales” , The underlined part means-",
+   "question": "In the sentence “Companies producing goods <u>playing to the gallery</u> to boost their sales” , The underlined part means-",
    "options": [
     "advertise",
     "depend upon the public for approval",
@@ -5017,7 +5017,7 @@
    "id": "expert-ch58-0916-341",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "The watch costs a pretty penny.",
+   "question": "The watch costs a <u>pretty penny.</u>",
    "options": [
     "expensive",
     "cheap",
@@ -5086,7 +5086,7 @@
    "id": "expert-ch58-0917-348",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "As this is his first job he will have to put up with the inconvenience.",
+   "question": "As this is his first job he will have <u>to</u> put up with the inconvenience.",
    "options": [
     "endure",
     "adapt",
@@ -5120,7 +5120,7 @@
    "id": "expert-ch58-0917-351",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "My wife’s pin money has saved from any creditors. The underlined phrase means-",
+   "question": "My wife’s <u>pin money</u> has saved from any creditors. The underlined phrase means-",
    "options": [
     "rest money",
     "saved money",
@@ -5548,7 +5548,7 @@
    "id": "expert-ch58-0923-388",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "I have seen such a slow coach like you, this small work has taken you three full months. Here “a slow coach” means-",
+   "question": "I have seen such a <u>slow coach</u> like you, this small work has taken you three full months. Here “a <u>slow coach”</u> means-",
    "options": [
     "an irresponsible person",
     "a careless person",
@@ -5685,7 +5685,7 @@
    "id": "expert-ch58-0926-398",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "Why do you toot your own horn? (তুমি নিজেই নিজের ঢোল পেটাও কেন?)",
+   "question": "Why do you <u>toot your own horn?</u> (তুমি নিজেই নিজের ঢোল পেটাও কেন?)",
    "options": [
     "talks",
     "a",
@@ -5702,7 +5702,7 @@
    "id": "expert-ch58-0926-400",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "I did not mind what he was saying; he was talking only through his hat.",
+   "question": "I did not mind what he was saying; he was talking only <u>through his hat.</u>",
    "options": [
     "talking irresponsible",
     "talking ignorantly",
@@ -6338,7 +6338,7 @@
    "id": "expert-ch58-0931-448",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "I am feeling Under the weather. What does the Underlined phrase mean?",
+   "question": "I am <u>feeling Under the weather.</u> What does the Underlined phrase mean?",
    "options": [
     "Feeling very cold",
     "Traumatized",
@@ -6578,7 +6578,7 @@
    "id": "expert-ch58-0934-463",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "Women of colour are multiply marginalized even in the 21 st Century -",
+   "question": "<u>Women of colour</u> are multiply marginalized even in the 21 st Century -",
    "options": [
     "black women",
     "white women",
@@ -6595,7 +6595,7 @@
    "id": "expert-ch58-0934-464",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "We should give a wide berth to bad characters. (খারাপ লোকের সান্নিধ্য এড়িয়ে চলা উচিত)",
+   "question": "We should give a <u>wide berth</u> to bad characters. (খারাপ লোকের সান্নিধ্য এড়িয়ে চলা উচিত)",
    "options": [
     "Give publicity to",
     "Publicly condemn",
@@ -6799,7 +6799,7 @@
    "id": "expert-ch58-0936-488",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
-   "question": "To look quikly through a book is an important study skill.",
+   "question": "To <u>look quikly through</u> a book is an important study skill.",
    "options": [
     "skim",
     "outline",

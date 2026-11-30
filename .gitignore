@@ -62,3 +62,4 @@ captures/
 /wrongmcq*.json
 __pycache__/
 *.pyc
+.venv-ingest/

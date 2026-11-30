@@ -116,8 +116,8 @@ fun ProgressScreen(vm: ProgressViewModel) {
             StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                 Text("ধারাবাহিকতা", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
                 Spacer(Modifier.height(6.dp))
-                ConsistencyLine("শেষ ৭ দিন", ui.week)
-                ConsistencyLine("শেষ ৩০ দিন", ui.month)
+                ConsistencyLine(Bn.show("শেষ ৭ দিন"), ui.week)
+                ConsistencyLine(Bn.show("শেষ ৩০ দিন"), ui.month)
                 Spacer(Modifier.height(8.dp))
                 Text(
                     "চলতি ধারা: ${Bn.num(ui.streak)} দিন   ·   সেরা: ${Bn.num(ui.best)} দিন",
@@ -134,12 +134,12 @@ fun ProgressScreen(vm: ProgressViewModel) {
         item {
             StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                 Text("অগ্রগতির রেখা", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
-                Text("প্রতিদিন কত % কাজ শেষ হয়েছে (শেষ ৩০ দিন)", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(Bn.show("প্রতিদিন কত % কাজ শেষ হয়েছে (শেষ ৩০ দিন)"), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 com.maruf.bcsprostuti.ui.components.LineChart(
                     values = ui.daily,
                     labels = ui.dailyLabels,
                     average = com.maruf.bcsprostuti.ui.components.movingAverage(ui.daily, 7),
-                    legend = "দৈনিক %" to "৭ দিনের গড়",
+                    legend = "দৈনিক %" to Bn.show("৭ দিনের গড়"),
                     modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
                 )
                 ui.routine?.let { (name, done, total) ->

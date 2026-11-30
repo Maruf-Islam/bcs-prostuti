@@ -251,7 +251,7 @@ private fun TaskRowItem(row: TaskRow, redDays: Int, onToggle: () -> Unit, onOpen
                 .padding(start = 4.dp),
         ) {
             Text(
-                t.title,
+                Bn.show(t.title),
                 style = MaterialTheme.typography.titleSmall,
                 color = MaterialTheme.colorScheme.onSurface.copy(alpha = faded),
                 textDecoration = if (row.done) TextDecoration.LineThrough else null,
@@ -260,7 +260,7 @@ private fun TaskRowItem(row: TaskRow, redDays: Int, onToggle: () -> Unit, onOpen
             )
             if (t.subtitle.isNotBlank()) {
                 Text(
-                    t.subtitle,
+                    Bn.show(t.subtitle),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = faded),
                     maxLines = 1,
@@ -298,7 +298,7 @@ private fun StartRoutineCard(onToday: () -> Unit, onTomorrow: () -> Unit) {
     ) {
         Text("প্রতিদিনের রুটিন", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.onPrimaryContainer)
         Text(
-            "যেদিন শুরু করবেন সেদিনই Day ১, তারপর থেকে রুটিন চলতেই থাকবে। প্রতিদিন মূল পড়া, গণিত/মানসিক, বাংলা বিরচন, ৫টি শব্দ আর Extra; শুক্রবার রাতে সাপ্তাহিক পরীক্ষা।",
+            Bn.show("যেদিন শুরু করবেন সেদিনই Day ১, তারপর থেকে রুটিন চলতেই থাকবে। প্রতিদিন মূল পড়া, গণিত/মানসিক, বাংলা বিরচন, ৫টি শব্দ আর Extra; শুক্রবার রাতে সাপ্তাহিক পরীক্ষা।"),
             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onPrimaryContainer,
         )
         Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.End) {
@@ -418,7 +418,7 @@ private fun CloseOutCard(co: CloseOutUi, onPick: (Long?) -> Unit) {
                 FilterChip(
                     selected = choice == r.task.id,
                     onClick = { choice = r.task.id },
-                    label = { Text(r.task.title, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                    label = { Text(Bn.show(r.task.title), maxLines = 1, overflow = TextOverflow.Ellipsis) },
                 )
             }
         }

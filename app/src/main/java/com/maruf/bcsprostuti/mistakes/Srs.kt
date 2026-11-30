@@ -47,7 +47,7 @@ object Srs {
 
     /** Normalised question text used to find duplicates (NFC, lower-case, letters and digits only). */
     fun normKey(question: String): String =
-        Normalizer.normalize(question, Normalizer.Form.NFC).lowercase()
+        Normalizer.normalize(question.replace("<u>", "").replace("</u>", ""), Normalizer.Form.NFC).lowercase()
             .replace(Regex("[^\\p{L}\\p{M}\\p{N}]+"), "")
 
     fun idFor(normKey: String): String {

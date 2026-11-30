@@ -624,7 +624,7 @@
    "id": "expert-ch38-0536-46",
    "subject": "English Language & Literature",
    "topic": "Conditional Sentence",
-   "question": "If I were you , I --- for the just cause.",
+   "question": "If I <u>were</u> you , I --- for the just cause.",
    "options": [
     "should fight",
     "will fight",
@@ -641,7 +641,7 @@
    "id": "expert-ch38-0536-47",
    "subject": "English Language & Literature",
    "topic": "Conditional Sentence",
-   "question": "If I were you, I --- take the money.",
+   "question": "If I <u>were</u> you, I --- take the money.",
    "options": [
     "would",
     "shall",
@@ -676,7 +676,7 @@
    "id": "expert-ch38-0536-50",
    "subject": "English Language & Literature",
    "topic": "Conditional Sentence",
-   "question": "If I had another pen , I --- you.",
+   "question": "If I <u>had</u> another pen , I --- you.",
    "options": [
     "would have helped",
     "could help",
@@ -693,7 +693,7 @@
    "id": "expert-ch38-0536-52",
    "subject": "English Language & Literature",
    "topic": "Conditional Sentence",
-   "question": "If I had a typewriter, I (type) myself. ( যদি আমার একটি টাইপরাইটার থাকত তবে আমি নিজেই টাইপ করতাম )",
+   "question": "If I <u>had</u> a typewriter, I (type) myself. ( যদি আমার একটি টাইপরাইটার থাকত তবে আমি নিজেই টাইপ করতাম )",
    "options": [
     "would",
     "type",
@@ -744,7 +744,7 @@
    "id": "expert-ch38-0536-58",
    "subject": "English Language & Literature",
    "topic": "Conditional Sentence",
-   "question": "If the party was on Friday, we could go.",
+   "question": "If the party <u>was</u> on Friday, we could go.",
    "options": [
     "were",
     "was",
@@ -761,7 +761,7 @@
    "id": "expert-ch38-0536-59",
    "subject": "English Language & Literature",
    "topic": "Conditional Sentence",
-   "question": "If I were you , I --- anyone about this. ( তোমার জায়গায় আমি হলে এ ব্যাপারে কাউকে বলতামনা)",
+   "question": "If I <u>were</u> you , I --- anyone about this. ( তোমার জায়গায় আমি হলে এ ব্যাপারে কাউকে বলতামনা)",
    "options": [
     "wouldn’t told",
     "woldn’t have told",
@@ -1241,7 +1241,7 @@
    "id": "expert-ch38-0540-98",
    "subject": "English Language & Literature",
    "topic": "Conditional Sentence",
-   "question": "--- resigned, we would have been forced to sack him.",
+   "question": "--- resigned, we would have <u>been</u> forced to sack him.",
    "options": [
     "Had he not",
     "He had",
@@ -1412,7 +1412,7 @@
    "id": "expert-ch38-0542-117",
    "subject": "English Language & Literature",
    "topic": "Conditional Sentence",
-   "question": "If you --- a wallet in the street, what would you do with it?",
+   "question": "If you --- a wallet in the street, what <u>would</u> you do with it?",
    "options": [
     "will",
     "find",
@@ -1480,7 +1480,7 @@
    "id": "expert-ch38-0542-119",
    "subject": "English Language & Literature",
    "topic": "Conditional Sentence",
-   "question": "What would you do if you --- ten lakh taka? ( দশ লাখ টাকা জিতলে তুমি কি করতে)",
+   "question": "What <u>would</u> you do if you --- ten lakh taka? ( দশ লাখ টাকা জিতলে তুমি কি করতে)",
    "options": [
     "win",
     "won",

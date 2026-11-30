@@ -31,7 +31,7 @@ class Reminders(
 
     /** "English Grammar: Tense" -> "Tense", "বাংলাদেশ: সংবিধান" stays readable. */
     private fun shortTitle(t: TaskEntity): String =
-        if (t.title.startsWith("English Grammar: ")) t.title.removePrefix("English Grammar: ") else t.title
+        Bn.show(if (t.title.startsWith("English Grammar: ")) t.title.removePrefix("English Grammar: ") else t.title)
 
     suspend fun morning() {
         val (today, list) = todayList()

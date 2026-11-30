@@ -64,7 +64,7 @@ fun TaskDetailScreen(vm: TaskDetailViewModel, onBack: () -> Unit, onStartQuiz: (
 
     Column(Modifier.fillMaxSize()) {
         TopAppBar(
-            title = { Text(t?.title ?: "", maxLines = 1, overflow = TextOverflow.Ellipsis) },
+            title = { Text(Bn.show(t?.title ?: ""), maxLines = 1, overflow = TextOverflow.Ellipsis) },
             navigationIcon = {
                 IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "ফিরে যান") }
             },
@@ -78,7 +78,7 @@ fun TaskDetailScreen(vm: TaskDetailViewModel, onBack: () -> Unit, onStartQuiz: (
                 item {
                     StitchCard(Modifier.padding(vertical = 8.dp)) {
                         Text(
-                            if (qc.mode == com.maruf.bcsprostuti.exam.QuizMode.WEEKLY) "এই সপ্তাহে যা পড়েছেন তা থেকে প্রশ্ন। প্রতি ভুলে −০.৫, উত্তর না দিলে কাটবে না। শেষে ভুলগুলো ভুল প্রশ্ন ব্যাংকে যাবে।"
+                            if (qc.mode == com.maruf.bcsprostuti.exam.QuizMode.WEEKLY) Bn.show("এই সপ্তাহে যা পড়েছেন তা থেকে প্রশ্ন। প্রতি ভুলে −০.৫, উত্তর না দিলে কাটবে না। শেষে ভুলগুলো ভুল প্রশ্ন ব্যাংকে যাবে।")
                             else "আজ যেসব ভুল প্রশ্ন রিভিশনের সময় হয়েছে। প্রতিটির পর সঠিক উত্তর ও ব্যাখ্যা দেখাবে।",
                             style = MaterialTheme.typography.bodyMedium,
                         )
@@ -151,7 +151,7 @@ fun TaskDetailScreen(vm: TaskDetailViewModel, onBack: () -> Unit, onStartQuiz: (
                     item {
                         StitchCard(Modifier.padding(vertical = 8.dp)) {
                             Text(c.subject?.name ?: "", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.secondary)
-                            Text(c.chapter?.title ?: t.title, style = MaterialTheme.typography.titleLarge)
+                            Text(Bn.show(c.chapter?.title ?: t.title), style = MaterialTheme.typography.titleLarge)
                             c.chapter?.sourceBook?.let { LabeledLine("বই", it) }
                             val ch = c.chapter
                             if (ch?.pageStart != null && ch.pageEnd != null) {
@@ -188,7 +188,7 @@ fun TaskDetailScreen(vm: TaskDetailViewModel, onBack: () -> Unit, onStartQuiz: (
 private fun androidx.compose.foundation.lazy.LazyListScope.notes(list: List<Chapter>) {
     items(list, key = { "n-${it.id}" }) { ch ->
         StitchCard(Modifier.padding(vertical = 8.dp)) {
-            Text(ch.title, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
+            Text(Bn.show(ch.title), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
             ch.sourceBook?.let { Text(it, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
             Spacer(Modifier.size(6.dp))
             MarkdownText(ch.notes)
@@ -201,13 +201,13 @@ private fun RoutineCard(c: TaskContent.Routine) {
     val d = c.day
     StitchCard(Modifier.padding(vertical = 8.dp)) {
         Text(c.name, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary)
-        Text("সপ্তাহ ${Bn.num(c.week.week)} — ${c.week.title}", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
+        Text(Bn.show("সপ্তাহ ${Bn.num(c.week.week)} — ${c.week.title}"), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
         Text("Day ${Bn.num(d.day)}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         d.live?.let { Text("$it — রেকর্ডিং থাকলে দেখে নিন", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.secondary, modifier = Modifier.padding(top = 4.dp)) }
         if (c.slot == "vocab" && d.vocab != null && d.vocab.words.isNotEmpty()) {
             Spacer(Modifier.size(8.dp))
             d.vocab.words.forEachIndexed { i, w -> Text("${Bn.num(i + 1)}. $w", style = MaterialTheme.typography.titleMedium) }
-            Text("অর্থ, সমার্থক ও বিপরীত শব্দ: VocabVision পৃ. ${d.vocab.pages}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(Bn.show("অর্থ, সমার্থক ও বিপরীত শব্দ: VocabVision পৃ. ${d.vocab.pages}"), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
         HorizontalDivider(Modifier.padding(vertical = 10.dp), color = MaterialTheme.colorScheme.outlineVariant)
         Text("এই দিনের পুরো রুটিন", style = MaterialTheme.typography.titleSmall)
@@ -221,7 +221,7 @@ private fun RoutineCard(c: TaskContent.Routine) {
             if (v == null) return@forEach
             val (text, pages) = v
             Text(
-                "$label — $text" + if (pages.isNotBlank()) " (পৃ. $pages)" else "",
+                Bn.show("$label — $text" + if (pages.isNotBlank()) " (পৃ. $pages)" else ""),
                 style = if (slot == c.slot) MaterialTheme.typography.titleSmall else MaterialTheme.typography.bodySmall,
                 color = if (slot == c.slot) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(top = 3.dp),
@@ -260,7 +260,7 @@ private fun StatusCard(t: TaskEntity, today: Long?, vm: TaskDetailViewModel) {
             }
         }
         if (t.subtitle.isNotBlank()) {
-            Text(t.subtitle, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(Bn.show(t.subtitle), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
     }
 }
@@ -302,7 +302,7 @@ private fun StepsCard(task: TaskEntity, kids: List<TaskEntity>, onToggle: (Long,
                     colors = CheckboxDefaults.colors(checkedColor = BcsTheme.colors.success),
                 )
                 Text(
-                    k.title,
+                    Bn.show(k.title),
                     style = MaterialTheme.typography.bodyLarge,
                     textDecoration = if (d) TextDecoration.LineThrough else null,
                 )
