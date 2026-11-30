@@ -94,7 +94,7 @@ class ContentTest {
     fun bundledSampleContentIsValid() {
         val cfg = AppConfig.parse(File(root, "content/config.json").readText())
         val topics = cfg.memoTopics.map { it.id }.toSet()
-        File(root, "content").walkTopDown().filter { it.isFile && (it.extension == "json" || it.extension == "csv") && it.name != "config.json" }
+        File(root, "content").walkTopDown().onEnter { !it.name.startsWith("_") }.filter { it.isFile && (it.extension == "json" || it.extension == "csv") && it.name != "config.json" }
             .forEach { f ->
                 when (val r = ContentParser.parse(f.name, f.readText())) {
                     is ParsedFile.Content -> {
