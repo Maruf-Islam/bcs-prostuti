@@ -25,6 +25,11 @@ class BackupReceiver : BroadcastReceiver() {
                         val f = container.backup.writeInternal()
                         pending.setResult(Activity.RESULT_OK, "OK ${f.name}", null)
                     }
+                    ACTION_RESET -> {
+                        container.plan.resetProgress()
+                        container.routineTick()
+                        pending.setResult(Activity.RESULT_OK, "OK reset", null)
+                    }
                     ACTION_RESTORE -> {
                         val src = File(context.filesDir, "restore.json")
                         container.backup.restore(src.readText())
@@ -44,5 +49,6 @@ class BackupReceiver : BroadcastReceiver() {
     companion object {
         const val ACTION_BACKUP = "com.maruf.bcsprostuti.action.BACKUP"
         const val ACTION_RESTORE = "com.maruf.bcsprostuti.action.RESTORE"
+        const val ACTION_RESET = "com.maruf.bcsprostuti.action.RESET_PROGRESS"
     }
 }

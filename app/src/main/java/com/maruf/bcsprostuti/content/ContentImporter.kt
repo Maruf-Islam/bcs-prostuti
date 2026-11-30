@@ -17,6 +17,7 @@ class ContentImporter(
     private val db: AppDatabase,
     private val configRepo: ConfigRepository,
     private val routines: RoutineRepository,
+    private val quotes: com.maruf.bcsprostuti.quotes.QuoteStore,
 ) {
     data class Report(
         val files: Int = 0,
@@ -25,13 +26,14 @@ class ContentImporter(
         val vocab: Int = 0,
         val questions: Int = 0,
         val mistakes: Int = 0,
+        val quotes: Int = 0,
         val routine: Boolean = false,
         val config: Boolean = false,
         val problems: List<String> = emptyList(),
     ) {
         operator fun plus(o: Report) = Report(
             files + o.files, chapters + o.chapters, memo + o.memo, vocab + o.vocab, questions + o.questions,
-            mistakes + o.mistakes, routine || o.routine, config || o.config, problems + o.problems,
+            mistakes + o.mistakes, quotes + o.quotes, routine || o.routine, config || o.config, problems + o.problems,
         )
 
         val summary: String
@@ -39,6 +41,7 @@ class ContentImporter(
                 if (config) add("কনফিগ")
                 if (routine) add("রুটিন")
                 if (mistakes > 0) add("ভুল প্রশ্ন $mistakes")
+                if (quotes > 0) add("উক্তি $quotes")
                 if (chapters > 0) add("অধ্যায় $chapters")
                 if (memo > 0) add("মুখস্থ আইটেম $memo")
                 if (vocab > 0) add("শব্দ $vocab")
@@ -80,6 +83,7 @@ class ContentImporter(
                 Report(files = 1, config = true)
             }
             is ParsedFile.Unsupported -> Report(files = 1, problems = listOf("$fileName: ${parsed.reason}"))
+            is ParsedFile.Quotes -> Report(files = 1, quotes = quotes.merge(parsed.items))
             is ParsedFile.Routine -> {
                 db.kv().put(KvEntry(ROUTINE_PREFIX + parsed.doc.id, parsed.text))
                 routines.invalidate()

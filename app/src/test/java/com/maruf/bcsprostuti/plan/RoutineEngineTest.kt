@@ -113,4 +113,11 @@ class RoutineEngineTest {
         assertTrue(sim.day(start + 112).none { it.type == TaskType.ROUTINE })
         assertTrue(RoutinePlan.SLOTS.all { (sim.tracks[Tracks.routine(it)]?.cursor ?: 0) >= 112 })
     }
+
+    @Test
+    fun waitingForRoutineStartMeansNoStudyTasks() {
+        val out = PlanEngine.plan(PlanInput(start, Knobs(weeklyExam = false), cfg, emptySet(), emptyMap(), routine = null, rotation = false, dueMistakes = 4))
+        assertTrue(out.tasks.none { it.type == TaskType.ROUTINE || it.type in TaskType.ROTATION_TYPES })
+        assertEquals(listOf(TaskType.REVIEW), out.tasks.map { it.type })
+    }
 }

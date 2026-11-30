@@ -87,6 +87,7 @@ fun TodayScreen(
                 )
             }
         }
+        if (ui.routineWaiting) item { StartRoutineCard(onToday = { vm.startRoutine(0) }, onTomorrow = { vm.startRoutine(1) }) }
         item { SummaryCard(ui) }
         item { setupCard() }
         if (ui.catchUpActive) item { InfoBanner("আজ ক্যাচ-আপ দিন: নতুন ঐচ্ছিক কাজ বন্ধ। বকেয়া শেষ করুন।") }
@@ -94,7 +95,7 @@ fun TodayScreen(
         ui.loadSuggestion?.let { s -> item { LoadBanner(s, onAccept = { vm.acceptLoad(s) }, onDismiss = vm::dismissLoad) } }
         ui.closeOut?.let { co -> item { CloseOutCard(co, onPick = vm::pinForTomorrow) } }
 
-        if (ui.isEmpty) {
+        if (ui.isEmpty && !ui.routineWaiting) {
             item { EmptyState("আজ কোনো কাজ নেই", "কনটেন্ট যোগ হলে এখানে প্রতিদিনের তালিকা দেখা যাবে।") }
         }
         section("আগে করুন", ui.pinned, ui, vm, onOpenTask, accent = true)
@@ -285,6 +286,24 @@ private fun TaskRowItem(row: TaskRow, redDays: Int, onToggle: () -> Unit, onOpen
                 Spacer(Modifier.width(4.dp))
                 Text("${Bn.num(row.age)} দিন", style = MaterialTheme.typography.labelMedium, color = color)
             }
+        }
+    }
+}
+
+@Composable
+private fun StartRoutineCard(onToday: () -> Unit, onTomorrow: () -> Unit) {
+    StitchCard(
+        modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
+        container = MaterialTheme.colorScheme.primaryContainer,
+    ) {
+        Text("Batch Precision রুটিন — ১১২ দিন", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.onPrimaryContainer)
+        Text(
+            "যেদিন শুরু করবেন সেদিনই Day ১। প্রতিদিন মূল পড়া, গণিত/মানসিক, বাংলা বিরচন, ৫টি শব্দ আর Extra; শুক্রবার রাতে সাপ্তাহিক পরীক্ষা।",
+            style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onPrimaryContainer,
+        )
+        Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.End) {
+            TextButton(onClick = onTomorrow) { Text("কাল থেকে") }
+            Button(onClick = onToday) { Text("আজ থেকে শুরু") }
         }
     }
 }

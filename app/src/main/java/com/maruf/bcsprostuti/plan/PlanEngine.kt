@@ -71,6 +71,8 @@ data class PlanInput(
     val routine: RoutinePlan? = null,
     /** Mistake-bank items due for review today. */
     val dueMistakes: Int = 0,
+    /** false = a routine is chosen but not started yet: no daily study tasks until the user taps "শুরু করুন". */
+    val rotation: Boolean = true,
 )
 
 data class PlannedSub(val title: String, val ref: String = "")
@@ -123,7 +125,7 @@ object PlanEngine {
             }
         }
 
-        if (input.routine == null) {
+        if (input.routine == null && input.rotation) {
         // ---- A. Vocabulary (mandatory) ----
         if (!open(Tracks.VOCAB) && k.vocabPerDay > 0) {
             val useSample = input.vocabRealIds.isEmpty()

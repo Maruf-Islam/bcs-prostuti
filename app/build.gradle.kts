@@ -75,6 +75,8 @@ abstract class BundleContentTask : DefaultTask() {
         src.walkTopDown()
             .filter { it.isFile && (it.extension == "json" || it.extension == "csv") }
             .filterNot { it.relativeTo(src).path.startsWith("_") }
+            // personal data stays out of the APK (it lives in the phone's database; shared builds stay clean)
+            .filterNot { it.relativeTo(src).path.startsWith("mistakes") }
             .forEach { f -> f.copyTo(File(out, "content/" + f.relativeTo(src).path), overwrite = true) }
         changelog.get().asFile.copyTo(File(out, "CHANGELOG.md"), overwrite = true)
     }

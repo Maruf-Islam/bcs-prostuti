@@ -53,6 +53,7 @@
             <intent-filter>
                 <action android:name="com.maruf.bcsprostuti.action.BACKUP" />
                 <action android:name="com.maruf.bcsprostuti.action.RESTORE" />
+                <action android:name="com.maruf.bcsprostuti.action.RESET_PROGRESS" />
             </intent-filter>
         </receiver>
     </application>

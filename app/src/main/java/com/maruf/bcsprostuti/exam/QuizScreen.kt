@@ -73,13 +73,16 @@ data class QuizUi(
     val startedAt: Long = 0,
 )
 
-class QuizViewModel(private val c: AppContainer, val mode: String, private val taskId: Long, private val subject: String?) : ViewModel() {
+class QuizViewModel(
+    private val c: AppContainer, val mode: String, private val taskId: Long, private val subject: String?,
+    private val topic: String? = null, private val exam: String? = null,
+) : ViewModel() {
     private val _ui = MutableStateFlow(QuizUi())
     val ui: StateFlow<QuizUi> = _ui
 
     init {
         viewModelScope.launch(Dispatchers.IO) {
-            val qs = c.exams.build(mode, subject)
+            val qs = c.exams.build(mode, subject, topic, exam)
             _ui.value = QuizUi(loading = false, questions = qs, startedAt = c.clock.millis())
         }
     }

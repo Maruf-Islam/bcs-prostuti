@@ -39,6 +39,15 @@ class SettingsViewModel(private val c: AppContainer) : ViewModel() {
         }
     }
 
+    fun resetProgress() {
+        viewModelScope.launch(Dispatchers.IO) {
+            c.settings.update { it.copy(routineStart = null) } // routine waits for "রুটিন শুরু করুন"
+            c.plan.resetProgress()
+            c.afterTaskChange()
+            message.value = "অগ্রগতি রিসেট হয়েছে — রুটিন শুরু করুন আজ ট্যাব থেকে"
+        }
+    }
+
     fun importFile(uri: Uri) {
         viewModelScope.launch(Dispatchers.IO) {
             message.value = runCatching {

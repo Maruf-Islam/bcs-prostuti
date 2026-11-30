@@ -45,6 +45,9 @@ data class ExamUi(
     val nextWeekly: LocalDate,
     val counts: List<Pair<String, Int>>,
     val attempts: List<ExamAttempt>,
+    /** (exam id, label, question count) for the প্রশ্নব্যাংক buttons. */
+    val banks: List<Triple<String, String, Int>> = emptyList(),
+    val quotes: Int = 0,
 )
 
 class ExamViewModel(private val c: AppContainer) : ViewModel() {
@@ -52,8 +55,8 @@ class ExamViewModel(private val c: AppContainer) : ViewModel() {
         c.db.content().observeQuestionCounts(),
         c.db.exams().observeFinished(),
         c.settings.knobs,
-        c.db.dayPlans().observeAll(),
-    ) { counts, attempts, k, _ ->
+        c.quotes.observe(),
+    ) { counts, attempts, k, quotes ->
         val today = LocalDate.ofEpochDay(c.plan.today())
         val examDay = DayOfWeek.of(k.weeklyExamDay)
         ExamUi(
@@ -61,16 +64,58 @@ class ExamViewModel(private val c: AppContainer) : ViewModel() {
             nextWeekly = today.with(TemporalAdjusters.nextOrSame(examDay)),
             counts = c.config.config.value.subjects.map { s -> s.name to (counts.firstOrNull { it.key == s.name }?.n ?: 0) },
             attempts = attempts,
+            banks = run {
+                val cfg = c.config.config.value
+                val metas = c.db.content().questionMeta()
+                listOf("all", "bcs", "petrobangla", "bcic").map { id ->
+                    Triple(id, com.maruf.bcsprostuti.bank.ExamFilter.label(id, cfg), metas.count { com.maruf.bcsprostuti.bank.ExamFilter.matches(it, id, cfg) })
+                }
+            },
+            quotes = quotes.size,
         )
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
 }
 
 @Composable
-fun ExamScreen(vm: ExamViewModel, onStartQuiz: (mode: String, taskId: Long, subject: String?) -> Unit) {
+fun ExamScreen(
+    vm: ExamViewModel,
+    onStartQuiz: (mode: String, taskId: Long, subject: String?) -> Unit,
+    onOpenBank: (exam: String) -> Unit = {},
+    onOpenQuotes: () -> Unit = {},
+) {
     val state by vm.ui.collectAsStateWithLifecycle()
     val ui = state ?: return
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 32.dp)) {
-        item { ScreenHeader("পরীক্ষা", "প্রতি শুক্রবার রাতে সাপ্তাহিক পরীক্ষা") }
+        item { ScreenHeader("পরীক্ষা", "প্রশ্নব্যাংক, সাপ্তাহিক পরীক্ষা ও উক্তি") }
+        item {
+            StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                Text("প্রশ্নব্যাংক", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+                Text("পরীক্ষা → বিষয় → টপিক ধরে সব প্রশ্ন, উত্তর ও ব্যাখ্যাসহ", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                ui.banks.chunked(2).forEach { row ->
+                    Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        row.forEach { (id, label, n) ->
+                            FilledTonalButton(onClick = { onOpenBank(id) }, modifier = Modifier.weight(1f).heightIn(min = 56.dp)) {
+                                androidx.compose.foundation.layout.Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                    Text(label, style = MaterialTheme.typography.titleSmall)
+                                    Text("${Bn.num(n)}টি", style = MaterialTheme.typography.labelSmall)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        item {
+            StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    androidx.compose.foundation.layout.Column(Modifier.weight(1f)) {
+                        Text("উক্তি", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+                        Text("লিখিত পরীক্ষার জন্য উক্তি ও অর্থ · ${Bn.num(ui.quotes)}টি", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                    Button(onClick = onOpenQuotes) { Text("খুলুন") }
+                }
+            }
+        }
         item {
             StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                 Text("সাপ্তাহিক পরীক্ষা", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
@@ -99,20 +144,6 @@ fun ExamScreen(vm: ExamViewModel, onStartQuiz: (mode: String, taskId: Long, subj
                         modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
                     )
                 }
-            }
-        }
-        item {
-            Text("প্রশ্নব্যাংক থেকে অনুশীলন", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(start = 24.dp, top = 16.dp, bottom = 4.dp))
-        }
-        items(ui.counts) { (name, n) ->
-            Row(
-                Modifier.fillMaxWidth().heightIn(min = 52.dp).padding(horizontal = 24.dp),
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Text(name, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
-                Text("${Bn.num(n)}টি", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                Spacer(Modifier.size(8.dp))
-                FilledTonalButton(onClick = { onStartQuiz(QuizMode.PRACTICE, 0, name) }, enabled = n > 0) { Text("অনুশীলন") }
             }
         }
         if (ui.attempts.isNotEmpty()) {

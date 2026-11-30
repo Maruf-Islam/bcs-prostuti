@@ -5,6 +5,7 @@ import android.content.pm.PackageManager
 import android.os.Build
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -86,6 +87,14 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var whatsNew by remember { mutableStateOf<String?>(null) }
+    // Opening screen: a random quote from the user's উক্তি list (skipped when there are none).
+    var splash by remember { mutableStateOf<com.maruf.bcsprostuti.quotes.Quote?>(null) }
+    var splashChecked by remember { mutableStateOf(false) }
+    LaunchedEffect(Unit) {
+        splash = withContext(Dispatchers.IO) { c.quotes.random() }
+        splashChecked = true
+        if (splash != null) { kotlinx.coroutines.delay(3500); splash = null }
+    }
 
     // Always come back to আজ when opened from a notification.
     LaunchedEffect(Unit) {
@@ -144,26 +153,68 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
             }
             composable("exams") {
                 val vm: ExamViewModel = viewModel(factory = viewModelFactory { initializer { ExamViewModel(c) } })
-                ExamScreen(vm, onStartQuiz = { mode, taskId, subject ->
-                    nav.navigate("quiz/$mode?taskId=$taskId&subject=${android.net.Uri.encode(subject ?: "")}")
-                })
+                ExamScreen(
+                    vm,
+                    onStartQuiz = { mode, taskId, subject ->
+                        nav.navigate("quiz/$mode?taskId=$taskId&subject=${android.net.Uri.encode(subject ?: "")}")
+                    },
+                    onOpenBank = { exam -> nav.navigate("bank/$exam") },
+                    onOpenQuotes = { nav.navigate("quotes") },
+                )
+            }
+            composable("quotes") {
+                val vm: com.maruf.bcsprostuti.quotes.QuotesViewModel =
+                    viewModel(factory = viewModelFactory { initializer { com.maruf.bcsprostuti.quotes.QuotesViewModel(c) } })
+                com.maruf.bcsprostuti.quotes.QuotesScreen(vm, onBack = { nav.popBackStack() })
+            }
+            composable(
+                "bank/{exam}?subject={subject}&topic={topic}",
+                arguments = listOf(
+                    navArgument("exam") { type = NavType.StringType },
+                    navArgument("subject") { type = NavType.StringType; defaultValue = "" },
+                    navArgument("topic") { type = NavType.StringType; defaultValue = "" },
+                ),
+            ) { e ->
+                val exam = e.arguments?.getString("exam") ?: "all"
+                val subject = e.arguments?.getString("subject")?.takeIf { it.isNotBlank() }
+                val topic = e.arguments?.getString("topic")?.takeIf { it.isNotBlank() }
+                val vm: com.maruf.bcsprostuti.bank.BankViewModel = viewModel(
+                    key = "bank-$exam-$subject-$topic",
+                    factory = viewModelFactory { initializer { com.maruf.bcsprostuti.bank.BankViewModel(c, exam, subject, topic) } },
+                )
+                val enc = { v: String -> android.net.Uri.encode(v) }
+                com.maruf.bcsprostuti.bank.BankScreen(
+                    vm,
+                    onBack = { nav.popBackStack() },
+                    onOpen = { name ->
+                        if (subject == null) nav.navigate("bank/$exam?subject=${enc(name)}")
+                        else nav.navigate("bank/$exam?subject=${enc(subject)}&topic=${enc(name)}")
+                    },
+                    onPractice = {
+                        nav.navigate("quiz/${QuizMode.PRACTICE}?taskId=0&subject=${enc(subject ?: "")}&topic=${enc(topic ?: "")}&exam=$exam")
+                    },
+                )
             }
             composable("mistakes") {
                 val vm: MistakeViewModel = viewModel(factory = viewModelFactory { initializer { MistakeViewModel(c) } })
                 MistakeScreen(vm, onStartReview = { taskId -> nav.navigate("quiz/${QuizMode.REVIEW}?taskId=$taskId") })
             }
             composable(
-                "quiz/{mode}?taskId={taskId}&subject={subject}",
+                "quiz/{mode}?taskId={taskId}&subject={subject}&topic={topic}&exam={exam}",
                 arguments = listOf(
                     navArgument("mode") { type = NavType.StringType },
                     navArgument("taskId") { type = NavType.LongType; defaultValue = 0L },
                     navArgument("subject") { type = NavType.StringType; defaultValue = "" },
+                    navArgument("topic") { type = NavType.StringType; defaultValue = "" },
+                    navArgument("exam") { type = NavType.StringType; defaultValue = "all" },
                 ),
             ) { e ->
                 val mode = e.arguments?.getString("mode") ?: QuizMode.PRACTICE
                 val taskId = e.arguments?.getLong("taskId") ?: 0L
                 val subject = e.arguments?.getString("subject")?.takeIf { it.isNotBlank() }
-                val vm: QuizViewModel = viewModel(factory = viewModelFactory { initializer { QuizViewModel(c, mode, taskId, subject) } })
+                val topic = e.arguments?.getString("topic")?.takeIf { it.isNotBlank() }
+                val exam = e.arguments?.getString("exam") ?: "all"
+                val vm: QuizViewModel = viewModel(factory = viewModelFactory { initializer { QuizViewModel(c, mode, taskId, subject, topic, exam) } })
                 QuizScreen(vm, onBack = { nav.popBackStack() })
             }
             composable("progress") {
@@ -179,7 +230,13 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
         }
     }
 
-    whatsNew?.let { text ->
+    splash?.let { q ->
+        androidx.compose.material3.Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
+            com.maruf.bcsprostuti.quotes.QuoteSplash(q, onDone = { splash = null })
+        }
+    }
+
+    whatsNew?.takeIf { splash == null && splashChecked }?.let { text ->
         AlertDialog(
             onDismissRequest = { whatsNew = null },
             title = { Text("নতুন কী — সংস্করণ ${Bn.digits(BuildConfig.VERSION_NAME)}") },

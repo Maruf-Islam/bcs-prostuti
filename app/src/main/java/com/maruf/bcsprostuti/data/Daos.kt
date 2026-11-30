@@ -11,6 +11,7 @@ import kotlinx.coroutines.flow.Flow
 data class MemoIndexRow(val id: String, val topicId: String, val sample: Boolean)
 data class VocabIndexRow(val id: String, val word: String, val sample: Boolean)
 data class CountRow(val key: String, val n: Int)
+data class QuestionMeta(val id: String, val subject: String, val topic: String, val source: String, val bcs: Int?, val confidence: String)
 
 @Dao
 interface ContentDao {
@@ -48,6 +49,10 @@ interface ContentDao {
     suspend fun mcqForSubjects(subjects: List<String>): List<Question>
 
     @Query("SELECT * FROM question WHERE options != '[]' AND confidence = 'high'") suspend fun allMcq(): List<Question>
+
+    @Query("SELECT id, subject, topic, source, bcs, confidence FROM question") suspend fun questionMeta(): List<QuestionMeta>
+
+    @Query("SELECT * FROM question WHERE id IN (:ids)") suspend fun questionsByIds(ids: List<String>): List<Question>
 
     @Query("SELECT subject AS `key`, COUNT(*) AS n FROM question GROUP BY subject")
     fun observeQuestionCounts(): Flow<List<CountRow>>
@@ -141,6 +146,7 @@ interface DayPlanDao {
     @Query("SELECT * FROM day_plan ORDER BY day") suspend fun all(): List<DayPlan>
     @Query("SELECT MIN(day) FROM day_plan") suspend fun firstDay(): Long?
     @Query("DELETE FROM day_plan") suspend fun clear()
+    @Query("DELETE FROM day_plan WHERE day = :day") suspend fun delete(day: Long)
 }
 
 @Dao
@@ -160,6 +166,7 @@ interface KvDao {
     @Upsert suspend fun put(entry: KvEntry)
     @Upsert suspend fun putAll(entries: List<KvEntry>)
     @Query("DELETE FROM kv WHERE `key` = :key") suspend fun remove(key: String)
+    @Query("DELETE FROM kv WHERE `key` LIKE :prefix || '%'") suspend fun removePrefix(prefix: String)
     @Query("SELECT * FROM kv") suspend fun all(): List<KvEntry>
     @Query("DELETE FROM kv") suspend fun clear()
 }

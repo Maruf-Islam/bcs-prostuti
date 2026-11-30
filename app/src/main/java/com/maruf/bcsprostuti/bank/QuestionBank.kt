@@ -1,0 +1,208 @@
+package com.maruf.bcsprostuti.bank
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilledTonalButton
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateMapOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.viewModelScope
+import com.maruf.bcsprostuti.AppContainer
+import com.maruf.bcsprostuti.content.AppConfig
+import com.maruf.bcsprostuti.core.Bn
+import com.maruf.bcsprostuti.data.Question
+import com.maruf.bcsprostuti.data.QuestionMeta
+import com.maruf.bcsprostuti.mistakes.Srs
+import com.maruf.bcsprostuti.ui.components.EmptyState
+import com.maruf.bcsprostuti.ui.components.StitchCard
+import com.maruf.bcsprostuti.ui.theme.BcsTheme
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.launch
+
+/** Which exam a question belongs to, for the বিসিএস / পেট্রোবাংলা / বিসিআইসি buttons ("all" = everything). */
+object ExamFilter {
+    const val ALL = "all"
+
+    fun matches(m: QuestionMeta, exam: String, cfg: AppConfig): Boolean = when (exam) {
+        ALL -> true
+        "bcs" -> m.bcs != null || cfg.examBodyOf(m.source)?.id == "bcs"
+        else -> cfg.examBodyOf(m.source)?.id == exam
+    }
+
+    fun label(exam: String, cfg: AppConfig): String =
+        if (exam == ALL) "সব প্রশ্ন" else cfg.examBodies.firstOrNull { it.id == exam }?.name ?: exam
+}
+
+data class BankUi(
+    val loading: Boolean = true,
+    val title: String = "",
+    /** (name, count) — subjects on the first level, topics on the second. */
+    val groups: List<Pair<String, Int>> = emptyList(),
+    val questions: List<Question> = emptyList(),
+    val bcsNumbers: List<Int> = emptyList(),
+)
+
+/** One VM for all three levels: exam → subject → topic → questions. */
+class BankViewModel(
+    private val c: AppContainer,
+    val exam: String,
+    val subject: String?,
+    val topic: String?,
+) : ViewModel() {
+    private val _ui = MutableStateFlow(BankUi())
+    val ui: StateFlow<BankUi> = _ui
+    val bcsFilter = MutableStateFlow<Int?>(null)
+
+    init {
+        viewModelScope.launch(Dispatchers.IO) {
+            val cfg = c.config.config.value
+            val metas = c.db.content().questionMeta().filter { ExamFilter.matches(it, exam, cfg) }
+            val inSubject = subject?.let { s -> metas.filter { it.subject == s } } ?: metas
+            val inTopic = topic?.let { t -> if (t == ALL_TOPICS) inSubject else inSubject.filter { it.topic == t } } ?: inSubject
+            val title = listOfNotNull(ExamFilter.label(exam, cfg), subject, topic?.takeIf { it != ALL_TOPICS }).joinToString(" › ")
+            _ui.value = when {
+                subject == null -> BankUi(
+                    false, title,
+                    cfg.subjects.map { s -> s.name to metas.count { it.subject == s.name } }.filter { it.second > 0 } +
+                        metas.filter { m -> cfg.subjects.none { it.name == m.subject } }.groupingBy { it.subject }.eachCount().toList(),
+                )
+                topic == null -> BankUi(
+                    false, title,
+                    listOf(ALL_TOPICS to inSubject.size) +
+                        inSubject.groupingBy { it.topic.ifBlank { "অন্যান্য" } }.eachCount().toList().sortedByDescending { it.second },
+                )
+                else -> {
+                    val qs = inTopic.map { it.id }.chunked(500).flatMap { c.db.content().questionsByIds(it) }
+                        .sortedWith(compareByDescending<Question> { it.bcs ?: 0 }.thenBy { it.id })
+                    BankUi(false, title, questions = qs, bcsNumbers = qs.mapNotNull { it.bcs }.distinct().sortedDescending())
+                }
+            }
+        }
+    }
+
+    companion object {
+        const val ALL_TOPICS = "সব টপিক"
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun BankScreen(
+    vm: BankViewModel,
+    onBack: () -> Unit,
+    onOpen: (String) -> Unit,
+    onPractice: () -> Unit,
+) {
+    val ui by vm.ui.collectAsStateWithLifecycle()
+    val bcs by vm.bcsFilter.collectAsStateWithLifecycle()
+    var hide by remember { mutableStateOf(false) }
+    Column(Modifier.fillMaxSize()) {
+        TopAppBar(
+            title = { Text(ui.title, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+            navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "ফিরে যান") } },
+            colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background),
+            windowInsets = WindowInsets(0, 0, 0, 0),
+        )
+        if (ui.loading) {
+            Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
+            return@Column
+        }
+        if (vm.topic == null) {
+            if (ui.groups.isEmpty()) EmptyState("এখনো প্রশ্ন নেই", "এই পরীক্ষার প্রশ্নগুলো যোগ হলে এখানে বিষয় ও টপিক অনুযায়ী দেখা যাবে।")
+            LazyColumn(contentPadding = PaddingValues(bottom = 32.dp)) {
+                items(ui.groups, key = { it.first }) { (name, n) ->
+                    Row(
+                        Modifier.fillMaxWidth().heightIn(min = 56.dp).clickable { onOpen(name) }.padding(horizontal = 20.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Text(name, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+                        Text("${Bn.num(n)}টি", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.secondary)
+                    }
+                    HorizontalDivider(Modifier.padding(horizontal = 20.dp), color = MaterialTheme.colorScheme.outlineVariant)
+                }
+            }
+            return@Column
+        }
+        val shown = ui.questions.filter { bcs == null || it.bcs == bcs }
+        Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text("${Bn.num(shown.size)}টি প্রশ্ন", style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
+            Text("উত্তর লুকান", style = MaterialTheme.typography.labelLarge)
+            Switch(checked = hide, onCheckedChange = { hide = it }, modifier = Modifier.padding(start = 6.dp))
+        }
+        Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp), horizontalArrangement = Arrangement.End) {
+            FilledTonalButton(onClick = onPractice, enabled = shown.isNotEmpty()) { Text("এই টপিকে অনুশীলন") }
+        }
+        if (ui.bcsNumbers.size > 1) {
+            LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                item { FilterChip(selected = bcs == null, onClick = { vm.bcsFilter.value = null }, label = { Text("সব") }) }
+                items(ui.bcsNumbers) { n ->
+                    FilterChip(selected = bcs == n, onClick = { vm.bcsFilter.value = n }, label = { Text("${Bn.num(n)}তম") })
+                }
+            }
+        }
+        LazyColumn(contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 40.dp)) {
+            items(shown, key = { it.id }) { q -> QuestionCard(q, hide) }
+        }
+    }
+}
+
+@Composable
+private fun QuestionCard(q: Question, hide: Boolean) {
+    val revealed = remember { mutableStateMapOf<String, Boolean>() }
+    val show = !hide || revealed[q.id] == true
+    val colors = BcsTheme.colors
+    StitchCard(Modifier.padding(vertical = 6.dp).clickable { revealed[q.id] = true }) {
+        if (q.source.isNotBlank()) Text(q.source, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.secondary)
+        Text(q.question, style = MaterialTheme.typography.titleSmall)
+        q.options.forEachIndexed { i, o ->
+            val right = show && o == q.answer
+            Text(
+                "${Srs.LETTERS.getOrElse(i) { "${i + 1}" }}. $o" + if (right) "  ✓" else "",
+                style = MaterialTheme.typography.bodyMedium,
+                color = if (right) colors.success else MaterialTheme.colorScheme.onSurface,
+            )
+        }
+        if (q.options.isEmpty() && show) Text("উত্তর: ${q.answer}", style = MaterialTheme.typography.bodyMedium, color = colors.success)
+        if (show && q.explanation.isNotBlank()) {
+            Text(q.explanation, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp))
+        }
+        if (!show) Text("উত্তর দেখতে ট্যাপ করুন", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary)
+        if (q.confidence == "low") Text("যাচাই করুন (বইয়ের উত্তর নিয়ে সন্দেহ)", style = MaterialTheme.typography.labelSmall, color = colors.orange)
+    }
+}

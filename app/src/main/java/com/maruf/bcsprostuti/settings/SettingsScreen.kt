@@ -68,6 +68,7 @@ fun SettingsScreen(vm: SettingsViewModel, onShowWhatsNew: () -> Unit) {
     var timeEdit by remember { mutableStateOf<Pair<String, LocalTime>?>(null) }
     var dateEdit by remember { mutableStateOf(false) }
     var routineDateEdit by remember { mutableStateOf(false) }
+    var confirmReset by remember { mutableStateOf(false) }
     var confirmRestore by remember { mutableStateOf<android.net.Uri?>(null) }
 
     val importLauncher = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { it?.let(vm::importFile) }
@@ -95,7 +96,7 @@ fun SettingsScreen(vm: SettingsViewModel, onShowWhatsNew: () -> Unit) {
                     vm.update { it.copy(routineId = if (v) "batch-precision-v4" else "", routineStart = it.routineStart ?: LocalDate.now().plusDays(1).toString()) }
                 }
                 if (k.routineId.isNotBlank()) {
-                    Row2("Day ১ শুরুর তারিখ", k.routineStartDay()?.let { Bn.date(LocalDate.ofEpochDay(it)) } ?: "ঠিক করা হয়নি") { routineDateEdit = true }
+                    Row2("Day ১ শুরুর তারিখ", k.routineStartDay()?.let { Bn.date(LocalDate.ofEpochDay(it)) } ?: "এখনো শুরু হয়নি") { routineDateEdit = true }
                 }
                 Text(
                     "রুটিন চালু থাকলে প্রতিদিনের তালিকা রুটিন থেকে আসে; প্রতিটি অংশ টিক দিলে তবেই পরের দিনেরটা আসে। রুটিন বন্ধ করলে সাধারণ ঘূর্ণন (মুখস্থ টপিক, গ্রামার, অধ্যায়) চলবে।",
@@ -192,6 +193,7 @@ fun SettingsScreen(vm: SettingsViewModel, onShowWhatsNew: () -> Unit) {
             Section("অ্যাপ") {
                 Row2("সংস্করণ", Bn.digits(BuildConfig.VERSION_NAME)) { onShowWhatsNew() }
                 Row2("সব সেটিংস ডিফল্টে ফেরান", "") { vm.resetDefaults() }
+                Row2("অগ্রগতি রিসেট (দিন, টাস্ক, স্কোর)", "") { confirmReset = true }
             }
             LotusDivider(Modifier.padding(horizontal = 40.dp, vertical = 12.dp))
         }
@@ -254,6 +256,16 @@ fun SettingsScreen(vm: SettingsViewModel, onShowWhatsNew: () -> Unit) {
                 DatePicker(state)
             }
         }
+    }
+
+    if (confirmReset) {
+        AlertDialog(
+            onDismissRequest = { confirmReset = false },
+            title = { Text("অগ্রগতি রিসেট করবেন?") },
+            text = { Text("সব দিনের হিসাব, টাস্ক, রুটিনের অবস্থান ও পরীক্ষার স্কোর মুছে যাবে। প্রশ্নব্যাংক, ভুল প্রশ্ন, উক্তি ও সেটিংস থাকবে। রুটিন আবার Day ১ থেকে শুরু করতে হবে।") },
+            confirmButton = { TextButton(onClick = { vm.resetProgress(); confirmReset = false }) { Text("রিসেট") } },
+            dismissButton = { TextButton(onClick = { confirmReset = false }) { Text("বাতিল") } },
+        )
     }
 
     confirmRestore?.let { uri ->

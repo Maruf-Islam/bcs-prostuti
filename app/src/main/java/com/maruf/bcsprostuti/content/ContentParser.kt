@@ -113,6 +113,7 @@ sealed interface ParsedFile {
 
     data class Config(val text: String) : ParsedFile
     data class Routine(val text: String, val doc: RoutineDoc) : ParsedFile
+    data class Quotes(val items: List<com.maruf.bcsprostuti.quotes.Quote>) : ParsedFile
     data class Mistakes(val items: List<MistakeItem>, val skipped: Int = 0, val problems: List<String> = emptyList()) : ParsedFile
     data class Unsupported(val reason: String) : ParsedFile
 }
@@ -159,6 +160,9 @@ object ContentParser {
             schema.startsWith("bcs-content") -> parseContent(listIdFor(fileName), json.decodeFromJsonElement(ContentJson.serializer(), obj), subjectIdByName)
             schema.startsWith("bcs-routine") -> runCatching { ParsedFile.Routine(text, RoutineDoc.parse(text)) }
                 .getOrElse { ParsedFile.Unsupported("রুটিন ফাইল পড়া যায়নি: ${it.message?.take(120)}") }
+            schema.startsWith("bcs-quotes") -> runCatching {
+                ParsedFile.Quotes(json.decodeFromJsonElement(com.maruf.bcsprostuti.quotes.QuotesFile.serializer(), obj).quotes)
+            }.getOrElse { ParsedFile.Unsupported("উক্তির ফাইল পড়া যায়নি") }
             schema.startsWith("bcs-toc") -> ParsedFile.Content() // a book's table of contents: ingestion bookkeeping only
             schema.startsWith("bcs-backup") -> ParsedFile.Unsupported("এটি ব্যাকআপ ফাইল — সেটিংস → রিস্টোর ব্যবহার করুন")
             listOf("questions", "mistakes", "items").any { k -> isMistakeArray(obj[k]) } ->

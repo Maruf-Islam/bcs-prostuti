@@ -46,7 +46,7 @@ class ExamRepository(
         return names.ifEmpty { cfg.subjects.map { it.name }.toSet() }
     }
 
-    suspend fun build(mode: String, subject: String?): List<QuizQuestion> {
+    suspend fun build(mode: String, subject: String?, topic: String? = null, exam: String? = null): List<QuizQuestion> {
         val k = settings.current()
         val rnd = Random(clock.millis())
         val now = Instant.ofEpochMilli(clock.millis())
@@ -57,8 +57,13 @@ class ExamRepository(
             }
             QuizMode.REVIEW -> QuizBuilder.review(db.mistakes().all().filter { Srs.isDue(it, now) }, k.mistakeReviewPerDay.coerceAtLeast(5), rnd)
             else -> {
-                val bank = if (subject.isNullOrBlank()) db.content().allMcq() else db.content().mcqForSubjects(listOf(subject))
-                QuizBuilder.practice(bank, 20, rnd)
+                val cfg = configRepo.config.value
+                val ids = db.content().questionMeta().filter { m ->
+                    m.confidence == "high" && (subject.isNullOrBlank() || m.subject == subject) &&
+                        (topic.isNullOrBlank() || topic == com.maruf.bcsprostuti.bank.BankViewModel.ALL_TOPICS || m.topic == topic) &&
+                        com.maruf.bcsprostuti.bank.ExamFilter.matches(m, exam ?: com.maruf.bcsprostuti.bank.ExamFilter.ALL, cfg)
+                }.map { it.id }
+                QuizBuilder.practice(ids.chunked(500).flatMap { db.content().questionsByIds(it) }, 30, rnd)
             }
         }
     }

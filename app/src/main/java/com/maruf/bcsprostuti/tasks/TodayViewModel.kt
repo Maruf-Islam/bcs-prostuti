@@ -61,6 +61,8 @@ data class TodayUi(
     val redDays: Int,
     /** "Batch Precision · সপ্তাহ ৩ · Day ৫ — বাংলা ব্যাকরণ" while a routine is active. */
     val routineLabel: String? = null,
+    /** A routine is chosen but Day 1 hasn't started: show "রুটিন শুরু করুন". */
+    val routineWaiting: Boolean = false,
 ) {
     val complete: Boolean get() = if (mandatoryTotal > 0) mandatoryDone >= mandatoryTotal else total > 0 && done >= total
     val isEmpty: Boolean get() = total == 0
@@ -151,6 +153,7 @@ class TodayViewModel(private val c: AppContainer) : ViewModel() {
             loadSuggestion = c.plan.loadSuggestion(records, day),
             closeOut = closeOut,
             redDays = k.overdueRedDays,
+            routineWaiting = c.plan.routineWaiting(),
             routineLabel = c.plan.routinePosition()?.let { (plan, idx) ->
                 val (w, d) = plan.days[idx]
                 "সপ্তাহ ${com.maruf.bcsprostuti.core.Bn.num(w.week)} · Day ${com.maruf.bcsprostuti.core.Bn.num(d.day)} — ${w.title}"
@@ -171,6 +174,10 @@ class TodayViewModel(private val c: AppContainer) : ViewModel() {
     }
 
     fun startCatchUp() = act { c.plan.startCatchUpToday() }
+    fun startRoutine(inDays: Int) = act {
+        c.plan.startRoutine(c.plan.today() + inDays)
+        c.alarms.scheduleAll(c.settings.current(), c.clock.millis())
+    }
     fun pinForTomorrow(taskId: Long?) = act { c.plan.pinForTomorrow(taskId) }
     fun acceptLoad(s: LoadSuggestion) = act { c.plan.applyLoadSuggestion(s) }
     fun dismissLoad() = act { c.plan.dismissLoadSuggestion() }

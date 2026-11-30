@@ -92,12 +92,13 @@ class PlanRepository(
             .mapValues { (_, list) -> list.map { ChapterRef(it.id, it.title, it.pageStart, it.pageEnd) } }
 
         val routine = activeRoutine(knobs, today, tracks)
-        val mode = routine?.let { "routine:${it.doc.id}@${knobs.routineStart}" } ?: MODE_ROTATION
+        val waiting = routine == null && knobs.routineId.isNotBlank() && (knobs.routineStartDay()?.let { today < it } ?: true)
+        val mode = routine?.let { "routine:${it.doc.id}@${knobs.routineStart}" } ?: if (waiting) MODE_WAITING else MODE_ROTATION
         val prevMode = kv.get(KEY_MODE)?.value ?: MODE_ROTATION
         var trackMap = tracks
         if (prevMode != mode) {
             // Leaving a mode: retire its open tasks so they don't haunt the বকেয়া list forever.
-            tasks.archiveOpen(if (prevMode == MODE_ROTATION) TaskType.ROTATION_TYPES else TaskType.ROUTINE_TYPES)
+            if (prevMode != MODE_WAITING) tasks.archiveOpen(if (prevMode == MODE_ROTATION) TaskType.ROTATION_TYPES else TaskType.ROUTINE_TYPES)
             if (routine != null) {
                 // (Re)starting a routine: every slot begins at Day 1.
                 val reset = RoutinePlan.SLOTS.map { TrackState(Tracks.routine(it)) }
@@ -115,7 +116,7 @@ class PlanRepository(
                 today = today, knobs = knobs, config = cfg, openTrackKeys = openNow, tracks = trackMap,
                 vocabRealIds = real, vocabSampleIds = sample, vocabWords = vocab.associate { it.id to it.word },
                 vocabReviewOrder = reviewOrder, memoItems = memo, chapters = chapters,
-                catchUp = false, routine = routine, dueMistakes = due,
+                catchUp = false, routine = routine, dueMistakes = due, rotation = !waiting,
             ),
         )
         insertPlanned(today, out.tasks, startOrder = 0)
@@ -178,6 +179,44 @@ class PlanRepository(
         val open = tasks.openForTrack(Tracks.routine(RoutinePlan.SLOT_MAIN))
         val idx = open?.cursorValue ?: (db.tracks().get(Tracks.routine(RoutinePlan.SLOT_MAIN))?.cursor ?: 0)
         return plan to idx.coerceIn(0, plan.size - 1)
+    }
+
+    /** True while a routine is chosen but its Day 1 hasn't been set / reached ("রুটিন শুরু করুন" card). */
+    suspend fun routineWaiting(): Boolean {
+        val k = settings.current()
+        return k.routineId.isNotBlank() && (k.routineStartDay()?.let { today() < it } ?: true)
+    }
+
+    /** "রুটিন শুরু করুন": Day 1 = [day]. If that is today, today's list is rebuilt right away. */
+    suspend fun startRoutine(day: Long) {
+        settings.update { it.copy(routineStart = java.time.LocalDate.ofEpochDay(day).toString()) }
+        if (day <= today()) rebuildToday()
+    }
+
+    /** Drop today's plan and untouched tasks, then plan today again (keeps anything already ticked). */
+    suspend fun rebuildToday() {
+        mutex.withLock {
+            db.withTransaction {
+                val today = today()
+                val drop = tasks.parentsOnDay(today).filter { t ->
+                    t.createdDay == today && t.status == TaskStatus.OPEN && tasks.children(t.id).none { it.status == TaskStatus.DONE }
+                }
+                if (drop.isNotEmpty()) tasks.deleteWithChildren(drop.map { it.id })
+                db.dayPlans().delete(today)
+            }
+        }
+        ensureToday()
+    }
+
+    /** "অগ্রগতি রিসেট": forget days, tasks, cursors and exam scores. Content, mistakes and settings stay. */
+    suspend fun resetProgress() {
+        mutex.withLock {
+            db.withTransaction {
+                tasks.clear(); db.dayPlans().clear(); db.tracks().clear(); db.exams().clear(); db.vocabProgress().clear()
+                kv.removePrefix("plan.")
+            }
+        }
+        ensureToday()
     }
 
     // ---------------- Ticking ----------------
@@ -314,6 +353,7 @@ class PlanRepository(
         const val KEY_MODE = "plan.mode"
         const val KEY_ROUTINE_DONE = "plan.routineFinished"
         const val MODE_ROTATION = "rotation"
+        const val MODE_WAITING = "waiting"
         const val KEY_CLOSEOUT_DAY = "plan.closeOutDay"
         const val KEY_LOAD_DISMISSED_UNTIL = "plan.loadSuggestionDismissedUntil"
 
