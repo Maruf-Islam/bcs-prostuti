@@ -1,0 +1,1545 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch34",
+ "questions": [
+  {
+   "id": "expert-ch34-0491-02",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Just now he --- his dinner but he says he will see when he is finished. (Choose the correct one)",
+   "options": [
+    "Is having",
+    "has had",
+    "was having",
+    "had"
+   ],
+   "answer": "has had",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৩",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch34-0491-03",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "I have been living in Dhaka --- 2000.",
+   "options": [
+    "since",
+    "from",
+    "after",
+    "till"
+   ],
+   "answer": "since",
+   "explanation": "সালের নাম উল্লেখ থাকলে তা নির্দিষ্ট সময় বুঝায় তাই এর পূর্বে since বসে। https://www.youtube.com/c/ExpertEnglishA পরবতীর্ পৃষ্ঠা থেকে বিস্তারিত আলোচনা শুরু এবং Suggestion যে পরিক্ষার যে Topic গুলো বেশি পড়তে হবে- 3, 5, 6, 8, 10, 11, 12, 15, 17, 19 4, 6, 7-10, 12, 14-16, 18, 20 1, 3, 4, 6, 10-15, 17-20 1-9, 11-14, 16, 18, 20 BCS প্রশ্নসমূহ-",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৩",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch34-0491-04",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Julia has been ill --- three months. ( জুলিয়া তিন মাস যাবৎ অসুস্থ )",
+   "options": [
+    "since",
+    "about",
+    "in",
+    "for"
+   ],
+   "answer": "for",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৩",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch34-0491-05",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "He/She has been ill --- Friday last. ( সে গত শুক্রবার হতে অসুস্থ হয়েছে )",
+   "options": [
+    "from",
+    "since",
+    "on",
+    "at"
+   ],
+   "answer": "since",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৩",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch34-0491-06",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Identify the correct sentence? ( গতকাল সে বাড়িতে গেল )",
+   "options": [
+    "Yesterday, he has gone home.",
+    "Yesterday, he did gone home.",
+    "Yesterday, he had gone home.",
+    "Yesterday, he went home."
+   ],
+   "answer": "Yesterday, he went home.",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৩",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch34-0491-07",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "The police --- informed yesterday.",
+   "options": [
+    "is",
+    "are",
+    "was",
+    "were"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৩",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-ch34-0492-01",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Tense means –",
+   "options": [
+    "Action",
+    "Speed",
+    "Time",
+    "Verb"
+   ],
+   "answer": "Time",
+   "explanation": "",
+   "source": "যঃবিঃবিঃপ্রঃ ( F , বাণিজ্য) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0492-02",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "The tense of a verb is mainly related to:",
+   "options": [
+    "Time",
+    "person",
+    "place",
+    "degree"
+   ],
+   "answer": "Time",
+   "explanation": "",
+   "source": "বহিরাগমন ও পাসপোর্ট অধিদপ্তরের সহকারী পরিচালক-১৪, কর্মসংস্থান ব্যাংক ডেটা এন্ট্রি অপারেটর)-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0492-04",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "There are --- types of present tense.",
+   "options": [
+    "Three",
+    "Four",
+    "Five",
+    "Six"
+   ],
+   "answer": "Four",
+   "explanation": "",
+   "source": "NSI (অফিস সহা. ও ডেসপাচ রাইডার) ১০ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0493-08",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "I --- tennis every Sunday morning.",
+   "options": [
+    "playing",
+    "play",
+    "am played",
+    "am play"
+   ],
+   "answer": "play",
+   "explanation": "",
+   "source": "প্রতিরক্ষা মন্ত্রনা. মিলিটারি ইঞ্জি. সার্ভিসেসের স্টোরম্যান ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0493-12",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Rabindranath’s stories often--- surprise endings .",
+   "options": [
+    "had",
+    "have",
+    "has",
+    "have had"
+   ],
+   "answer": "have",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( D) ০০-০১, প্রাক-প্রাথমিক সহ: শিক্ষক-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0493-10",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "I --- twenty kilometers to work every day. ( আমি কাজের উদ্দেশ্যে প্রতিদিন বিশ মাইল ভ্রমন করি )",
+   "options": [
+    "make",
+    "do",
+    "commute",
+    "go"
+   ],
+   "answer": "commute",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0493-13",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Selim is absent because he --- a cold.",
+   "options": [
+    "is having",
+    "have",
+    "will have",
+    "has"
+   ],
+   "answer": "has",
+   "explanation": "",
+   "source": "বিআরটি’র মোটরযান পরিদর্শক -১৭ , খাদ্য ও দুযোর্গ ব্যবস্থাপনা মন্ত্রণালয়ের অধীনে প্রকল্প বাস্তবায়ন কর্মকর্তা-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0494-14",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Find out the tense of the sentence. Let it be done. ( এটা করতে দাও )",
+   "options": [
+    "Present Ind.",
+    "Present continuous",
+    "Present perfect",
+    "None of them"
+   ],
+   "answer": "Present Ind.",
+   "explanation": "",
+   "source": "রাঃবিঃ (ভুগোল) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0494-16",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Charity (to begin) --- at home. (উদারতা/ দানশীলতা ঘর থেকে শুরু হয়)",
+   "options": [
+    "is beginning",
+    "began",
+    "begins",
+    "has begun"
+   ],
+   "answer": "begins",
+   "explanation": "",
+   "source": "১০তম শিক্ষক নিবন্ধন-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0494-17",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "He --- up at 7 O’clock every morning. ( সে প্রতিদিন সকাল ৭টায় ঘুম হতে উঠে )",
+   "options": [
+    "got",
+    "getting",
+    "get",
+    "gets"
+   ],
+   "answer": "gets",
+   "explanation": "always, often, ইত্যাদি adverb গুলো main verb এর পূর্বে বসে তাই b সঠিক এবং c ভুল।",
+   "source": "রাঃবিঃ গণযোগাযোগ-০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0494-15",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Find out the tense of the sentence. It is interesting. ( এটা আনন্দদায়ক )",
+   "options": [
+    "Present Ind.",
+    "Present continuous",
+    "Present perfect",
+    "None of them"
+   ],
+   "answer": "Present Ind.",
+   "explanation": "",
+   "source": "রাঃবিঃ (ভূগোল) ০৬-০৭ , (F১) ১২-১৩, হাঃদাঃবিঃপ্রঃবিঃ ( A ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0494-18",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Refrigerating meat --- bacterial growth. ক করু Fill in the blank. ন",
+   "options": [
+    "to retard",
+    "retard",
+    "retards",
+    "retarded"
+   ],
+   "answer": "retards",
+   "explanation": "",
+   "source": "চঃবিঃ (G) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0494-19",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Karim --- to school regularly.",
+   "options": [
+    "goes",
+    "had gone",
+    "went",
+    "going"
+   ],
+   "answer": "goes",
+   "explanation": "",
+   "source": "পানি উন্নয়ন বোর্ড অফিস সহায়ক- ০৫, কৃষি সম্প্রসারণ অধি. সহ. কৃষি কর্মকর্তা -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0495-20",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "The example of present progressive is -- --",
+   "options": [
+    "Walking is a good exercise.",
+    "He was reading a book.",
+    "You have had your meal.",
+    "They are gossiping."
+   ],
+   "answer": "They are gossiping.",
+   "explanation": "",
+   "source": "প্রতিরক্ষা মন্ত্রণালয়ের সিভিলিয়ান স্টাফ অফিসার-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0495-25",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "The population of the earth is increasing at a tremendous rate and --- out of control.",
+   "options": [
+    "They have become",
+    "are soon going to be",
+    "soon will be",
+    "why it will be"
+   ],
+   "answer": "are soon going to be",
+   "explanation": "",
+   "source": "রাঃবিঃ (B) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0495-24",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Apparently , Suchi --- married in May but she hasn’t invited me !",
+   "options": [
+    "is getting",
+    "gets",
+    "will get",
+    "will have get"
+   ],
+   "answer": "is getting",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0495-27",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "The baby --- because it is hungry now.",
+   "options": [
+    "is crying",
+    "cries",
+    "is",
+    "are"
+   ],
+   "answer": "is crying",
+   "explanation": "",
+   "source": "অর্থ মন্ত্রণালয়ের অধীনে প্রশাসনিক কর্মকর্তা-০৪, পরিসংখ্যান বু্যরো. (চেইনম্যান) ১৬ অক্টো. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0496-28",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "My Friends --- the Pyramids. ( আমার বন্ধুরা কখনো পিরামিড দেখেনি )",
+   "options": [
+    "has never seen",
+    "have never seen",
+    "never seen",
+    "already has been arriving"
+   ],
+   "answer": "have never seen",
+   "explanation": "",
+   "source": "পূবালী ব্যাংক অফিসার ২০০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0496-30",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "He --- out just now. (এইমাত্র সে বাইরে গেছে )",
+   "options": [
+    "went",
+    "goes",
+    "has gone",
+    "went away"
+   ],
+   "answer": "has gone",
+   "explanation": "",
+   "source": "রাঃবিঃ (মার্কেটিং) ০৮-০৯, উপসহকারী প্রকৌশলী (সিভিল) -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0496-32",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "I --- him only one letter up to now.",
+   "options": [
+    "sent",
+    "have sent",
+    "shall send",
+    "had sent"
+   ],
+   "answer": "have sent",
+   "explanation": "",
+   "source": "পিএসসি’র সহকারি পরিচালক -০৬, জাঃকঃকাঃনঃইঃবিঃ ( ক) ১৫-১৬, হুবহু কমন প্রশ্ন: প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (৪র্থ ধাপ) ১৯, সেট নম্বর: ৮৪৩৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0496-33",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "The leaders of the two countries --- an ক agreement to avoid future conflicts. ন",
+   "options": [
+    "have recently reach",
+    "recently reach",
+    "have reached recently",
+    "have recently reached"
+   ],
+   "answer": "have recently reached",
+   "explanation": "",
+   "source": "IFIC করু Bank MTO-১৩, এই নিয়মে হুবহু কমন প্রশ্ন: FBSTA-২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0496-35",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Which one is present perfect tense? A I am walking.",
+   "options": [
+    "I",
+    "have",
+    "been",
+    "walking."
+   ],
+   "answer": "walking.",
+   "explanation": "",
+   "source": "NBR এর সহকারী রাজস্ব কর্মকতার্-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0496-36",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "He --- to Chicago just a few months ago.",
+   "options": [
+    "moved",
+    "had moved",
+    "would move",
+    "has moved"
+   ],
+   "answer": "has moved",
+   "explanation": "",
+   "source": "গণমাধ্যম ইনস্টিটিউটের সহকারী পরিচালক ০৩, রাঃবিঃ ( E ১ ) ১৭- ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0496-37",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "The tense of verb in the sentence -I have done my duty . ( আমি আমার কর্তব্য পালন করিয়াছি)",
+   "options": [
+    "Present indefinite",
+    "Present perfect",
+    "Past perfect",
+    "Past indefinite"
+   ],
+   "answer": "Present perfect",
+   "explanation": "",
+   "source": "পরিবার পরিকল্পনা অধিদপ্তর হিস্বরক্ষক/গুদাম রক্ষক/কোষাধ্যক্ষ-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0497-38",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "I have --- my supper.",
+   "options": [
+    "has",
+    "will have",
+    "had",
+    "having"
+   ],
+   "answer": "had",
+   "explanation": "প্রশ্নের have এরপর উত্তর হিসেবে main verb এর V 3 (had) বসেছে; প্রশ্নের have হচ্ছে auxiliary verb আর option ( c) এর had হলো main verb যার অর্থ খাবার গ্রহণ করা/খাওয়া। [ Have (V1) -had (V2) -had (V3) ]",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রণালয়ের উপ-সহকারী প্রকৌ. (সিভিল)-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0497-41",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "He --- here since Christmas. ( ক্রিসমাসের পর থেকে সে এখানে আসেনি)",
+   "options": [
+    "has not",
+    "has",
+    "has not been",
+    "had"
+   ],
+   "answer": "has not been",
+   "explanation": "",
+   "source": "জঃবিঃ (E) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0497-43",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Everything is going well. We --- any problems so far.",
+   "options": [
+    "didn’t have",
+    "don’t have",
+    "haven’t had",
+    "won’t have"
+   ],
+   "answer": "haven’t had",
+   "explanation": "",
+   "source": "কুঃবিঃ (A) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0497-44",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Do you like Paris? I don’t know. I --- there .",
+   "options": [
+    "never went",
+    "didn’t go",
+    "never gone",
+    "haven’t been"
+   ],
+   "answer": "haven’t been",
+   "explanation": "",
+   "source": "ইঃবিঃ (Law) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0497-42",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "I --- to a foreign country. ( আমি কখনো বাইরের দেশে যাইনি)",
+   "options": [
+    "was never been",
+    "am never gone",
+    "have never been",
+    "am never been"
+   ],
+   "answer": "have never been",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ‘ঘ’ ইউনিট (বাতিলকৃত) ২০১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0497-45",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "I’m afraid I am not hungry. I’ve --- eaten Lunch.",
+   "options": [
+    "yet",
+    "still",
+    "already",
+    "ever"
+   ],
+   "answer": "already",
+   "explanation": "আমি ভীত, আমি ক্ষুধার্ত নই। (কারণ) আমি ইতিমধ্যে দুপুরে খেয়েছি। এই যুক্তিতে সঠিক অর্থ প্রদানে উত্তর already since/for + সময়বাচক শব্দ থাকলে বাক্যটি present since/for + সময়বাচক শব্দ MCQ গুলো বুঝে বুঝে পড়–ন-",
+   "source": "চঃবিঃ (G) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0498-49",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "They ---- their reports yet.",
+   "options": [
+    "didn’t",
+    "write",
+    "have",
+    "written"
+   ],
+   "answer": "written",
+   "explanation": "",
+   "source": "চঃবিঃ ( H ১ & H ২ ) ১২- ১৩, রাজশাহী কৃষি উন্নয়ন ব্যাংক (কোষাধ্যক্ষ)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0498-54",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "The train --- late three times this week. ( ট্রেনটি এই সপ্তাহে তিনবার দেরি করেছে)",
+   "options": [
+    "is",
+    "has been",
+    "have been",
+    "is being"
+   ],
+   "answer": "has been",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (A) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0499-55",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Jesmin has lost her passport again. It is the 2 nd time this ---.",
+   "options": [
+    "has happened",
+    "happens",
+    "happened",
+    "had happened"
+   ],
+   "answer": "has happened",
+   "explanation": "",
+   "source": "জঃবিঃ (C) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0499-56",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "We --- about this matter: it is useless to go on discussing.",
+   "options": [
+    "spoke",
+    "had spoken",
+    "have spoken",
+    "are speaking"
+   ],
+   "answer": "have spoken",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (F) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0499-58",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Rangpur city is very different now. It -- - a lot.",
+   "options": [
+    "changes",
+    "had changed",
+    "changed",
+    "has changed"
+   ],
+   "answer": "has changed",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ (C) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0499-64",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Choose the correct sentence?",
+   "options": [
+    "He lives here for five months.",
+    "He has been living here for five months.",
+    "He live here for five months.",
+    "He is living here for five months."
+   ],
+   "answer": "He has been living here for five months.",
+   "explanation": "",
+   "source": "প্রাক-প্রাথমিক সহকারী শিক্ষক (ফেনী)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0499-61",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "How many times --- not to do that? ( কত বার তোমাকে বলেছি সেটা না করতে?)",
+   "options": [
+    "have I told you",
+    "have I told",
+    "haven’t told",
+    "I told you"
+   ],
+   "answer": "have I told you",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (A) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0499-62",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "How many times --- you? Turn that music down.",
+   "options": [
+    "do I tell you",
+    "am I telling you",
+    "have I told you",
+    "Have I been telling you"
+   ],
+   "answer": "have I told you",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) ১১-১২, জাঃবিঃ (A৩) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0499-66",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "নিচের কোনটি শুদ্ধ বাক্য?",
+   "options": [
+    "They are digging the canal for a week.",
+    "They had dug the canal for a week.",
+    "They dig the canal for week.",
+    "They have been digging the canal for a week."
+   ],
+   "answer": "They have been digging the canal for a week.",
+   "explanation": "",
+   "source": "প্রাক-প্রাথ. বিদ্যালয় সহ. শি. (যমুনা)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0500-67",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Choose the correct sentence:",
+   "options": [
+    "He has been absent from Friday.",
+    "He has been absent since Friday.",
+    "He is absent since Friday.",
+    "He was absent since Friday."
+   ],
+   "answer": "He has been absent since Friday.",
+   "explanation": "",
+   "source": "প্রাথমিক ও গণশিক্ষা বিভাগে সহকারী পরিচালক-০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0500-72",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "I have been living in Dhaka ---- 2000.",
+   "options": [
+    "since",
+    "from",
+    "after",
+    "till"
+   ],
+   "answer": "since",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯২",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch34-0500-73",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "A decade is period of:",
+   "options": [
+    "five years",
+    "ten years",
+    "twelve years",
+    "twenty years"
+   ],
+   "answer": "ten years",
+   "explanation": "",
+   "source": "রাঃবিঃ ( A ২ ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0500-74",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "‘ সকাল থেকে বৃষ্টি হচ্ছে’ এর ইংরেজি কোনটি?",
+   "options": [
+    "It is raining since morning.",
+    "It has been raining since morning.",
+    "It has been raining from morning.",
+    "It is raining for morning."
+   ],
+   "answer": "It has been raining since morning.",
+   "explanation": "",
+   "source": "১২ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়-২)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0500-70",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "How long --- English?",
+   "options": [
+    "have you learnt",
+    "do you learn",
+    "have you been learning",
+    "are you learning"
+   ],
+   "answer": "have you been learning",
+   "explanation": "",
+   "source": "Bangladesh Bank-১০ , চঃবিঃ (E) ০৮-০৯, (I) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0500-75",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "The correct translation of “ সকাল থেকে গুড়ি গুড়ি বৃষ্টি হচ্ছে ” is-",
+   "options": [
+    "It is raining from morning.",
+    "It has been raining from morning.",
+    "It has been drizzling since morning.",
+    "It is drizzling since morning."
+   ],
+   "answer": "It has been drizzling since morning.",
+   "explanation": "",
+   "source": "রাঃবিঃ (E-odd), ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0500-76",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Find out the correct sentence.",
+   "options": [
+    "It is raining since four days.",
+    "It has been raining for four days.",
+    "It is raining for four days.",
+    "It has been raining since four day."
+   ],
+   "answer": "It has been raining for four days.",
+   "explanation": "",
+   "source": "প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণা. উপ-সহ. পরিচালক- ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0501-77",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Rahim has been working ---.",
+   "options": [
+    "from morning",
+    "since morning",
+    "by morning",
+    "for morning"
+   ],
+   "answer": "since morning",
+   "explanation": "নির্দিষ্ট সময়ের পূর্বে since আর ব্যাপক সময়ের পূর্বে for বসে।",
+   "source": "ঢাকা পানি সরবরাহ ও পয়ঃনিষ্কাশন কতৃর্পক্ষ ( WASA )-এর উপ- সহকারী প্রকৌশলী (সিভিল)-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0501-78",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Julia has been ill --- three months. ( জুলিয়া তিন মাস যাবৎ অসুস্থ )",
+   "options": [
+    "since",
+    "about",
+    "in",
+    "for"
+   ],
+   "answer": "for",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৩",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch34-0501-79",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "He/She has been ill --- Friday last. ( সে গত শুক্রবার হতে অসুস্থ হয়েছে )",
+   "options": [
+    "from",
+    "since",
+    "on",
+    "at"
+   ],
+   "answer": "since",
+   "explanation": "",
+   "source": "বাংলাদেশ প্রতিযোগিতা কমিশনের বিভিন্ন পদ ১৯, কমন প্রশ্ন: সংস্কৃতি বিষয়ক মন্ত্রনালয়ের প্রত্নতত্ত্ব অধিদপ্তরের এস্টিমেটর ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0501-82",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Choose the correct sentence-",
+   "options": [
+    "It rained last night.",
+    "It rains last night.",
+    "It will rain last night.",
+    "It rain last night."
+   ],
+   "answer": "It rained last night.",
+   "explanation": "বাক্যে past indefinite tense indicator last night থাকাতে সঠিক বাক্যেটিতে verb- এর past form বসবে।",
+   "source": "১৪ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়-২) ২০১৭, হুবহু কমন প্রশ্ন: ১৫তম শিক্ষা নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়-২)- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0501-80",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "সে এক সপ্তাহ যাবৎ অসুস্থ।",
+   "options": [
+    "He has been ill since a week.",
+    "He has been ill a week.",
+    "He has been ill for a week.",
+    "He has been during a week."
+   ],
+   "answer": "He has been ill for a week.",
+   "explanation": "Present perfect continuous tense- এ period of time বুঝালে for এবং point of time বুঝালে since ব্যবহৃত হয়। এক সপ্তাহ যাবৎ কথাটি period of time- কে নির্দেশ করে ফলে সঠিক উত্তর c.",
+   "source": "১১তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল/সমপর্যায়) ২০১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0501-81",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "“I have been waiting --- half past three.” ( সে সাড়ে তিনটা হতে অপেক্ষা করছে )",
+   "options": [
+    "from",
+    "over",
+    "till",
+    "since"
+   ],
+   "answer": "since",
+   "explanation": "half past three অর্থ ৩টা ৩০মিনিট যা ঘড়ির নির্দিষ্ট সময় নির্দেশ করে বিধায় since বসেছে। MCQ পাবেন preposition অধ্যায়ে- িভ Past Indefinite tense হয়; ও িড যেমন: I gave him a pen yesterday. েদখে করার ক্ষেত্রে didn’t / did আনতে হয় এক্ষেত্রে মূল QR ত েক ােড গতকালের আগের দিন ), the ি অনেক আগে ), once ক etc. থাকলে বাক্যটি last night, last noon, Past Indefinite Tense করু ন )",
+   "source": "চঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0501-83",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Identify the correct sentence? ( গতকাল সে বাড়িতে গেল )",
+   "options": [
+    "Yesterday, he has gone home.",
+    "Yesterday, he did gone home.",
+    "Yesterday, he had gone home.",
+    "Yesterday, he went home."
+   ],
+   "answer": "Yesterday, he went home.",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৩",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch34-0502-85",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Find out the tense of “I read an interesting book few days ago.”",
+   "options": [
+    "Present indefinite",
+    "Present perfect",
+    "Past indefinite",
+    "Past perfect"
+   ],
+   "answer": "Past indefinite",
+   "explanation": "Read এর present এবং past form একই কিন্তু sentence টিতে adverb হিসাবে ago বসেছে যা past indefinite tense কে নির্দেশ করে। সুতরাং sentence টি past indefinite tense এ হবে। Advanced learning: বাক্যে had/was/were একা থাকলে বা এর পর main verb এর past form হয়। তাই এরূপ বাক্যগুলো",
+   "source": "রাঃবিঃ (ভূগোল) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0502-92",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Which sentence is in past indefinite tense?",
+   "options": [
+    "Raihan was sleeping.",
+    "It was raining.",
+    "It has been raining.",
+    "Shohail had a car."
+   ],
+   "answer": "Shohail had a car.",
+   "explanation": "",
+   "source": "BSC Senior Officer (IT/ICT) ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0502-93",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "This book --- first published in 1995. ( এই বইটি ১৯৯৫ সালে ১ম প্রকাশিত হয়েছিল)",
+   "options": [
+    "has been",
+    "was",
+    "is",
+    "was being"
+   ],
+   "answer": "was",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ০৪-০৫, ইঃবিঃ (Law), (F) ১০-১১, ( G) ১৩-১৪, (চ) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0502-86",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "A fire (beak) out in the slums last night",
+   "options": [
+    "broke",
+    "broken",
+    "has broken",
+    "was broken"
+   ],
+   "answer": "broke",
+   "explanation": "",
+   "source": "NSI ( ফিল্ড অফি.) ০৮ নভে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0502-87",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "MR. Khan --- this factory in 1861.",
+   "options": [
+    "founded",
+    "was found",
+    "was founded",
+    "by passing"
+   ],
+   "answer": "founded",
+   "explanation": "",
+   "source": "রেলপথ মন্ত্রণালয়ের উপ-সহাকারী প্রকৌশলী-১৭, জাঃবিঃ ( গ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0502-88",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "I --- him yesterday.",
+   "options": [
+    "met",
+    "have met",
+    "had met",
+    "would meet"
+   ],
+   "answer": "met",
+   "explanation": "",
+   "source": "বিভন্ন মন্ত্রণা./ বিভাগ/ অধি. ব্যক্তিগত কর্মকর্তা (সাধারণ) ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0502-89",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "He was at work. এটি কোন Tense?",
+   "options": [
+    "Present",
+    "indefinite",
+    "Future",
+    "perfect"
+   ],
+   "answer": "Future",
+   "explanation": "",
+   "source": "কন্ট্রোলার জেনারেল ডিফেন্স ফাইন্যান্স-এর কার্যালয়ের অধীন জুনিয়র অডিটর-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0502-90",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Three people --- (injure) in an accident last night.",
+   "options": [
+    "injured",
+    "were injured",
+    "have been injured",
+    "had injured"
+   ],
+   "answer": "injured",
+   "explanation": "বাক্যে অতীত সময় (১৯৯৫) উল্লেখ আছে বিধায় বাক্যটি past indefinite tense এবং Subject বস্তুবাচক; তাই passive হবে।",
+   "source": "NSI ( কম্পি. অপা.) ০৩ এপ্রিল ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0502-94",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "For lunch yesterday , we -- rice and fish.",
+   "options": [
+    "eat",
+    "had",
+    "had eaten",
+    "have eaten"
+   ],
+   "answer": "had",
+   "explanation": "যেহুতু বাক্যে yesterday থাকায় V 2 নিতে হবে তাই had উত্তর। এখানে had অর্থ খাবার খেয়েছিল। প্রশ্নে ate থাকলে তা উত্তর হতো। Advance Level Learning MCQ নিম্নের MCQ গুলোতে বাক্যের subject ব্যক্তি না হয়েও Active কর্তা হিসেবে বিবেচ্য। এসব sub+ V 2 বসছে।",
+   "source": "যঃবিঃপ্রঃবিঃ (F) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0503-97",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "“Would you mind having a cup of tea.” is a sentence in -----.",
+   "options": [
+    "Present tense",
+    "Present continuous tense",
+    "Past indefinite tense",
+    "Past continuous tense"
+   ],
+   "answer": "Past indefinite tense",
+   "explanation": "বাক্যের শুরুতে will এর past form – would আছে বিধায় এটিকে past indefinite tense ধরা হয়।",
+   "source": "রাঃবিঃ ০৯-১০ , ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0503-100",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Some --- famous. ( কেউ কেউ বিখ্যাত হয়ে জন্মায় )",
+   "options": [
+    "was",
+    "died",
+    "are",
+    "born"
+   ],
+   "answer": "died",
+   "explanation": "",
+   "source": "বঃবিঃ ( C ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0503-101",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "He --- in a terrible fight with some drunken sailors.",
+   "options": [
+    "was died",
+    "was killed",
+    "killing",
+    "has been died"
+   ],
+   "answer": "was killed",
+   "explanation": "",
+   "source": "চঃবিঃ ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0503-99",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Which of the following is different from the others in meaning?",
+   "options": [
+    "I wish she were not married.",
+    "She was married , I think.",
+    "Would that she were not married.",
+    "If only she were not married."
+   ],
+   "answer": "She was married , I think.",
+   "explanation": "option (B) ব্যাতীত সবগুলোই unread past নির্দেশ করছে। সংক্রান্ত সমস্যার সমাধান- : Born: কারো জন্ম গ্রহণ এর passive voice(was/were হয়। [উদাহরণ হিসেবে নিচের MCQ দেখুন] Past Ind. Tense এর Active voice (Sub + died) Past Ind. Tense এর passive voice(was/were + এর active voice(Sub+ killed) ব্যবহার হয়।",
+   "source": "জঃবিঃ (D) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0503-102",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "David Hockney --- in 1973 in Bradford a town in the north of England.",
+   "options": [
+    "born",
+    "has born",
+    "is born",
+    "was born"
+   ],
+   "answer": "was born",
+   "explanation": "",
+   "source": "চঃবিঃ (E) ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0503-103",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "The old man --- last Monday. (বৃদ্ধটি লোকটি গত সোমবার মারা গেছে)",
+   "options": [
+    "has died",
+    "dead",
+    "died",
+    "had died"
+   ],
+   "answer": "died",
+   "explanation": "",
+   "source": "প্রাথ. শিক্ষা অধ্তিুপ্তরের হিসাব সহকারী Ñ১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0504-108",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "I came home after the rain ---.",
+   "options": [
+    "stopped",
+    "stop",
+    "was stop",
+    "had stopped"
+   ],
+   "answer": "had stopped",
+   "explanation": "",
+   "source": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণ. কমিউ. হেল্থ কেয়ার প্রোভাইডার ২০১৮, হুবহু কমন প্রশ্ন: শিক্ষা মন্ত্রণালয়ের শিক্ষা প্রকৌশল অধিদপ্তরের সহকারী প্রকৌশলী (পুর)- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0504-109",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Before the Angels and Saxons ---- to England, the Iberians had lived there.",
+   "options": [
+    "going",
+    "go",
+    "went",
+    "had gone"
+   ],
+   "answer": "went",
+   "explanation": "",
+   "source": "মাঃভাঃপ্রঃবিঃ ( বি ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0504-107",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Nasima arrived while I --- the dinner.",
+   "options": [
+    "had cooked",
+    "cooking",
+    "cook",
+    "was cooking"
+   ],
+   "answer": "was cooking",
+   "explanation": "",
+   "source": "প্রাক. সহ. শিক্ষক ২০১৮ (স্থগিত ২০১৪) ১৫ জেলা, বেসাম. বিমান কতৃর্. (ফায়ার লিডার) ১১ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0504-110",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "He had written the book before he ----.",
+   "options": [
+    "will be retired",
+    "has retired",
+    "had retired",
+    "retired"
+   ],
+   "answer": "retired",
+   "explanation": "",
+   "source": "মাদক নিয়ন্ত্রণ অধি.-সিপাই (২৯ জানু. ২১)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0504-111",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Choose appropriate verb: They went into business shortly after their children --- home and got married.",
+   "options": [
+    "left",
+    "gone",
+    "had left",
+    "went"
+   ],
+   "answer": "had left",
+   "explanation": "",
+   "source": "বাংলাদেশ অর্থনৈতিক অঞ্চল কতৃর্পক্ষ এর সহকারী ব্যবস্থাপক- ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0505-112",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Past perfect Continuous form of “I eat.” is-",
+   "options": [
+    "I have eaten.",
+    "I shall be eating.",
+    "I had been eating.",
+    "I am eating."
+   ],
+   "answer": "I had been eating.",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0505-115",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "I (leave) tomorrow. ( আমি আগামীকাল চলে যাব)",
+   "options": [
+    "shall leaving",
+    "am left",
+    "shall leave",
+    "leave"
+   ],
+   "answer": "shall leave",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0505-117",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Find out the tense of the following sentence. Will he be driving a car then ?",
+   "options": [
+    "Future Indefinite",
+    "Future continuous",
+    "Future perfect",
+    "Future perfect continuous"
+   ],
+   "answer": "Future continuous",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0505-114",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "The boys had been playing before the ােড teacher came. choose the form of tense: ি",
+   "options": [
+    "past perfect continuous ক",
+    "past perfect করু",
+    "past indefinite ন",
+    "present perfect continuous"
+   ],
+   "answer": "past perfect continuous ক",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0505-116",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Special players --- offered for victims next Friday.",
+   "options": [
+    "were being",
+    "having been",
+    "had been",
+    "will be"
+   ],
+   "answer": "will be",
+   "explanation": "",
+   "source": "NU- ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0505-119",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "‘I shall be eating’ is example of --- tense.",
+   "options": [
+    "Future perfect",
+    "Future continuous",
+    "Future indefinite",
+    "None of these"
+   ],
+   "answer": "Future continuous",
+   "explanation": "",
+   "source": "জাতীয় নিরাপত্তা গোয়েন্দ সংস্থা ( NSI)- এর ফিল্ড অফিসার -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0506-120",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "By the middle of the twenty-first century, the computer --- a necessity in every home.",
+   "options": [
+    "became",
+    "becoming",
+    "has become",
+    "will prove"
+   ],
+   "answer": "will prove",
+   "explanation": "",
+   "source": "পিএসসি সচিবালয়ের সহকারী পরিচালক-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0506-123",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Choose the Future Perfect Continuous tense of the verb “Do”. (Third person, plural number)",
+   "options": [
+    "They will have been doing.",
+    "They will be doing.",
+    "They will have done.",
+    "They will have to be doing."
+   ],
+   "answer": "They will have been doing.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0506-124",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Ramiz --- here yesterday and --- again tomorrow.",
+   "options": [
+    "Comes , comes",
+    "came , will come",
+    "has come , will come",
+    "comes , will come"
+   ],
+   "answer": "came , will come",
+   "explanation": "",
+   "source": "উপ-সহকারী কৃষি কর্মকর্তা-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0506-122",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "He will be arriving quite late, so by the time he comes, the play -----?",
+   "options": [
+    "would have begun",
+    "will begun",
+    "will have begun",
+    "would begun"
+   ],
+   "answer": "will have begun",
+   "explanation": "কোন বাক্যের শুরুতে by the time থাকলে বাক্যটি future perfect tense এর গঠন ( sub + shall/ will + have + verb – এর past participle অনুযায়ী হয়। চেনার উপায় ও গঠন কি? একটি উদাহরণ দাও। হয়। মূল verb+ ing + extension.",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch34-0506-125",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "We --- to Dhaka in 1994 and --- here since then.",
+   "options": [
+    "came , lived",
+    "came , were living",
+    "came , have been living",
+    "came , had lived"
+   ],
+   "answer": "came , have been living",
+   "explanation": "বাক্যে in 1994 থাকলে past ind. এবং since then থাকলে present perfect cont হয় বিধায় উত্তর c ।",
+   "source": "ঢাঃবিঃ (B) ১৪-১৫, উপজেলা পল্লী উন্নয়ন কর্মকর্তা ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৮",
+   "confidence": "high"
+  }
+ ]
+}

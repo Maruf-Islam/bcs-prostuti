@@ -1,0 +1,1957 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch49",
+ "questions": [
+  {
+   "id": "expert-ch49-0689-01",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Man did not know that the earth moves round the sun until it was -----.",
+   "options": [
+    "discovered",
+    "hypothesized",
+    "experimented",
+    "invented"
+   ],
+   "answer": "discovered",
+   "explanation": "",
+   "source": "৩৭তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮১",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-ch49-0689-02",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "He was hunged for murder.",
+    "He has been hunged for murder.",
+    "He was hanged for murder.",
+    "He had been hunged for murder."
+   ],
+   "answer": "He was hanged for murder.",
+   "explanation": "",
+   "source": "১১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮১",
+   "confidence": "high",
+   "bcs": 11
+  },
+  {
+   "id": "expert-ch49-0689-03",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Javed was so exhausted that he lain down for a sleep.",
+    "Javed was so exhausted that he laid down for a sleep.",
+    "Javed was so exhausted that he was lying down for a sleep.",
+    "Javed was so exhausted that he will lay down for a sleep."
+   ],
+   "answer": "Javed was so exhausted that he was lying down for a sleep.",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮১",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch49-0689-04",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "How many eggs have our hens --- this month? Which is the following word best completes the above sentence?",
+   "options": [
+    "lain",
+    "laid",
+    "lay",
+    "lied"
+   ],
+   "answer": "laid",
+   "explanation": "কোন কিছু পড়ে থাকা বুঝাতে lie ব্যবহৃত হয়, তাই laying এর পরিবর্তে lie এর present participle, lying হবে। কারণ laying অর্থ ডিম পাড়া আর lying অর্থ অবস্থিত থাকা। Source : CLIFF’S TOEFL practice test 4 part B Go to index এবং Suggestion +- যে পরিক্ষার যে Topic গুলো বেশি পড়তে হবে- All topics are important All topics are important All topics are important All topics are important BCS প্রশ্নসমূহ-",
+   "source": "১৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮১",
+   "confidence": "high",
+   "bcs": 14
+  },
+  {
+   "id": "expert-ch49-0689-05",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "He intends to --- in the country for two months.",
+   "options": [
+    "live",
+    "stay",
+    "stop",
+    "halt"
+   ],
+   "answer": "stay",
+   "explanation": "এখানে Two months অল্প সময় তাই stay বসবে।",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮১",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch49-0689-06",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Man did not know how to make a fire until it was ---.",
+   "options": [
+    "invented",
+    "discovered",
+    "taught",
+    "necessitated"
+   ],
+   "answer": "discovered",
+   "explanation": "",
+   "source": "১৮তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮১",
+   "confidence": "high",
+   "bcs": 18
+  },
+  {
+   "id": "expert-ch49-0689-07",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "I took a map with me, as I didn’t want to --- my on the journey.",
+   "options": [
+    "loose",
+    "lose",
+    "lost",
+    "loss"
+   ],
+   "answer": "lose",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮১",
+   "confidence": "high",
+   "bcs": 27
+  },
+  {
+   "id": "expert-ch49-0689-08",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The price of rice is-----.",
+   "options": [
+    "raising",
+    "risen",
+    "raised",
+    "rising"
+   ],
+   "answer": "rising",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮১",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch49-0689-09",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Rubber is notable for its -----.",
+   "options": [
+    "lightness",
+    "heaviness",
+    "elasticity",
+    "viscosity"
+   ],
+   "answer": "elasticity",
+   "explanation": "rubber তার স্থিতিস্থাপকা বা elasticity এর কারণে উল্লেখযোগ্য। তাই উত্তর elasticity ।",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮১",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch49-0689-10",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "“Give my --- to him.”",
+   "options": [
+    "Warm compliment",
+    "Compliments",
+    "Best compliment",
+    "Heartiest compliments"
+   ],
+   "answer": "Compliments",
+   "explanation": "কাউকে শুভেচ্ছা /অভিবাদন জানানো অর্থে my compliment ব্যবহৃত হয়। তাই উত্তর- b;",
+   "source": "১২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮১",
+   "confidence": "high",
+   "bcs": 12
+  },
+  {
+   "id": "expert-ch49-0690-11",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The parents became extremely--- when their son had not returned by eleven o’clock.",
+   "options": [
+    "angry",
+    "annoyed",
+    "disturbed",
+    "anxious"
+   ],
+   "answer": "anxious",
+   "explanation": "A angry- কারো সাথে রাগান্বিত প্রকাশিত অভিব্যক্তি; B annoyed- কারও প্রতি বিরক্ত/বিতৃষ্ণা, অপ্রকাশিত অভিব্যক্তি; C disturbed- ছোটখাট কোন কাজ দ্বারা সমস্যার পতিত; D anxious- দুঃচিন্তা বা উদ্বিগ্ন, ইতিবাচক অভিব্যক্তি প্রকাশ হয়। বাক্যের বাংলা: পিতামাতা খুব দুঃচিন্তায় পড়ে যায় যখন তাদের পুত্র রাত ১১টার মধ্যে ফিরে না আসে।",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮২",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch49-0690-12",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "I spent --- with the patient.",
+   "options": [
+    "some times",
+    "sometime",
+    "some time",
+    "sometimes"
+   ],
+   "answer": "some time",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮২",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch49-0690-13",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Nobody knocked him down. it was an -- ---.",
+   "options": [
+    "accident",
+    "occurrence",
+    "incident",
+    "event"
+   ],
+   "answer": "accident",
+   "explanation": "accident- হঠাৎ কোন দূর্ঘটনা; occurrence- সাধারণ ঘটনা; incident- ছোটখাট তুচ্ছ কোন ঘটনা; event- কোন অনুষ্ঠান বা গুরুত্বপূর্ণ ঘটনা; =এখান থেকে আলোচনা শুরু= Common Mistakes with Confusing : ইংরেজিতে এমন অনেক বিষয় রয়েছে যা সর্বদাই ইতস্তত/ করে। এরূপ confusing বিষয়গুলো উত্তর করতে সাধারণভাবেই ভুল হয়ে যায় বলে এদেরকে বলা যায়। একনজরে দেখে নেওয়া যাক এই অধ্যায়ে কোন কোন বিষয়ে আলোচিত হয়েছে; Affect-effect Elicit-illicit Access- excess Eligible-illegible Anger-consent Flee, flow, fly Artist-artiste Greeting-welfare Been to-gone to Hang-hang Censor- censer High-tall Discover-invent How to tell time Drown-sink Injure / hurt / wound - dented Sensible/sensuous - sensitive Economical-economic Jubilee https://www.youtube.com/c/ExpertEnglishAdda",
+   "source": "২৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮২",
+   "confidence": "high",
+   "bcs": 27
+  },
+  {
+   "id": "expert-ch49-0690-14",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "To stay healthy , we must plan to have a balanced ---",
+   "options": [
+    "diet",
+    "food",
+    "drink",
+    "environment"
+   ],
+   "answer": "diet",
+   "explanation": "সুষম খাদ্যের ইংরেজি balanced diet; বাক্যের বাংলা: সুস্থ থাকতে আমাদের অবশ্যই সুষম খাদ্য খেতে হবে",
+   "source": "২২, ২৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮২",
+   "confidence": "high",
+   "bcs": 27
+  },
+  {
+   "id": "expert-ch49-0690-15",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Cricket is kind of play. It is also a kind of ---.",
+   "options": [
+    "insect",
+    "food",
+    "bird",
+    "flower"
+   ],
+   "answer": "insect",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮২",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-ch49-0690-16",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "He intends to ----- in the country for two months.",
+   "options": [
+    "live",
+    "stay",
+    "stop",
+    "halt"
+   ],
+   "answer": "stay",
+   "explanation": "",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮২",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch49-0690-17",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Reason is the highest faculty---- on human by their creator. ( বিচারবুদ্ধি হচ্ছে মানুষকে তাদের স্রষ্টাকর্তৃক প্রদত্ত সবোর্চ্চ মানসিক শক্তি/ ক্ষমতা)",
+   "options": [
+    "entruted",
+    "endowed",
+    "bestowed",
+    "conferred"
+   ],
+   "answer": "bestowed",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮২",
+   "confidence": "high",
+   "bcs": 30
+  },
+  {
+   "id": "expert-ch49-0691-01",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Smoking --- our health. (ধূমপান আমাদের স্বাস্থ্যের ক্ষতি করে)",
+   "options": [
+    "effects",
+    "affect",
+    "affects",
+    "affecting"
+   ],
+   "answer": "affects",
+   "explanation": "বাক্যের subject 3 rd person singular, তাই affect(verb) এর সাথে s যুক্ত হবে, এজন্য উত্তর c ।",
+   "source": "N.U. ( মানবিক ) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0691-02",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Wars ---------- everybody, and their destructive --- last for generation.",
+   "options": [
+    "affects, effects",
+    "effect, affect",
+    "affect, effects",
+    "affect, effect"
+   ],
+   "answer": "affect, effects",
+   "explanation": "উত্তর- c কারণ: ‘Wars’ subject টি plural তাই এর সাথে verb হবে affect; অন্যদিকে যুদ্ধের ধ্বংসাত্বক ফলাফলগুলো বুঝাতে plural noun “effects” বসেছে। অর্থাৎ ২য় শুন্যস্থানের পর last শব্দটি plural verb হিসেবে রয়েছে এজন্য plural subject ‘effects’ বসছে। [( their = wars); affect (v) এবং effect(n), last(v)= স্থায়ী হওয়া] বাক্যের অর্থ: যুদ্ধ প্রত্যেকের উপর প্রভাব ফেলে, এবং এর ধ্বংসাত্বক ফলাফলগুলো প্রজন্মের পর প্রজন্ম স্থায়ী হয়/ বিরাজ করে।",
+   "source": "ঢাঃ বিঃ (B-E l . Eng) ১৩-১৪, ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0691-03",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The flood did not --- us that much, thank goodness.",
+   "options": [
+    "affected",
+    "effect",
+    "effecting",
+    "affect"
+   ],
+   "answer": "affect",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ০২-০৩, জঃবিঃ ( B ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0691-04",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Frequent closures of universities badly --- academic progress. ( ঘন ঘন বিশ্ববিদ্যালয় বন্ধ হওয়া শিক্ষার অগ্রগতিকে মারাত্মকভাবে ক্ষতিগ্রস্ত করে)",
+   "options": [
+    "affect",
+    "effect",
+    "effects",
+    "damages"
+   ],
+   "answer": "affect",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ১০-১১ , ইঃবিঃ (D) ১৩-১৪ , কুঃবিঃ (C) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0691-06",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "One of the --- of globalization is cultural-- -.",
+   "options": [
+    "affects,",
+    "surprise",
+    "effect,",
+    "shock"
+   ],
+   "answer": "effect,",
+   "explanation": "One of এর পরে plural noun বসে তাই উত্তর c, (effects); assault (সাংস্কৃতিক আগ্রাসন)।",
+   "source": "সাধারণ বীমা-১৬, ঢাঃবিঃ (B) ১১-১২, বেঃরোঃবিঃ ( A ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0691-07",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The---of pollution in the cities should not be overlooked by the authorities.",
+   "options": [
+    "affects",
+    "effecting",
+    "affect",
+    "effects"
+   ],
+   "answer": "effects",
+   "explanation": "Article (the) এবং Preposition (of) এর মাঝে noun প্রয়োজন বিধায় এখানে effect সঠিক উত্তর। 02: Access-Excess: Access ( প্রবেশাধিকার ): ব্যবহার হয়। Excess ( অতিরিক্ত ): কোন বিষয়ে অত্যাধিক/ উগ্র বুঝাতে 03: Anger-Consent: Anger ( রাগ ): কোন বিষয় নিয়ে খুব রাগ বুঝাতে How dare you talk to me like that? Consent ( done ব্যবহার হয়- You are success, well done. 04: Artiste-Artist : Artiste: বিশেষত গায়ক, নায়ক বা নৃত্যকর; entertain the soldiers. Artist: চিত্রশিল্পী; artisan (manual skilled worker) – artist. মনে রাখার কৌশল: “Artiste” শব্দের শেষে “e” = “energy” গান, নৃত্য হয় অর্থাৎ Artiste- অর্থ- গায়ক, নায়ক বা নৃত্যকর; আর ভাবুন কারো Energy না থাকলে সে ঘরে বসে বসে ছবি আঁকে- অর্থাৎ",
+   "source": "ঢাঃবিঃ (D) ৯৬-৯৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0692-08",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The student had free --- to the principal.",
+   "options": [
+    "excess",
+    "access",
+    "axcess",
+    "acxcess"
+   ],
+   "answer": "access",
+   "explanation": "axcess, acxcess এরা ভুল শব্দ- বাক্যের বাংলা: ছাত্রছাত্রীদের শিক্ষকের কাছে যাওয়ার অধিকার ছিলো।",
+   "source": "বিভিন্ন মন্ত্রণালয়ের উপ-সহকারী প্রকৌশলী (সিভিল) ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0692-09",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "A troupe of --- has gone to entertain (মনোরঞ্জন করা) the soldiers.",
+   "options": [
+    "artists",
+    "artistes",
+    "artisans",
+    "artificers"
+   ],
+   "answer": "artistes",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0692-13",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "“Have you ever --- in ice cool water .”",
+   "options": [
+    "swimming",
+    "swim",
+    "swum",
+    "swam"
+   ],
+   "answer": "swum",
+   "explanation": "",
+   "source": "চঃবিঃ (A) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0692-11",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "What feeling is expressed in the sentence?” “How dare you talk to me like that?” তুমি কোন সাহসে এমন কথা বলো?",
+   "options": [
+    "Anger",
+    "Politenes",
+    "Gratitude",
+    "Greeting"
+   ],
+   "answer": "Anger",
+   "explanation": "",
+   "source": "সহকারী রাজস্ব কর্মকর্তা (মুক্তিযোদ্ধা ও ক্ষুদ্র নৃগোষ্ঠী)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0692-14",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Have you ever --- Sundarbans? (তুমি কি কখনো সুন্দরবনে গিয়েছ?)",
+   "options": [
+    "looked, on, to",
+    "been, to, the",
+    "seen, or, been",
+    "traveled, within, forest"
+   ],
+   "answer": "been, to, the",
+   "explanation": "কোন স্থান পরিদর্শন করা অর্থে been to ব্যবহৃত হয় এবং Sundarbans একটি নির্দিষ্ট বনের নাম তাই এর পূর্বে the বসে। তাই সঠিক উত্তর অপশন- b;",
+   "source": "১১ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল/সমপর্যায়-২) ২০১৪ , ঢাঃবিঃ (B) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0693-15",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "What is the correct translation of ‘তুমি কি কখনো রাঙ্গামাটি গিয়েছ?",
+   "options": [
+    "Have you gone to Rangamati?",
+    "Have you ever gone to Rangamati?",
+    "Have you yet gone to Rangamati?",
+    "Have you still gone to Rangamati?"
+   ],
+   "answer": "Have you ever gone to Rangamati?",
+   "explanation": "",
+   "source": "এলজিইডিতে সহকারী প্রকৌশলী-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0693-17",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Alexander Fleming --- penicillin.",
+   "options": [
+    "inventing",
+    "discovered",
+    "invented",
+    "made"
+   ],
+   "answer": "invented",
+   "explanation": "",
+   "source": "জাতীয় রাজস্ব বোর্ডের ইন্সপেক্টর/গোয়েন্দা কর্মকর্তা-১০, এই নিয়মে হুবহু কমন প্রশ্ন: সরকারি মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0693-18",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The --- of radium brought much fame to Madame Curie.",
+   "options": [
+    "inventing",
+    "use",
+    "detection",
+    "discovery"
+   ],
+   "answer": "discovery",
+   "explanation": "",
+   "source": "BTV- র অডিয়েন্স রিসার্চ অফিসার-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0693-16",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Trace the correct sentence?",
+   "options": [
+    "Ever you been to London?",
+    "Have you ever been to London?",
+    "Have you been to London?",
+    "Have you had been to London?"
+   ],
+   "answer": "Have you ever been to London?",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রনালয়ের অধীন চলচ্চিত্র ও প্রকাশনা অধিদপ্তরের ক্যামেরাম্যান ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0693-19",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "According to European historians, Columbus --- America.",
+   "options": [
+    "invented",
+    "discovered",
+    "found",
+    "founded"
+   ],
+   "answer": "discovered",
+   "explanation": "",
+   "source": "জঃবিঃ (B) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0693-20",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The --- Board has deleted a number of scenes.",
+   "options": [
+    "censer",
+    "censar",
+    "censor",
+    "censur"
+   ],
+   "answer": "censor",
+   "explanation": "",
+   "source": "প্রাক-প্রাথমিক সহকারী শিক্ষক (জয়পুরহাট, ভোলা, বাগেরহাট ) - ১৫, বঃবিঃ (B) ১২-১৩, N.U. (বাণিজ্য) ১২-১৩, (মানবিক) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0693-22",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Our little puppy was --- in the river.",
+   "options": [
+    "sank",
+    "sunk",
+    "drown",
+    "drowned"
+   ],
+   "answer": "drowned",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (সুপারভাইজার) -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0694-23",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Which one is correct?",
+   "options": [
+    "The ship was drowned in the oceans.",
+    "The ship sunk in the ocean.",
+    "The ship goes under the ocean.",
+    "The ship was sunk in the ocean."
+   ],
+   "answer": "The ship was sunk in the ocean.",
+   "explanation": "Sink ( বস্তু/জাহাজ ডুবে যাওয়া) sank -sunk; passive আকারে সঠিক উত্তর- d; 09: Economic- Economical : Economic: adjective : কোন দেশের/ব্যক্তির অর্থনৈতিক Economical: adjective : কোন ব্যক্তির আর্থিক মিতব্যয়ীতা Economically : Adverb এর অর্থ প্রকাশ করে। মনে রাখার কৌশল: mic = অর্থনৈতিক/আর্থিক অবস্থা; mical = বিকল্প কৌশল: Economic ছোট শব্দ বড় বিষয়= সামগ্রিক অবস্থা/অর্থনৈতিক অবস্থা/ব্যক্তির বা পরিবারের আর্থিক অবস্থা; Economical- বড় শব্দ ছোট কাজ = ব্যক্তির মিতব্যয়ীতা/শুধু একজনের কৃপণতা/ চলাফেরার অবস্থা",
+   "source": "একটি বাড়ি একটি খামার প্রকল্পের ফিল্ড সুপারভাইজার-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0694-25",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Do not be too ---. ( এত বেশি মিতব্যয়ী হইও না)",
+   "options": [
+    "economical",
+    "economic",
+    "economizing",
+    "none of them"
+   ],
+   "answer": "economical",
+   "explanation": "",
+   "source": "খুবিঃ (A) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0694-28",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "By asking many questions, the instructor tried to --- information from the students",
+   "options": [
+    "elicit",
+    "illicit",
+    "experiment",
+    "ignore"
+   ],
+   "answer": "elicit",
+   "explanation": "",
+   "source": "জঃবিঃ (B) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0694-29",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Can you --- the hidden meaning of the poem?",
+   "options": [
+    "illicit",
+    "elicit",
+    "take",
+    "tell"
+   ],
+   "answer": "elicit",
+   "explanation": "",
+   "source": "রাঃবিঃ (সমাজবিজ্ঞান) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0694-24",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The little boy ---. (ছোট্ট ছেলেটি ডুবে মারা গেল)",
+   "options": [
+    "drowned",
+    "is drowned",
+    "was drowned",
+    "none of them"
+   ],
+   "answer": "drowned",
+   "explanation": "drown এর passive form হয় না এজন্য b, c ভুল। https://www.facebook.com/expertalim / অবস্থা সর্ম্পকে বোঝাতে Economic বসে; সর্ম্পকে বোঝাতে Economical বসে; মিতব্যয়ীতা; [ mic- অবস্থা; mical- মিতব্যয়ীতা;]",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ (A) ১২-১৩, (ঘ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0694-27",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The finance minister said that the --- situation was really grave. (রাঃবিঃ (অর্থনীতি) ০৯-১০) -The president said the --- situation was very serious.",
+   "options": [
+    "economical",
+    "economic",
+    "economy",
+    "economics"
+   ],
+   "answer": "economic",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0694-30",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The sale of --- drugs is prohibited in our country.",
+   "options": [
+    "illicit",
+    "elicit",
+    "ban",
+    "expire"
+   ],
+   "answer": "illicit",
+   "explanation": "",
+   "source": "রাঃবিঃ (সমাজবিজ্ঞান) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0695-31",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Current students are not --- to apply for this award.",
+   "options": [
+    "eligible",
+    "allegeable",
+    "illegible",
+    "inexact"
+   ],
+   "answer": "eligible",
+   "explanation": "",
+   "source": "বঃবিঃ ( ক ) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0695-33",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The past participle form of ‘flow’ is-",
+   "options": [
+    "fled",
+    "flew",
+    "flowed",
+    "flown"
+   ],
+   "answer": "flowed",
+   "explanation": "",
+   "source": "BRSD সহকারী পল্লী উন্নয়ন কর্মকতার্-১২, ইঃবিঃ (G) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0695-35",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Sometimes there was so much rain that the river --- over the bridge.",
+   "options": [
+    "flown",
+    "flew",
+    "has flown",
+    "flowed"
+   ],
+   "answer": "flowed",
+   "explanation": "",
+   "source": "চঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0695-32",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "I cannot read what you have written. ); It is an illegible writing( লেখা ) ক করুন Your handwriting is totally --",
+   "options": [
+    "illegal",
+    "eligible",
+    "illegible",
+    "legible"
+   ],
+   "answer": "illegible",
+   "explanation": "",
+   "source": "চঃবিঃ ( c ) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0695-36",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The water ---- down the side of the hill.",
+   "options": [
+    "flow",
+    "flowed",
+    "floated",
+    "fallen"
+   ],
+   "answer": "flowed",
+   "explanation": "",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0695-37",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The past participle form of “flee” is -",
+   "options": [
+    "flowed",
+    "falled",
+    "felt",
+    "fled"
+   ],
+   "answer": "fled",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0695-38",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The enemy has (to flee) away. (শত্র্রু পালিয়ে গেছে)",
+   "options": [
+    "flee",
+    "flew",
+    "fled",
+    "fly"
+   ],
+   "answer": "fled",
+   "explanation": "",
+   "source": "ইঃবিঃ ( C ) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0695-39",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The bird has --- away. (পাখিটি উড়ে গেছে)",
+   "options": [
+    "flown",
+    "fly",
+    "flied",
+    "fled"
+   ],
+   "answer": "flown",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0696-40",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Which of the following is not a greeting?",
+   "options": [
+    "Good morning",
+    "Good afternoon",
+    "Good evening",
+    "Good night"
+   ],
+   "answer": "Good night",
+   "explanation": "",
+   "source": "মেরিন একাডেমি ১৫-১৬, N.U ( বিজ্ঞান ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0696-42",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "To greet something at 10 pm, we say-",
+   "options": [
+    "Good afternoon",
+    "Good evening",
+    "Good night",
+    "Good day"
+   ],
+   "answer": "Good evening",
+   "explanation": "",
+   "source": "N.U ( মানবিক ) ০৬-০৭ , জঃবিঃ (B) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0696-45",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "He was hunged for murder.",
+    "He has been hunged for murder.",
+    "He was hanged for murder.",
+    "He had been hunged for murder."
+   ],
+   "answer": "He was hanged for murder.",
+   "explanation": "",
+   "source": "১১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৮",
+   "confidence": "high",
+   "bcs": 11
+  },
+  {
+   "id": "expert-ch49-0696-43",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The greeting is to be used at 11:30 P.M. is-",
+   "options": [
+    "Good afternoon",
+    "Good evening",
+    "Good night",
+    "Good day"
+   ],
+   "answer": "Good evening",
+   "explanation": "",
+   "source": "পরিবেশ অধিদপ্তরের সহকারী পরিচালক -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0696-46",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The picture was --- on the wall .",
+   "options": [
+    "hanged",
+    "to hang",
+    "hung",
+    "to be hanged"
+   ],
+   "answer": "hung",
+   "explanation": "এই বাক্যে ছবি/বস্তু ঝুলানোর কথা বলা হয়েছে তাই was এর পর passive mood এ hung (v 3 ) উত্তর।",
+   "source": "বাংলাদেশ রেলওয়ের উপ-সহঃ প্রকৌঃ) -০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0697-48",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "My roommate has --- the photo of famous tennis player on a wall.",
+   "options": [
+    "hung",
+    "to",
+    "be",
+    "hanged"
+   ],
+   "answer": "be",
+   "explanation": "",
+   "source": "তিতাস গ্যাস A hanged B to hang কোম্পানি -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0697-50",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The principal desired the notice to ---.",
+   "options": [
+    "be hang",
+    "be hanged",
+    "be hung",
+    "hung"
+   ],
+   "answer": "be hung",
+   "explanation": "notice টি টাঙানো/ঝুলানো হোক এই অর্থে passive করতে to be + V 3 হয় এজন্য উত্তর- c । 15: High-Tall: উচ্চতা নির্ণয়ে ব্যক্তির ক্ষেত্রে tall metre tall. He is 10 meter tall. The tree is 300 inch high.",
+   "source": "জাঃবিঃ ( ইতিহাস) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0697-52",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Choose the correct sentence:",
+   "options": [
+    "He hanged the shirt on the wall.",
+    "He hung the shirt on the wall.",
+    "He hunged the shirt on the wall.",
+    "He shirt was hanged on the wall."
+   ],
+   "answer": "He hung the shirt on the wall.",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (সিনিয়র অফিসার)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0697-53",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Get the picture --- in your room.",
+   "options": [
+    "fastened",
+    "hanged",
+    "put",
+    "hung"
+   ],
+   "answer": "hung",
+   "explanation": "",
+   "source": "গণযোগাযোগ অধিদপ্তরের সহকারী তথ্য অফিসার-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0697-54",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The man was --- for murder.",
+   "options": [
+    "hung",
+    "hang",
+    "hanged",
+    "hunged"
+   ],
+   "answer": "hanged",
+   "explanation": "",
+   "source": "১২তম প্রভাষক নিবন্ধন (কলেজ/সমপযার্য়)-১৫/১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0697-55",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The painting is --- on the wall.",
+   "options": [
+    "hang",
+    "hunged",
+    "hanged",
+    "hung"
+   ],
+   "answer": "hung",
+   "explanation": "",
+   "source": "বাংলাদেশ কমার্স ব্যাংক সহকারী অফিসার-১৬, পেট্রোবাংলার উচ্চমান সহকারী-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0698-58",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "At 8.45, how would you tell the time?",
+   "options": [
+    "It is a quarter before.",
+    "It is quarter to nine.",
+    "It is a quarter to nine.",
+    "It is a quarter for nine."
+   ],
+   "answer": "It is a quarter to nine.",
+   "explanation": "At 8.45 কে দুই ভাবে বলা যায়- ১. আটটা বেজে ৪৫ মিনিট; ২. পৌনে ৯টা বাজে; পৌনে = a quarter to",
+   "source": "পরিবেশ অধিদপ্তরের সহকারী পরিচালক-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0698-60",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Which one is correct?",
+   "options": [
+    "It is a quarter past ten.",
+    "It is quarter minutes past ten.",
+    "It is fifteen past ten.",
+    "It is ten fifteen."
+   ],
+   "answer": "It is a quarter past ten.",
+   "explanation": "",
+   "source": "জাতীয় নিরাপত্তা গোয়েন্দ সংস্থা ( NSI)- এর ফিল্ড অফিসার -২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0698-63",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "It is a quarter --- ten.",
+   "options": [
+    "before",
+    "to",
+    "form",
+    "an"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "ডাক অধিদপ্তরের এস্টিমেটর ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0698-64",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Identify the faulty sentence.",
+   "options": [
+    "It is quarter to past eleven.",
+    "It is eleven-thirty.",
+    "It is half-past eleven.",
+    "It is eleven O’clock."
+   ],
+   "answer": "It is quarter to past eleven.",
+   "explanation": "অপশন a ভুল হিসেবে উত্তর কারণ প্রশ্নে faulty/ ভুল চেয়েছে। সঠিক হতে হলে a quarter বসতো।",
+   "source": "রাঃবিঃ (law) ০৭- ০৮, সঞ্চয় পরিদপ্তরের সহ: পরি.-০৭, পল্লী উন্নয়ন কর্মকর্তা-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0699-67",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The 60 th anniversary of an important event is called-",
+   "options": [
+    "Diamond Jubilee",
+    "Silver Jubilee",
+    "Golden Jubilee",
+    "None"
+   ],
+   "answer": "Diamond Jubilee",
+   "explanation": "",
+   "source": "সমাজসেবা অধিঃ ১৮, ইঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0699-68",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Diamond Jubilee অনুষ্ঠিত হয়-;",
+   "options": [
+    "পঁচিশ বছর পূর্তিতে",
+    "পঞ্চাশ বছর পূর্তিতে",
+    "ষাট বছর পূর্তিতে",
+    "পঁচাত্তর বছর পূর্তিতে"
+   ],
+   "answer": "ষাট বছর পূর্তিতে",
+   "explanation": "",
+   "source": "রাঃবিঃ ( আইন ) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0699-69",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "ষাট বছর পূর্ণ হওয়ার উৎসবকে এক কথায় বলে।",
+   "options": [
+    "হীরক জয়ন্তী",
+    "সুবর্ণ জয়ন্তী",
+    "রজত- জয়ন্তী",
+    "সার্ধ-শত বর্ষ"
+   ],
+   "answer": "হীরক জয়ন্তী",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (C) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0700-70",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Javed was so exhausted that he lain down for a sleep.",
+    "Javed was so exhausted that he laid down for a sleep.",
+    "Javed was so exhausted that he was lying down for a sleep.",
+    "Javed was so exhausted that he will lay down for a sleep."
+   ],
+   "answer": "Javed was so exhausted that he was lying down for a sleep.",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯২",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch49-0700-71",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "How many eggs have our hens --- this month?",
+   "options": [
+    "lain",
+    "laid",
+    "lay",
+    "lied"
+   ],
+   "answer": "laid",
+   "explanation": "Interrogative বাক্যে subject এর আগে have আছে। তাই শুন্যস্থানে V3 লাগবে বিধায় উত্তর- laid",
+   "source": "১৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯২",
+   "confidence": "high",
+   "bcs": 14
+  },
+  {
+   "id": "expert-ch49-0700-72",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "After the hurricane, uprooted trees --- all over the ground.",
+   "options": [
+    "were laying",
+    "were lying",
+    "were laid",
+    "was laid"
+   ],
+   "answer": "were lying",
+   "explanation": "হারিকেন ঝড়ের পর, মূল উৎপাটিত গাছগুলো ভূমিতে পড়ে থাকছিলো।",
+   "source": "বাংলাদেশ ব্যাংক (সহ. পরিচালক)-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0700-73",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "She usually --- the baby down for sleep at this time.",
+   "options": [
+    "lies",
+    "lied",
+    "lay",
+    "lays"
+   ],
+   "answer": "lays",
+   "explanation": "সে এই সময়ে সচরাচর শিশুকে ঘুমের জন্য শোয়ায়ে রাখে। usually দ্বারা বাক্যটি present indefinite হয়। আর subject(She) 3 rd person singular তাই lay এর সাথে s যুক্ত হয়ে lays হয়েছে।",
+   "source": "BSC Senior Officer (৩ Banks) ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0700-74",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The dog was --- in front of the door.",
+   "options": [
+    "lying",
+    "lain",
+    "laid",
+    "laying"
+   ],
+   "answer": "lying",
+   "explanation": "lie অর্থ শুয়ে থাকা; আর lie এর সাথে ing যুক্ত হলে lying লিখতে হয়। তাই উত্তর- a;",
+   "source": "ঢাঃবিঃ অধিভুক্ত ৭ কলেজ (বিজ্ঞান অনুষদ) ২০১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0700-75",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The hen --- an egg yesterday. (গতকাল মুরগীটি একটি ডিম পেড়েছে)",
+   "options": [
+    "laid",
+    "lied",
+    "lain",
+    "given"
+   ],
+   "answer": "laid",
+   "explanation": "",
+   "source": "চঃবিঃ ( A ) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0700-76",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Which spelling is correct?",
+   "options": [
+    "layeing",
+    "lieing",
+    "lying",
+    "lahying"
+   ],
+   "answer": "lying",
+   "explanation": "",
+   "source": "সাব-রেজিস্ট্রার-১৬, BRUR (খ, বিজ্ঞান ও প্রকৌশল অনুষদ) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0700-77",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Which one is a past form?",
+   "options": [
+    "put",
+    "all",
+    "of",
+    "these"
+   ],
+   "answer": "these",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্নয়ন A lied B lay ব্যাংক (সুপারভাইজার)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0700-78",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "You have made your own bed and now you must --- on it.",
+   "options": [
+    "lay",
+    "lie",
+    "lies",
+    "laid"
+   ],
+   "answer": "lie",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( A ) ০৪-০৫, জঃবিঃ (C) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0700-79",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "I saw the beggar --- on the floor. ( ভিক্ষুকটিকে মেঝেতে শুয়ে থাকতে দেখলাম )",
+   "options": [
+    "laid",
+    "lying",
+    "lay",
+    "lie"
+   ],
+   "answer": "lying",
+   "explanation": "",
+   "source": "১২ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) ২০১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0700-80",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The boy --- the paper on the desk. In the sentence which one is correct form of verb:",
+   "options": [
+    "lay",
+    "laid",
+    "lied",
+    "lain"
+   ],
+   "answer": "laid",
+   "explanation": "",
+   "source": "রাঃবিঃ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0700-81",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "He (to lie) on the bed in the last noon. (- --- সে বিছানায় শুয়ে পড়েছিলো )",
+   "options": [
+    "lay",
+    "lie",
+    "lain",
+    "lieing"
+   ],
+   "answer": "lay",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯, ইঃবিঃ (C) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0701-86",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The fat man is trying hard to --- weight. (মোটা লোকটি ওজন কমাতে অনেক চেষ্টা করছে)",
+   "options": [
+    "loose",
+    "loss",
+    "lost",
+    "lose"
+   ],
+   "answer": "lose",
+   "explanation": "to এর পর verb এর base form বসে। এখানে loose হচ্ছে Adjective, lost হচ্ছে past form/ past participle form এবং loss হচ্ছে Noun । তাই হারানো অর্থে verb এর base form হিসেবে lose উত্তর। ] live ব্যবহার করা হয়। Stay ব্যবহার হয়। [ 25 th BCS, রাঃবিঃ ০৬-০৭] D halt Ans:b stay উত্তর। stop- থামা; halt- সাময়িকভাবে থামা িভ িড ও Practice খেত েদ QR েকােড ি ; ক Loosed (V 2 ) Loosed (V 3 ) করুন Lost (V 2 ) Lost (V 3 )",
+   "source": "চঃবিঃ (D) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0701-87",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "I took a map with me, as I didn’t want to --- me on the journey.",
+   "options": [
+    "loose",
+    "lose",
+    "lost",
+    "loss"
+   ],
+   "answer": "lose",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৩",
+   "confidence": "high",
+   "bcs": 27
+  },
+  {
+   "id": "expert-ch49-0701-88",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "He prefers to wear --- clothing when exercising.",
+   "options": [
+    "loose",
+    "lose",
+    "louse",
+    "losse"
+   ],
+   "answer": "loose",
+   "explanation": "",
+   "source": "ইঃবিঃ ( আইন ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0702-91",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Lynda had to ---- eating apples after the orthodontist put braces on her teeth.",
+   "options": [
+    "quit",
+    "quite",
+    "quies",
+    "none"
+   ],
+   "answer": "quit",
+   "explanation": "had to এর পরে verb এর base form বসে। এখানে একমাত্র quit ই হচ্ছে verb; বাক্যের বাংলা: দন্ত চিকিৎসক লিন্দার দঁাতে বন্ধনি দেওয়ার পর, তাকে আপেল খাওয়া ছেড়ে দিতে হয়েছিলো। 24: Rise, Arise, Raise, Rouse : বানান ও অর্থগত পার্থক্যগুলো ভালোভাবে লিখে লিখে পড়–ন- V 1 V 2 Rise ( রাইজ্ ) - 1. মূল্য বৃদ্ধি পাওয়া Rose Risen The price of rice is Rise ( রাইজ্ ) 2. নিজে ঘুম থেকে উঠা: \"Early to bed and early to wealthy, and wise\" BY Benjamin Franklin: Arise ( এ্যারাইজ্ ) সমস্যা উদ্ভুত হওয়া Arose Arisen Solve the problem when it Rouse ( রাউজ্ ) কাউকে ঘুম থেকে জাগ্রত করা Rouse Rouse Don’t Raise ( রেইজ্ ) 1. পতাকা বা হাত উঠানো, Raised Raised He",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0702-94",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The price of rice is ------.",
+   "options": [
+    "raising",
+    "risen",
+    "raised",
+    "rising"
+   ],
+   "answer": "rising",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৪",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch49-0702-93",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Maria was --- tired after the long walk in the beach.",
+   "options": [
+    "quit",
+    "quiet",
+    "quite",
+    "quiete"
+   ],
+   "answer": "quite",
+   "explanation": "Tired হচ্ছে adjective এজন্য এর পূর্বে adverb বসবে। এখানে quite ই হচ্ছে adverb । V 3 উদাহরণগুলো বুঝে নিন- rising . rise , makes a man healthy, arises. rouse him from a deep sleep. raised the flag. Raise your hand. We should raise our knowledge. 3 হয়। Arise এর সামনে শুধু ‘A’ লাগে। Rouse এর V 1- V 2 - V 3 একই রকম থাকে। Raise এর সাথে ed দ্বারা- V 2 - V 3 হয়। dictionary দেখেন। আমি শুধু পরীক্ষার জন্য যা করণীয় তাই আলোচনা করেছি।",
+   "source": "রাঃবিঃ ( E ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0702-95",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Onion prices have --- too much this month.",
+   "options": [
+    "raised",
+    "risen",
+    "rise",
+    "rose"
+   ],
+   "answer": "risen",
+   "explanation": "পেয়াজের মূল্য এই মাসে অনেক পরিমাণে বেড়েছে। এরূপ অর্থে have এরপর risen(v 3 ) উত্তর।",
+   "source": "কমার্স ব্যাংক (অফিসার)-০৬, জনতা ব্যাংক ( SO )-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0703-96",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "It was our policy to deal with the problems as they ------.",
+   "options": [
+    "arose",
+    "rose",
+    "raised",
+    "roused"
+   ],
+   "answer": "arose",
+   "explanation": "সমস্যা উঠা/ বৃদ্ধি পাওয়া/ উদ্ভুত হওয়া বোঝাতে Arise-arose-arisen বসে। 25: Rhyme ( রাইম ): Rhyme হচ্ছে অন্তমিল, শব্দসমূহের শেষ অংশে উচ্চারণের মিল, যেমন: light, fight, bite, kite, might ইত্যাদি।",
+   "source": "সমাজসেবা অফিসার-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0703-99",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Which of these words rhymes with the word ‘won’?",
+   "options": [
+    "zone",
+    "done",
+    "cone",
+    "moan"
+   ],
+   "answer": "done",
+   "explanation": "",
+   "source": "রেলপথ মন্ত্রণালয়ের উপ-সহাকারী প্রকৌশলী-২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0703-103",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "I spent --- with the patient.",
+   "options": [
+    "some times",
+    "sometime",
+    "some time",
+    "sometimes"
+   ],
+   "answer": "some time",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৫",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch49-0703-104",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "I hope to meet to you --- in January.",
+   "options": [
+    "sometimes",
+    "sometime",
+    "some time",
+    "some what"
+   ],
+   "answer": "sometime",
+   "explanation": "",
+   "source": "যোগাযোগ মন্ত্রণালয়ের রেলওয়ে সহকারি কমান্ডেন্ট: ০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0703-97",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "He was so sounding asleep that it was most difficult to --- him. ( সে এতটাই গভীর ঘুমে ডুবে ছিল যে তাকে জাগানো খুব কঠিন ছিল)",
+   "options": [
+    "raise",
+    "rouse",
+    "rise",
+    "arise"
+   ],
+   "answer": "rouse",
+   "explanation": "",
+   "source": "উপজেলা সমাজসেবা অফিসার-০৬, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (C) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0703-100",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Which of the following words rhyme with the word “paid” ( পেইড ).",
+   "options": [
+    "made( মেইড )",
+    "red( রেড )",
+    "head( হেড )",
+    "said( সেড )"
+   ],
+   "answer": "made( মেইড )",
+   "explanation": "",
+   "source": "জাঃবিঃ (C ২ ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0703-101",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Which word rhymes with “brow( ব্রাউ )” -.",
+   "options": [
+    "crow( ক্রো/খ্রো )",
+    "through( থ্রু )",
+    "crew( ক্রু )",
+    "now( নাউ )"
+   ],
+   "answer": "now( নাউ )",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0703-105",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "I spent ---- with my grandfather.",
+   "options": [
+    "sometimes",
+    "some time",
+    "sometime",
+    "some times"
+   ],
+   "answer": "some time",
+   "explanation": "",
+   "source": "পরিসংখ্যান বু্যরোর ডাটা এন্ট্রি অপারেটর: ১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0704-106",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "‘Taj Mahal’ is a ---",
+   "options": [
+    "Monument",
+    "Castle",
+    "Tower",
+    "Mansion"
+   ],
+   "answer": "Monument",
+   "explanation": "Monument = স্মৃতি রক্ষার্থে দালান; Castle = অনেক পথ বা সুরঙ্গ বিশিষ্ট দুর্গ বা আত্বরক্ষার্থে নির্মিত যে রাজপ্রাসাদ; Tower- মিনার বা উঁচু অট্টালিকা; Mansion- জমিদার বাড়ী বা সুবৃহৎ অট্টালিকা:",
+   "source": "৯ম বিজেএস (সহ: জজ)-১৪, বিদু্যৎ উন্নয়ন বোর্ডের অফিস সহ: -১২, JUST (F -বাণিজ্য) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0704-107",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "--- for a living. I am an engineer.",
+   "options": [
+    "what are you doing",
+    "what have you done",
+    "how do you do",
+    "what do you do"
+   ],
+   "answer": "what do you do",
+   "explanation": "কেউ কি করে? বা তার পেশা কি? এভাবে জিজ্ঞেস করতে what do you do ব্যবহার। উপরের বাক্যের বাংলা: জীবিকার জন্য তোমার পেশা কি? আমি একজন প্রকৌশলী।",
+   "source": "চঃবিঃ (খ) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0704-108",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Hospitals --- the sick.",
+   "options": [
+    "operate",
+    "treat",
+    "admit",
+    "nurse"
+   ],
+   "answer": "treat",
+   "explanation": "treat অর্থ চিকিৎসা সেবা দেওয়া। অন্য অপশনগুলো treat এর সাথে জড়িত বিভিন্ন কাজ।",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৬",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch49-0704-109",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Rubber is notable for its -----.",
+   "options": [
+    "lightness",
+    "heaviness",
+    "elasticity",
+    "viscosity"
+   ],
+   "answer": "elasticity",
+   "explanation": "rubber তার স্থিতিস্থাপকা বা elasticity এর কারণে উল্লেখযোগ্য। তাই উত্তর elasticity ।",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৬",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch49-0704-110",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "“Give my --- to him.”",
+   "options": [
+    "Warm compliment",
+    "Compliments",
+    "Best compliment",
+    "Heartiest compliments"
+   ],
+   "answer": "Compliments",
+   "explanation": "কাউকে শুভেচ্ছা /অভিবাদন জানানো অর্থে my compliment ব্যবহৃত হয়। তাই উত্তর- b;",
+   "source": "১২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৬",
+   "confidence": "high",
+   "bcs": 12
+  },
+  {
+   "id": "expert-ch49-0704-111",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "The parents became extremely--- when their son had not returned by eleven o’clock.",
+   "options": [
+    "angry",
+    "annoyed",
+    "disturbed",
+    "anxious"
+   ],
+   "answer": "anxious",
+   "explanation": "a) angry- কারো সাথে রাগান্বিত (প্রকাশিত অভিব্যক্তি); b) annoyed- কারও প্রতি বিরক্ত/বিতৃষ্ণা, (অপ্রকাশিত অভিব্যক্তি); c) disturbed- ছোটখাট কোন কাজ দ্বারা সমস্যার পতিত; d) anxious- দুঃচিন্তা বা উদ্বিগ্ন, ইতিবাচক অভিব্যক্তি প্রকাশ হয়। বাক্যের বাংলা: পিতামাতা খুব দুঃচিন্তায় পড়ে যায় যখন তাদের পুত্র রাত ১১টার মধ্যে ফিরে না আসে।",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৬",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch49-0704-112",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Nobody knocked him down. it was an -- -----.",
+   "options": [
+    "accident",
+    "occurrence",
+    "incident",
+    "event"
+   ],
+   "answer": "accident",
+   "explanation": "accident- হঠাৎ কোন দূর্ঘটনা; occurrence- সাধারণ ঘটনা; incident- ছোটখাট তুচ্ছ কোন ঘটনা; event- কোন অনুষ্ঠান বা গুরুত্বপূর্ণ ঘটনা; ( কেউ তাকে ধাক্কা দেয়নি, এটা একটা দূর্ঘটনা ছিলো )",
+   "source": "২৭ th , ইঃবিঃ (F) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0704-114",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "To stay healthy we need a balanced---",
+   "options": [
+    "diet",
+    "food",
+    "drink",
+    "environment"
+   ],
+   "answer": "diet",
+   "explanation": "সুষম খাদ্যের ইংরেজি balanced diet; বাক্যের বাংলা: সুস্থ থাকতে আমাদের অবশ্যই সুষম খাদ্য খেতে হবে",
+   "source": "সেকেন্ডারি এডুকেশন গেক্টর ডেভেলপমেন্ট প্রোগ্রাম গবেষণা কর্মকতার্-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0704-116",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Please give me a pen to write --- .",
+   "options": [
+    "by",
+    "of",
+    "with",
+    "in"
+   ],
+   "answer": "with",
+   "explanation": "কোন কিছু দ্বারা লিখা- এরূপ অর্থ প্রদানে write এর সাথে with বসে।",
+   "source": "সড়ক ও সেতু পরিবহন মন্ত্রাণলয়ের উপ -সহকারী প্রকৌশলী (যান্ত্রিক)-২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0705-117",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Which word is an insect as well as a game?",
+   "options": [
+    "Football",
+    "Cricket",
+    "Kabadi",
+    "Hockey"
+   ],
+   "answer": "Cricket",
+   "explanation": "",
+   "source": "সড়ক ও সেতু পরিবহন মন্ত্রাণা: উপ -সহ: প্রকৌ: (যান্ত্রিক)-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0705-119",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "No one can --- that he is clever. ( কেউ অস্বীকার করতে পারেনা যে সে চালাক নয় )",
+   "options": [
+    "deny ( ডিনা ই)",
+    "Defy ( ডিফাই)",
+    "Denounce",
+    "Discard"
+   ],
+   "answer": "deny ( ডিনা ই)",
+   "explanation": "deny- অস্বীকার করা; Defy- সরাসরি বাধা দেওয়া; Denounce- সমালোচনা করা; Discard- প্রত্যাখান করা;",
+   "source": "১৬, ২১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৭",
+   "confidence": "high",
+   "bcs": 21
+  },
+  {
+   "id": "expert-ch49-0705-120",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "We didn’t --- the program to be such a huge success.",
+   "options": [
+    "except",
+    "expect",
+    "access",
+    "accept"
+   ],
+   "answer": "expect",
+   "explanation": "",
+   "source": "পুবালী ব্যাংক ট্রেইনি অ্যাসিসটেন্ট টেলার-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0705-121",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "I shall --- the gift when he brings it.",
+   "options": [
+    "accept ( গ্রহণ করা )",
+    "except ( বাদ দিয়ে )",
+    "take ( নেওয়া )",
+    "want ( চাওয়া )"
+   ],
+   "answer": "accept ( গ্রহণ করা )",
+   "explanation": "",
+   "source": "রাঃবিঃ ( সমাজ বিজ্ঞান) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0705-122",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Cricket is kind of play. It is also a kind of --. ( অন্য অর্থ: ঝিঝিপোকা )",
+   "options": [
+    "insect",
+    "food",
+    "bird",
+    "flower"
+   ],
+   "answer": "insect",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৭",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-ch49-0705-123",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Seeing the black snake, children ---.",
+   "options": [
+    "shouted",
+    "yelled",
+    "cried",
+    "screamed"
+   ],
+   "answer": "screamed",
+   "explanation": "shout- কথা বলার সময় চিৎকার করা; yell- রেগে গিয়ে চিৎকার করা; cry- কঁাদা, কান্না করা; scream- ভয় পেয়ে চেচিঁয়ে উঠা। বাক্যের অর্থ: কালো সাপ দেখে বাচ্চারা ভয়ে চেচিঁয়ে উঠল। এরূপ অর্থেগত সঠিক উত্তর- d;",
+   "source": "আনসার ও ভিডিপি অধিদপ্তরের সার্কেল অ্যাডজুটেন্ট-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0705-124",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Refugees should receive --- treatment.",
+   "options": [
+    "humanly",
+    "humane",
+    "human",
+    "humanish"
+   ],
+   "answer": "humane",
+   "explanation": "শরণাথীর্দের সদয়/মানবিক আচরণ প্রাপ্য। এরূপ সদয়/মানবিক অর্থে humane সঠিক উত্তর।",
+   "source": "বিভিন্ন মন্ত্রণালয়ে প্রশাসনিক কর্মকর্তা- ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0705-125",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "Our school building has a good ---.",
+   "options": [
+    "sight ( দৃশ্য )",
+    "side ( পাশে )",
+    "cite ( উদ্ধৃত করা )",
+    "site ( অবস্থান )"
+   ],
+   "answer": "site ( অবস্থান )",
+   "explanation": "আমাদের স্কুল ভবনটির ভালো একটি অবস্থান আছে। এরূপ অর্থ প্রদানে সঠিক উত্তর d;",
+   "source": "ডাক অধিদপ্তরের বিল্ডিং ওভারশিয়ার-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch49-0705-127",
+   "subject": "English Language & Literature",
+   "topic": "Common Mistakes",
+   "question": "She has --- her hair a beautiful shade of brown.",
+   "options": [
+    "Colored",
+    "given",
+    "dried",
+    "dyed"
+   ],
+   "answer": "dyed",
+   "explanation": "চুলের রং করা অর্থে dye ব্যবহ্রত হয়।",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৭",
+   "confidence": "high",
+   "bcs": 25
+  }
+ ]
+}

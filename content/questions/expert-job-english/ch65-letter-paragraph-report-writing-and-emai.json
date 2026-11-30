@@ -1,0 +1,23 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch65",
+ "questions": [
+  {
+   "id": "expert-ch65-1103-19",
+   "subject": "English Language & Literature",
+   "topic": "Letter, Paragraph, Report Writing and Email",
+   "question": "The last sentence of a paragraph is paragraph----?",
+   "options": [
+    "terminator",
+    "linker",
+    "introducer ============00000000============ C topics",
+    "more than one para"
+   ],
+   "answer": "linker",
+   "explanation": "",
+   "source": "৯ম প্রভাষক নিবন্ধন -১৩, PSTU (A) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৯৫",
+   "confidence": "high"
+  }
+ ]
+}

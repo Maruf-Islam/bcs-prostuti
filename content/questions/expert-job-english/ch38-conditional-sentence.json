@@ -1,0 +1,1820 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch38",
+ "questions": [
+  {
+   "id": "expert-ch38-0528-01",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If a ruby is heated, it --- temporarily lose its colour. ( ruby শব্দের অর্থ - কালো/ লাল মূল্যবান পাথর )",
+   "options": [
+    "will",
+    "would",
+    "does",
+    "has"
+   ],
+   "answer": "will",
+   "explanation": "",
+   "source": "১৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২০",
+   "confidence": "high",
+   "bcs": 18
+  },
+  {
+   "id": "expert-ch38-0528-03",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "This could have worked if I --- been more cautious/far-sighted.",
+   "options": [
+    "had",
+    "have",
+    "might",
+    "would"
+   ],
+   "answer": "had",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২০",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch38-0528-07",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If I had known, you were coming---.",
+   "options": [
+    "I would go to the station",
+    "I would have gone to the station",
+    "I had gone to the station",
+    "I would be going to the station"
+   ],
+   "answer": "I would have gone to the station",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২০",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch38-0528-08",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "He --- arrested if he had tried to leave the country .",
+   "options": [
+    "would",
+    "have",
+    "could",
+    "be"
+   ],
+   "answer": "be",
+   "explanation": "সে নিজে বন্দী হইত না বরং তাকে বন্দী করা হতো; তাই বাক্যটি passive structure এ হয়েছে। 3 rd / Closed conditional থেকে ১ টি প্রশ্ন",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২০",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch38-0529-09",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "‘Had I known you were waiting outside, I----.",
+   "options": [
+    "had invited you to come in",
+    "would invite you come in",
+    "would be inviting you to come in",
+    "would have invited you to come in"
+   ],
+   "answer": "would have invited you to come in",
+   "explanation": "",
+   "source": "৩৯ th Special BCS",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0532-03",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If you stay too long in the sun, your skin ---.",
+   "options": [
+    "burn",
+    "burnt",
+    "burned",
+    "burns"
+   ],
+   "answer": "burns",
+   "explanation": "",
+   "source": "বঃবিঃ (B) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0532-04",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "When metal becomes hot, it ----. ( যখন ধাতব গরম হয়, ইহা প্রশস্ত হয় )",
+   "options": [
+    "expanding",
+    "expanded",
+    "expands",
+    "expand"
+   ],
+   "answer": "expands",
+   "explanation": "",
+   "source": "বঃবিঃ (বি) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0532-07",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If the price is low , the demand ---. ( যদি দাম কমে তাহলে চাহিদা বাড়বে)",
+   "options": [
+    "is increased",
+    "will be increased",
+    "would be increased",
+    "will increase"
+   ],
+   "answer": "will increase",
+   "explanation": "",
+   "source": "ঁজাতীয় সংসদ সচিবালয়ের সহকারী পরিচালক-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0532-05",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Come and see me if ------. ( যদি তুমি কখনো রাজশাহী আসো তবে এসো এবং দেখা করো )",
+   "options": [
+    "you were in Rajshahi.",
+    "you came to Rajshahi.",
+    "you are ever in Rajshahi.",
+    "You will come to Rajshahi."
+   ],
+   "answer": "you are ever in Rajshahi.",
+   "explanation": "",
+   "source": "রাঃবিঃ A(odd), ভাষা (বাং/ইং)১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0532-06",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If he runs fast, he --- win the prize. ( যদি সে দ্র্রুত দৌড়ায়, সে পুুরস্কারটি জিতবে)",
+   "options": [
+    "would",
+    "will",
+    "can",
+    "could"
+   ],
+   "answer": "will",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0532-10",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If a ruby is heated, it ----- temporarily lose its colour. ( ruby শব্দের অর্থ - কালো/ লাল মূল্যবান পাথর )",
+   "options": [
+    "will",
+    "would",
+    "does",
+    "has"
+   ],
+   "answer": "will",
+   "explanation": "",
+   "source": "১৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৪",
+   "confidence": "high",
+   "bcs": 18
+  },
+  {
+   "id": "expert-ch38-0532-11",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If services are increased, taxes -----. ( যদি সেবা বেড়ে যায় তবে সম্ভবত করও বেড়ে যাবে ) (BARRON’S TOEFL, P-100)",
+   "options": [
+    "going up probably",
+    "probably go up",
+    "will probably go up",
+    "probably up"
+   ],
+   "answer": "will probably go up",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (C) ০৪- ০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0532-12",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If we eat low sodium food, our general health ---- better.",
+   "options": [
+    "is",
+    "be",
+    "will be",
+    "would be"
+   ],
+   "answer": "will be",
+   "explanation": "",
+   "source": "social Islam Bank (Officer)-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0533-13",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If he has time , he --- us next Friday.",
+   "options": [
+    "visits/will visit",
+    "would go",
+    "have gone",
+    "was gone"
+   ],
+   "answer": "visits/will visit",
+   "explanation": "visits/will visit দুটোই সঠিক। অর্থ: সময় থাকলে দেখতে আসে। অথবা: সময় থাকলে দেখতে আসবে।",
+   "source": "ঢাঃবিঃ (D) ৯৬-৯৭, রাঃবিঃ ( ভূগোল) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0533-16",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If it is summer, it (feel) hot. ( যদি গ্রীষ্মকাল আসে তবে গরম অনুভব হয়)",
+   "options": [
+    "feels",
+    "will feel",
+    "felt",
+    "would feel"
+   ],
+   "answer": "feels",
+   "explanation": "",
+   "source": "রাঃবিঃ (সমাজবিজ্ঞান) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0533-17",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "When water ---- it turns into ice. ( এখানে, When=if; যখন/যদি )",
+   "options": [
+    "will freeze",
+    "freezes",
+    "would freeze",
+    "froze"
+   ],
+   "answer": "freezes",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৫",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch38-0533-18",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If the water is heated to 100 0 C , it --- as steam.",
+   "options": [
+    "will boil and escape",
+    "would boil and escape",
+    "boils and escape",
+    "is boiling and escaping"
+   ],
+   "answer": "will boil and escape",
+   "explanation": "অপশন c তে escapes থাকলে এটাই সঠিক হিসেবে অগ্রাধিকার দেওয়া হতো। Advanced learning: শর্তমূলক বাক্যে নিয়ম ঠিক রেখে if এর পরিবর্তে when/ provided থাকতে পারে।",
+   "source": "সাইফার অফিসার-৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0533-19",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "I still feel very tired, ---- in the morning. ( এখানে when= if)",
+   "options": [
+    "when I wake up",
+    "as I wake up",
+    "while I wake up",
+    "as I woke up"
+   ],
+   "answer": "when I wake up",
+   "explanation": "",
+   "source": "চঃবিঃ ( C ১ ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0533-22",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If they ---- arrive late, they will have to get their own meal.",
+   "options": [
+    "had",
+    "should",
+    "do",
+    "would"
+   ],
+   "answer": "do",
+   "explanation": "প্রশ্নের বাকি অংশ future indefinite tense এ আছে, তাই if যুক্ত অংশ Present indefinite tense হবে। আর arrive নিজেই present indefinite tense আছে। এখানে verb কে জোর প্রদানের জন্য তার পূর্বে do ব্যবহার করা হয়েছে। বাক্যের অর্থ: যদি তারা দেরিতেই পেঁৗছায়, তবে তাদেরকে নিজেদের খাবার নিজে নিজেই খেতে হবে। Advanced learning: 1 st Conditional এর শর্তানুসারে বাধ্যবাধকতা বুঝাতে main clause- এ subject+ have to + V 1 বসে। নিচের MCQ দেখুন-",
+   "source": "চঃবিঃ (D) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0534-23",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If you lose your credit card , ---.",
+   "options": [
+    "you had to ring the bank",
+    "you have to ring the bank",
+    "you must to ring the bank",
+    "you should be ring the bank"
+   ],
+   "answer": "you have to ring the bank",
+   "explanation": "",
+   "source": "৭ম বিজেএস (সহকারী জজ)-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0534-29",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If you wanted , I (help) you. ( যদি তুমি চাইতে, আমি সাহায্য করতাম )",
+   "options": [
+    "helped",
+    "would help",
+    "will helped",
+    "can help"
+   ],
+   "answer": "would help",
+   "explanation": "",
+   "source": "১২তম শিক্ষক নিবন্ধন -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0534-30",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If we practiced speaking English , we --- speak better.",
+   "options": [
+    "could",
+    "could have",
+    "can",
+    "would have"
+   ],
+   "answer": "could",
+   "explanation": "",
+   "source": "১১তম স্কুল শিক্ষক নিবন্ধন -১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0534-25",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If the parliamentary body --- , the bill will be placed in the parliament. ( যদি সংসদীয় কমিটি অনুমোদন দেয়, বিলটি সংসদে উত্থাপিত হবে)",
+   "options": [
+    "approved",
+    "had approved",
+    "approves",
+    "has approved"
+   ],
+   "answer": "approves",
+   "explanation": "",
+   "source": "জঃবিঃ (B) ১৩-১৪, ইঃবিঃ (H) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0534-27",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Which of the following sentence is correct?",
+   "options": [
+    "If you will not hurry, you will miss the plane.",
+    "If you don’t hurry, you will miss the plane.",
+    "If you did not hurry, you will miss the plane.",
+    "If you shall not hurry, you will miss the plane."
+   ],
+   "answer": "If you don’t hurry, you will miss the plane.",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণা. (গণযোগাযোগ প্রশিক্ষণ) সহকারী পরিচালক-০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0534-32",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "It would be better/pleasant if we --- where to go. ( এটা ভাল হতো যতি আমরা জানতাম কোথায় যেতে হবে )",
+   "options": [
+    "have known",
+    "know",
+    "known",
+    "knew"
+   ],
+   "answer": "knew",
+   "explanation": "",
+   "source": "দুযোর্গ ব্যবস্থাপনা ও ত্রাণ মন্ত্রণায়লয়ের অডিটর-১৯, রাজশাহী কৃষি উন্নয়ন ব্যাংক (কোষাধ্যক্ষ)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0534-33",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If I knew about it before , I --- a decision. ( এ ব্যাপারে আগে জানলে একটি সিদ্ধান্ত নিতাম)",
+   "options": [
+    "could take",
+    "could",
+    "would take",
+    "can have taken"
+   ],
+   "answer": "would take",
+   "explanation": "",
+   "source": "চঃবিঃ (B) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0535-35",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If teaching --- more, fewer students would leave the profession .",
+   "options": [
+    "had paid",
+    "is paying",
+    "paid",
+    "has paid"
+   ],
+   "answer": "paid",
+   "explanation": "",
+   "source": "পিএসসি’র সহকারী পরিচালক-০৬, ঢাঃবিঃ (C) ০৫-০৬, রাঃবিঃ (মার্কেটিং) ০৯-১০, বেঃরোঃবিঃ ( A ) ১১-১২, যঃবিঃবিঃপ্রঃ ( A ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0535-37",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "The boy --- unless he apologized sincerely.",
+   "options": [
+    "not be fotgiven",
+    "have not be forgiven (unless= if not)",
+    "has not forgiven",
+    "would not be forgiven"
+   ],
+   "answer": "would not be forgiven",
+   "explanation": "",
+   "source": "চঃবিঃ (B ২ , B ৮ ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0535-38",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If I lived near my office, --- in time for work.",
+   "options": [
+    "I would be",
+    "I shall be",
+    "I will be",
+    "I were"
+   ],
+   "answer": "I would be",
+   "explanation": "",
+   "source": "স্বরাষ্ট্র মন্ত্রণালয়ের মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তরের উপ-পরিদর্শক- ১৩, বাণিজ্য মন্ত্রণালয়ে আমদানি রপ্তানী অধিদপ্তরের-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0535-39",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "I don’t know the answer. I --- the answer, I’d tell you.",
+   "options": [
+    "know",
+    "would know",
+    "have known",
+    "knew"
+   ],
+   "answer": "knew",
+   "explanation": "এখানে বাক্যের কমার স্থলে if উহ্য আছে। মূল বাক্যটি হলো- I don’t know the answer If I knew the answer , I’d tell you.",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (D/E) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0535-40",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If Americans ate fewer foods with sugar and salt , their general heath --- better. ( আমেরিকানরা যদি লবন ও চিনি যুক্ত কমসংখ্যক খাবার খেত তাদের স্বাভাবিক স্বাস্থ্য ভালো হত)",
+   "options": [
+    "be",
+    "will be",
+    "is",
+    "would be"
+   ],
+   "answer": "would be",
+   "explanation": "would be এর be = become, এখানে be নিজেই main verb কারণ be এরপর আর কোনো verb নাই।",
+   "source": "জাককানইবি (C) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0535-41",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If I knew the answer, --- tell you.",
+   "options": [
+    "I’ll",
+    "I’d",
+    "I must",
+    "I can"
+   ],
+   "answer": "I’d",
+   "explanation": "",
+   "source": "ইঃবিঃ (BBA) ১১-১২, চঃবিঃ (D) ১০-১১, (B ১ & H) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0535-42",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "You would succeed if yo---- again.",
+   "options": [
+    "had",
+    "tried",
+    "will",
+    "try"
+   ],
+   "answer": "tried",
+   "explanation": "",
+   "source": "কর্মসংস্থান A try B tried ব্যাংক (Cash)-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0535-43",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "You would catch the train if you ---- earlier.",
+   "options": [
+    "leave",
+    "left",
+    "have left",
+    "had left"
+   ],
+   "answer": "left",
+   "explanation": "",
+   "source": "বাংলাদেশ রেলওয়ে হাসপাতাল সমূহে সহকারী সার্জন-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0535-44",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If you forbidden , I (not to do) --- this.",
+   "options": [
+    "didn’t do",
+    "won’t do",
+    "wouldn’t have done",
+    "would never do"
+   ],
+   "answer": "would never do",
+   "explanation": "",
+   "source": "খুঃবিঃ (BBA) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0535-45",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "“If he came to take me, I ---- with him”",
+   "options": [
+    "will",
+    "go",
+    "have",
+    "gone"
+   ],
+   "answer": "have",
+   "explanation": "",
+   "source": "প্রধানমন্ত্রীর কার্যালয়ের সহকারী পরিচালক-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0536-46",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If I were you , I --- for the just cause.",
+   "options": [
+    "should fight",
+    "will fight",
+    "would fight",
+    "must fight"
+   ],
+   "answer": "would fight",
+   "explanation": "",
+   "source": "রাঃবিঃ (A ১ ) ১৮-১৯, খাদ্য অধি. (উপ-পরিদর্শক)- ১৯ নভে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0536-47",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If I were you, I --- take the money.",
+   "options": [
+    "would",
+    "shall",
+    "will",
+    "may"
+   ],
+   "answer": "would",
+   "explanation": "",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৮",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-ch38-0536-48",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Do you think you would buy it ---? ( তুমি কি মনে কর, সস্তা না হলে তুমি এটা কিনতে?)",
+   "options": [
+    "if it was very cheap",
+    "because were cheaper",
+    "if it were cheaper",
+    "if it were not cheap"
+   ],
+   "answer": "if it were not cheap",
+   "explanation": "",
+   "source": "চঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0536-50",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If I had another pen , I --- you.",
+   "options": [
+    "would have helped",
+    "could help",
+    "helped",
+    "had helped"
+   ],
+   "answer": "could help",
+   "explanation": "",
+   "source": "স্বাস্থ্য মন্ত্রণালয়ে উপ-সহকারী প্রকৌশলী (সিভিল)-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0536-52",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If I had a typewriter, I (type) myself. ( যদি আমার একটি টাইপরাইটার থাকত তবে আমি নিজেই টাইপ করতাম )",
+   "options": [
+    "would",
+    "type",
+    "was",
+    "typing"
+   ],
+   "answer": "was",
+   "explanation": "",
+   "source": "১২তম প্রভাষক নিবন্ধন-১৫, খুঃবিঃ (BBA) ১৩-১৪, A typed B was typed রাঃবিঃ ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0536-54",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If I --- you, I would never do it. ( যদি আমি তুমি হতাম তবে আমি কখনো এটা করতাম না)",
+   "options": [
+    "was",
+    "is",
+    "were",
+    "could be"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "শ্রম অধিদপ্তর (উপ- সহকারী পরিচালক)-০১, রাঃবিঃ ( আইন) ০৪-০৫, ১৫-১৬, কুঃবিঃ (B) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0536-56",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "They would be offended if I --- to their party.",
+   "options": [
+    "couldn’t go",
+    "can’t go",
+    "didn’t go",
+    "shan’t go"
+   ],
+   "answer": "didn’t go",
+   "explanation": "এখানে if যুক্ত অংশ didn’t go হলো past indefinite tense এর negative আকারে আছে। আর প্রথম অংশ would be+v3 হলো would+v1 এর passive রূপ আকারে আছে।",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ (B) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0536-58",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If the party was on Friday, we could go.",
+   "options": [
+    "were",
+    "was",
+    "am",
+    "are"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্ন্য়ন ব্যাংক (সিনিয়র অফিসার)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0536-59",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If I were you , I --- anyone about this. ( তোমার জায়গায় আমি হলে এ ব্যাপারে কাউকে বলতামনা)",
+   "options": [
+    "wouldn’t told",
+    "woldn’t have told",
+    "wouldn’t be telling",
+    "wouldn’t tell"
+   ],
+   "answer": "wouldn’t tell",
+   "explanation": "",
+   "source": "বঃবিঃ (D) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0536-60",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If I --- a prince, I would not know what sorrow is -",
+   "options": [
+    "am",
+    "were",
+    "was",
+    "are"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "রাঃবিঃ (B-Law) ১৬-১৭, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (E) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0537-61",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Had I the land ---.",
+   "options": [
+    "I would have set upon school.",
+    "I would set up a school.",
+    "I will set up a school.",
+    "I will have set up a school."
+   ],
+   "answer": "I would set up a school.",
+   "explanation": "",
+   "source": "স্বাস্থ্য ও পরিবার কল্যাণ মন্তণালয়ের স্বাস্া্থ্য প্রকৌশল অধিদপ্তরের এস্টিমেটর (পুর) - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0537-62",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Were she my daughter, I --- that.",
+   "options": [
+    "would not allow",
+    "would have not allowed",
+    "had not been allowed",
+    "will not have allowed"
+   ],
+   "answer": "would not allow",
+   "explanation": "",
+   "source": "কুঃবিঃ ১৮-১৯ ইউনিট (বি)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0537-65",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "I wish that I --- enough time to work. ( যদি আমার কাজের পর্যাপ্ত সময় থাকতো )",
+   "options": [
+    "have to have",
+    "have had",
+    "had",
+    "have not"
+   ],
+   "answer": "had",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (C) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0537-66",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "What is the correct use of verb: “I wish I (be) a king ”.",
+   "options": [
+    "Would be",
+    "was",
+    "were",
+    "could be"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "পরিবেশ ও বন মন্ত্রণালয়ের অধীন রিসার্চ অফিসার-০৬, স্বরাষ্ট্র মন্ত্রণালয়ের অধীন সহকারী পরিচালক (মাদক) ও কারা তত্ত্বাবধায়ক-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0537-63",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Had I car, I --- fast.",
+   "options": [
+    "come",
+    "had come",
+    "would come",
+    "have come"
+   ],
+   "answer": "would come",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ ( C) (Set-১/২), ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0537-64",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Had I the wings of the bird, ---.",
+   "options": [
+    "I flew in the sky",
+    "I could fly in the sky",
+    "I fly in the sky",
+    "I would have flown in the sky"
+   ],
+   "answer": "I could fly in the sky",
+   "explanation": "",
+   "source": "১১তম শিক্ষক নিবন্ধন (পযার্য়-২)-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0537-68",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "I wish that it --- true. ( যদি এটা সত্যি হত)",
+   "options": [
+    "is",
+    "were",
+    "are",
+    "was"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "নির্বাচন কমিশন সচিবালয়ে প্রশাসনিক কর্মকতার্-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0537-69",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "I wish I ---. ( যদি আমি মৃত হতাম )",
+   "options": [
+    "was dead",
+    "were dead",
+    "am dead",
+    "had been dead"
+   ],
+   "answer": "were dead",
+   "explanation": "",
+   "source": "ডাক ও টেলিযোগাযোগ বিভাগের অধীনে ডাক অধি. বিল্ডিং ওভারশিয়ার- ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0537-70",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "I wish I --- the wings of a bird.",
+   "options": [
+    "have",
+    "had",
+    "were",
+    "was"
+   ],
+   "answer": "had",
+   "explanation": "",
+   "source": "প্রবাসী কল্যাণ ও ˆবদেশিক কর্মসংস্থান মন্ত্রণালয়ের জনশক্তি, কর্মসংস্থান ও প্রশিক্ষণ বু্যরোর ইনস্ট্রাক্টও (ইলেকট্রিক্যাল, কম্পিউটার, সিভিল ও ইলেক্ট্রনিক্স) টিটিসি - ১৮ , এই নিয়মে হুবহু কমন প্রশ্ন: প্রাথমিক বিদ্যালয় সহকারী র্শিক্ষক (৩ম ধাপ) -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0538-71",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "This could have worked if I --- been more cautious/far-sighted.",
+   "options": [
+    "had",
+    "have",
+    "might",
+    "would"
+   ],
+   "answer": "had",
+   "explanation": "",
+   "source": "৩৬, ৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩০",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch38-0538-72",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Shahin would never have taken the job if --- what great demand it would make on his time.",
+   "options": [
+    "he knew",
+    "he had been knowing",
+    "he had known",
+    "he was knowing"
+   ],
+   "answer": "he had known",
+   "explanation": "",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩০",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch38-0538-74",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "I would have helped you if ----.",
+   "options": [
+    "you had asked for it",
+    "you asked for it",
+    "you would ask for it",
+    "you were asking for it"
+   ],
+   "answer": "you had asked for it",
+   "explanation": "",
+   "source": "কারিগরি শিক্ষা অধিদপ্তরের অধীন ইনস্ট্রাক্টর (ননটেক)-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0538-75",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "I would have met you, if you just --- half an hour earlier. ( আমি তোমার সাথে সাক্ষাৎ করতাম যদি তুমি মাত্র আধা ঘন্টা আগে আসলেই হতো )",
+   "options": [
+    "came",
+    "had come",
+    "had been coming",
+    "will come"
+   ],
+   "answer": "had come",
+   "explanation": "",
+   "source": "কুঃবিঃ (B) ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0538-77",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "I would have lent you my laptop if you - -- me.",
+   "options": [
+    "could ask",
+    "would have asked",
+    "could of asked",
+    "had asked"
+   ],
+   "answer": "had asked",
+   "explanation": "",
+   "source": "বাখরাবাদ গ্যাস ডিসট্রিবিউশন কোম্পানি ম্যানেজার (জেনারেল)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0538-79",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If he --- his first draft , he would have received a better grade.",
+   "options": [
+    "had revised",
+    "could revised",
+    "could have revised",
+    "none of the above"
+   ],
+   "answer": "had revised",
+   "explanation": "",
+   "source": "তিতাস গ্যাস ট্রান্সমিশন এন্ড ডিসট্রিবিউশন কোম্পানি লিমিটেড (ডেপুটি অ্যাসিসটেন্ট ইঞ্জিনিয়ার) -১১, জাঃবিঃ (E ২ ) ১৩-১৪, বাংলাদেশ কৃষি ব্যাংক (অফিসার)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0538-80",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If I had known he was in trouble, I – helped.",
+   "options": [
+    "would",
+    "would have",
+    "should have",
+    "have gone"
+   ],
+   "answer": "would have",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( D ) ১৬-১৭, জাঃকঃকাঃনঃইঃবিঃ (ঘ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0538-81",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "We would have bought a new stereo system if we --- enough money .",
+   "options": [
+    "have had",
+    "had",
+    "had had",
+    "have"
+   ],
+   "answer": "had had",
+   "explanation": "পাশাপাশি দুটি “had” বসলে ১ম টি auxiliary verb এবং ২য় টি main verb; বাক্যটি past perfect tense ।",
+   "source": "চঃবিঃ ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0538-82",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If you had brushed your teeth carefully, you --- fewer cavities. ( গর্ত/ছিদ্র ) .",
+   "options": [
+    "would have had",
+    "would have",
+    "would had",
+    "will have"
+   ],
+   "answer": "would have had",
+   "explanation": "",
+   "source": "সর: মা:বি:সহ:শি:-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0539-83",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "He --- to see us if he had been able to.",
+   "options": [
+    "would come",
+    "would have come",
+    "came",
+    "may have come"
+   ],
+   "answer": "would have come",
+   "explanation": "",
+   "source": "১০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩১",
+   "confidence": "high",
+   "bcs": 10
+  },
+  {
+   "id": "expert-ch38-0539-85",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If the politicians had kept their words, our country --- a suitable place to live in.",
+   "options": [
+    "was",
+    "would be",
+    "would have been",
+    "will be"
+   ],
+   "answer": "would have been",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃপ্রঃবিঃ (D) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0539-87",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "We would never have had the accident if you --- so fast.",
+   "options": [
+    "haven’t driven",
+    "were not driving",
+    "did not drive",
+    "hadn’t driven"
+   ],
+   "answer": "hadn’t driven",
+   "explanation": "",
+   "source": "Bangladesh Bank (Cash)-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0539-88",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If he had not been driving so fast , he --- have hot the motorcyclist.",
+   "options": [
+    "wouldn’t",
+    "hadn’t",
+    "didn’t",
+    "hasn’t"
+   ],
+   "answer": "wouldn’t",
+   "explanation": "",
+   "source": "চঃবিঃ (A) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0539-89",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If I --- going to enter the competition, I would have done so by now.",
+   "options": [
+    "am",
+    "would be",
+    "would been",
+    "were"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "Bangladesh Bank (Assistant Director)-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0539-91",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If he hadn’t been so tired, he --- asleep so quickly.",
+   "options": [
+    "didn’t",
+    "fall",
+    "hadn’t",
+    "fallen"
+   ],
+   "answer": "fallen",
+   "explanation": "",
+   "source": "আইন, বিচার ও সংসদ বিষয়ক মন্ত্রণালয়ের সাব- রেজিস্ট্রার-১৬, ঢাঃবিঃ (D) ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0540-94",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If I had known, you were coming ---.",
+   "options": [
+    "I would go to the station",
+    "I would have gone to the station",
+    "I had gone to the station",
+    "I would be going to the station"
+   ],
+   "answer": "I would have gone to the station",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩২",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch38-0540-96",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "To complete the sentence ‘Had I been there, ---.",
+   "options": [
+    "I would support him",
+    "I would have supported him",
+    "I could support him",
+    "I shall have supports him"
+   ],
+   "answer": "I would have supported him",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণালয়ের উপ-সহকারী প্রকৌশলী (সিভিল)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0540-98",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "--- resigned, we would have been forced to sack him.",
+   "options": [
+    "Had he not",
+    "He had",
+    "Has he",
+    "If he has not"
+   ],
+   "answer": "Had he not",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (A) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0540-99",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Had I been a king, I ----.",
+   "options": [
+    "had helped the poor",
+    "would have helped the poor",
+    "have helped the poor",
+    "helped the poor"
+   ],
+   "answer": "would have helped the poor",
+   "explanation": "",
+   "source": "১৩তম প্রভাষক নিবন্ধন-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0540-100",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Had you taken the medicine, you --- much better.",
+   "options": [
+    "will",
+    "feel",
+    "was",
+    "felt"
+   ],
+   "answer": "felt",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (জি) সেট-সি , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0540-101",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Had I been in your situation, --- the offer.",
+   "options": [
+    "I would not accept",
+    "would have accepted",
+    "I would accept",
+    "I would have accepted"
+   ],
+   "answer": "I would have accepted",
+   "explanation": "",
+   "source": "মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তর (সহকারী পরিচালক)-১৩, বশেমুরবিপ্রবি (B, E) ১৮-১৯, জঃবিঃ (B) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0540-103",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "-----, he would have succeeded.",
+   "options": [
+    "If he were sincere",
+    "If her had study",
+    "If he studied regularly",
+    "Had he studied regularly"
+   ],
+   "answer": "Had he studied regularly",
+   "explanation": "",
+   "source": "জনপ্রশাসন মন্ত্রণালয়ের ব্যক্তিগত কর্মকতার্-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0541-104",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Had I been in your shoes, -- the job. ( যদি তোমার জায়গায় আমিই হতাম,তবে চাকরিটিতে যাওয়ার চেষ্টা করতাম )",
+   "options": [
+    "I would not accept",
+    "I would accept",
+    "I had accepted",
+    "I would have gone for"
+   ],
+   "answer": "I would have gone for",
+   "explanation": "Shoes- শব্দের দুটি অর্থ-১) পাদুকা, জুতা, জোড়া; ২) নিজেকে অন্যের স্থানে কল্পনা করা; প্রশ্নের বাক্যে ২ নং টি ব্যবহার হয়েছে। এখান থেকে বাকি নিয়মগুলো Advanced learning",
+   "source": "জঃবিঃ (B) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0541-105",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Had I been a millionaire, I (establish) hospital .",
+   "options": [
+    "established",
+    "would have established",
+    "would established",
+    "would have been established"
+   ],
+   "answer": "would have established",
+   "explanation": "",
+   "source": "৬ষ্ঠ বেসরকারী প্রভাষক ও প্রত্যয়ন পরীক্ষা-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0541-109",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "But for your help , I would (fail) in my attempt.",
+   "options": [
+    "not fail",
+    "fail",
+    "have failed",
+    "not failed"
+   ],
+   "answer": "have failed",
+   "explanation": "যদি তার ভিসা ইসু্য করা হতো সে ইংল্যান্ডে যেতো। যেহেতু ভিসা অন্যর দ্বারা ইসু্য করা হয় তাই passive অর্থ দিতে উত্তর হবে (b)",
+   "source": "রাঃবিঃ ( আই ন) ০৩ - ০৪, চঃবিঃ E , ( আই ন) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0542-111",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If I had attended the long philosophy class, --- .",
+   "options": [
+    "I would have been exhausted now",
+    "I will be being exhaust now",
+    "I would exhaust now",
+    "I would be exhausted now"
+   ],
+   "answer": "I would have been exhausted now",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (ডি) সেট-এ/সি , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0542-116",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "What would have happened if ------? ( যদি সেতুটি ভেঙ্গে যেত তবে কি হতো )",
+   "options": [
+    "the bridge is broken",
+    "the bridge would break",
+    "the bridge had broken",
+    "the bridge had been broken"
+   ],
+   "answer": "the bridge had broken",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৪",
+   "confidence": "high",
+   "bcs": 27
+  },
+  {
+   "id": "expert-ch38-0542-117",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If you --- a wallet in the street, what would you do with it?",
+   "options": [
+    "will",
+    "find",
+    "have",
+    "found"
+   ],
+   "answer": "find",
+   "explanation": "",
+   "source": "রাঃবিঃ (D-even/ অ-বাণিজ্য ), A find B found ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0542-118",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If you were in my position, what --- you do? ( আমার জায়গায় তুমি হলে কি করতে? )",
+   "options": [
+    "could",
+    "would",
+    "should",
+    "would have"
+   ],
+   "answer": "would",
+   "explanation": "",
+   "source": "চঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0542-113",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "“If the driver had been more careful , the accident --- occurred.”",
+   "options": [
+    "might not have",
+    "would not be",
+    "might not have been",
+    "night not"
+   ],
+   "answer": "might not have been",
+   "explanation": "",
+   "source": "সাধারন পুলের আওতায় বিভিন্ন মন্ত্রনালয়ের সহকারী প্রোগ্রামার, উপ-সহকারী প্রকৌশলী, প্রশাসনিক ও ব্যাক্তিগত কর্মকর্তা-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0542-115",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "He would have been arrested, if he --- to leave the country.",
+   "options": [
+    "would try",
+    "could be",
+    "must be",
+    "had tried"
+   ],
+   "answer": "had tried",
+   "explanation": "",
+   "source": "রাঃবিঃ (A ৫ ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0542-119",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "What would you do if you --- ten lakh taka? ( দশ লাখ টাকা জিতলে তুমি কি করতে)",
+   "options": [
+    "win",
+    "won",
+    "will won",
+    "have won"
+   ],
+   "answer": "won",
+   "explanation": "",
+   "source": "চঃবিঃ ( খ) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0543-123",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Unless I tried my best, I ----- you the letter. ( এখানে unless= if)",
+   "options": [
+    "could miss",
+    "missed",
+    "was missed",
+    "could missed"
+   ],
+   "answer": "could miss",
+   "explanation": "",
+   "source": "ইঃবিঃ ( C ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0543-125",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "I carried an umbrella in case ---.",
+   "options": [
+    "it was raining",
+    "it rained",
+    "it rains",
+    "its raining"
+   ],
+   "answer": "it rained",
+   "explanation": "",
+   "source": "১৩তম শিক্ষক নিবন্ধন(২)-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0543-126",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "I will write down the phone number --- I forget.",
+   "options": [
+    "if",
+    "unless",
+    "even though",
+    "in case"
+   ],
+   "answer": "in case",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0543-128",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "He won’t pass his exam unless he --- much harder.",
+   "options": [
+    "studies",
+    "stidy",
+    "will study",
+    "may study"
+   ],
+   "answer": "studies",
+   "explanation": "",
+   "source": "জাঃবিঃ (G) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0543-129",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "While going to office, take your umbrella --- it rains. (চঃবিঃ (C) ০৭-০৮)",
+   "options": [
+    "unless",
+    "until",
+    "in case",
+    "although"
+   ],
+   "answer": "in case",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0543-130",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Choose the right option. Give her a telephone number --- she gets lost.",
+   "options": [
+    "unless",
+    "until",
+    "in case",
+    "although"
+   ],
+   "answer": "in case",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0544-131",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Conditional are of-",
+   "options": [
+    "two kinds",
+    "five kinds",
+    "three kinds",
+    "four kinds"
+   ],
+   "answer": "four kinds",
+   "explanation": "কিসের ভিত্তিতে প্রকারভেদ তার নির্দেশনা দেওয়া নেই তাই কিছু বলা না থাকলে উত্তর হবে চার প্রকার।",
+   "source": "ইঃবিঃ (খ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0544-132",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If Napoleon had not invaded Russia, he --- the rest of Europe.",
+   "options": [
+    "had conquered",
+    "would conquered",
+    "would have conquered",
+    "conquered"
+   ],
+   "answer": "would have conquered",
+   "explanation": "",
+   "source": "রেলওয়ে সহ: কমান্ডেন্ট -০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0544-133",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If I --- a millionaire, I --- help over worthy cause.",
+   "options": [
+    "be, should",
+    "was, could",
+    "were, would",
+    "am, may"
+   ],
+   "answer": "were, would",
+   "explanation": "",
+   "source": "ইঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0544-134",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Mr. X would have studied MBA if he --- to a business school .",
+   "options": [
+    "could be able to enter",
+    "had been admitted",
+    "was admitted",
+    "were admitted"
+   ],
+   "answer": "had been admitted",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0544-136",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Unless I tried my best, I --- you the letter.",
+   "options": [
+    "could miss",
+    "missed",
+    "was missed",
+    "could missed"
+   ],
+   "answer": "could miss",
+   "explanation": "",
+   "source": "ইঃবিঃ ( C ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0544-137",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Fill in the blank “If she had studied harder , - --. ”",
+   "options": [
+    "she would have do well",
+    "she would do well",
+    "she will have done well",
+    "she would have done well"
+   ],
+   "answer": "she would have done well",
+   "explanation": "",
+   "source": "পি,এস,সি, ০৪, Medical ০৫-০৬, ইঃবিঃ ( গ) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0544-138",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If Cigarettes were banned, life ---.",
+   "options": [
+    "will be healthier",
+    "becomes healthier",
+    "should become healthier",
+    "would become healthier"
+   ],
+   "answer": "would become healthier",
+   "explanation": "",
+   "source": "পিএসসি’র সহকারী পরিচালক -০৬, Bangladesh Bank -১১ , N.U. ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0544-139",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If I had seen you, I (call) you.",
+   "options": [
+    "Would call you",
+    "would be calling",
+    "would have called",
+    "would have been called"
+   ],
+   "answer": "would have called",
+   "explanation": "",
+   "source": "সরকারি মাধ্যমিক বিদ্যালয়ের সহকারী শিক্ষক-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0544-141",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If you make delay, you --- the train.",
+   "options": [
+    "would miss",
+    "should miss",
+    "shall miss",
+    "will miss"
+   ],
+   "answer": "will miss",
+   "explanation": "",
+   "source": "ভূ- তাত্ত্বিক জরিপ অধিদপ্তরের সহকারী পরিচালক-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0544-142",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "I will come tomorrow if I --- time.",
+   "options": [
+    "had",
+    "will have",
+    "am having",
+    "have"
+   ],
+   "answer": "have",
+   "explanation": "",
+   "source": "চঃবিঃ (C) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0544-143",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If he --- on telling lies nobody will believe a word he says.",
+   "options": [
+    "go",
+    "continues",
+    "goes",
+    "will go"
+   ],
+   "answer": "goes",
+   "explanation": "",
+   "source": "সমাজসেবা অফিসার-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0544-145",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If you had invited me, ---.",
+   "options": [
+    "I would go",
+    "I might go",
+    "I would have gone",
+    "I had go"
+   ],
+   "answer": "I would have gone",
+   "explanation": "",
+   "source": "তথ্য মন্ত্র. অধীন চলচ্চিত্র ও প্রকাশনা অধি. ক্যামেরাম্যান ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch38-0544-146",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "If forests are destroyed, wild animals --- their natural inhabitation. ( যদি বন ধ্বংস হয় তবে বন্য প্রাণীরা তাদের প্রাকৃতিক আবাসস্থল হারাবে)",
+   "options": [
+    "loses",
+    "lost",
+    "will lose",
+    "will have lost"
+   ],
+   "answer": "will lose",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৬",
+   "confidence": "high"
+  }
+ ]
+}

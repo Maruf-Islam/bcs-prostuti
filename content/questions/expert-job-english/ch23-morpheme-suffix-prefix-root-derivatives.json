@@ -1,0 +1,857 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch23",
+ "questions": [
+  {
+   "id": "expert-ch23-0390-01",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The “re” in “re-emergence” ( পর্যবেক্ষণ ) is-",
+   "options": [
+    "a prefix",
+    "wrong",
+    "again",
+    "appearance"
+   ],
+   "answer": "a prefix",
+   "explanation": "",
+   "source": "চঃবিঃ (B) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0390-03",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Which one is not an English prefix?",
+   "options": [
+    "er -",
+    "im -",
+    "un -",
+    "in -"
+   ],
+   "answer": "er -",
+   "explanation": "",
+   "source": "বাংলাদেশ কৃষি ব্যাংক অফিসার (ক্যাশ)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0391-04",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Which is not a grammatical unit?",
+   "options": [
+    "clause",
+    "morpheme",
+    "paragraph",
+    "phrase"
+   ],
+   "answer": "paragraph",
+   "explanation": "",
+   "source": "প্রতিরক্ষা মন্ত্রণালয়ের সিভিলিয়ান স্টাফ অফিসার-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0391-05",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Identify the appropriate prefix to get opposite meaning of “sufficient”",
+   "options": [
+    "in",
+    "im",
+    "un",
+    "non"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "রাঃবিঃ (E) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0391-06",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Choose the word that forms antonym by prefix ‘Im’.",
+   "options": [
+    "animate",
+    "patient",
+    "sympathy",
+    "comfort"
+   ],
+   "answer": "patient",
+   "explanation": "",
+   "source": "ইউনাইটেড কমার্শিয়াল ব্যাংক লি. প্রবেশনারী অফিসার-১৭, এক্সিম ব্যাংক (অফিসার)-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0391-08",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Choose the word that forms antonym by prefix ‘In’",
+   "options": [
+    "sense",
+    "septic",
+    "attentive",
+    "pure"
+   ],
+   "answer": "attentive",
+   "explanation": "non sense ( অর্থহীন শব্দ , যা-তা) , im pure ( অশুদ্ধ , অপবিত্র , ভেজাল) , in attentive ( অমনোযোগী)",
+   "source": "এক্সিম ব্যাংক (অফিসার)-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0391-09",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The correct prefix for the word ‘function’ to create a new word.",
+   "options": [
+    "mis",
+    "mono",
+    "dis",
+    "mal"
+   ],
+   "answer": "mal",
+   "explanation": "",
+   "source": "শাঃবিঃপ্রঃবিঃ (B) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0392-10",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Which of the following words has been formed with a prefix?",
+   "options": [
+    "amoral",
+    "authentic",
+    "amnesia",
+    "aspersions"
+   ],
+   "answer": "amoral",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৪",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-ch23-0392-11",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "What prefix need to use opposite for the word ‘pure’?",
+   "options": [
+    "in",
+    "un",
+    "im",
+    "il"
+   ],
+   "answer": "im",
+   "explanation": "",
+   "source": "কুঃবিঃ ১৮-১৯ বি ইউনিট",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0392-12",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "What is the appropriate prefix with the base word ‘merit’?",
+   "options": [
+    "co",
+    "de",
+    "be",
+    "dig"
+   ],
+   "answer": "de",
+   "explanation": "",
+   "source": "চঃবিঃ (A) ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0392-13",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The prefix ‘mis’ can be added to—",
+   "options": [
+    "Foal",
+    "fire",
+    "obey",
+    "personal"
+   ],
+   "answer": "fire",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণা./বিভাগ/ অধি. ব্যক্তিগত কর্মকর্তা (সাধারণ) ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0392-14",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Choose the prefix to make opposite of ‘accurate’",
+   "options": [
+    "in",
+    "un",
+    "non",
+    "dis"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "চঃবিঃ (A) ০৫-০৬, কুঃবিঃ ( ক) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0392-15",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Choose the option where the suffix or prefix has been incorrectly used-",
+   "options": [
+    "Indiscernible",
+    "Inconsiderate",
+    "Inrascible",
+    "Intelligible"
+   ],
+   "answer": "Inrascible",
+   "explanation": "In prefix যোগে correct শব্দগুলো indiscernible- অদৃষ্টি গোচর: inconsiderate- অবিবেচক: intelligible- বোধগাম্য। অপরপক্ষে inrascible বলে কোনো শব্দ নেই। সুতরাং উত্তর- c",
+   "source": "বাংলাদেশ কৃষি উন্নয়ন কর্পো. সহকারী প্রশা. কর্মকতার্-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0392-17",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Choose the option where the suffix or prefix has been incorrectly used-",
+   "options": [
+    "Malpractice",
+    "Malnutrition",
+    "Malrendition",
+    "Maladroit"
+   ],
+   "answer": "Malrendition",
+   "explanation": "rendition- অর্থ প্রতিদান; mal prefix ব্যবহার করে গঠিত ভুল শব্দ হলো malrendition । বাকি শব্দের অর্থ হলো ( malpractice- অসৎ আচরণ ); ( malnutrition- অপুষ্টি ) এবং ( maladroit- অদক্ষ)।",
+   "source": "বাংলাদেশ কৃষি উন্নয়ন কর্পো. সহকারী প্রশা. কর্মকতার্-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0392-18",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Choose the word that forms antonym by prefix ‘Un’ .",
+   "options": [
+    "appear",
+    "fortune",
+    "toxin",
+    "controlled"
+   ],
+   "answer": "controlled",
+   "explanation": "disappear ( অদৃশ্য হওয়া) , misfortune ( দুর্ভাগ্য) , unfortunate ( হতভাগ্য) , uncontrolled ( অসংযত , অনিয়ন্ত্রিত)",
+   "source": "এক্সিম ব্যাংক (অফিসার)- ১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0392-19",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The appropriate prefix to get opposite meaning of “connect”",
+   "options": [
+    "in",
+    "dis",
+    "u",
+    "non"
+   ],
+   "answer": "dis",
+   "explanation": "",
+   "source": "রাঃবিঃ (E) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0392-20",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Choose the word that forms antonym by prefix ‘Mal’",
+   "options": [
+    "mesia",
+    "nutrition",
+    "climax",
+    "fearful"
+   ],
+   "answer": "nutrition",
+   "explanation": "",
+   "source": "এক্সিম ব্যাংক (অফিসার)-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0392-21",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Identify the appropriate prefix to get opposite meaning of “certain”.",
+   "options": [
+    "in",
+    "dis",
+    "un",
+    "non"
+   ],
+   "answer": "un",
+   "explanation": "",
+   "source": "শিক্ষা প্রকৌ. অধি. (হিসাব)- ২৯ অক্টো. ২১, রাঃবিঃ (E) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0392-22",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The prefix “mis” can be added, in which option-",
+   "options": [
+    "fool",
+    "fire",
+    "obey",
+    "personal"
+   ],
+   "answer": "fire",
+   "explanation": "Fool - befool , (বোকা বানানো), fire- misfire (গুলি না ছুটা), obey - disobey (আদেশ, আইন, বা কোন ব্যক্তিকে অমান্য করা বা অগ্রাহ্য করা), personal - impersonal (অমানবিক, ˆনর্বযত্তিক, ঐচ্ছিক)",
+   "source": "জঃবিঃ (B), ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0393-23",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "In the word “hypersensitive” the prefix “hyper” means-",
+   "options": [
+    "supreme",
+    "extreme",
+    "below",
+    "opposite"
+   ],
+   "answer": "extreme",
+   "explanation": "Hyper - extreme , অতিমাত্রায়; hypersensitive - অতি-সংবেদনশীল।",
+   "source": "রেলওয়ে উপ-সহকারি প্রকৌশলি-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0393-24",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The prefix “pre” can be added to",
+   "options": [
+    "build",
+    "arrange",
+    "conceive",
+    "seen , c"
+   ],
+   "answer": "arrange",
+   "explanation": "",
+   "source": "ইঃবিঃ (C) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0393-25",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Which is example of ‘prefix’?",
+   "options": [
+    "ness",
+    "fix",
+    "co",
+    "ity"
+   ],
+   "answer": "co",
+   "explanation": "",
+   "source": "প্রতিরক্ষা সন্ত্রণালয়ের সিভিলিয়ান স্টাফ অফিসার-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0393-26",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The prefix ‘over’ can be added to-",
+   "options": [
+    "space",
+    "work",
+    "culture",
+    "information"
+   ],
+   "answer": "work",
+   "explanation": "",
+   "source": "জঃবিঃ (E) ১৪-১৫, বেসাম. বিমান কতৃর্ (সহ. নিরা. কর্ম.) ১৮ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0393-27",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Choose the correct prefix to complete the sentence. The children are very loud today. They can sometimes be --- active.",
+   "options": [
+    "neo",
+    "fire",
+    "hyper",
+    "pro"
+   ],
+   "answer": "hyper",
+   "explanation": "Hyperactive - (বিশেষত শিশুদের সম্পর্কে) অস্বাভাবিক ভাবে অতিমাত্রায় সক্রিয়; He is a hyperactive child.",
+   "source": "শাঃবিঃপ্রঃবিঃ (A), ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0393-28",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Choose the correct prefix to complete the sentence. Who can ---tell what the future holds for us . (কে ভবিষ্যৎদ্বাণী করতে পারে আমাদের ভবিষ্যৎ কি)",
+   "options": [
+    "fore",
+    "hyper",
+    "neo",
+    "pro"
+   ],
+   "answer": "fore",
+   "explanation": "foretell ভবিষ্যৎদ্বাণী করা, আগামবলা। গুলো কী কী? prefix ( সংখ্যাবাচক উপসর্গ) ) ) ), Hexameter ( ষট্পদী ) Pentameter (পঞ্চস্বর ঘাতবিশিষ্ট দশমাত্রিক চরণ); semi - vault , semi - colon (অর্ধচ্ছেদ, সীমিকা); Monarch , monoplane; 23 Three- তিন/ত্রি Tre/tri Triangle (ত্রিভুজ), 24 Twice- দুই/দ্বি Bi/di Bicycle (দ্বিচক্রযান) সব, বহু, সমষ্টি বোঝাতে 25 All ( সব ) Pan Panacea (সর্বরোগ নিরাময় কারী ঔষু 26 All ( সব ) Omni Omnipotent (সর্বশক্তিমান) 27 Many- বহু অর্থে Poly Polytheist (বহু-ঈশ্বরবাদী), 28 Within- সমষ্টি Inter Interline, intercourse",
+   "source": "শাঃবিঃপ্রঃবিঃ (B/B ১ ), ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0394-29",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The prefix “poly” in the word “polygamy” expresses the sense of -",
+   "options": [
+    "some",
+    "one",
+    "many",
+    "more"
+   ],
+   "answer": "many",
+   "explanation": "অনেক বা বহু অর্থে Prefix হিসেবে poly ব্যবহৃত হয়। polygamy বহু বিবাহ: polytheistic -বহুঈশ্বরে বিশ্বাসী।",
+   "source": "N.U. ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0394-30",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Which prefix does not imply a number or count?",
+   "options": [
+    "mono-",
+    "uni-",
+    "bi-",
+    "quasi-"
+   ],
+   "answer": "quasi-",
+   "explanation": "",
+   "source": "চঃবিঃ (G) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0394-33",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The suffix- “ful” cannot be used with which noun below to turn it into an adjective?",
+   "options": [
+    "wisdom",
+    "beauty",
+    "success",
+    "plenty"
+   ],
+   "answer": "wisdom",
+   "explanation": "Wisdom(n)-wise (adj.); beauty (n)- beautiful (adj.); success (n)- successful (adj); plenty (n)- plentiful (adj.); tripod ,(ত্রিপদী, তেপায়া), treble (তিনগুণ); , bisect (দ্বি-খন্ডিত করা), bilateral (দ্বিপাক্ষীয়); Prefix ধ) , pan - Islamic (সর্বÑইসলামিক) omniscient (সর্বজ্ঞ) polygamy (বহু-বিবাহ)",
+   "source": "চঃবিঃ (D), ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0394-31",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "In the word omnipotent , the prefix , omni , refers to -",
+   "options": [
+    "opposite",
+    "single",
+    "all",
+    "none"
+   ],
+   "answer": "all",
+   "explanation": "",
+   "source": "সহকারী রাজস্ব কর্মকর্তা (মুক্তিযোদ্ধা) -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0394-32",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The word ‘bicameral’ is related to:",
+   "options": [
+    "medical science",
+    "computer",
+    "photography",
+    "politics"
+   ],
+   "answer": "politics",
+   "explanation": "bi-cameral শব্দের অর্থ দ্বিকক্ষবিশিষ্ট আইনসভা যা রাজনীতির সাথে জড়িত। Suffix গুলো দেখুন ish Slavish, darkish, peevish ( খিটখিটে ) less Fearless (নির্ভীক), hopeless ly Manly, godly, lovely ous Dangerous, copious some Handsome, tiresome ward Forward, homeward age Breakage( ভাঙ্গন )",
+   "source": "পাঃবিঃপ্রঃবিঃ ( A১/২) ১৭-১৮, রাঃবিঃ (A , জোড়)১৪-১৫, (E) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0394-34",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Suffix ‘esque’ indicates-",
+   "options": [
+    "in the style of",
+    "full",
+    "connect",
+    "not"
+   ],
+   "answer": "in the style of",
+   "explanation": "esque ( এস্ক) অর্থ কোনো কিছুর মতো/ like / in the style of someone",
+   "source": "রাঃবিঃ ( গনযোগাযোগ) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0394-35",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "“Age” suffix adds with—.",
+   "options": [
+    "hand",
+    "boast",
+    "hot",
+    "break"
+   ],
+   "answer": "break",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ ১৮- ১৯ ইউনিট ডি, মাদক নিয়ন্ত্রণ অধি.-সিপাই (২৯ জানু. ২১)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0395-36",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The verb ‘survive’ can be changed into noun by adding ---.",
+   "options": [
+    "a suffix",
+    "a prefix",
+    "an auxiliary",
+    "a syllable"
+   ],
+   "answer": "a suffix",
+   "explanation": "Survive এর পরে suffix “ al ” যোগ করে এর noun “ survival ” গঠন করা হয়।",
+   "source": "রাঃবিঃ ২০১৮-১৯ ইউনিট (ডি) (গ্র্রুপ-১), শিক্ষা প্রকৌ. অধি. (হিসাব)- ২৯ অক্টো. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0395-38",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The suffix ‘ism’ helps to form a/an---.",
+   "options": [
+    "verb",
+    "pronoun",
+    "adjective",
+    "noun"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ (F) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0395-39",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Which is a word with a suffix that denotes a place?",
+   "options": [
+    "stoppage",
+    "adversary",
+    "dispensary",
+    "democratic"
+   ],
+   "answer": "dispensary",
+   "explanation": "",
+   "source": "জাঃবিঃ (B) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0395-41",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Which verb below will not take ‘-ment’ as suffix?",
+   "options": [
+    "engage",
+    "judge",
+    "treat",
+    "decide"
+   ],
+   "answer": "decide",
+   "explanation": "",
+   "source": "মাঃভাঃবিঃপ্রঃবিঃ (D) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0395-37",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "What suffix usually denotes an agent ?",
+   "options": [
+    "–ego",
+    "–by",
+    "–es",
+    "–er"
+   ],
+   "answer": "–er",
+   "explanation": "Suffix “ er ” সচরাচর agent (কর্তা) কে বুঝায়। যেমনঃ follower, helper, seller, buyer ইত্যাদি। গুলো দেখুন Suffix Noun dom Wisdom ( বিজ্ঞ ), freedom ( স্বাধীনতা ) ) ion Opinion ( মতামত ) ment Agreement ( চুক্তি ), Judgment ( বিচার ) sion Conversion ( পরিবর্তন) , conclusion ure Pleasure ( আনন্দ ), measure ( পরিমাপ ) ship Friendship, kinship, ownership (এতিমখানা) booklet ( ক্ষুদ্রপুস্তিকা); leaflet / ( বাচ্চা শুয়োর) , streamlet (ক্ষুদ্র নদী)",
+   "source": "খুঃবিঃ ০৬-০৭ , সহকারি থানা শিক্ষা অফিসার-৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0395-42",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Choose the correct pre fix to make a new word matching the given definition: -pour = heavy rainfall (অতিবৃষ্টি , প্রবল বৃষ্টিপাত)",
+   "options": [
+    "over",
+    "up",
+    "down",
+    "out"
+   ],
+   "answer": "down",
+   "explanation": "downpour ( প্রচুর বৃষ্টিপাত) , downsize ( কর্মী ছঁাটাই করা) , downfall ( পতন , সর্বনাশ) , down payment ( কিস্তিতে প্ররিশোধ )",
+   "source": "খুঃবিঃ ( জীববিজ্ঞান) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0395-43",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The prefix “proto” in the word “prototype” indicates-",
+   "options": [
+    "first or original",
+    "old",
+    "all",
+    "distant"
+   ],
+   "answer": "first or original",
+   "explanation": "Prototype -কোন কিছুর মূল নমুনা যেমন: উড়োজাহাজ যার অনুরূপ ˆতরী করা হয়েছে বা হবে।",
+   "source": "জঃবিঃ (A), ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0396-44",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Choose the correct use of suflix 'er' from the option.",
+   "options": [
+    "Laughter",
+    "Operater",
+    "Moderater",
+    "Decorater"
+   ],
+   "answer": "Laughter",
+   "explanation": "",
+   "source": "কারি. ও মাদ্রাসা শিক্ষা মন্ত্র. (অফিস সহ. কাম কম্পি.) ১১ জুন ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0396-45",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Choose the option where the suffix or prefix has been incorrectly used-",
+   "options": [
+    "Wreckage",
+    "Anchorage",
+    "Foliage",
+    "Regaliage"
+   ],
+   "answer": "Regaliage",
+   "explanation": "Age suffix যোগে correct word গুলো হলো wreckage -ছিন্নভিন্ন অংশসমূহ ; Anchorage- নোঙর বাঁধার স্থান; foliage- বৃক্ষপত্রাবলী। Regaliage এ age suffix এর ভুল প্রয়োগ রয়েছে। IQ - ইংরেজীতে শুধুমাত্র ৪টি word হয়েছে : tremendous, horrendous, stupendous, hazardous. Derivatives",
+   "source": "বাংলাদেশ কৃষি উন্নয়ন কর্পো. সহকারী প্রশা. কর্মকতার্-২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0396-48",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Sweetly is a --- of sweet.",
+   "options": [
+    "Derivative",
+    "adjective",
+    "both",
+    "none"
+   ],
+   "answer": "Derivative",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0396-46",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "In the word “prodemocracy” the prefix “pro” means-",
+   "options": [
+    "against",
+    "for",
+    "neutral",
+    "between"
+   ],
+   "answer": "for",
+   "explanation": "Pro এর অর্থ হচ্ছে for (পক্ষে) এবং in favour (অনুকূলে) prodemocracy গণতন্ত্রের পক্ষে/ অনুকূলে।",
+   "source": "জঃবিঃ (A), ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0396-47",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "This is my (office) name. The suffix which should be added to the bracketed part.",
+   "options": [
+    "- er",
+    "– ial",
+    "- ially",
+    "no suffix"
+   ],
+   "answer": "– ial",
+   "explanation": "",
+   "source": "বাংলাদেশ ডেবেলপমেন্ট ব্যাংক লি. সিনিয়র অফিসার-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0396-49",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The correct derivative of “root” is-",
+   "options": [
+    "rooty",
+    "rootish",
+    "rudimentary",
+    "rootly"
+   ],
+   "answer": "rudimentary",
+   "explanation": "",
+   "source": "রাঃবিঃ (Law & Justice) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0397-50",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The correct derivative of “strike” is-",
+   "options": [
+    "striking",
+    "struck",
+    "stroke",
+    "strook"
+   ],
+   "answer": "stroke",
+   "explanation": "",
+   "source": "রাঃবিঃ (B-Law) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0397-55",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The correct derivative of “imagine” is-",
+   "options": [
+    "inimagine",
+    "imaginatory",
+    "imagify",
+    "imaginary"
+   ],
+   "answer": "imaginary",
+   "explanation": "",
+   "source": "রাঃবিঃ (Law & Justice) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0397-53",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The correct derivative of “thief” is-",
+   "options": [
+    "thieve",
+    "thieves",
+    "theft",
+    "throve"
+   ],
+   "answer": "thieve",
+   "explanation": "",
+   "source": "রাঃবিঃ (B-Law) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0397-54",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "Verb of the word “bath”-",
+   "options": [
+    "bathed",
+    "bathing",
+    "bathe",
+    "beath"
+   ],
+   "answer": "bathe",
+   "explanation": "",
+   "source": "ইঃবিঃ (D) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch23-0397-57",
+   "subject": "English Language & Literature",
+   "topic": "Morpheme",
+   "question": "The correct derivative of “book” is-",
+   "options": [
+    "book-worm",
+    "bookish",
+    "bookly",
+    "books"
+   ],
+   "answer": "bookish",
+   "explanation": "",
+   "source": "রাঃবিঃ (Law &Justice) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৯",
+   "confidence": "high"
+  }
+ ]
+}

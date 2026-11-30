@@ -1,0 +1,1592 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch12",
+ "questions": [
+  {
+   "id": "expert-ch12-0198-01",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "“Please write to me at the above address.” Here “above” is-",
+   "options": [
+    "noun",
+    "adverb",
+    "preposition",
+    "adjective"
+   ],
+   "answer": "adjective",
+   "explanation": "এখানে article(the) এবং noun(address) এর মাঝের above শব্দটি adjective এর ন্যায় বসেছে।",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯০",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-ch12-0198-03",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Depression is often hereditary. The underlined word is a/an-",
+   "options": [
+    "adverb",
+    "noun",
+    "adjective",
+    "verb"
+   ],
+   "answer": "adjective",
+   "explanation": "সাধারণত Linking verb+ Adverb + adjective হয়। এখানে “is” linking verb এরপর “often” Adverb এবং তার পরের শব্দটি Adjective",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯০",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-ch12-0198-04",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "All the people at the NAM conference are ---.",
+   "options": [
+    "mathematic teachers",
+    "mathematics teachers",
+    "mathematics teacher",
+    "mathematic’s teachers"
+   ],
+   "answer": "mathematics teachers",
+   "explanation": "Mathematics শব্দের সাথে এমনিতেই s থাকে। আর শুরুতে all the People আছে তাই teacher s হবে।",
+   "source": "১৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯০",
+   "confidence": "high",
+   "bcs": 18
+  },
+  {
+   "id": "expert-ch12-0199-02",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "An adjective modifies-",
+   "options": [
+    "Noun",
+    "Adverb",
+    "Verb",
+    "Preposition"
+   ],
+   "answer": "Noun",
+   "explanation": "",
+   "source": "জাঃবিঃ (ব্যাবসায় শিক্ষা) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0199-05",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which from of the word is adjective?",
+   "options": [
+    "defy",
+    "defiant",
+    "defiance",
+    "none"
+   ],
+   "answer": "defiant",
+   "explanation": "",
+   "source": "পরিবেশ অধিদপ্তরের সহকারী পরিচালক (কারিগরি) -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0199-06",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which one is an adjective?",
+   "options": [
+    "sweet",
+    "cow",
+    "smile",
+    "stop"
+   ],
+   "answer": "sweet",
+   "explanation": "",
+   "source": "মাদ্রাসা শিক্ষা অধি. (স্টোর কিপার) ১৯ জুন ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0199-03",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "The function of an adjective is to ি modify a- ক",
+   "options": [
+    "noun",
+    "pronoun করু",
+    "noun phrase",
+    "noun or anything ন equivalent ( সামঞ্জস্য ) to a noun"
+   ],
+   "answer": "noun or anything ন equivalent ( সামঞ্জস্য ) to a noun",
+   "explanation": "",
+   "source": "কুঃবিঃ ( B ) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0199-04",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "An adjective qualifies a -",
+   "options": [
+    "Verb",
+    "Adjective",
+    "Pronoun",
+    "Noun"
+   ],
+   "answer": "Pronoun",
+   "explanation": "",
+   "source": "যঃবিঃপ্রঃবিঃ ( F) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0199-08",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Choose the adjective from the following words:",
+   "options": [
+    "Excite",
+    "Exciting",
+    "Excitement",
+    "Excitingly"
+   ],
+   "answer": "Exciting",
+   "explanation": "",
+   "source": "সাব-রিজিস্ট্রার -১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0200-09",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which one is adjective among the following words?",
+   "options": [
+    "Diploma",
+    "Diplomacy",
+    "Diplomatic",
+    "Diplomat"
+   ],
+   "answer": "Diplomatic",
+   "explanation": "Option গুলোর মধ্যে adjective word হলো Diplomatic ( কূটনৈতিক)। শব্দের শেষে “ic ” suffix থাকলে সে word টি সাধারণত adjective হয়। Diploma (শিক্ষাগত যোগ্যতার স্বীকৃতিপত্র), Diplomacy (কূটনীতি) এবং Diplomat ( কূটনীতিবিদ) শব্দ তিনটি হলো noun ।",
+   "source": "কারা অধিদপ্তরের কারা তত্ত্বাবধায়ক -১৩, বহিরাগমন ও পাসপোর্ট অধিদপ্তরের সহকারী পরিচালক -১১, পল্লী উন্নয়ন ও সমবায় বিভাগের ১টি বাড়ি ১টি খামার প্রকল্পে উপজেলা সমন্বয়কারী - ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0200-11",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which one is an adjective?",
+   "options": [
+    "badly",
+    "quickly",
+    "lonely ( একাকী )",
+    "wholly"
+   ],
+   "answer": "lonely ( একাকী )",
+   "explanation": "",
+   "source": "SAU. ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0200-12",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which one of the following is not an adjective?",
+   "options": [
+    "humble",
+    "humane",
+    "humid",
+    "humour"
+   ],
+   "answer": "humour",
+   "explanation": "humble- নম্র/ভদ্র; humane- দয়ালু; humid- আর্দর/ ভেজা; humour- মেজাজ/আমোদ - প্রমোদ; এখানে ১ম তিনটিই adjective আর শেষটি - noun;",
+   "source": "প্রিমিয়ার ব্যাংক-০৩, কর্মসংস্থান ব্যাংক (সহকারী অফিসার, সাধারণ, ক্যাশ)- ১২, রাজশাহী কৃষি উন্নয়ন ব্যাংক (ক্যশিয়ার) -১০, জাঃবিঃ ( C ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0200-13",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "The word “diabetic” is - ( বহুমূত্ররোগী/রোগ সংক্রান্ত )",
+   "options": [
+    "a noun",
+    "an adjective",
+    "both a noun and an adjective",
+    "a noun adjective"
+   ],
+   "answer": "both a noun and an adjective",
+   "explanation": "",
+   "source": "NSI এর সহকারী পরিচালক- ১৫, পরিবার কল্যাণ মন্ত্রণালয় (পরিদর্শিকা প্রশিক্ষণার্থী)-১৩, রাঃবিঃ ০৭-০৮, ইঃবিঃ ( B ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0200-14",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which word is an adjective?",
+   "options": [
+    "organic",
+    "orgam",
+    "organise",
+    "organically"
+   ],
+   "answer": "organic",
+   "explanation": "",
+   "source": "তথ্য মন্ত্র. অধীন চলচ্চিত্র ও প্রকাশনা অধি. ক্যামেরাম্যান -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0200-15",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which one is an adjective?",
+   "options": [
+    "clever",
+    "briefly",
+    "simplicity",
+    "importance"
+   ],
+   "answer": "clever",
+   "explanation": "",
+   "source": "সড়ক ও সেতু পরিবহন মন্ত্রাণালয়ের উপ-সহ. প্রকৌ. (যান্ত্রিক) -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0200-16",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which is adjective-",
+   "options": [
+    "special",
+    "laugh",
+    "crime",
+    "miser"
+   ],
+   "answer": "special",
+   "explanation": "special(adj.) laugh(v), crime(n), Miser(n)",
+   "source": "প্রাথমিক সহকারী শিক্ষক-৯০, প্রাক- প্রাথমিক সহকারী শিক্ষক (ফেনী)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0200-17",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which one is not an adjective?",
+   "options": [
+    "cute",
+    "acute",
+    "lute",
+    "mute"
+   ],
+   "answer": "lute",
+   "explanation": "cute- সুন্দর; acute- সু²; mute - শান্ত; এগুলো সব adjective; lute(n)- বীণাজাতীয় বাদ্যযন্ত্রবিশেষ;",
+   "source": "শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের সহকারী প্রধান পরিদর্শক (সাধারণ) -০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0200-18",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which one is an adjective?",
+   "options": [
+    "pain",
+    "break",
+    "mortal",
+    "hour"
+   ],
+   "answer": "mortal",
+   "explanation": "",
+   "source": "কারা অধিদপ্তরের কারা তত্ত্বাবধায়ক-১৩, PSC এর সহ. সচিব-০৫, ইঃবিঃ ( B ) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0200-19",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "The word “prolific” (উৎপাদনশীল) is a-",
+   "options": [
+    "verb",
+    "adjective",
+    "noun",
+    "none"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "রাঃবিঃ (ইতিহাস) ০৯-১০, ১০-১১, (গণযোগাযোগ) ০৭-০৮, আইন ও বিচার মন্ত্রণালয়ের সাব রেজিষ্ট্রার -১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0200-20",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Write down the adjective form of the word ‘cartoon’ ---",
+   "options": [
+    "cartoonist",
+    "cartoonic",
+    "cartoonier",
+    "cartoon boy"
+   ],
+   "answer": "cartoon boy",
+   "explanation": "অপশন d তে cartoon শব্দটি noun এর সামনে বসে adjective এর ন্যায় কাজ করেছে বিধায় d উত্তর ।",
+   "source": "সহকারী উপজেলা /থানা শিক্ষা কর্মকর্তা- ১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0201-22",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "I find it very unlikely. Which part of speech is the underlined word?",
+   "options": [
+    "adjective",
+    "adverb",
+    "noun",
+    "pronoun"
+   ],
+   "answer": "adjective",
+   "explanation": "unlikely দেখতে adv. মনে হলেও এটা adj. Ref. Cambridge adv. learner’s Dic. 3 rd Edition",
+   "source": "বঃবিঃ ( B ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0201-23",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which one is adjective ?",
+   "options": [
+    "search",
+    "production",
+    "eligible ( বোধগম্য )",
+    "Enhance"
+   ],
+   "answer": "eligible ( বোধগম্য )",
+   "explanation": "",
+   "source": "পররাষ্ট্র মন্ত্রণালয়ের সহকারী সাইফার কর্মকতার্-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0201-24",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which form of the word is adjective?",
+   "options": [
+    "Resolute",
+    "Resolve",
+    "Resolution",
+    "Resolutely"
+   ],
+   "answer": "Resolute",
+   "explanation": "Resolute(Adj)- দৃঢ়সংকল্প; Resolve(v)- সমাধান করা; Resolution(n)- সিদ্ধান্ত; Advanced Learning: ‘adjective’ শব্দটির সাথে নিজেই noun । কারণ এটি parts of speech প্রকারভেদের একটি নাম। এরুপ এর নামই noun word । সুতরাং pronoun, noun, adjective, verb, adverb, preposition, conjunction, interjection; এই আটটি শব্দও noun word । Adjective Adverb form হচ্ছে Adjectivally; এরূপ - Pronoun adjective হলো verbal ; Conjunction এর adjective হলো prepositional ; Number এর adjective হলো numeral;",
+   "source": "প্রাক- প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (ডেলটা) -১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0201-26",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "The word ‘Fragrant’ is a/an-( সুগন্ধি )",
+   "options": [
+    "adverb",
+    "verb",
+    "adjective",
+    "noun"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "রাঃবিঃ (E) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0201-27",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "The word ‘vital’ is:",
+   "options": [
+    "Noun",
+    "Verb",
+    "Adjective",
+    "Adverb"
+   ],
+   "answer": "Adjective",
+   "explanation": "",
+   "source": "সরকারি মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক -১৯, স্বরাষ্ট্র মন্ত্রণালয়ের কারা তত্ত্বাবধায়ক-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0201-28",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "“Legal” ( বৈধ) is-",
+   "options": [
+    "a noun",
+    "a verb",
+    "an adjective",
+    "an adverb"
+   ],
+   "answer": "an adjective",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণালয়ের অধিনে তথ্য অফিসার -০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0202-31",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "The adjective form of “Heaven- স্বগ র্ ” is:",
+   "options": [
+    "heave",
+    "heavenly",
+    "hellish",
+    "heaven"
+   ],
+   "answer": "heavenly",
+   "explanation": "",
+   "source": "জাঃবিঃ ১৮- ১৯ জি ইউনিট (ব্যবসায় প্রশাস ন) , বিশেষ শিক্ষক নিবন্ধন (এবতেদায়ী প্রধান, জুনিয়র শিক্ষক ও ক্বারী) পরীক্ষা-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0202-34",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Homely শব্দটি কোন Parts of speech?",
+   "options": [
+    "noun",
+    "adverb",
+    "verb",
+    "adjective"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "ইউনিয়ন সমাজকর্মী-১৬, প্রাথমিক বিদ্যালয় প্রধান শিক্ষক-৯৯, Medical. ১৩-১৪ , রাজশাহী কৃষি উন্নয়ন ব্যাংক (সুপারভাইজার) -১৪ , ১৬তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (কলেজ/সমপর্যায়) - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0202-35",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which one is the adjective of ‘world’?",
+   "options": [
+    "worldly",
+    "worldily",
+    "worldness",
+    "worldwide"
+   ],
+   "answer": "worldly",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (খ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0202-36",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "The word “friendly” ( বন্ধুসুলভ/বন্ধুত্ত্বপূর্ণ ) is- ( BRTA এর মোটরযান পরিদর্শক -১৭, রাঃবিঃ (",
+   "options": [
+    "5 ) ১২-১৩) A nouns",
+    "adverbs",
+    "determiners",
+    "adjectives"
+   ],
+   "answer": "adjectives",
+   "explanation": "",
+   "source": "চঃবিঃ ( D ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0202-37",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "What is the adjective form of the word ‘home’?",
+   "options": [
+    "home like",
+    "homely",
+    "homeful",
+    "homage"
+   ],
+   "answer": "homely",
+   "explanation": "",
+   "source": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের স্বাস্া্থ্য প্রকৌশল অধিদপ্তরের এস্টিমেটর- ১৯, প্রাথমিক ও গণশিক্ষা মন্ত্রণালয়ের পিটিআই ইনস্ট্রাক্টর- ১৯ , মেডিকেল কলেজ ভর্তি পরীক্ষা ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0203-39",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Neither report is true. (ে কান তথ্যই সত্য নয় ) Here “Neither” is-",
+   "options": [
+    "verb",
+    "pronoun",
+    "adverb",
+    "adjective"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0203-40",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "This book is yours. Here ‘this’ is an-",
+   "options": [
+    "Pronoun",
+    "conjunction",
+    "adjective",
+    "noun"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "জীবন বীমা (অফিস সহ. ও কম্পি. মুদ্রাক্ষরিক) ৪ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0203-41",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "She was one of --- people who are forever worried about money.",
+   "options": [
+    "these",
+    "those",
+    "this",
+    "that"
+   ],
+   "answer": "those",
+   "explanation": "যারা টাকা সম্পর্কে উদ্বিগ্ন, সে ছিলো ঐ সমস্ত লোকদের মধ্যে একজন। one of + those + plural noun বসে",
+   "source": "ঢাঃবিঃ (ঘ- ইউনিট) ১৪ -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0203-42",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Every man is potential. Here ‘Every’ is a/ an-",
+   "options": [
+    "Noun",
+    "adjective",
+    "pronoun",
+    "adverb"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "৯ম শিক্ষক নিবনাদন-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0203-47",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which one is adjective?",
+   "options": [
+    "own",
+    "beauty",
+    "win",
+    "boldness"
+   ],
+   "answer": "own",
+   "explanation": "",
+   "source": "ইঃবিঃ ( B ) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0203-44",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "--- parent plays a different but informative role in a child’s life.",
+   "options": [
+    "Each",
+    "One",
+    "Anyone",
+    "the"
+   ],
+   "answer": "Each",
+   "explanation": "প্রত্যেক বাবা- মা শিশুদের জীবনে ভিন্ন ভিন্ন কিন্তু শিক্ষামূলক ভুমিকা পালন করে। বাক্যে প্রত্যেক অর্থ দিতে each শব্দটিই মানানসই তাই অর্থানুসারে সঠিক উত্তর - a;",
+   "source": "ঢাঃবিঃ ( D ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0203-46",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which pen have you bought?",
+   "options": [
+    "Numeral adjective",
+    "Pronominal adjective",
+    "Quantitative adjective",
+    "Descriptive adjective"
+   ],
+   "answer": "Pronominal adjective",
+   "explanation": "",
+   "source": "কুয়েট ০৭ -০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0203-48",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which colour do you like best? Here the word “Which” is a/an-",
+   "options": [
+    "Interrogative pronoun",
+    "Relative pronoun",
+    "Demonstrative pronoun",
+    "Interrogative adjective"
+   ],
+   "answer": "Interrogative adjective",
+   "explanation": "",
+   "source": "ইঃবিঃ (্আইন) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0204-50",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Few students come to school today. Here “few” is an adjective of-",
+   "options": [
+    "quality",
+    "quantity",
+    "numeral",
+    "none"
+   ],
+   "answer": "numeral",
+   "explanation": "",
+   "source": "রাঃবিঃ (A ৫ ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0204-51",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Rahim is the third child of his family. Here third is-",
+   "options": [
+    "Cardinal numeral",
+    "Ordinal numeral",
+    "Multiplicative numeral",
+    "Indefinite numeral"
+   ],
+   "answer": "Ordinal numeral",
+   "explanation": "",
+   "source": "রাঃবিঃ (Accounting) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0204-52",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "‘He gave me five books.’ Here Adj. is",
+   "options": [
+    "Books",
+    "Gave",
+    "Five",
+    "Me"
+   ],
+   "answer": "Five",
+   "explanation": "",
+   "source": "সমাজ কল্যান মন্ত্রণালয়ের অধীনে উপজেলা সমাজসেবা অফিসার -০৮, কারিগরি শিক্ষা অধি. (বিভিন্ন পদ) ২০ আগস্ট ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0204-49",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which book do you want? Here “Which” is a/an -",
+   "options": [
+    "adjective",
+    "verb",
+    "pronoun",
+    "adverb"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "পল্লী বিদ্যুতায়ন বোর্ডের সচিব/পরিচালক (প্রশাস ন) - ১২, রাজশাহী কৃষি উন্নয়ন ব্যাংক (কোষাধ্যক্ষ) -১৫, পরিবার পরিকল্পনা অধিদপ্তর অফিস সহকারী কাম কম্পিউটর অপারেটর -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0204-53",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "‘One’, ‘two’, ‘four’ are-",
+   "options": [
+    "cardinal number",
+    "ordinal number",
+    "composite number",
+    "none"
+   ],
+   "answer": "cardinal number",
+   "explanation": "",
+   "source": "ইঃবিঃ ( B ) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0204-55",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which one of the following is a cardinal numeral adjective?",
+   "options": [
+    "second",
+    "single",
+    "multiple",
+    "five"
+   ],
+   "answer": "five",
+   "explanation": "",
+   "source": "গণপূর্ত অধিদপ্তর-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0205-56",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "All the people at the NAM conference are ---.",
+   "options": [
+    "mathematic teachers",
+    "mathematics teachers",
+    "mathematics teacher",
+    "mathematic’s teachers"
+   ],
+   "answer": "mathematics teachers",
+   "explanation": "Mathematics শব্দের সাথে এমনিতেই s থাকে। আর শুরুতে all the People আছে তাই teacher s হবে।",
+   "source": "১৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৭",
+   "confidence": "high",
+   "bcs": 18
+  },
+  {
+   "id": "expert-ch12-0205-60",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "As a safety precaution , all city cab drivers carry only enough money to make change for a --- bill.",
+   "options": [
+    "ten- dollar",
+    "ten- dollars",
+    "tens dollars",
+    "the ten dollar"
+   ],
+   "answer": "ten- dollar",
+   "explanation": "",
+   "source": "চঃবিঃ (E) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0205-61",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "He bought a three --- suit.",
+   "options": [
+    "hundred-dollars",
+    "hundreds-dollar",
+    "hundred-dollar",
+    "hundreds-dollars"
+   ],
+   "answer": "hundred-dollar",
+   "explanation": "",
+   "source": "সিকিউরিটিজ এক্সচেঞ্জ কমিশন (অউ) ১৯ জুন ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0205-62",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "A fire in the --- building could be a problem for firefighters.",
+   "options": [
+    "ninety-story-tall",
+    "ninety-tall- story",
+    "ninety-storyes-tall",
+    "ninety-stories"
+   ],
+   "answer": "ninety-story-tall",
+   "explanation": "",
+   "source": "রাঃবিঃ (B-Law) ১৬-১৭, ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0205-63",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "I was simply impressed to see, ---- majestic palace.",
+   "options": [
+    "a ten-years-old",
+    "a ten-year-old",
+    "ten-year-old",
+    "ten-years-old"
+   ],
+   "answer": "a ten-year-old",
+   "explanation": "",
+   "source": "চঃবিঃ ( D ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0205-59",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "This is a book of the English language.",
+   "options": [
+    "noun",
+    "pronoun",
+    "adjective",
+    "adverb"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণালয়ের অধীনে টেলিভিশন প্রকৌশলী (গ্রেড -২)-০৪, EEE-৯৯, যঃবিঃপ্রঃবিঃ ( B ) ১৪-১৫, রাঃবিঃ (I- চারুকলা) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0205-65",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "That student wrote a ten-page report. ‘ten-page’ is-",
+   "options": [
+    "adverb",
+    "verb",
+    "noun",
+    "adjective"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0205-66",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "They have a --- baby.",
+   "options": [
+    "four-months old",
+    "four-month old",
+    "four-month’s old",
+    "four months old"
+   ],
+   "answer": "four-month old",
+   "explanation": "",
+   "source": "P.S.T.U. ( C ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0205-67",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "That magnificent --- temple was constructed by the Chinese.",
+   "options": [
+    "eight-centuries-old",
+    "eight-century’s-old",
+    "old- eight-centuries",
+    "eight-century-old"
+   ],
+   "answer": "eight-century-old",
+   "explanation": "eight-century-old এরা temple Noun এর আগে বসে Adj. হিসেবে কাজ করছে। এরূপ adjective এর সাথে কখনও s/es/’s বসে না তাই a, b, c হবে না। Source: [CLIFFS TOEFL, P-414, practice test-4, sec.-2]",
+   "source": "চঃবিঃ (E-Law) ১৪- ১৫, ১৫-১৬, জাঃবিঃ (E ৩ ) ১৩-১৪, চঃবিঃ ( B ) ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0206-68",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "We were asked to write a --- essay on child labour.",
+   "options": [
+    "five – hundred words",
+    "five hundred word",
+    "five hundreds words",
+    "five hundreds word"
+   ],
+   "answer": "five hundred word",
+   "explanation": "",
+   "source": "প্রবাসী কল্যাণ ও ˆবদেশিক কর্মসংস্থান মন্ত্রণালয়ের জনশক্তি, কম র্সংস্থান ও প্রশিক্ষণ বু্যরোর ইনস্ট্রাক্টর (ইলেকট্রিক্যাল, কম্পিউটার, সিভিল ও ইলেক্ট্রনিক্স) টিটিসি - ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0206-69",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "The man was carrying a ----- bag.",
+   "options": [
+    "black small plastic",
+    "small and black",
+    "small black plastic",
+    "plastic small black"
+   ],
+   "answer": "small black plastic",
+   "explanation": "a small black plastic bag = Determiners + Size + Color + Origin/source + Noun Identification of Adjective in a sentence া Topic-10 : How to identify Adj. in a sentence? Write down 5 rules with example. Rule-1: Noun এর পূর্বে ব্যবহৃত Determiner অথবা এক বা একাধিক অবস্থা, সংখ্যা, পরিমাণ নির্দেশ করে তখন তা Adjective Noun হয়। Example : I bought a very beautiful এই অংশে বুঝে বুঝে পড়–ন-",
+   "source": "রাজশাহী কৃৃষি উন্নয়ন ব্যাংক (কর্মকতার্, ২য় শ্রেণি) -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0206-73",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Still waters run deep. এখানে still শব্দটি-",
+   "options": [
+    "noun",
+    "pronoun",
+    "adjective",
+    "preposition"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "প্রাথমিক সহ: শিক্ষক-০৯, ১৪, খুঃবিঃ ( জীব বিজ্ঞান স্কুল) ১৩-১৪, রাঃবিঃ ( A ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0206-70",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "The house was --- building.",
+   "options": [
+    "a nice old stone",
+    "a nice stone old",
+    "a stone old nice",
+    "an old nice stone"
+   ],
+   "answer": "a nice old stone",
+   "explanation": "",
+   "source": "জাঃবিঃ (বিজ্ঞান) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0206-71",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Choose the right words: I am -----.",
+   "options": [
+    "1.5 metres High",
+    "1.5 meters tell",
+    "1.5 metre high",
+    "1.5 metre tall"
+   ],
+   "answer": "1.5 metre tall",
+   "explanation": "meter/ metre দুটি বানানই সঠিক।",
+   "source": "স্বাস্থ্য মন্ত্রণালয়ের সহকারী প্রকৌশলী (সিভিল) ২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0206-72",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Choose the correct answer. ( আমাকে একটি দশ পৃষ্ঠার বই দাও )",
+   "options": [
+    "Give me a ten page book.",
+    "Give me ten pages book.",
+    "Give me a ten pages book.",
+    "Give me a ten pages books."
+   ],
+   "answer": "Give me a ten page book.",
+   "explanation": "",
+   "source": "ইঃবিঃ (F) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0206-74",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "‘Fair Daffodils, we weep to see’ Here, the underlined word is-",
+   "options": [
+    "verb",
+    "adverb",
+    "adjective",
+    "all"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ (ডি) , (সেট:১) , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0207-75",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Did you meet an interesting one at the party? Here “interesting” is-",
+   "options": [
+    "Noun",
+    "Verb",
+    "Adjective",
+    "Adverb"
+   ],
+   "answer": "Adjective",
+   "explanation": "an interesting one at = article + adj. + noun + preposition Rule-2: Preposition এবং Noun এর মাঝে একটি adjective + Noun হয়। যেমন: Kuakata is a sanctuary of migratory birds. Tossing their heads in sprightly dance. Rule-3: Determiners /Article (a, an, the) Phrase থাকলে তা Adjective হয়। গঠন: Determiners /Article (a, an, the) + adjective হয়। যেমন: This is a nice computer table.",
+   "source": "চঃবিঃ ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0207-79",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "His total score was 145 runs.",
+   "options": [
+    "noun",
+    "adverb",
+    "preposition",
+    "adjective"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "বঃবিঃ ( C ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0207-80",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Human brain is the most sophisticated machine. Here ‘Sophisticated’ is a/an:",
+   "options": [
+    "verb",
+    "noun",
+    "adjective",
+    "adverb."
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "কুঃবিঃ ( B ) ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0207-81",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "I have a laptop computer. The underlined word is a/an--",
+   "options": [
+    "Adjective",
+    "Verb",
+    "Adverb",
+    "Noun"
+   ],
+   "answer": "Adjective",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ ( C ) (Set-১/২), ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0207-82",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "“We have a legendary past to be proud of.” Here “legendary” belongs to-",
+   "options": [
+    "adverb",
+    "noun",
+    "pronoun",
+    "adjective"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "শাবিপ্রবি ০৪-০৫, বেঃরোঃবিঃ (E) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0207-85",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "He sleeps a sound sleep. এখানে sound শব্দটি-",
+   "options": [
+    "appositive",
+    "adjective",
+    "non adjective",
+    "noun"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (৩য় ধাপ) -১৯, সেট নম্বর : ৩৬৯৭, প্রাথমিক সহকারী শিক্ষক- ০৯, অডিটর, মহাহিসাব নিরীক্ষক.. -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0207-87",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "My father is an English teacher. Here ‘English’ is-",
+   "options": [
+    "a noun",
+    "an adjective",
+    "an adverb",
+    "a conjunction"
+   ],
+   "answer": "an adjective",
+   "explanation": "",
+   "source": "কুঃবিঃ ( C ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0207-88",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "An elected member can take the decision- The bold-faced word is used as a/an-",
+   "options": [
+    "verb",
+    "adverb",
+    "conjunction",
+    "adjective"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (খ) ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0207-89",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "In the line “Tossing their heads in sprightly dance” the word sprightly ( প্রাণবন্ত ) is a/an-",
+   "options": [
+    "a verb",
+    "a noun",
+    "an adjective",
+    "an adverb"
+   ],
+   "answer": "an adjective",
+   "explanation": "",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0207-91",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Do not go in the wrong path. the underlined word is-",
+   "options": [
+    "noun",
+    "verb",
+    "adjective",
+    "adverb"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (G) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0207-93",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "The up train is late. Here “up” is-",
+   "options": [
+    "noun",
+    "pronoun",
+    "adverb",
+    "adjective"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "পরিবার কল্যাণ পরিদর্শিকা প্রশিক্ষণার্থী-১৫, প্রাথমিক সহকারী শিক্ষক-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0208-94",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Depression is often hereditary. The underlined word is a/an-",
+   "options": [
+    "adverb",
+    "noun",
+    "adjective",
+    "verb"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০০",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-ch12-0208-95",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Choose the correct sentence. ( তাকে রাগান্বিত লাগছিল কিন্তু রেগে কথা বলে নি।",
+   "options": [
+    "He looked angry but did not speak angrily.",
+    "He looked angrily but did not speak angrily.",
+    "He looked angry but did not speak angry.",
+    "He looked angrily but he did not speak angrily."
+   ],
+   "answer": "He looked angry but did not speak angrily.",
+   "explanation": "",
+   "source": "মৎস্য অধিদপ্তরের হিসাবরক্ষক- ১৮, স্বাস্থ্য অধিদপ্তররে অফিস সহকারী -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0208-96",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "We felt very tired. The word ‘tried’ used in the sentence is ---.",
+   "options": [
+    "adjective",
+    "noun",
+    "verb",
+    "none"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "১৩তম শিক্ষক নিবন্ধন -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0208-97",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "The time for sleep is past.’ The word ‘past’ in the above sentence is ---",
+   "options": [
+    "a noun",
+    "an adverb",
+    "a preposition",
+    "an adjective"
+   ],
+   "answer": "an adjective",
+   "explanation": "",
+   "source": "বিদু্যৎ, জ্বালানি ও খনিজ সম্পদ মন্ত্রণালয়ের নিরাপত্তা কর্মকর্তা - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0208-98",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "The flower smells ---.",
+   "options": [
+    "sweet",
+    "sweetly",
+    "fragrantly",
+    "pleasant"
+   ],
+   "answer": "sweet",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্র./বিভাগ/ অধিদপ্তরের প্রশাসনিক কর্মকর্তা (মুক্তিযোদ্ধ) ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0208-99",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Cycling is certainly healthier than driving.",
+   "options": [
+    "adjective",
+    "adverb",
+    "interjection",
+    "preposition"
+   ],
+   "answer": "adverb",
+   "explanation": "Linking verb + Adv + adj. হয় বিধায় is certainly healthier. এখানে certainly(Adv) adjective: সাধারণত Linking Verb এর করতে তার পূর্বে very , really ইত্যাদি adverb বসতে , grow , be (am, is, are, was, , seem , taste , look , remain ইত্যাদি] She looks extremely beautiful . badly and felt bad .",
+   "source": "সাধারণ বীমা কর্পোরেশন অ্যাসিসন্টে ম্যানেজার -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0208-100",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "The candidate did --- and felt ---.",
+   "options": [
+    "bad, badly",
+    "so bad, badly",
+    "badly, bad",
+    "worse, worst"
+   ],
+   "answer": "badly, bad",
+   "explanation": "১ম শূন্যস্থানের আগে did হলো main verb বিধায় এর পর adv. হিসেবে badly আর ২য় শূন্যস্থানে felt হলো linking verb যার পর adjective হবে বিধায় bad হবে । সুতরাং উত্তর - c",
+   "source": "চঃবিঃ D- (বিকাল) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0208-101",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "The young man seems very--- . (যুবক লোকটিকে খুব সংবেদনশীল মনে হয়)",
+   "options": [
+    "sensible",
+    "sensibly",
+    "sensiblely",
+    "sensitively"
+   ],
+   "answer": "sensible",
+   "explanation": "",
+   "source": "চঃবিঃ ( D ) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0208-102",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "He complained that the food tasted ---.",
+   "options": [
+    "badly",
+    "bad",
+    "worser",
+    "worsely"
+   ],
+   "answer": "bad",
+   "explanation": "",
+   "source": "প্রবাসী কল্যান ও ˆবদেশিক কর্মসংস্থান মন্ত্রণালয়ের অদীন জনশক্তি কর্মকর্তা ও প্রশিক্ষণ বু্যরো উপ -পরিচালক -০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0208-103",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "“The college teacher is popular among his students.” Here “popular” is?",
+   "options": [
+    "an adverb",
+    "an adjective",
+    "a verb",
+    "a noun"
+   ],
+   "answer": "an adjective",
+   "explanation": "",
+   "source": "স্বাস্থ্য সহকারী-১০, ইঃবিঃ ( G) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0208-104",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "It is wrong to wrong anyone. Here “wrongs/ ২টি wrong” are?",
+   "options": [
+    "verb",
+    ",",
+    "adjective",
+    "adverb-verb"
+   ],
+   "answer": "adverb-verb",
+   "explanation": "be verb ‘is’ এর পর adjective হয় তাই ১ম wrong অর্থ ভুল যা adjective -২য় ( to) wrong অর্থ ভুল করা যা verb(infinitive); তাই সঠিক উত্তর -",
+   "source": "রাঃবিঃ (আই ন) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0209-106",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Sweet are the uses of adversity. ( প্রতিকুলতার ফলাফলই মধুর) ‘Sweet’ is-",
+   "options": [
+    "conjunction",
+    "verb",
+    "adjective",
+    "adverb"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "পরিকল্পনা এবং প্রবাসী কল্যাণ ও ˆবদেশিক কর্মসংস্থান মন্ত্রণালয়ের সহকারী পরিচালক - ০৬, জাঃকঃকাঃনঃইঃবিঃ ( A )১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0209-01",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "The plank is thick. ( কাঠের তক্তাটি মোটা/পুরু )",
+   "options": [
+    "adverb",
+    "preposition",
+    "conjunction",
+    "adjective"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "ইঃবিঃ ১০-১১, (খ) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0209-02",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "We travelled by a fast train from Dhaka to Rajshahi.",
+   "options": [
+    "adverb",
+    "noun",
+    "adjective",
+    "preposition"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (F) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0209-04",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Which underlined word is adjective?",
+   "options": [
+    "I have a good home.",
+    "He went home.",
+    "Have a happy home life.",
+    "Is he home yet."
+   ],
+   "answer": "Have a happy home life.",
+   "explanation": "অপশন A, তে home একটি noun; B/D তে adverb এবং C, তে adjective সম্পূর্ণ অধ্যায়টির ভিডিও আকারে দেখার জন্য পাশের QR কোড স্ক্যান করুন-",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (কোষাধাক্ষ) -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0209-107",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "“The man is afraid of the dog.” Here “afraid” is? (ভূতাত্ত্বিক জরিপ অধিদপ্তরের সহকারী ড্রিলিং প্রকৌশল -৯৮) The journey was pleasant. Here ‘pleasant’ is-",
+   "options": [
+    "verb",
+    "adverb",
+    "adjective",
+    "noun"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "১০ম স্কুল শিক্ষক নিবন্ধন-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0209-05",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "“The calling bell is out of order” The word “calling” is-",
+   "options": [
+    "noun",
+    "verb",
+    "adverb",
+    "adjective"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "জাঃবিঃ ( C ) ১৬-১৭, N.U. (Arts) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0209-06",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "He gave me some books. (ে স আমাকে কিছু বই দিল) Here “some” is-",
+   "options": [
+    "noun",
+    "adjective",
+    "adverb",
+    "pronoun"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "কুঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0209-07",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "There is little water in the pot. ( পাত্রের মধ্যে পানি নেই বললেই চলে )",
+   "options": [
+    "adjective",
+    "adverb",
+    "noun",
+    "conjunction"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0209-08",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "She is a village girl.( সে একজন গ্রাম্য বালিকা )",
+   "options": [
+    "adverb",
+    "pronoun",
+    "conjunction",
+    "adjective"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "ইঃবিঃ ( C ) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch12-0209-09",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "Give me the white colored dress. ( ্আমাকে সাদা রংয়ের পোশাক টি দাও )",
+   "options": [
+    "noun",
+    "adverb",
+    "adjective",
+    "conjunction"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "ইঃবিঃ ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০১",
+   "confidence": "high"
+  }
+ ]
+}

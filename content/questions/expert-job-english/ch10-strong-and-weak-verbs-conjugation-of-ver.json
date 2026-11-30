@@ -1,0 +1,499 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch10",
+ "questions": [
+  {
+   "id": "expert-ch10-0160-01",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "Which is an example of strong verb?",
+   "options": [
+    "sleep",
+    "fill",
+    "believe",
+    "forget"
+   ],
+   "answer": "forget",
+   "explanation": "",
+   "source": "নিবার্চন কমিশন সচিবালয় (উচ্চমান সহকারী)-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0160-02",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "Which one of the following is a regular verb?",
+   "options": [
+    "Began",
+    "Knew",
+    "Taken",
+    "Wanted"
+   ],
+   "answer": "Wanted",
+   "explanation": "",
+   "source": "খুঃবিঃ ( জীববিজ্ঞান স্কুল) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0160-03",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "Which one is not weak verb-",
+   "options": [
+    "chide",
+    "creep",
+    "cleave",
+    "cling"
+   ],
+   "answer": "cling",
+   "explanation": "Chide- তিরস্কার করা; Chided-Chided এবং Creep ( হামাগুড়ি দিয়ে হাঁটা )- Crept-Crept, Cleave ( বিভক্ত/টুকরা করা )- Cleaved- Cleaved; আর Cling ( লেগে থাকা )- Clung- Clung; এটি strong verb; গুরুত্বপূর্ণ কিছু verb এর ক্রিয়া রুপগুলো ভালভাবে আয়ত্ব করে নিই; ( প্রথমে সাধারণ সহজ শব্দগুলো দেওয়া হলো; আর অধ্যায় শেষে Present form(V 1 ) Past Past participle form (V2) form (v 3 ) Abide - মেনে চলা Abode Abode Arise- ওঠা Arose Arisen V1 V2 v3 Bear Bear- - প্রসব করা বহন করা Bore /Born Borne Beat- প্রহার করা Beat Beaten Befall- ঘটা Befell Befallen Blend- মিশানো Blended Blended Bless- আশিবার্দ করা Blessed Blessed Begin- শুরু করা Began Begun Behold- দেখা Beheld Beheld Believe- বিশ্বাস করা Believed Believed Bend- বাঁকানো Bent Bent Bring - বয়ে নিয়ে আসা Brought Brought V1 V2 v3 Catch- ধরা Caught Caught Chide- তিরস্কার করা Chid Chidden Choose- পছন্দ করা Chose Chosen",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0161-04",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "‘ Bear’ শব্দটির past participle হচ্ছে-",
+   "options": [
+    "Bore",
+    "Bear",
+    "Born",
+    "Beard"
+   ],
+   "answer": "Born",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক (ড্যাফেডিল)-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0161-05",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "The thief who broke into our house was ---- by our pet dog.",
+   "options": [
+    "bited",
+    "bitten",
+    "biten",
+    "bitted"
+   ],
+   "answer": "bitten",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0161-06",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "What is the past participle form of the verb “Choose”?",
+   "options": [
+    "Chosed",
+    "Chosen",
+    "Choosing",
+    "Chase"
+   ],
+   "answer": "Chosen",
+   "explanation": "",
+   "source": "পানি উন্নয়ন বোর্ডের অফিস সহায়ক-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0161-07",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "Act এর past form কোনটি? ( কাজ করা )",
+   "options": [
+    "enact",
+    "acted",
+    "action",
+    "activity"
+   ],
+   "answer": "acted",
+   "explanation": "",
+   "source": "পরিবার পরিকল্পনা অধিদপ্তর হিসাবরক্ষক/গুদামরক্ষক কোষাধ্যক্ষ-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0161-08",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "What is the past form of “beat”? ( প্রহার করা )",
+   "options": [
+    "beat",
+    "bitted",
+    "beaten",
+    "none"
+   ],
+   "answer": "beat",
+   "explanation": "",
+   "source": "ইঃবিঃ ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0161-09",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "The past participle of “bleed” is ( রক্ত বের হওয়া )",
+   "options": [
+    "bled",
+    "bleded",
+    "bleeded",
+    "bledened"
+   ],
+   "answer": "bled",
+   "explanation": "",
+   "source": "রাঃবিঃ (রাষ্ট্রবিজ্ঞা ন) ০৭-০৮, (E-Even) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0161-10",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "Which is the past form of “buy”?",
+   "options": [
+    "Boght",
+    "Buyed",
+    "Brought",
+    "Bought"
+   ],
+   "answer": "Bought",
+   "explanation": "",
+   "source": "পরিবার কল্যাণ পরিদর্শিকা প্রশিক্ষণাথীর্-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0162-12",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "What is the past participle of the word ‘do’?",
+   "options": [
+    "did",
+    "done",
+    "undone",
+    "undo"
+   ],
+   "answer": "done",
+   "explanation": "",
+   "source": "সড়ক ও সেতু পরিবহন মন্ত্রাণলয়ের উপ-সহকারী প্রকৌশলী (যান্ত্রিক)-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0162-13",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "The past participle form of the word ‘fell’ পতন করা; is-",
+   "options": [
+    "felt",
+    "fallen",
+    "felled",
+    "fled"
+   ],
+   "answer": "felled",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রনালয়ের অধীন চলচ্চিত্র ও প্রকাশনা অধিদপ্তরের ক্যামেরাম্যান ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0162-14",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "‘People lauded Mandela's humanity, kindness and dignity, The present form of lauded is - ( প্রশংসা করা )",
+   "options": [
+    "laude",
+    "led",
+    "lead",
+    "laud"
+   ],
+   "answer": "laud",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (খ) ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0162-15",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "Choose the correct past participle form of ‘Drink’?",
+   "options": [
+    "Drank",
+    "Drunk",
+    "Drunken",
+    "Dronk"
+   ],
+   "answer": "Drunk",
+   "explanation": "",
+   "source": "NSI এর অফিস অ্যাসিসটেন্ট-১৭ , হুবহু কমন প্রশ্ন: প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (৪র্থ ধা প) ১৯, সেট নম্বর: ৫১২৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0162-16",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "The river has --- its banks .",
+   "options": [
+    "overflown",
+    "overflowed",
+    "overflew",
+    "overloaded"
+   ],
+   "answer": "overflowed",
+   "explanation": "Have/has – এর পর verb- এর past participle from হয়। overflow- উপর দিয়ে প্রবাহিত হওয়া। overflowed verb- এর past participle হওয়ায় (B)- ই সঠিক উত্তর।",
+   "source": "বিভিন্ন মন্ত্রণালয়ের সহকারী মেইনটেন্যান্স ইঞ্জিনিয়ার-১৭, সঞ্চয় পরিদপ্তরের সহকারী পরিচালক-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0163-17",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "“Fed” is the past form of the verb –",
+   "options": [
+    "food",
+    "find",
+    "feed",
+    "fight"
+   ],
+   "answer": "feed",
+   "explanation": "",
+   "source": "সহকারী উপজেলা/থানা শিক্ষা অফিসার-১৫, উপজেলা মহিলা বিষয়ক কর্মকতার্-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0163-18",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "Eat এর past form কোনটি?",
+   "options": [
+    "ate",
+    "eated",
+    "eaten",
+    "none"
+   ],
+   "answer": "ate",
+   "explanation": "",
+   "source": "পরিবার পরিকল্পনা অধিদপ্তর হিসাবরক্ষক/গুদামরক্ষক কোষাধ্যক্ষ-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0163-20",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "The past tense of the word ‘Spring’ is---",
+   "options": [
+    "spring",
+    "sprang",
+    "sprung",
+    "springed"
+   ],
+   "answer": "sprang",
+   "explanation": "spring ( হঠাৎ লাফিয়ে ওঠা) এর past form sprang এবং past participle form হলো sprung.",
+   "source": "স্বাস্থ্য ও পরিবার কল্যাণ মন্তণালয়ের উপ-সহকারী প্রকৌশলরী - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0163-21",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "Which one is the past tense of ‘steal’?",
+   "options": [
+    "stolen",
+    "stole",
+    "stoled",
+    "none of these"
+   ],
+   "answer": "stole",
+   "explanation": "",
+   "source": "NSI এর অফিস অ্যাসিসটেন্ট-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0163-19",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "Which of the following is a form of ‘die’",
+   "options": [
+    "dryad",
+    "dye",
+    "dying",
+    "dieing"
+   ],
+   "answer": "dying",
+   "explanation": "",
+   "source": "সুপারিনটেনডেন্ট অব সার্ভে-০৫, ঢাঃবিঃ (B) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0163-22",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "The past participle of ‘Spit’ is ( থুতু ফেলা )",
+   "options": [
+    "Spite",
+    "Spite ten",
+    "Spit",
+    "Spate"
+   ],
+   "answer": "Spit",
+   "explanation": "",
+   "source": "Southeast Bank Trainee Officer-১৮, ইঃবিঃ (H) ১৪-১৫, হুবহু কমন প্রশ্ন: বাংলাদেশ ˆতল, গ্যাস ও খনিজ সম্পদ করপোরেশন (পেটো্রাবাংলা)’র হিসাব সহকারী- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0163-23",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "The past participle of the word ‘seek’ is-",
+   "options": [
+    "sought",
+    "sek",
+    "saught",
+    "seeked"
+   ],
+   "answer": "sought",
+   "explanation": "",
+   "source": "ডাক ও টেলিযোগাযোগ বিভাগের অধীনে ডাক অধিদপ্তরের বিল্ডিং ওভারশিয়ার- ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0164-24",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "The past form of “swing”? ( দোল খাওয়া )",
+   "options": [
+    "swang",
+    "swung",
+    "swinged",
+    "swunged"
+   ],
+   "answer": "swung",
+   "explanation": "",
+   "source": "সংস্কৃত বিষয়ক মন্ত্রনালয়ের প্রত্নতত্ত্ব অধিদপ্তরের এস্টিমেটর-১৯, ইঃবিঃ ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0164-28",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "Past form of “Wear” is-",
+   "options": [
+    "Weared",
+    "Wore",
+    "Worn",
+    "Worned"
+   ],
+   "answer": "Wore",
+   "explanation": "",
+   "source": "বাংলাদেশ প্রতিযোগিতা কমিশনের বিভিন্ন পদ ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0164-29",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "Past participle of 'Wear' is -",
+   "options": [
+    "weared",
+    "weard",
+    "wore",
+    "worn"
+   ],
+   "answer": "worn",
+   "explanation": "",
+   "source": "বেসাম. বিমান কতৃর্. (ফায়ার লিডার) ১১ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0164-26",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "Choose the correct verb form.",
+   "options": [
+    "stink, stinked, stinked",
+    "stink, stanked, stanked",
+    "stink, stancked, stancked",
+    "stink, stank, stunk( দুর্গন্ধ ছড়ানো )"
+   ],
+   "answer": "stink, stank, stunk( দুর্গন্ধ ছড়ানো )",
+   "explanation": "",
+   "source": "সমাজকল্যাণ মন্ত্রণালয়ের অধীন সমাজসেবা অধিদপ্তরের সমাজকল্যাণ সংগঠন-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0164-30",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "The past participle form of the word ‘underlie’ is-",
+   "options": [
+    "underlain",
+    "underlay",
+    "underlaid",
+    "underlaided"
+   ],
+   "answer": "underlain",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (E), জঃবিঃ (B) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0164-32",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "The past form of “wring”?",
+   "options": [
+    "wrong",
+    "wrag",
+    "wrung",
+    "wringed"
+   ],
+   "answer": "wrung",
+   "explanation": "",
+   "source": "৬ষ্ঠ বেসরকারী প্রভাষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch10-0165-34",
+   "subject": "English Language & Literature",
+   "topic": "Strong and Weak Verbs",
+   "question": "The past participle form of ‘Split’?",
+   "options": [
+    "spoilt",
+    "spoiled",
+    "split",
+    "splitted"
+   ],
+   "answer": "split",
+   "explanation": "Split ( টুকরো হওয়া ) এর past form বা past participle একই অর্থাৎ Split- Split শব্দটিকে Confusing Part: এখানে সংক্ষেপে শুধু রূপগুলো দেখানো হলো। অনেক মজার মজার- মনে রাখার কৌশল দিয়ে MCQ সহ করা আলোচনা আছে। তাই এখানে repeat করা হলো না। এক্ষণি ঐ অনেক নতুন নতুন কিছু শিখতে পারবেন। ১০০% নিশ্চিত আপনার ভালো লাগবে। ধন্যবাদ। Verb এর base form (V 1 ) Rise ( রাইজ্ ) - বৃদ্ধি পাওয়া Arise ( এ্যারাইজ্ ) - উঠা, উদ্ভুত হওয়া Rouse ( রাউজ্ ) - জাগ্রত করা Raise ( রেইজ্ ) - উঠানো, বৃদ্ধি করা Drown ( ব্যক্তি- ডুবে মরা বা ডুবিয়ে মারা ) Sink ( বস্তু ডুবে যাওয়া) Flee ( ফ্লী ) - পলায়ন করা Flow ( ফ্ল ) - প্রবাহিত হওয়া Follow ( ফলো ) - অনুুসরণ করা Fly ( ফ্লাই) - উড়া Hang- ফাঁসি দেয়া Hang- বস্তু ঝুলানো Lie- মিথ্যে বলা Lie- ( নিজে ) শুয়ে থাকা, কিছু পড়ে থাকা Lay- কিছু রাখা/ (কাউকে) শোয়ানো/ ডিম পাড়া Loose ( লুজ ) : আলগা করা, খুলে দেওয়া/ফেলা) Lose- ( লস ) : হারানো, পরাজিত হওয়া এই অংশের সব MCQ আছে Common Mistakes/ Confusing Pair Words টিভিতে প্রচার করা Telecast Telecast ঘেরাও করা Beset Beset টুকরো হওয়া Split Split past form এবং past participle form করতে রূপের পরির্বতন করতে হয় না। Related Question for Advanced Learner-",
+   "source": "বিভিন্ন মন্ত্রণালয়ের/বিভাগের/অধিদপ্তরের ব্যক্তিগত কর্মকর্তা-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৭",
+   "confidence": "high"
+  }
+ ]
+}

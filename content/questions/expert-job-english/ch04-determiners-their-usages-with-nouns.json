@@ -1,0 +1,1344 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch04",
+ "questions": [
+  {
+   "id": "expert-ch04-0044-01",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "The determiner in the sentence. “Will it take much time?”",
+   "options": [
+    "will",
+    "take",
+    "much",
+    "time"
+   ],
+   "answer": "much",
+   "explanation": "Uncountable noun এর পরিমাণ বোঝাতে Little, a little, very little, the little, much, much of, amount of, etc. হলো determiner; Dual Determiner থেকে ২টি প্রশ্ন:",
+   "source": "৩৫-তম বিসিএস ও অন্যান্য",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0044-02",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "‘I have no news for you? Identify the determiner:",
+   "options": [
+    "have",
+    "news",
+    "no",
+    "for"
+   ],
+   "answer": "no",
+   "explanation": "উপরের বাক্যে News(noun) শব্দটিকে no দ্বারা modify করা হয়েছে। তাই এটি Determiner;",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৬",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-ch04-0044-03",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "---amazing song haunted me for a long time.",
+   "options": [
+    "These",
+    "those",
+    "thus",
+    "that"
+   ],
+   "answer": "that",
+   "explanation": "বাক্যে song হলো singular noun । তাই এর determiner হিসেবে that বসেছে। a Few/ a Little এর ব্যবহার থেকে ২টি প্রশ্ন:",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৬",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-ch04-0044-04",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "I still have --- money in my pocket.",
+   "options": [
+    "a few",
+    "a little",
+    "many",
+    "quite a few"
+   ],
+   "answer": "a little",
+   "explanation": "বাক্যে still- ( এখনও) শব্দটি থাকায় হা-বোধক অর্থে uncountable noun এর পূর্বে a little বসবে। বাক্যের অর্থ: আমার পকেটে এখনও অল্পকিছু টাকা আছে; এবং Suggestion যে পরিক্ষার যে Topic গুলো বেশি পড়তে হবে- 1, 2, 5, 6, 8 1, 3, 4, 5, 7, 8 1, 2, 3, 6, 10 1-5, 8-10 BCS প্রশ্নসমূহ - Some, Any, No এর ব্যবহার থেকে ২টি প্রশ্ন:",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৬",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch04-0044-05",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "I have --- interest in the matter. ( এই বিষয়ে আমার কোন আগ্রহ নেই )",
+   "options": [
+    "some",
+    "any",
+    "none",
+    "no"
+   ],
+   "answer": "no",
+   "explanation": "Countable/ Uncountable উভয় প্রকার Noun এর পূর্বে কিছু সংখ্যক / কিছু পরিমাণ বোঝাতে some বসে, ‘ কোন/যে কোন ’ অর্থে any বসে এবং ‘ নাই/ নেই ’ অর্থে no বসে। এই বাক্যে অর্থগত দিক থেকে নাই/ নেই ব্যবহার করতে হবে বিধায় শূন্যস্থানে no উত্তর। (A lot of) এর ব্যবহার থেকে ২টি প্রশ্ন:",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৬",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch04-0044-06",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "There are --- dangerous drivers.",
+   "options": [
+    "a very lot of",
+    "a lot of",
+    "very much of",
+    "very many of"
+   ],
+   "answer": "a lot of",
+   "explanation": "Noun এর পূর্বে অনেক সংখ্যক/ প্রচুর পরিমাণ বোঝাতে A lot of বসে। Drivers বা গাড়ী চালকদের অনেক সংখ্যাক বুঝাতে a lot of সঠিক উত্তর। আর বাকি অপশনগুলোর expression ভুল আকারে আছে।",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৬",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch04-0044-07",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Identify the determiner. ‘Bring me that book’.",
+   "options": [
+    "bring",
+    "that",
+    "me",
+    "book"
+   ],
+   "answer": "that",
+   "explanation": "that দ্বারা book (Noun) শব্দটিকে নির্দেশ করেছে। তাই এটি একটি Determiner; [প্রিয় পাঠক: এই বইটি প্রশ্ন গবেষণা , সাজেশন, ব্যাখ্যা, বেসিক+ এ্যাডভান্স আলোচনা সহ সার্বিকভাবে বাজারের সেরা। কারণ এমন বই বাজারে আর একটাও নেই। ভালো লাগলে অন্যদেরকে পড়তে উৎসাহিত করুন ] টপিকভিত্তিক Basic + Advanced + MCQ Attention: Determiner Noun অধ্যায়টি বিস্তারিত পড়ে আসতে হবে।",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৬",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-ch04-0045-01",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "The determiner in the sentence. “Will it take much time?”",
+   "options": [
+    "will",
+    "take",
+    "much",
+    "time"
+   ],
+   "answer": "much",
+   "explanation": "",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-ch04-0045-02",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "My reading room displays a beautiful painting of S. M. sultan. Here the word ‘my’ is-",
+   "options": [
+    "a possessive determiner",
+    "a discarding determiner",
+    "an adjective determiner",
+    "none of these"
+   ],
+   "answer": "a possessive determiner",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (G , Law) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0045-03",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Identify the determiner. ‘Bring me that book’.",
+   "options": [
+    "bring",
+    "that",
+    "me",
+    "book"
+   ],
+   "answer": "that",
+   "explanation": "",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-ch04-0045-04",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "All , another , any , both , each , either are-",
+   "options": [
+    "demonstrative determiners",
+    "General determiners",
+    "possessive determiners",
+    "adverbials"
+   ],
+   "answer": "General determiners",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0046-06",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "---- people can travel abroad. ( কম সংখ্যাক লোকই বিদেশ ভ্রমণ করে )",
+   "options": [
+    "very less",
+    "little",
+    "few",
+    "least"
+   ],
+   "answer": "few",
+   "explanation": "",
+   "source": "গণপূর্ত অধিদপ্তরের হিসাব সহকারী-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0046-07",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "There are many Coconut trees on ----- side of the road .",
+   "options": [
+    "either",
+    "both",
+    "many",
+    "every"
+   ],
+   "answer": "either",
+   "explanation": "",
+   "source": "জঃবিঃ (B) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0046-09",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "It is very difficult to find a --- in this country at present.",
+   "options": [
+    "work",
+    "career",
+    "profession",
+    "job"
+   ],
+   "answer": "job",
+   "explanation": "শূন্যস্থানের আগে a আছে বিধায় uncountable noun (work, career, profession) এগুলো বসবে না। [Near Source: BARRON’S TOEFL, Problem 55, Page-146] Advanced Learning: Determiner Plural হলে এরপর Noun plural বিধায় verb plural হয়। একই ভাবে Determiner singular হলে সবই singular হয়। যেমন: A pen is needed to write.",
+   "source": "BRDB এর পল্লী উন্নয়ন কর্মকর্তা -১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0047-12",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Choose the correct sentence. ( আমার কিছু আসবাবপত্র দরকার )",
+   "options": [
+    "I need a few furnitures.",
+    "I need a few furniture.",
+    "I do not need furniture.",
+    "I do need some furniture."
+   ],
+   "answer": "I do not need furniture.",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( B ) ০৪-০৫, ইঃবিঃ (চ) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0047-15",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "--- amazing song haunted me for a long time.",
+   "options": [
+    "These",
+    "Those",
+    "Thus",
+    "That"
+   ],
+   "answer": "That",
+   "explanation": "বাক্যে song হলো singular তাই এর জন্য that বসেছে।",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-ch04-0047-16",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Can you give me --- information about places of interest in the town? ( শহরের মধ্যে আনন্দদায়ক স্থান সম্পর্কে তুমি কি আমাকে কিছু তথ্য দিতে পারো? )",
+   "options": [
+    "a",
+    "many",
+    "few",
+    "some"
+   ],
+   "answer": "some",
+   "explanation": "furniture একটি uncountable noun যার পূর্বে few বসে না তাই option- a/ b ভুল। আবার option –d ভুল কারণ do এবং need দুটোই main verb যা একসাথে বসে না। সুতরাং উত্তর- c",
+   "source": "নোঃবিঃপ্রঃবিঃ (d) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0047-13",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Choose the incorrect word or phrase.",
+   "options": [
+    "A progress",
+    "has been made toward",
+    "finding",
+    "a cure for AIDS."
+   ],
+   "answer": "A progress",
+   "explanation": "এই বাক্যে option- a ভুল কারণ এখানে Progress শব্দটি uncountable noun তাই এর সাথে article (a) বসবে না।",
+   "source": "সম্ভাব্য Topic- BARRON’S TOEFL, P-১৪৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0047-17",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Fill in the blank. We received --- reply.",
+   "options": [
+    "no",
+    "none",
+    "not",
+    "nothing"
+   ],
+   "answer": "no",
+   "explanation": "",
+   "source": "নার্সিং মিওয়াফারি অধি. সিনিয়র স্টাফ নার্স- ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0047-18",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Identify the determiner: ‘I have no news for you?",
+   "options": [
+    "have",
+    "news",
+    "no",
+    "for"
+   ],
+   "answer": "no",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-ch04-0047-19",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "They have ---- children.",
+   "options": [
+    "not",
+    "nothing",
+    "no",
+    "noun"
+   ],
+   "answer": "no",
+   "explanation": "",
+   "source": "গণপূর্ত অধিদপ্তরে উপ- সহকারী প্রকৌ. ও ড্রাফটসম্যান/সিভিল- ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0048-20",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "'There is little hope in this case' here 'little' means-",
+   "options": [
+    "There is some hope.",
+    "There is ample hope.",
+    "There is no hope.",
+    "None of the above"
+   ],
+   "answer": "There is no hope.",
+   "explanation": "",
+   "source": "সহকারী পরিবার পরিকল্পনা কর্মকর্তা ২০১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0048-22",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "There is --- milk in the bottle. (ে বাতলে দুধ একেবারই নেই বললে চলে)",
+   "options": [
+    "very few",
+    "any",
+    "very little",
+    "many"
+   ],
+   "answer": "very little",
+   "explanation": "",
+   "source": "১৩ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) ২০১৬, ঢাঃবিঃ (A) ১২-১৩, ১৩তম শিক্ষক নিবন্ধন-১৬, সমাজসেবা অধি. ফিল্ড সুপারভাইজার-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0048-23",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "I have --- hope that he will pass.",
+   "options": [
+    "little",
+    "any",
+    "some",
+    "few"
+   ],
+   "answer": "little",
+   "explanation": "",
+   "source": "হাঃদাঃবিঃপ্রঃবিঃ (a) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0048-25",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "A lot of food was prepared, but hardly any of it was eaten. ( প্রচুর খাবার তৈরি করা হয়েছিলো কিন্তু খুব কমই খাওয়া হয়েছিল )",
+   "options": [
+    "little",
+    "a little",
+    "few",
+    "a few"
+   ],
+   "answer": "little",
+   "explanation": "এই বাক্যে hardly any দ্বারা uncountable noun ( food ) কে বুঝিয়েছে তাই little উত্তর। তবে hardly any দ্বারা countable noun কে বুঝালে few হয়। Advanced Level MCQ ( একটু কঠিন )",
+   "source": "আনসার ও ভিডিপি অধিপ্তরের সার্কেল অ্যাডজুটেন্ট-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0048-26",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Anne is very busy these days, she has --- free time.",
+   "options": [
+    "plenty of",
+    "a lot of",
+    "little",
+    "much"
+   ],
+   "answer": "little",
+   "explanation": "এ্যানি বর্তমানে খুব ব্যস্ত (সুতরাং) তার ফঁাকা সময় নেই বললেই চলে এরূপ যুক্তিতে নাবোধক অর্থে little উত্তর;",
+   "source": "চঃবিঃ (E) ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0049-27",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "The town is very quiet at night. --- people got out.",
+   "options": [
+    "a little",
+    "very few",
+    "little",
+    "a few"
+   ],
+   "answer": "very few",
+   "explanation": "শহরটি রাতে খুব শান্ত (কারণ) খুবই কম লোকজন বাইরে বের হয়েছিল। এরূপ যুক্তিতে নাবোধক অর্থে b উত্তর।",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (কর্মকর্তা, ২য় শ্রেণী-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0049-28",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "There was --- food in the fridge. In fact, it was nearly empty.",
+   "options": [
+    "little",
+    "a little",
+    "few",
+    "a few"
+   ],
+   "answer": "little",
+   "explanation": "বস্তুত ফ্রিজটি প্রায় খালি (কারণ) ফ্রিজে খাবার নেই বললেই চলে। এরূপ যুক্তিতে নাবোধক অর্থে little উত্তর।",
+   "source": "মাঃভাঃবিঃপ্রঃবিঃ (d) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0049-29",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "“They have little money.” means- ( তাদের টাকা নেই বললেই চলে )",
+   "options": [
+    "They have no money at all.",
+    "They have almost no money.",
+    "They have yet some money.",
+    "They have quite some money."
+   ],
+   "answer": "They have almost no money.",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ (D)- ১৮-১৯, চঃবিঃ ( গ ) ০৪, কমন প্রশ্ন : বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (B) সেট-এ/বি/সি , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0049-30",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "For an investor who --- money, silver of bonds are good options . ( যেসব বিনিয়োগকারীদের খুব কম টাকা আছে তাদের জন্য সিলভার বন্ড খুব ভালো উপায় )",
+   "options": [
+    "has so a little",
+    "has very few",
+    "has so few",
+    "has very little"
+   ],
+   "answer": "has very little",
+   "explanation": "",
+   "source": "বাংলাদেশ ব্যাংক ( AD ) - ১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0049-33",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "There is --- hope of his/her recovery. ( তার আরোগ্য লাভের আশা নেই বললেই চলে )",
+   "options": [
+    "many",
+    "little",
+    "very",
+    "few"
+   ],
+   "answer": "little",
+   "explanation": "",
+   "source": "রাঃবি ( D) ১৯ , ঢাঃবিঃ (B) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0049-35",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "I still have --- money in my pocket.",
+   "options": [
+    "a few",
+    "quite a few",
+    "many",
+    "a little"
+   ],
+   "answer": "a little",
+   "explanation": "বাক্যে still- ( এখনও) শব্দটি থাকায় হা-বোধক অর্থে uncountable noun এর পূর্বে a little বসবে। বাক্যের অর্থ: আমার পকেটে এখনও অল্পকিছু টাকা আছে;",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch04-0050-36",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "The following is the correct meaning of “a few”",
+   "options": [
+    "Not many, hardly any",
+    "Not many, but all there are",
+    "Some",
+    "Not much"
+   ],
+   "answer": "Some",
+   "explanation": "A few হ্যঁাবোধক অর্থ দেয় বিধায় a,b,d ভুল। A few = some/ কিছু; তাই উত্তর- c",
+   "source": "রাঃবিঃ (Law) ০৪-০৫, সাব- রেজিস্ট্রার-৯২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0050-39",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "I need --- milk.",
+   "options": [
+    "a few",
+    "a little",
+    "a hot",
+    "a lot"
+   ],
+   "answer": "a little",
+   "explanation": "",
+   "source": "রেলপথ মন্ত্রণালয়ের উপ-সহ. প্রকৌশলী-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0050-42",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "I have got -- friends, so I am not lonely.",
+   "options": [
+    "a little",
+    "little",
+    "few",
+    "a few"
+   ],
+   "answer": "a few",
+   "explanation": "few/a few + friends হতে পারবে। এখন বাক্যে so যুক্ত অংশ negative আছে। তাই অপর অংশ Affirmative হবে। বিধায় Affirmative অর্থে a few উত্তর। আমার অল্প কিছু বন্ধু আছে তাই আমি একা নই।",
+   "source": "চঃবিঃ (B) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0050-43",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "I have --- enemies, but they do me --- harm.",
+   "options": [
+    "no, little",
+    "many, many",
+    "little, much",
+    "a few, little"
+   ],
+   "answer": "a few, little",
+   "explanation": "বাক্যে but যুক্ত আছে বিধায় একটি clause Affirmative হলে অপর clause টি negative হবে। প্রদত্ত প্রশ্নে ১ম শূন্যস্থানে enemies plural তাই এর পূর্বে a few/many বসতে পারবে। এখন ২য় শূন্যস্থানে harm uncountable noun যার পূর্বে many বসতে পারে না। তাই b ভুল। অতএব অপশন d সঠিক। বাক্যের বাংলা: আমার কিছু শত্র্রু আছে কিন্তুু তারা আমার ক্ষতি করে না বললেই চলে।",
+   "source": "জঃবিঃ (D) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0050-44",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "She wants to satisfy her thirst but there is --- water in the glass. ( সে তার তৃষ্ণা মিটাতে চায় কিন্তু গ্লাসে পানি নেই বললেই চলে )",
+   "options": [
+    "few",
+    "little",
+    "not many",
+    "a few"
+   ],
+   "answer": "little",
+   "explanation": "",
+   "source": "রাঃবিঃ (F- অবিজ্ঞান ১৫-১৬, চঃবিঃ (B ২ -৬) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0050-45",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "We will need only --- food for the picnic.",
+   "options": [
+    "a few",
+    "a little",
+    "a many",
+    "the little"
+   ],
+   "answer": "a little",
+   "explanation": "only এর পাশে a little/a few হয় the হয়না আর এখানে food uncountable noun তাই উত্তর b;",
+   "source": "পাঃবিঃপ্রঃবিঃ (B) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0051-46",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Tamara speaks very --- Russian, but she knows --- words.",
+   "options": [
+    "Little, a little",
+    "little, a few",
+    "Few, little",
+    "a few, few"
+   ],
+   "answer": "little, a few",
+   "explanation": "“ তামারা রাশিয়ান ভাষায় কথা বলে না বললেই চলে কিন্তু সে কিছু কথা জানে। ” প্রদত্ত প্রশ্নে Russian একটি ভাষার নাম যা Uncountable Noun বিধায় না- বোধক অর্থে uncountable noun (Russian) এর পূর্বে little; অন্যদিকে- words ( কথা/বাক্য ) যা Countable Noun তাই হা-বোধক অর্থে countable noun (words) এর পূর্বে a few বসবে।",
+   "source": "ইঃবিঃ (B) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0051-47",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "The correct translation of- “There is a little milk in the cup.”",
+   "options": [
+    "পেয়ালায় অল্প দুধ আছে।",
+    "পেয়ালায় দুধ নেই বললেই বলে।",
+    "পেয়ালায় একটু খানি দুধ নেই।",
+    "পেয়ালায় একটুখানি দুধ নেই।"
+   ],
+   "answer": "পেয়ালায় অল্প দুধ আছে।",
+   "explanation": "",
+   "source": "কলেজ/সমপর্যায় নিবন্ধন ও প্রত্যয়ন পরীক্ষা-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0051-51",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "I have the (little) money. ( আমার সবচেয়ে কম টাকা আছে)",
+   "options": [
+    "slightest",
+    "little",
+    "least",
+    "less"
+   ],
+   "answer": "least",
+   "explanation": "the +---+ noun(money) এর মাঝে little এর superlative হিসেবে least বসবে। তাই উত্তর- c",
+   "source": "মেডিকেল ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0051-52",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "There were --- guests than I expected.",
+   "options": [
+    "less",
+    "lesser",
+    "fewer",
+    "few"
+   ],
+   "answer": "fewer",
+   "explanation": "বাক্যগুলোতে than থাকায় comparative রূপ c) fewer/ b) lesser বসতে পারবে। এখন plural",
+   "source": "শিক্ষা মন্ত্রণালয়ের শিক্ষা প্রকৌশল অধিদপ্তরের সহকারী প্রকৌশলী (পু) ১৯, মহাহিসাব নিরীক্ষা ও নিয়ন্ত্রকের কার্যালয়ের অধীনে (অডিটর) -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0051-49",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Which one of the following sentence is correct?",
+   "options": [
+    "Give me a few butter, please.",
+    "Give me a little butters, please.",
+    "I have a little money.",
+    "Both a and c"
+   ],
+   "answer": "I have a little money.",
+   "explanation": "a ভুল কারণ butter এর সামনে few বসে না আর b ভুল কারণ butter এর plural হয় না।",
+   "source": "বেঃরোঃবিঃ (E) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0051-50",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "We should use ---- time we have at our disposal to settle the dispute.",
+   "options": [
+    "the little",
+    "the little of",
+    "the few",
+    "few"
+   ],
+   "answer": "the little",
+   "explanation": "কোন কাজ সমাধানে নির্দিষ্ট সময় ব্যবহার করা উচিত তাই এরূপ অর্থে the little সঠিক উত্তর। এই determiner গুলোর ব্যবহার- fewer ও less, এগুলো ‘ তুলনামূলকভাবে কম ’ অর্থে few+ িডও িভ [খেয়াল: বাক্যটিতে সাধারণত no fewer than + plural noun than থাকে] এবং no less QR েত েদখ হচ্ছে comparative রূপ] হচ্ছে superlative + plural noun রূপ] এবং the least + ক ােড ি েক noun (guests/ students/ applicants) এদের করুন পূর্বে leser বসবে না। তাই উত্তর c) fewer হয়েছে।",
+   "source": "চঃবিঃ ( C ১ ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0051-53",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Less people get American visas now a days.",
+    "Less people get American visas now a day.",
+    "Fewer people get American visas now-a-days.",
+    "Few people get American visas now a day."
+   ],
+   "answer": "Fewer people get American visas now-a-days.",
+   "explanation": "বাক্যের বাংলা অর্থ: বর্তমানে তুলনামূলকভাবে খুব কম লোকজনই আমেরিকান ভিসা পায়। বাক্যটিতে পুর্বের তুলনায় বর্তমানে কম লোকজন বুঝাতে few না বসে এর comparative রূপ fewer হয়েছে;",
+   "source": "ঢাঃবিঃ (d) ০১-০২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0052-54",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Manisha did the job without having --- interest in it.",
+   "options": [
+    "much",
+    "all",
+    "many",
+    "little"
+   ],
+   "answer": "much",
+   "explanation": "",
+   "source": "জাতীয় নিরাপত্তা গোয়েন্দা সংস্থা এর ওয়াচার কনস্টেবল - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0052-55",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Fill in the blank with right option: I don’t take ---- tea.",
+   "options": [
+    "much",
+    "many",
+    "too many",
+    "more"
+   ],
+   "answer": "much",
+   "explanation": "",
+   "source": "বাংলাদেশ মেরিন একাডেমি :১৫-১৬, খুঃবিঃ (জীববিজ্ঞান স্কুল) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0052-56",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "This company does not need ---.",
+   "options": [
+    "many",
+    "machines",
+    "much",
+    "advices"
+   ],
+   "answer": "many",
+   "explanation": "",
+   "source": "খাদ্য অধিদপ্তরের উপ-খাদ্য পরিদর্শক -১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0052-57",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Identify the one word which is to be corrected- In Bangladesh, there are much holidays throughout the year.",
+   "options": [
+    "there",
+    "much",
+    "throughout",
+    "he"
+   ],
+   "answer": "much",
+   "explanation": "বাক্যে holydays এর পূর্বে much না বসে many বসবে কারণ holydays হলো plural noun গুলোর অর্থ ও ব্যবহার আলোচনা। হয় । আর -- much-- + uncountable noun হয়। আমি অনেক চা পান করিনা ) এর . ( এখানে অনেক লোকজন নেই ) এর পূর্বে too much বসাতে হয়। এর পূর্বে too many ব্যবহৃত হয়।",
+   "source": "মহা হিসাব রক্ষক ও নিরিক্ষক এর অধীনে নিরীক্ষক -৯৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0052-59",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Is there any milk in that jug? Not ---. ( জগে কি দুধ আছে? না, বেশি না )",
+   "options": [
+    "none",
+    "many",
+    "much",
+    "some"
+   ],
+   "answer": "much",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( D ) ০১-০২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0052-60",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "The jacket costs ---.",
+   "options": [
+    "too much",
+    "too many",
+    "many",
+    "expensive - ন"
+   ],
+   "answer": "too much",
+   "explanation": "",
+   "source": "Janata bank (senior officer) - ১৬, Bangladesh Commerce Bank (officer) -০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0052-62",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "----- thanks go to you for your generous Tips: help. অনেক পরিমাণ বুঝাতে উত্তর। , তাই কু চা র ান ির েক",
+   "options": [
+    "Little",
+    "A little েয",
+    "Many",
+    "Much"
+   ],
+   "answer": "Many",
+   "explanation": "",
+   "source": "জাঃবিঃ ( “expensive” C ) ১৬-১৭, too much NU ( uncountable noun মানবিক ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0053-63",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "It was estimated that --- one lakh people would participate in the meeting. ( এক লক্ষের লোক সভায় অংশ নেবে বলে অনুমান/নির্ধারণ করা হয়েছিল)",
+   "options": [
+    "as much as",
+    "as many as",
+    "more",
+    "appropriately"
+   ],
+   "answer": "as many as",
+   "explanation": "",
+   "source": "জনশক্তি, কর্মসংস্থান ও প্রশিক্ষণ বু্যরোর উপ- পরিচালক-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0053-64",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "--- my friends knew I was leaving/ had go to the job.",
+   "options": [
+    "Not much of",
+    "Not many of",
+    "Not much",
+    "Not many"
+   ],
+   "answer": "Not many of",
+   "explanation": "many of + possessive + noun plural",
+   "source": "চঃবিঃ (d) ০৬-০৭ , NU ( মানবিক) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0053-65",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "--- returned the library books in time.",
+   "options": [
+    "Most of boys",
+    "Most of the boys",
+    "The many of the boys",
+    "The most boys"
+   ],
+   "answer": "Most of the boys",
+   "explanation": "",
+   "source": "চঃবিঃ (B১) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0053-66",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "We don’t have to rush. We’ve got --- time.",
+   "options": [
+    "much",
+    "plenty of",
+    "a little",
+    "little"
+   ],
+   "answer": "plenty of",
+   "explanation": "আমাদের দ্র্রুত দেঁৗড়াতে হবে না, পর্যাপ্ত সময় আছে। এরূপ অর্থে plenty of, তবে অনেক/অসীম সময় আছে বুঝাতে অর্থ দিলে much বসে। আবার অপশনে ২টাই না থাকলে/অবস্থা বুঝে একটা অন্যটার স্থানে বসতে পারে।",
+   "source": "চঃবিঃ (E) ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0053-67",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "---100 species of fish have been identified.",
+   "options": [
+    "As many",
+    "as many as",
+    "as much as",
+    "much as"
+   ],
+   "answer": "as many as",
+   "explanation": "",
+   "source": "রাঃবিঃ ( নৃবিজ্ঞান ০৯-১০, চঃবিঃ (a) ১১-১২, BUET ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0053-68",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "--- of what he said was very sensible .",
+   "options": [
+    "Many",
+    "Much",
+    "Few",
+    "A few"
+   ],
+   "answer": "Much",
+   "explanation": "বাক্যের বাংলা: সে যা বলে তার বেশির ভাগ ছিল খুব যুক্তিসঙ্গত। সুতরাং যা বলে তার মধ্যে থেকে বেশি পরিমাণ বুঝাতে much of উত্তর। আর এখানে of প্রশ্নেই দেওয়া আছে তাই অপশন থেকে শুধু much হয়েছে । ║♣║ সমজাতীয় MCQ , Practice করুন ║♣║",
+   "source": "জাঃবিঃ (F) ১৪-১৫ , চঃবিঃ (E) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0053-70",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Travelers checks are useful when one is travelling because --- people get advantages by using them during travelling.",
+   "options": [
+    "some",
+    "few",
+    "many",
+    "much"
+   ],
+   "answer": "many",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (d) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0053-71",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "He did not give me-----. ( সে আমাকে বেশি উপদেশ দিলো না)",
+   "options": [
+    "much advice",
+    "much advices",
+    "many advice",
+    "many advices"
+   ],
+   "answer": "much advice",
+   "explanation": "",
+   "source": "সরকারি কর্ম কমিশন-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0054-73",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "I did not have --- luggage, just two small bags. ( আমার বেশি মালপত্র নেই শুধু ২ টা ব্যাগ )",
+   "options": [
+    "little",
+    "a little",
+    "much",
+    "many"
+   ],
+   "answer": "much",
+   "explanation": "",
+   "source": "চঃবিঃ ( B ) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0054-75",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "He is lazy. He never does --- work. ( সে অলস (কারণ) সে কখনোই কোনো কাজ করে না )",
+   "options": [
+    "some",
+    "any",
+    "no",
+    "none"
+   ],
+   "answer": "any",
+   "explanation": "",
+   "source": "বাংলাদেশ পল্লী বিদু্যৎতায়ন বোর্ডের সহকারী সচিব/সহকারী পরিচালক (প্রশাসন ১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0054-76",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "I have --- interest in the matter. ( এই বিষয়ে আমার কোন আগ্রহ নেই )",
+   "options": [
+    "some",
+    "any",
+    "none",
+    "no"
+   ],
+   "answer": "no",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৬",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch04-0054-77",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "A person of --- age may suffer from defects of vision.",
+   "options": [
+    "every",
+    "any",
+    "certain",
+    "some"
+   ],
+   "answer": "any",
+   "explanation": "",
+   "source": "সহকারী পল্লী উন্নয়ন কর্মকর্তা -১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0054-78",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "I would like ---- information, please.",
+   "options": [
+    "an",
+    "some",
+    "few",
+    "piece"
+   ],
+   "answer": "some",
+   "explanation": "",
+   "source": "খাদ্য পরিদর্শক-১১, ঢাঃবিঃ ( A ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0054-79",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "The determiner “some” is used before - -- nouns.",
+   "options": [
+    "both count and non-count",
+    "non-count",
+    "plural count",
+    "singular-singular-count"
+   ],
+   "answer": "both count and non-count",
+   "explanation": "",
+   "source": "জঃবিঃ (A) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0054-74",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Prices have increased by --- 300 per cent.",
+   "options": [
+    "as much as",
+    "as many as",
+    "as few as",
+    "so much"
+   ],
+   "answer": "as much as",
+   "explanation": "",
+   "source": "চঃবিঃ (a) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0054-80",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Can I have ----- milk in my coffee, please?",
+   "options": [
+    "little",
+    "any",
+    "some",
+    "much"
+   ],
+   "answer": "some",
+   "explanation": "some milk অর্থ অল্প পরিমাণ দুধ; আর much milk অর্থ অনেক পরিমাণ দুধ; কিন্তু বাক্যের অর্থ অনুগ্রহপূর্বক আমার কফিতে একটু দুধ পেতে পারি? তাই একটু/ অল্প পরিমাণ দুধ; এরুপ অর্থ প্রদান করতে উত্তর- c",
+   "source": "চঃবিঃ ( E ) ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0054-81",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "I have --- new books at home. ( আমার রুমে কিছু নতুন বই আছে )",
+   "options": [
+    "some",
+    "any",
+    "little",
+    "one"
+   ],
+   "answer": "some",
+   "explanation": "",
+   "source": "পিটিআই এর ইনস্ট্রাক্টর-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0054-82",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "We didn’t buy --- flowers. ( আমরা কোনো ফুল ক্রয় করিনি )",
+   "options": [
+    "many",
+    "large",
+    "lot of",
+    "any"
+   ],
+   "answer": "any",
+   "explanation": "",
+   "source": "রাঃবিঃ ( সামাজিক বিজ্ঞান ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0054-83",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "There’s --- food in the house, so we’ll have to go out to buy---.",
+   "options": [
+    "some, any",
+    "no, some",
+    "a, none",
+    "any, them"
+   ],
+   "answer": "no, some",
+   "explanation": "",
+   "source": "চঃবিঃ (a) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0056-02",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Sister gave him --- water.",
+   "options": [
+    "a few",
+    "a little",
+    "a lot of",
+    "many"
+   ],
+   "answer": "a little",
+   "explanation": "",
+   "source": "ইঃবিঃ (H) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0056-03",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "There are a --- Spanish books in my personal library.",
+   "options": [
+    "little",
+    "some",
+    "few",
+    "many"
+   ],
+   "answer": "few",
+   "explanation": "হঁ্যাবোধক plural অর্থে a few বসে বিধায় সঠিক উত্তর c, মূল প্রশ্নে a না থাকলে many/some হতো পারতো",
+   "source": "জাঃবিঃ (C ২ ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0056-05",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "তার কোনো বন্ধু নেই বললেই চলে।",
+   "options": [
+    "He has a few friends.",
+    "He has no friends.",
+    "He has few friends.",
+    "He has the few friends."
+   ],
+   "answer": "He has few friends.",
+   "explanation": "",
+   "source": "৬ষ্ঠ প্রভাষক নিবন্ধন (২)- ১৪, রাঃবিঃ (F, অবিজ্ঞান ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0056-06",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "--- the dictionaries have information about pronunciation.",
+   "options": [
+    "Most of",
+    "the most",
+    "most",
+    "almost the"
+   ],
+   "answer": "Most of",
+   "explanation": "",
+   "source": "জাঃবিঃ (IBA) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0056-07",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "According some studies, dolphins, whales and --- other sea creatures use highly sophisticated navigation systems.",
+   "options": [
+    "any",
+    "a little",
+    "many",
+    "much"
+   ],
+   "answer": "many",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (a) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0056-08",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "We do not know much about the red planet Mars as we have got --- information of that planet. ( যেহেতু আমরা সামান্য তথ্য পেয়েছি তাই আমরা লাল মঙ্গলগ্রহ সর্ম্পকে বেশি জানিনা )",
+   "options": [
+    "Few",
+    "a few",
+    "little",
+    "a little"
+   ],
+   "answer": "a little",
+   "explanation": "",
+   "source": "চঃবিঃ (C ২ ) ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch04-0056-09",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Give me --- milk. ( আমাকে সামান্য দুধ দাও )",
+   "options": [
+    "the little",
+    "little",
+    "a little",
+    "a few"
+   ],
+   "answer": "a little",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণালয়ের সহকারী প্রোগ্রামার-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮",
+   "confidence": "high"
+  }
+ ]
+}

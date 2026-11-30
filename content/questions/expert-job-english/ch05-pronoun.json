@@ -1,0 +1,2837 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch05",
+ "questions": [
+  {
+   "id": "expert-ch05-0057-01",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Let he and you be witness.",
+    "Let you and him be witness.",
+    "Let you and he be witness.",
+    "Let him and you be witness."
+   ],
+   "answer": "Let you and him be witness.",
+   "explanation": "১ম কথা let একটি main verb যার পর subjective pronoun “he” হয় না। বিধায় অপশন a এবং অপশন c ভুল। সাধারণ বাক্যে ১মে 2 nd person (you) এরপর 3 rd person(him) বসে তাই অপশন b সঠিক উত্তর। Possessive Adjective থেকে ১টি প্রশ্ন",
+   "source": "১২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯",
+   "confidence": "high",
+   "bcs": 12
+  },
+  {
+   "id": "expert-ch05-0057-02",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "He insisted ----- there.",
+   "options": [
+    "on my going",
+    "is to go",
+    "over going",
+    "to go"
+   ],
+   "answer": "on my going",
+   "explanation": "insist এর পর on বসে আর preposition -- - gerund এর মাঝে possessive বসে তাই a উত্তর। Indefinite Pro. এর ব্যবহার থেকে ১টি প্রশ্ন:",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch05-0057-03",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which of the following sentences is correct?",
+   "options": [
+    "One of my friends are lawyers.",
+    "One of my friend is a lawyer.",
+    "One of my friends is a lawyer.",
+    "One of my friends are a lawyer."
+   ],
+   "answer": "One of my friends is a lawyer.",
+   "explanation": "উত্তর- c ; one of এর পর noun plural হয় তাই friends হবে। আর one singular তাই verb is হবে। Our Facebook Page: যুক্ত হতে ক্লিক করুন। https://www.facebook.com/expertalim এবং Suggestion Topic গুলো বেশি পড়তে হবে- 2-5, 9, 11, 13-16, 18-21 3-6, 8, 11, 14, 16, 20, 21 1, 2, 5, 6, 8, 10, 15, 19, 20 All of the topics are needed reading প্রশ্নসমূহ Relative Pronoun থেকে ৪টি প্রশ্ন:",
+   "source": "১৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯",
+   "confidence": "high",
+   "bcs": 16
+  },
+  {
+   "id": "expert-ch05-0057-04",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Who, Which, What are-",
+   "options": [
+    "Demonstrative pronoun",
+    "Relative pronoun",
+    "Indefinite pronoun",
+    "Reflexive pronoun"
+   ],
+   "answer": "Relative pronoun",
+   "explanation": "",
+   "source": "১২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯",
+   "confidence": "high",
+   "bcs": 12
+  },
+  {
+   "id": "expert-ch05-0057-05",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "I have read the book --- you lent me.",
+   "options": [
+    "that",
+    "whom",
+    "whose",
+    "what"
+   ],
+   "answer": "that",
+   "explanation": "স্পর্শনীয় বস্তুবাচক পূর্বপদের পাশে that/ which বসে এবং যে কোন বিষয়/অস্পর্শনীয় পূর্বপদের পাশে what বসে। এখানে পূর্বপদ ( book ) বস্তুবাচক তাই উত্তর- that; তবে that না থাকলে which হতে পারে।",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch05-0057-06",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which one is correct?",
+   "options": [
+    "The man was tall who stole my bag.",
+    "The man stole my bag who is tall.",
+    "The man stole my bag who was tall.",
+    "The man who stole my bag was tall."
+   ],
+   "answer": "The man who stole my bag was tall.",
+   "explanation": "man শব্দটিকে নির্দেশ করতে who",
+   "source": "২৬, ১২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch05-0057-07",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Choose the correct sentence",
+   "options": [
+    "The man that said that was a fool.",
+    "The man whom said that was a fool.",
+    "The man who said that was a fool.",
+    "The man which said was a fool."
+   ],
+   "answer": "The man who said that was a fool.",
+   "explanation": "man শব্দটিকে নির্দেশ করতে who কে man এর পাশেই বসাতে হবে তাই উত্তর- c Who, Whom এর ব্যবহার থেকে ২টি প্রশ্ন:",
+   "source": "১০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯",
+   "confidence": "high",
+   "bcs": 10
+  },
+  {
+   "id": "expert-ch05-0058-08",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "My uncle has three sons, --- work in the same office.",
+   "options": [
+    "All of them",
+    "Who all",
+    "They all",
+    "all of whom"
+   ],
+   "answer": "all of whom",
+   "explanation": "",
+   "source": "১৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch05-0058-09",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Tell me --- that.",
+   "options": [
+    "whom told you",
+    "that told you",
+    "who told you",
+    "told you"
+   ],
+   "answer": "who told you",
+   "explanation": "১ম কথা me এর পাশে who/ whom বসাতে হবে। তাই উত্তর হতে পারে a বা c; আর অপশন a ভুল কারণ whom এর পর সাধারণত subject + verb প্রয়োজন হয়। Whose এর ব্যবহার থেকে ১টি প্রশ্ন কমন:",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch05-0058-10",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "The children studied in a classroom --- windows were never opened.",
+   "options": [
+    "that",
+    "which",
+    "where",
+    "whose"
+   ],
+   "answer": "whose",
+   "explanation": "এখানে শূন্যস্থানের দুইপাশে দুটি noun আছে যেখানে রুমের অংশে/অধিকারে জানালা আছে-এরূপ অর্থ দিচ্ছে। বাক্যের বাংলা: ছাত্রছাত্রীরা যে ক্লাস রুমে পড়াশোনা করে সেই রুমের জানালাগুলো কখনো খোলা হয় না। Distributive Pro. থেকে ৪টি প্রশ্ন এসেছে",
+   "source": "২২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০",
+   "confidence": "high",
+   "bcs": 22
+  },
+  {
+   "id": "expert-ch05-0058-11",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which one of the following is a distributive pronoun?",
+   "options": [
+    "Such",
+    "either",
+    "that",
+    "any"
+   ],
+   "answer": "either",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch05-0058-13",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which word is an example of a distributive pronoun ?",
+   "options": [
+    "such",
+    "either",
+    "that",
+    "any"
+   ],
+   "answer": "either",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0058-14",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Each of the sons followed ---- father’s trade. ( পুত্রদের প্রত্যেকে তার বাবার আদর্শ অনুসরণ করে )",
+   "options": [
+    "their",
+    "her",
+    "whose",
+    "his"
+   ],
+   "answer": "his",
+   "explanation": "এখানে sons দ্বারা পুরুষকে বুঝাচ্ছে তাই her হবে না। আর Each এর সাথে মিল রেখে singular হিসেবে his উত্তর। অর্থাৎ দুটি বিষয় খেয়াল রাখতে হবে।",
+   "source": "৩৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০",
+   "confidence": "high",
+   "bcs": 33
+  },
+  {
+   "id": "expert-ch05-0058-15",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "One should be careful about --- duty.",
+   "options": [
+    "her",
+    "his",
+    "the",
+    "one’s"
+   ],
+   "answer": "one’s",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch05-0058-16",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "‘Who’s that?’ Here ‘that’ is a/an-`",
+   "options": [
+    "pronoun",
+    "conjunction",
+    "adjective",
+    "adverb"
+   ],
+   "answer": "pronoun",
+   "explanation": "",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-ch05-0059-17",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "কোনটি reflexive pronoun?",
+   "options": [
+    "Each",
+    "who",
+    "myself",
+    "He"
+   ],
+   "answer": "myself",
+   "explanation": "",
+   "source": "প্রাথমিক প্রধান শিক্ষক (ক্রিসেনথিমাম)-১২, তথ্য মন্ত্রণালয়ের অধীন তথ্য অফিস-০৫, পরিবারকল্যাণ পরিদর্শিকা প্রশিক্ষণাথীর্-১৫, ইঃবিঃ ( G ) ১৬-১৭, হুবহু কমন: বাংলাদেশ পরিঃ বু্যঃ জুুনিয়র পরিঃ সহঃ (৩-১-২০)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0059-18",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which one is a distributive pronoun?",
+   "options": [
+    "Such",
+    "either",
+    "that",
+    "any"
+   ],
+   "answer": "either",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch05-0059-19",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which is an indefinite pronoun?",
+   "options": [
+    "such",
+    "this",
+    "any",
+    "either"
+   ],
+   "answer": "any",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণালয় ব্যক্তিগত কর্মকর্তা -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0059-20",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "‘Who’s that?’ Here ‘that’ is a/an-",
+   "options": [
+    "pronoun",
+    "conjunction",
+    "adjective",
+    "adverb"
+   ],
+   "answer": "pronoun",
+   "explanation": "",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-ch05-0059-22",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "A word that takes the place of a noun is called --",
+   "options": [
+    "a subject",
+    "an adverb",
+    "an object",
+    "a pronoun"
+   ],
+   "answer": "a pronoun",
+   "explanation": "",
+   "source": "পররাষ্ট্র মন্ত্রণা. সুপারিনডেন্ট -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0059-23",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which one is the reflexive pronoun?",
+   "options": [
+    "who",
+    "himself",
+    "one",
+    "they"
+   ],
+   "answer": "himself",
+   "explanation": "",
+   "source": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের নার্সিং অধিদপ্তর মিডওয়াইফ-১৭, হুবহু কমন প্রশ্ন: স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের স্বাস্থ্য প্রকৌশল অধিদপ্তরের এস্টিমেটর (পুর) - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0059-24",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "“Who”, “What”, and “Which” are – pronouns .",
+   "options": [
+    "demonstrative",
+    "personal",
+    "relative",
+    "reflexive"
+   ],
+   "answer": "relative",
+   "explanation": "",
+   "source": "বহিরাগমন ও পাসপোর্ট অধিদপ্তরের সহ. পরিচালক-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0060-25",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which one of the following is a reflexive pronoun?",
+   "options": [
+    "me",
+    "they",
+    "himself",
+    "self"
+   ],
+   "answer": "himself",
+   "explanation": "",
+   "source": "শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের শ্রম পরিদর্শক সেফটি); মেকানিক্যাল টেকনোলজি ১৯, মহিলা ও শিশু বিষয়ক মন্ত্রণালয়ের অধীন উপজেলা মহিলা বিষয়ক কর্মকতার্-০৭,",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0060-26",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Each of the boys gets a prize. Here each is a-",
+   "options": [
+    "Definite pronoun",
+    "Relative pronoun",
+    "Indefinite pronoun",
+    "Distributive p."
+   ],
+   "answer": "Distributive p.",
+   "explanation": "",
+   "source": "স্থানীয় সরকার বিভাগের অধীন জনস্থাস্থ্য প্রকৌ. অধি. এস্টিমেটর -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0060-27",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which one is the Relative pronoun?",
+   "options": [
+    "he",
+    "you",
+    "his",
+    "who"
+   ],
+   "answer": "who",
+   "explanation": "",
+   "source": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা অধি. পরিদর্শক-১৩, রাঃবিঃ (E-Even) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0060-28",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Whichever of the three sisters you choose to marry, you will have a good wife. Here “whichever” is-",
+   "options": [
+    "Adj. of number",
+    "Countable noun",
+    "Pronoun",
+    "Adverb"
+   ],
+   "answer": "Pronoun",
+   "explanation": "",
+   "source": "পিএসসি কতৃর্ক ১২ টি পদ-০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0061-29",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "The pronoun from the following?",
+   "options": [
+    "Karim",
+    "Anup",
+    "Qader",
+    "I"
+   ],
+   "answer": "I",
+   "explanation": "",
+   "source": "সড়ক পরিবহন ও সেতু মন্ত্র. উপ-সহকারী প্রকৌশলী যান্ত্রিক) -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0061-32",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "All of us, Abir, Wafi, Aritro and --- were present . (Source: P.K. De SARKAR- Page-344)",
+   "options": [
+    "me",
+    "mine",
+    "I",
+    "none"
+   ],
+   "answer": "I",
+   "explanation": "আমাদের মধ্যে সবাই, আবির, ওয়াফি, আরিত্র এবং আমি উপস্থিত ছিলাম।",
+   "source": "ইঃবিঃ (D) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0061-33",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Neither Jane nor --- have been the opera.",
+   "options": [
+    "me",
+    "I",
+    "he",
+    "him"
+   ],
+   "answer": "I",
+   "explanation": "বাক্যে verb এর subject হিসেবে subjective pronoun “I /he” হতে পারে কিন্তু he এর সাথে have হয় না, I এর সাথে have হয়, বিধায় সঠিক উত্তর b ।",
+   "source": "আনসার ও ভিডিপি অধিদপ্তরের সার্কেল অ্যাডজুটেন্ট ২০১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0061-34",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "It should be ------.",
+   "options": [
+    "her with whom you share your ideas, not me",
+    "her with whom you share your ideas, not I",
+    "she with whom you share your ideas, not me",
+    "she with whom you share your ideas, not I"
+   ],
+   "answer": "she with whom you share your ideas, not I",
+   "explanation": "দেখুন প্রশ্নে be শব্দটিই একটি be verb",
+   "source": "বাংলাদেশ কৃষি ব্যাংক (অফিসার)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0061-31",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "“Youth, I do adore thee.” what is the meaning of the word “thee”?",
+   "options": [
+    "you",
+    "them",
+    "your",
+    "yours"
+   ],
+   "answer": "you",
+   "explanation": "এখানে thee = you, be verbs/ conjunction এর পর িডও িভ ) বসে। [এরূপ অবস্থানে যতগুলো অর্থাৎ subject এর স্থানে Subjective Pronoun pronoun বসে ] QR েত েদখ েক এর পর এর পর subjective Pronoun subjective Pronoun বসে ] বসে ] ক করুন ােড ি , ও ভার্সিটি MCQ সমূহ she----- not এর পরবতীর্ শব্দটিও be এর পরবতীর্ একটি অংশ বিধায় not I হবে। সুতরাং উত্তর d",
+   "source": "কুঃবিঃ (B) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0061-35",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "It was us who had left before he arrived.",
+   "options": [
+    "us who had left before he arrived.",
+    "we who had left before he arrived.",
+    "us who had went before he arrived.",
+    "we who had left before the time he had arrived."
+   ],
+   "answer": "we who had left before he arrived.",
+   "explanation": "be verb “was” এর পর we বসবে, এবং before এর পূর্বে past perfect ও পরে past indefinite tense হয়। বিধায় সঠিক উত্তর- b ।",
+   "source": "ঢাঃবিঃ (C) ০৭-০৮ , ০৫-০৬ , Bangla. Bank (Cash Offi.) - ১১, Raj. Krishi Unnayan Bank (Senior Offi.)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0061-36",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "It was she not me, who put forth the attractive proposition.",
+   "options": [
+    "she, not I",
+    "her, not me",
+    "her, not I",
+    "she, but me"
+   ],
+   "answer": "she, not I",
+   "explanation": "",
+   "source": "দুদকের সহকারী পরিচালক-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0062-38",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "It is --- whom the committee has chosen. (কমিটি অব ডিরেক্টরস তার পক্ষেই ভোট দিয়েছিল)",
+   "options": [
+    "him",
+    "he himself",
+    "he",
+    "himself"
+   ],
+   "answer": "he",
+   "explanation": "",
+   "source": "জাঃবিঃ (জি) ১২-১৩, খুঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0062-39",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "I wish I were ---. ( আমি যদি সে হতাম )",
+   "options": [
+    "him",
+    "his",
+    "he",
+    "himself"
+   ],
+   "answer": "he",
+   "explanation": "be verb + subjective pronoun বসে তাই were/was এর পর সঠিক উত্তর- c(he) ।",
+   "source": "কারা তত্ত্বাবধায়ক, স্বরাষ্ট্র মন্ত্রণ.-১০, প্রবাসী কল্যাণ ব্যাংক (এক্সিকিউটিভ অফি.)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0062-41",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "It is not --- who are to blame.",
+   "options": [
+    "me",
+    "we",
+    "us",
+    "him"
+   ],
+   "answer": "we",
+   "explanation": "",
+   "source": "নিবার্চন কমিশন সচিবালয় (উচ্চমান সহকারী)-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0062-43",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I wish I were them!",
+    "I wish I were he!",
+    "I wish I were his!",
+    "I wish I were him!"
+   ],
+   "answer": "I wish I were he!",
+   "explanation": "",
+   "source": "প্রবাসী কল্যাাণ ব্যাংক এক্সিউটিভ অফিসার-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0062-44",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Shamim and --- are going to the cinema hall.",
+   "options": [
+    "me",
+    "myself",
+    "my",
+    "I"
+   ],
+   "answer": "I",
+   "explanation": "“Shamim and I” দুটো মিলে plural subject তাই শুন্যস্থানের পর verb “are” আছে। subject একা I হলে মুল বাক্যে are এর স্থলে am থাকতো।",
+   "source": "N.U. ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0062-45",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "For --- did the board of directors vote?",
+   "options": [
+    "who",
+    "whom",
+    "whoever",
+    "whichever"
+   ],
+   "answer": "whom",
+   "explanation": "",
+   "source": "খুঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0063-47",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "There is really no/too difference between you and ---.",
+   "options": [
+    "I",
+    "we",
+    "them",
+    "me"
+   ],
+   "answer": "me",
+   "explanation": "between(preposition) এর পর objective pronoun হয় বিধায় উত্তর- me । বাক্যে between এর স্থলে among থাকলে them ব্যবহার হতো। [কারণ between = ২ এর জন্য এবং among = অনেকের জন্য]",
+   "source": "ঢাঃবিঃ (D) ১০-১১, ইঃবিঃ ( H ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0063-48",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "He is a liar. Do you trust ---? (সে একটা মিথু্যক। তুমি কি তাকে বিশ্বাস কর?)",
+   "options": [
+    "his",
+    "him",
+    "her",
+    "he"
+   ],
+   "answer": "him",
+   "explanation": "",
+   "source": "রাঃবিঃ ( I ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0063-52",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "He is taller/ older than ---.",
+   "options": [
+    "I",
+    "me",
+    "us",
+    "my"
+   ],
+   "answer": "I",
+   "explanation": "",
+   "source": "কাছাকাছি অপশন: কৃষি সম্প্রসারণ (অধিদপ্তরের সহকারী কৃষি কর্মকতার্Ñ) ১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0063-49",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Between you and I, I doubt that he will come.",
+    "Between you and I, I doubt that he would come.",
+    "Between you and me, I doubt that he will come.",
+    "Between you and me, I doubt that he would come."
+   ],
+   "answer": "Between you and me, I doubt that he will come.",
+   "explanation": "between preposition এর পর me",
+   "source": "অগ্রনী ব্যাংক লি. সিনিয়র অফিসার-১৭, সোনালী ব্যাংক লি. অফিসার-১৭, সাউদিস্ট ব্যাংক লি. প্রবেশনারী অফিসার-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0063-51",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "My uncle decided to take --- and my sister to the market.",
+   "options": [
+    "I",
+    "me",
+    "mine",
+    "myself"
+   ],
+   "answer": "me",
+   "explanation": "",
+   "source": "বিসিআই সি’র সহকারী ব্যবস্থাপক (প্রশাসন-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0063-54",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Suhina showed --- her photographs/the photographs.",
+   "options": [
+    "my",
+    "they",
+    "me",
+    "hers"
+   ],
+   "answer": "me",
+   "explanation": "",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রনালয়ের উপ-সহকারী প্রকৌশলী (সিভিল)-১৯, NU (মানবিক) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0064-56",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Choose the correct sentence:",
+   "options": [
+    "I, you and he are present.",
+    "You, he and I are present.",
+    "You, he and I am present.",
+    "He, you and I are present.."
+   ],
+   "answer": "You, he and I are present.",
+   "explanation": "",
+   "source": "কর্মসংস্থান ও প্রশিক্ষণ বু্যরোর উপ-পরি. পরীক্ষা-০৭, তথ্য মন্ত্রণালয়ের তথ্য অফিসার-০৫, রাজশাহী কৃষি উন্নয়ন ব্যাংক (সিনিয়র অফি. )-১৫, NSI- এর সহকারী পরিচালক-১৭, NSI -এর ফিল্ড অফিসার-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0064-58",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Let --- go there.",
+   "options": [
+    "her and you",
+    "she and you",
+    "you and she",
+    "you and her"
+   ],
+   "answer": "you and her",
+   "explanation": "comparative degree তে দুইয়ের মধ্যে তুলনা বুঝায় তাই we যুক্ত option- a, c বাদ; আবার option- b ভুল কারণ taller নিজেই comparative তাই এর পূর্বে more হবে না; উত্তর- d; বলতে কী বোঝায়? উদাহরণসহ ব্যাখ্যা করূন। person (1 st /2 nd /3 rd ) এক বলে। personal pronoun গুলো ( 1 st + 2 nd + 3 rd ) person I, you and he are guilty of the crime. Subjective আবার object আকারে আসলে সবগুলো হলে verb plural] 2 nd + 3 rd + 1 st ) person এই ক্রম বা serial । serial মানবে অর্থাৎ যে person অনুপস্থিত থাকবে nd + 3 rd + 1 st ) বা কোথায় objective form হবে এসব নিয়ম ঠিক থাকবে , ও ভার্সিটি MCQ Our Facebook Page: সমূহ যুক্ত হতে ক্লিক করুন। https://www.facebook.com/expertalim",
+   "source": "ডাক, টেলিযোগাযোগ ও তথ্যপ্রযুক্তি মন্ত্রণালয়ের সহকারী প্রোগাম-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0064-60",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which is right?",
+   "options": [
+    "He and myself went out.",
+    "Myself and he went out.",
+    "I and he went out.",
+    "He and I went out."
+   ],
+   "answer": "He and I went out.",
+   "explanation": "",
+   "source": "তথ্য মন্ত্র ণ ালয়ের অধীনে সহকারী পরিচালক- ০৪, প্রাথমিক সহকারী শিক্ষক (সিলেট বিভাগ)-৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0064-61",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "You, he and I am guilty.",
+    "You, he and I are guilty.",
+    "I, you and he are guilty.",
+    "He, I and you are guilty."
+   ],
+   "answer": "I, you and he are guilty.",
+   "explanation": "বাক্যে guilty দ্বারা দোষ স্বীকার করা অর্থে ১২৩ হয় তাই উত্তর c",
+   "source": "৬ষ্ঠ বেসরকারি প্রভাষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা-১০, রাঃবিঃ (F- অবাণিজ্য) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0065-63",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Let he and you be witness.",
+    "Let you and him be witness.",
+    "Let you and he be witness.",
+    "Let him and you be witness."
+   ],
+   "answer": "Let you and him be witness.",
+   "explanation": "",
+   "source": "১২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭",
+   "confidence": "high",
+   "bcs": 12
+  },
+  {
+   "id": "expert-ch05-0065-69",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Find out the correct sentence.",
+   "options": [
+    "I insist you to go there.",
+    "I insist on your going there.",
+    "I insist upon you to go there.",
+    "I insist yourself to go there."
+   ],
+   "answer": "I insist on your going there.",
+   "explanation": "",
+   "source": "যুব উন্নয়ন অধিদপ্তরের সহকারী পরিচালক-৯৯, চঃবিঃ (B) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0065-65",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Let you and I go together.",
+    "Let I and you go together.",
+    "Let me and you go together.",
+    "Let you and me go together."
+   ],
+   "answer": "Let you and me go together.",
+   "explanation": "",
+   "source": "প্রাথমিক ও গণশিক্ষা অধিদপ্তরের সহকারী পরিচালক-০১, বেঃরোঃবিঃ (D) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0065-67",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Between ---, this is the greatest book I’ve ever read.",
+   "options": [
+    "you and I",
+    "I and you",
+    "you and me",
+    "me and you"
+   ],
+   "answer": "you and me",
+   "explanation": "",
+   "source": "চাঃবিঃ ( E ) ০৮-০৯, প্রাথমিক সহকারী শিক্ষক-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0065-68",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The presents are for you and me.",
+    "The presents are for you and I.",
+    "The present are for me and you.",
+    "The presents are for I and we."
+   ],
+   "answer": "The presents are for you and me.",
+   "explanation": "",
+   "source": "Bangladesh Bank (Asstance Director) - ০৬, সহকারী পল্লী উন্নয়ন কর্মকতার্ -০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0065-70",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "He insisted ----- there.",
+   "options": [
+    "on my going",
+    "is to go",
+    "over going",
+    "to go"
+   ],
+   "answer": "on my going",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch05-0065-71",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "My father never approved of --- a foreigner.",
+   "options": [
+    "her to marry",
+    "her marrying",
+    "she marrying",
+    "she not marry"
+   ],
+   "answer": "her marrying",
+   "explanation": "",
+   "source": "সমাজকল্যাণ মন্ত্রণালয়ের সমাজসেবা অফিসার-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0066-72",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "These handkerchiefs are---. Don’t mix them up with---.",
+   "options": [
+    "my, her",
+    "mine, hers",
+    "I, She",
+    "me, her’s"
+   ],
+   "answer": "mine, hers",
+   "explanation": "এই রুমালগুলো আমার; সেগুলো তার রুমালগুলোর সাথে মিশিয়ো না।",
+   "source": "চঃবিঃ (A) (সকাল) ১৮-১৯, রাঃবিঃ ১৮-১৯ ইউনিট A (সকাল)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0066-73",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Is that my key, or is it ---- ( ওটা কি আমার চাবি না তোমার? )",
+   "options": [
+    "the yours?",
+    "they your’s?",
+    "your?",
+    "yours?"
+   ],
+   "answer": "yours?",
+   "explanation": "",
+   "source": "চঃবিঃ (D) ০৬-০৭ , NU (বিজ্ঞান ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0066-74",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "You should not say nasty things about Jessica. she is a friend of ----.",
+   "options": [
+    "her",
+    "you",
+    "ours",
+    "me"
+   ],
+   "answer": "ours",
+   "explanation": "",
+   "source": "চঃবিঃ (E) ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0066-75",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "A laptop of --- has been lost. (আমার একটি ল্যাপটপ হারিয়ে গেছে)",
+   "options": [
+    "my",
+    "mine",
+    "me",
+    "I"
+   ],
+   "answer": "mine",
+   "explanation": "",
+   "source": "মাঃভাঃবিঃপ্রঃবিঃ (B) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0066-76",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "John’s car runs better than---.",
+   "options": [
+    "Mary’s brother",
+    "Mary",
+    "Mary’s",
+    "her brother"
+   ],
+   "answer": "Mary’s",
+   "explanation": "",
+   "source": "রাঃবিঃ (C) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0066-77",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which is the correct comparative form of adjective?",
+   "options": [
+    "This book is not finer than yours.",
+    "Your book is finer than this.",
+    "Your book is as fine as this.",
+    "None"
+   ],
+   "answer": "This book is not finer than yours.",
+   "explanation": "",
+   "source": "স্বাস্থ্য সহকারী ০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0067-78",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which of the following has an emphatic use of the reflexive pronoun?",
+   "options": [
+    "She saw herself in the mirror.",
+    "He did the work himself.",
+    "I myself did the job.",
+    "She cooked the meal herself."
+   ],
+   "answer": "I myself did the job.",
+   "explanation": "",
+   "source": "সাধারণ পুলের আওতায় বিভিন্ন মন্ত্রণালয়ের সহকারী প্রোগ্রাম ার, উপসহকারী প্রকৌশলী, প্রশাসনিক কর্মকতার্ ও ব্যক্তিগত কর্মকতার্-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0067-80",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "A snake can eat and digest animal much larger than ------.",
+   "options": [
+    "it",
+    "itself",
+    "its",
+    "it has"
+   ],
+   "answer": "itself",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ (D) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0067-85",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "This is my pen. That is yours. Here “This” and “That” are -",
+   "options": [
+    "personal pronoun",
+    "Demonstrative pronoun",
+    "possessive pronoun",
+    "Noun"
+   ],
+   "answer": "Demonstrative pronoun",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0067-81",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Pinocchio is hungry and looks for an egg to cook --- an omelet; but, to his surprise, the omelet flies out of the window.",
+   "options": [
+    "his own self",
+    "itself",
+    "oneself",
+    "himself"
+   ],
+   "answer": "himself",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0067-83",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "I certainly esteem --- as a steady, reasonable kind of person.",
+   "options": [
+    "me",
+    "mine",
+    "my",
+    "myself"
+   ],
+   "answer": "myself",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (A) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0067-84",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Control --- , Sabah! Everything is fine, so do not start crying.",
+   "options": [
+    "Yourself",
+    "you",
+    "me",
+    "herself"
+   ],
+   "answer": "Yourself",
+   "explanation": "imperative বাক্যের কর্তা you উহ্য থাকে বিধায় imperative বাক্যের ক্ষেত্রে yourself বসে। Those of/That of এর ব্যবহার কী? word গুলো কোন noun এর িডও িভ Noun কে বিশেষভাবে নির্দেশ করে QR েত েদখ ) এর পূর্বে বসলে তা Adjective হয়ে যায়, যেমন: this boy- ােড েক plural- these আর that এর plural- those] ক ি",
+   "source": "ঢাঃবিঃ (B) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0067-86",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which of the following is demonstrative করুন pronoun?",
+   "options": [
+    "he",
+    "yourself",
+    "those",
+    "who"
+   ],
+   "answer": "those",
+   "explanation": "",
+   "source": "হিসাবরক্ষণ কর্মকতার্ (ডাক ও টেলিযোগাযোগ মন্ত্রণালয়)- ০৩, BRDB সহকারী পল্লী কর্মকর্তা-১২, ঢাঃবিঃ (খ) ৯০-৯১, পরিসংখ্যান বু্যরো. (চেইনম্যান) ১৬ অক্টো. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0068-87",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "The roads of Chittagong are wider ( অধিক প্রশস্ত ) ----.",
+   "options": [
+    "than that of Dhaka.",
+    "then those of Dhaka.",
+    "than those of Dhaka.",
+    "then Dhaka’s."
+   ],
+   "answer": "than those of Dhaka.",
+   "explanation": "",
+   "source": "চঃবিঃ (E) ১০-১১, পল্লী বিদু্যতায়ন বোর্ডের সহ. সচিব-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0068-88",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "One’s finger prints are -------.",
+   "options": [
+    "differs",
+    "from",
+    "another",
+    "person."
+   ],
+   "answer": "person.",
+   "explanation": "",
+   "source": "পি,এস,সি, এর সহকারী পরিচালক-০৬, জনশক্তি কর্মসংস্থান ও প্রশিক্ষণ ব্যুরোর উপ-পরিচালক- ০৭, কুঃবিঃ (জীববিজ্ঞান স্কুল) ১০-১১, মেডিকেল ৯৩-৯৪, হাঃবিঃপ্রঃবিঃ (A) ১৪-১৫, খঃবিঃ (জীববিজ্ঞান স্কুল) ১০-১১, নোঃবিঃপ্রঃবিঃ (এ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0068-90",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The houses of our village is better than yours.",
+    "The houses of our village is good than yours.",
+    "The houses of our village are good than those of yours.",
+    "The houses of our village are better than those of yours."
+   ],
+   "answer": "The houses of our village are better than those of yours.",
+   "explanation": "আমাদের গ্রামের বাড়িগুলো তোমাদের গ্রামের বাড়িগুলোর চেয়ে বেশি ভাল",
+   "source": "খাদ্য ও দুর্যোগ মন্ত্রণালয়ের অধীনে ত্রাণ ও পূনর্বাসন অধিদপ্তর প্রকল্প বাস্তবায়ন কর্মকর্তা-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0068-92",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "The students of Bangladesh are more meritorious than --- of the USA.",
+   "options": [
+    "that",
+    "those",
+    "all",
+    "another"
+   ],
+   "answer": "those",
+   "explanation": "",
+   "source": "চঃবিঃ (B ২ ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0068-93",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Your advice is no different from the other friends.",
+   "options": [
+    "not different from",
+    "no different from that of the",
+    "not different from the",
+    "not different to"
+   ],
+   "answer": "no different from that of the",
+   "explanation": "",
+   "source": "দুর্নীত দমন কমিশনের সহকারী পরিচালক-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0068-94",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "কোনটি শুদ্ধ?",
+   "options": [
+    "Population of Bangladesh is greater then Nepal.",
+    "Population of Bangladesh is greater than that of Nepal .",
+    "Population of Bangladesh are greater than of Nepal.",
+    "Population of Bangladesh are greater then Nepal."
+   ],
+   "answer": "Population of Bangladesh is greater than that of Nepal .",
+   "explanation": "Population শব্দটি singular তাই verb(is) আর than এর পর that বসবে সুতরাং উত্তর- b",
+   "source": "শাঃবিঃপ্রঃবিঃ D, ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0068-95",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The sceneries of Chittagong are better than Dhaka.",
+    "The sceneries of Chittagong are better than that of Dhaka.",
+    "The scenery of Chittagong is better than that of Dhaka.",
+    "The sceneries of Chittagong is better than Dhaka."
+   ],
+   "answer": "The scenery of Chittagong is better than that of Dhaka.",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণালয়ের/বিভাগের প্রশাসনিক কর্মকর্তা (সাধারণ)- ১৮/১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0069-96",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which one is the indefinite pronoun?",
+   "options": [
+    "myself",
+    "they",
+    "who",
+    "anybody"
+   ],
+   "answer": "anybody",
+   "explanation": "",
+   "source": "প্রা. সহ. শিক্ষক ১৮ (স্থগিত ১৮) ১৪ জেলা",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0069-97",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "I didn’t buy ---- in the end.",
+   "options": [
+    "nothing",
+    "something",
+    "everybody",
+    "anything"
+   ],
+   "answer": "anything",
+   "explanation": "",
+   "source": "জঃবিঃ (B) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0069-98",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "The party was a disaster. There --- there.",
+   "options": [
+    "wasn’t nobody",
+    "was anybody",
+    "was nobody",
+    "was somebody"
+   ],
+   "answer": "was nobody",
+   "explanation": "পার্টিতে সমস্যা ছিলো- তাই এখানে কেউ ছিলো না। এরূপ যুক্তিতে নাবোধক অর্থে was nobody উত্তর।",
+   "source": "বিভিন্ন মন্ত্রণালয়ের প্রশাসনিক কর্মকতার্ (মুক্তিযোদ্ধা কোটা)-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0069-99",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "She was fastidious that --- of the three houses were to her liking.",
+   "options": [
+    "neither",
+    "either",
+    "none",
+    "no one"
+   ],
+   "answer": "none",
+   "explanation": "either, neither, no one এর পর verb singular হয়। none of এর পরবতীর্ noun অনুসারে verb বসে। বাক্যে were আছে, আর বাক্যে none বসালে houses অনুসারে were সঠিক হয় তাই উত্তর none",
+   "source": "জাঃবিঃ ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0069-100",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "It’s partly finished. There is ----- left.",
+   "options": [
+    "nothing",
+    "everything",
+    "anything",
+    "something"
+   ],
+   "answer": "something",
+   "explanation": "“আংশিক শেষ হয়েছে। আর কিছুটা বাকি আছে।” এরূপ অর্থ প্রদানে অর্থগত দিক থেকে সঠিক উত্তর- d [এরূপ আরো অনেক বাক্যের বাংলা অনুবাদে পারদর্শি হতে চাইলে- বাংলা বাক্যর অনুবাদ করার দুর্দান্ত কৌশল নিয়ে, Expert - Translation Rules বইটা পড়তে পারেন]",
+   "source": "ঢাঃবিঃ (খ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0069-101",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "I could not buy anything because---of the shop was open.",
+   "options": [
+    "all",
+    "no one",
+    "none",
+    "nothing"
+   ],
+   "answer": "none",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ০১-০২ , রাঃবিঃ (D) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0069-102",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "It was so dark that the security guard could not see ----.",
+   "options": [
+    "nobody",
+    "somebody",
+    "anyone",
+    "none"
+   ],
+   "answer": "anyone",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0070-103",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which of the following sentences is correct?",
+   "options": [
+    "One of my friends are lawyers.",
+    "One of my friend is a lawyer.",
+    "One of my friends is a lawyer.",
+    "One of my friends are a lawyer."
+   ],
+   "answer": "One of my friends is a lawyer.",
+   "explanation": "",
+   "source": "১৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২",
+   "confidence": "high",
+   "bcs": 16
+  },
+  {
+   "id": "expert-ch05-0070-104",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "At least one of the students --- full marks every time.",
+   "options": [
+    "get",
+    "are getting",
+    "gets",
+    "have got"
+   ],
+   "answer": "gets",
+   "explanation": "One of বাক্যের Subject হলে, এরপর Plural Noun/ Pronoun হয়, কিন্তু Verb টি Singular হয়। e.g. I like it. Avoid it. Start it. Enjoy it.",
+   "source": "কারিগরি শিক্ষা অধি. (বিভিন্ন পদ) ২০ আগস্ট ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0070-105",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "He is one of the honest ---- in our society.",
+   "options": [
+    "man",
+    "mans",
+    "men",
+    "mens"
+   ],
+   "answer": "men",
+   "explanation": "",
+   "source": "ঢাঃবিঃ অধিভুক্ত ৭ কলেজ (বিজ্ঞান অনুষদ) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0070-106",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Last year, one of the major --- load shedding.",
+   "options": [
+    "problems",
+    "is",
+    "problem",
+    "was"
+   ],
+   "answer": "problem",
+   "explanation": "a ও c নিয়মানুসারে দুটোই সঠিক কিন্তু বাক্যে last আছে বিধায় past tense হবে, তাই Ans: c ।",
+   "source": "চঃবিঃ (D) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0070-108",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which of the following sentence is correct?",
+   "options": [
+    "One of my brothers are a doctor.",
+    "One of my brothers is a doctor.",
+    "One of my brothers is doctor.",
+    "One of my brother is a doctor."
+   ],
+   "answer": "One of my brothers is a doctor.",
+   "explanation": "one of + plural noun/pronoun কিন্তু এর পর singular verb ব্যবহৃত হয়। option- c ভুল কারণ doctor এর আগে article নাই।",
+   "source": "প্রাথমিক বিদ্যালয় সহ. শিক্ষক (চতুর্থ ধা প) ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0070-109",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which one is correct?",
+   "options": [
+    "One of my cousins are a doctor.",
+    "One of my cousin is a doctor.",
+    "One of my cousins is a doctor.",
+    "One of my cousin are a doctor."
+   ],
+   "answer": "One of my cousins is a doctor.",
+   "explanation": "",
+   "source": "বাংলাদেশ টেলি বিজ্ঞান আধিকারিক (গ্রেড-২) -০৬, জঃবিঃ (D) ১১-১২ , ইঃবিঃ (H) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0070-110",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "One of the problems are extremely easy to solve.",
+    "One of the problem is extremely easy to solve.",
+    "One of the problems is extremely easy to solve.",
+    "One of the problems are extremely easy to solve. বাক্যের বাংলা: সমস্যাগুলোর একটি সমাধান করা"
+   ],
+   "answer": "One of the problems is extremely easy to solve.",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (C) ১০-১১, ইঃবিঃ (B) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0070-111",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "One of the major--- load shedding. (অন্যতম একটি প্রধান সমস্যা হচ্ছে বিদুূ্যৎ বিভ্রাট)",
+   "options": [
+    "problems",
+    "are",
+    "problem",
+    "is"
+   ],
+   "answer": "problem",
+   "explanation": "",
+   "source": "চঃবিঃ (D) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0071-112",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Who, Which, What are ---",
+   "options": [
+    "interrogative pronoun",
+    "both a and c",
+    "relative pronoun",
+    "demonstrative pronoun"
+   ],
+   "answer": "both a and c",
+   "explanation": "",
+   "source": "বাংলাদেশ কোস্ট গার্ড ও কৃষি প্রশিক্ষণ একাডেমীর নার্স এবং ফায়ার সার্ভিস অ্যান্ড সিভিল ডিফেন্স-এর ফোরম্যান ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0071-114",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Who, Which, What are-",
+   "options": [
+    "Demonstrative pronoun",
+    "Relative pronoun",
+    "Indefinite pronoun",
+    "Reflexive pronoun"
+   ],
+   "answer": "Relative pronoun",
+   "explanation": "",
+   "source": "১২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৩",
+   "confidence": "high",
+   "bcs": 12
+  },
+  {
+   "id": "expert-ch05-0071-116",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "The underlined word ‘Sheela works for company that makes furniture’ is- ( শিলা একটি কম্পানির জন্য কাজ করে যেটি আসবাবপত্র ˆতরি করে )",
+   "options": [
+    "a demonstrative pronoun",
+    "distributive pronoun",
+    "a relative pronoun",
+    "a Personal Pronoun"
+   ],
+   "answer": "a relative pronoun",
+   "explanation": "",
+   "source": "Southeast Bank Ltd. Trainee officer ১৮, মৎস্য অধিদপ্তরের অফিস সহ.-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0072-117",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "‘Whoever violates the rule shall be punished’ Here whoever is-",
+   "options": [
+    "a demonstrative pronoun",
+    "a compound relative pronoun",
+    "a distributive pronoun",
+    "a personal pronoun"
+   ],
+   "answer": "a compound relative pronoun",
+   "explanation": "",
+   "source": "অগ্রনী ব্যাংক SO(C) -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0072-119",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "I have read the book --- you lent me.",
+   "options": [
+    "that",
+    "whom",
+    "whose",
+    "what"
+   ],
+   "answer": "that",
+   "explanation": "স্পর্শনীয় বস্তুবাচক পূর্বপদের পাশে that/which বসে এবং যে কোন বিষয়/অস্পর্শনীয় পূর্বপদের পাশে what বসে। এখানে পূর্বপদ( book ) বস্তুবাচক তাই উত্তর- that; তবে that না থাকলে which হতে পারে।",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৪",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch05-0072-120",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The man that said that was a fool.",
+    "The man whom said that was a fool.",
+    "The man who said that was a fool.",
+    "The man which said was a fool."
+   ],
+   "answer": "The man who said that was a fool.",
+   "explanation": "",
+   "source": "১০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৪",
+   "confidence": "high",
+   "bcs": 10
+  },
+  {
+   "id": "expert-ch05-0072-121",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "‘I play the violin, --- musical instrument do you play?’",
+   "options": [
+    "which",
+    "how",
+    "what",
+    "None"
+   ],
+   "answer": "which",
+   "explanation": "বাক্যে Whoever একাই দুটি verb (violates, shall be punished) এর subject এর কাজ করায় একে compound relative pronoun বলা যায়।",
+   "source": "এই নিয়ম থেকে কমন: জাঃবিঃ ( C ১) ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0072-118",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "It is I who am to blame. the underlined word is-",
+   "options": [
+    "Demonstrative",
+    "Relative",
+    "Reflexive",
+    "reciprocal"
+   ],
+   "answer": "Relative",
+   "explanation": "",
+   "source": "তুলা উন্নয়ন কর্মকতার্ -৯৭, বেঃরোঃবিঃ (C) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0072-122",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "There are many reasons --- people make friends.",
+   "options": [
+    "why",
+    "for",
+    "as",
+    "although"
+   ],
+   "answer": "why",
+   "explanation": "",
+   "source": "বঃবিঃ (Unit- B : ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0072-123",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "It is I who is to blame.",
+    "It is I who am to blame. ( আমিই দোষী )",
+    "It is I who are to blame.",
+    "It is me who are to blame."
+   ],
+   "answer": "It is I who am to blame. ( আমিই দোষী )",
+   "explanation": "",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রনালয়ের উপ-সহকারী প্রকৌশলী (সিভিল)-১৯, রাঃবিঃ ০৪-০৫ , ০৭-০৮, ইঃবিঃ (G) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0073-125",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Joe is one of the boys who --- on time.",
+   "options": [
+    "is",
+    "are",
+    "does",
+    "were"
+   ],
+   "answer": "are",
+   "explanation": "one of the boys + who + verb plural হয়। আর the one of the boys + who + verb singular হয়। তাই are সঠিক উত্তর। বাক্যটি Joe is the one of the boys হলে who এর পরে is হতো।",
+   "source": "বিভিন্ন মন্ত্রণালয়ের উপ-সহকারী প্রকৌশলী (সিভিল) ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0073-126",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "The horse --- was hit by the car was only slightly hurt.",
+   "options": [
+    "what",
+    "which",
+    "who",
+    "whom"
+   ],
+   "answer": "which",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ (B) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0073-127",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "We got into a bus. It was full of people. Find the connecting word.",
+   "options": [
+    "who",
+    "which",
+    "and",
+    "what"
+   ],
+   "answer": "which",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0073-131",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "My uncle has three sons, --- work in the same office.",
+   "options": [
+    "All of them",
+    "Who all",
+    "They all",
+    "all of whom"
+   ],
+   "answer": "all of whom",
+   "explanation": "",
+   "source": "১৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৫",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch05-0073-128",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "I know a man. The man has a wooden leg. Find the connecting word.",
+   "options": [
+    "who",
+    "which",
+    "that",
+    "what"
+   ],
+   "answer": "who",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0073-129",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Leap years, --- have 366 days, contain an extra day in February.",
+   "options": [
+    "that",
+    "when",
+    "where",
+    "which"
+   ],
+   "answer": "which",
+   "explanation": "বাক্যে Years শব্দটি দ্বারা নির্দিষ্ট সময় না বুঝিয়ে বরং একটি বিষয়কে বোঝাচ্ছে বিধায় RP হিসেবে Which হবে।",
+   "source": "ঢাঃ বিঃ ( D ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0073-130",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Do you know anyone --- could help me fix my computer?",
+   "options": [
+    "where",
+    "which",
+    "who",
+    "whose"
+   ],
+   "answer": "who",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ (B) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0073-132",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "I know the boy --- is there.",
+   "options": [
+    "whom",
+    "who",
+    "which",
+    "that one"
+   ],
+   "answer": "who",
+   "explanation": "main verb এর পর “the boy” কে subject হিসাবে গণ্য করা যাবে না। এটি object ( এ বাক্যে 2 টি verb (know, is) 1 টি subject-(I) So Ans: who)",
+   "source": "রাঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0074-133",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Tell me --- that.",
+   "options": [
+    "whom told you",
+    "that told you",
+    "who told you",
+    "told you"
+   ],
+   "answer": "who told you",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৬",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch05-0074-136",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "I want such boys --- will be able to do this.",
+   "options": [
+    "which",
+    "who",
+    "that",
+    "whose"
+   ],
+   "answer": "who",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় প্রধান শিক্ষক -১৯৯৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0074-137",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Charlie Chaplin was a comedian --- was the best known for his work in silent movies.",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "what"
+   ],
+   "answer": "who",
+   "explanation": "",
+   "source": "সম্ভাব্য প্রশ্ন - BARRON’S TOEFL, P-১৩৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0074-138",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "--- among you are from class XII? (তোমাদের মধ্যে কারা দ্বাদশ শ্রেণীর?)",
+   "options": [
+    "who",
+    "which",
+    "whom",
+    "whose"
+   ],
+   "answer": "who",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণালে য়র উপ-সহকারী প্রকৌশলী (সিভিল) -১৯, বেসাম. বিমান কতৃর্. (Inspector) ১০ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0074-139",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "The teachers --- challenge us are the ones we remember.",
+   "options": [
+    "which",
+    "whose",
+    "whom",
+    "who"
+   ],
+   "answer": "who",
+   "explanation": "বাক্যে মোট subject আছে ২টি যথা- The teachers এবং we; অন্যদিকে বাক্যে মোট verb আছে ৩টি যথা- challenge, are এবং remember; সুতরাং সম্পূর্ণ বাক্যে একটি Subject কম আছে বিধায় subject এর অভাব পূরণ করতে who বসবে।",
+   "source": "জঃবিঃ (D) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0074-140",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Choose the appropriate pronoun: Any of you ---- may take it; I don’t care.",
+   "options": [
+    "which",
+    "what",
+    "who",
+    "whom"
+   ],
+   "answer": "who",
+   "explanation": "",
+   "source": "বাংলাদেশ প্রতিযোগিতা কমিশনের বিভিন্ন পদ ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0074-141",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Rahim found a laptop in the classroom, but could not determine --- it belonged to.",
+   "options": [
+    "who is",
+    "whose",
+    "who’s",
+    "who"
+   ],
+   "answer": "who",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (A) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0074-142",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Please vote for the member --- has done the most for our village.",
+   "options": [
+    "whom you believe",
+    "who you believed",
+    "that you believe",
+    "who you believe"
+   ],
+   "answer": "who you believe",
+   "explanation": "একটি বাক্যে verb এর subject কম থাকলে who বসে। আবার দেখুন বাক্যটি present tense তাই উত্তর- d Our Youtube Channel: যুক্ত হতে ক্লিক করুন https://www.youtube.com/c/ExpertEnglishA",
+   "source": "জনতা ব্যাংক AEO- ১১ , জাঃকঃকাঃনঃইঃবিঃ (ঘ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0075-143",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "I met a person --- I never saw earlier. (বাংলাদেশ জুট মিল অফিসার-১৭, Rupali Bank (Officer)-10 ) It was I --- he wanted to sing too.",
+   "options": [
+    "who",
+    "whom",
+    "which",
+    "that"
+   ],
+   "answer": "whom",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (৩য় ধা প) ১৯, সেট নম্বর: ৩৬৯৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0075-145",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "The children studied in a classroom --- windows were never opened. (22 nd BCS) Have you met the boy --- father is a Major in the army.",
+   "options": [
+    "that",
+    "which",
+    "where",
+    "whose"
+   ],
+   "answer": "whose",
+   "explanation": "",
+   "source": "জঃবিঃ (D) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0075-149",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "--- Nannu is a good cricketer is known to all.",
+   "options": [
+    "Our",
+    "Which",
+    "Therefore",
+    "That"
+   ],
+   "answer": "That",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ৯৯-০০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0075-144",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "The specialist --- you want to meet is available only on Thursdays.",
+   "options": [
+    "whose",
+    "who",
+    "whom",
+    "which"
+   ],
+   "answer": "whom",
+   "explanation": "",
+   "source": "Pubali Bank Ltd. Junior Officer -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0075-147",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Give the clothes to --- needs them.",
+   "options": [
+    "who",
+    "whomever",
+    "whoever",
+    "whom"
+   ],
+   "answer": "whoever",
+   "explanation": "",
+   "source": "জঃবিঃ (D) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0075-148",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "I don’t know --- book/ dress it is . ( আমি জানি না বইটি/ পোশাকটি কার )",
+   "options": [
+    "which",
+    "of which",
+    "of whom",
+    "whose"
+   ],
+   "answer": "whose",
+   "explanation": "",
+   "source": "চঃবিঃ (E) ০৭-০৮, রাঃবিঃ ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0075-150",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "--- man is mortal is a universal truth.",
+   "options": [
+    "which",
+    "That",
+    "What",
+    "This"
+   ],
+   "answer": "That",
+   "explanation": "",
+   "source": "DPF সহকারী লাইব্রেরিয়ান কাম ক্যাটালাগার কাম হিসাবরক্ষক-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0076-152",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which word is an example of a distributive pronoun ?",
+   "options": [
+    "such",
+    "either",
+    "that",
+    "any"
+   ],
+   "answer": "either",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0076-153",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Each of the sons followed --- father’s trade. ( পুত্রদের প্রত্যেকে তার বাবার আদর্শ অনুসরণ করে )",
+   "options": [
+    "their",
+    "her",
+    "whose",
+    "his"
+   ],
+   "answer": "his",
+   "explanation": "",
+   "source": "৩৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮",
+   "confidence": "high",
+   "bcs": 33
+  },
+  {
+   "id": "expert-ch05-0076-154",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Neither of the boys was present. Here the word ‘neither’ is-",
+   "options": [
+    "A reciprocal pronoun",
+    "a distributive pronoun",
+    "a demonstrative pronoun",
+    "a relative pronoun"
+   ],
+   "answer": "a distributive pronoun",
+   "explanation": "",
+   "source": "এই নিয়ম থেকে কমন: ঢাঃবিঃ অধিভুক্ত সরকারী ৭ কলেজ বিজ্ঞান ইউনিট ১৯-২০; এই নিয়মে হুবহু কমন প্রশ্ন: মাঃভাঃবিঃপ্রঃবিঃ (D) সেট ১, ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0076-155",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Either of the --- to blame for the damage. ক ি করুন",
+   "options": [
+    "three girls",
+    "three girls have",
+    "two girls are",
+    "two girls is"
+   ],
+   "answer": "two girls is",
+   "explanation": "",
+   "source": "চঃবিঃ (D) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0076-156",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Each member of the large family ---- his own set of priorities.",
+   "options": [
+    "has",
+    "is",
+    "have",
+    "are"
+   ],
+   "answer": "has",
+   "explanation": "বড় পরিবারে প্রত্যেক সদস্যের নিজস্ব অগ্রধিকার আছে। এরূপ অর্থ দিতে উত্তর is না হয়ে has হবে।",
+   "source": "ঢাঃ বিঃ ( D) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0076-157",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "I had two eggs for breakfast and --- of them was fresh.",
+   "options": [
+    "neither",
+    "either",
+    "both",
+    "not one"
+   ],
+   "answer": "neither",
+   "explanation": "উত্তর- a; ( সকালের নাস্তার জন্য আমার দুইটি ডিম ছিলো এবং দুইটির কোনটিই ভালো ছিলো না ) মূল প্রশ্নে verb– was না থেকে were থাকলে উত্তর হতো both; আর মূল প্রশ্নে but থাকলে উত্তর হতো either তখন বাক্যে বিপরীত ধারণা দিতো এভাবে: ‘‘ ( সকালের নাস্তার জন্য আমার দুইটি ডিম ছিলো কিন্তু দুইটির একটি ভালো ছিলো ) ” বি.দ্র: উপরের প্রশ্নটিই ইতিবাচক অর্থে অনেক লেখকের মতে Either কেও উত্তর হিসেবে গ্রহণ করা যাবে।",
+   "source": "ঢাঃবিঃ (D) ০২-০৩ , রাঃবিঃ (মার্কোটং) ০৯- ১০ , যঃবিঃপ্রঃবিঃ B ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0077-161",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "They fought with one another. Here “one another” is –",
+   "options": [
+    "Personal pronoun",
+    "Relative pronoun",
+    "Indefinite pronoun",
+    "Reciprocal pronoun"
+   ],
+   "answer": "Reciprocal pronoun",
+   "explanation": "",
+   "source": "রাঃবিঃ ( G, অ-বিজ্ঞা ন) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0077-166",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "The doctor is a friend of mine.",
+   "options": [
+    "Pronoun",
+    "noun",
+    "adjective",
+    "adverb"
+   ],
+   "answer": "Pronoun",
+   "explanation": "",
+   "source": "রাঃবিঃ (E , জোড়) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0077-162",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Double stars orbit -------. করুন",
+   "options": [
+    "each to the other",
+    "each other",
+    "each other one",
+    "other each"
+   ],
+   "answer": "each other",
+   "explanation": "",
+   "source": "সম্ভাব্য প্রশ্ন - BARRON’S ক ি TOEFL, Model-৭, Section-২, Q-১১, P-৪৮৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0077-163",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Identify the correct sentence.",
+   "options": [
+    "The family members love to each other.",
+    "The family members love away each other .",
+    "The family members love between each other.",
+    "The family members love each other."
+   ],
+   "answer": "The family members love each other.",
+   "explanation": "অপশনগুলোতে one another না থাকায় উত্তর each other করা হয়েছে-",
+   "source": "রাঃবিঃ ( B ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0077-164",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "They two love each other. It is an example of ---",
+   "options": [
+    "Personal pronoun",
+    "Relative pronoun",
+    "Indefinite pronoun",
+    "Reciprocal pronoun"
+   ],
+   "answer": "Reciprocal pronoun",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃঃ (F) ১৪-১৫, ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0077-165",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Everyone in the group shook hands with ---.",
+   "options": [
+    "one other",
+    "them selves",
+    "each one other",
+    "each other"
+   ],
+   "answer": "each other",
+   "explanation": "অপশনে one another নেই তাই উত্তর করা হয়েছে each other । /বাক্য থেকে pronoun চেনার উপায় কি? : 1. Pronoun সাধারণত verb এর এর পর The doctor is a friend of mine. এর পূর্বে বসলে তা Pronoun হয়। যেমন:",
+   "source": "গ্যাস ফিল্ড বাখরাবাদ (সহ. ব্যাব.) ১৬ অক্টো. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0077-167",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "The underlined word- Nothing can ruin him.",
+   "options": [
+    "Pronoun",
+    "noun",
+    "adjective",
+    "adverb"
+   ],
+   "answer": "Pronoun",
+   "explanation": "",
+   "source": "রাঃবিঃ (মার্কেটিং) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0078-168",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "The underlined word- Few know where he is. (ইঃবিঃ (D) ০৮-০৯, (B) ০৯-১০) Neither of the two flowers has fragrance.",
+   "options": [
+    "Pronoun",
+    "noun",
+    "adjective",
+    "adverb"
+   ],
+   "answer": "Pronoun",
+   "explanation": "",
+   "source": "বশেমুরবিপবি (B) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0078-170",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "One should be careful about --- duty.",
+   "options": [
+    "her",
+    "his",
+    "the",
+    "one’s"
+   ],
+   "answer": "one’s",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch05-0078-171",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Fill in the blank: ‘Each of the ladies told --- own story’?",
+   "options": [
+    "its",
+    "her",
+    "their",
+    "hers"
+   ],
+   "answer": "her",
+   "explanation": "",
+   "source": "নাসিং ও মিড. সিনি. নার্স. (২৮ জানু. ২১)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0078-172",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Everyone of you should do --- duty.",
+   "options": [
+    "his",
+    "their",
+    "your",
+    "one’s"
+   ],
+   "answer": "your",
+   "explanation": "",
+   "source": "রাঃবিঃ (B-Law) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0078-169",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "The underlined word- Some are born genius. (রাঃবিঃ (E- বিজোর) ১৩-১৪) Either of the two girls will be awarded.",
+   "options": [
+    "Pronoun",
+    "noun",
+    "adjective",
+    "adverb"
+   ],
+   "answer": "Pronoun",
+   "explanation": "",
+   "source": "জাঃবিঃ (IB A ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0078-175",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Neither of the two men wants --- son educated.",
+   "options": [
+    "their",
+    "his",
+    "them",
+    "its"
+   ],
+   "answer": "his",
+   "explanation": "",
+   "source": "সোনালী ব্যাংক so -১৪, জাঃকঃকাঃনঃইঃবিঃ (ক) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0078-177",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Each of the workers has done --- job. ( কর্মীদের প্রত্যেকে তার কাজ সম্পন্ন করেছে )",
+   "options": [
+    "his",
+    "their",
+    "them",
+    "himself"
+   ],
+   "answer": "his",
+   "explanation": "",
+   "source": "জঃবিঃ B ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0078-178",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "One should take care of --- health.",
+   "options": [
+    "his",
+    "their",
+    "one’s",
+    "ones"
+   ],
+   "answer": "one’s",
+   "explanation": "",
+   "source": "কন্ট্রোলার জেনারেল ডিফেন্স ফাইন্যান্স-এর কাযার্য়ের অধীন জুনিয়র অডিটর-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0079-179",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "To fill the gap ‘The child cried for --- mother. ( বাচ্চাটি তার মায়ের জন্য কান্না করলো)",
+   "options": [
+    "his",
+    "her",
+    "its",
+    "their"
+   ],
+   "answer": "its",
+   "explanation": "",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রনালয়ের প্রত্নতত্ত্ব অধিদপ্তরের এস্টিমেটর -১৯, ডাক অধিদপ্তরের বিল্ডিং ওভারশিয়ার ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0079-180",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "A baby learns the meaning of words as - -- are spoken by others and later uses -- -- in sentences.",
+   "options": [
+    "their, they",
+    "they, them",
+    "they, it",
+    "it, them"
+   ],
+   "answer": "they, them",
+   "explanation": "words noun এর পরিবর্তে they, them বসেছে : বাক্যের বাংলা: একটি শিশু শব্দসমূহের অর্থ শিখে যাতে সেগুলো বা শব্দগুলো দ্বারা অন্যের সাথে কথা বলে এবং পরবতীর্তে বাক্যে ব্যবহার করে )",
+   "source": "চঃবিঃ (E) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0079-181",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "An elephant --- vigorously when it is overheated.",
+   "options": [
+    "flapping it ears",
+    "it ears flap",
+    "flaps its ears",
+    "ears flap it"
+   ],
+   "answer": "flaps its ears",
+   "explanation": "",
+   "source": "জাঃবিঃ (অর্থনীতি) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0079-182",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "The committee has met and ---.",
+   "options": [
+    "they have reached a decision",
+    "has formulated themselves some opinions",
+    "took their decision",
+    "it has reached a decision"
+   ],
+   "answer": "it has reached a decision",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (C) ০৫- ০৬ , শাঃবিঃপ্রঃবিঃ (B) ০৮-০৯ , পাঃবিঃপ্রঃবিঃ (A) ০৯-১০ , বেঃরোঃবিঃ (B) ১০-১১ , রাঃবিঃ ( মার্কেটিং) ০৪-০৫,০৭-০৮, ১৪-১৫, ব্যবস্থাপনা ০৭-০৮, ( F- অবিজ্ঞান ১৪-১৫, যঃবিঃপ্রঃবিঃ (D) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0079-183",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "The horse fell and broke --- legs. ( ঘোড়াটি পড়ে গেলো এবং তার পা ভেঙ্গে গেল ) (NSI এর অফিস অ্যাসিসটেন্ট-১৭ ) The dog ate ---- meat.",
+   "options": [
+    "its",
+    "it",
+    "it's",
+    "his"
+   ],
+   "answer": "its",
+   "explanation": "",
+   "source": "জঃবিঃ (খ) ১০-১১, পাসর্পোট অ্যান্ড ইমিগ্রেশন সহকারী পরিচালক-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0079-184",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "A student should be careful about --- duty.",
+   "options": [
+    "his",
+    "one’s",
+    "all",
+    "the"
+   ],
+   "answer": "his",
+   "explanation": "",
+   "source": "রাঃবিঃ (রাষ্ট্রবিজ্ঞা ন) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0079-185",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Although sunlight is white, --- is actually a combination of all the colors of the spectrum.",
+   "options": [
+    "that it",
+    "because it",
+    "it",
+    "he"
+   ],
+   "answer": "it",
+   "explanation": "sunlight এর পরিবর্তে It বসবে; আবার বাক্যে নতুন করে conjunction এর প্রয়োজন নেই। তাই উ: c;",
+   "source": "Modhumoti Bank Ltd. probationary Officer (PO) ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0079-187",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "The committee decided to defer ---- meeting for a month.",
+   "options": [
+    "Their",
+    "its",
+    "them",
+    "his"
+   ],
+   "answer": "its",
+   "explanation": "",
+   "source": "জাঃবিঃ ( B ) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0080-188",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "One of the two students is studying to be a doctor but --- wants to architect.",
+   "options": [
+    "other",
+    "another",
+    "the other",
+    "other one"
+   ],
+   "answer": "the other",
+   "explanation": "",
+   "source": "শাঃবিঃপ্রঃবিঃ (B) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0080-189",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Of the two new teachers , one is experienced and ---.",
+   "options": [
+    "the others are not.",
+    "another is inexperiebced",
+    "the other is not",
+    "other lacks experience"
+   ],
+   "answer": "the other is not",
+   "explanation": "",
+   "source": "জাঃবিঃ (E ৩ ) ১৩-১৪, পাঃবিঃপ্রঃবিঃ ( C ) ১৩-১৪, চঃবিঃ ( B ) ০২-০৩, (B ৮ ) ১২-১৩, জাঃকঃকাঃনঃইঃবিঃ ( ক ) ১৫- ১৬, ১৬-১৭, রাঃবিঃ ( ম্যানেজমেন্ট ) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0080-193",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Because the first pair of pants did not fit properly , he asked for----. ( ১ম প্যান্টটি ভালভাবে মানানসই হয়নি তাই সে অন্য একটি চাইলো )",
+   "options": [
+    "another pants",
+    "other pants",
+    "the other ones",
+    "another one"
+   ],
+   "answer": "another one",
+   "explanation": "",
+   "source": "BRDB (Assistant officer)-০৬ , বঃবিঃ (D , Ad , English) ১৩-১৪, চঃবিঃ (C ১ ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0080-190",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "There are three kinds of solar eclipses: one is total , another is annular , and----.",
+   "options": [
+    "the another is partial",
+    "the partial is other",
+    "other is partial",
+    "the other is partial"
+   ],
+   "answer": "the other is partial",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( A ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0080-191",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "I have two brothers. One is older than I and --- younger.",
+   "options": [
+    "other is",
+    "the other is",
+    "another is",
+    "another"
+   ],
+   "answer": "the other is",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ ( ক ) ১৫-১৬, ১৬ - ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0080-192",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Of the two new teachers, one is experienced but ----.",
+   "options": [
+    "the others are not",
+    "the other is not",
+    "another was not",
+    "the other not"
+   ],
+   "answer": "the other is not",
+   "explanation": "",
+   "source": "চঃবিঃ ( B ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0080-194",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "To understand it is one thing , to teach it is quite ---. ( কিছু বুঝা এক বিষয় আর কিছু শিখানো অন্য বিষয় )",
+   "options": [
+    "the another",
+    "another",
+    "the other",
+    "other"
+   ],
+   "answer": "another",
+   "explanation": "",
+   "source": "খুঃবিঃ ( জীববিজ্ঞান) ১২-১৩, রাঃবিঃ (F- জোড় ) ১৪-১৫, বেঃরোঃবিঃ (A) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0081-195",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "In which type of sentences a relative pronoun joins two clauses.",
+   "options": [
+    "simple",
+    "complex",
+    "compound",
+    "interrogative"
+   ],
+   "answer": "complex",
+   "explanation": "",
+   "source": "রাঃবিঃ (Law) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0081-196",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "A few of the eight boys got a prize.",
+    "Each of the eight boys got a prize.",
+    "Every of the eight boys got a prize.",
+    "All the eight boys got a prize."
+   ],
+   "answer": "Each of the eight boys got a prize.",
+   "explanation": "",
+   "source": "খুঃবিঃ ( জীব বিজ্ঞান স্কুল ) ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0081-197",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "When a man tended to know how I had got --- contact number, I told him that I was given it by a relative of-------.",
+   "options": [
+    "him, him",
+    "his, him",
+    "him, his",
+    "his, his"
+   ],
+   "answer": "his, his",
+   "explanation": "উত্তরের ১ম his হলো possessive adj. আর ২য় ( his= relative) হলো possessive pronoun",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (F) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0081-198",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Which of the following sentence is correct?",
+   "options": [
+    "Any of the three pen will do.",
+    "Any of the three pens will do.",
+    "Either of the three pen will do.",
+    "Either of the three pens will do."
+   ],
+   "answer": "Any of the three pens will do.",
+   "explanation": "",
+   "source": "রাঃবিঃ (A ৫ ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch05-0081-199",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "One of my bags were stolen from the shop.",
+    "One of my bags was stolen from the shop.",
+    "One of my bag were stolen from the shop .",
+    "One of my bag was stolen from the shop. দোকান হতে আমার একটি ব্যাগ চুরি হলো"
+   ],
+   "answer": "One of my bags was stolen from the shop.",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৩",
+   "confidence": "high"
+  }
+ ]
+}

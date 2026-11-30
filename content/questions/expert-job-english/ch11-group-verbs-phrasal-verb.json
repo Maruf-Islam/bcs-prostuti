@@ -1,0 +1,4292 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch11",
+ "questions": [
+  {
+   "id": "expert-ch11-0166-01",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "‘Hand out’ এর শুদ্ধ বাংলা পরিভাষা-",
+   "options": [
+    "হস্তপত্র",
+    "জ্ঞাপনপত্র",
+    "তথ্যপত্র",
+    "প্রচারপত্র"
+   ],
+   "answer": "জ্ঞাপনপত্র",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৮",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-ch11-0166-02",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Your shoes --- before entering the mosque.",
+   "options": [
+    "put out",
+    "put off",
+    "put away",
+    "put on"
+   ],
+   "answer": "put off",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৮",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch11-0166-03",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The tree has been blown --- by the storm.",
+   "options": [
+    "away",
+    "up",
+    "off",
+    "out"
+   ],
+   "answer": "away",
+   "explanation": "উত্তর হবে মূলত down কিন্তু তার option নেই, তাই উত্তর (a)",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৮",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch11-0166-04",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The lights have been blown --- by the strong wind.",
+   "options": [
+    "out",
+    "away",
+    "up",
+    "off"
+   ],
+   "answer": "out",
+   "explanation": "",
+   "source": "২১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৮",
+   "confidence": "high",
+   "bcs": 21
+  },
+  {
+   "id": "expert-ch11-0166-05",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He was driving in a busy street when his car broke ---.",
+   "options": [
+    "out",
+    "off",
+    "in",
+    "down"
+   ],
+   "answer": "down",
+   "explanation": "",
+   "source": "১৮তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৮",
+   "confidence": "high",
+   "bcs": 18
+  },
+  {
+   "id": "expert-ch11-0166-06",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "As he was talking, he suddenly broke -- -, saying ‘That’s a lie!’ ( যখন সে কথা বলছিলো সে হঠাৎ বলে উঠল ইহা মিথ্যা! )",
+   "options": [
+    "off",
+    "in",
+    "down",
+    "into"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৮",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-ch11-0166-07",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The Second World War broke --- in September , 1939.",
+   "options": [
+    "thorough",
+    "away",
+    "out",
+    "in"
+   ],
+   "answer": "out",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৮",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch11-0166-08",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Trees have --- off their leaves.",
+   "options": [
+    "thrown",
+    "fallen",
+    "cast",
+    "put"
+   ],
+   "answer": "cast",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৮",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch11-0167-09",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "They had to call --- the match as the ground was wet. ( মাঠ ভেজা থাকার কারণে-ম্যাচ বাতিল )",
+   "options": [
+    "on",
+    "off",
+    "in",
+    "up"
+   ],
+   "answer": "off",
+   "explanation": "",
+   "source": "২৯তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৯",
+   "confidence": "high",
+   "bcs": 29
+  },
+  {
+   "id": "expert-ch11-0167-10",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Luna has cut --- her budget. ( লুনা তার বাজেট কমিয়েছে )",
+   "options": [
+    "at",
+    "with",
+    "down",
+    "out"
+   ],
+   "answer": "down",
+   "explanation": "",
+   "source": "২৫তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৯",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch11-0167-11",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The man died --- overeating. ( সে অতিরিক্ত খেয়ে মারা গেল )",
+   "options": [
+    "by",
+    "for",
+    "of",
+    "from"
+   ],
+   "answer": "from",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৯",
+   "confidence": "high",
+   "bcs": 27
+  },
+  {
+   "id": "expert-ch11-0167-12",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "“To do away with” means-",
+   "options": [
+    "to repeat",
+    "to start",
+    "to get rid of",
+    "to drive off"
+   ],
+   "answer": "to get rid of",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৯",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch11-0167-13",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Bashir gets --- well with his colleagues.",
+   "options": [
+    "on",
+    "upon",
+    "for",
+    "at"
+   ],
+   "answer": "on",
+   "explanation": "",
+   "source": "১৩তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৯",
+   "confidence": "high",
+   "bcs": 13
+  },
+  {
+   "id": "expert-ch11-0167-14",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The government gave --- the demands of the people.",
+   "options": [
+    "in to",
+    "in",
+    "to",
+    "over to"
+   ],
+   "answer": "in to",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৯",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch11-0167-15",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "In spite of my requests, he did not ---.",
+   "options": [
+    "give in",
+    "fall in",
+    "get off",
+    "give forth"
+   ],
+   "answer": "give in",
+   "explanation": "",
+   "source": "২২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৯",
+   "confidence": "high",
+   "bcs": 22
+  },
+  {
+   "id": "expert-ch11-0167-17",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The rich should not look down --- the poor.",
+   "options": [
+    "at",
+    "for",
+    "towards",
+    "upon"
+   ],
+   "answer": "upon",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৯",
+   "confidence": "high",
+   "bcs": 27
+  },
+  {
+   "id": "expert-ch11-0167-18",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Can you look --- a word in your dictionary.",
+   "options": [
+    "on",
+    "up",
+    "to",
+    "for"
+   ],
+   "answer": "up",
+   "explanation": "",
+   "source": "৫ th BCS (Written)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0167-19",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Which one a correct sentence? ( কাঠ হতে কাগজ ˆতরি হয় )",
+   "options": [
+    "Paper is made from wood.",
+    "Paper is made of wood.",
+    "Paper is made by wood.",
+    "Paper is made on wood."
+   ],
+   "answer": "Paper is made from wood.",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৯",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch11-0167-20",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The team is --- eleven players.",
+   "options": [
+    "made of",
+    "made up of",
+    "made up",
+    "made"
+   ],
+   "answer": "made up of",
+   "explanation": "সংখ্যাবাচক কোন কিছুর সমন্বয়ে কোন দল গঠন করা বুঝাতে make up of বসে তাই উত্তর- b Pass থেকে ১ টি প্রশ্ন",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৯",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch11-0167-21",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "“Pass away” means-",
+   "options": [
+    "disappear",
+    "die",
+    "erase",
+    "fall"
+   ],
+   "answer": "die",
+   "explanation": "",
+   "source": "৩৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৯",
+   "confidence": "high",
+   "bcs": 33
+  },
+  {
+   "id": "expert-ch11-0167-22",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "While living in poverty , the poet had to --- a great deal of sufferings.",
+   "options": [
+    "see through",
+    "put up with",
+    "pass by",
+    "fall back"
+   ],
+   "answer": "put up with",
+   "explanation": "",
+   "source": "৩১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৯",
+   "confidence": "high",
+   "bcs": 31
+  },
+  {
+   "id": "expert-ch11-0167-23",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "It is too difficult to “tolerate” bad temper for long. Here tolerate means-",
+   "options": [
+    "cope up with",
+    "put up with",
+    "stand up for",
+    "pull on with"
+   ],
+   "answer": "put up with",
+   "explanation": "",
+   "source": "১৩, ১৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৯",
+   "confidence": "high",
+   "bcs": 14
+  },
+  {
+   "id": "expert-ch11-0167-24",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "When they had their first child, they put --- large sum for his education.",
+   "options": [
+    "on",
+    "into",
+    "aside",
+    "up"
+   ],
+   "answer": "aside",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫৯",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch11-0168-25",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The idiom ‘put up with’ means-",
+   "options": [
+    "stay together",
+    "tolerate",
+    "keep trust",
+    "protect"
+   ],
+   "answer": "tolerate",
+   "explanation": "",
+   "source": "৩৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬০",
+   "confidence": "high",
+   "bcs": 33
+  },
+  {
+   "id": "expert-ch11-0168-26",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "---your shoes before entering the mosque.",
+   "options": [
+    "put out",
+    "put off",
+    "put away",
+    "put on"
+   ],
+   "answer": "put off",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬০",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch11-0168-27",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The English took them for Egyptians- means",
+   "options": [
+    "The English considered them to be Egyptians.",
+    "The English took them to Egyptians.",
+    "The English were take in by the Egyptians.",
+    "The English brought them as far to Egyptians."
+   ],
+   "answer": "The English considered them to be Egyptians.",
+   "explanation": "ইংরেজরা তাদের কে মিশরীয় বলে পরিচয় দেয়/ বিবেচনা করে। Clue: take for – গণ্য করা/ বিবেচনা করা Group verb/Phrasal verb: যে সকল verb এর সাথে Group verb/Phrasal verb বলা হয়। যেমন: put out অর্থ নিভিয়ে ফেলা; আবার Advanced Learning: শুধু preposition দ্বারা prepositional verb বলা হয়। যেমন: away with যার অর্থ বয়ে নিয়ে যাওয়া।",
+   "source": "২১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬০",
+   "confidence": "high",
+   "bcs": 21
+  },
+  {
+   "id": "expert-ch11-0168-01",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Which one is a phrasal prepositional verb ?",
+   "options": [
+    "Be up",
+    "put on",
+    "look at",
+    "away with"
+   ],
+   "answer": "away with",
+   "explanation": "away with - বয়ে নিয়ে যাওয়া। Group verb/ Phrasal verb অধিকাংশের কাছে মুখস্থ অধ্যায়গুলোর মধ্যে group verb হলো সবচেয়ে কঠিন এবং বিরক্তিকর মনে হয়। কিন্তু এগুলোও মনে রাখার বিশেষ কৌশল আছে। এই কৌশল দিয়ে আমি নিজেও মনে রাখি। নিজেকে ১০ দিনের কমিটমেন্ট দিয়ে শুরু করেন। কৌশলগুলো অনুসরণ করেন। ফলাফল ভালো না আসলে আমাকে যা খুশি তাই",
+   "source": "প্রতিরক্ষা মন্ত্রণাঃ সিভিলিয়ান স্টাফ অফিসার এবং সহঃ পরিঃ-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0168-28",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He went to the airport to see --- her uncle.",
+   "options": [
+    "away",
+    "off",
+    "fly",
+    "ride"
+   ],
+   "answer": "off",
+   "explanation": "",
+   "source": "১৭তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬০",
+   "confidence": "high",
+   "bcs": 17
+  },
+  {
+   "id": "expert-ch11-0168-29",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He took her --- a spy. ( সে তাকে গুপ্তচর/ গোয়েন্দা মনে করেছিল)",
+   "options": [
+    "with",
+    "like",
+    "for",
+    "about"
+   ],
+   "answer": "for",
+   "explanation": "",
+   "source": "২৯তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬০",
+   "confidence": "high",
+   "bcs": 29
+  },
+  {
+   "id": "expert-ch11-0168-30",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The captain left the boat, because it ----.",
+   "options": [
+    "turned down",
+    "turned up",
+    "turned over",
+    "turned bottom"
+   ],
+   "answer": "turned over",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬০",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch11-0168-02",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Put out the lamp. Here “Put out” is a -",
+   "options": [
+    "group verb",
+    "participle verb",
+    "preposition",
+    "gerund"
+   ],
+   "answer": "group verb",
+   "explanation": "",
+   "source": "ইঃবিঃ (বি) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0169-03",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I need to find some chemical that will -- -- the weeds in the garden.",
+   "options": [
+    "keep off",
+    "keep out",
+    "keep down",
+    "keep on"
+   ],
+   "answer": "keep down",
+   "explanation": "আমার কিছু ঔষদ দরকার যা বাগানের আগাছা দমিয়ে রাখতে পারে।",
+   "source": "চঃবিঃ (D) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0169-06",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Your shoes --- before entering the mosque.",
+   "options": [
+    "put out",
+    "put off",
+    "put away",
+    "put on"
+   ],
+   "answer": "put off",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬১",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch11-0170-07",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I acted --- your suggestion. (আমি তোমার পরামর্শ অনুসারে কাজ করলাম)",
+   "options": [
+    "with",
+    "up to",
+    "to",
+    "by"
+   ],
+   "answer": "up to",
+   "explanation": "",
+   "source": "খুঃবিঃ (Bio-School) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0170-09",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "What does the group verb “Act on” means-",
+   "options": [
+    "tell over",
+    "tell upon",
+    "tell of",
+    "turn up"
+   ],
+   "answer": "tell upon",
+   "explanation": "",
+   "source": "ইঃবিঃ (G) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0170-10",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "“On behalf of” means- ( কারো পক্ষে কথা বলা)",
+   "options": [
+    "Act for",
+    "Act upon",
+    "Act to",
+    "Act on"
+   ],
+   "answer": "Act for",
+   "explanation": "",
+   "source": "পাসপোর্ট ও ইামগ্রেশন অধিদপ্তরের সহকারী পরিচালক-০৭, নার্সিং সেবা অধিদপ্তরের মিডওয়াইফ-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0170-11",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The lawyer acts --- the clients . ( আইনজীবীরা তার মক্কেলের পক্ষে কথা বলে )",
+   "options": [
+    "of",
+    "for",
+    "against",
+    "on"
+   ],
+   "answer": "for",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0170-13",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Instead of “Confirm” we can say-",
+   "options": [
+    "Bear out",
+    "Bear on",
+    "Bear to",
+    "Bear off"
+   ],
+   "answer": "Bear out",
+   "explanation": "",
+   "source": "ডাক ও টেলিযোগাযোগ মন্ত্রণা. হিসাবরক্ষক কর্মকতার্-০৪, কুঃবিঃ (A) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0171-15",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The tree has been blown -- by the storm.",
+   "options": [
+    "away",
+    "up",
+    "off",
+    "out"
+   ],
+   "answer": "away",
+   "explanation": "উত্তর হবে মূলত down কিন্তু তার option নেই, তাই উত্তর (A)",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৩",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch11-0171-16",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The storm blew --- many trees during Sidr.",
+   "options": [
+    "down",
+    "up",
+    "out",
+    "off"
+   ],
+   "answer": "down",
+   "explanation": "",
+   "source": "খুঃবিঃ ( জীব বিজ্ঞান স্কুল) ১৬-১৭ , ইঃবিঃ (B) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0171-17",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He blew out the match. ( সে দিয়াশলাইটি নিভিয়ে ফেলল )",
+   "options": [
+    "caught up",
+    "ignore",
+    "kicked",
+    "extinguished"
+   ],
+   "answer": "extinguished",
+   "explanation": "",
+   "source": "পেট্রোবাংলার উচ্চমান সহকারী-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0171-18",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The engine blows --- carbon dioxide . ( ইঞ্জিনটি কার্বন-ডাই-অক্রাইড ধোয়া নির্গত করে )",
+   "options": [
+    "away",
+    "off",
+    "out",
+    "up"
+   ],
+   "answer": "off",
+   "explanation": "",
+   "source": "পিএসসির সহকারী পরিচালক-০৪, রাঃবিঃ ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0171-19",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Terrorist often use bombs to --- building and other king of property.",
+   "options": [
+    "blow-in",
+    "blow up",
+    "push",
+    "fall over"
+   ],
+   "answer": "blow up",
+   "explanation": "Blow up something অর্থ বিস্ফোরক ব্যবহার কোন কিছু ধ্বংস করা বা উড়িয়ে দেওয়া।",
+   "source": "প্রতিরক্ষা মন্ত্রণালয়ের প্রধান প্রশাসনিক কর্মকতার্র কাযার্লয়ের সহকারী পরিচালক -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0171-20",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The lights have been blown --- by the strong wind.",
+   "options": [
+    "out",
+    "away",
+    "up",
+    "off"
+   ],
+   "answer": "out",
+   "explanation": "Blow out – বায়ু প্রবাহের ফলে নিভে যাওয়া বুঝায়। blow up – বিস্ফোরক দ্রব্য ব্যবহারের মাধমে কোনো কিছু উড়িয়ে দেওয়া। blow off – কোনো কিছু থেকে কোনো কিছু নির্গত হওয়া। blow away – উড়িয়ে নেওয়া অর্থে ব্যবহৃত হয়। https://www.facebook.com/expertalim/ Practice ( শুন্যস্থানে কি বসবে চিন্তা করে করে পড়তে হবে ) The thief broke --- from the prison. Your health broke --- for hard work. Any one should not break --- our conversation . The thief broke--the house at midnight. The teacher broke -- in the middle of his speech. 24 Break out spread suddenly , হঠাৎ ছড়িয়ে পড়া 25 Break through get through by force , জোর করে সরিয়ে দেওয়া 26 Break up বন্ধ হওয়া/ close / stop 27 Break with quarrel , ঝগড়া করা 28 Break forth হঠাৎ প্রবেশ করা -BCS , ব্যাংক , PSC",
+   "source": "২১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৩",
+   "confidence": "high",
+   "bcs": 21
+  },
+  {
+   "id": "expert-ch11-0172-21",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Hard labour has --- him. বাক্যটির শূন্যস্থানে কোনটি বসবে?",
+   "options": [
+    "broken down",
+    "broken on",
+    "broken out",
+    "broken up"
+   ],
+   "answer": "broken down",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক-৯৫, রাঃবিঃ (I) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0172-22",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He was driving in a busy street when his car broke ---.",
+   "options": [
+    "out",
+    "off",
+    "in",
+    "down"
+   ],
+   "answer": "down",
+   "explanation": "",
+   "source": "১৮তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৪",
+   "confidence": "high",
+   "bcs": 18
+  },
+  {
+   "id": "expert-ch11-0172-23",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The old man was very week. His health broke --- under the pressure of work.",
+   "options": [
+    "down",
+    "upon",
+    "trough",
+    "away"
+   ],
+   "answer": "down",
+   "explanation": "",
+   "source": "১৫ তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুলপর্যায়- ২) -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0172-24",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Fill in the blank: As he was talking, he suddenly broke ---, saying ‘That’s a lie!’ ( যখন সে কথা বলছিলো সে হঠাৎ বলে উঠল ইহা মিথ্যা )",
+   "options": [
+    "off",
+    "in",
+    "down",
+    "into"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৪",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-ch11-0172-26",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The Second World War broke --- in September , 1939.",
+   "options": [
+    "thorough",
+    "away",
+    "out",
+    "in"
+   ],
+   "answer": "out",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৪",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch11-0172-29",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "It’s impolite to break --- when someone else is talking. (কারও কথার মাঝে কথা বলা হচ্ছে অভদ্রতা)",
+   "options": [
+    "in",
+    "on",
+    "into",
+    "off"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "শ্রম পরিদপ্তরে শ্রম পরিচালক-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0172-30",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "W hich one gives the meaning “outbreak”? { outbreak/break out- প্রাদুর্ভাব ছড়িয়ে পড়া}",
+   "options": [
+    "Break out",
+    "Break into",
+    "Break up",
+    "Break down"
+   ],
+   "answer": "Break out",
+   "explanation": "",
+   "source": "মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তরের উচ্চমান সহকারী-১৩, সড়ক ও জনপথ অধিদপ্তরের উপ-সহকারী প্রকৌশলী-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0172-31",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The --- of swine Flu is not so threatening in Bangladesh.",
+   "options": [
+    "break up",
+    "outbreak",
+    "up breaking",
+    "break out"
+   ],
+   "answer": "outbreak",
+   "explanation": "",
+   "source": "বাংলাদেশ পরিসংখ্যান এসিস্টেন্ট অফি.-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0173-33",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "“Bring through” means- ( আরোগ্য লাভ করা )",
+   "options": [
+    "cure",
+    "publish",
+    "rare",
+    "reduce"
+   ],
+   "answer": "cure",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ (D) ২০১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0173-34",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "His aunt brought him --- when his parents died.",
+   "options": [
+    "grown",
+    "up",
+    "over",
+    "off"
+   ],
+   "answer": "up",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ৯৯-০০, ০৮-০৯, চঃবিঃ (C) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0173-39",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "They burst then --- tears at the sad news.",
+   "options": [
+    "into",
+    "to",
+    "over",
+    "for"
+   ],
+   "answer": "into",
+   "explanation": "",
+   "source": "উপজেলা সমাজসেবা অফিসার-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0173-37",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The timely rain --- good crops. ( সময়মত বৃষ্টি ভাল ফসল উৎপন্ন করে )",
+   "options": [
+    "brings upon",
+    "brings forth",
+    "brings off",
+    "brings about"
+   ],
+   "answer": "brings forth",
+   "explanation": "",
+   "source": "পল্লী সঞ্চয় ব্যাংক (ক্যাশ অফিসার) -১৮, চঃবিঃ (E) ১০-১১, কুঃবিঃ (E-Unit): ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0173-40",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The widow then burst --- tears at the sad news.",
+   "options": [
+    "into",
+    "to",
+    "over",
+    "for"
+   ],
+   "answer": "into",
+   "explanation": "",
+   "source": "উপজেলা সমাজসেবা অফিসার-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0174-41",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Trees have --- off their leaves.",
+   "options": [
+    "thrown",
+    "fallen",
+    "cast",
+    "put"
+   ],
+   "answer": "cast",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৬",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch11-0174-42",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Trees have ---- their leaves.",
+   "options": [
+    "cast off",
+    "cast with",
+    "cast over",
+    "cast on"
+   ],
+   "answer": "cast off",
+   "explanation": "",
+   "source": "খুঃবিঃ (বিজ্ঞান প্রকৌশলী ও প্রযুক্তিবিদ্যা স্কুল) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0174-43",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Find the correct sentence.",
+   "options": [
+    "He casted his vote for you.",
+    "He cast his vote for you. সে তার ভোটটা তোমার",
+    "He caste his vote for you. জন্য দিল।",
+    "He cost his vote for you."
+   ],
+   "answer": "He cast his vote for you. সে তার ভোটটা তোমার",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (C) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0174-44",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "She has cast her old friend ---.",
+   "options": [
+    "inside",
+    "aside",
+    "outside",
+    "away"
+   ],
+   "answer": "aside",
+   "explanation": "",
+   "source": "নির্বাচন কমিশন সচিবালয় প্রশাসনিক কর্মকর্তা-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0174-45",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "As soon as he became rich, he cast --- his old friends. ( সে ধনি হওয়া মাত্র তার পুরাতন বন্ধুদের দুরে সরিয়ে রাখলো )",
+   "options": [
+    "off",
+    "aside",
+    "down",
+    "along"
+   ],
+   "answer": "aside",
+   "explanation": "",
+   "source": "কারিগরী শিক্ষা অধিদপ্তর(চিফ ইন্সপেক্টর)-০৩ , ঢাঃবিঃ (D) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0174-49",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He called --- me yesterday. ( সে গতকাল আমার সাথে দেখা করেছিলো )",
+   "options": [
+    "at",
+    "on",
+    "with",
+    "to"
+   ],
+   "answer": "on",
+   "explanation": "",
+   "source": "শ্রম ও কর্মসংস্থান মন্ত্র. সহ. প্রধান পরিদর্শক-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0174-50",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I want to call ---- you ---- your office. ( আমি তোমার সাথে তোমার অফিসে দেখা করতে চা ন)",
+   "options": [
+    "for, to",
+    "in, of",
+    "on, at",
+    "on, of"
+   ],
+   "answer": "on, at",
+   "explanation": "",
+   "source": "খুঃবি (B) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0174-51",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I called for his explanation. Here ‘call for’ means: ( আমি তার ব্যাখ্যা চাইলাম )",
+   "options": [
+    "summoned",
+    "draw forth",
+    "demanded",
+    "asked"
+   ],
+   "answer": "demanded",
+   "explanation": "",
+   "source": "সহকারী পরিকল্পনা অফিসার-১২, জাতীয় রাজস্ব বোর্ডের সহকারী রাজস্ব কর্মকর্তা-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0174-52",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The garments workers called --- the strike. ( পোশাক শ্রমিকেরা ধর্মঘট তুলে নিল )",
+   "options": [
+    "out",
+    "in",
+    "on",
+    "off"
+   ],
+   "answer": "off",
+   "explanation": "",
+   "source": "রাঃবিঃ ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0175-53",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I called --- his address on the computer. ( আমি কম্পিউটার হতে তার ঠিকানাটি স্বরণ করলাম/ দেখে নিলাম )",
+   "options": [
+    "on",
+    "after",
+    "up",
+    "for"
+   ],
+   "answer": "up",
+   "explanation": "",
+   "source": "নিবার্চন কমিশন সচিবালয়ে প্রশাসনিক কর্মকতার্ ও ব্যক্তিগত অফিসার-০৪, ইঃবিঃ ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0175-57",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Instead of “Continue” which word may be used-",
+   "options": [
+    "carry on",
+    "carry out",
+    "carry off",
+    "carry away"
+   ],
+   "answer": "carry on",
+   "explanation": "",
+   "source": "সহকারী পরিচালক (পাসপোর্ট অ্যান্ড ইমিগ্রেশ ন) -০৩, সহকারী জজ-০৭, সহকারী রাজস্ব কর্মকতার্-১৫, পরিবার কল্যাণ পরিদর্শিকা প্রশিক্ষণার্থী-১৫, রাঃবিঃ ( G) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0175-60",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "They were all walking too fast and I found it difficult to ---.",
+   "options": [
+    "catch up",
+    "catch on",
+    "hold on",
+    "hold up"
+   ],
+   "answer": "catch up",
+   "explanation": "",
+   "source": "চঃবিঃ (D) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0175-55",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "We asked him to --- a doctor . ( আমরা তাকে ডাক্তার ডেকে পাঠাতে বললাম )",
+   "options": [
+    "call out",
+    "call for",
+    "call in",
+    "call on"
+   ],
+   "answer": "call in",
+   "explanation": "",
+   "source": "যঃবিঃপ্রঃবিঃ ১৯-২০, ইঃবিঃ (B) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0175-58",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He wants to carry --- the wishes of his parents.",
+   "options": [
+    "away",
+    "on",
+    "through",
+    "out"
+   ],
+   "answer": "out",
+   "explanation": "",
+   "source": "সোশ্যাল ইসলামী ব্যাংক লি. (অফিসার)-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0175-59",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Your plan looks good; it’s time to carry it out. What does ‘carry out’ mean here? ( তোমার পরিকল্পনা ভালো মনে হচ্ছে/হয়। (তা ই এখনই এটা বাস্তবায়নের সময়)",
+   "options": [
+    "apply",
+    "design",
+    "implement",
+    "instrument"
+   ],
+   "answer": "implement",
+   "explanation": "Catch up (with somebody)- পিছনে থেকে এগিয়ে এসে সহগামীর নাগাল ধরা। https://www.youtube.com/c/ExpertEnglishA Sl. Come Pre. Meaning 59 Come about happen , ঘটা 60 Come across meet , দেখতে পাওয়া/ দেখানো 61 Come along follow , অনুসরণ করা 62 Come at come up within the reach of , নাগাল পাওয়া 63 Come by get , পাওয়া 64 Come down decrease , কমে যাওয়া 65 Come down on অধিক সমালোচনা করা 66 Come of to be born , জন্মগ্রহণ করা 67 Come off take place , সম্পন্ন হওয়া 68 Come out be known , প্রকাশিত হওয়া 69 Come out প্রকাশ পাওয়া 70 Come round recover , আরোগ্য লাভ করা 71 Come to amount to , পরিমাণ হওয়া 72 Come under অধীন হওয়া বা শিকার হওয়া 73 Come up হাজির হওয়া/জন্মগ্রহন করা/ উদিত হওয়া 74 Come up with চিন্তা করা",
+   "source": "খুঃবিঃ (L) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0176-63",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "First impressions are important because / how you --- initially can be as important as what you say.",
+   "options": [
+    "come by",
+    "come back",
+    "come out",
+    "come across"
+   ],
+   "answer": "come across",
+   "explanation": "come across- দেখতে পাওয়া/ দেখা দেওয়া; তাছাড়া come by- নাগাল পাওয়া, come back- ফিরে আসা, come out- প্রকাশিত হওয়া।",
+   "source": "প্রতিরক্ষা মন্ত্রণা প্রধান প্রশাসনিক কর্মকতার্র কাযার্লয়ের সহ. পরি. ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0176-64",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "His new book will come --- next week.",
+   "options": [
+    "in",
+    "after",
+    "out",
+    "on"
+   ],
+   "answer": "out",
+   "explanation": "",
+   "source": "শ্রম পরিদপ্তরের সহকারী শ্রম পরিচালক-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0176-65",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "How did you come by that cheque?",
+   "options": [
+    "collect",
+    "obtain",
+    "steal",
+    "show"
+   ],
+   "answer": "obtain",
+   "explanation": "come by অর্থ অর্জন করা; পাওয়া অর্থাৎ obtain । come by অথবা obtain যোগে বাক্যগুলোর অর্থ: সুন্দর কোটটি/ঐ চেকটি/ দামী ঘড়িটি তুমি কীভাবে পেলে?",
+   "source": "বাংলাদেশ কৃষি উন্নয়ন কর্পোরেশনের সহ. প্রশা. কর্মকতার্-১৭, তিতাস গ্যাস ট্রান্সমিশন অ্যান্ড ি ডষ্ট্রিবিউশন কোম্পানি লি. এর সহ. ব্যবস্থাপক (অ্যাকাউন্টস)- ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0176-66",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "How did the accident--? ( দুর্ঘটনাটি কিভাবে ঘটলো? )",
+   "options": [
+    "come across",
+    "come down",
+    "come to",
+    "come about"
+   ],
+   "answer": "come about",
+   "explanation": "",
+   "source": "হাঃদাঃবিঃপ্রঃবিঃ (E) ১৪-১৫ , জাঃকঃকাঃনঃইঃবিঃ ( ক ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0176-67",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The patient will come --- soon.",
+   "options": [
+    "in",
+    "off",
+    "round",
+    "by"
+   ],
+   "answer": "round",
+   "explanation": "",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রনালয়ের প্রত্নতত্ত্ব অধিদপ্তরের এস্টিমেটর -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0176-68",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The patient will --- soon.",
+   "options": [
+    "come in",
+    "come off",
+    "come round",
+    "come by"
+   ],
+   "answer": "come round",
+   "explanation": "",
+   "source": "জাতীয় সংসদ সচিবালয়ে সহকারী পরি.-০৬, ১০ম শিক্ষক নিবন্ধন-১৪, জাঃকঃকাঃনঃইঃবিঃ C ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0177-69",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Which one bears the meaning ‘happen to meet ( সাক্ষাত ঘটা )’?",
+   "options": [
+    "Come across",
+    "Come round",
+    "Come up",
+    "Come out"
+   ],
+   "answer": "Come across",
+   "explanation": "",
+   "source": "উপজেলা পরিসংখ্যান কর্মকর্তা-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0177-71",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The company came --- strong criticism from the public.",
+   "options": [
+    "under",
+    "from",
+    "into",
+    "onto"
+   ],
+   "answer": "under",
+   "explanation": "came under- অধীন হওয়া/শিকার হওয়া। বাক্যের অর্থ: কোম্পানিটি জনগণের কড়া সমালোচনার শিকার হলো Sl. Cut Pre. Meaning Practice 75 Cut down কেটে ফেলা He cut --- the tree with an axe. 76 Cut down কোন কিছুর উপর ব্যয় Cut --- on drinking/ smoking/traffic noise. on কমানো/ কিছু কমানো I am trying to cut --- caffeine/coffee/tea/salt. 77 Cut down Reduce, কমানো The doctor advised me to cut --- my working hours. 78 Cut in কথার মাঝে কথা বলা He kept cut --- on our conversation. 79 Cut off Die, মারা যাওয়া He was cut --- in the prime of life. 80 Cut off Separate, বিচ্ছিন্ন It was a remote village, cut -- from the rest of the world. 81 Cut up মর্মাহত হওয়া He was cut --- by your criticism. Remind: বাক্যের অর্থ বুঝে বুঝে পড়তে হবে, যদি সত্যিকার অর্থেই",
+   "source": "NU ( মানবিক) ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0177-75",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The farmer cut --- the tree with an axe.",
+   "options": [
+    "down",
+    "off",
+    "out",
+    "at"
+   ],
+   "answer": "down",
+   "explanation": "",
+   "source": "নির্বাচন কমিশন সচিবালয় (উচ্চমান সহকারী)-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0177-72",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "‘To come out’ means-",
+   "options": [
+    "to become visible ( দৃশ্যমান হওয়া )",
+    "to walk into the stage",
+    "to move towards",
+    "to return to one’s normal state"
+   ],
+   "answer": "to become visible ( দৃশ্যমান হওয়া )",
+   "explanation": "",
+   "source": "কারা তত্ত্বাবধায়ক (স্বরাষ্ট্র মন্ত্রণালয়)-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0177-73",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I expect that Selim will come round in a week. here ‘come round’ means",
+   "options": [
+    "come back",
+    "complete the tour",
+    "recover",
+    "get married"
+   ],
+   "answer": "recover",
+   "explanation": "",
+   "source": "Rupali Bank (Officer)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0177-74",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "How did you come by your lost watch? Here ‘come by’ means-",
+   "options": [
+    "quicken",
+    "get",
+    "mend",
+    "lose"
+   ],
+   "answer": "get",
+   "explanation": "come by অর্থ- পাওয়া, অনুরূপভাবে get অর্থ- পাওয়া। ( শুন্যস্থানে কি বসবে চিন্তা করে করে পড়তে হবে ) group verb মনে রাখতে চান। A at B with C down D out Ans:c",
+   "source": "১৪তম শিক্ষক নিবন্ধন ও প্রত্যায়ন পরীক্ষা (স্কুল/সমপযার্য়)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0177-78",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Luna has cut --- her budget. ( লুনা তার বাজেট কমিয়েছে )",
+   "options": [
+    "at",
+    "with",
+    "down",
+    "out"
+   ],
+   "answer": "down",
+   "explanation": "",
+   "source": "২৫তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬৯",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch11-0178-80",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The man died --- overeating. ( সে অতিরিক্ত খেয়ে মারা গেল )",
+   "options": [
+    "by",
+    "for",
+    "of",
+    "from"
+   ],
+   "answer": "from",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭০",
+   "confidence": "high",
+   "bcs": 27
+  },
+  {
+   "id": "expert-ch11-0178-81",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He died --- suicide/ poison. ( সে আত্মহত্যা করে মারা গেল/ সে আত্মহত্যা করল )",
+   "options": [
+    "with",
+    "to",
+    "on",
+    "by"
+   ],
+   "answer": "by",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭০",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch11-0178-82",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Cattle --- in the village.",
+   "options": [
+    "died off",
+    "died away",
+    "died down",
+    "died out"
+   ],
+   "answer": "died off",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (ডি) সেট -এ/সি , ১৯- ২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0178-83",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "He died of poison.",
+    "He died by over eating.",
+    "He died from cholera.",
+    "He died for his country."
+   ],
+   "answer": "He died for his country.",
+   "explanation": "A কোন বিষক্রিয়া থেকে মারা গেলে- from, B অতিরিক্ত খেয়ে মারা গেলে- from, C রোগে মারা গেলে- of, D দেশের জন্য মারা গেলে- for বসে, তাই সঠিক উত্তর- d । https://www.facebook.com/expertalim/ Practice ( শুন্যস্থানে কি বসবে চিন্তা করে করে পড়তে হবে ) He died --- diarrhea/ illness/ hunger/ cancer/ famine ( দূর্ভিক্ষ )/ heart failure. He died --- his country. [ ভালো কাজের জন্য মৃতু্য ] মারা যাওয়া : He died --- over eating/ He died --- suicide/ poison/ accident/ knife/ hanging ( ফঁাসিতে ঝুলে )/ pestilence( মহামারী / violence. Dinosaurs died --- millions of year ago. My uncle died --- harness( কর্মরত )/ sleep/ peach ( শান্তিতে )/ poverty/ battle. People died --- in the village. The storm/fire/ finally died --- . The sound died --- in the distance. [রাঃবিঃ ০৮-০৯]",
+   "source": "মেডিকেল ভর্তি পরীক্ষা ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0178-84",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "She/ He died --- her/his country. ( সে তা দেশের জন্য মারা গেল )",
+   "options": [
+    "in",
+    "on",
+    "to",
+    "for"
+   ],
+   "answer": "for",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক-১২, ইসলামী ব্যাংক (ফিল্ড অফিসার)-১৬, রাঃবিঃ (আই ন) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0178-85",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He died --- an accident.",
+   "options": [
+    "of",
+    "by",
+    "for",
+    "from"
+   ],
+   "answer": "by",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ (ডি) , (সেট:১) , ১৯- ২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0178-86",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He died --- hunger. ( সে ক্ষুধায়/অনাহারে মারা গেল )",
+   "options": [
+    "from",
+    "of",
+    "in",
+    "at"
+   ],
+   "answer": "of",
+   "explanation": "",
+   "source": "পুবালী ব্যাংক অফিসার)-০০, রাঃবিঃ ১০-১১ , যঃবিঃপ্রঃবিঃ (B) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0178-87",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He died --- over exercise/ overwork/ injury.",
+   "options": [
+    "by",
+    "for",
+    "from",
+    "over"
+   ],
+   "answer": "from",
+   "explanation": "",
+   "source": "জাতীয় সংসদ সচিবালয় সহকারী পরিচালক-০৬, জাঃবিঃ (D) ১২-১৩ , প্রধানমন্ত্রীর কার্যালয়ে পারসোনাল অফিসার-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0178-88",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The old man/ boy/ patient/ he died ----- cancer/ heart attack/ fever/ illness/ malaria/ diarrhea.",
+   "options": [
+    "for",
+    "from",
+    "of",
+    "by"
+   ],
+   "answer": "of",
+   "explanation": "",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রনালয়ের প্রত্নতত্ত্ব অধিদপ্তরের এস্টিমেটর -১৯, তথ্য মন্ত্রণালয়ের অধীনে টেলিভিশন প্রকৌশলী (গ্রেড-২)-০৪, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (রাজশাহী বিভাগ)-০৫, প্রাথমিক শিক্ষা অধিদপ্তরের হিসাব সহকারী-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0179-89",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The noise of the car died --- in the distance.",
+   "options": [
+    "away",
+    "down",
+    "off",
+    "for"
+   ],
+   "answer": "away",
+   "explanation": "",
+   "source": "শ্রম পরিদপ্তরের প্রভাষক-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0179-91",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "“To do away with” means-",
+   "options": [
+    "to repeat",
+    "to start",
+    "to get rid of",
+    "to drive off"
+   ],
+   "answer": "to get rid of",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭১",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch11-0179-95",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Instead of eating at home, we decided to ---.",
+   "options": [
+    "eat up",
+    "launch out",
+    "eat out",
+    "meal out"
+   ],
+   "answer": "eat out",
+   "explanation": "",
+   "source": "বঃবিঃ (B) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0179-96",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I couldn’t find a hotel and ---- sleeping on the bench at the station.",
+   "options": [
+    "ended up",
+    "blew up",
+    "cleaned up",
+    "broke up"
+   ],
+   "answer": "ended up",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ ( A ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0180-97",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "They fell --- retreating army and routed them.",
+   "options": [
+    "on",
+    "down",
+    "off",
+    "out"
+   ],
+   "answer": "on",
+   "explanation": "",
+   "source": "সমাজ কল্যাণ মন্ত্রণালয়ে উপসহকারী পরিচালক-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0180-98",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Not a word fell --- his lips. ( তার মুখ থেকে একটি কথাও বের হলো না )",
+   "options": [
+    "at",
+    "of",
+    "through",
+    "from"
+   ],
+   "answer": "from",
+   "explanation": "",
+   "source": "পিএসসির সহকারী পরিচালক-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0180-100",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He fell --- the roof of his house and has been in bed --- the last two weeks. ( সে তার বাসার ছাদ থেকে পড়ে গেছে এবং গত দুই সপ্তাহ ধরে বিছানায় আছে )",
+   "options": [
+    "of , from",
+    "for , from",
+    "off , for",
+    "of , since"
+   ],
+   "answer": "off , for",
+   "explanation": "",
+   "source": "জঃবিঃ (C) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0180-101",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He fell --- his bike. ( সে তার বাইক হতে হঠাৎ পড়ে গেল )",
+   "options": [
+    "upon",
+    "from",
+    "of",
+    "off"
+   ],
+   "answer": "off",
+   "explanation": "",
+   "source": "পরিবেশ অধিদপ্তরের ফিল্ড ইনভেস্টিগেটর-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0180-102",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Instead of “deteriorate” ( হ্রাস পাওয়া ) we can say-",
+   "options": [
+    "Fall off",
+    "Fall away",
+    "Fall back",
+    "Fall under"
+   ],
+   "answer": "Fall off",
+   "explanation": "",
+   "source": "রাঃবিঃ ( লোক প্রশাসন) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0181-103",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Bashir gets --- well with his colleagues.",
+   "options": [
+    "on",
+    "upon",
+    "for",
+    "at"
+   ],
+   "answer": "on",
+   "explanation": "",
+   "source": "১৩তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৩",
+   "confidence": "high",
+   "bcs": 13
+  },
+  {
+   "id": "expert-ch11-0181-104",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "‘Get over’ means- (অতিক্রম করা)",
+   "options": [
+    "proceed",
+    "overcome",
+    "disclose",
+    "send"
+   ],
+   "answer": "overcome",
+   "explanation": "Get over একটি group verb- এর অর্থ কাটিয়ে ওঠা। overcome অর্থও কাটিয়ে ওঠা। সুতরাং উ: (B)",
+   "source": "পররাষ্ট্র মন্ত্রণালয়ের সহকারী সাইফার কর্মকতার্ -২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0181-105",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He was shattered but after some time he thought that he must --- the shock.",
+   "options": [
+    "get over",
+    "jump over",
+    "live over",
+    "leave over"
+   ],
+   "answer": "get over",
+   "explanation": "সে ভেঙ্গে চুর্ণবিচুর্ণ হয়েছিলো কিন্তু কিছু সময় পর সে চিন্তা করলো যে অবশ্যই সমস্য কাটিয়ে উঠবে।",
+   "source": "রাঃবিঃ (law) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0181-106",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He is a very difficult person to get ---. ( মিশুক হওয়ার ক্ষেত্রে সে খুব কঠিন ব্যক্তি )",
+   "options": [
+    "on with",
+    "in with",
+    "up with",
+    "out with"
+   ],
+   "answer": "in with",
+   "explanation": "",
+   "source": "চঃবিঃ (C ৩ ) ১৬-১৭, চট্টগ্রাম ভেটেরেনারি এন্ড এ্যনিম্যাল সাইন্স বিশ্ববিদ্যালয় ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0181-107",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Our teacher told us to --- our work quietly.",
+   "options": [
+    "come up with",
+    "put up with",
+    "run out of",
+    "get on with"
+   ],
+   "answer": "get on with",
+   "explanation": "",
+   "source": "চঃবিঃ (B) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0181-108",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He got --- his illness in two seeks.",
+   "options": [
+    "on",
+    "by",
+    "with",
+    "over"
+   ],
+   "answer": "over",
+   "explanation": "",
+   "source": "বাংলাদেশ ডাক বিভাগ মেট্রোপলিটন সার্কেল) পরিদর্শক-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0181-109",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The bus came and I got ---. ( বাস আসল এবং আমি বাসে উঠলাম )",
+   "options": [
+    "on",
+    "in",
+    "inside",
+    "over"
+   ],
+   "answer": "on",
+   "explanation": "",
+   "source": "শাঃবিঃপ্রঃবিঃ ( A ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0181-111",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "She was very ill but now she’s got --- it. ( সে খুব অসুস্থ ছিল কিন্তু এখন সুস্থ হয়েছে )",
+   "options": [
+    "off",
+    "over",
+    "out of",
+    "away with"
+   ],
+   "answer": "over",
+   "explanation": "",
+   "source": "চঃবিঃ (D) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0182-112",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Which word below can replace the following phrase “went down”?",
+   "options": [
+    "Broke",
+    "Collapsed",
+    "Shattered",
+    "Splintered"
+   ],
+   "answer": "Collapsed",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ (বিজনেস স্ট্যাডিজ অনুষদ) ১১-১২, শ্রম অধিদপ্তরে জনশক্তি, কর্মসঅংস্থান ও প্রশিক্ষণ বু্যরো উপ-সহকারী পরিচালক-০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0182-113",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I went --- great sufferings. ( আমি চরম দুঃখ কষ্ট ভোগ করলাম/সহ্য করলাম )",
+   "options": [
+    "on",
+    "for",
+    "through",
+    "with"
+   ],
+   "answer": "through",
+   "explanation": "",
+   "source": "৮ম প্রভাষক নিবন্ধন-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0182-114",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Hardly had he entered the room than the electricity----.",
+   "options": [
+    "went off",
+    "went of",
+    "went away",
+    "went out"
+   ],
+   "answer": "went out",
+   "explanation": "",
+   "source": "৮ম বেসরকারী প্রভাষক নিবন্ধন-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0182-115",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I shall --- the letter soon. ( আমি শীঘ্রই চিঠিটি পড়ব )",
+   "options": [
+    "go over",
+    "go out",
+    "go through",
+    "go on"
+   ],
+   "answer": "go through",
+   "explanation": "",
+   "source": "পরি. পরিকল্প. অধি. অফিস সহ. কাম কম্পি. অপা. -১১, রাঃবিঃ ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0182-116",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Instead of “read” we can say -",
+   "options": [
+    "go aside",
+    "go through",
+    "go upon",
+    "go about"
+   ],
+   "answer": "go through",
+   "explanation": "",
+   "source": "গণমাধ্যম ইনষ্টিটিউটির সহকারী পরিচালক বেতার প্রকৌশল প্রশিক্ষণ)-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0182-118",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "As a sinner ( পাপী ) , I must go --- the whole trial --- suffering.",
+   "options": [
+    "through , of",
+    "on , of",
+    "by , in",
+    "with , at"
+   ],
+   "answer": "through , of",
+   "explanation": "",
+   "source": "থানা শিক্ষা অফিসার-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0182-119",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Instead of “experience” we can say- (go through- পড়া/ অভিজ্ঞতা অর্জন)",
+   "options": [
+    "go through",
+    "go aside",
+    "go upon",
+    "go about"
+   ],
+   "answer": "go through",
+   "explanation": "",
+   "source": "United Bank -০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0182-120",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He went back on me to vote for me. ( সে আমাকে ভোট দেয়ার কথা ফিরিয়ে নিল )-",
+   "options": [
+    "withdrew",
+    "forgot",
+    "reinforced",
+    "supported"
+   ],
+   "answer": "withdrew",
+   "explanation": "",
+   "source": "Basic Bank-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0183-122",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The government gave --- the demands of the people.",
+   "options": [
+    "in to",
+    "in",
+    "to",
+    "over to"
+   ],
+   "answer": "in to",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৫",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch11-0183-123",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "In spite of my requests, he did not ---.",
+   "options": [
+    "give in",
+    "fall in",
+    "get off",
+    "give forth"
+   ],
+   "answer": "give in",
+   "explanation": "",
+   "source": "২২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৫",
+   "confidence": "high",
+   "bcs": 22
+  },
+  {
+   "id": "expert-ch11-0183-125",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "What does the phrase ‘give in’ mean?",
+   "options": [
+    "complete",
+    "surrender",
+    "give away",
+    "distribute"
+   ],
+   "answer": "surrender",
+   "explanation": "",
+   "source": "গণপূর্ত অধিদপ্তরের উপ-সহকারী প্রকৌশলী (সিভিল)-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0183-126",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Instead of “distribute” we can say -.",
+   "options": [
+    "Give out",
+    "Give up",
+    "Give away",
+    "Give over"
+   ],
+   "answer": "Give away",
+   "explanation": "",
+   "source": "পল্লী বিদু্যতায়ন বোর্ড সহকারী সচিব/সহকারী পরিচালক-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0183-133",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I wish the boss would --- off on his demands . ( বস যদি তার দাবি এড়িয়ে যেত )",
+   "options": [
+    "climb",
+    "hold",
+    "hit",
+    "blow"
+   ],
+   "answer": "hold",
+   "explanation": "",
+   "source": "রাঃবিঃ (D) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0183-128",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Withdraw means-",
+   "options": [
+    "give out",
+    "give from",
+    "give up",
+    "give away"
+   ],
+   "answer": "give up",
+   "explanation": "",
+   "source": "পরিবার কল্যাণ পরিদর্শিকা প্রশিক্ষণাথীর্-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0183-129",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I have --- him to give --- smoking. ( আমি তাকে ধুমপান ছেড়ে দিতে বললাম)",
+   "options": [
+    "said, up",
+    "talked, for",
+    "told, up",
+    "told, in"
+   ],
+   "answer": "told, up",
+   "explanation": "",
+   "source": "স্বাস্থ্য ও পরিবার কল্যান মন্ত্রণালয়ের হেলথ কেয়ার প্রোভাইডার-১৮, ঢাঃবিঃ ( A ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0183-130",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "People found reluctant to give --- the habit of using poly bag.",
+   "options": [
+    "by",
+    "against",
+    "away",
+    "up"
+   ],
+   "answer": "up",
+   "explanation": "",
+   "source": "ঢাঃবিঃ MBA- ০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0183-131",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The enemies gave in at last. here “ gave in’’ means--",
+   "options": [
+    "yielded",
+    "wielded",
+    "infiltrated",
+    "fainted"
+   ],
+   "answer": "yielded",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0183-134",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The greedy people hanker --- money.",
+   "options": [
+    "for",
+    "after",
+    "with",
+    "at"
+   ],
+   "answer": "after",
+   "explanation": "",
+   "source": "মাদ্রাসা শিক্ষা অধি. (স্টোর কিপার) ১৯ জুন ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0184-135",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The case was held over due to the great opposition to it.",
+   "options": [
+    "cancelled",
+    "dropped",
+    "postponed",
+    "stopped"
+   ],
+   "answer": "postponed",
+   "explanation": "cancelled/stopped- একবারেই বাতিল বা বন্ধ করা। আর postponed- সাময়িক বন্ধ/ স্থগিত https://www.facebook.com/expertalim/ Sl. Word Pre. Meaning 151 Keep on কোন কাজে রত থাকা 152 Keep back না বলা/না জানানো/লুকিয়ে রাখা 153 Keep up গতি বা উন্নতির স্তর বজায় রাখা 154 Keep up with তাল রাখা 155 Keep in কোন স্থানে রাখা",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (G) ১৫-১৬, রাঃবিঃ (D) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0184-138",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Zakia kept on talking. Here ‘kept on’ means:",
+   "options": [
+    "maintain",
+    "continued",
+    "carried",
+    "take away"
+   ],
+   "answer": "continued",
+   "explanation": "",
+   "source": "জনস্বাস্থ্য প্রকৌশল অধিদপ্তর (এস্টিমেটর)-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0184-140",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Instead of ‘conceal- কনসিইল-লুকিয়ে রাখা ’ we can say-",
+   "options": [
+    "keep back",
+    "keep out",
+    "keep on",
+    "keep with"
+   ],
+   "answer": "keep back",
+   "explanation": "",
+   "source": "রাঃবিঃ ( সামাজিক বিজ্ঞান) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0184-136",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Try to hold --- from bad companions. ( খারাপ সঙ্গ এড়িলে চলার চেষ্টা কর)",
+   "options": [
+    "on",
+    "back",
+    "over",
+    "off"
+   ],
+   "answer": "off",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (F) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0184-137",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The idiom ‘hit upon’ means ( বুদ্ধি খুঁজে বের করা )",
+   "options": [
+    "suddenly meet",
+    "fall down",
+    "find",
+    "get injured"
+   ],
+   "answer": "find",
+   "explanation": "",
+   "source": "Rupali Bank (Officer)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0184-141",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Would you please slow down a bit? I can’t --- you. ( তুমি কি দয়া করে একটু গতি কমাবে? আমি তোমার সাথে তাল রাখতে পারছি না)",
+   "options": [
+    "keep up with",
+    "put up with",
+    "make up to",
+    "hold on to"
+   ],
+   "answer": "keep up with",
+   "explanation": "",
+   "source": "রাঃবিঃ (A, বিজোড়) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0184-142",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The culprit was kept --- custody. ( দোষীকে/অপরাধীকে কারাগারে রাখা হলো)",
+   "options": [
+    "on",
+    "to",
+    "with",
+    "in"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "চঃবিঃ (B) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0185-143",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The police is looking --- the case.",
+   "options": [
+    "after",
+    "on",
+    "up",
+    "into"
+   ],
+   "answer": "into",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৭",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch11-0185-144",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The rich should not look down --- the poor.",
+   "options": [
+    "at",
+    "for",
+    "towards",
+    "upon"
+   ],
+   "answer": "upon",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৭",
+   "confidence": "high",
+   "bcs": 27
+  },
+  {
+   "id": "expert-ch11-0185-145",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He quickly looked at his watch. Replace the underlined word.",
+   "options": [
+    "searched",
+    "screamed",
+    "examined",
+    "glanced"
+   ],
+   "answer": "glanced",
+   "explanation": "",
+   "source": "Mercantile Bank-০৮ , Southeast bank-০৮ , রাঃবিঃ (D- বাণিজ্য ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0185-146",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The boy looked --- his sick pet bird.",
+   "options": [
+    "up",
+    "over",
+    "into",
+    "after"
+   ],
+   "answer": "after",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (গ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0185-148",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Some sponges resemble plants. (কিছু সামুুদ্রিক প্রাণী দেখতে গুল্মলতার মত)",
+   "options": [
+    "look like",
+    "look up",
+    "see like",
+    "looks after"
+   ],
+   "answer": "look like",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (অফিসার)-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0185-149",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Everybody should --- his or her old parents. ( প্রত্যেকে তার বয়স্ক পিতা মাতার দেখাশোনা করা উচিত )",
+   "options": [
+    "look after",
+    "look up",
+    "look of",
+    "look into"
+   ],
+   "answer": "look after",
+   "explanation": "",
+   "source": "খাদ্য অধিদপ্তর-০৯, পল্লী উন্নয়ন বোর্ডের সহকারী এনফোর্সমেন্ট কো-অর্ডিনেটর-১৭, ১০ম শিক্ষক নিবন্ধন-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0185-150",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "We must look --- our animals. বাক্যের শূন্যস্থানে কোনটি বসবে ?",
+   "options": [
+    "into",
+    "over",
+    "after",
+    "at"
+   ],
+   "answer": "after",
+   "explanation": "",
+   "source": "সরকারী মাধ্য. বিদ্যালয় প্রধান শিক্ষক-০০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0185-152",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Everybody should --- their old parents?",
+   "options": [
+    "look after",
+    "Look up",
+    "Look of",
+    "Look into"
+   ],
+   "answer": "look after",
+   "explanation": "Look after- দেখাশোনা করা। Look up- অভিধানে শব্দ খোঁজা। Look of – গণ্য করা। Look into- তদন্ত করা। সুতরাং Sentence- এর অর্থ অনুসারে সঠিক উত্তর A ।",
+   "source": "বাংলাদেশ পল্লী বিদু্যতায়ন বোর্ডে সহ. এনফোর্সমেন্ট কো-অর্ডিনেটর -২০১৭, Islami Bank Bangladesh Ltd. Field Officer, RDS - ১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0185-153",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The principal will --- the answer scripts.",
+   "options": [
+    "look at",
+    "look into",
+    "look over",
+    "look for"
+   ],
+   "answer": "look over",
+   "explanation": "",
+   "source": "পরিবেশ অধিদপ্তর ফিল্ড ইনভেস্টিগেটরএবং রিসার্চ অ্যাসিসটেন্ট -০৬, IFIC Bank Ltd. (To) - ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0185-154",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The university professors will --- the answer scripts of the admission test.",
+   "options": [
+    "look after",
+    "look at",
+    "look over",
+    "look out"
+   ],
+   "answer": "look over",
+   "explanation": "",
+   "source": "রাঃবিঃ (জি) কৃষি অনুষদ ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0185-156",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Can you look --- a word in your dictionary.",
+   "options": [
+    "on",
+    "up",
+    "to",
+    "for"
+   ],
+   "answer": "up",
+   "explanation": "",
+   "source": "১৫তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৭",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch11-0185-157",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Please look --- the matter seriously.",
+   "options": [
+    "into",
+    "on",
+    "in",
+    "over"
+   ],
+   "answer": "into",
+   "explanation": "",
+   "source": "সোশ্যাল ইসলামী ব্যাংক লি. (অফিসার)-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0186-158",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The manager looked into the matter.",
+   "options": [
+    "take decision",
+    "investigate",
+    "neglect",
+    "taking care"
+   ],
+   "answer": "investigate",
+   "explanation": "",
+   "source": "City Bank-১১, কৃষি কর্মকর্তা-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0186-159",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "A leader must be one whom the people can ---. ( একজন নেতা এমন হওয়া দরকার যাকে লোকজন শ্রদ্ধা করতে পারে )",
+   "options": [
+    "look up",
+    "look down",
+    "look on",
+    "look up to"
+   ],
+   "answer": "look up to",
+   "explanation": "",
+   "source": "বিটিভি’র অডিয়েন্স রিসার্চ অফিসার- ০৬, শাঃবিঃপ্রঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0186-160",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The boy is looking --- his lost book.",
+   "options": [
+    "of",
+    "for",
+    "at",
+    "on"
+   ],
+   "answer": "for",
+   "explanation": "",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রনা. প্রত্নতত্ত্ব অধিদপ্তরের এস্টিমেটর - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0186-164",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The building is made --- bricks.",
+   "options": [
+    "with",
+    "of",
+    "on",
+    "from"
+   ],
+   "answer": "of",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (C) ১৯- ২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0186-161",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The chairman looked --- the matter.",
+   "options": [
+    "up",
+    "to",
+    "in",
+    "into"
+   ],
+   "answer": "into",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (সিনিয়র অফিসার)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0186-162",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The manager looks into the matter . ( ব্যাবস্থাপক বিষয়টি তদন্ত করেন)",
+   "options": [
+    "take decision",
+    "investigate",
+    "neglect",
+    "taking care"
+   ],
+   "answer": "investigate",
+   "explanation": "",
+   "source": "City Bank -১১, কৃষি কর্মকর্তা-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0186-163",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The expression ‘look down on’ means",
+   "options": [
+    "to love",
+    "to hate",
+    "consider",
+    "to be kind"
+   ],
+   "answer": "to hate",
+   "explanation": "",
+   "source": "NU ( মানবিক ) ০৭-০৮, রাজশাহী কৃষি উন্নয়ন ব্যাংক(কোষাধ্যক্ষ)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0186-165",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Fill in the blank: I could not --- the meaning of the passage.",
+   "options": [
+    "make of",
+    "make out",
+    "make up",
+    "make in"
+   ],
+   "answer": "make out",
+   "explanation": "",
+   "source": "জঃ বিঃ (D) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0187-166",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The team is --- eleven players.",
+   "options": [
+    "made of",
+    "made up of",
+    "made up",
+    "made"
+   ],
+   "answer": "made up of",
+   "explanation": "সংখ্যাবাচক কোন কিছুর সমন্বয়ে কোন দল গঠন করা বুঝাতে make up of বসে তাই উত্তর- b",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৯",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch11-0187-168",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I could barely make out the traffic signs through the rain. The meaning of the underlined phrase is:",
+   "options": [
+    "discern",
+    "violate",
+    "wait for",
+    "knock at"
+   ],
+   "answer": "discern",
+   "explanation": "আমি বৃষ্টির মধ্যে দূর থেকে ট্রাফিক নির্দেশনা বুঝতে পারতাম না বললেই চলে। সুতরাং এখানে make out/ discern এর অর্থ দূর থেকে বুঝতে পারা।",
+   "source": "জীবনবীমা কর্পোরেশন (জুনিয়র অফিসার)-০৯, খুঃবিঃ ( সমাজবিজ্ঞান স্কুল ) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0187-169",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Glass is made --- bottles. বাক্যের শূন্যস্থানে সঠিক শব্দ বসবে-",
+   "options": [
+    "by",
+    "with",
+    "of",
+    "off"
+   ],
+   "answer": "of",
+   "explanation": "",
+   "source": "প্রাক-প্রাথমিক শিক্ষক (হোয়াংহো)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0187-172",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Which one a correct sentence? ( কাঠ হতে কাগজ ˆতরি হয় )",
+   "options": [
+    "Paper is made from wood.",
+    "Paper is made of wood.",
+    "Paper is made by wood.",
+    "Paper is made on wood."
+   ],
+   "answer": "Paper is made from wood.",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৯",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch11-0187-173",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Bees have compound eyes --- almost 6,000 tiny lenses.",
+   "options": [
+    "made of",
+    "made in",
+    "made on",
+    "made up"
+   ],
+   "answer": "made up",
+   "explanation": "",
+   "source": "উপ-সহকারী প্রকৌশলী (সিভিল)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0187-174",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "We need to do more --- the poor flood victims.",
+   "options": [
+    "reach out to",
+    "live up to",
+    "put up with",
+    "make up for"
+   ],
+   "answer": "make up for",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( A ) ১৪-১৫ , জাঃকঃকাঃনঃইঃবিঃ ( খ ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0187-175",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Glass is made --- sand. ( বালি থেকে কঁাচ ˆতরী হয় )",
+   "options": [
+    "from",
+    "by",
+    "through",
+    "of"
+   ],
+   "answer": "from",
+   "explanation": "",
+   "source": "পরিকল্পনা মন্ত্রণালয় নিয়োগ-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0188-176",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "“Pass away” means-",
+   "options": [
+    "disappear",
+    "die",
+    "erase",
+    "fall"
+   ],
+   "answer": "die",
+   "explanation": "",
+   "source": "৩৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮০",
+   "confidence": "high",
+   "bcs": 33
+  },
+  {
+   "id": "expert-ch11-0188-177",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "A man has to pass --- many difficulties in life.",
+   "options": [
+    "away",
+    "for",
+    "on",
+    "through"
+   ],
+   "answer": "through",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (জি) সেট -সি , ১৯- ২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0188-181",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The doctor asked me to --- my shirt. ( ডা. আমার শার্ট খুলতে বললো )",
+   "options": [
+    "put off",
+    "take out",
+    "take off",
+    "fell out"
+   ],
+   "answer": "put off",
+   "explanation": "",
+   "source": "চঃবিঃ (D) ১৮-১৯, (C) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0188-182",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "We should --- for a rainy day. ( -- বৃষ্টির দিনের জন্য সঞ্চয় করা উচিত)",
+   "options": [
+    "put down",
+    "put into",
+    "put something by",
+    "put things off"
+   ],
+   "answer": "put something by",
+   "explanation": "",
+   "source": "Sonali Bank Ltd. senior Offi. ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0188-180",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The synonym of ‘die’ is-",
+   "options": [
+    "pass for",
+    "pass out",
+    "pass off",
+    "pass away"
+   ],
+   "answer": "pass away",
+   "explanation": "",
+   "source": "ডাক অধিদপ্তরের এস্টিমেটর-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0188-184",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "While living in poverty , the poet had to --- a great deal of sufferings.",
+   "options": [
+    "see through",
+    "put up with",
+    "pass by",
+    "fall back"
+   ],
+   "answer": "put up with",
+   "explanation": "",
+   "source": "৩১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮০",
+   "confidence": "high",
+   "bcs": 31
+  },
+  {
+   "id": "expert-ch11-0188-185",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Father put --- some amount of money for the education of his daughter.",
+   "options": [
+    "on",
+    "into",
+    "aside",
+    "up"
+   ],
+   "answer": "aside",
+   "explanation": "",
+   "source": "সহকারী জজ-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0189-186",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I don’t know how you ---with such noisy brothers. It would drive me crazy.",
+   "options": [
+    "clear up",
+    "put away",
+    "put up",
+    "bring up"
+   ],
+   "answer": "put up",
+   "explanation": "",
+   "source": "চঃবিঃ (B ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0189-187",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "“Put out” শব্দটির বাংলা অর্থ কি?",
+   "options": [
+    "বাইরে রাখা",
+    "নিভিয়ে ফেলা",
+    "ফেলে দেওয়া",
+    "দূরে রাখা"
+   ],
+   "answer": "নিভিয়ে ফেলা",
+   "explanation": "",
+   "source": "প্রাথমিক সহ. শিক্ষক-৯৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0189-189",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Don’t put --- until tomorrow what you can do today. (বাক্যের বাংলা: যা তুমি আজ করতে পারবে তা আগামি কালের জন্য রেখে দিয়ো না)",
+   "options": [
+    "down",
+    "up",
+    "out",
+    "off"
+   ],
+   "answer": "off",
+   "explanation": "",
+   "source": "বাংলাদেশ কৃষি ব্যাংক-১১, চঃবিঃ (D) ১১-১২, ( D ১, D ২ ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0189-190",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "As this is his first job he will have to put up with the inconvenience. ( যেহেতু এটি তার প্রথম চাকরি তাই তাকে এ অসুবিধা সহ্য করতে হবে )",
+   "options": [
+    "endure",
+    "adapt",
+    "overcome",
+    "avoid"
+   ],
+   "answer": "endure",
+   "explanation": "",
+   "source": "উপজেলা পোস্টমাস্টার-১০, সিটি ব্যাংক-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0189-191",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The idiom ‘put up with’ means-",
+   "options": [
+    "stay together",
+    "tolerate",
+    "keep trust",
+    "protect"
+   ],
+   "answer": "tolerate",
+   "explanation": "",
+   "source": "৩৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮১",
+   "confidence": "high",
+   "bcs": 33
+  },
+  {
+   "id": "expert-ch11-0189-192",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The meeting was adjourned till the next Saturday.",
+   "options": [
+    "put off",
+    "put out",
+    "put down",
+    "put by"
+   ],
+   "answer": "put off",
+   "explanation": "",
+   "source": "সোশ্যাল ইসলামী ব্যাংক লি. (অফিসার)-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0189-193",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Please --- the light. ( দয়া করে বাতিটি নিভাও )",
+   "options": [
+    "put off",
+    "put out",
+    "put on",
+    "put into"
+   ],
+   "answer": "put out",
+   "explanation": "",
+   "source": "পি এস সি, সহকারী সচিব-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0189-194",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "“Put up with” means-",
+   "options": [
+    "be patient",
+    "complain",
+    "tolerate",
+    "hate"
+   ],
+   "answer": "tolerate",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণালয়ের গনযোগাযোগ অধিদপ্তরের তথ্য অফিসার-০৫, ঢাঃবিঃ ( A ) ০৪-০৫, জঃবিঃ (D) ১১-১২, ইঃবিঃ ( খ ) ১২-১৩, (G) ১৪-১৫, NU (ব্যবসায়) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0189-195",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "--- your shoes before entering a shrine . ( মন্দির )",
+   "options": [
+    "put out",
+    "put off",
+    "put away",
+    "put on"
+   ],
+   "answer": "put off",
+   "explanation": "",
+   "source": "শ্রম পরিদপ্তরের প্রভাষক-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0189-196",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Do not --- what you can do today.",
+   "options": [
+    "put on",
+    "put to",
+    "put left",
+    "put off"
+   ],
+   "answer": "put off",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ ( ক ) ১৫-১৬, রাঃবিঃ (E- জোড় ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0190-197",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Bad luck! She was --- a car. ( দুভার্গ্য! সে গাড়ি চাপা পড়ল)",
+   "options": [
+    "hit over",
+    "run over",
+    "ran at",
+    "ran across"
+   ],
+   "answer": "run over",
+   "explanation": "",
+   "source": "রাঃ বিঃ (H) ১৬-১৭, ইঃবিঃ (H) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0190-198",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Your watch has run ---.",
+   "options": [
+    "down",
+    "short",
+    "good",
+    "up"
+   ],
+   "answer": "down",
+   "explanation": "",
+   "source": "১৪ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়-২)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0190-199",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Do not run ---- debt. ( ্ঋণে জর্জরিত হইওনা )",
+   "options": [
+    "to",
+    "with",
+    "from",
+    "into"
+   ],
+   "answer": "into",
+   "explanation": "",
+   "source": "৯ম প্রভাষক নিবন্ধন ও প্রত্যয়ন-১৩, প্রাথমিক বিদ্যালয় সহ. শিক্ষক-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0190-200",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "We’ve run -- sugar. Could you please buy some more?",
+   "options": [
+    "down on",
+    "away from",
+    "out of",
+    "on with"
+   ],
+   "answer": "out of",
+   "explanation": "",
+   "source": "চঃবিঃ (B) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0190-205",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "His father came to see him ---. ( তার বাবা তাকে বিদায় দিতে আসল )",
+   "options": [
+    "of",
+    "after",
+    "off",
+    "away"
+   ],
+   "answer": "off",
+   "explanation": "",
+   "source": "পররাষ্ট্র মন্ত্রণালয়ের ব্যক্তিগত কর্মকর্তা-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0190-202",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The road runs --- hill and plain.",
+   "options": [
+    "by",
+    "to",
+    "across",
+    "over"
+   ],
+   "answer": "across",
+   "explanation": "",
+   "source": "বাংলাদেশ পল্লী বিদু্যতায়ন বোর্ডে সহকারী এনফোর্সমেন্ট কো-অর্ডিনেটর-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0190-203",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Complete the sentence- Why are you looking so much----?",
+   "options": [
+    "run down",
+    "run across",
+    "run into",
+    "run off"
+   ],
+   "answer": "run down",
+   "explanation": "বাক্যের অর্থের সঙ্গতির জন্য- উত্তর- a, [ বাক্যের অর্থ: তোমাকে কেন এত দুর্বল/বিষন্ন দেখাচ্ছে? ]",
+   "source": "মেডিকেল ভর্তি পরীক্ষা ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0190-204",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The man/ boy was run --- by a car.",
+   "options": [
+    "down",
+    "over",
+    "into",
+    "upon"
+   ],
+   "answer": "over",
+   "explanation": "See sth through- শেষ না হওয়া পর্যন্ত চালিয়ে যাওয়া; ব্যবস্থাপক প্রকল্পটি শেষ পর্যন্ত চালিয়ে যাওয়ার অঙ্গীকার করেছেন",
+   "source": "প্রাথমিক সহকারী শিক্ষক-৯০, মাধ্যমিক সহকারী শিক্ষক-০৪, দুর্যোগ ব্যবস্থাপনা বু্যরো সহকারী পরিচালক-০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0190-207",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He went to the airport to see --- her. ( আমরা বিমানবন্দরে তাকে বিদায় দিতে গেলাম )",
+   "options": [
+    "away",
+    "off",
+    "fly",
+    "ride"
+   ],
+   "answer": "off",
+   "explanation": "",
+   "source": "১৭তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮২",
+   "confidence": "high",
+   "bcs": 17
+  },
+  {
+   "id": "expert-ch11-0191-208",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "We shall establish a college very soon. Which indicates the word “establish”?",
+   "options": [
+    "put up",
+    "set out",
+    "put down",
+    "set up"
+   ],
+   "answer": "set up",
+   "explanation": "",
+   "source": "প্রাথমিক সহ. শিক্ষক-০৩, জাতীয় রাজস্ব বোর্ডের সহকারী রাজস্ব কর্মকতার্-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0191-209",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He set up two groups of student. Here Set Up- means",
+   "options": [
+    "Formed",
+    "Established",
+    "Called",
+    "Found"
+   ],
+   "answer": "Formed",
+   "explanation": "",
+   "source": "বঃবিঃ (Unit-A): ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0191-210",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Which of the following phrase means , “to attack”?",
+   "options": [
+    "set in",
+    "set off",
+    "set upon",
+    "set up"
+   ],
+   "answer": "set upon",
+   "explanation": "",
+   "source": "সহকারী থানা/উপজেলা শিক্ষা অফিসার-০৯, মাধ্যমিক ও উচ্চ মাধ্যমিক অধিদপ্তরের উচ্চমান সহকারী -১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0191-211",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The winter has set --- very early this year/last this year.",
+   "options": [
+    "out",
+    "off",
+    "up",
+    "in"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "পররাষ্ট্র মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা- ০১, বাংলাদেশ মেরিন একাডেমি (৫২ ব্যাচ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0191-212",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "They started for Chittagong. এই বাক্যের রেখাঙ্কিত শব্দের পরিবর্তে কোনটি ব্যবহার করা যায় ?",
+   "options": [
+    "set about",
+    "set forth",
+    "set out",
+    "set in"
+   ],
+   "answer": "set forth",
+   "explanation": "",
+   "source": "গৃহায়ণ ও গণপূত মন্ত্রণালয়ে সহকারী প্রকৌশলী-৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0191-214",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "We shall “establish” a school soon.",
+   "options": [
+    "put up",
+    "set up",
+    "set out",
+    "put down"
+   ],
+   "answer": "set up",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0192-215",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Everybody stood --- him. ( প্রত্যেকে তাকে সমর্থন করল )",
+   "options": [
+    "on",
+    "by",
+    "to",
+    "in"
+   ],
+   "answer": "by",
+   "explanation": "",
+   "source": "রাঃবিঃ (সমাজকর্ম) ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0192-216",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I promise to--- you in all circumstances.",
+   "options": [
+    "Stand up to",
+    "Stand with",
+    "Stand off",
+    "Stand by"
+   ],
+   "answer": "Stand by",
+   "explanation": "",
+   "source": "BSC Senior Officer-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0192-219",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Complete the sentence- The plane will take --- at 7 pm.",
+   "options": [
+    "on",
+    "over",
+    "at",
+    "off"
+   ],
+   "answer": "off",
+   "explanation": "",
+   "source": "ডাক অধিদপ্তরের বিল্ডিং ওভারশিয়ার ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0192-220",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Choose the right meaning of: Take off",
+   "options": [
+    "stop sleeping",
+    "Leave the world",
+    "Leave the ground",
+    "Stop driving"
+   ],
+   "answer": "Leave the ground",
+   "explanation": "",
+   "source": "BSC Senior Officer (IT/ICT) ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0192-221",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The waiter took the plates --- after we had finished eating.",
+   "options": [
+    "off",
+    "up",
+    "away",
+    "out"
+   ],
+   "answer": "away",
+   "explanation": "",
+   "source": "বাংলাদেশ কৃষি ব্যাংক-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0192-217",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Your argument does not stand --- reason.",
+   "options": [
+    "to",
+    "on",
+    "over",
+    "upon"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( A ) ০২-০৩, রাঃবিঃ ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0192-218",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Don not stand--- the force of time.",
+   "options": [
+    "against of",
+    "against",
+    "against to",
+    "against off"
+   ],
+   "answer": "against",
+   "explanation": "",
+   "source": "পিএসসির সহকারী পরিচালক-০৬, বেঃরোঃবিঃ (D) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0192-222",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "She/ The boy takes after her/his mother. Her “takes after” means-",
+   "options": [
+    "near",
+    "close",
+    "resemble",
+    "same"
+   ],
+   "answer": "resemble",
+   "explanation": "",
+   "source": "ব্যক্তিগত কর্মকতার্ (আইন, বিচার ও সংসদ সচিবালয়)-১২, কাছাকাছি অপশন: মহাহিসাব নিরীক্ষকের কাযার্রয়ে জুনিয়র অডিটর-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0192-223",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He waited until the plane ----.",
+   "options": [
+    "did not take off",
+    "took off",
+    "had not taken off",
+    "had taken off"
+   ],
+   "answer": "took off",
+   "explanation": "",
+   "source": "১৪তম প্রভাষক নিবন্ধন (কলেজ/সমপযার্য়)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0192-224",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "She took me --- the hand and led me --- the dais.",
+   "options": [
+    "at, over",
+    "in, on",
+    "on, from",
+    "by, to"
+   ],
+   "answer": "by, to",
+   "explanation": "ইংরেজরা তাদের কে মিশরীয় বলে পরিচয় দেয়/বিবেচনা করে। Clue : take for – গণ্য করা/ বিবেচনা করা",
+   "source": "ঢাঃবিঃ (B) ১২-১৩, রাকাব (সুপারভাইজার)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0193-226",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He took her --- a spy. ( সে তাকে গুপ্তচর/ গোয়েন্দা মনে করেছিল)",
+   "options": [
+    "with",
+    "like",
+    "for",
+    "about"
+   ],
+   "answer": "for",
+   "explanation": "",
+   "source": "২৯তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৫",
+   "confidence": "high",
+   "bcs": 29
+  },
+  {
+   "id": "expert-ch11-0193-227",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The child was easily taken --- by a cock and bull story told by his father.",
+   "options": [
+    "in",
+    "up",
+    "for",
+    "after"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "বঃবিঃ ( গ ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0193-228",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Organizing some extra-curricula activities has occupied a lot of time recently.",
+   "options": [
+    "taken in",
+    "taken up",
+    "taken over",
+    "taken after"
+   ],
+   "answer": "taken up",
+   "explanation": "",
+   "source": "সমন্বিত ও ব্যাংক (সিনিয়র অফিসার)-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0193-229",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The plane will take --- at 7 pm. Sl. Word Pre. Meaning 249 Turn against শত্র্রু হয়ে উঠা 250 Turn aside বিচূ্যত হওয়া 251 Turn away অন্যদিকে চলেয় যাওয়া 252 Turn down প্রত্যাখান করা/ছেড়ে দেওয়া 253 Turn down Volume/ আলো/ তাপের পরিমাণ কমানো 254 Turn in ফেরত দেয়া 255 Turn into পরিবর্তন করা 256 Turn off বন্ধ করা 257 Turn on চালু করা 258 Turn out নিযুক্ত হওয়া",
+   "options": [
+    "on",
+    "over",
+    "at",
+    "off"
+   ],
+   "answer": "off",
+   "explanation": "",
+   "source": "ডাক ও টেলিযোগাযোগের অধীন অধিদপ্তরের বিল্ডিং ওভারশিয়ার-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0193-230",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "What is the meaning of ‘take over for’? ( একজনের পরিবর্তে আরেকজন দায়িত্ব গ্রহণ )",
+   "options": [
+    "substitute for",
+    "appear for",
+    "leisure",
+    "close"
+   ],
+   "answer": "substitute for",
+   "explanation": "",
+   "source": "ইঃবিঃ (H) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0193-231",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Complete the sentence: I had no idea that he was laying to me. I was completely --- ( আমার কোন ধারণাই ছিল না যে সে আমাকে মিথ্যা বলছে। আমাকে সম্পূর্ণ ঠাকানো হয়েছিল)",
+   "options": [
+    "taken over",
+    "taken off",
+    "taken down",
+    "taken in"
+   ],
+   "answer": "taken in",
+   "explanation": "",
+   "source": "শাঃবিঃপ্রঃবিঃ (A- ব্যবসায়) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0193-232",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The plane couldn’t --- because of the dense fog.",
+   "options": [
+    "start",
+    "fly",
+    "take off",
+    "take of"
+   ],
+   "answer": "take off",
+   "explanation": "",
+   "source": "শ্রম পরিদপ্তরে জনসংখ্যা ও পরিবারকল্যাণ কর্মকতার্-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0193-233",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The boy takes --- his grandfather.",
+   "options": [
+    "for",
+    "after",
+    "like",
+    "away"
+   ],
+   "answer": "after",
+   "explanation": "",
+   "source": "সমাজসেবা অফিসার-১০, রাঃবিঃ ( A ৫ ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0193-234",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "When an aero plane leaves the ground, it ---.",
+   "options": [
+    "takes off",
+    "lifts off",
+    "jumps off",
+    "flies off"
+   ],
+   "answer": "takes off",
+   "explanation": "",
+   "source": "ইঃবিঃ ( খ ) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0194-235",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Due to some internal conflict the Director --- the proposal submitted by the marketing Manager.",
+   "options": [
+    "turned away",
+    "turned down",
+    "turned off",
+    "turned out"
+   ],
+   "answer": "turned down",
+   "explanation": "অভ্যন্তরীণ কিছু দন্ডের কারণে পরিচালক মার্কেটিং ম্যানেজার কতৃর্ক উপস্থাপিত প্রস্তাবটি প্রত্যাখান করলো।",
+   "source": "দুনীর্তি দমন কমিশন (সহকারী কর্মকতার্)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0194-237",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He turned --- today when we thought he had died.",
+   "options": [
+    "in",
+    "off",
+    "up",
+    "for"
+   ],
+   "answer": "up",
+   "explanation": "",
+   "source": "জাঃবিঃ ( E ) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0194-239",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The phrasal verb ‘Turn down’ goes well with-.",
+   "options": [
+    "volume",
+    "page",
+    "health",
+    "work"
+   ],
+   "answer": "volume",
+   "explanation": "",
+   "source": "চঃবিঃ (I) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0194-240",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He turned in his paperwork to the main office.",
+   "options": [
+    "submit",
+    "showed",
+    "left",
+    "saw"
+   ],
+   "answer": "submit",
+   "explanation": "",
+   "source": "পেট্রোবাংলার উচ্চমান সহকারী-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0194-241",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "She turned --- the kitchen tap to get some water.",
+   "options": [
+    "out",
+    "on",
+    "up",
+    "to"
+   ],
+   "answer": "on",
+   "explanation": "",
+   "source": "NU ( ব্যবসায় শিক্ষা ) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0194-242",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I can think of no reason why he turned --- my offer.",
+   "options": [
+    "down",
+    "over",
+    "out",
+    "after"
+   ],
+   "answer": "down",
+   "explanation": "Let (s b) down- আশাহত করা, ডুবানো, হতাশ করা (যখন কারো কাছে কোনো কিছুর প্রত্যাশা থাকে)।",
+   "source": "ঢাঃবিঃ (D) ৯৬-৯৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0195-246",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The term ‘bounces back’ means. (ফিরিয়ে আনা)",
+   "options": [
+    "flaunt",
+    "recover",
+    "please",
+    "topple"
+   ],
+   "answer": "recover",
+   "explanation": "",
+   "source": "যুব উন্নয়ন অধিদপ্তরের ক্যাশিয়ার-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0195-247",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He blurted ---- the secret. ( সে গোপন কথাটি বোকার মত বলে ফেলল )",
+   "options": [
+    "out",
+    "in",
+    "with",
+    "up"
+   ],
+   "answer": "out",
+   "explanation": "",
+   "source": "Trust Bank-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0195-248",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The peasant refused to grovel --- the feet of his master.",
+   "options": [
+    "on",
+    "about",
+    "upon",
+    "at"
+   ],
+   "answer": "at",
+   "explanation": "কৃষক তার মালিকের পায়ে পড়তে অস্বীকার করলো। refused to grovel at the feet of (sb) - কারো পায়ে পড়তে অস্বীকার করা",
+   "source": "Pubali Bank-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0195-249",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The phrasal verb ‘hang up’ goes best with ---.",
+   "options": [
+    "death sentences",
+    "friend",
+    "telephone",
+    "calendar"
+   ],
+   "answer": "telephone",
+   "explanation": "",
+   "source": "চঃবিঃ (G) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0195-250",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I called the hotel, but they said they were booked ---.",
+   "options": [
+    "full",
+    "out",
+    "up",
+    "peacked"
+   ],
+   "answer": "up",
+   "explanation": "",
+   "source": "চঃবিঃ (D) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0195-251",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Let us not --- your past mistake.",
+   "options": [
+    "dwell on",
+    "dwell",
+    "dwell at",
+    "dwell about"
+   ],
+   "answer": "dwell on",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ০৩-০৪, (C বাণিজ্য ) ১৩-১৪ , পাঃবিঃপ্রঃবিঃ (B) ১৩-১৪ , (C) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0195-252",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "“Back up” means (সমর্থন করা)",
+   "options": [
+    "stop",
+    "support",
+    "explode",
+    "continue"
+   ],
+   "answer": "support",
+   "explanation": "",
+   "source": "আইন বিচার ও সংসদ বিষয়ক মন্ত্রণালয়ের সাব-রেজিস্ট্রার-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0195-253",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The book fell --- the desk. (বইটি ডেস্কের উপর থেকে পড়ে গেল)",
+   "options": [
+    "out",
+    "by",
+    "off",
+    "into"
+   ],
+   "answer": "off",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0196-254",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The accused men have been --- custody to await trial.",
+   "options": [
+    "delivered into",
+    "handed into",
+    "put into",
+    "remanded in"
+   ],
+   "answer": "remanded in",
+   "explanation": "অভিযুক্ত লোকজনকে পরবতীর্ শুনানি পর্যন্ত কারাগারে রাখা হয়েছে।",
+   "source": "চঃবিঃ I ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0196-255",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "We round --- the meal with sweets . ( আমরা মিষ্টি দিয়ে খাওয়া শেষ করলাম )",
+   "options": [
+    "off",
+    "out",
+    "up",
+    "down"
+   ],
+   "answer": "off",
+   "explanation": "",
+   "source": "রাঃবিঃ (A, বিজোড়) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0196-258",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Which of the following phrasal verbs means ‘to submit a document’?",
+   "options": [
+    "hand in",
+    "put in",
+    "bring in",
+    "set in"
+   ],
+   "answer": "hand in",
+   "explanation": "কাগজপত্র দাখিল করা, জমা দেওয়া অর্থে hand in বসে। আর put in- বিবেচনার জন্য প্রদান করা ; bring in- নতুন কিছু চালু করা, set in- শুরু/আরম্ভ হওয়া।",
+   "source": "রাঃবিঃ (B) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0196-259",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Which one is correct?",
+   "options": [
+    "His name has been cut off.",
+    "His name has been stroke off.",
+    "His name has been struck off.",
+    "His name is cut off."
+   ],
+   "answer": "His name has been struck off.",
+   "explanation": "কোন তালিকা থেকে নাম কাটা যাওয়া অর্থে strike off ব্যবহৃত হয়। আর strike এর V 2 / V 3 হচ্ছে struck ভেঙ্গে গুড়িয়ে দেওয়া কোন কাজ কিছু দিয়ে শেষ করা/ পরিপূর্ণ করা কারাগারে পাঠানো/ রাখা",
+   "source": "কারা তত্ত্বাবধায়ক-০৬, সহ: পরিবার পরিকল্পনা অফিসার-১৬ , মাঃভাঃবিঃপ্রঃবিঃ (D) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0196-256",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "All the parties seem anxious to nail --- a ceasefire.",
+   "options": [
+    "down",
+    "off",
+    "with",
+    "against"
+   ],
+   "answer": "down",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ I ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0196-257",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The patient is still seriously ill but I am sure he will --- .",
+   "options": [
+    "pull into",
+    "pull through",
+    "came round",
+    "pull up"
+   ],
+   "answer": "pull through",
+   "explanation": "",
+   "source": "AB Bank (A.O)-১৪, EXIM Ltd. Officer (Cash) - ১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0196-260",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He sprang quickly --- action. ( যে দু্রত পদক্ষেপ নিতে শুরু করলো )",
+   "options": [
+    "for",
+    "on",
+    "at",
+    "into"
+   ],
+   "answer": "into",
+   "explanation": "",
+   "source": "Exim Bank-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0196-261",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The phrase ‘Tide over’ means:",
+   "options": [
+    "overcome",
+    "pass over",
+    "cross over",
+    "carry over"
+   ],
+   "answer": "overcome",
+   "explanation": "",
+   "source": "সহকারী পরিকল্পনা কর্মকর্তা-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0196-262",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Before leaving the room, --- the lights and fans.",
+   "options": [
+    "put on",
+    "cut out",
+    "switch off",
+    "put from"
+   ],
+   "answer": "switch off",
+   "explanation": "",
+   "source": "কুঃবিঃ I ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0197-263",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "“Step down” means-",
+   "options": [
+    "Bend low and keep down.",
+    "skip the steps.",
+    "Resign from an important position.",
+    "climb down the stairs."
+   ],
+   "answer": "Resign from an important position.",
+   "explanation": "Step down- গুরুত্বপূর্ণ পদ থেকে কাউকে নিচের দিকে নামানো",
+   "source": "জাঃবিঃ (ব্যবসায় শিক্ষা) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0197-01",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "We shall “establish” a school soon.",
+   "options": [
+    "put up",
+    "set up",
+    "set out",
+    "put down"
+   ],
+   "answer": "set up",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0197-02",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "It is too difficult to “tolerate” bad temper for long. Here tolerate means",
+   "options": [
+    "cope up with",
+    "put up with",
+    "stand up for",
+    "pull on with"
+   ],
+   "answer": "put up with",
+   "explanation": "",
+   "source": "১৩, ১৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৯",
+   "confidence": "high",
+   "bcs": 14
+  },
+  {
+   "id": "expert-ch11-0197-03",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Look out এর অর্থ কি?",
+   "options": [
+    "সতর্ক",
+    "হও",
+    "সৌজন্য",
+    "দেখাও"
+   ],
+   "answer": "সৌজন্য",
+   "explanation": "",
+   "source": "সহকারী পরিচালক (বাংলাদেশ টিএনটি A বাইরে তাকাও B বের করে দাও বোর্ড)-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0197-04",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I was advised to turn --- the money which I had found hidden behind the bushes.",
+   "options": [
+    "in",
+    "aside",
+    "away",
+    "out"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "পল্লী উন্নয়ন বোর্ড-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0197-05",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Fill in the blank: Turjo --- the tree with an axe.",
+   "options": [
+    "cut down",
+    "cut off",
+    "cut out",
+    "cut in"
+   ],
+   "answer": "cut down",
+   "explanation": "",
+   "source": "জনপ্রশাসন মন্ত্রণালয়ের প্রশাসনিক কর্মকতার্-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0197-06",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The Bangladesh Cricket team --with a victory against England.",
+   "options": [
+    "bounced",
+    "back",
+    "sprang",
+    "up"
+   ],
+   "answer": "sprang",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ১২-১৩, জঃবিঃ A bounced up B turned up (B) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0197-265",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Please --- the instruction carefully. Fill in the gap-.",
+   "options": [
+    "watch out",
+    "look up",
+    "let down",
+    "go over"
+   ],
+   "answer": "watch out",
+   "explanation": "bounce back- ফিরে আসা; বাক্যের বাংলা অর্থ: বাংলাদেশ ক্রিকেট দল ইংল্যান্ডের বিরুদ্ধে জয় নিয়ে ফিরে আসল।",
+   "source": "বঃবিঃ (ক) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0197-07",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I could not --- the reason for this delay. The phrasal verb is-",
+   "options": [
+    "drop out",
+    "figure out",
+    "look out",
+    "shake away"
+   ],
+   "answer": "figure out",
+   "explanation": "figure out- বুঝতে পারা/ make out/ চিন্তা করা ; বাক্যের বাংলা অর্থ : এই দেরির কারণ আমি বুঝতে পারতাম না।",
+   "source": "রাঃবিঃ ( A , বিজোড়) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0197-08",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "My grandfather cannot remember the name of my friend. -The word “remember” can be replaced with –",
+   "options": [
+    "call on",
+    "call over",
+    "call in",
+    "call up"
+   ],
+   "answer": "call up",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (E) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0197-09",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "You need to --- your essay for spell- check before you hand in your exam paper. (তোমার পরীক্ষার খাতা জমা দেয়ার পূর্বে তোমার প্রবন্ধের বানান যাচাই করা দরকার )",
+   "options": [
+    "hang out",
+    "point out",
+    "cut off",
+    "go over"
+   ],
+   "answer": "go over",
+   "explanation": "",
+   "source": "চঃবিঃ ( B/E ) ১৬-১৭, যঃবিঃবিঃপ্রঃ (D) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch11-0197-10",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "We should look --- our old parents.",
+   "options": [
+    "upon",
+    "into",
+    "over",
+    "after"
+   ],
+   "answer": "after",
+   "explanation": "",
+   "source": "সহকারী কৃষি কর্মকতার্-১৬, পরিসংখ্যান বু্যরোর ডেটা এন্ট্রি অপারেটর-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮৯",
+   "confidence": "high"
+  }
+ ]
+}

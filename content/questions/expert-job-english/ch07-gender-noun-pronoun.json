@@ -1,0 +1,1610 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch07",
+ "questions": [
+  {
+   "id": "expert-ch07-0101-01",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The word “sibling” means-",
+   "options": [
+    "a brother",
+    "a sister",
+    "a brother or sister",
+    "an infant"
+   ],
+   "answer": "a brother or sister",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-ch07-0101-02",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one of the following is a common gender?",
+   "options": [
+    "king",
+    "sovereign",
+    "emperor",
+    "queen"
+   ],
+   "answer": "sovereign",
+   "explanation": "king( রাজা ) = Masculine; sovereign ( শাসক ) = Common; emperor ( সম্রাট ) = Masculine; queen ( রাণী ) = Feminine;",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-ch07-0101-04",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "What is the opposite/masculine gender of “Mare”?",
+   "options": [
+    "Mermaid",
+    "stallion",
+    "bear",
+    "dog"
+   ],
+   "answer": "stallion",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩",
+   "confidence": "high",
+   "bcs": 34
+  },
+  {
+   "id": "expert-ch07-0102-01",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "How many types of gender are existed?",
+   "options": [
+    "one type",
+    "two types",
+    "three types",
+    "four types"
+   ],
+   "answer": "four types",
+   "explanation": "",
+   "source": "পরিকল্পনা মন্ত্রণ া. ডাটা প্রসেসিং অপারেটর - ০২, প্রাক - প্রাথমিক সহ. শিক্ষক -১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0102-02",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Gender কত প্রকার?",
+   "options": [
+    "৪ প্রকার",
+    "৩ প্রকার",
+    "২ প্রকার",
+    "৫ প্রকার"
+   ],
+   "answer": "৪ প্রকার",
+   "explanation": "",
+   "source": "প্রাথমিক প্রধান শিক্ষক (ড্যাফোডিল) ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0102-04",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is a neuter gender?",
+   "options": [
+    "student",
+    "chairman",
+    "vixen",
+    "table"
+   ],
+   "answer": "table",
+   "explanation": "",
+   "source": "ইঃবিঃ ০৯-১০, পরিবার পরিকল্পনা অধি./পরিবার কল্যাণ পরিদর্শিকা -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0102-05",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which of the following is not used as a dual gender?",
+   "options": [
+    "Professor",
+    "Doctor",
+    "Steward",
+    "Cook"
+   ],
+   "answer": "Steward",
+   "explanation": "professor, doctor ও cook এগুলো masculine ও feminine উভয় হয় বিধায় এরা dual/ common gender । তবে steward ( বিমানবালা) দ্বারা মহিলাকেই বুঝায় বিধায় এটি শুধু feminine gender । তাই উত্তর (গ);",
+   "source": "বিভিন্ন মন্ত্রণালয়ের সহকারী প্রোগ্রামার, উপসহকারী প্রকৌশলী, প্রশাসনিক কর্মকর্তা ও ব্যক্তিগত কর্মকর্তা ২০১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0102-06",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is not a kind of gender?",
+   "options": [
+    "Masculine",
+    "Feminine",
+    "Neutral",
+    "Abstract"
+   ],
+   "answer": "Abstract",
+   "explanation": "",
+   "source": "ইঃবিঃ ( ই ) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0102-07",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "কোনটি পুংলিঙ্গ?",
+   "options": [
+    "Girl( বালিকা )",
+    "Goose( রাজহংসী )",
+    "Man (পুরুষ মানুষ )",
+    "Mare( ঘোটকী )"
+   ],
+   "answer": "Man (পুরুষ মানুষ )",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক (মুক্তিযোদ্ধা/মুক্তিযোদ্ধার সন্ত ান- ১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0102-08",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one of the following is a common gender?",
+   "options": [
+    "Teacher",
+    "Book",
+    "Boy",
+    "Madam"
+   ],
+   "answer": "Teacher",
+   "explanation": "",
+   "source": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের স্বাস্থ্য প্রকৌশল অধিদপ্তররের এস্টিমেটর (পুর)- ১৯, প্রাক. সহ. শিক্ষক ২০১৮ (স্থগিত ২০১৪) ২০ জেলা",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0103-09",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The word “sibling” means-",
+   "options": [
+    "a brother",
+    "a sister",
+    "a brother or sister",
+    "an infant"
+   ],
+   "answer": "a brother or sister",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৫",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-ch07-0103-05",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one of the following is a common gender?",
+   "options": [
+    "king",
+    "sovereign",
+    "emperor",
+    "queen"
+   ],
+   "answer": "sovereign",
+   "explanation": "king( রাজা ) = Masculine; sovereign ( শাসক ) = Common; emperor ( সম্রাট ) = Masculine; queen ( রাণী ) = Feminine;",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৫",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-ch07-0103-10",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The opposite gender of ‘teacher’ is-",
+   "options": [
+    "Miss",
+    "Madam",
+    "Sir",
+    "None"
+   ],
+   "answer": "None",
+   "explanation": "teacher একটি common gender তাই এর বিপরীত gender নাই। sir এর opposite gender হলো madam । Feminine ⇔ Common রূপের List দেখান- ⇔ ⇔ Common/ Dual gender মহিলা উকিল ) Advocate ( উকিল ) [ উঠতি বয়সী ] Child/Baby/infant ( শিশু ) ) [ অল্প বয়সী ] Child/Baby/infant ( শিশু ) ) [ পূর্ণ বয়সী ] Gent ( ভদ্র/সজ্জন ব্যক্তি ) ) Child/Baby/infant ( শিশু ) Sibling ( ভাই/বোন) িডও িভ Doctor ( ডাক্তার ) Parent ( Spouse (দম্পতি) পিতামাতা ) QR েত েদখ Monarch( সম্রাট )/ Sovereign ( শাসক ) েক মহিলা আইনজীবী ) Lawyer ( আইনজীবী ) ােড ি Person ( ব্যক্তি ) ক Person ( ব্যক্তি ) করুন চাকরানী/ দাসী ) Servant ( চাকর/দাস/দাসী ) Female teacher Teacher( শিক্ষক ) মহিলা গৃহশিক্ষিকা ) Tutor ( গৃহশিক্ষক ) ( মহিলা অধ্যাপক ) Professor ( অধ্যাপক ) ) -",
+   "source": "রাঃবিঃ ( লাইব্রেরি সায়েন্স) -০৭-০৮, ( I চারুকলা) ১৫ -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0103-11",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The gender ‘Master’ is-",
+   "options": [
+    "Masculine",
+    "Feminine",
+    "Common",
+    "Neuter"
+   ],
+   "answer": "Masculine",
+   "explanation": "",
+   "source": "চঃবিঃ (H) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0104-14",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which can be both Masculine and Feminine?",
+   "options": [
+    "Nun",
+    "Monk",
+    "Spinster",
+    "Spouse"
+   ],
+   "answer": "Spouse",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণালয়ের অধীন চলচ্চিত্র ও প্রকাশনা অধিদপ্তরের ক্যামেরাম্যান ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0104-15",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which of the following word can be used as both masculine and feminine?",
+   "options": [
+    "Actor",
+    "Gander",
+    "Spinster",
+    "Spouse"
+   ],
+   "answer": "Spouse",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক (খুলনা বিভাগ) - ০৫, কুঃবিঃ (সামাজিক বিজ্ঞান স্কুল) ১০- ১১, সড়ক ও সেতু পরিবহন মন্ত্রণালয়ের অধীন বিআরটিএ’র মোটরযান পরিদর্শক - ২০১৭, খুঃবিঃ ১০ -১১, হুবহু কমন প্রশ্ন: তথ্য ও যোগাযোগ প্রযুক্তি বিভাগের সহকারী নেটওয়ার্ক ইঞ্জিনিয়ার-১৯, পররাষ্ট্র মন্ত্রণালয়ের সুপারিনটেনডেন্ট - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0104-19",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "What is the feminine gender of ‘swain’?",
+   "options": [
+    "swainess",
+    "witch",
+    "nymp",
+    "bitch"
+   ],
+   "answer": "nymp",
+   "explanation": "swain (গ্রাম্য যুবক) nymp or nymph ( অল্প বয়স্ক গ্রাম্য মহিলা)",
+   "source": "বাংলাদেশ বেতারের সহ- সম্পাদক ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0104-16",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is common gender?",
+   "options": [
+    "Baby",
+    "Girl",
+    "Man",
+    "Boy"
+   ],
+   "answer": "Baby",
+   "explanation": "",
+   "source": "তথ্য অফিসার- ০৫, প্রাথমিক শিক্ষা অধিদপ্তরের হিসাব সহকারী - ১১, রাঃবিঃ (দর্শ ন) ০৯-১০ , (A ৫ ) ১২ -১৩ , (I, চারুকলা) ১৫ -১৬, ইঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0104-17",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "কোনটি স্ত্রীবাচক শব্দ?",
+   "options": [
+    "King",
+    "Queen",
+    "Monarch",
+    "None"
+   ],
+   "answer": "Queen",
+   "explanation": "",
+   "source": "পরিবার পরিকল্পনা অধিদপ্তরের ক্যাশ সরকার ও অফিস সহায়ক ২০১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0104-18",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is opposite gender of “Doctor”?",
+   "options": [
+    "Lady doctor",
+    "Doctress",
+    "Nurse",
+    "Doctorex"
+   ],
+   "answer": "Lady doctor",
+   "explanation": "",
+   "source": "আনসার ও ভিডিপি অধিদপ্তরের সার্কেল অ্যাডজুটেন্ট - ১০, বাংলাদেশ রেলওয়ের উপসহকারী প্রকৌশলী (সিভিল ) -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0104-20",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "An unmarried woman is called-",
+   "options": [
+    "seamstress",
+    "bachelor",
+    "nurse",
+    "spinster"
+   ],
+   "answer": "spinster",
+   "explanation": "",
+   "source": "মাধ্য: প্রধান শি . -০৩, সমাজ . অফি . -০৬, জঃবিঃ ( A ) ১২ -১৩ , রাঃবিঃ D ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0104-21",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The correct feminine of “Nephew”?",
+   "options": [
+    "Niece",
+    "Nice",
+    "Nephews",
+    "Nisei"
+   ],
+   "answer": "Niece",
+   "explanation": "",
+   "source": "Investment Corporation of Bangladesh Cashier-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0105-22",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Opposite gender of ‘lady’ is-",
+   "options": [
+    "baroness",
+    "lord",
+    "duchess",
+    "laddie"
+   ],
+   "answer": "lord",
+   "explanation": "",
+   "source": "৯ম বিজেএস (সহকারী জজ) - ১৪, স্বাস্থ্য অধিদপ্তরের অফিস সহায়ক) -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0105-23",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "‘Duchess’ is the feminine of--.",
+   "options": [
+    "duke",
+    "dutch",
+    "dutchman",
+    "duch"
+   ],
+   "answer": "duke",
+   "explanation": "",
+   "source": "উপজেলা পরিসংখ্যান কর্মকতার্- ১০, প্রাক প্রাথমিক সহকারী শিক্ষক -১৫, রাঃবিঃ ( E ১ ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0105-24",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The opposite gender of “witch”? (যাদুকরী)",
+   "options": [
+    "villain",
+    "wizard",
+    "dog",
+    "hind"
+   ],
+   "answer": "wizard",
+   "explanation": "",
+   "source": "রাঃবিঃ (দর্শ ন) ০৬-০৭ , ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0105-25",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The masculine gender of “Spinster” is -.",
+   "options": [
+    "unattached",
+    "single",
+    "bachelor",
+    "free"
+   ],
+   "answer": "bachelor",
+   "explanation": "",
+   "source": "সাধারণ বীমা কপোর্রেশন (জুনিয়র অফিসার) -১৬, পল্লী উন্নয়ন ও সমবায় বিভাগের ১টি বাড়ি ১টি খামার প্রকল্পের জেলা সমন্বয়কারী -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0105-26",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is in feminine form?",
+   "options": [
+    "nun",
+    "boar",
+    "drone",
+    "emperor"
+   ],
+   "answer": "nun",
+   "explanation": "",
+   "source": "প্রধান সহকারী পরিদর্শক (শ্রম মন্ত্রণালয়) -০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0105-27",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "What is the feminine gender of “heir”? ( উত্তরাধিকারী )",
+   "options": [
+    "Heiress",
+    "heiess",
+    "haires",
+    "heirs"
+   ],
+   "answer": "Heiress",
+   "explanation": "",
+   "source": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের উপ-সহকারী প্রকৌশলী (সিভিল) ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0105-28",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The masculine form of ‘Duchess’?",
+   "options": [
+    "King",
+    "Duke",
+    "Dutch",
+    "Lord"
+   ],
+   "answer": "Duke",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণা লয়ের অধীন চলচ্চিত্র ও প্রকাশনা অধিদপ্তরের ক্যামেরাম্যান -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0105-29",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "What is the feminine gender of the word ‘earl’?",
+   "options": [
+    "Lady",
+    "Queen",
+    "Countess",
+    "Heroine"
+   ],
+   "answer": "Countess",
+   "explanation": "",
+   "source": "পরিবার পরিকল্পনা সহকারী/ পরিদর্শক ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0105-30",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The masculine gender of “Bride” (কনে) is -",
+   "options": [
+    "Husband",
+    "Bridegroom",
+    "Brider",
+    "Bride"
+   ],
+   "answer": "Bridegroom",
+   "explanation": "",
+   "source": "রাঃবিঃ (ইতিহাস) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0105-31",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The feminine gender of ‘Don’ is- ( মহাশয় )",
+   "options": [
+    "Dona",
+    "Donni",
+    "Donne",
+    "Donna a"
+   ],
+   "answer": "Donna a",
+   "explanation": "",
+   "source": "রাঃবিঃ (E) ১৮- ১৯, ইঃবিঃ (গ) ১২ -১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0106-32",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "What is the opposite/masculine gender of “Mare”?",
+   "options": [
+    "Mermaid",
+    "stallion",
+    "bear",
+    "dog"
+   ],
+   "answer": "stallion",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮",
+   "confidence": "high",
+   "bcs": 34
+  },
+  {
+   "id": "expert-ch07-0106-33",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "What is the masculine form of ‘bee’?",
+   "options": [
+    "drone",
+    "hart",
+    "colt",
+    "stag"
+   ],
+   "answer": "drone",
+   "explanation": "bee স্ত্রী মৌমাছি masculine form হলো drone পুং মৌমাছি। hart অর্থ হরিণ colt অর্থ অশ্বশাবক আর stag অর্থ হরিণ।",
+   "source": "শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের শ্রম পরিদর্শক (সেফটি); মেকানিক্যালর ে টকনোলজি - ১৯, মাধ্য. ও উচ্চ মাধ্য. শিক্ষা অধি. ( প্রদর্শক) ২৭ আগস্ট ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0106-34",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which is the opposite gender of deer?",
+   "options": [
+    "Goose",
+    "Doe",
+    "Pea hen",
+    "Hare"
+   ],
+   "answer": "Doe",
+   "explanation": "",
+   "source": "সড়ক ও সেতু পরিবহন মন্ত্রাণ. উপ - সহকারী প্রকৌশলী (যান্ত্রিক) -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0106-36",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The feminine gender of “drone” ( পুং মৌমাছি) is–",
+   "options": [
+    "Goose",
+    "Hind",
+    "Ewe- ইউউ",
+    "Bee"
+   ],
+   "answer": "Bee",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (সিনিয়র অফিসার) -১৫, রাঃবিঃ ( E , বিজোড়) ১৪ -১৫, ( G ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0106-37",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "A “drone” ( পুং মৌমাছি) is -",
+   "options": [
+    "a male bee",
+    "an egg",
+    "a worker",
+    "an undeveloped female"
+   ],
+   "answer": "a male bee",
+   "explanation": "",
+   "source": "ইঃবিঃ ০৫-০৬, রাঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0106-38",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The feminine of ‘done’ is -",
+   "options": [
+    "bee",
+    "hind",
+    "ewe",
+    "lass"
+   ],
+   "answer": "bee",
+   "explanation": "done এর স্থলে drone হবে। drone এর স্ত্রী লিঙ্গ হলো bee. Hind অর্থ মাদি হরিণ ewe অর্থ ভেড়ী আর lass অর্থ বালিকা।",
+   "source": "স্বাস্থ্য ও পরিবার কল্যাণ মন্তণালয়ের স্বাস্া্থ্য প্রকৌশল অধি. এস্টিমেটর ) ুর) -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0106-39",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one of the following is a feminine gender?",
+   "options": [
+    "Hen",
+    "Chirman",
+    "Book",
+    "Table"
+   ],
+   "answer": "Hen",
+   "explanation": "",
+   "source": "সামাজসেবা অধিপ্তরের অফিস সহায়ক -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0106-40",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which is in masculine of “bee”?",
+   "options": [
+    "Roe",
+    "Mare",
+    "Neice",
+    "Drone"
+   ],
+   "answer": "Drone",
+   "explanation": "",
+   "source": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের উপ-সহকারী প্রকৌশলী - ১৯, পররাষ্ট্র মন্ত্রণালয়ের সাইবার অফিসার - ১২, গণপূর্ত অধিদপ্তরের উপ - সহকারী প্রকৌশলী (সিভিল) - ১১, প্রাকঃ প্রাঃ সহঃ শিঃ নিঃ পরীক্ষা -১৫ , হুবহু কমন প্রশ্ন: জাঃকঃকাঃনঃইঃবিঃ (ডি) , (সেট:১) , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0106-41",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The feminine gender of the word ‘horse’ is-",
+   "options": [
+    "Bitch",
+    "Mare",
+    "Stallion",
+    "Vixen"
+   ],
+   "answer": "Mare",
+   "explanation": "",
+   "source": "রাঃবিঃ (social Science) ০৫-০৬ , জঃবিঃ ( B ) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0106-42",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is in masculine form?",
+   "options": [
+    "Mare( ঘোটকী )",
+    "Nymph( জলপরী )",
+    "Stag ( পুং হরিণ )",
+    "Heiress (উত্তরাধীকারিনী)"
+   ],
+   "answer": "Stag ( পুং হরিণ )",
+   "explanation": "",
+   "source": "শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের সহকারী প্রধান পরিদর্শক (শ্রম মন্ত্রণালয়)-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0106-43",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which of the following is masculine gender?",
+   "options": [
+    "Mare",
+    "Duck",
+    "Deer",
+    "Buck"
+   ],
+   "answer": "Buck",
+   "explanation": "",
+   "source": "Southeast Bank Ltd. Trainee Officer-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0107-45",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is masculine gender?",
+   "options": [
+    "Cow",
+    "Ox",
+    "Bitch",
+    "Hen/Nun"
+   ],
+   "answer": "Ox",
+   "explanation": "",
+   "source": "NBR এর সহকারী রাজস্ব কর্মকর্তা - ১২, NSI এর অফিষ অ্যাসিসটেন্ট - ১৭পরিবার পরিকল্পনা অধিদপ্তরের সহকারী অফিসার কর্মকতার্ - ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0107-46",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The feminine gender of the word ‘Bull’?",
+   "options": [
+    "Calf",
+    "ewe",
+    "cow",
+    "mare"
+   ],
+   "answer": "cow",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (E) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0107-47",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is the feminine gender?",
+   "options": [
+    "Colt",
+    "Hart",
+    "Friar",
+    "nun"
+   ],
+   "answer": "nun",
+   "explanation": "",
+   "source": "NBR এর সহকারী রাজস্ব কর্মকর্তা - ১২, সহকারী পরিকল্পনা কর্মকর্তা - ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0107-48",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is a common gender?",
+   "options": [
+    "Prince",
+    "Ewe",
+    "Spouse",
+    "Mare"
+   ],
+   "answer": "Spouse",
+   "explanation": "Spouse( স্বামী ও স্ত্রী) - Common; Prince ( রাজকুমার) - masculine; ewe/mare- উভয়ই feminine ;",
+   "source": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের সিনিয়র স্টাফ নার্স (বাতিলকৃত) ২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0107-49",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is the example of common gender?",
+   "options": [
+    "Hart",
+    "Buck",
+    "Deer",
+    "Filly"
+   ],
+   "answer": "Deer",
+   "explanation": "",
+   "source": "স্বাস্থ্য অধিদপ্তরের অধীন স্বাস্থ্য সহকারী -০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0107-51",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The feminine gender of “colt” ( ঘোড়া) is -",
+   "options": [
+    "horse",
+    "filly",
+    "mare",
+    "folly"
+   ],
+   "answer": "filly",
+   "explanation": "Mare (ঘোটকী -Adult ages female horse); Filly (ঘোটকী- A young ages female horse) এবং Colt ( ঘোড়া- A young ages male horse); তাই colt এর সাথে অর্থ মিল রেখে সঠিক উত্তর- b;",
+   "source": "প্রবাসী কল্যাণ ব্যাংক (C)ash Off), ইঃবিঃ ( B ) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0107-52",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The opposite gender of “fox” is - (খেঁকশিয়াল)",
+   "options": [
+    "Foxy",
+    "Female fox",
+    "Bitch",
+    "Vixen"
+   ],
+   "answer": "Vixen",
+   "explanation": "",
+   "source": "রাঃবিঃ (Law), ০৩-০৪, ০৫-০৬ , (ইসলামিক স্টাডিজ) ০৯-১০, মহা- হিসাব নিরীক্ষক ও নিয়ন্ত্রকের কাযার্লয়ের অধীন অডিটর -১৪, ইঃবিঃ ( B ) ১৪-১৫, (F) ১৭-১৮, ন্যাশনাল ক্যাডেট কোর অধি. (অফিস সহ.) ৫ মার্চ ২১ , NSI ( কম্পি. অপা.) ০৩ এপ্রিল ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0107-53",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which of the following is a feminine gender?",
+   "options": [
+    "puppy",
+    "mare",
+    "drone",
+    "lion"
+   ],
+   "answer": "mare",
+   "explanation": "",
+   "source": "ডাক ও টেলিযোগাযোগ বিভাগের অধীন ডাক অধিদপ্তরের বিল্ডিং ওভারশিয়ার- ১৮, বাংলাদেশ মেরিন একাডেমী ১৫ -১৬, জঃবিঃ (D) ১১- ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0107-54",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The feminine gender of ‘Boar’ is-",
+   "options": [
+    "Vixen",
+    "Sow",
+    "Bore",
+    "Bitch"
+   ],
+   "answer": "Sow",
+   "explanation": "",
+   "source": "জাঃবিঃ লোকপ্রশাসন - ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0107-55",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Masculine of “sow - সোঅ ” ( শুকরী ) is -",
+   "options": [
+    "bull",
+    "fox",
+    "hart",
+    "boar"
+   ],
+   "answer": "boar",
+   "explanation": "",
+   "source": "ইঃবিঃ ( B ) ১৪-১৫, মাঃভাঃবিঃপ্রঃবিঃ (C) ১৬-১৭, রাঃবিঃ (গণযোগাযোগ) ০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0107-56",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The feminine of “ram” is -",
+   "options": [
+    "doe",
+    "bitch",
+    "ewe- ইউউ",
+    "drake"
+   ],
+   "answer": "ewe- ইউউ",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (২য় ধা প) -১৯, চঃবিঃ (E) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0107-57",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Select the masculine gender.",
+   "options": [
+    "duck",
+    "ewe",
+    "ram",
+    "mare"
+   ],
+   "answer": "ram",
+   "explanation": "",
+   "source": "ডাক অধিদপ্তরের এস্টিমেটর -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0107-58",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is in feminine form?",
+   "options": [
+    "Deer",
+    "Bull",
+    "Horse",
+    "Doe"
+   ],
+   "answer": "Doe",
+   "explanation": "",
+   "source": "ব্যক্তিগত কর্মকর্তা ( আইন, বিচার ও সংসদ সচিবালয়) ১২, সমাজসেবা অফিসার (সমাজ কল্যাণ মন্ত্রণালয়) -১০, বিমান বাংলাদেশ Air. সহ. ব্যব . (TG). ০৯ জানু. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0107-59",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is feminine gender?",
+   "options": [
+    "Drone",
+    "sow ( শূকরী )",
+    "Fox",
+    "Hart"
+   ],
+   "answer": "sow ( শূকরী )",
+   "explanation": "",
+   "source": "কুঃবিঃ (B) ১৫-১৬, পাঃবিঃপ্রঃবিঃ C, বিজ্ঞান ১৬-১৭, জঃবিঃ ( D ) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0108-60",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "What is feminine gender of “Tiger”?",
+   "options": [
+    "trigren",
+    "tigress",
+    "tigeri",
+    "tigerian"
+   ],
+   "answer": "tigress",
+   "explanation": "",
+   "source": "ইঃবিঃ (F) ০৪-০৫, মাঃভাঃবিঃপ্রঃবিঃ A, ১৩- ১৪, প্রবাসী কল্যাণ ˆবদেশিক কর্মসংস্থান মন্ত্রণালয়ের সহকারী পরিচালক - ১২ , ইঃবিঃ ইউনিট জি ২০১৮ -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0108-61",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The feminine form of the word “Author” is:",
+   "options": [
+    "Authors",
+    "Authorss",
+    "Authoress",
+    "Authores"
+   ],
+   "answer": "Authoress",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্সক (২৫ জেলা) -১৯, গণপূর্ত অধিদপ্তরের হিসাব সহকারী -১৬, হুবহু কমন প্রশ্ন: প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (১ম ধাপ ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0108-62",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The opposite gender of ‘Emperor’ is-",
+   "options": [
+    "Emperori",
+    "Empress",
+    "Empros",
+    "Emprossi"
+   ],
+   "answer": "Empress",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ (C) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0108-63",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The opposite of “poet”?",
+   "options": [
+    "poetess",
+    "Female poet",
+    "Poet",
+    "Poetress"
+   ],
+   "answer": "poetess",
+   "explanation": "",
+   "source": "রাঃবিঃ (B) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0108-64",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Begum Sufia Kamal is a famous (poet).",
+   "options": [
+    "female poet",
+    "poet",
+    "poetess",
+    "poetriess"
+   ],
+   "answer": "poetess",
+   "explanation": "",
+   "source": "সমাজকল্যাণ মন্ত্রণালয়ের অধীন উপজেলা সমাজসেবা অফিসার -০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0109-66",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The feminine gender of the word ‘John’ is-",
+   "options": [
+    "Jane",
+    "June",
+    "Jun",
+    "Junee"
+   ],
+   "answer": "Jane",
+   "explanation": "",
+   "source": "ইঃবিঃ © ১৩-১৪, ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0109-67",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The feminine form of ‘Prosecutor’ is-",
+   "options": [
+    "Prosecutrix",
+    "prosecutress",
+    "Prosecutora",
+    "Prosecuter"
+   ],
+   "answer": "Prosecutrix",
+   "explanation": "",
+   "source": "কুঃবিঃ (B) ১৮-১৯, ইঃবিঃ (C) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0109-68",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is feminine noun?",
+   "options": [
+    "abbot",
+    "enchanter",
+    "pea-cock",
+    "executrix"
+   ],
+   "answer": "executrix",
+   "explanation": "",
+   "source": "রাঃবিঃ (গণযোগাযোগ ও সাংবাদিকতা) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0109-69",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "What is the feminine equivalent of the word comedian?",
+   "options": [
+    "Comedic",
+    "comediane",
+    "Comedienne",
+    "Commodious"
+   ],
+   "answer": "Comedienne",
+   "explanation": "",
+   "source": "সহকারী থানা শিক্ষা অফিসার -৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0110-72",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which of the noun is used in the feminine form?",
+   "options": [
+    "anger",
+    "time",
+    "moon",
+    "none"
+   ],
+   "answer": "moon",
+   "explanation": "",
+   "source": "প্রা.সহ. শিক্ষক ২০১৮ (স্থগিত ২০১৪) ১৫জেলা",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0110-73",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Identify the masculine gender.",
+   "options": [
+    "The sun",
+    "The moon",
+    "The earth",
+    "Spring"
+   ],
+   "answer": "The sun",
+   "explanation": "",
+   "source": "রাঃবিঃ (E) ১৮- ১৯ , জীবন বীমা (অফিস সহ. ও কম্পি. মুদ্রাক্ষরিক) ৪ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0110-78",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is masculine gender?",
+   "options": [
+    "bitch",
+    "witch",
+    "vixen",
+    "None of these"
+   ],
+   "answer": "None of these",
+   "explanation": "",
+   "source": "রাঃবিঃ (D- বাণিজ্য/অবাণিজ্য) ১৩ -১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0110-79",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is the feminine form?",
+   "options": [
+    "Deer",
+    "Bull",
+    "Doe",
+    "Horse"
+   ],
+   "answer": "Doe",
+   "explanation": "",
+   "source": "পাঃবিঃপ্র ঃবিঃ ( A ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0110-80",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is Masculine gender?",
+   "options": [
+    "Heir",
+    "Cow",
+    "Niece",
+    "Bee"
+   ],
+   "answer": "Heir",
+   "explanation": "",
+   "source": "পরিবার কল্যাণ পরিদর্শিকা প্রশিক্ষণার্থী -১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0110-81",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Find out the masculine gender:",
+   "options": [
+    "witch",
+    "drone",
+    "nun",
+    "mare"
+   ],
+   "answer": "drone",
+   "explanation": "Drone- পুং মৌমাছি হলো masculine পুং লিঙ্গ। Option এর বাকি শব্দগুলো feminine gender, যাদের অর্থ witch মোহিনীয় নারী, nun অর্থ সন্ন্যাসিনী mare আর অর্থ ঘোটকী। C Liberty D Death Ans:d",
+   "source": "সরকারি মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0110-75",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which of the following noun is used in the masculine form?",
+   "options": [
+    "Time",
+    "Autumn",
+    "Moon",
+    "Peace"
+   ],
+   "answer": "Time",
+   "explanation": "",
+   "source": "চঃবিঃ (E-Law) ০৫-০৬, রাঃবিঃ (E ৩ ) ১৭- ১৮, পল্লী সঞ্চয় ব্যাংক (ক্যাশ অফিসার) -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0110-76",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The moon has hidden her face behind the cloud. Here the moon is-",
+   "options": [
+    "Masculine",
+    "Feminine",
+    "Common",
+    "None"
+   ],
+   "answer": "Feminine",
+   "explanation": "",
+   "source": "চঃবিঃ ( A ) ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0110-82",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The following of which is a common gender?",
+   "options": [
+    "orphan",
+    "gander",
+    "cock",
+    "pea-hen"
+   ],
+   "answer": "orphan",
+   "explanation": "",
+   "source": "রাঃবিঃ (E) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0110-83",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which of the noun is used in the feminine form",
+   "options": [
+    "Time",
+    "Autumn",
+    "Moon",
+    "None ,c"
+   ],
+   "answer": "Autumn",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৬-০৭, DPE সহকারী শিক্ষক -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0110-84",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is a feminine gender?",
+   "options": [
+    "Drone",
+    "Sow",
+    "Fox",
+    "Hart"
+   ],
+   "answer": "Sow",
+   "explanation": "",
+   "source": "পাঃবিঃপ্রঃবিঃ (বিজ্ঞান) ১৬- ১৭, কুঃবিঃ( B ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0110-85",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "What is the masculine form of “Bee”?",
+   "options": [
+    "Hart",
+    "Drone",
+    "stag",
+    "colt"
+   ],
+   "answer": "Drone",
+   "explanation": "",
+   "source": "গণপূর্ত অধিদপ্তরের উপসহকারী প্রকৌশলী - ১১, পররাষ্ট্র মন্ত্রণালয়ের সাইফার অফিসার- ১২, প্রাক - প্রাথমিক সহকারী শিক্ষক (সিলেট) -১৫, ইঃবিঃ ( B) ১৩- ১৪, বেসাম. বিমান কতৃর্. (Inspector) ১০ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0111-86",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The female of a horse is called –",
+   "options": [
+    "a stallion",
+    "a buck",
+    "a doe",
+    "a mare"
+   ],
+   "answer": "a mare",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ ( B ) ১৬-১৭, সহকারী রাজস্ব কর্মকতার্ -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0111-87",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one the opposite gender of doctor?",
+   "options": [
+    "lady doctor",
+    "doctress",
+    "nurse",
+    "doctorex"
+   ],
+   "answer": "lady doctor",
+   "explanation": "",
+   "source": "সার্কেল অ্যাডজুটেন্ট - ১০, রেলওয়ের উপসহকারী প্রকৌশলী (সিভিল) -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0111-88",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Opposite gender of “bitch”",
+   "options": [
+    "calf",
+    "fox",
+    "dog",
+    "lion"
+   ],
+   "answer": "dog",
+   "explanation": "",
+   "source": "রাঃবিঃ ( E ,বিজোড়)১৬ -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0111-89",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "“Duchess” is feminine of-",
+   "options": [
+    "Dramatist",
+    "Dutchman",
+    "Duke",
+    "Earl"
+   ],
+   "answer": "Duke",
+   "explanation": "",
+   "source": "উপজেলা পরিসংখ্যান কর্মকতার্- ১০, প্রাক - প্রাথমিক সহকারী শিক্ষক (মুন্সীগঞ্জ, ফেনী) -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0111-90",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Find out the feminine gender.",
+   "options": [
+    "Tutor",
+    "Duck",
+    "Bachelor",
+    "Prince"
+   ],
+   "answer": "Duck",
+   "explanation": "",
+   "source": "প্রবাসী কল্যাণ ও বৈ. কর্মসংস্থান মন্ত্রণা. উপ - সহকারী পরিচালক - ২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0111-91",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which of the following is a feminine gender?",
+   "options": [
+    "Spinster",
+    "Bachelor",
+    "Duke",
+    "Count"
+   ],
+   "answer": "Spinster",
+   "explanation": "",
+   "source": "ঢাঃবিঃ অধিভুক্ত ৭ কলেজ ২০১৮ - ১৯ ইউনিট বণিজ্য",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0111-92",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is a feminine gender?",
+   "options": [
+    "bachelor",
+    "hunter",
+    "witch",
+    "tiger"
+   ],
+   "answer": "witch",
+   "explanation": "Option গুলোর মাঝে feminine gender/ স্ত্রী লিঙ্গ হলো witch মোহিনীয় নারী। তাছাড়া bachelor অর্থ অবিবাহিত পুরুষ, hunter অর্থ শিকারি আর অর্থ tiger -বাঘ।",
+   "source": "স্বাস্থ্য ও পরিবার কল্যাণ মন্তণালয়ের স্বাস্া্থ্য প্রকৌশল অধিদপ্তরের সহকারী প্রকৌশলরী (সিভিল) - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0111-93",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The correct feminine of “gander” is-",
+   "options": [
+    "Doe",
+    "Buck",
+    "Duck",
+    "Goose"
+   ],
+   "answer": "Goose",
+   "explanation": "",
+   "source": "KUET ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0111-94",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "“Hind” is the example of ---- gender.",
+   "options": [
+    "Feminine",
+    "Neuter",
+    "Masculine",
+    "Common"
+   ],
+   "answer": "Feminine",
+   "explanation": "",
+   "source": "ইসলামী বিশ্ববিদ্যালয় (বি) ১৫ -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0111-95",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which of the following in the Masculine gender of ‘Deer’?",
+   "options": [
+    "mate",
+    "duck",
+    "doe",
+    "buck"
+   ],
+   "answer": "buck",
+   "explanation": "",
+   "source": "বাংলাদেশ ˆতল, গ্যাস ও খনিজ সম্পদ করপোরেশন পেটো্রাবাংলা’র হিসাব সহকারী - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0111-96",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "What is the feminine gender of ‘heir",
+   "options": [
+    "heiress",
+    "heires",
+    "haires",
+    "heirs"
+   ],
+   "answer": "heiress",
+   "explanation": "",
+   "source": "স্বাস্থ্য ও পরিবার কল্যাণ মন্তণালয়ের উপ-সহকারী প্রকৌশলরী (সিভিল) - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0111-97",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which words is in feminine form?",
+   "options": [
+    "nun",
+    "boar",
+    "drone",
+    "emperor"
+   ],
+   "answer": "nun",
+   "explanation": "",
+   "source": "প্রধান সহকারী পরিদর্শক (শ্রম মন্ত্রণালয়) - ০৯, পরিবার পরিকল্পনা অধি. পরিবার কল্যাণ পরিদর্শিকা ২০১২, ২০১৮, স্বাস্থ্য মন্ত্রণালয়ের সহকারী প্রকৌশলী ২০১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0111-98",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one of the following words is different form the others?",
+   "options": [
+    "Stag",
+    "vixen",
+    "mare",
+    "witch"
+   ],
+   "answer": "Stag",
+   "explanation": "",
+   "source": "পরিবার পরিকল্পনা সহকারী/পরিবার পরিকল্পনা পরিদর্শক -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0111-99",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Identify the feminine gender:",
+   "options": [
+    "buck",
+    "bitch",
+    "groom",
+    "actor"
+   ],
+   "answer": "bitch",
+   "explanation": "Option গুলোর মধ্যে feminine gender স্ত্রীলিঙ্গ হলো bitch মাদি কুকুর। Option এর বাকি word গুলো masculine gender, যেখানে buck অর্থ পুরুষ জাতীয় হরিণ, groom অর্থ বর; আর actor অর্থ অভিনেতা।",
+   "source": "সরকারি মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0111-100",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one is masculine form?",
+   "options": [
+    "Roe",
+    "Mare",
+    "Niece",
+    "Drake"
+   ],
+   "answer": "Drake",
+   "explanation": "",
+   "source": "উপজেলা পরিসয়খ্যাস কর্মকতার্ -১০, সামরিক ভ‚মি ও ক্যান্ট. অধি. (জুনিয়র শিক্ষক) ০৬ মার্চ ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch07-0111-102",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "The masculine gender of “Duck” is-",
+   "options": [
+    "cob",
+    "drake",
+    "gander",
+    "duckling"
+   ],
+   "answer": "drake",
+   "explanation": "",
+   "source": "রাঃ বিঃ (E) বিজোড় ১৫ -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch31",
+ "questions": [
+  {
+   "id": "expert-ch31-0463-38",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "What time --- on television?",
+   "options": [
+    "are",
+    "the",
+    "news",
+    "none"
+   ],
+   "answer": "are",
+   "explanation": "নির্দিষ্ট করে বুঝাতে the news হবে। আর news singular তাই is দ্বারা সঠিক উত্তর- a ।",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ A is the news B is news ( G) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0463-39",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "What time ---?",
+   "options": [
+    "does the train leave",
+    "the train leaves",
+    "the train is leaving",
+    "leaves the train"
+   ],
+   "answer": "does the train leave",
+   "explanation": "",
+   "source": "বিদু্যৎ, জ্বালানি ও খনিজ সম্পদ মন্ত্রণালয়ের নিরাপত্তা কর্মকর্তা - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0463-40",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "Identify the correct sentence.",
+   "options": [
+    "Which colour you prefer , the red or the blue?",
+    "Which colour do you prefer , the red or the blue?",
+    "Which colour you prefer , the red or blue?",
+    "Which colour you prefer more , the red or the blue?"
+   ],
+   "answer": "Which colour do you prefer , the red or the blue?",
+   "explanation": "",
+   "source": "PSC -০৪ , NU (মানবিক) ১২-১৩, পাঃবিঃপ্রঃবিঃ (A) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0463-41",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "What time ---? (ফিল্ম কয়টায় শুরু হয়?)",
+   "options": [
+    "begins the film",
+    "does begin the film",
+    "does the film begin",
+    "does the film begins"
+   ],
+   "answer": "does the film begin",
+   "explanation": "",
+   "source": "কুঃবিঃ (A) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0463-42",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "How much (she owe) you now?",
+   "options": [
+    "does",
+    "she",
+    "owe",
+    "owed"
+   ],
+   "answer": "owe",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ A owes B is owing (খ-বিজ্ঞান) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0463-43",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "Find the correct sentence. (দশটি ডিমের দাম কত?)",
+   "options": [
+    "How much the cost is of ten eggs?",
+    "How much the ten eggs is costing?",
+    "How much is the cost of ten eggs?",
+    "How much the ten eggs cost?"
+   ],
+   "answer": "How much is the cost of ten eggs?",
+   "explanation": "",
+   "source": "বঃবিঃ (C) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0464-45",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "When --- Penicillin? ( ফ্লেমিং কখন পেনিছিলিন আবিষ্কার করেছিলেন? )",
+   "options": [
+    "did Fleming invent",
+    "Fleming invested",
+    "Fleming invents",
+    "has Fleming invented"
+   ],
+   "answer": "did Fleming invent",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B), ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0464-46",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "Which of the following sentence is correct?",
+   "options": [
+    "Why you have done this?",
+    "Why did you have done this?",
+    "Why have you done this?",
+    "Why you had done this?"
+   ],
+   "answer": "Why have you done this?",
+   "explanation": "",
+   "source": "১৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৬",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch31-0464-47",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "Where ---? (তুমি কোথায় তোমার চুল কাটালে/ কাটিয়েছ?)",
+   "options": [
+    "did you cut your hair",
+    "have you cut your hair",
+    "did you have cut your hair",
+    "did you have your hair cut"
+   ],
+   "answer": "did you have your hair cut",
+   "explanation": "have one’s hair cut = চুল কাটানো/কাটিয়ে নেয়া; I’m going to have my hair cut. আমি চুল কাটাতে যাচ্ছি।",
+   "source": "আইন মন্ত্রণালয় (সহকারী সচিব, ড্রাফটিং)-০৫, ঢাঃবিঃ (D) ০১-০২, বেঃরোঃবিঃ (খ, বিজ্ঞান) ০৯-১০, কুঃবিঃ (B) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0464-48",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "When --- we see you again? ( কখন আমরা আবার দেখা করব? )",
+   "options": [
+    "shall",
+    "will",
+    "should",
+    "would"
+   ],
+   "answer": "shall",
+   "explanation": "",
+   "source": "যঃবিঃপ্রঃবিঃ A, ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0464-49",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "Why --- done this? (তুমি কেন এটা করেছ?)",
+   "options": [
+    "you have",
+    "did you have",
+    "have you",
+    "you had"
+   ],
+   "answer": "have you",
+   "explanation": "",
+   "source": "পরিসংখ্যান বু্যরোর ডেটা এন্ট্রি অপারেটর-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0464-50",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "Choose the correct sentence. (তুমি পুরাতন গাড়িটা কেন কিনলে?)",
+   "options": [
+    "Why you bought the old car?",
+    "Why did you buy the old car?",
+    "Why you did buy the old car?",
+    "Why do you bought the old car?"
+   ],
+   "answer": "Why did you buy the old car?",
+   "explanation": "",
+   "source": "সাইফার অফিসার (প্রতিরক্ষা মন্ত্রণালয়)-৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0464-51",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "Why --- use the medieval Bengali legend in the poem?",
+   "options": [
+    "the poet",
+    "is the poet",
+    "does the poet",
+    "do every poet"
+   ],
+   "answer": "does the poet",
+   "explanation": "",
+   "source": "চঃবিঃ (A) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0464-52",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "What (you to do) last night? (তুমি গতরাত্রে কি করেছিলে?)",
+   "options": [
+    "What did you do last night?",
+    "What you did last night?",
+    "What had you done last night?",
+    "What have you done last night?"
+   ],
+   "answer": "What did you do last night?",
+   "explanation": "",
+   "source": "৯ম প্রভাষক নিবন্ধন-১৩, ইঃবিঃ (G) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0464-53",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "What (you to do) last night?",
+   "options": [
+    "you did",
+    "did you do",
+    "had you done",
+    "did you"
+   ],
+   "answer": "did you do",
+   "explanation": "",
+   "source": "বাংলাদেশ পরিঃ বু্যঃ জুুনিয়র পরিঃ সহঃ (৩-১-২০২০)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0464-54",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "‘When ---?’ I’m sure. More than 100 years ago.",
+   "options": [
+    "did the telephone invent",
+    "has the telephone invented",
+    "was invented the telephone",
+    "was the telephone invented"
+   ],
+   "answer": "was the telephone invented",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (G) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0465-58",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "Where ---? (কোথায় তোমার জন্ম হয়েছিল?)",
+   "options": [
+    "were you born",
+    "are you born",
+    "have you been born",
+    "did you born"
+   ],
+   "answer": "were you born",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (কর্মকতার্, ২য় শ্রেণী)-১৫, সহকারী সচিব(আইন, ড্রাফটিং)-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0465-62",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "Between whom ---? (কার কার মধ্যে লড়াইটি হয়েছিল? )",
+   "options": [
+    "the battle fought",
+    "the battle was fighting",
+    "the battle was fought",
+    "was the battle fought"
+   ],
+   "answer": "was the battle fought",
+   "explanation": "",
+   "source": "চঃবিঃ (D১) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0465-57",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "Which one is incorrect sentence?",
+   "options": [
+    "Why do you do it?",
+    "Why did you do it?",
+    "Why will you do it?",
+    "Why you do it?"
+   ],
+   "answer": "Why you do it?",
+   "explanation": "",
+   "source": "বাংলাদেশ মেরিন একাডেমী (বি) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0465-60",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "Which sentence is correct? (কোথায় তার জন্ম হয়েছিল?)",
+   "options": [
+    "Where was he born?",
+    "Where did you born?",
+    "Where has you born?",
+    "Where did he bear?"
+   ],
+   "answer": "Where was he born?",
+   "explanation": "",
+   "source": "NU ( মানবিক) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch31-0465-61",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "Choose the correct interrogative form.",
+   "options": [
+    "When did you born?",
+    "Where did he born?",
+    "Where are you born?",
+    "Where you born?"
+   ],
+   "answer": "Where did he born?",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (A) ০৭-০৮, (D) ১৪-১৫, রাঃবিঃ (A৫) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৭",
+   "confidence": "high"
+  }
+ ]
+}

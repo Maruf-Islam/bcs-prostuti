@@ -1,0 +1,434 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch30",
+ "questions": [
+  {
+   "id": "expert-ch30-0458-01",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Can you tell me where---?",
+   "options": [
+    "does Mr. Ali live",
+    "Mr. Ali does live",
+    "Mr. Ali lives",
+    "lives Mr. Ali"
+   ],
+   "answer": "Mr. Ali lives",
+   "explanation": "",
+   "source": "১৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫০",
+   "confidence": "high",
+   "bcs": 18
+  },
+  {
+   "id": "expert-ch30-0458-02",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Which of the following sentence is correct?",
+   "options": [
+    "Why you have done this?",
+    "Why did you have done this?",
+    "Why have you done this?",
+    "Why you had done this?"
+   ],
+   "answer": "Why have you done this?",
+   "explanation": "",
+   "source": "১৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫০",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch30-0459-03",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Choose the correct sentence:",
+   "options": [
+    "I know what does he want?",
+    "I know what does he wants?",
+    "I know what does he want.",
+    "I know what he wants."
+   ],
+   "answer": "I know what he wants.",
+   "explanation": "",
+   "source": "১৬তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (কলেজ /সমপর্যায়) -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0459-04",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "John was not been able to recall where -- -.",
+   "options": [
+    "does she live",
+    "she lives",
+    "did she live",
+    "lived the girl"
+   ],
+   "answer": "she lives",
+   "explanation": "",
+   "source": "রাঃবিঃ (B-Law) ০৮-০৯ , চঃবিঃ (B) ০৯-১০, ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0459-05",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "I don’t know ------ ( আমি জানিনা সে কে )",
+   "options": [
+    "who is he.",
+    "who is he?",
+    "who he is.",
+    "who he is?"
+   ],
+   "answer": "who he is.",
+   "explanation": "Main clause টি Assertive হলে বাক্যের শেষে full stop হয় বিধায় উত্তর হবে- c;",
+   "source": "জাঃবিঃ (C) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0459-09",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "I’m trying to calculate ----. ( আমি হিসাবের চেষ্টা করছি কি পরিমাণ অর্থ তুমি আমার কাছে পাও )",
+   "options": [
+    "how many money you owe me",
+    "you owe me how much money",
+    "you owe me how many money",
+    "how much money you owe me"
+   ],
+   "answer": "how much money you owe me",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ০৪- ০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0459-10",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "I have no idea how long ---. ( আমার কোন ধারনা নেই কত বড় সাক্ষাৎকার নিবে )",
+   "options": [
+    "does the interview take",
+    "will the interview take",
+    "takes the interview",
+    "the interview will take"
+   ],
+   "answer": "the interview will take",
+   "explanation": "",
+   "source": "চঃবিঃ (H) ১২-১৩, (H ২ ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0460-11",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "I wish you would tell me-----. (তুমি যদি বলতে পাশের বাড়িতে কে থাকে)",
+   "options": [
+    "who is being lived next door",
+    "who dose live next door",
+    "who lives next door",
+    "who was living next door"
+   ],
+   "answer": "who lives next door",
+   "explanation": "",
+   "source": "সিটি ব্যাংক (MTO) -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0460-12",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "The teacher asked the boy---.",
+   "options": [
+    "what was his name and what did he went",
+    "what his name was and what did he want",
+    "what his name was and what he wanted",
+    "what his name is and what he wanted"
+   ],
+   "answer": "what his name was and what he wanted",
+   "explanation": "",
+   "source": "চঃবিঃ (B ১ ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0460-16",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Can you tell me where ------?",
+   "options": [
+    "does Mr. Ali live",
+    "Mr. Ali does live",
+    "Mr. Ali lives",
+    "lives Mr. Ali"
+   ],
+   "answer": "Mr. Ali lives",
+   "explanation": "",
+   "source": "১৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫২",
+   "confidence": "high",
+   "bcs": 18
+  },
+  {
+   "id": "expert-ch30-0460-13",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "The doctor has not been able to determine when --- to mental capacity.",
+   "options": [
+    "did the woman begin",
+    "the woman began",
+    "began the woman",
+    "the woman was begun"
+   ],
+   "answer": "the woman began",
+   "explanation": "",
+   "source": "BAU (Set-A) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0460-15",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Please let me know why --- the class. ( আমাকে বল কেন তুমি ক্লাসে যাওনি)",
+   "options": [
+    "you didn’t attend",
+    "didn’t you attend",
+    "you didn’t attend to",
+    "you didn’t go"
+   ],
+   "answer": "you didn’t attend",
+   "explanation": "কোন স্থানে অংশগ্রহণ করা অর্থে attend এর সাথে to প্রয়োজন নেই বিধায় option- C ভুল। অপশন b ভুল কারণ didn’t বসবে you এর পরে। অপশন d ভুল কারণ ক্লাশে অংশগ্রহণ করা অর্থে go বসেনা। https://www.facebook.com/expertalim/ s কেমন হয়? উদাহরণ দাও। যুক্ত clause / sub-ordinate বসে। DU was founded ?",
+   "source": "ঢাঃবিঃ (A) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0460-17",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Do you know when ---? (তুমি কি জানো কয়টায় ক্লাস শুরু হয়?)",
+   "options": [
+    "the class starts",
+    "does the class start",
+    "will the class start",
+    "is the class start"
+   ],
+   "answer": "the class starts",
+   "explanation": "",
+   "source": "খুঃবিঃ ( প্রকৌশলবিদ্যা স্কুল) ১৩-১৪, জাঃকঃকাঃনঃইঃবিঃ (A) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0461-19",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Do you know --- at night? (তুমি কি জানো রাত্রে কতবার বাস চলাচল করে?)",
+   "options": [
+    "how often does the bus run",
+    "how often do the buses running",
+    "how often will the bus run",
+    "how often the bus runs"
+   ],
+   "answer": "how often the bus runs",
+   "explanation": "",
+   "source": "চঃবিঃ (B ৭ ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0461-20",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Could you tell me ---?",
+   "options": [
+    "what's the time",
+    "what time is it",
+    "what it is time",
+    "what time it is"
+   ],
+   "answer": "what time it is",
+   "explanation": "What এর সাথে complement হিসেবে time, topic, matter ইত্যাদি বসতে পারে বিধায় ‘what’ WH word টি complement সহ অর্থাৎ what time, what topic, what matter এভাবেও বসতে পারে। বাংলা: অনুগ্রহ করে বলবেন কি সময় Advanced Learning: Main clause + Who এর পর বাক্যের অর্থানুসারে subject + verb বসে। তবে subject না থাকলে সরাসরি verb বসতে পারে। তখন who নিজেই subject হয়। উদাহরণ হিসেবে নিচের MCQ দেখুন",
+   "source": "ইঃবিঃ ০২-০৩, ( G) ১৮-১৯, চঃবিঃ ( B ২ )১১-১২, ( D ৩ ) ১৬-১৭, (B) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0461-22",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Do you know ----- (জানো/জানেন আমি কে?)",
+   "options": [
+    "who I am?",
+    "who am I?",
+    "who I was",
+    "who I shall"
+   ],
+   "answer": "who I am?",
+   "explanation": "",
+   "source": "পোস্টমাস্টার জেনারেল/পোস্টাল অপারেটর-১৬, চঃবিঃ (ঘ) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0461-23",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Do you know when-----?",
+   "options": [
+    "DU was founded",
+    "was DU founded",
+    "DU founded",
+    "had DU been founded"
+   ],
+   "answer": "DU was founded",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0461-26",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Could you tell me ------? (কোথায় গিয়েছিলে , তুমি কি আমাকে বলতে পারো?)",
+   "options": [
+    "where did you go",
+    "where you went",
+    "where did you went",
+    "where are you go"
+   ],
+   "answer": "where you went",
+   "explanation": "",
+   "source": "জাঃবিঃ (গ)১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0461-27",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Could you tell me what time----? (কয়টা বাজে বলতে পার?)",
+   "options": [
+    "is it",
+    "was it",
+    "has it",
+    "it is"
+   ],
+   "answer": "it is",
+   "explanation": "",
+   "source": "চঃভেঃএ্যাঃবিঃবিঃ ১৩-১৪, চঃবিঃ (D৩) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0461-28",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Do you happen to know --- (তোমার কি জানা আছে সে কেন অফিস থেকে চলে গেছে?)",
+   "options": [
+    "why has he left the office?",
+    "why did he leave the office?",
+    "why he has left the office?",
+    "why had he left the office?"
+   ],
+   "answer": "why he has left the office?",
+   "explanation": "",
+   "source": "জাঃবিঃ (C ২ ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0462-30",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Choose the correct sentence. ( আমাকে বল তার নাম কি)",
+   "options": [
+    "Tell me what is his name.",
+    "Tell me what his is name.",
+    "Tell me what his name is.",
+    "Tell me what name is his."
+   ],
+   "answer": "Tell me what his name is.",
+   "explanation": "",
+   "source": "বিদু্যৎ, জ্বালানি ও খনিজ সম্পদ মন্ত্রণালয়ের নিরাপত্তা কর্মকর্তা -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0462-31",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Would you please tell us -----?",
+   "options": [
+    "when the next bus comes",
+    "when comes the next bus",
+    "when does the next bus come",
+    "when the next bus does come"
+   ],
+   "answer": "when the next bus comes",
+   "explanation": "",
+   "source": "ডাক, টেলিযো. ও তথ্যপ্রযুক্তি মন্ত্রণা. সহকারী প্রোগ্রামার-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0462-32",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Choose the correct sentence. ( ব্যাখ্যা কর কিভাবে তুমি এটা করিয়াছ )",
+   "options": [
+    "Explain how have you done this.",
+    "Explain how you done this.",
+    "Explain how did this.",
+    "Explain how you have done this."
+   ],
+   "answer": "Explain how you have done this.",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0462-35",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Can you tell me when -----? ( তুমি কি আমাকে বলতে পার কখন ট্রেন ছাড়ে? )",
+   "options": [
+    "does the train leave",
+    "the train leaves",
+    "leaves the train",
+    "the train will have left"
+   ],
+   "answer": "the train leaves",
+   "explanation": "",
+   "source": "চঃবিঃ (B ১ ) ১১-১২ , (I) ১৩-১৪, হাঃবিঃপ্রঃবিঃ ( A, F ) ১৪-১৫, মাঃভাঃবিঃপ্রঃবিঃ (D) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch30-0462-37",
+   "subject": "English Language & Literature",
+   "topic": "Embedded Questions",
+   "question": "Do you know ----?",
+   "options": [
+    "why Abir is absent today",
+    "why is Abir absent today",
+    "why was Abir absent today",
+    "why has Abir been absent today"
+   ],
+   "answer": "why Abir is absent today",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (ডি) সেট-এ/সি , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৪",
+   "confidence": "high"
+  }
+ ]
+}

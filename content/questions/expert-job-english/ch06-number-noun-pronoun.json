@@ -1,0 +1,2563 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch06",
+ "questions": [
+  {
+   "id": "expert-ch06-0082-01",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The verb of “Number” is-",
+   "options": [
+    "Number",
+    "Enumerate",
+    "Numbering",
+    "Numerical"
+   ],
+   "answer": "Enumerate",
+   "explanation": "এই প্রশ্নে প্রকৃত উত্তর Enumerate; তবে Enumerate না থাকলে number উত্তর করা যেতো।",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৪",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch06-0082-02",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "What is the plural form of the word ‘louse’?",
+   "options": [
+    "louses",
+    "lice",
+    "lices",
+    "licess"
+   ],
+   "answer": "lice",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস ও অন্যান্য",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0082-03",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Identity the word that remains the same in plural form.",
+   "options": [
+    "deer",
+    "horse",
+    "elephant",
+    "tiger"
+   ],
+   "answer": "deer",
+   "explanation": "Sheep, deer, pair এগুলো নিজেই Plural; এদের সাথে s/es যুক্ত হয় না।",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৪",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-ch06-0082-05",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one of the following words is in singular form?",
+   "options": [
+    "agenda",
+    "oases",
+    "radius",
+    "formulae"
+   ],
+   "answer": "radius",
+   "explanation": "radius হচ্ছে singular এর plural হলো Radii/ Radiuses; অন্যান্য অপশনে শব্দগুলো plural;",
+   "source": "৩৭-তম ও ৩৮-তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0082-06",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "What is the plural number of ‘ovum’? ( Tips : –um থাকলে - a হয়)",
+   "options": [
+    "ovams",
+    "ovumes",
+    "ovums",
+    "ova"
+   ],
+   "answer": "ova",
+   "explanation": "Ovum ( ডিম্বানু ) এর Plural হলো Ova;",
+   "source": "৩৯ তম বিসিএস (বিশেষ)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0082-07",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is singular form?",
+   "options": [
+    "Bacteria",
+    "Phenomena",
+    "Radius",
+    "Criteria"
+   ],
+   "answer": "Radius",
+   "explanation": "Bacterium-Bacteria, Phenomenon- Phenomena, Radius- Radii/ Radiuses, Criterion- Criteria . ~ 74 ~ Follow Expert, Be Expert টপিকভিত্তিক Basic + Advanced Rules",
+   "source": "৩৮তম, ৩৭তম বিসিএস, ও অন্যান্য",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0083-01",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The verb of “Number” is-",
+   "options": [
+    "Number",
+    "Enumerate",
+    "Numbering",
+    "Numerical"
+   ],
+   "answer": "Enumerate",
+   "explanation": "এই প্রশ্নে প্রকৃত উত্তর Enumerate; তবে Enumerate না থাকলে number উত্তর করা যেতো। ইংরেজি শব্দের Singular-Plural: ইংরেজি শব্দগুলোর Singular number কিছু নিয়ম ও পার্থক্য নিচে ধারাবাহিকভাবে দেওয়া হলো-",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৫",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch06-0083-02",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The concept of “Number” is related with-- ( সম্ভাব্য প্রশ্ন অনুশীলন করুন )",
+   "options": [
+    "Noun & Verb",
+    "Adjective & verb",
+    "Noun & Pronoun",
+    "None"
+   ],
+   "answer": "Noun & Pronoun",
+   "explanation": "",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0084-04",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Fox এর সঠিক Plural কোনটি?",
+   "options": [
+    "foxen",
+    "foxes",
+    "foxs",
+    "foxss"
+   ],
+   "answer": "foxes",
+   "explanation": "",
+   "source": "অর্থ মন্ত্রণালয়ে অফিস সহকারী -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0084-05",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural of ‘Fez’ is -",
+   "options": [
+    "Fez",
+    "Fezees",
+    "Feezes",
+    "Fezes"
+   ],
+   "answer": "Fezes",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (দ্বিতীয় ধাপ ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0084-06",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is singular numbers?",
+   "options": [
+    "data",
+    "media",
+    "criteria",
+    "glass"
+   ],
+   "answer": "glass",
+   "explanation": "",
+   "source": "ইঃবিঃ (বি) সেট-ক , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0084-09",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is the singular?",
+   "options": [
+    "Public",
+    "Crowd",
+    "Mice",
+    "Knife"
+   ],
+   "answer": "Knife",
+   "explanation": "",
+   "source": "প্রাথমিক প্রধান শিক্ষক - ০৯, রাজশাহী কৃষি উন্নয়ন ব্যাংক (কর্মকতার্, ২য় শ্রেণি) -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0084-07",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Doll এর সঠিক Plural কোনটি?",
+   "options": [
+    "dolss",
+    "dolls",
+    "doles",
+    "dolly"
+   ],
+   "answer": "dolls",
+   "explanation": "",
+   "source": "অর্থ মন্ত্রণালয়ে অফিস সহকারী -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0084-08",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is singular?",
+   "options": [
+    "mice",
+    "public",
+    "crowd",
+    "doll"
+   ],
+   "answer": "doll",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0084-10",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "What is the plural of the word “knife”?",
+   "options": [
+    "Knifes",
+    "Kniveses",
+    "Knives",
+    "Knifeess"
+   ],
+   "answer": "Knives",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৬-০৭ , (A ৩ ) ১১- ১২ (A ৩ ), বেঃরোঃবিঃ (C) , থানা সহঃ শিক্ষা অফিসার -০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0085-12",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural form of ‘Piece’( টুকরা বা খন্ড ) is-",
+   "options": [
+    "Pice",
+    "Pieces",
+    "Picess",
+    "Picees"
+   ],
+   "answer": "Pieces",
+   "explanation": "",
+   "source": "ইঃবিঃ (C) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0085-14",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which of the following does not add “ves” in the plural form?",
+   "options": [
+    "Wife",
+    "Roof",
+    "Wolf",
+    "Shelf"
+   ],
+   "answer": "Roof",
+   "explanation": "",
+   "source": "ঢঃবিঃ (D) ০৫-০৬, ইঃবিঃ ০৮-০৯, রাঃবিঃ (E-od d , ১৪- ১৫, (মার্কেটিং) ০৯ - ১০, বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ড এর সহকারী পরিচালক ( প্রশাসন)- ১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0085-15",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Plural form of “Half” is:",
+   "options": [
+    "Halfs",
+    "Halffs",
+    "Halve",
+    "Halves"
+   ],
+   "answer": "Halves",
+   "explanation": "",
+   "source": "BSC Senior Officer (IT/ICT) -১৮ , এই নিয়মে হুবহু কমন প্রশ্ন: স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের উপ-সহকারী প্রকৌশলী (সিভিল) ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0085-16",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural of ‘Dwarf’ is- ( বামন লোক )",
+   "options": [
+    "Dwarves",
+    "Dwarfes",
+    "Dwarfs",
+    "Dwarx"
+   ],
+   "answer": "Dwarfs",
+   "explanation": "",
+   "source": "রাঃবিঃ (D) ১৮-১৯, ঢাঃবিঃ (C) ০০-০১ , কুঃবিঃ (D) ১২ -১৩, কাছাকাছি অপশন: বেঃরোঃবিঃ (সি) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0085-17",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The singular of ‘leaves’?",
+   "options": [
+    "Leafe",
+    "Leaf",
+    "Leav",
+    "Leave"
+   ],
+   "answer": "Leaf",
+   "explanation": "",
+   "source": "পরিবারকল্যাণ পরিদর্শিকা প্রশিক্ষণাথীর্ - ১০, প্রা.সহ. শিক্ষক. -১৮ (স্থগিত-১৪) ১২ জেলা",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0085-18",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is the plural form of the word “wolf” নেকড়েবাঘ ?",
+   "options": [
+    "Wolfs",
+    "Wolfes",
+    "Wolffier",
+    "Wolves"
+   ],
+   "answer": "Wolves",
+   "explanation": "",
+   "source": "ইঃবিঃ (ঘ) ০২ -০৩ , সহকারী জজ- ১০, প্রাথমিক শিক্ষা অধিদপ্তরের হিসাব সহকারী -১১, ৫ম বিজেএস প্রাথমিক পরীক্ষা -১০ , বাংলাদেশ পল্লী বিদু্যতায়ন বোর্ডে সহকারী এনফোর্সমেন্ট কো- অর্ডিনেটর - ২০১৭, সিকিউরিটি এক্সচেঞ্জ কমি. (অফিস সহা.) ২৭ আগস্ট ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0085-19",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which is the plural of “calf”?",
+   "options": [
+    "Calfs",
+    "Calffes",
+    "Calf",
+    "Calves"
+   ],
+   "answer": "Calves",
+   "explanation": "",
+   "source": "অর্থ মন্ত্রাণালয়ে অফিস সহকারী -১১, রাঃবিঃ ০৮-০৯, মাদ্রাসা শিক্ষা অধি. (স্টোর কিপার) ১৯ জুন ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0085-20",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Write the plural form of “Thief”?",
+   "options": [
+    "Thiefes",
+    "Thievs",
+    "Thiefs",
+    "Thieves"
+   ],
+   "answer": "Thieves",
+   "explanation": "",
+   "source": "রাঃবিঃ (A) ০৯-১০ , অর্থ মন্ত্রণালয়ে অফিস সহকারী - ১১, সমাজসেবা অধিদপ্তরের ইউনিয়ন সমাজকর্মী -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0085-21",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Choose the correct plural form :",
+   "options": [
+    "Wifes",
+    "Roofs",
+    "Wolfs",
+    "Shelfs"
+   ],
+   "answer": "Roofs",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণা. অধীন বিটিবি - এর সহকারী প্রকৌশলী (সিভিল) - ২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0086-22",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural form of the word “Hero”",
+   "options": [
+    "Heros",
+    "Heroes",
+    "Herois",
+    "Heross"
+   ],
+   "answer": "Heroes",
+   "explanation": "",
+   "source": "উপজেলা মহিলা বিষয়ক কর্মকর্তা -০৭, কমন প্রশ্ন: বাংলাদেশ কোস্ট গার্ড ও কৃষি প্রশিক্ষণ একাডেমীর নার্স এবং ফায়ার সার্ভিস অ্যান্ড সিভিল ডিফেন্স-এর ফোরম্যান ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0086-23",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Echo এর সঠিক Plural কোনটি? ( প্রতিধ ্ব নি)",
+   "options": [
+    "Echos",
+    "Echoes",
+    "Echoistic",
+    "Echoed"
+   ],
+   "answer": "Echoes",
+   "explanation": "",
+   "source": "অর্থ মন্ত্রণালয়ের অফিস সহকারী -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0086-26",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural of “army” is -",
+   "options": [
+    "armys",
+    "armyes",
+    "armis",
+    "armies"
+   ],
+   "answer": "armies",
+   "explanation": "",
+   "source": "ইঃবিঃ (C) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0086-25",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Everyday I buy budge ----. ( প্রতিদিন আমি সরেশ টমেটো ক্রয় করি )",
+   "options": [
+    "Tomato",
+    "Tomato’s",
+    "Tomatoes",
+    "Tomates"
+   ],
+   "answer": "Tomatoes",
+   "explanation": "",
+   "source": "বিদু্যৎ উন্নয়ন বোর্ডের উপ - সহকারী - ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0086-27",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Mr. Sinha has some legal advice. So she contacted two ---.",
+   "options": [
+    "attorney",
+    "attornies",
+    "attorneys",
+    "attorneyies"
+   ],
+   "answer": "attorneys",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (G) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0087-28",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is in plural number?",
+   "options": [
+    "school",
+    "oxen",
+    "leaf",
+    "mathematics"
+   ],
+   "answer": "oxen",
+   "explanation": "Ox থেকে oxen হলো Plural; অন্যদিকে school, leaf, mathematics এগুলো সব singular ।",
+   "source": "জাতীয় রাজস্ব বোর্ডের সহকারী রাজস্ব কর্মকর্তা - ১২ , পিএসসি’র সহ . পরিচালক -১৬, জনপ্রশাসন মন্ত্রণালয়ের অধীনে পিএসসি’র সহকারী পরিচালক ২০১৬ , পরিবার পরিকল্পনা অধিদপ্তরের সহকারী পরিকল্পনা কর্মকতার্ - ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0087-29",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Select the correct plural form-",
+   "options": [
+    "Loss",
+    "Oxen",
+    "Fiction",
+    "Woman"
+   ],
+   "answer": "Oxen",
+   "explanation": "",
+   "source": "রেল মন্ত্রণালয় (কম্পি. অপারেটর) ১২ জুন ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0087-30",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "‘Foot’ plural form-",
+   "options": [
+    "foot",
+    "feet",
+    "foots",
+    "feets"
+   ],
+   "answer": "feet",
+   "explanation": "",
+   "source": "সমাজসেবা অধি. অফিস সহায়ক-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0087-31",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is the plural form of the word “mouse”?",
+   "options": [
+    "Mouses",
+    "Mousess",
+    "Mice",
+    "Mices"
+   ],
+   "answer": "Mice",
+   "explanation": "",
+   "source": "বাংলাদেশ কোস্ট গার্ড ও কৃষি প্রশিক্ষণ একাডেমীর নার্স এবং ফায়ার সার্ভিস অ্যান্ড সিভিল ডিফেন্স-এর ফোরম্যান ২০১৯ , কুঃবিঃ (B - সমাজবিজ্ঞাস স্কুল ) ০৬-০৭, রাঃবিঃ ০৭-০৮ , ০৮-০৯ , Trust Bank - ১২, বাণিজ্য মন্ত্রণালয়ের অধীন আমদানী - রপ্তানী অধিদপ্তরের নির্বাহী অফিসার - ০৭, পরিসংখ্যান ও তথ্য ব্যবস্থাপনা অধিদপ্তরের পরিসংখ্যান কর্মকর্তা ২০১৭ , এই নিয়মে হুবহু কমন প্রশ্ন: প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (৩য় ধা প) ১৯; সেট নম্বর: ৩৬৯৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0087-32",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "What is the plural form of the word ‘louse’?",
+   "options": [
+    "louses",
+    "lice",
+    "lices",
+    "licess"
+   ],
+   "answer": "lice",
+   "explanation": "কতকগুলো Noun এর মাঝের Vowel এবং Consonant পরিবর্তন করে Plural করতে হবে।যেমন: Singular- Louse, Dormouse, Mouse; Plural- Lice, Dormice, Mice",
+   "source": "৩৮তম বিসিএস, পরিবার কল্যাণ পরিদর্শিকা প্রশিক্ষণার্থী -১০, কারিগরি শিক্ষা অধি. (০৫ মার্চ ২১)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0087-33",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Men is plural of-----.",
+   "options": [
+    "Human",
+    "Man",
+    "Humane",
+    "Me"
+   ],
+   "answer": "Man",
+   "explanation": "",
+   "source": "SESDP গবেষণা কর্মকতার্ ২০১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0087-34",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which is a singular number?",
+   "options": [
+    "cliffs",
+    "index",
+    "crises",
+    "mice"
+   ],
+   "answer": "index",
+   "explanation": "",
+   "source": "প্রবাসী কল্যাণ ও ˆবদেশিক কর্মসংস্থান মন্ত্রণালয়ের উপসহকারী পরিচালক ২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0087-35",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural form ‘ox’",
+   "options": [
+    "oxes",
+    "oxen",
+    "oxic",
+    "bullock"
+   ],
+   "answer": "oxen",
+   "explanation": "",
+   "source": "পরিবার পরিকল্পনা অধি. পরিবার কল্যাণ পরিদর্শিকা ২০১১, ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0087-36",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "What is the singular form of the word “dice” ( ছঁাচ সমূহ ) ?",
+   "options": [
+    "dis",
+    "dise",
+    "die",
+    "disket"
+   ],
+   "answer": "die",
+   "explanation": "জুয়া বা পাশার গঁুটি অর্থে - die (singular) & dice (plural) আবার মুদ্রার ছাঁচ অর্থে die (singular) & dies (plural) ।",
+   "source": "সহকারী থানা শিক্ষা অফিসার -৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0087-37",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural of “goose” is -",
+   "options": [
+    "goses",
+    "geeses",
+    "geese",
+    "gooses"
+   ],
+   "answer": "geese",
+   "explanation": "",
+   "source": "বাংলাদেশ প্রতিযোগিতা কমিশনের বিভিন্ন পদ ১৯, চঃবিঃ ০২ -০৪, রাঃবিঃ (A ৬ ) ১১- ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0087-38",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "I have six (ox) for plough ( চাষাবাদ ) the land - ( জমি চাষ করার জন্য আমার ৬টি ষঁাড় আছে)",
+   "options": [
+    "oxen",
+    "oxens",
+    "ox",
+    "oxes"
+   ],
+   "answer": "oxen",
+   "explanation": "",
+   "source": "রাঃবিঃ (সমাজবিজ্ঞা ন) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0087-39",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which of the following is the plural form of “Tooth”?",
+   "options": [
+    "Teeths",
+    "Tooth",
+    "Teeth",
+    "Tooths"
+   ],
+   "answer": "Teeth",
+   "explanation": "",
+   "source": "সহকারী উপ - খাদ্য পরিদর্শক (বাতিলকৃত) -১১, ১২, পানি উন্নয়ন বোর্ডের অফিস সহায়ক ১৫ , ন্যাশনাল ক্যাডেট কোর অধি. (অফিস সহ.) ৫ মার্চ ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0088-40",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one of the following is singular?",
+   "options": [
+    "Scenery",
+    "peasantry",
+    "Government",
+    "Vermin"
+   ],
+   "answer": "Scenery",
+   "explanation": "",
+   "source": "সহকারী মাধ্যমিক সহকারী শিক্ষক -০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0088-41",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Chose the word which do not have a plural-",
+   "options": [
+    "mouse",
+    "intension",
+    "woman",
+    "information"
+   ],
+   "answer": "information",
+   "explanation": "",
+   "source": "একটি বাড়ি একটি খামার প্রকল্পের ফিল্ড সুপারভাইজার -১৮, কারিগরি শিক্ষা অধি. (বিভিন্ন পদ) ২০ আগস্ট ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0088-43",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is always used as singular?",
+   "options": [
+    "staff",
+    "horse",
+    "bread",
+    "custom"
+   ],
+   "answer": "bread",
+   "explanation": "",
+   "source": "প্রাথ. বিদ্যালয় সহ. শিক্ষক (৪য় ধা প) ১৯; সেট নম্বর: ৮৪৩৩, ৫ম বিজেএস ( সহ. জজ) -১০, রাঃবিঃ (F- অবিজ্ঞান) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0088-44",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one of the following is a singular number?",
+   "options": [
+    "geese",
+    "customs",
+    "poetry",
+    "spectacles"
+   ],
+   "answer": "poetry",
+   "explanation": "Option গুলোর মধ্যে singular number হলো poetry- অর্থ কবিতা; কাব্য। তাছাড়া geese, customs, spectacles হলো plural number যাদের singular number যথাক্রমে goose, custom এবং spectacle .",
+   "source": "বস্ত্র ও পাট মন্ত্রণালয়ের টেক্সট্াইল ইনস্টিউট ও টেক্সটাইল ইঞ্জিনিয়ারিং কলেজের ইনস্ট্রাক্টর (ডিটিআ ই) - ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0088-45",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is plural -",
+   "options": [
+    "actress",
+    "News",
+    "princes",
+    "Mistress"
+   ],
+   "answer": "princes",
+   "explanation": "“ prince ” অর্থ রাজপুত্র যার ‘plural’ হচ্ছে princes অন্যদিকে ( actress- অভিনেত্রী; Mistress - গৃহকর্ত্রী; এরা singular) এবং news-uncountable noun । Noun List লিখুন- Plural number হিসেবে ব্যবহৃত হয়, িডও িভ (আদিবাসি) রা savings (সঞ্চয়) করে। একদিন এক scissors (কঁাচি) দিয়ে QR েত েদখ trousers ( পাজামা) (ক্ষতিপূরণ) হিসেবে assets, belongings Alms (N)- ভিক্ষার দ্রব্যাদি alms (অধিকার ভুক্ত জিনিস) ও ( আ- & Beggar- ম্ - স্ ) (ভিক্ষার কাপড়, ভিক্ষুক ; ক করুন ােড ি েক scissors ( কঁাচি ) ইত্যাদির ২টি অংশ থাকে বিধায় এরা [রাঃবিঃ ০৫-০৬] Bowels D Innings Ans:c ‘S’ না থাকলেও Plural এরূপ Noun List লিখুন- এর সাথে s/es থাকলে উক্ত noun টি থাকলেও Singular (noun/ number) Plural (noun/ number); এরূপ “s” না থাকলেও Plural noun/ number People/public Police Children ( লোকজন) ( পুলিশ ) ( শিশুরা ) . ~ 80 ~ Follow Expert, Be Expert Statistics Mathematics Phonetics পরিসংখ্যান ( গণিত ) ( ধ ্ব নিতত্ত্ব ) Semantics Ethics Gallows (অর্থতত্ত্ব) (নীতিবিদ্যা) (ফঁাসি কাষ্ঠ) Physics Economics Innings পদার্থবিদ্যা ) ( অর্থনীতি ) ( পর্ব) Linguistics Civics Politics ( ভাষা বিজ্ঞান (পৌরণীতি) ( রাজনীতি ) নোট-১ : Gallows শব্দটি plural ও হতে পারে। নোট-২: শেষে ‘s’ থাকলেও তা Singular হয়। যেমন: Billiards( এক প্রকার খেলা সতর্ক থাকবেন যেখানে: উপরের সকল শব্দগুলো বাক্যে ব্যবহার হলে অর্থ অনুসারে কিন্তু পারে। যেমন: Majority are here. The majority of foods is spoiled. Advanced Learner People Vs Public : মনে রাখবেন People সর্বদা plural ব্যাকরণবিদগণ singular বা plural উভয়ই হিসেবে ব্যবহার দেখিয়েছেন। যেমন: Public are dispersed by the police. তাই পরীক্ষায় বিভিন্ন প্রশ্নে plural বিবেচনা করবেন। বুঝতে পারলেন???",
+   "source": "চঃবিঃ (G) ১১- ১২ , (E) ১০-১১, সমাজসেবা অধিদপ্তরের ফিল্ড সুপারভাইজার -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0089-47",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is the plural form?",
+   "options": [
+    "physics",
+    "mouse",
+    "poultry",
+    "agendum"
+   ],
+   "answer": "poultry",
+   "explanation": "",
+   "source": "চঃবিঃ (E) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0089-48",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one of the following words is not plural?",
+   "options": [
+    "boxes",
+    "physics",
+    "data",
+    "children"
+   ],
+   "answer": "physics",
+   "explanation": "Option plural নয় এমন word হলো physics. কেননা Physics একটি sub এর নাম যার অর্থ পদার্থবিদ্যা। আর boxes, data এবং children শব্দগুলো হলো plural যাদের singular number যথাক্রমে box, datum এবং child .",
+   "source": "বস্ত্র ও পাট মন্ত্রণালয়ের টেক্সট্াইল ইনস্টিউট ও টেক্সটাইল ইঞ্জিনিয়ারিং কলেজের ইনস্ট্রাক্টর (ডিটিআ ই ) - ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0089-49",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which of the following words is a singular?",
+   "options": [
+    "Buses",
+    "Boxes",
+    "agendas",
+    "Billiards"
+   ],
+   "answer": "Billiards",
+   "explanation": "Billiards একটি খেলার নাম তাই এরূপ noun এর সাথে “s” থাকলেও এরা singular । [Expert- Job English] Page no Majority Mankind Clergy ( অধিকাংশ ) ( মানবজাতি ) (ধর্ম যাজক) Perfumery Gentry Vermin (সুগন্ধি দ্রব্য সমূহ) ( ভদ্র সম্প্রদায় ) ( কীটপতঙ্গ ) Government Cattle Poultry ( সরকার জোট ) ( গবাদি পশুর দল ) ( হঁাস মুরগী ) Peasantry Aristocracy Off-spring ( কৃষক সম্প্রদায় ) ( অভিজাত সম্প্রদায় ) ( সন্তান-সন্তুতি) Gentry- ভদ্র সম্প্রদায় বিভিন্ন বিষয়/শাস্ত্র/বিদ্যা/নীতি/তত্ত্ব / রোগ/ খেলার ইত্যাদি নামের ), singular/ Plural যে কোনটি হতে দের জন্য: হবে। আর Public শব্দটিকে বিভিন্ন ওয়েবসাইটে বিভিন্ন Public is agreed to accept this rule. public শব্দটি পেলে অবস্থা বুঝে কখনো singular বা",
+   "source": "রাঃবিঃ ০৯-১০ , বেঃরোঃবিঃ ( A ) ১০-১১, ইঃবিঃ ( A ) ১৭- ১৮, তথ্য মন্ত্রণালয়ের অধীনে সহকারী পরিচালক -০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0089-50",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is a singular number?",
+   "options": [
+    "News",
+    "Samples",
+    "Effects",
+    "Sons"
+   ],
+   "answer": "News",
+   "explanation": "",
+   "source": "সড়ক পরিবহন ও সেতু মন্ত্রণালয়ে উপ-সহ: প্রকৌশলী ২০১৯: প্রত্নতত্ত্ব অধিদপ্তরের এস্টিমেটর ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0089-52",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural number-",
+   "options": [
+    "Fixture",
+    "Machinery",
+    "Scenery",
+    "Public"
+   ],
+   "answer": "Public",
+   "explanation": "",
+   "source": "পরিকল্পনা মন্ত্রণালয় ডাটা প্রসেসিং অপারেটর - ০২, রাঃবিঃ ০৩-০৪, যঃবিঃপ্রঃবিঃ (F- অবাণিজ্য) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0090-53",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is in singular number?",
+   "options": [
+    "gentry",
+    "aristocracy",
+    "physics",
+    "vermin"
+   ],
+   "answer": "physics",
+   "explanation": "",
+   "source": "সমাজসেবা অধিদপ্তরের ফিল্ড সুপারভাইজার -১৮, এই নিয়মে কমন প্রশ্ন: বাংলাদেশ বেতারের সহ- সম্পাদক ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0090-54",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is singular?",
+   "options": [
+    "crowd",
+    "news",
+    "measles",
+    "deer"
+   ],
+   "answer": "news",
+   "explanation": "crowd- জনতার ভিড়; deer- হরিণ; এগুলো singular/ Plural উভয়ই হতে পারে। measles- হাম রোগ বিশেষ যা সর্বদা plural হয়; কিন্তু news সর্বদা singular বিধায় উত্তর- c;",
+   "source": "রাঃবিঃ (সমাজকর্ম) ০৬-০৭, ( E ২ ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0090-55",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "They have several “offspring”. Here “offspring” is -",
+   "options": [
+    "singular noun",
+    "plural noun",
+    "abstract noun",
+    "proper noun"
+   ],
+   "answer": "plural noun",
+   "explanation": "Off-spring শব্দের অর্থ সন্তান-সন্তুতি বা জীবজন্তুর বাচ্চা-কাচ্চা। যা সর্বদা Plural হিসেবে বিবেচ্য)",
+   "source": "রাঃবিঃ (রাষ্ট্র বিজ্ঞ ান) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0090-56",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which of the following words is singular?",
+   "options": [
+    "Physics",
+    "Bushes",
+    "Roads",
+    "Boxes"
+   ],
+   "answer": "Physics",
+   "explanation": "",
+   "source": "মাধ্যমিক ও উচ্চমাধ্যমিক শিক্ষা অধিদপ্তরের অধীন পরিদর্শক - ০৪, কহিরাগমন ও পাসপোর্ট অধিদপ্তরের সহকারী পরিচালক -৯৪, রাঃবিঃ (F ১ ) ১১- ১২ , পরিবারকল্যাণ পরিদর্শিকা প্রশিক্ষণার্থী -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0090-57",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is not a plural noun?",
+   "options": [
+    "sheep",
+    "wages",
+    "measles",
+    "news"
+   ],
+   "answer": "news",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ০২ - ০৩, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (২৫ জেলা) - ১৯, পররাষ্ট্র মন্ত্রণালয়ের সাইফার অফিসার- ১২, উপজেলা পোস্টমাস্টার -১৬, ডাক অধিদপ্তরের উপজেলা পোষ্ট মাস্টার ২০১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0090-58",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Find the noun in plural form but singular in use.",
+   "options": [
+    "Headmaster",
+    "Gentleman",
+    "News",
+    "Participant"
+   ],
+   "answer": "News",
+   "explanation": "",
+   "source": "প্রতিরক্ষা মন্ত্রণালয়ের অধীন আবহাওয়া সহকারী আবহাওয়াবিদ -০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0091-59",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The 'Zero plural marker' is used in-",
+   "options": [
+    "cannon",
+    "mouse",
+    "physics",
+    "medium"
+   ],
+   "answer": "cannon",
+   "explanation": "প্রশ্নে বলেছে কোনটির কোন plural চিহ্ন/ marker নেই। অর্থাৎ singular হতে plural করার ক্ষেত্রে কোনটির পরিবর্তন হয় না। [নোট: canon/ cannon দুটি বানানই সঠিক]",
+   "source": "বাংলাদেশ ডেভলোপমেন্ট ব্যাংক লি. সিনিয়র অফিসার ২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0091-60",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Liza had given me two ---.",
+   "options": [
+    "pair of jean",
+    "pairs of jean",
+    "pair of jeans",
+    "pairs of jeans"
+   ],
+   "answer": "pair of jeans",
+   "explanation": "Pair এর সাথে s যুক্ত হয় না কিন্তু jeans এর সাথে s বসে।",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-ch06-0091-61",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which is singular number ?",
+   "options": [
+    "Geese",
+    "News",
+    "Customs",
+    "scissors"
+   ],
+   "answer": "News",
+   "explanation": "",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রণা লয়ের প্রত্নতত্ত্ব অধিদপ্তরের এস্টিমেটর ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0091-62",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Identify the word that can be used as both singular and plural:",
+   "options": [
+    "Wood",
+    "light",
+    "issue",
+    "fish"
+   ],
+   "answer": "fish",
+   "explanation": "",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-ch06-0091-63",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Identify the word which remains the same in its plural form:",
+   "options": [
+    "aircraft",
+    "intension",
+    "mouse",
+    "thesis"
+   ],
+   "answer": "aircraft",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-ch06-0091-64",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Identity the word that remains the same in plural form.",
+   "options": [
+    "deer",
+    "horse",
+    "elephant",
+    "tiger"
+   ],
+   "answer": "deer",
+   "explanation": "",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-ch06-0091-65",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Three score is –",
+   "options": [
+    "thirty times",
+    "three hundred times",
+    "three times twenty",
+    "more than three"
+   ],
+   "answer": "three times twenty",
+   "explanation": "score শব্দের অর্থর্ ২০ তাই Three score= ৩ বার ২০ অর্থাৎ ৬০। প্রশ্নটা পরিক্ষায় ঘুরিয়ে আসতে পারে এভাবে ৫ score= ? উত্তর হতে পারে- Five times twenty= 100; ten times ten= 100 ইত্যাদি। [Expert- Job English] Page no",
+   "source": "রাঃ বিঃ (E) বিজোড় ১৫ -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0091-67",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "What is the plural form of “Score”?",
+   "options": [
+    "scores",
+    "score",
+    "scors",
+    "none"
+   ],
+   "answer": "score",
+   "explanation": "",
+   "source": "ইঃবিঃ ( Law) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0091-68",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "What is the plural of ‘deer’? (নার্সিং মিডওয়াফারি অধি. সিনিয়র স্টাফ নার্স ২০১৮, প্রতিরক্ষা মন্ত্রণালয়ের সিভিলিয়ান স্টাফ অফিসার এবং সহকারী পরিচালক ২০১৬, পরিকল্পনা এবং প্রবাসী কল্যাণ ও ˆবদিশিক কর্মসংস্থান মন্ত্রণালয়ের সহকারী পরিচালক -০৫, প্রাথমিক বিদ্যালয় প্রধান শিক্ষক (বরিশাল বিভাগ) - ০৮, কর্ম সংস্থান ব্যাংক -১১, বেঃরোঃবিঃ (B) ১২ -১৩, ইঃবিঃ (A) ১৪-১৫)",
+   "options": [
+    "Deer",
+    "Deorn",
+    "Dearine",
+    "Derrs"
+   ],
+   "answer": "Deer",
+   "explanation": "",
+   "source": "কারিগরি শিক্ষা অধি. (বিভিন্ন পদ) ২০ আগস্ট ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0091-69",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural form of the word “sheep” is -",
+   "options": [
+    "sheeps",
+    "sheep",
+    "sheepes",
+    "ships"
+   ],
+   "answer": "sheep",
+   "explanation": "",
+   "source": "পিএসসি সহকারী সচিব -০৫, থানা শিক্ষা কর্মকর্তা - ১০, স্বরাষ্ট্র মন্ত্রণালয়ের কারা তত্ত্ববধায়ক -১৩ , ডাক বিভাগের পোস্টাল অপারেটর ২০১৬ , হুবহু কমন প্রশ্ন: জাঃকঃকাঃনঃইঃবিঃ (ডি) , (সেট:১) , ১৯-২০, বিভিন্ন মন্ত্রণালয়ের সহকারী প্রোগ্রামার -১৭, জীবন বীমা (অফিস সহা.) ৪ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0091-70",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "What is the plural of “Cannon”?",
+   "options": [
+    "Canonnes",
+    "Canones",
+    "Cannon",
+    "Cannons d"
+   ],
+   "answer": "Cannon",
+   "explanation": "",
+   "source": "ইঃবিঃ (চ) ০৪-০৫ , প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (যমুনা) -০৮ , মহিলা ও শিশু বিষয়ক মন্ত্রণালয়ের অধীন উপজেলা বিষয়ক কর্মকতার্ -০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0091-71",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Find out the correct sentence.",
+   "options": [
+    "Five deers and ten sheeps are grazing in the field.",
+    "Five deer and ten sheeps are grazing in the field.",
+    "Five deer and ten sheep are grazing in the field.",
+    "Five deers and ten sheep are grazing in the field."
+   ],
+   "answer": "Five deer and ten sheep are grazing in the field.",
+   "explanation": "",
+   "source": "ডেন্টাল কলেজ ৯৭- ৯৮, পাঃবিঃপ্রঃবিঃ (C), বিজ্ঞা ন ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0091-72",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "What is the plural of “spacecraft”? ( স্পেসক্রাফ্ট)",
+   "options": [
+    "spacecrafts",
+    "pacecrafts",
+    "spacescraft",
+    "spacecraft"
+   ],
+   "answer": "spacecraft",
+   "explanation": "",
+   "source": "পাঃবিঃপ্রঃবিঃ (B, বিজ্ঞান) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0092-73",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "There are 10 --- in a hundred. ( ১-১০০ এর মধ্যে {দশটি} ১০ আছে)",
+   "options": [
+    "tens",
+    "ten’s",
+    "ten",
+    "tenx"
+   ],
+   "answer": "ten’s",
+   "explanation": "ten = দশ, আর ( ten’s = দশ বার) সুতরাং 10 ten’s = দশ বার দশ = 100",
+   "source": "রাঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0092-77",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Select the plural number-",
+   "options": [
+    "index",
+    "goose",
+    "issue",
+    "quarters"
+   ],
+   "answer": "quarters",
+   "explanation": "",
+   "source": "ডাক ও টেলিযোগাযোগ বিভাগের অধীন ডাক অধিদপ্তরের বিল্ডিং ওভারশিয়ার -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0092-78",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is a plural number:",
+   "options": [
+    "basis",
+    "formula",
+    "arms",
+    "dwarf"
+   ],
+   "answer": "arms",
+   "explanation": "Arm বাহু এর plural form হলো arms যা প্রদত্ত option গুলোর মধ্যে একমাত্র plural number । অন্যদিকে Basis, formula এবং dwarf হলো [Expert- Job English] Page no Plural করার নিয়ম কি? apostrophe (’s) যোগ করে Plural করা িডও িভ t’s= 2 Singular Plural টিগুলো ইত্যাদি। 2’s BBA Singular Plural BBA’s QR েত েদখ েক",
+   "source": "বস্ত্র ও পাট মন্ত্রণালয়ের টেক্সট্াইল ইনস্টিউট ও টেক্সটাইল ইঞ্জিনিয়ারিং কলেজের ইনস্ট্রাক্টর (ডিটিআ ই ) - ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0092-76",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is plural number?",
+   "options": [
+    "five’s",
+    "fivess",
+    "five",
+    "fiveses"
+   ],
+   "answer": "five’s",
+   "explanation": "",
+   "source": "ইঃবিঃ (G) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0093-79",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is in singular number?",
+   "options": [
+    "Criteria",
+    "Data",
+    "Agenda",
+    "Index"
+   ],
+   "answer": "Index",
+   "explanation": "",
+   "source": "প্রাক - প্রাঃ সহঃ শিঃ নিঃ পরীক্ষা -১৫, ডাক ও টেলিযোগাযোগ বিভাগের অধীন ডাক অধীদপ্তরের এস্টিমেটর -১৮, উপজেলা পরিসংখ্যান কর্মকর্তা -১০ ,পল্লী সঞ্চয় ব্যাংক (ক্যাশ অফিসার) -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0093-81",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural number of ‘Bureau’-",
+   "options": [
+    "Bureax",
+    "Bureaux",
+    "Buraes",
+    "Bureas"
+   ],
+   "answer": "Bureaux",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (২য় ধাপ -১৯, ইঃবিঃ (C) ১৩- ১৪ , (B,H) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0093-82",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which of the following is in the correct plural form of the word?",
+   "options": [
+    "phenomenons",
+    "phenomenon",
+    "phenomena",
+    "phenomenas"
+   ],
+   "answer": "phenomena",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণা লয়ের অধীন চলচ্চিত্র ও প্রকাশনা অধিদপ্তরের ক্যামেরাম্যান ২০১৯, রাঃবিঃ (Law) ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0093-83",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The singular form ‘data’ is-",
+   "options": [
+    "deta",
+    "detum",
+    "datam",
+    "datum"
+   ],
+   "answer": "datum",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহ. শিক্ষক (২৫ জেলা) -১৯, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (১ম ধাপ) ১৯ , বিভিন্ন মন্ত্রণা./বিভাগ /অধি. ব্যক্তিগত কর্মকর্তা (মুক্তিযোদ্ধা) ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0093-84",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which noun is in plural form?",
+   "options": [
+    "diagnoses",
+    "crisis",
+    "goose",
+    "class"
+   ],
+   "answer": "diagnoses",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( চ) ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0094-85",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "What is the plural of criterion?",
+   "options": [
+    "criterions",
+    "criteria",
+    "criteriones",
+    "criteias"
+   ],
+   "answer": "criteria",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ (C) ১০- ১১, মিলিটারি ইঞ্জিনিয়ার সার্ভিসেসের স্টোরম্যান -১৮, প্রতিরক্ষা মন্ত্রণা. মিলিটারি ইঞ্জি. সার্ভিসেসের স্টোরম্যান ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0094-86",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which of the following nouns is in plural form?",
+   "options": [
+    "Radius",
+    "data",
+    "medium",
+    "oasis"
+   ],
+   "answer": "data",
+   "explanation": "",
+   "source": "বঃেঃশঃমুঃরঃবিঃপ্রঃবিঃ ইউনিট ডি ২০১৮ - ১৯, শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের সহকারী প্রধান পরিদর্শক -০৯, এই নিয়মে হুবহু কমন প্রশ্ন: স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের উপ-সহকারী প্রকৌশলী (সিভিল) ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0094-87",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which of the following is in plural form?",
+   "options": [
+    "datum",
+    "media",
+    "analysis",
+    "radius"
+   ],
+   "answer": "media",
+   "explanation": "",
+   "source": "চঃবিঃ (E) ১১- ১২ , (B ১ ) ১২ -১৩, পরিবার পরিকল্পনা অধি. পরিবার কল্যাণ পরিদর্শিকা ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0094-88",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is plural-",
+   "options": [
+    "Oasis",
+    "Terminus",
+    "Vertex",
+    "Bureaux"
+   ],
+   "answer": "Bureaux",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (দ্বিতীয় ধা প) ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0094-89",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which is a plural?",
+   "options": [
+    "news",
+    "crises",
+    "mathematics",
+    "ecomics"
+   ],
+   "answer": "crises",
+   "explanation": "",
+   "source": "পররাষ্ট্র মন্ত্রণালয়ের সুপারিনটেনডেন্ট- ১৯, বহিরাগমন ও পাসপোর্ট অধিদপ্তরের সহকারী পরিচালক -১৪, মেরিন একাডেমি ১৫ -১৬, হুবহু কমন প্রশ্ন: ইঃবিঃ (বি) সেট-ক , ১৯-২০ , বাংলাদেশ ˆতল, গ্যাস ও খনিজ সম্পদ করপোরেশন পেটো্রা বাংলা)’র হিসাব সহকারী- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0094-90",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural of ‘analysis’ is-",
+   "options": [
+    "analyses",
+    "analysies",
+    "analysess",
+    "analysis"
+   ],
+   "answer": "analyses",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণা. /বিভাগ/অধি. ব্যক্তিগত কর্মকতা (সাধারণ) ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0094-91",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which of the following is a singular number?",
+   "options": [
+    "cliffs",
+    "index",
+    "crises",
+    "mice"
+   ],
+   "answer": "index",
+   "explanation": "",
+   "source": "প্রবাসী কল্যাণ ও বৈ. কর্মসংস্থান মন্ত্রণা. উপ - সহকারী পরিচালক - ২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0094-92",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is not plural?",
+   "options": [
+    "data",
+    "criteria",
+    "phenomenon",
+    "curricula"
+   ],
+   "answer": "phenomenon",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (সুপারভাইজার) -১৪, রাঃ বিঃ (F) অবিজ্ঞান ১৫-১৬, রাঃ বিঃ (D) অবাণিজ্য ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0094-93",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The singular form of 'phenomena' is-",
+   "options": [
+    "phenomenna",
+    "phenomenon",
+    "Phenomenone",
+    "phenom"
+   ],
+   "answer": "phenomenon",
+   "explanation": "",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রণা লয়ের উপ-সহকারী প্রকৌশলী (সিভিল) ২০১৯, শিক্ষা,ডাক, স্বাস্থ্য ও অর্থ মন্ত্রণালয় প্রশাসনিক ও ব্যক্তিগত কর্মকর্তা ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0095-94",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural form of ‘spectrum’ is-",
+   "options": [
+    "spectrum",
+    "spectra",
+    "species",
+    "imagery"
+   ],
+   "answer": "spectra",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ ইউনিট এ - এল ২০১৮ -১৯ , ১২তম প্রভাষক নিবন্ধন ২০১৫ , সড়ক ও জনপথ গণপূর্ত অধিদপ্তর উপ সহকারী প্রকৌশলী (সিভিল) - ১০, বাংলাদেশ কৃষি ব্যাংক অফিসার (ক্যাশ) ২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0095-95",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is singular form.",
+   "options": [
+    "Bacteria",
+    "Phenomena",
+    "Radius",
+    "Criteria"
+   ],
+   "answer": "Radius",
+   "explanation": "",
+   "source": "৩৮তম, ৩৭তম বিসিএস, রাঃবিঃ (G-২) ১৭-১৮, বাণিজ্য মন্ত্রণালয়ের অধীনে বাংলাদেশ ট্যারিপ কমিশনের গবেষণা কর্মকর্তা - ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0095-96",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural of ‘Agendum’ is -",
+   "options": [
+    "Agendas",
+    "Agendases",
+    "Agendums",
+    "Agenda"
+   ],
+   "answer": "Agenda",
+   "explanation": "",
+   "source": "পররাষ্ট্র মন্ত্রণালয়ের ব্যক্তিগত কর্মকর্তা-১৯, কারি. ও মাদ্রাসা শিক্ষা মন্ত্র. (অফিস সহ. কাম কম্পি.) ১১ জুন ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0095-97",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is in plural number?",
+   "options": [
+    "data",
+    "goose",
+    "basis",
+    "formula"
+   ],
+   "answer": "data",
+   "explanation": "Option গুলোর মধ্যে plural form এ রয়েছে data শব্দটি। Option এর অন্যগুলো singular number, যাদের plural form যথাক্রমে geese, bases এবং formulae . [Expert- Job English] Page no Radix (উৎস) Radices Spectrum ( আলোকছটা ) Spectra Stimulus ( উদ্দীপক ) Stimuli Syllabus ( পাঠ্যসূচি ) Syllabi/ Syllabuses Symposium (আলোচনা সভা) Symposia Stratum ( শিলার স্তর ) Strata Synopsis (সার সংক্ষেপ) Synopses Referendum Referenda Terminus ( প্রান্তিক/শেষ ) Termini Ultimatum (চরমপত্র) Ultimata/Ultimatums Vertex (শীর্ষবিন্দু) Vertices , ও ভার্সিটি MCQ সমূহ",
+   "source": "সরকারি মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0095-98",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The Plural form of ‘Genus’ is -",
+   "options": [
+    "Geniuses",
+    "Genera",
+    "Genesis",
+    "Generouse"
+   ],
+   "answer": "Genera",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৫-০৬, ইঃবিঃ (গ) ০৯-১০, (সি) ১৪-১৫, (C) ১৪-১৫ Southeast Bank Ltd. Trainee Officer ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0095-99",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The meaning of “hypothesis” (হাইপোথিস্সি) is -",
+   "options": [
+    "প্রবন্ধ",
+    "গবেষণা",
+    "অনুমান",
+    "ভবিষ্যৎ"
+   ],
+   "answer": "অনুমান",
+   "explanation": "",
+   "source": "রাঃবিঃ (F ১ ) ১২ -১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0095-100",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Identify the singular number.",
+   "options": [
+    "Oases",
+    "data",
+    "crises",
+    "axis"
+   ],
+   "answer": "axis",
+   "explanation": "",
+   "source": "রাঃবিঃ (E, বিজোড় ) ১৩-১৪, ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0095-101",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which singular-plural pair is correct?",
+   "options": [
+    "Stratum:",
+    "Strata",
+    "Agendum:",
+    "Agendums"
+   ],
+   "answer": "Stratum:",
+   "explanation": "",
+   "source": "চঃবিঃ (A২-Science) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0095-102",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural form of ‘Nucleus’ is-",
+   "options": [
+    "Nucleuses",
+    "Nucleuausy",
+    "Nuclei",
+    "Nucleis"
+   ],
+   "answer": "Nuclei",
+   "explanation": "",
+   "source": "চঃবিঃ (I) ১৫-১৬ , প্রাক - প্রাথমিক সহকারী শিক্ষক (মুক্তিযোদ্ধা কোটা) -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0096-103",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is in plural form?",
+   "options": [
+    "media",
+    "datum",
+    "locus",
+    "radius"
+   ],
+   "answer": "media",
+   "explanation": "",
+   "source": "বাংলাদেশ বেতারের সহ- সম্পাদক ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0096-104",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Identify the word in the plural form-",
+   "options": [
+    "Agendum",
+    "Physics",
+    "Radii",
+    "Civics"
+   ],
+   "answer": "Radii",
+   "explanation": "Agendum শব্দের শেষে um থাকার কারণে এটি singular, আর Civics, physics শব্দ দুটি s থাকা স্বত্ত্বেও singular কারণ এরা subject/ বিষয়ের নাম, Radius এর Plural হলো radii , তাই উত্তর- c",
+   "source": "মেডিকেল ভর্তি পরীক্ষা ১৬ -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0096-105",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Find out the right plural form of ‘Focus’",
+   "options": [
+    "Focu",
+    "Focuses",
+    "Foci",
+    "Focis"
+   ],
+   "answer": "Foci",
+   "explanation": "",
+   "source": "সোনালী, জনতা ব্যাংক (অফিসার) -৮, হাঃদাঃবিঃপ্রঃবিঃ (C) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0096-106",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural of ‘referendum’ is-",
+   "options": [
+    "referendums",
+    "referenda",
+    "referendy",
+    "referendies"
+   ],
+   "answer": "referenda",
+   "explanation": "",
+   "source": "বিদু্যৎ উন্নয়ন বোর্ডের উপ - সহকারী - ১২, কুঃবিঃ (C) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0096-107",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "What is the plural of “phenomenon”?",
+   "options": [
+    "phenomeni",
+    "phenomenos",
+    "phenomena",
+    "phenomenia"
+   ],
+   "answer": "phenomena",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮, ইঃবিঃ (B) ১৪-১৫, ঢাঃবিঃ ‘চ’ ইউনিট ২০১৮ -১৯, এই নিয়মে কমন প্রশ্ন: পররাষ্ট্র মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0096-108",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "‘Alumni’ is the plural form of-",
+   "options": [
+    "Alumnus",
+    "Alummous",
+    "Aluminus",
+    "Aluminise"
+   ],
+   "answer": "Alumnus",
+   "explanation": "",
+   "source": "শিক্ষা মন্ত্রণালয়ের শিক্ষা প্রকৌশল অধিদপ্তরের সহকারী প্রকৌশলী ( প র) ১৯, ু কুঃবিঃ বি ইউনিট ২০১৮ -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0096-110",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural form of “oasis”?",
+   "options": [
+    "Oases",
+    "Oaseses",
+    "Oasis",
+    "Oasises"
+   ],
+   "answer": "Oases",
+   "explanation": "",
+   "source": "রাঃবিঃ A(od d) ১৩-১৪, ( E, ে জাড়) ১৬ -১৭, শাঃবিঃপ্রঃবিঃ ০৭-০৮ , ইঃবিঃ (Law) ০৯-১০ (Law) ১১- ১২ , বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (G) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0096-111",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "‘Symposia’ is a- (আলোচনা সভাসমূহ)",
+   "options": [
+    "singular number",
+    "plural number",
+    "both a and b",
+    "none"
+   ],
+   "answer": "plural number",
+   "explanation": "",
+   "source": "ইঃ বিঃ (B) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0096-112",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "What is the plural number of ‘ovum’? ( Tips : শব্দের শেষে –um থাকলে - a হয়)",
+   "options": [
+    "ovams",
+    "ovumes",
+    "ovums",
+    "ova"
+   ],
+   "answer": "ova",
+   "explanation": "",
+   "source": "৩৯ তম বিসিএস (বিশেষ)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0096-113",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Choose the plural number.",
+   "options": [
+    "syllabus",
+    "news",
+    "physics",
+    "agenda"
+   ],
+   "answer": "agenda",
+   "explanation": "",
+   "source": "শিক্ষা মন্ত্রণালয়ের শিক্ষা প্রকৌশল অধিদপ্তরের সহকারী প্রকৌশলী ( প ুর) ১৯ , রাঃবিঃ ( (E) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0096-114",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural form of “symposium” is - ( Tips : শব্দের শেষে –um থাকলে - a হয়)",
+   "options": [
+    "symposiums",
+    "symposia",
+    "symposiases",
+    "symposiu"
+   ],
+   "answer": "symposia",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0096-115",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Singular form of \"agenda\" is –",
+   "options": [
+    "agendam",
+    "agendum",
+    "agendus",
+    "agendua"
+   ],
+   "answer": "agendum",
+   "explanation": "",
+   "source": "ইঃবিঃ ০৯-১০, আনসার ও ভিডিপি অধিদপ্তরের সার্কেল অ্যাডজুটেন্ট (স্বরাষ্ট্র মন্ত্রণালয়) -১০, রাঃবিঃ (Even)- ১৬-১৭, গণপূর্ত অধিদপ্তর উপসহকারী প্রকৌশলী (সিভিল) - ১০, ১২তম প্রভাষক নিবন্ধন -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0096-116",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Singular of “Alumni” is -",
+   "options": [
+    "Alumnus",
+    "Alumny",
+    "Alumnu",
+    "None"
+   ],
+   "answer": "Alumnus",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৯-১০ , Standard Bank - ১২, Asst. Director (Bangladesh Bank) - ০৪ , এই নিয়ম থেকে হুবহু কমন প্রশ্ন: ইঃবিঃ (বি) সেট-ক , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0096-117",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is singular number?",
+   "options": [
+    "Data",
+    "Criteria",
+    "Oxen",
+    "Thesis"
+   ],
+   "answer": "Thesis",
+   "explanation": "",
+   "source": "সহকারী উপজেলা/থানা শিক্ষা অফিসার (মুক্তিযোদ্ধা) ও ক্ষুদ্র নৃগোষ্ঠী) - ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0096-118",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Plural form of “crisis” is -",
+   "options": [
+    "crisises",
+    "crisses",
+    "crises",
+    "crisess"
+   ],
+   "answer": "crises",
+   "explanation": "",
+   "source": "নোঃবিঃপ্রঃবিঃ (C) ১৪- ১৫, শাঃবিঃপ্রঃবিঃ (B/B ১ ) ১১- ১২ , রাঃবিঃ ( D ) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0096-119",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one of the following is the plural form of “Hypothesis”?",
+   "options": [
+    "Hypothesises",
+    "Hypotheses",
+    "Hypothsisis",
+    "Hypothesis"
+   ],
+   "answer": "Hypotheses",
+   "explanation": "",
+   "source": "Standard Bank - ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0097-120",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural of “stimulus” is - ( Tips : শব্দের শেষে –us থাকলে - i হয়)",
+   "options": [
+    "Stimuli",
+    "stimulusis",
+    "stimula",
+    "stimulao"
+   ],
+   "answer": "Stimuli",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (C) ৯৭-৯৮, খুঃবিঃ (মানবিক স্কুল) ০৬-০৭, জাঃকঃকাঃনঃইঃবিঃ (C) ১৬-১৭, ইঃবিঃ (B) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0097-121",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The Plural form of “radius” is -",
+   "options": [
+    "radiuses",
+    "radii",
+    "radium",
+    "raduisis"
+   ],
+   "answer": "radii",
+   "explanation": "",
+   "source": "পরিবার পরিকল্পনা অধিদপ্তর হিসাবরক্ষক/গুদাম রক্ষক/কোষাদক্ষ -১১, ইঃবিঃ (C) ১৩-১৪, চঃবিঃ ( A) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0097-122",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one of the following words is a plural number?",
+   "options": [
+    "Datum",
+    "Mouse",
+    "Errata",
+    "Bacterium"
+   ],
+   "answer": "Errata",
+   "explanation": "",
+   "source": "Bangladesh Krishi Bank - ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0097-123",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is singular?",
+   "options": [
+    "data",
+    "hypothesis",
+    "formulae",
+    "bases"
+   ],
+   "answer": "hypothesis",
+   "explanation": "",
+   "source": "কুঃবিঃ (S) ১৪-১৫, ইঃবিঃ ০৫-০৬, অগ্রণী ব্যাংক লি. সিনিয়র অফিসার ২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0097-124",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural of ‘ultimatum’ is- ( Tips : শব্দের শেষে –um থাকলে - a হয়)",
+   "options": [
+    "ulrimate",
+    "ultimate",
+    "ultimator",
+    "ultimates"
+   ],
+   "answer": "ultimate",
+   "explanation": "",
+   "source": "৮ম বিজেএস (সহকারী জজ) ১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0097-125",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Corrigendum ( করি-জেন-ডাম্) এর বাংলা পরিভাষা-",
+   "options": [
+    "শুদ্ধিপত্র",
+    "অনুরোধপত্র",
+    "পুনঃবিজ্ঞাপন",
+    "পুনর্বিন্যাস"
+   ],
+   "answer": "শুদ্ধিপত্র",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( B ) ১৩-১৪ , প্রতিরক্ষা মন্ত্রণালয়ের সহকারী পরিচালক -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0097-126",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural of “Memorandum” is -",
+   "options": [
+    "Memoranda",
+    "Memorendies",
+    "Memoredices",
+    "Memorandums"
+   ],
+   "answer": "Memoranda",
+   "explanation": "",
+   "source": "শিক্ষা মন্ত্রণালয়ের শিক্ষা প্রকৌশল অধি. সহকারী প্রকৌশলী ( প ুর)- ১৯ , টেক্সটাইল কলেজ ১২ - ১৩, ইঃবিঃ ০২ - ০৩, মৎস অধি. হিসাবরক্ষক -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0097-129",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Identify singular number:",
+   "options": [
+    "Fungi",
+    "Agenda",
+    "Formula",
+    "Data"
+   ],
+   "answer": "Formula",
+   "explanation": "",
+   "source": "প্রা.সহ. শিক্ষক ২০১৮ (স্থগিত১৮) ১২ জেলা, জীবন বীমা (অফিস সহ. ও কম্পি. মুদ্রাক্ষরিক) ৪ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0097-130",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural form of “radius” is- ( Tips : শব্দের শেষে –us থাকলে - es হয়)",
+   "options": [
+    "radic",
+    "radi",
+    "radiusis",
+    "radiuses"
+   ],
+   "answer": "radiuses",
+   "explanation": "",
+   "source": "ইঃবিঃ ইউনিট জি ২০১৮ -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0097-132",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "What is the plural form of ‘Appendix’?",
+   "options": [
+    "Appendixe",
+    "Appendixs",
+    "Appendics",
+    "Appendices"
+   ],
+   "answer": "Appendices",
+   "explanation": "",
+   "source": "ইঃবিঃ ( B ) ০৬-০৭, ( B ) ১০-১১, (G) ১২ -১৩, (C) ১৫-১৬, ১৭-১৮, জাঃবিঃ ( B ) (সমাজবিজ্ঞান) ২০১৮ -১৯, রাঃবিঃ ০৮-০৯, ( D-Odd) ১৩-১৪, মাঃভাঃবিঃপ্রঃবিঃ ( A ) ১৪-১৫, বঃবিঃ (ঘ) ১৪-১৫, একটু ভিন্নভাবে: বাংলাদেশ টারিফ কমিশনে গবেষণা কর্মকতার্-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0097-133",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is singular?",
+   "options": [
+    "criteria",
+    "criterion",
+    "mice",
+    "none"
+   ],
+   "answer": "criterion",
+   "explanation": "",
+   "source": "পরিবার পরিকল্পনা অধিদপ্তরের সহকারী পরিকল্পনা কর্মকতার্ - ১২,ইঃবিঃ ০৪ -০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0097-134",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which of the following words is plural?",
+   "options": [
+    "Formula",
+    "Vertex",
+    "Memoranda",
+    "Agendum"
+   ],
+   "answer": "Memoranda",
+   "explanation": "",
+   "source": "জীবন বীমা (অফিস সহকারী) ৩ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0097-136",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Plural form of \"criterion\" is -",
+   "options": [
+    "criterions",
+    "criteriones",
+    "criterias",
+    "criteria"
+   ],
+   "answer": "criteria",
+   "explanation": "",
+   "source": "বাংলাদেশ বিদু্যৎ উন্নয়ন বোর্ড এর সহকারী পরিচালক ( প্র শাসন) -১৩, ইঃবিঃ (C) ১৬ - ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0097-137",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Memorandum- শব্দের পরিভাষা-",
+   "options": [
+    "অনুলিপি",
+    "স্মারকলিপি",
+    "প্রতিলিপি",
+    "অভিযোগ"
+   ],
+   "answer": "স্মারকলিপি",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( B ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0098-139",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "What is the plural from of ‘Mr.’?",
+   "options": [
+    "Mrs.",
+    "Misters",
+    "Ms.",
+    "Messrs"
+   ],
+   "answer": "Messrs",
+   "explanation": "",
+   "source": "পররাষ্ট্র মন্ত্রণালয়ের সুপারিনটেনডেন্ট ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0098-140",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "সতর্ক: Which of the following word is the plural form of brother? Mister থেকে Mistress হলো ক করুন ােড ি",
+   "options": [
+    "gaudy",
+    "brethren",
+    "buddy",
+    "bro"
+   ],
+   "answer": "brethren",
+   "explanation": "",
+   "source": "জগন্নাথ বিদ্যালয় (এ feminine - ইউনিট) ১৭ -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0098-141",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "What is the plural form of the word “seraph”? ( দেবদূত )",
+   "options": [
+    "Seraphs",
+    "Seraphes",
+    ",",
+    "d"
+   ],
+   "answer": "Seraphs",
+   "explanation": "",
+   "source": "সরকারী মাধ্যমিক সহকারী শিক্ষক -০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0098-143",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is correct plural?",
+   "options": [
+    "Man-servants",
+    "Men-servant",
+    "Men-servants",
+    "Man-sarvant"
+   ],
+   "answer": "Men-servants",
+   "explanation": "",
+   "source": "স্বাস্থ্য অধিদপ্তরের অধীন স্বাস্থ্য সহকারী -০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0099-145",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one singular of “ours” is -",
+   "options": [
+    "my",
+    "me",
+    "mine",
+    "I"
+   ],
+   "answer": "mine",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0099-148",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one of the following is singular?",
+   "options": [
+    "agenda",
+    "alumni",
+    "medium",
+    "media"
+   ],
+   "answer": "medium",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (কর্মকতার্, ২য় শ্রেণি) -১৫, ইঃবিঃ (চ) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0099-149",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which of the following is not a plural form of ‘Buffalo’?",
+   "options": [
+    "buffaloss",
+    "buffalos",
+    "buffaloes",
+    "buffalo"
+   ],
+   "answer": "buffaloss",
+   "explanation": "Buffalo বাফালে শব্দটির অর্থ মহিষ। Buffalo এর Plural form হলো Buffalo, buffalos এবং buffaloes সুতরাং Buffalo এর Plural form নয় buffalos. [Expert- Job English] Page no রূপগুলো দেখান। Plural Pronoun We, || Us, || Our, || Ours, || Ourselves, They || Them, You, || Your, || Yours, || Yourselves, িডও িভ Their, || Theirs, || Themselves, শব্দের Possessive- its; আর It’s = It QR েত েদখ এর It আর small letter এর it এক বিষয় নয়। (সাবধান) ােড েক All, Some, these, those, ক ি several, different, both, করুন many, few ইত্যাদি।",
+   "source": "জাতীয় নিরাপত্তা গোয়েন্দা সংস্থা এর জুনিয়র ফিল্ড অফিসার - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0099-147",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural of “It”?",
+   "options": [
+    "its",
+    "They",
+    "These",
+    "Those"
+   ],
+   "answer": "They",
+   "explanation": "",
+   "source": "আনসার ও ভিডিপি অধিদপ্তরের সার্কেল এ্য ডজুটেন্ট -১০, বিআরটিএ’র মোটরযান পরিদর্শক -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0099-150",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is singular?",
+   "options": [
+    "Public",
+    "Mice",
+    "Crowd",
+    "Datum"
+   ],
+   "answer": "Datum",
+   "explanation": "",
+   "source": "হাঃমোঃদাঃবিঃপ্রঃবিঃ C, ১১- ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0099-151",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which of the following words is in the plural form?",
+   "options": [
+    "data",
+    "table",
+    "report",
+    "form"
+   ],
+   "answer": "data",
+   "explanation": "",
+   "source": "যঃবিঃপ্রঃবিঃ A, ১১- ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0099-152",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Identify the plural word in the following sentence: “The report on the issue contains data from a secondary source ”",
+   "options": [
+    "report",
+    "issue",
+    "data",
+    "source"
+   ],
+   "answer": "data",
+   "explanation": "",
+   "source": "৩য় বিজেএস প্রাথমিক পরীক্ষা -০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0100-155",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which of the words is not singular?",
+   "options": [
+    "Mathematics",
+    "Physics",
+    "Box",
+    "Mice"
+   ],
+   "answer": "Mice",
+   "explanation": "",
+   "source": "সমাজসেবা মন্ত্রণালয়ের অধীনে উপজেলা সমাজসেবা অফিসার -০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0100-156",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is in singular number?",
+   "options": [
+    "Phenomena",
+    "Criterion",
+    "Oases",
+    "Ultimata"
+   ],
+   "answer": "Criterion",
+   "explanation": "",
+   "source": "সমাজ সেবা অধিদপ্তর ৯ , অফিস সহায়ক- ১৭, জাতীয় রাজস্ব বোর্ডেরসহকারী রাজস্ব কর্মকর্তা- ১২ , ইঃবিঃ (G) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0100-157",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The singular form of ‘criteria’ is-",
+   "options": [
+    "criterions",
+    "criterion",
+    "criteria",
+    "craterous"
+   ],
+   "answer": "criterion",
+   "explanation": "",
+   "source": "১৪ তম প্রভাষত নিবন্ধন (কলেজ/সমপযার্য়) -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0100-158",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one has no singular form ?",
+   "options": [
+    "measles",
+    "Horses",
+    "Men",
+    "Brethren"
+   ],
+   "answer": "measles",
+   "explanation": "measles (মিজলস্ - হাম- এক প্রকার রোগের নাম যা সর্বদা plural noun হিসেবে ব্যবহার হয়);",
+   "source": "আইন বিচার ও স ংসদ বিষয়ক মন্ত্রণালয়ের সাব - রেজিস্টার -০ ২ , ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0100-159",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is a plural noun?",
+   "options": [
+    "Expenditure ( ব্যয় )",
+    "Alms ( ভি ক্ষ া র দ্র ব্য াদি )",
+    "Gallows ( ফঁাসির কাষ্ঠ )",
+    "Innings ( প র্ব )"
+   ],
+   "answer": "Alms ( ভি ক্ষ া র দ্র ব্য াদি )",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ০২ -০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0100-160",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Identify the word in the plural form?",
+   "options": [
+    "Radii",
+    "Stadium",
+    "Physics",
+    "Civics"
+   ],
+   "answer": "Radii",
+   "explanation": "",
+   "source": "চঃবিঃ (A১ Science) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0100-161",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which of the following is the plural form of “Boy”?",
+   "options": [
+    "Boyes",
+    "Boyen",
+    "Boys",
+    "the boy"
+   ],
+   "answer": "Boys",
+   "explanation": "",
+   "source": "পানি উন্নয়ন বোর্ড অফিসার সহায়ক -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0100-162",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Only – can be affected by the grammatical category know as “number”?",
+   "options": [
+    "conjunction",
+    "adverbs",
+    "nouns",
+    "adjective"
+   ],
+   "answer": "nouns",
+   "explanation": "",
+   "source": "জঃবিঃ (D) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0100-163",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Identify the plural word.",
+   "options": [
+    "cactus",
+    "diagnosis",
+    "foci",
+    "goose"
+   ],
+   "answer": "foci",
+   "explanation": "",
+   "source": "সাধারণ বীমা কর্পোরেশন (জুনিয়র অফিসার) -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0100-164",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Which one is a singular number?",
+   "options": [
+    "Phenomenon",
+    "Lice ( উঁকুন)",
+    "Mice",
+    "Errata"
+   ],
+   "answer": "Phenomenon",
+   "explanation": "",
+   "source": "সরকারি মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক -১৯, সার্কেল এ্য ড জ ুটেন্ট/উপজেলা আনসার ভিডিপি কর্মকতার্ -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0100-165",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "The plural form of “Apex” is–",
+   "options": [
+    "Apexes",
+    "Apices",
+    "Apexos",
+    "Apexon"
+   ],
+   "answer": "Apexes",
+   "explanation": "",
+   "source": "বাংলাদেশ পল্লী বিদু্যতায়ন বোর্ডে র সহকারী সচিব/সহকারী পরিচালক (প্র শাসন ২০১৬ , শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের সহকারী প্রধান পরিদর্শক -০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch06-0100-166",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "What is the plural of “Magus- পুরোহিত ” is-",
+   "options": [
+    "Magus",
+    "Maguses",
+    "Magux",
+    "Magi- ম্যাজাই"
+   ],
+   "answer": "Magi- ম্যাজাই",
+   "explanation": "",
+   "source": "১৩ তম প্রভাষক নিবন্ধন -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,2901 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch41",
+ "questions": [
+  {
+   "id": "expert-ch41-0591-01",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The best passive form of- “We don’t like idle people.”",
+   "options": [
+    "We are not liked by idle people.",
+    "Idle people are not like us.",
+    "Idle people are not liked by us.",
+    "Idle people are not of our liking."
+   ],
+   "answer": "Idle people are not liked by us.",
+   "explanation": "",
+   "source": "১৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৩",
+   "confidence": "high",
+   "bcs": 17
+  },
+  {
+   "id": "expert-ch41-0591-02",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive form of the sentence “Some children were helping the wounded man”.",
+   "options": [
+    "The wounded man was to be helped by some children.",
+    "The wounded man was helped by some children.",
+    "The wounded man was helping some children.",
+    "The wounded man was being helped by some children."
+   ],
+   "answer": "The wounded man was being helped by some children.",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৩",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch41-0591-03",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive of- “Shila was writing a letter.” is-",
+   "options": [
+    "A letter was writing by Shila.",
+    "A letter is being put into a stable.",
+    "A letter was being written by Shila.",
+    "A letter was been written by Shila."
+   ],
+   "answer": "A letter was being written by Shila.",
+   "explanation": "",
+   "source": "১৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৩",
+   "confidence": "high",
+   "bcs": 16
+  },
+  {
+   "id": "expert-ch41-0591-04",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive form of “You must shut these doors.",
+   "options": [
+    "These must be shut doors.",
+    "Shut the you must.",
+    "shut must be the doors.",
+    "These doors must be shut."
+   ],
+   "answer": "These doors must be shut.",
+   "explanation": "",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৩",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-ch41-0591-05",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct sentence of the following: ( নতুন মন্ত্রীসভা ঢাকায় শপথ গ্রহণ করেছে )",
+   "options": [
+    "A new cabinet has been sworn in Dhaka.",
+    "A new cabinet has been sworn at Dhaka.",
+    "A new cabinet has been sworn by Dhaka.",
+    "A new cabinet has sworn in Dhaka."
+   ],
+   "answer": "A new cabinet has been sworn in Dhaka.",
+   "explanation": "",
+   "source": "১৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৩",
+   "confidence": "high",
+   "bcs": 17
+  },
+  {
+   "id": "expert-ch41-0591-06",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "“My teacher embodies all the good qualities.” (Passive)",
+   "options": [
+    "All the good qualities are embodied by my teacher.",
+    "All the good qualities are embodied in my teacher.",
+    "All the good qualities are embodied to my teacher.",
+    "All the good qualities are embodied on my teacher."
+   ],
+   "answer": "All the good qualities are embodied in my teacher.",
+   "explanation": "Embodied এর সাথে preposition হিসেবে in বসে।",
+   "source": "২৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৩",
+   "confidence": "high",
+   "bcs": 27
+  },
+  {
+   "id": "expert-ch41-0592-07",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive form of- “I know him.”",
+   "options": [
+    "He is known by me.",
+    "He is known to me.",
+    "I was known by him.",
+    "He was known to me"
+   ],
+   "answer": "He is known to me.",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৪",
+   "confidence": "high",
+   "bcs": 30
+  },
+  {
+   "id": "expert-ch41-0592-08",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive of- “Do you know them?”",
+   "options": [
+    "Are they known by you?",
+    "Would they be known by you?",
+    "Are they known with you?",
+    "Are they known to you?"
+   ],
+   "answer": "Are they known to you?",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৪",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-ch41-0592-11",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Correct passive of, “Who will do the work?” is-",
+   "options": [
+    "Who will done the work?",
+    "Who will be done the work?",
+    "By whom will the work be done?",
+    "By whom the work will be done?"
+   ],
+   "answer": "By whom will the work be done?",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৪",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch41-0592-12",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Who is calling me? The best passive form is-",
+   "options": [
+    "By whom am I being called?",
+    "By whom am I called?",
+    "By whom I was called?",
+    "By whom I am called?"
+   ],
+   "answer": "By whom am I being called?",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৪",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-ch41-0592-13",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive of- “Open the window.”",
+   "options": [
+    "The window should be opened.",
+    "Let the window be opened .",
+    "Let the window be opened by you.",
+    "The window must be opened."
+   ],
+   "answer": "Let the window be opened .",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৪",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch41-0592-14",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "He --- arrested if he had tried to leave the country . ( যদি সে দেশত্যাগের চেষ্টা করিত, তাকে বন্দি করা হইত )",
+   "options": [
+    "would",
+    "have",
+    "could",
+    "be"
+   ],
+   "answer": "be",
+   "explanation": "সে নিজে বন্দী হইত না বরং তাকে বন্দী করা হতো; তাই বাক্যটি passive structure এ হয়েছে। “be going to” যুক্ত বাক্যকে Passive-",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৪",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch41-0592-16",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Identify the right passive voice of ‘It is impossible to do this’",
+   "options": [
+    "Doing this is impossible.",
+    "This is impossible to be done.",
+    "This is must be done.",
+    "This can’t be done."
+   ],
+   "answer": "This is impossible to be done.",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৪",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch41-0595-01",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct voice from: ‘Main sings a song.’",
+   "options": [
+    "A song is sung by Mina.",
+    "A song is sing by Mina.",
+    "A song is being sing by Mina.",
+    "A song was sing by Mina."
+   ],
+   "answer": "A song is sung by Mina.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (চট্টগাম) -০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0595-04",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive of- “We read novels.”",
+   "options": [
+    "Novels is read by us.",
+    "Novels are read by us.",
+    "Novels are read by we.",
+    "Novels are being read by us."
+   ],
+   "answer": "Novels are read by us.",
+   "explanation": "Step-1: দেখুন Active বাক্যে found(V 2 ) আছে। তাই আমাদের was/were+ V 3 (found) খুঁজতে হবে। এমন অপশন একটাই a যেখানে (was found) আছে। তাই এটাই উত্তর। Magically উত্তর পেয়ে গেলাম। Step 2/3 দেখতে হলো না। [অন্যান্যরা চিন্তা করে হওরান আর আপনি এভাবে উত্তর করলে ততক্ষণে উত্তর করা শেষ]",
+   "source": "পরিবার পরিকল্পনা অধিদপ্তরের পরিবার কল্যাণ পরিদর্শিকা-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0595-03",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive of- “I have written a letter.”",
+   "options": [
+    "A letter is being written by me.",
+    "A letter has being written by me.",
+    "A letter has been written by me.",
+    "A letter was being written by me."
+   ],
+   "answer": "A letter has been written by me.",
+   "explanation": "Step-1: দেখুন Active বাক্যে have + V 3 (written) আছে। তাই আমাদের have/has + been + V 3 (written) খুঁজতে হবে। এমন অপশন একটাই C, যেখানে (has been written) আছে। সুতরাং এটাই উত্তর। এর voice change করার নিয়ম/গঠন কি? উদাহরণ দাও। এর সাহায্যকারী verb থাকে না তাই এরূপ কে passive voice করতে হয়। [উদাহরণ: নিচের 1 )+ object. 3 +preposition +Subj. টির object form হয়। V 1 ( s/es)] থাকলে Passive বাক্যে [am, is, are + V 3 ] Active বাক্যে [have/has] থাকলে Passive বাক্যে",
+   "source": "বাংলাদেশ প্রতিযোগিতা কমিশনের বিভিন্ন পদ -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0595-05",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive of- All his students like him.",
+   "options": [
+    "He is liked by all his students.",
+    "He was liked by all his students.",
+    "He has been liked by all his students.",
+    "He is being liked all his students."
+   ],
+   "answer": "He is liked by all his students.",
+   "explanation": "",
+   "source": "সড়ক পরিবহণ ও সেতু মন্ত্রণালয়ের অধীন বিআরটি এ’র মোটরযান পরিদর্শক -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0596-06",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive of- ‘I water the garden regularly.’",
+   "options": [
+    "The garden is watered by me regularly.",
+    "The garden has watered by me regularly.",
+    "The garden is being watered by me regularly.",
+    "The garden of water by me regularly."
+   ],
+   "answer": "The garden is watered by me regularly.",
+   "explanation": "",
+   "source": "জাঃবিঃ ( B ২ ) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0596-08",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "‘Cats kill mice.” Make it passive voice.",
+   "options": [
+    "Mice is killed by cats.",
+    "Mice are killed by cats.",
+    "Mice have been killed by cats.",
+    "Mice are being killed by cats."
+   ],
+   "answer": "Mice are killed by cats.",
+   "explanation": "",
+   "source": "সহকারী প্রকৌশলী (এলজিইডি) -০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0596-09",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive of- “Fortune favours the brave” is-",
+   "options": [
+    "The brave are being favoured by fortune.",
+    "The brave is favoured by fortune.",
+    "The brave are favoured by fortune.",
+    "The brave were favoured by fortune."
+   ],
+   "answer": "The brave are favoured by fortune.",
+   "explanation": "adjective এর পূর্বে the বসালে উক্ত adjective টি plural noun এ রূপান্তর হয়। যেমন: The brave অর্থ সাহসিরা; তাই plural noun- the brave এরপর plural verb (are) হবে বিধায় b - ভুল; c - সঠিক। Advanced Learning: Active বাক্যে have/has নিজেই main verb হলে, passive করার সময় Subject এর সাথে মিল রেখে am/ is/ are + had(V 3 ) বসে। Hints : have/ has main verb হলে এর V 2 - had; V 3 - had",
+   "source": "প্রাক প্রাথ. সহ. কারী শিক্ষক (ভলগা) -১৩/ (যমুনা) -১২, বাংলাদেশ জুডিশিয়াল সার্ভার কমিশন গৃহীত সহ. জজ প্রিলিসিনারি টেস্ট-০৭, বিজেএস সহ. জর্জ-১৮, খুঃবিঃ (BBA) ১১-১২, হুবহু কমন প্রশ্ন: বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (B) সেট-এ/বি/সি , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0596-11",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "‘‘I have a cat.’’ Make it passive.",
+   "options": [
+    "A cat is being had by me.",
+    "A cat is had been had by me.",
+    "A cat have been had by me.",
+    "A cat is had by me."
+   ],
+   "answer": "A cat is had by me.",
+   "explanation": "",
+   "source": "কুঃবিঃ (C) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0597-12",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The best passive form of- “We don’t like idle people.”",
+   "options": [
+    "We are not liked by idle people.",
+    "Idle people are not like us.",
+    "Idle people are not liked by us.",
+    "Idle people are not of our liking."
+   ],
+   "answer": "Idle people are not liked by us.",
+   "explanation": "",
+   "source": "১৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৯",
+   "confidence": "high",
+   "bcs": 17
+  },
+  {
+   "id": "expert-ch41-0597-14",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive of: I do not like Pasta’ ?",
+   "options": [
+    "Pasta is not liked to me.",
+    "Pasta does not liked to me.",
+    "Pasta is not liked by me.",
+    "Pasta is not liked for me."
+   ],
+   "answer": "Pasta is not liked by me.",
+   "explanation": "",
+   "source": "যঃবিঃপ্রঃবিঃ ইউনিট- E , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0597-16",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive voice of- ‘I don’t like idle people’ is-",
+   "options": [
+    "I am not liked by the idle people.",
+    "Idle people are not like by me.",
+    "Idle people are not liked by me.",
+    "Idle people are not of my liking."
+   ],
+   "answer": "Idle people are not liked by me.",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রনালয়ের অধীন বাংলাদেশ টেলিভিশন এবং বিজ্ঞাপন আধিকারিক (গ্রেড-২) -০৬, চঃবিঃ ( A) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0597-20",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Change the voice of- “I was brightly addressed by her”.",
+   "options": [
+    "She addressed me brightly.",
+    "She has addressed me brightly.",
+    "She address me brightly.",
+    "I was addressed by her brightly."
+   ],
+   "answer": "She addressed me brightly.",
+   "explanation": "",
+   "source": "নগর উন্নয়ন অধিদপ্তর সহকারী প্রকৌশলী-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0598-21",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive from of ‘He left me yesterday.’",
+   "options": [
+    "I was left by him yesterday.",
+    "I have been left by him yesterday.",
+    "I had been left by him yesterday.",
+    "I was left with him yesterday."
+   ],
+   "answer": "I was left by him yesterday.",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণালয়ের অধীনে টেলিভিশন প্রকৌঃ (গ্রেড-২) -০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0598-22",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive of- ‘Shubho ate four pieces of Hilsha fish at dinner.’",
+   "options": [
+    "Four pieces of Hilsha fish at dinner were ate by Shubho.",
+    "At dinner four pieces of Hilsha fish Shubho ate.",
+    "Four pieces of Hilsha fish at dinner were eating by Shubho at dinner.",
+    "At dinner four pieces of Hilsha fish were eaten by Shubho."
+   ],
+   "answer": "At dinner four pieces of Hilsha fish were eaten by Shubho.",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (খ) ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0598-24",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "“B.B.C. broadcast the news.” Passive of it is-",
+   "options": [
+    "The news are broadcasted by B.B.C.",
+    "The news are broadcast by B.B.C.",
+    "The news is broadcasted by B.B.C.",
+    "The news was broadcast by B.B.C."
+   ],
+   "answer": "The news was broadcast by B.B.C.",
+   "explanation": "Broadcast ( V1 ) - broadcast ( V2 ) - broadcast ( V3 ) ; বাক্যটি past Ind. tense কারণ Present Ind. tense এ Subject 3 rd person singular number হলে verb এর সাথে “s/es” যোগ হইত কিন্তু বাক্যের subject / (B.B.C.) 3 rd person singular number হওয়া সত্বেও broadcast এর সাথে “s/es” নেই; অতএব প্রশ্নে broadcast verb টি past form/v 2 তাই এটি Past Indefinite Tense ।",
+   "source": "সহকারী শিক্ষক নিবন্ধন পরীক্ষা-৯৮, রাঃবিঃ ( E ১ ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0598-27",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "What is the correct passive of ‘Shirley paid the bill’?",
+   "options": [
+    "The bill was paid by Shirley.",
+    "The bill paid by Shirley.",
+    "The bill is being paid by Shirley.",
+    "The bill has been paid by Shirley."
+   ],
+   "answer": "The bill was paid by Shirley.",
+   "explanation": "",
+   "source": "মাধ্যমিক সহকারী শিক্ষক-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0599-29",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "He is beating the thief. এর পরিবর্তিত voice form হচ্ছে-",
+   "options": [
+    "The thief was being beaten by him.",
+    "The thief is being beat by him.",
+    "The thief is beaten by him.",
+    "The thief is being beaten by him."
+   ],
+   "answer": "The thief is being beaten by him.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহ. শিক্ষক (মেঘনা) -১২/ (কপোতাক্ষ) -১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0599-30",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Choose the correct alternative to complete the sentence. A new house --- at the corner of the road.",
+   "options": [
+    "been built",
+    "is being built",
+    "is building",
+    "Building"
+   ],
+   "answer": "is being built",
+   "explanation": "",
+   "source": "গণমাধ্যম ইনস্টিটিউটের সহকারী পরিচালক (গণযোগাযোগ প্রশিক্ষণ) ২০০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0599-33",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive of “Some children were helping the wounded man”.",
+   "options": [
+    "The wounded man was to be helped by some children.",
+    "The wounded man was helped by some children.",
+    "The wounded man was helping some children.",
+    "The wounded man was being helped by some children."
+   ],
+   "answer": "The wounded man was being helped by some children.",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯১",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch41-0599-31",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "I am writing a letter. বাক্যটির সঠিক পরিবর্তিত voice হবে-",
+   "options": [
+    "A letter is written by me.",
+    "a letter was written by me.",
+    "A letter was being written by jerin.",
+    "A letter is being written by me."
+   ],
+   "answer": "A letter is being written by me.",
+   "explanation": "",
+   "source": "প্রাক-প্রাথমিক সহকারী শিক্ষক (ঝিলাম) -১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0599-32",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive form of- “Some children are helping the wounded man.”",
+   "options": [
+    "The wounded man was helped by some children.",
+    "The wounded man was helping by some children.",
+    "The wounded man was to be helped by some children.",
+    "The wounded man is being helped by some children."
+   ],
+   "answer": "The wounded man is being helped by some children.",
+   "explanation": "",
+   "source": "দুর্নীতি দমন বু্যরোর পরিদর্শক-০৩, প্রশাসানিক কর্মকর্তা (পররাষ্ট্র)-০৪, প্রাথমিক সহকারী শিক্ষক (করতোয়া)-১৩, গৃহায়ন ও গনপূর্ত মন্ত্রণালয়ের আবাসন পরিদপ্তরের সহকারী পরিচালক-০৬, ডেন্টাল ভর্তি পরীক্ষা ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0599-34",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive of- “Shila was writing a letter.” is-",
+   "options": [
+    "A letter was writing by Shila.",
+    "A letter is being put into a stable.",
+    "A letter was being written by Shila.",
+    "A letter was been written by Shila."
+   ],
+   "answer": "A letter was being written by Shila.",
+   "explanation": "",
+   "source": "PSC এর সহকারী পরিচালক-০৬, জনস্বাস্থ্য প্রকৌশল অধিদপ্তরে উপ-সহকারী প্রকৌশলী (সিভিল)-১৫, থানা সহকারী শিক্ষা অফিসার-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0600-36",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive of- “I have written a letter.”",
+   "options": [
+    "A letter is being written by me.",
+    "A letter has being written by me.",
+    "A letter has been written by me.",
+    "A letter was being written by me."
+   ],
+   "answer": "A letter has been written by me.",
+   "explanation": "",
+   "source": "বাংলাদেশ প্রতিযোগিতা কমিশনের বিভিন্ন পদ -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0600-38",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive of ‘They have won the battle’ is-",
+   "options": [
+    "The battle have won by them.",
+    "The battle had been won by them.",
+    "The battle was won by them.",
+    "The battle has been won by them."
+   ],
+   "answer": "The battle has been won by them.",
+   "explanation": "",
+   "source": "স্বাস্থ্য প্রকৌশল অধিদপ্তরের সহকারী প্রকৌশলী (পুর) ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0600-42",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "“I had written the letter.” বাক্যটির Passive form হবে",
+   "options": [
+    "The letter was written by me.",
+    "The letter had been written by me.",
+    "The letter was being written by me.",
+    "The letter was wrote by me."
+   ],
+   "answer": "The letter had been written by me.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যা: সহকারী শিক্ষক-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0600-39",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "“Chapal has made tea.” Make it passive voice.",
+   "options": [
+    "Tea is being made by Chapal.",
+    "Tea has been made by Chapal.",
+    "Tea was being made by Chapal.",
+    "Tea have been made by Chapal."
+   ],
+   "answer": "Tea has been made by Chapal.",
+   "explanation": "",
+   "source": "উপজেলা শিক্ষা অফিসার-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0600-40",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "I have bought the books. বাক্যটির সঠিক পরিবর্তন voice হবে-",
+   "options": [
+    "The books have been bought by me.",
+    "The books had been bought by me.",
+    "The books were bought by me.",
+    "The books are bought by me."
+   ],
+   "answer": "The books have been bought by me.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহঃ শিক্ষক (নাগলিঙ্গ) -১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0600-41",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Change the voice. “He has pulled down the curtain.”",
+   "options": [
+    "The curtain had been pulled down by him.",
+    "The curtain has down by him.",
+    "The curtain has been pulled down by him.",
+    "The curtain pulled down him."
+   ],
+   "answer": "The curtain has been pulled down by him.",
+   "explanation": "",
+   "source": "সহকারী শিক্ষক-০০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0600-44",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Change the voice ‘Our task had been completed’",
+   "options": [
+    "We completed our task.",
+    "We complete our task.",
+    "We had completed our task.",
+    "We have completed our task."
+   ],
+   "answer": "We had completed our task.",
+   "explanation": "",
+   "source": "চঃবিঃ (I) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0601-46",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "“I shall do the work.” বাক্যটির passive form হবে-",
+   "options": [
+    "I shall be doing the work.",
+    "The work may be done by me.",
+    "The work will be done by me.",
+    "The work would be done by me."
+   ],
+   "answer": "The work will be done by me.",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক (মুক্তিযোদ্ধা)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0601-47",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive of- Ron will be drawing a picture in the afternoon .",
+   "options": [
+    "A picture will be drawn in the afternoon by Ron.",
+    "A picture will being drawn in the afternoon by Ron.",
+    "Not to be passivized.",
+    "None of the above."
+   ],
+   "answer": "None of the above.",
+   "explanation": "",
+   "source": "যঃবিঃপ্রঃবিঃ (সি), ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0601-48",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "We shall be blamed. এর active voice কোনটি?",
+   "options": [
+    "Everyone shall blams us.",
+    "Everyone blames us.",
+    "Everyone will blame us.",
+    "Everyone is blaming us."
+   ],
+   "answer": "Everyone will blame us.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক -৯৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0602-51",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Change the voice of “One should keep one’s promise’’.",
+   "options": [
+    "One’s promise should be kept.",
+    "A promise should be kept.",
+    "One’s promise should be kept by one .",
+    "Promise should be kept. না থাকলে d উত্তর"
+   ],
+   "answer": "One’s promise should be kept by one .",
+   "explanation": "",
+   "source": "জনসংখ্যা ও পরিবার কল্যাণ কর্মকতার্-১৫, স্বরাস্ট্র মন্ত্রণালয়ের অধীনে আনসার ও বিডিবি অধিদপ্তরের অ্যাডজুটেন্ট -০৫, রাঃবিঃ (অ - বিজ্ঞান ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0602-52",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "“We must listen to his words.” বাক্যটির সঠিক পরিবর্তিত voice হবে-",
+   "options": [
+    "His words must be listened to us.",
+    "His words should be listened to us.",
+    "His words ought to be listened to us.",
+    "His words may be listened to us."
+   ],
+   "answer": "His words must be listened to us.",
+   "explanation": "",
+   "source": "প্রাথমিক প্রধান শিক্ষক (শাপলা) - ০৯, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (ঢাকা বিভাগ) -০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0602-53",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "‘You must do the work,’ change the sentence in passive voice.",
+   "options": [
+    "The work will be done by you.",
+    "The work must be done by you.",
+    "The work has been done by you.",
+    "you will done the work."
+   ],
+   "answer": "The work must be done by you.",
+   "explanation": "",
+   "source": "আইন বিচার ও সংসদ বিষয়ক মন্ত্রণালয়ের সাব-রেজিস্ট্রার -১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0602-54",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The unfed should be fed. (Active)",
+   "options": [
+    "feed the unfed.",
+    "We should feed the unfed.",
+    "Please feed the unfed.",
+    "They should be feeling the unfed."
+   ],
+   "answer": "We should feed the unfed.",
+   "explanation": "",
+   "source": "১৫ তম প্রভাষক নিবন্ধন (স্কুল পর্যায়-২) -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0602-55",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive form of “You must shut these doors.",
+   "options": [
+    "These must be shut doors.",
+    "Shut the you must.",
+    "shut must be the doors.",
+    "These doors must be shut."
+   ],
+   "answer": "These doors must be shut.",
+   "explanation": "",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৪",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-ch41-0603-58",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Choose the correct passive statement of ‘‘You should have done it.’’",
+   "options": [
+    "You should have done it.",
+    "It should have been done by you.",
+    "It should have done by you.",
+    "It would have been done by you."
+   ],
+   "answer": "It should have been done by you.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0603-60",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive voice of- “He pleases us” is-",
+   "options": [
+    "We are pleased on him.",
+    "We are pleased by him.",
+    "We are pleased with him.",
+    "We will be pleased on him."
+   ],
+   "answer": "We are pleased with him.",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক (আলফা) -১৪, রাঃবিঃ ০৬-০৭/ (গণিত) ১৩-১৪, ইঃবিঃ ( F ) ১৭-১৮, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ( E ) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0603-59",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Find the passive voice: Somebody should have called the president this ােড িক morning. করু",
+   "options": [
+    "The president should have been called ন this morning.",
+    "The president could have been called this morning.",
+    "The president might have been called this morning.",
+    "The president could be called this morning."
+   ],
+   "answer": "The president should have been called ন this morning.",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (কর্মকর্তা-২য় শ্রেণি)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0603-61",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct sentence of the following:",
+   "options": [
+    "A new cabinet has been sworn in Dhaka. ( নতুন মন্ত্রীসভা ঢাকায় শপথ গ্রহণ করেছে )",
+    "A new cabinet has been sworn at Dhaka.",
+    "A new cabinet has been sworn by Dhaka.",
+    "A new cabinet has sworn in Dhaka."
+   ],
+   "answer": "A new cabinet has been sworn in Dhaka. ( নতুন মন্ত্রীসভা ঢাকায় শপথ গ্রহণ করেছে )",
+   "explanation": "",
+   "source": "১৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৫",
+   "confidence": "high",
+   "bcs": 17
+  },
+  {
+   "id": "expert-ch41-0604-63",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive of ‘‘The news shocked him.’ ’",
+   "options": [
+    "He was shocked by the news.",
+    "He was shocked at the news.",
+    "He was shocked with the news.",
+    "He was shocked on the news."
+   ],
+   "answer": "He was shocked at the news.",
+   "explanation": "",
+   "source": "বেঃরঃবি (বিজনেস স্ট্যাডিস অনুষদ) ১১-১২, ইঃবিঃ (D) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0604-67",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive form of- “I know him.”",
+   "options": [
+    "He is known by me.",
+    "He is known to me.",
+    "I was known by him.",
+    "He was known to me"
+   ],
+   "answer": "He is known to me.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (২৫ জেলা) -১৯/ (কপোতাক্ষ) -১০, রেজিস্টার্ড প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (জবা) -১১, জঃবিঃ ( C ) ১৫-১৬, গণপূর্ত অধিদপ্তরের উপসহকারী প্রকৌশলী (সিভিল)-১৭, এই নিয়মে হুবহু কমন প্রশ্ন: প্রাথমিক বিদ্যালয় সহকারী র্শিক্ষক (১র্- ধাপ)- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0604-66",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive of- “My teacher embodies all the good qualities.”",
+   "options": [
+    "All the good qualities are embodied by my teacher.",
+    "All the good qualities are embodied in my teacher.",
+    "All the good qualities are embodied to my teacher.",
+    "All the good qualities are embodied on my teacher."
+   ],
+   "answer": "All the good qualities are embodied in my teacher.",
+   "explanation": "Embodied এর সাথে preposition হিসেবে in বসে। িভ বসে এরূপ নিয়ম কি? ১টি করে উদাহরণ দাও। ও িড ইত্যাদি Verb এর Past participle এর পরে by না েদ The room was filled with light. খেত to বসে এবং worried এর পরে about বসে। QR by বসে। েক ােড Step-1 এর সকল নিয়মগুলোর ব্যবহার মাথায় থাকতে হবে। িক",
+   "source": "২৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৬",
+   "confidence": "high",
+   "bcs": 27
+  },
+  {
+   "id": "expert-ch41-0604-68",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive voice of “Panic seized me” করু is- ন",
+   "options": [
+    "I was seized with panic.",
+    "I was being seized by panic.",
+    "I was seized by panic.",
+    "None"
+   ],
+   "answer": "I was seized with panic.",
+   "explanation": "",
+   "source": "জাঃবিঃ (লোকপ্রশাসন) ১০-১১, ১০ম প্রভাষক নিবন্ধন, ১৪ প্রভাষক নিবন্ধন ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0604-69",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive voice of- “Smoke fills the room.”",
+   "options": [
+    "The room is filled by light.",
+    "The room is filled in smoke.",
+    "The room is filled at smoke.",
+    "The room is filled with smoke."
+   ],
+   "answer": "The room is filled with smoke.",
+   "explanation": "",
+   "source": "সহকারী প্রকৌশল (এলজিইডি-০৫)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0605-70",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive of- Panic seized the writer.",
+   "options": [
+    "The writer was seized by panic.",
+    "The writer seized for panic.",
+    "The writer was seized with panic.",
+    "The writer was seized off panic."
+   ],
+   "answer": "The writer was seized with panic.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় প্রধান শিক্ষক (ক্রিসানথিমাম) -১২, জঃবিঃ (A) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0605-74",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "“They love each other.” (Find out the correct passive form)",
+   "options": [
+    "Each other are loved by them.",
+    "Each other were loved by them.",
+    "Each other loved by them.",
+    "They are loved by each other."
+   ],
+   "answer": "They are loved by each other.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0605-71",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive of- ‘Everyone knows his name.’?",
+   "options": [
+    "He name is known by everyone.",
+    "His name is known with everyone.",
+    "His name is known for everyone.",
+    "His name is known to everyone. িভ"
+   ],
+   "answer": "His name is known to everyone. িভ",
+   "explanation": "",
+   "source": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় (বিএসসি ইন টেক্সটাইল ইঞ্জিনিয়ারিং) -১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0606-76",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Correct passive form of- “I have to do it.”",
+   "options": [
+    "It has to be done by me.",
+    "It is to be done by me.",
+    "Let it be done by me.",
+    "It has to be done to me."
+   ],
+   "answer": "It has to be done by me.",
+   "explanation": "",
+   "source": "প্রা.সহ. শিক্ষক ১৮ (স্থগিত ১৪) ১২ জেলা, প্রাক-প্রাথমকি সহকারী শিক্ষক (৫ জেলা) ২৭ জুন) ১৫, মাধ্যমিক উচ্চ শিক্ষা অধিদপ্তরের হিসাব সহকারী -১৩, রেজিস্টার্ড প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (জবা) -১১, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (গলাপ) -০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0606-78",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Choose the correct passive sentence:",
+   "options": [
+    "The meeting is to be reschedule.",
+    "The meeting is to be rescheduled.",
+    "The meeting is to rescheduled.",
+    "The meeting to be rescheduled."
+   ],
+   "answer": "The meeting is to be rescheduled.",
+   "explanation": "",
+   "source": "ঢাঃ বিঃ (B) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0606-80",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The active of- “It has to be done by me” is",
+   "options": [
+    "I must do it.",
+    "I should it.",
+    "I must have done it.",
+    "I have to do it."
+   ],
+   "answer": "I have to do it.",
+   "explanation": "",
+   "source": "প্রাথমিক প্রধান শিক্ষক-০৯, চঃবিঃ ‘এ’ (সকাল) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0606-81",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive of- “I am to make a telephone call.”",
+   "options": [
+    "A telephone call is to be made by me.",
+    "A telephone call is to making by me.",
+    "A telephone call will to make.",
+    "By whom has it been done?"
+   ],
+   "answer": "A telephone call is to be made by me.",
+   "explanation": "",
+   "source": "১৩ তম প্রভাষক নিবন্ধন-১৬, জঃবিঃ ( D) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0607-82",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive of- “Do you know them?”",
+   "options": [
+    "Are they known by you?",
+    "Would they be known by you?",
+    "Are they known with you?",
+    "Are they known to you?"
+   ],
+   "answer": "Are they known to you?",
+   "explanation": "Passive voice এ known এর পর সাধারনত to বসে।",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৯",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-ch41-0607-83",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive of- Do you see the flower?",
+   "options": [
+    "Is the flower was seen by you?",
+    "Is the flower being seen by you?",
+    "Has the flower seen by you?",
+    "Is the flower seen by you?"
+   ],
+   "answer": "Is the flower seen by you?",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণালয়/বিভাগ/অধিদপ্তরের ব্যক্তিগত কর্মকর্তা (মুক্তিযোদ্ধা) -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0608-84",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Do you find your payment too little? (make it passive)",
+   "options": [
+    "Is your payment found too little to you?",
+    "Are your payment found too little to you?",
+    "Ate your payment found too little by you?",
+    "Is your payment found too little by you?"
+   ],
+   "answer": "Is your payment found too little by you?",
+   "explanation": "",
+   "source": "১৩তম শিক্ষক নিবন্ধন (স্কুল/সমপর্যায়) -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0608-85",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Changing the voice. “Do you want me?”",
+   "options": [
+    "Am I wanted to you?",
+    "Am I want by you?",
+    "Am I wanted by you?",
+    "Am I want to you?"
+   ],
+   "answer": "Am I wanted by you?",
+   "explanation": "Negative বাক্যে anything object কে subject করতে হলে nothing লিখতে হয় তাই উত্তর- a; প্রশ্ন-১৬: বাক্যে What + Auxi. verb+ Sub.--? এরূপ Rule: What যুক্ত Interrogative sentence কে passive auxiliary verb টি subject এর পূর্বে বসে। [ What এর পর যখন aux. verb Active : What + Auxiliary verb + subject + verb + ---- (?) Passive : What + tense অনুযায়ী Auxiliary verb + object [ What এর পর যখন main verb Active : What+ main verb+ object ---(?) -What made the noise?” Passive : By what+ tense অনুসারে Aux. Verb+ object +V",
+   "source": "ইঃবিঃ ১০-১১ প্রাথমিক সহকারী শিক্ষক (শীতলক্ষ্যা)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0608-88",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "‘What is wanted by him?’ বাক্যের পরিবর্তে Voice হবে-",
+   "options": [
+    "What do he want?",
+    "What did he want?",
+    "What does he want?",
+    "What is he wants?"
+   ],
+   "answer": "What does he want?",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় প্রধান শিক্ষক (বেলী) -০৯, প্রাক- প্রাথমিক সহকারী শিক্ষক (রাইস)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0608-86",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "‘Am I wanted by you’ Active form.",
+   "options": [
+    "Did you want me?",
+    "Do you want me?",
+    "Are you wanted me?",
+    "Have you wanted me?"
+   ],
+   "answer": "Do you want me?",
+   "explanation": "",
+   "source": "প্রাক- প্রাথমিক সহকারী শিক্ষক (ডালিয়া)-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0608-91",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive of “What made the noise?” is-",
+   "options": [
+    "By what was the noise made?",
+    "By what the noise was made?",
+    "What was the noise made?",
+    "What the noise was made?"
+   ],
+   "answer": "By what was the noise made?",
+   "explanation": "",
+   "source": "মাঃভাঃবিঃপ্রঃবিঃ ( D ) ১৪-১৫, ইঃবিঃ আইন ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0609-92",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "“How can you do this?” Make it passive-",
+   "options": [
+    "How could his be done by you?",
+    "How can this be done by you?",
+    "How this can be done by you?",
+    "How can be this done by you?"
+   ],
+   "answer": "How can this be done by you?",
+   "explanation": "",
+   "source": "বেসরকারী প্রাথমিক শিক্ষক (শাপলা) -১১, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (বাগানবিলাস) -১২, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (বরিশাল) -০৭ , হাঃমোঃদাঃবিঃপ্রঃবিঃ B, ১০-১১, রাঃবিঃ ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0609-93",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive form of- Where did you see him?",
+   "options": [
+    "Where did he seen by him?",
+    "Where was he see by you?",
+    "Where was he seen by you?",
+    "Where was seen he by you?"
+   ],
+   "answer": "Where was he seen by you?",
+   "explanation": "",
+   "source": "পল্লী বিদু্যৎ বোর্ডের সহকারী পরিচালক প্রশাসন -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0609-94",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "‘‘When will you return the book?’’ Its passive form is",
+   "options": [
+    "When the book will you be returned?",
+    "When will the book be returned?",
+    "When will be you return the book?",
+    "None of these"
+   ],
+   "answer": "When will the book be returned?",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (E) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0610-102",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Who is calling me? The best passive form is-",
+   "options": [
+    "By whom am I being called?",
+    "By whom am I called?",
+    "By whom I was called?",
+    "By whom I am called?"
+   ],
+   "answer": "By whom am I being called?",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০২",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-ch41-0610-104",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive form of “Who has written Hamlet”? is-",
+   "options": [
+    "Hamlet has written by whom?",
+    "By who is Hamlet written?",
+    "Who has Hamlet been written by?",
+    "By whom Hamlet is written?"
+   ],
+   "answer": "Who has Hamlet been written by?",
+   "explanation": "d ভুল কারণ tense অনুযায়ী Aux. verb নাই, আর by শেষে দিলে বাক্যের শুরূতে who বসে তাই উত্তর- c",
+   "source": "রাঃবিঃ (A ৬ ) ১২-১৩, অগ্রণী ব্যাংক লি. সিনিয়র অফিসার ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0610-105",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive form of “Who did it?” is:",
+   "options": [
+    "By whom had it been done?",
+    "By whom was it done?",
+    "Who is it done by?",
+    "By whom has it been done?"
+   ],
+   "answer": "By whom was it done?",
+   "explanation": "",
+   "source": "সমাজসেবা পরিদপ্তরের উপতত্ত্বাবধায়ক-০৫, রাঃবিঃ ( A- বিজোড়) ১৬-১৭, (G ১ ) ১৭-১৮, ইঃবিঃ ( H-Law ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0610-106",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive form of “Who killed the bird? is :",
+   "options": [
+    "By whom was the bird killed?",
+    "Who was the bird killed by?",
+    "Who was killed by the bird?",
+    "The bird was killed by whom?"
+   ],
+   "answer": "By whom was the bird killed?",
+   "explanation": "এই প্রশ্নের জন্য Who was the bird killed by? এভাবেও উত্তর হতে পারে। ║ সমজাতীয় আরো MCQ , Practice করুন ║",
+   "source": "রাঃবিঃ (B) ১৫-১৬ , রাঃবিঃ ( A ১ ) ১৭-১৮, ( A ১ ) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0610-107",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Who called you a liar? এর passive voice-",
+   "options": [
+    "By whom are you called a liar?",
+    "By whom were you called a liar?",
+    "By whom you called a liar?",
+    "By whom was you called a liar?"
+   ],
+   "answer": "By whom were you called a liar?",
+   "explanation": "",
+   "source": "প্রাক-প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (মিসিসিপি) -১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0610-108",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Passive of “Who taught you English?” is-",
+   "options": [
+    "By whom you were taught English?",
+    "By whom English was to taught you?",
+    "English was taught to you by whom?",
+    "By whom were you taught English?"
+   ],
+   "answer": "By whom were you taught English?",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক-১২, ঢাঃবিঃ ০৬-০৭ , রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0610-109",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive of “Who will pay him ?”",
+   "options": [
+    "Who will be paid him?",
+    "Who would be paid him?",
+    "By whom he will be paid?",
+    "By whom will he be paid?"
+   ],
+   "answer": "By whom will he be paid?",
+   "explanation": "",
+   "source": "খাদ্য ও দূর্যোগ মন্ত্রণালয়ের ব্যবস্থাপনা কর্মকর্তা-০৪, ইঃবিঃ (G) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0611-111",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Passive form of “Whom has he beaten?” is –",
+   "options": [
+    "Who has been beaten by him?",
+    "He has been beaten by him?",
+    "Who has beaten by him?",
+    "None of these"
+   ],
+   "answer": "Who has been beaten by him?",
+   "explanation": "",
+   "source": "রাঃবিঃ (B / H-odd), ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0611-113",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "By whom are you taught English? (Make it active).",
+   "options": [
+    "Who teaches you English?",
+    "English is taught by whom?",
+    "Who taught you English?",
+    "Who teach you English?"
+   ],
+   "answer": "Who teaches you English?",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (F) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0611-114",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "By whom ----?",
+   "options": [
+    "the glass was broken",
+    "did the glass break",
+    "was the glass broken",
+    "was the glass break"
+   ],
+   "answer": "was the glass broken",
+   "explanation": "",
+   "source": "চঃবিঃ ইউনিট ‘এ’ (বিকাল) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0611-116",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Which is the correct passive form of “Whom did you call?”",
+   "options": [
+    "Who had been called by you?",
+    "Who is called by you?",
+    "Who was called by you?",
+    "Who has been called by you?"
+   ],
+   "answer": "Who was called by you?",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0611-118",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive voice of ‘Whom is he teaching Geography’?",
+   "options": [
+    "Is somebody taught Geography?",
+    "Who is being taught Geography by him?",
+    "Who is teaching Geography?",
+    "Did he teach Geography?"
+   ],
+   "answer": "Who is being taught Geography by him?",
+   "explanation": "",
+   "source": "রাঃবিঃ (K) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0611-119",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Passive voice of ‘Whom were you calling’? is-",
+   "options": [
+    "who are you called?",
+    "Who were you being called?",
+    "Who called by you?",
+    "Who was being called by you?"
+   ],
+   "answer": "Who was being called by you?",
+   "explanation": "",
+   "source": "রাঃবিঃ ইউনিট ‘ই’ ইউনিট ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0611-120",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Change the voice of- “Whom does he look for?”",
+   "options": [
+    "He is looked after for whom?",
+    "Who is looked after for him?",
+    "Who is looked for by him?",
+    "He is looked after by whom?"
+   ],
+   "answer": "Who is looked for by him?",
+   "explanation": "",
+   "source": "জাঃবিঃ ‘এইচ’ (আইআইটি) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0612-121",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "“Answer the question.” Change the voice-",
+   "options": [
+    "The question be answered.",
+    "Let the question be answered.",
+    "The question ought to be answered.",
+    "The question should be answered."
+   ],
+   "answer": "Let the question be answered.",
+   "explanation": "",
+   "source": "নোঃবিঃপ্রঃবিঃ A, ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0612-122",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "‘Pay the bill today.’ বাক্যটির Passive voice কি হবে?",
+   "options": [
+    "The bill is to be paid today.",
+    "Let the bill be paid today.",
+    "The bill will be paid today.",
+    "The bill may be paid today."
+   ],
+   "answer": "Let the bill be paid today.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক-৯৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0612-123",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "What is the passive form of the sentence- Give the order?",
+   "options": [
+    "Let the order to give.",
+    "Let the order to given.",
+    "Let the order be given.",
+    "Let the order give ."
+   ],
+   "answer": "Let the order be given.",
+   "explanation": "মূল Verb দ্বারা শুরু হলে Active voice থেকে Passive voice এ পরিবর্তনের নিয়ম হলো Passive Let + object + be + V এর Past participle. বাক্যের অর্থ: আদেশ দেওয়া হোক। Voice Change- বিস্তারিত - করার সংক্ষিপ্ত নিয়ম Passive বাক্যে: Let-----be+V 3 --- খুঁজতে হবে Passive বাক্যে: Let not----be+V 3-- ” Passive বাক্যে: Let not---ever--be+V 3 -- ” Passive বাক্যে: You are requested to+V 1 -- ” Passive করার নিয়ম কি? Active থেকে Passive এ পরিবর্তন করা হয়। বসে + V 3 -------",
+   "source": "সহকারী রাজস্ব কর্মকর্তা - ১৫, প্রাক-প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (দাজলা) -১৩, প্রাক-প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (ঝিলাম০ -১৩, প্রাথমিক বিদ্যালয় প্রধান শিক্ষক (রাজশাহী) -০৭, প্রাথমিক বিদ্যালয় প্রধান শিক্ষক -০৫, মাদক নিয়ন্ত্রণ অধি.-সিপাই (২৯ জানু. ২১)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0612-124",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "What is the correct passive of- Do it.",
+   "options": [
+    "Let it be done.",
+    "It is to be done.",
+    "Let us do it.",
+    "It is ordered to be done."
+   ],
+   "answer": "Let it be done.",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণা./বিভাগ/অধি. ব্যক্তিগত কর্মকর্তা (সাধারণ) ১৮, বাংলাদেশ রেওয়ের উপসহকারী প্রকৌশলী (সিভিল) ১৬, জাঃকঃকাঃনঃইঃবি (এপি ইউনিট) ১৭-১৮, কারা তত্ত্বাবধায়ক (স্বরাষ্ট্র মন্ত্রণালয়)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0612-126",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive of- “Open the window.”",
+   "options": [
+    "The window should be opened.",
+    "Let the window be opened .",
+    "Let the window be opened by you.",
+    "The window must be opened."
+   ],
+   "answer": "Let the window be opened .",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৪",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch41-0612-127",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Choose the voice of the sentence- ‘Shut the door.’",
+   "options": [
+    "The door should be shut.",
+    "The door should be shut at once.",
+    "Let the door be shut.",
+    "Let the door be shutted."
+   ],
+   "answer": "Let the door be shut.",
+   "explanation": "",
+   "source": "ডাক ও টেলিযোগাযোগ মন্ত্রণালয়ের ডাক অধিদপ্তরের পোস্টাল অপারেটর -১৬, জঃবিঃ (A) ১৩-১৪ , পরিকল্পনা এবং প্রবাসী কল্যান ও ˆবদেশিক কর্মসংস্থান মন্ত্রণাঃ সহঃ পরিচালক -০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0613-128",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Take this medicine on empty stomach. its passive form is:",
+   "options": [
+    "This medicine is taken on empty stomach.",
+    "Empty stomach is taken this medicine.",
+    "This medicine should be taken on empty stomach.",
+    "This medicine may be taken on empty stomach."
+   ],
+   "answer": "This medicine should be taken on empty stomach.",
+   "explanation": "",
+   "source": "রাঃবিঃ(বিজ্ঞান) ( সেট: ৩) , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0613-129",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "‘Spread a mat on it (এর উপরে একটি মাদুর পাতো)’ Passive of it is-",
+   "options": [
+    "A mat should be spread on it.",
+    "A mat should have been spread on it by you.",
+    "A mat be spread on it.",
+    "Have a mat spread on it."
+   ],
+   "answer": "Have a mat spread on it.",
+   "explanation": "",
+   "source": "রাঃবিঃ (ইতিহাস) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0613-130",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Take care of your health. (Make it passive)",
+   "options": [
+    "Let the health be taken care of.",
+    "Let your health be taken care of.",
+    "Your health should be taken care of.",
+    "Let us take care of your health."
+   ],
+   "answer": "Let your health be taken care of.",
+   "explanation": "",
+   "source": "খুঃবি ( C ) ১৮-১৯, মেডিকেল ০৬-০৭, শাঃবিঃপ্রঃবিঃ ( A ) ০৯-১০, রাঃবিঃ ( F১ ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0613-131",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Make the sentence passive. “Always speak the truth.”",
+   "options": [
+    "Let the truth be spoked always.",
+    "Let the truth be spoken always.",
+    "Let the truth had spoken always.",
+    "Let the truth was spoken always."
+   ],
+   "answer": "Let the truth be spoken always.",
+   "explanation": "",
+   "source": "ইঃবিঃ ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0613-132",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive of ‘Open the door.’?",
+   "options": [
+    "The door is opened.",
+    "The door be should be opened.",
+    "Let the door be opened.",
+    "Let me open the door."
+   ],
+   "answer": "Let the door be opened.",
+   "explanation": "",
+   "source": "প্রবাসী কল্যাণ ও ˆবদেশিক মন্ত্রণালয়ের সহকারী পরিচালক -১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0613-133",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "‘‘Let the book b e read by you’ বাক্যের Active form হচ্ছে",
+   "options": [
+    "Read the book.",
+    "You are to read the book.",
+    "Let the book read by you.",
+    "Let the book be reading by you."
+   ],
+   "answer": "Read the book.",
+   "explanation": "",
+   "source": "প্রাক-প্রাথমিক সহকারী শিক্ষক-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0613-135",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Let the sentence be --- thought.",
+   "options": [
+    "pen",
+    "penned",
+    "with pen",
+    "cut"
+   ],
+   "answer": "penned",
+   "explanation": "",
+   "source": "১২ তম শিক্ষক নিবন্ধন (স্কুল/সমপর্যায়) -১৫, রাঃবিঃ (F , অবাণিয্য) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0614-138",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive form of- ‘Do not open the door’ is-",
+   "options": [
+    "Let not the door open.",
+    "Let not the door be opened.",
+    "Let not the door be open.",
+    "Let not the door opened."
+   ],
+   "answer": "Let not the door be opened.",
+   "explanation": "",
+   "source": "গণপূর্ত অধি. উপ-সহ. প্রকৌ ও ড্রাফটম্যান/সিভিল ১৮, রেজিস্ট্রার প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (টগর) -১১, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (পিইডিপি, পিআইডি-২) ০৬, শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের শ্রম পরিদর্শক (সেফটি); মেকানিক্যালর টেকনোলজি - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0614-144",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Choose the passive of- “Let me do the work.”",
+   "options": [
+    "Let the work done by me.",
+    "Let the work be done by me.",
+    "The work done by me.",
+    "Let the work be done by I."
+   ],
+   "answer": "Let the work be done by me.",
+   "explanation": "",
+   "source": "রাঃবিঃ (ভূগোল ও পবিবেশবিদ্যা, মনোবিজ্ঞান) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0614-145",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "“Let her sing a song” passive form is-",
+   "options": [
+    "Let a song be sung by her.",
+    "Let a song be sang by her.",
+    "Let a song sing by her.",
+    "Let a song sung by her."
+   ],
+   "answer": "Let a song be sung by her.",
+   "explanation": "",
+   "source": "Medical.১৩-১৪, প্রাথঃ বিদ্যাঃ সহঃ শিক্ষক (রাজশাহী বিভাগ)-০৬, জাঃবিঃ ( E) ১৪-১৫, রাঃবিঃ (E-even) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0615-146",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "“Let me do the sum.” Passive of it is-",
+   "options": [
+    "Let the sum is to be done by me.",
+    "Let the sum done by me.",
+    "Let the sum being done by me.",
+    "Let the sum be done by me."
+   ],
+   "answer": "Let the sum be done by me.",
+   "explanation": "",
+   "source": "খাদ্য পরিদর্শক-৯৬, ০০, ০২, প্রধানমন্ত্রীর কার্যালয়ের ব্যক্তিগত কর্মকর্তা-০৪, জনস্বাস্থ্য প্রকৌশল অধিদপ্তর (এস্টিমেটর)-১৮, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (যমুনা) -১২, রেজিস্ট্রার প্রাথমিক বিদ্যালয় সহ. শিক্ষক (গোলাপ) -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0615-148",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Passive of “Never catch the Jatka.”",
+   "options": [
+    "Let the Jatka never be caught.",
+    "Let not the Jatka ever be caught.",
+    "Never the Jatka be caught by you.",
+    "The Jatka is caught by you."
+   ],
+   "answer": "Let not the Jatka ever be caught.",
+   "explanation": "",
+   "source": "রেঃরোঃবিঃ ( C ) ১৬-১৭, রাঃবিঃ ০৫-০৬, ইঃবিঃ ( C ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0615-147",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "“Let us write a letter.” বাক্যটির Passive form হবে-",
+   "options": [
+    "Let a letter to write by us.",
+    "Let a letter be wrote by us.",
+    "Let a letter be written by us.",
+    "Let a letter written by us."
+   ],
+   "answer": "Let a letter be written by us.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (ঢাকা বিভাগ)-০৭, প্রাথমিক প্রধান শিক্ষক-০৭, স্বাস্থ্য অধিদপ্তরের অফিস সহায়ক-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0615-149",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Choose the correct passive form. ‘Never tell a lie’",
+   "options": [
+    "Let not a lie be told.",
+    "Let a lie not be told.",
+    "Le not a lie ever be told.// Let never a lie be told.( এভাবেও হতে পারে )",
+    "Let not a lie been told ever."
+   ],
+   "answer": "Le not a lie ever be told.// Let never a lie be told.( এভাবেও হতে পারে )",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (কর্ণফুলী)-১২, জাঃকঃকাঃনঃইঃবিঃ (D) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0615-151",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Active of ‘You are requested not to smoke.’",
+   "options": [
+    "No smoking is requested.",
+    "Please do not smoke.",
+    "You need not smoke.",
+    "Smoke not is requested."
+   ],
+   "answer": "Please do not smoke.",
+   "explanation": "",
+   "source": "রাঃবিঃ (দর্শন ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0616-154",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive form of “Pluck me a flower.”",
+   "options": [
+    "Let a flower be plucked me.",
+    "Let a flower be plucked to me.",
+    "Let a flower be plucked for me.",
+    "Let a flower be plucked by me."
+   ],
+   "answer": "Let a flower be plucked for me.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (চট্টগ্রাম বিভাগ) -০৬, নোঃবিঃপ্রঃবিঃ ( A ) ১৩-১৪, রাঃবিঃ আইন ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0616-153",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Change the voice, “Please keep quiet”?",
+   "options": [
+    "You are told for keep quiet.",
+    "You are requested to keep quiet.",
+    "You are told to keep quiet.",
+    "You are requested for keep quiet."
+   ],
+   "answer": "You are requested to keep quiet.",
+   "explanation": "",
+   "source": "উপজেলা পোস্টমাস্টার-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0616-156",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The best passive form of ‘Give me your watch.’ Is-",
+   "options": [
+    "Let your watch be given to me.",
+    "Let your watch be given for me.",
+    "Let your watch is given me.",
+    "Let your watch is given to me."
+   ],
+   "answer": "Let your watch be given to me.",
+   "explanation": "",
+   "source": "থানা শিক্ষা অফিসার-৯৬, খুঃবিঃ (S) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0616-157",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive form of- “Bring me the book.” is- ( আমার জন্যে বই আনো )",
+   "options": [
+    "Let the book be brought for me.",
+    "Let the book be brought by me.",
+    "The book is brought for me.",
+    "The book is brought by me."
+   ],
+   "answer": "Let the book be brought for me.",
+   "explanation": "",
+   "source": "ইঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0617-158",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive voice of ‘The pill tastes bitter.’",
+   "options": [
+    "The pill is bitter who it is tasted.",
+    "The pill is bi tter them is tastes.",
+    "The pill is bitter when is taste.",
+    "The pill is bitter when it is tasted."
+   ],
+   "answer": "The pill is bitter when it is tasted.",
+   "explanation": "",
+   "source": "পল্লী সঞ্চয় ব্যাংক ক্যাশ অফিসার ১৮, রাঃবিঃ (E- odd), ১৪-১৫, প্রাক-প্রাথমিক সহকারী শিক্ষক (মেঘনা) -১৩/ (ক্যামেলিয়া) -১২, রাজশাহী কৃষি উন্নয়ন ব্যাংক (সিনিয়র অফিসার)-১৫, (মুক্তিযোদ্ধা কোটা)-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0617-160",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Rice is cheap when it is sold. বাক্যটির Active voice কোনটি?",
+   "options": [
+    "Rice sells cheap.",
+    "Rice is selling cheap.",
+    "Rice is sells cheap.",
+    "Rice is sold cheap."
+   ],
+   "answer": "Rice sells cheap.",
+   "explanation": "",
+   "source": "রাঃবিঃ ( A ৭ ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0617-161",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Honey tastes sweet. the passive of-",
+   "options": [
+    "Honey is tasted sweet.",
+    "Honey is sweet when it is tasted.",
+    "It is sweet when honey is tasted.",
+    "Honey is sweet to taste."
+   ],
+   "answer": "Honey is sweet when it is tasted.",
+   "explanation": "",
+   "source": "রাঃবিঃ ( D ) ১১-১২ , ০৬-০৭, জাঃবিঃ (E) ১৪-১৫, ইঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0617-163",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The stone is hard ---.",
+   "options": [
+    "when felt",
+    "when it is felt",
+    "when it felt.",
+    "felling"
+   ],
+   "answer": "when it is felt",
+   "explanation": "",
+   "source": "চঃবিঃ ( D ১ ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0618-164",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Which one is the passive form of “Rice sells cheap”?",
+   "options": [
+    "Rice is sold cheap",
+    "Rice is cheap when it is sold.",
+    "Rice is being sold cheap",
+    "None of the above"
+   ],
+   "answer": "Rice is cheap when it is sold.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯ , জাঃবিঃ ( B ২ ) ১২-১৩/ (নগর ও আঞ্চলিক পরিকল্পনা বিভাগ): ১৩-১৪, স্ট্যান্ডার্ড ব্যাংক ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0618-166",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "“I know that he did the work.” বাক্যটির সঠিক পরিবর্তিত voice হবে-",
+   "options": [
+    "It was known to me that the work had been done by him.",
+    "It was known to me that the work has been done by him.",
+    "It is known to me that the work was done by him.",
+    "It was known to me that work was done by him."
+   ],
+   "answer": "It is known to me that the work was done by him.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (গামা) -১৪, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (শিউলি) -০৯, প্রাক-প্রাথমিক সহকারী শিক্ষক (মুক্তিযোদ্ধা কোটা)-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0618-167",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Change into active form: I was Surprised to see that he had been beaten black and blue.-",
+   "options": [
+    "I was surprised to see he had been beaten black and blue.",
+    "It surprised me to see that he had been beaten black and blue.",
+    "It was surprising that he had been beaten black and blue.",
+    "That he had been beaten black and blue was surprising."
+   ],
+   "answer": "It surprised me to see that he had been beaten black and blue.",
+   "explanation": "",
+   "source": "BB Asst. Director-১৮ & BSC Office (৫ Bank) ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0618-165",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "What is the passive voice of- “The seat felt warm?”",
+   "options": [
+    "The seat is warm when it is felt.",
+    "The seat is warm to be felt.",
+    "The seat was warm when it was felt.",
+    "The seat is felt warm."
+   ],
+   "answer": "The seat was warm when it was felt.",
+   "explanation": "",
+   "source": "ইঃবিঃ ( c ) ০৪-০৫, ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0618-168",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The active voice of ‘‘It is known to me how it was done by him.",
+   "options": [
+    "I know how he has done.",
+    "I knew how he had done.",
+    "I knew how he did it.",
+    "I know how he did it."
+   ],
+   "answer": "I know how he did it.",
+   "explanation": "",
+   "source": "Medical ০৪-০৫, KUET ০৫-০৬ , হাঃদাঃবিঃপ্রঃবিঃ (C) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0618-169",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive of- ‘‘Do it as I say’’ is",
+   "options": [
+    "Let it be done as is said by me.",
+    "Let it be done as I say.",
+    "It should be done as I say.",
+    "Be it done as it is said."
+   ],
+   "answer": "Let it be done as I say.",
+   "explanation": "যেহেতু ১ম অংশে object আছে তাই এই অংশেরই passive করা হয়েছে। Super Advanced Learning : know, ask, depend ইত্যাদি verb এর পর subordinate clause টি passive করে/না করে subject ধরে main clause এর verb কে passive করা যায়। যেমন: Lord knew what they cost. = What they cost was known to Lord.",
+   "source": "বাংলাদেশ হাউজ বিল্ডিং ফিন্যান্স কর্পোরেশন-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0619-173",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "He --- arrested if he had tried to leave the country . ( যদি সে দেশত্যাগের চেষ্টা করিত, তাকে বন্দি করা হইত )",
+   "options": [
+    "would have",
+    "could be",
+    "must be",
+    "would have been"
+   ],
+   "answer": "would have been",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১১",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch41-0619-171",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive voice of: I know what he thinks.",
+   "options": [
+    "What he think was know to me.",
+    "What he thinks was know to me.",
+    "What he thinks is known to me.",
+    "He think what is know to me."
+   ],
+   "answer": "What he thinks is known to me.",
+   "explanation": "সে নিজে বন্দী হইত না বরং তাকে বন্দী করা হতো; তাই বাক্যটি passive structure এ হয়েছে।",
+   "source": "ইঃবিঃ (B) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0619-175",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Put the correct verb form- “If the driver had been more careful, the accident ----”",
+   "options": [
+    "would be averted",
+    "might be averted",
+    "would have been averted",
+    "would have averted"
+   ],
+   "answer": "would have been averted",
+   "explanation": "",
+   "source": "জঃবিঃ (A) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0620-177",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "We are going to close the door. The passive of the sentence is-",
+   "options": [
+    "Let the door be closed by us.",
+    "The door is going to be closed by us.",
+    "The door is to be closed by us.",
+    "Let the door to be closed by us."
+   ],
+   "answer": "The door is going to be closed by us.",
+   "explanation": "",
+   "source": "চঃবিঃ (B ২ ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0620-180",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive of “All of his friends laughed at him ”.",
+   "options": [
+    "He laughed at all of his friends.",
+    "He was laughed at by all of his friends.",
+    "All his friends had laughed at him.",
+    "All his friends were laughed at him."
+   ],
+   "answer": "He was laughed at by all of his friends.",
+   "explanation": "",
+   "source": "রাঃবিঃ (E-Even), ১৪-১৫, ঢাঃবিঃ (D) ০৪-০৫, শ্রম মন্ত্রনালয়ের অধীনে সহকারী পরিচালক-০৫, যঃবিঃপ্রঃবিঃ B, ১২- ১৩, Medical ০৩-০৪, অর্থ মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0620-179",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Passive form of ‘He is going to buy a car.’ is-",
+   "options": [
+    "A car is going to be bought by him.",
+    "A car is gone to be bought by him.",
+    "A car is gone to buy by him.",
+    "A car is going be bought by him."
+   ],
+   "answer": "A car is going to be bought by him.",
+   "explanation": "",
+   "source": "রাঃবিঃ ( E ২ ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0620-182",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Active voice of “They were talked of by us” is –",
+   "options": [
+    "They were talked of.",
+    "Talked to us.",
+    "We had been talk of.",
+    "We talked of them."
+   ],
+   "answer": "We talked of them.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0620-183",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "My uncle looks after me. Passive form is -",
+   "options": [
+    "I was looked after by me uncle.",
+    "I am looked after by my uncle.",
+    "I am being looked after by my uncle.",
+    "I am looking after by my uncle"
+   ],
+   "answer": "I am looked after by my uncle.",
+   "explanation": "",
+   "source": "উপজেলা মহিলা বিষয়ক কর্মকর্তা-০৭, প্রাথমিক সহকারী শিক্ষক-১০, ১৩, কুঃবিঃ (B) ১২-১৩, জাঃকঃকাঃনঃইঃবিঃ (খ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0621-184",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Passive form of “He gave me a pen” is-",
+   "options": [
+    "A pen was given to me by him.",
+    "A pen is given to me by him.",
+    "A pen was being given to me by him.",
+    "A pen is being given to me by him."
+   ],
+   "answer": "A pen was given to me by him.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0621-186",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive of- “They elected him captain” is-",
+   "options": [
+    "He is elected captain by them.",
+    "He was elected captain by them.",
+    "He has been elected captain by them.",
+    "Captain is elected him by them."
+   ],
+   "answer": "He was elected captain by them.",
+   "explanation": "",
+   "source": "ডাক অধিদপ্তরের বিল্ডিং ওভার শিয়ার-১৮, প্রাক-প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (দাজলা) -১৩, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (পদ্মা) ১২, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (শরৎ) -১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0621-190",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "“It is time to shut up the shop.” The passive form is-",
+   "options": [
+    "It is time for the shop to be shut up.",
+    "It is time to be shut up the shop.",
+    "It is time to shut the shop up.",
+    "It is time the shop be shut up."
+   ],
+   "answer": "It is time for the shop to be shut up.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0621-187",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Passive form of ‘We called him a fool’ is-",
+   "options": [
+    "He had been called a fool by us.",
+    "He was called a fool by us.",
+    "He has called a fool by us.",
+    "He has been called a fool by us."
+   ],
+   "answer": "He was called a fool by us.",
+   "explanation": "",
+   "source": "রাঃবিঃ ( E ১ ) ১৭-১৮, এই নিয়মে হুবহু কমন প্রশ্ন: স্বাস্থ্য ও পরিবার কল্যাণ মন্তণালয়ের স্বাস্া্থ্য প্রকৌশল অধিদপ্তরের এস্টিমেটর (পুর) - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0622-194",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive form of - ‘He saw me do it’ is -",
+   "options": [
+    "I was seen do it by him.",
+    "I was seen to do it by him.",
+    "I was seen doing it by him.",
+    "I was seen to doing it by him."
+   ],
+   "answer": "I was seen to do it by him.",
+   "explanation": "বাক্যটির passive হলো I was seen to do it by him কারণ প্রদত্ত বাক্যে Bare infinitive ( do ) ব্যবহার করা হয়েছে। Bare infinitive থাকলে passive এর ক্ষেত্রে to+ verb বসবে;",
+   "source": "বিভিন্ন মন্ত্রণালয়ের উপ-সহকারী প্রকৌশলী (সিভিল)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0622-195",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Change the voice. He helped me do it.",
+   "options": [
+    "I was helped by him to do it.",
+    "I was helped by he to do it",
+    "I was help by he to do it.",
+    "I was help be he to do it"
+   ],
+   "answer": "I was helped by him to do it.",
+   "explanation": "",
+   "source": "NSI (Junior Field off.) ২৪ Sep. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0622-197",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "What is the passive of ‘He made me drive his car’?",
+   "options": [
+    "I was made drive his car by him.",
+    "I was made to drive his car by him.",
+    "I was made driven his car by him.",
+    "I am made to drive his car by him."
+   ],
+   "answer": "I was made to drive his car by him.",
+   "explanation": "",
+   "source": "প্রাথমিক শিক্ষক-১৩, বেঃরোঃবিঃ (B) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0623-199",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive from of the sentence ‘I saw him go.",
+   "options": [
+    "He is seen to go by me.",
+    "He was seen to go by me.",
+    "He is being go by me.",
+    "He has seen to go by me."
+   ],
+   "answer": "He was seen to go by me.",
+   "explanation": "",
+   "source": "সরকারী মাধ্যমিক সহকারী শিক্ষক-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0623-200",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive of ‘He made me laugh.’",
+   "options": [
+    "I was made laugh by him",
+    "I was made to laugh by him.",
+    "I was made laughing with him.",
+    "I was made laughing by him."
+   ],
+   "answer": "I was made to laugh by him.",
+   "explanation": "",
+   "source": "১৫তম প্রভা. নিব. (কলেজ/সমপযার্য়)-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0623-201",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Make the sentence passive: ‘I made him finish it.’",
+   "options": [
+    "He was made to finish it by me.",
+    "He was made him finished by me.",
+    "He finished it with me.",
+    "It was made to finish him."
+   ],
+   "answer": "He was made to finish it by me.",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0623-205",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Which one is passive voice of ‘‘I helped him to do’’?",
+   "options": [
+    "He was helped to do by me.",
+    "He was done by my help.",
+    "I helped him doing.",
+    "He was helped by me."
+   ],
+   "answer": "He was helped to do by me.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0623-206",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The correct passive form of ‘I saw him to go the garden’?",
+   "options": [
+    "He was seen go to the garden.",
+    "He was seen to go to the garden.",
+    "He was been seen to go to the garden.",
+    "He went to the garden was seen."
+   ],
+   "answer": "He was seen to go to the garden.",
+   "explanation": "Saw somebody + verb এর base form যুক্ত বাক্যের passive voice এর structure হলো: ob - কে sub + was/were + verb - এর p.p + to + verb- এর base form. প্রশ্ন-৩৬: --Object + (V+ing/ V 1 ----) যুক্ত Active Ans: ---Object + (V+ing)--- : থাকলে বাক্যকে object এর পরের ( verb+ing ----) অংশ অপরিবর্তিত অবস্থায় main verb এর রূপ পরিবর্তনে অন্যান্য সকল নিয়ম আগের মত ঠিক থাকে। Active: I saw him playing football. Passive:",
+   "source": "জাতীয় নিরাপত্তা গোয়েন্দা সংস্থা (NSI) এর জুনিয়র ফিল্ড অফিসার- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0624-207",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "‘‘I saw the boy coming’’. Make the sentence passive.",
+   "options": [
+    "The boy was seen by me coming.",
+    "The boy was seen coming by me.",
+    "The boy seen coming by me.",
+    "I was seen by the boy coming."
+   ],
+   "answer": "The boy was seen coming by me.",
+   "explanation": "",
+   "source": "ইঃবিঃ ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0624-208",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "‘I saw the boy crying.’ বাক্যটির সঠিক Passive form-",
+   "options": [
+    "The boy is seen crying by me.",
+    "The boy cry was seen by me.",
+    "The boy was seen crying by me.",
+    "The boy crying was seen by me."
+   ],
+   "answer": "The boy was seen crying by me.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (ইছামতি) - ১০, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (বরিশাল বিভাগ) -০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0624-211",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The active form of ‘The ship was burnt’.",
+   "options": [
+    "The ship burnt.",
+    "someone burnt the ship.",
+    "Fire burnt the ship.",
+    "No active form."
+   ],
+   "answer": "someone burnt the ship.",
+   "explanation": "passive voice- এ যদি object উহ্য থাকে, তাহলে sentence- টির অর্থ অনুসারে active voice- এ রূপান্তরের সময় যে থাপযুক্ত একটি subject বসাতে হয়। বাক্যকে এ রূপান্তর- Passive করার নিয়ম/গঠন কি? Active থেকে passive এ রূপান্তরের ক্ষেত্রে active বাক্যের passive বাক্যের object এর আগে/পরে বসানো যায়। He was seen playing football by me.",
+   "source": "রাজশাহী কৃষি উন্ন. ব্যাংক (Cashier)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0624-210",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Choose the active voice of ‘He was seen by me carrying a basket.’",
+   "options": [
+    "I see him carrying a basket.",
+    "I had seen him carrying a basket.",
+    "I saw him carrying a basket.",
+    "He saw me carrying a basket."
+   ],
+   "answer": "I saw him carrying a basket.",
+   "explanation": "",
+   "source": "ইঃবিঃ ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0624-212",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The Active of- I shall be obliged to go.",
+   "options": [
+    "Circumstances will oblige me to go.",
+    "I will be my obligation to go.",
+    "It will oblige me to go.",
+    "Obligation will make me to."
+   ],
+   "answer": "Circumstances will oblige me to go.",
+   "explanation": "",
+   "source": "জঃবিঃ IBA, ১০-১১ , নোঃবিঃপ্রঃবিঃ C ১৬-১৭ , খুঃবিঃ (Law) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0625-221",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The voice of ‘Nobody knows him here.’",
+   "options": [
+    "He is known by nobody here.",
+    "Nobody known him here.",
+    "He is not known here.",
+    "He is not known to nobody here."
+   ],
+   "answer": "He is not known here.",
+   "explanation": "",
+   "source": "ইঃবিঃ ( B) ০৫-০৬ , হাঃদাঃবিঃপ্রঃবিঃ ( C) ১৪-১৫ , বেঃরোঃবিঃ ( B) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0625-223",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The active of ‘He is not known here’?",
+   "options": [
+    "He is known here.",
+    "Nobody knows him here.",
+    "Everybody knows him here.",
+    "Somebody knows him here."
+   ],
+   "answer": "Nobody knows him here.",
+   "explanation": "",
+   "source": "ইঃবিঃ (H-Law) ১৫-১৬ , জাঃকঃকাঃনঃইঃবিঃ (খ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0625-225",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Rome was not built in a day. (Active)",
+   "options": [
+    "The Romans did not built Rome in a day .",
+    "People were not build Rome in a day.",
+    "The Romans were not build Rome in a day .",
+    "A day was not built by Rome"
+   ],
+   "answer": "The Romans did not built Rome in a day .",
+   "explanation": "past indefinite- এর negative passive বাক্যকে active করতে sub+ did not+ verb 1 + sub কে obj. + extension structure টি অনুসরণ করতে হবে। এ রূপান্তর- করার নিয়ম/গঠন কি? object কে subject রূপে : He was elected Mayor by us. [খুঃবিঃ ( BBA ) ১৩-১৪] B He was elected Mayor by us. D He is elected Mayor by us. Ans:b প্রশ্ন-৩৯: যেসব ক্ষেত্রে শুধু Infinitive, Gerund, participle Active : Subject + Start, like, love, want ইত্যাদি + ১ম Passive : Subject ( অপরিবর্তিত )+ Verb ( অপরিবর্তিত ) + Active: He wants me to do the work. Passive: Active : Subject + decide, agree, demand ইত্যাদি Passive 1 : Sub.( অপরিবর্তিত )+ Verb ( অপরিবর্তিত ) + that( Passive 2 : It( ধরে ) + passive Verb + preposition + sub Active : He decided to sell the house. Passive 1 : He decided that the house should be sold. Passive 2 : It was decided by him to sell the house. Active: Subject + suggest, advice, recommend Passive: Sub.( অপরিবর্তিত )+ Verb ( অপরিবর্তিত ) + that + Active : Father advised giving up bad habits. Pass",
+   "source": "১৪তম শিক্ষক নিবন্ধন ও প্রত্যায়ন পরীক্ষা ১৭, ইঃবিঃ (C) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0626-228",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Father advised giving up bad habits. (Identify the passive form)",
+   "options": [
+    "Bad habits are advised to give up by father.",
+    "Father advised that bad habits should be given up.",
+    "Bad habits should be given up by father.",
+    "Had habits are advised to be given up by father."
+   ],
+   "answer": "Father advised that bad habits should be given up.",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0626-232",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "He suggested that smoking should be given up.",
+   "options": [
+    "He suggested giving up smoking.",
+    "He has suggested giving up smoking.",
+    "He had suggested giving up smoking.",
+    "None of these"
+   ],
+   "answer": "He suggested giving up smoking.",
+   "explanation": "",
+   "source": "খুঃবিঃ (BBA) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0626-233",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive of- He recommended using bulletproof jacket.",
+   "options": [
+    "He recommended that bulletproof jacket should be used.",
+    "Bulletproof jacket should be used recommended.",
+    "He recommended for the use of bulletproof jacket.",
+    "Use of bulletproof jacket was recommended by him."
+   ],
+   "answer": "He recommended that bulletproof jacket should be used.",
+   "explanation": "",
+   "source": "জাতীয় সংসদ সচিবালয় সহকারী গবেষণা অফিসার-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0627-01",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "“Mukti is writing a letter.” Make it passive.",
+   "options": [
+    "A letter is being written by Mukti.",
+    "A letter has been written by Mukti.",
+    "A letter was written by Mukti.",
+    "A letter has written by Mukti."
+   ],
+   "answer": "A letter is being written by Mukti.",
+   "explanation": "",
+   "source": "উপজেলা শিক্ষা অফিসার-০৪, মাঃভাঃবিঃপ্রঃবিঃ ( D ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0627-02",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Give the correct passive form: We insist on punctuality in this office.",
+   "options": [
+    "Punctuality is insisted on this office.",
+    "Punctuality be insisted in this office.",
+    "Punctuality should be insisted in this ffice.",
+    "Punctuality is to be insisted on in this office."
+   ],
+   "answer": "Punctuality is insisted on this office.",
+   "explanation": "",
+   "source": "সহকারী শ্রম পরিচালক-০৬ , ঢাঃবিঃ ( C ) ১৬-১৭, ইঃবিঃ ( B ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0627-03",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Which one is the correct voice form?",
+   "options": [
+    "I was charmed at her beauty.",
+    "I was charmed by her beauty.",
+    "I was charmed for her beauty.",
+    "I was charmed to her beauty."
+   ],
+   "answer": "I was charmed at her beauty.",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0627-05",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "বাক্যটির passive form হবে? “Shut the door at once.”",
+   "options": [
+    "The door is no be shut.",
+    "The door may be shut.",
+    "Let the door be shut.",
+    "Let the door shut."
+   ],
+   "answer": "Let the door be shut.",
+   "explanation": "",
+   "source": "ডাক বিভাগের পোস্টার অপারেট ২০১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0627-06",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Change the voice- “where did you see him?”",
+   "options": [
+    "Where did he seen by you?",
+    "where was he see by you?",
+    "Where was seen by you?",
+    "Where was he seen by you?"
+   ],
+   "answer": "Where was he seen by you?",
+   "explanation": "",
+   "source": "পল্লী বিদু্যতায়ন বোর্ড-এর সহকারী পরিচালক (প্রশাসন)-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0627-09",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "“Let him be told to go.” Change the voice.",
+   "options": [
+    "Go",
+    "Tell him to go.",
+    "Let you go.",
+    "You go."
+   ],
+   "answer": "Tell him to go.",
+   "explanation": "",
+   "source": "রাঃবিঃ (গণযোগাযোগ) ০৯-১০, NSI এর সহকারী পরিচালক-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0628-12",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive voice of- ‘He heard her sing.’",
+   "options": [
+    "She was heard to sing by him.",
+    "She was heard sing by him.",
+    "She is heard to sing.",
+    "She was heard to be sung."
+   ],
+   "answer": "She was heard to sing by him.",
+   "explanation": "",
+   "source": "পররাষ্ট মন্ত্রণা. প্রশাসনিক কর্মকর্তা- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0628-13",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive from of- “You made him cook rice” is-",
+   "options": [
+    "He was made to cook rice.",
+    "He was made cook rice.",
+    "He is made to cook rice.",
+    "He had made to cook rice."
+   ],
+   "answer": "He was made to cook rice.",
+   "explanation": "",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রণালয়ের উপ-সহকারী প্রকৌশলী (সিভিল) ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0628-14",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "English --- across the world.",
+   "options": [
+    "speaks",
+    "is speaking",
+    "is spoken",
+    "has spoken"
+   ],
+   "answer": "is spoken",
+   "explanation": "",
+   "source": "জনপ্রশাসন মন্ত্রণালয়ের ব্যক্তিগত কর্মকর্তা -১৬, এই নিয়মে হুবহু কমন প্রশ্ন: প্রাথমিক বিদ্যালয় সহকারী র্শিক্ষক (১র্- ধাপ)- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0628-15",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Computer --- all over the world at the moment.",
+   "options": [
+    "is",
+    "using",
+    "has",
+    "used"
+   ],
+   "answer": "used",
+   "explanation": "",
+   "source": "পোস্ট মাস্টার জেনারেল (পূর্বাঞ্চল চট্টগ্রাম) এর কার্যালয়ের পোস্টাল অপারেটর ২০১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0628-16",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive voice of 'Post the letter' is-",
+   "options": [
+    "Let the letter be posted.",
+    "Let the letter posted.",
+    "Let the letter post.",
+    "Let the letter be post."
+   ],
+   "answer": "Let the letter be posted.",
+   "explanation": "",
+   "source": "পোস্ট মাস্টার জেনারেল (পূর্বাঞ্চল চট্টগ্রাম) এর কার্যালয়ের পোস্টাল অপারেটর ২০১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0628-17",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "It cannot be done. The active voice form is-",
+   "options": [
+    "No one can do it.",
+    "We cannot do it.",
+    "It is impossible to do it.",
+    "Most people cannot do it."
+   ],
+   "answer": "We cannot do it.",
+   "explanation": "",
+   "source": "বাংলাদেশ কৃষি ব্যাংক অফিসার (ক্যাশ)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch41-0628-18",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "The passive form of ‘Don’t do it’ is-",
+   "options": [
+    "Let not it be done.",
+    "Let it be not done.",
+    "Let it be done.",
+    "Let it not be done."
+   ],
+   "answer": "Let not it be done.",
+   "explanation": "",
+   "source": "১১ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল/সমপর্যায়)- ১৪, বেঃরোঃবিঃ (C) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২০",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,3180 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch24",
+ "questions": [
+  {
+   "id": "expert-ch24-0398-01",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which is the noun of the word “beautiful”?",
+   "options": [
+    "beauty",
+    "beautify",
+    "beauteous",
+    "beautific"
+   ],
+   "answer": "beauty",
+   "explanation": "",
+   "source": "২৭, ১১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯০",
+   "confidence": "high",
+   "bcs": 27
+  },
+  {
+   "id": "expert-ch24-0398-02",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the adjective of the word “heart”?",
+   "options": [
+    "heart",
+    "hearten",
+    "heartening",
+    "heartful"
+   ],
+   "answer": "heartening",
+   "explanation": "",
+   "source": "১২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯০",
+   "confidence": "high",
+   "bcs": 12
+  },
+  {
+   "id": "expert-ch24-0398-03",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun of “know”?",
+   "options": [
+    "knowing",
+    "known",
+    "knowable",
+    "knowledge"
+   ],
+   "answer": "knowledge",
+   "explanation": "",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯০",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-ch24-0398-04",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb of “number”?",
+   "options": [
+    "number",
+    "enumerate",
+    "numerical",
+    "numbering"
+   ],
+   "answer": "enumerate",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯০",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch24-0398-05",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb word “shortly”?",
+   "options": [
+    "short",
+    "shorten",
+    "shorter",
+    "shortness"
+   ],
+   "answer": "shorten",
+   "explanation": "",
+   "source": "১২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯০",
+   "confidence": "high",
+   "bcs": 12
+  },
+  {
+   "id": "expert-ch24-0398-06",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the noun of the word “waste”?",
+   "options": [
+    "wastage",
+    "waste",
+    "wasting",
+    "wastefull"
+   ],
+   "answer": "wastage",
+   "explanation": "",
+   "source": "১২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯০",
+   "confidence": "high",
+   "bcs": 12
+  },
+  {
+   "id": "expert-ch24-0399-08",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adjective of the ‘comfort’?",
+   "options": [
+    "Comfortation",
+    "Comfotable",
+    "Comfortification",
+    "Comfortable"
+   ],
+   "answer": "Comfortable",
+   "explanation": "",
+   "source": "১২ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়-২) ২০১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0399-09",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which one is adjective?",
+   "options": [
+    "habit",
+    "habitation",
+    "habitual",
+    "habitually"
+   ],
+   "answer": "habitual",
+   "explanation": "",
+   "source": "খুঃবিঃ ( জীববিজ্ঞান স্কুল) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0399-10",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The word ‘substantiate’ is a/an- ( প্রমাণ করা )",
+   "options": [
+    "verb",
+    "adjective",
+    "noun",
+    "adverb"
+   ],
+   "answer": "verb",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0399-11",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adverbial form of ‘gentle’ is ---",
+   "options": [
+    "gentlely",
+    "gently",
+    "gentally",
+    "gentlelike"
+   ],
+   "answer": "gently",
+   "explanation": "",
+   "source": "রাঃবিঃ (A- বিজোড়) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0399-12",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the verb form of the word ‘woman (উম্যান) ’?",
+   "options": [
+    "womanly",
+    "womanish",
+    "womanify",
+    "womanise"
+   ],
+   "answer": "womanise",
+   "explanation": "",
+   "source": "রাঃবিঃ (A,- জোড়, ইংরেজি অংশ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0399-14",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun form of ‘evident (এভিডেন্ট্)’ is-",
+   "options": [
+    "evidentness",
+    "evidency",
+    "evidence",
+    "evidenture"
+   ],
+   "answer": "evidence",
+   "explanation": "",
+   "source": "বঃবিঃ (D) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0400-15",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb form of ‘person’ is-",
+   "options": [
+    "personed",
+    "emperson",
+    "personify",
+    "none of these"
+   ],
+   "answer": "personify",
+   "explanation": "",
+   "source": "বঃবিঃ (খ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0400-16",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Differentiate is- (ডিফ্রেনশিএইট-পৃথকীকরণ করা)",
+   "options": [
+    "noun",
+    "adjective",
+    "adverb",
+    "verb"
+   ],
+   "answer": "verb",
+   "explanation": "",
+   "source": "পরিবার পরিকল্পনা অধিদপ্তরের নিয়োগ পরীক্ষা-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0400-17",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Verb of the word “apology” is-",
+   "options": [
+    "apological",
+    "apologise",
+    "apologify",
+    "enapology"
+   ],
+   "answer": "apologise",
+   "explanation": "Apology শব্দটি noun, যার verb form হচ্ছে- apologise",
+   "source": "১৩ তম শিক্ষক নিবন্ধন ও প্রত্যায়ন পরীক্ষা (স্কুল/সমপযার্য়)-১৬, রাঃবিঃ (লোকপ্র) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0400-21",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the adjective form of ‘money’?",
+   "options": [
+    "moneytary",
+    "monetary",
+    "economical",
+    "financial"
+   ],
+   "answer": "monetary",
+   "explanation": "",
+   "source": "রাঃবিঃ ( J) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0400-22",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the adjective form of ‘literacy’?",
+   "options": [
+    "literate",
+    "literal",
+    "literary",
+    "educated"
+   ],
+   "answer": "literary",
+   "explanation": "",
+   "source": "রাঃবিঃ ( A ২ ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0400-18",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which word is the verb of the word ‘real’?",
+   "options": [
+    "reality",
+    "realize",
+    "reliable",
+    "really"
+   ],
+   "answer": "realize",
+   "explanation": "",
+   "source": "উপসহকারী প্রকৌশলী (সিভিল)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0400-19",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb form of trauma (মানসিক আঘাত) is:",
+   "options": [
+    "traumatic",
+    "traumatically",
+    "traumatized",
+    "traumatize"
+   ],
+   "answer": "traumatize",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0400-20",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which one is an adverb?",
+   "options": [
+    "Economy",
+    "Economical",
+    "Economics",
+    "Economically"
+   ],
+   "answer": "Economically",
+   "explanation": "",
+   "source": "শাঃবিঃপ্রঃবিঃ (A) ১৫-১৬, রাঃবিঃ (G-১) ১৭-১৮ , জাঃকঃকাঃনঃইঃবিঃ (C) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0400-24",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the noun form of the word “Pious”?",
+   "options": [
+    "piousness",
+    "pousity",
+    "piety",
+    "pity"
+   ],
+   "answer": "piety",
+   "explanation": "",
+   "source": "শিক্ষক নিবন্ধন (এবতেদায়ী প্রধান, জুনি শিক্ষক ও কারী)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0401-28",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun form of the word ‘fortunate- ভাগ্যবান ’ of---",
+   "options": [
+    "fortinately",
+    "fortunate",
+    "fortune( ভাগ্য )",
+    "fortunating"
+   ],
+   "answer": "fortune( ভাগ্য )",
+   "explanation": "",
+   "source": "বাংলাদেশ কৃষি ব্যাংক অফিসার (ক্যাশ)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0401-31",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Change the word “Little” into verb.",
+   "options": [
+    "enlittle",
+    "belittle",
+    "littening",
+    "enlitten"
+   ],
+   "answer": "belittle",
+   "explanation": "",
+   "source": "রাঃবিঃ (H-odd), ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0401-32",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the verb form of ‘cool’ is-",
+   "options": [
+    "cold",
+    "chill",
+    "fridge",
+    "freeze"
+   ],
+   "answer": "chill",
+   "explanation": "",
+   "source": "সাধারণ পুলের আওতায় বিভিন্ন মন্ত্রণালয়ের সহকারী প্রোগ্রামার-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0401-33",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb form of the ‘large’ is--",
+   "options": [
+    "enlarge",
+    "larger",
+    "larges",
+    "largel"
+   ],
+   "answer": "enlarge",
+   "explanation": "",
+   "source": "বাংলাদেশ পল্লী বিদু্যতায়ন সহকারী এনফোর্সমেন্ট কো-অর্ডিনেটর - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0401-34",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Find out the verb form of the word ‘rich’.",
+   "options": [
+    "ricochet",
+    "richen",
+    "carich",
+    "enrich"
+   ],
+   "answer": "enrich",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ (C) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0401-29",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "“Truth” শব্দটির Adjective form হবে -",
+   "options": [
+    "truly",
+    "true",
+    "truism",
+    "none of them"
+   ],
+   "answer": "true",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (রাজশাহী বিভাগ)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0401-30",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun form of “grand” is -",
+   "options": [
+    "grandness",
+    "grandsome",
+    "grandeur",
+    "grand"
+   ],
+   "answer": "grandeur",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (A) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0401-35",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the verb form of the word ‘different’ (ডিফ্রেন্ট্)’?",
+   "options": [
+    "defer",
+    "difference",
+    ",",
+    "d"
+   ],
+   "answer": ",",
+   "explanation": "",
+   "source": "NU (বাণিজ্য) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0401-36",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the verb from of the word ‘fresh’?",
+   "options": [
+    "freshen",
+    "enfresh",
+    "freshy",
+    "defresh"
+   ],
+   "answer": "freshen",
+   "explanation": "",
+   "source": "বহিরাগমন ও পাসপোর্ট অধি: সহকারী পরিচালক- ১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0401-37",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Verb of the word “new” is -",
+   "options": [
+    "anew",
+    "newness",
+    "renew",
+    "newly"
+   ],
+   "answer": "renew",
+   "explanation": "",
+   "source": "সর;মাধ্যমিক বিদ্যা;সহ: শিক্ষক-১১, প্রাথ: সহ: শিক্ষক-১২ (মেঘনা), রাঃবিঃ ০৭-০৮ , ০৯-১০, রাঃবিঃ ( E ১ ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0401-38",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "“Full” শব্দটির Verb হচ্ছে-",
+   "options": [
+    "Filled",
+    "fulfillment",
+    "Full",
+    "Fill"
+   ],
+   "answer": "Fill",
+   "explanation": "",
+   "source": "রেজি: বেসর: প্রাথমিক শিক্ষক (গোলাপ)-১১, বাংলাদেশ পল ø ী উন্নয়ন ও সমবায় বিভাগ মাঠ কর্মকর্তা-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0402-40",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the adjective of ‘magistrate’?",
+   "options": [
+    "magistry",
+    "magisterial",
+    "magistracy",
+    "magistery"
+   ],
+   "answer": "magisterial",
+   "explanation": "",
+   "source": "বাংলাদেশ মেরিন একাডেমি বি ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0402-42",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adjective of the word ‘accident’?",
+   "options": [
+    "accidentally",
+    "mishap",
+    "accidental",
+    "disaster"
+   ],
+   "answer": "accidental",
+   "explanation": "",
+   "source": "সহকারী উপজেলা/থানা শিক্ষা অফিসার ( ATEO)- ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0402-45",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "“Passion” শব্দটির Adjective হচ্ছে -",
+   "options": [
+    "Passionful",
+    "Pastoral",
+    "Emanation",
+    "Passionate"
+   ],
+   "answer": "Passionate",
+   "explanation": "",
+   "source": "রেজি. বেসরকারী প্রাথ. শিক্ষক-১১ (গোপাল), প্রাথমিক সহ: শিক্ষক (যমুনা)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0402-46",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "“Study” শব্দটির Adjective হচ্ছে-",
+   "options": [
+    "Studious",
+    "Perserving",
+    "Stupidity",
+    "Study"
+   ],
+   "answer": "Studious",
+   "explanation": "",
+   "source": "১৫ তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল/সমপর্যায়) ২০১৯ , প্রাথমিক বিদ্যালয় সহকারী শিক্ষক-০৮ (ইছামতি)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0403-48",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun form of the world ‘disperse’ is ( সবদিকে ছড়িয়ে দেওয়া )",
+   "options": [
+    "dispery",
+    "dispersion",
+    "dispersal",
+    "dispertion"
+   ],
+   "answer": "dispersal",
+   "explanation": "",
+   "source": "SAU ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0403-54",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Accept শব্দটির Noun হচ্ছে-",
+   "options": [
+    "Acceptance",
+    "Accepted",
+    "Acception",
+    "Acceptable"
+   ],
+   "answer": "Acceptance",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক (কপোতাক্ষ)-১০, প্রাথমিক সহকারী শিক্ষক (সুরমা)-১৩, প্রাক প্রাথমিক সহকারী শিক্ষক (কোড-আইন -১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0403-51",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun form of ‘approve- অনুমোদন করা ’ is-",
+   "options": [
+    "approveness",
+    "approof",
+    "approval",
+    "aproval"
+   ],
+   "answer": "approval",
+   "explanation": "",
+   "source": "১৪ম শিক্ষক নিবন্ধন (২)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0403-52",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The correct spelling of the noun of ‘maintain’ is---",
+   "options": [
+    "maintainance",
+    "maintenance",
+    "maintinance",
+    "maintenece"
+   ],
+   "answer": "maintenance",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ (E- বিজোড়) ০৮-০৯, সহকারী জজ-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0404-56",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Find out the adverb of the word “awe”",
+   "options": [
+    "aweful",
+    "awesome",
+    "awfully",
+    "awefulness"
+   ],
+   "answer": "awfully",
+   "explanation": "",
+   "source": "রাঃবিঃ (A ৩ -even roll) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0404-57",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the verb of the word ‘Ability’? (11 th BCS, ইঃবিঃ ০২-০৩ , রাঃবিঃ ১০-১১ , ৫ম বিজেএস (সহকারী জজ)- ১০, বাংলাদেশ পল্লী উন্নয়ন ও সমবায় বিভাগ মাঠ কর্মকর্তা-১৩, NBR এর সহকারী রাজস্ব কর্মকর্তা (মুক্তিযোদ্ধা)-১৫, মিডওয়াইফ-১৭ , হুবহু কমন প্রশ্ন; কৃষি সম্প্রসারণ অধিদপ্তরের উপ -সহকারী কৃষি কর্মকর্তা- ১৯, ১৬তম শিক্ষা নিবন্ধন ও প্রত্যয়ন পরীক্ষা ১৯ )",
+   "options": [
+    "ableness",
+    "enable",
+    "ably",
+    "able"
+   ],
+   "answer": "enable",
+   "explanation": "Ability এর verb form হলো enable. অন্যদিকে ability এর adjective form হলো able, আর adverb form হলো ably, আর ableness- ভুল শব্দ।",
+   "source": "স্কুল পর্যায়-২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0404-58",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adjective form of the word ‘agree’ is-",
+   "options": [
+    "agree",
+    "disagree",
+    "agreement",
+    "agreeable"
+   ],
+   "answer": "agreeable",
+   "explanation": "",
+   "source": "রাঃবিঃ (ভূগোল) ০৫-০৬, একটি বাড়ি একটি খামার প্রকল্প-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0404-63",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which is the noun of the word “beautiful”?",
+   "options": [
+    "beauty",
+    "beautify",
+    "beauteous",
+    "beautific"
+   ],
+   "answer": "beauty",
+   "explanation": "Beautiful এর verb হচ্ছে Beautify . Beauty হবে noun; Beautifully হচ্ছে একটি adverb ।",
+   "source": "২৭, ১১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৬",
+   "confidence": "high",
+   "bcs": 27
+  },
+  {
+   "id": "expert-ch24-0404-59",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the verb of “able”?",
+   "options": [
+    "ability",
+    "enable",
+    "able",
+    "disabile"
+   ],
+   "answer": "enable",
+   "explanation": "",
+   "source": "রাঃবিঃ ( A-Odd) ১৪-১৫, ভাষা (বাং/ইং) ১৪-১৫, ১০-১১ , (A ৩ ) ১১-১২, ইঃবিঃ ০৫-০৬, ১০- ১১, প্রাক-প্রাথমিক সহকারী শিক্ষক-১৫, প্রাথামিক সহকারী শিক্ষক-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0404-62",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb form of the word ‘act’.",
+   "options": [
+    "action",
+    "inaction",
+    "act",
+    "actor"
+   ],
+   "answer": "act",
+   "explanation": "Act শব্দটির verb হলো act যার অর্থ কাজ করা; সক্রিয় হওয়া। Adjective Adverb - - Basic/baseless Basically/baselessly ( মৌলিক/ভিত্তিহীন) ( মূলত/ভুলবশত ) Beautiful ( সুন্দর ) Beautifully ( সুন্দরভাবে ) ) Believable( বিশ্বাসযোগ্য ) Believably( -যোগ্যভাবে ) Bitter( তিক্ত ) - Blessed ( আশীর্বাদপুষ্ট ) - ) Bloody ( রক্তাক্ত, নিষ্ঠুর ) Bloodily ( নিষ্ঠুর ভাবে ) ) Breakable ( ভঙ্গুর ) - ) Brief ( সংক্ষিপ্ত ) Briefly ( সংক্ষেপ)",
+   "source": "বিভিন্ন মন্ত্রণালয়ের উপ-সহকারী প্রকৌশলী (সিভিল)-১৭, রাঃবিঃ ০৬-০৭, ইঃবিঃ ১০- ১১, জাঃবিঃ (C) ০৯-১০, প্রাথমিক প্রধান শিক্ষক (জবা)-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0404-64",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which is the noun of- “believe”?",
+   "options": [
+    "belief",
+    "believable",
+    "believing",
+    "believably"
+   ],
+   "answer": "belief",
+   "explanation": "",
+   "source": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণা. কমিউ. হেল্থ কেয়ার প্রোভাইডার ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0404-65",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun of “break” is -",
+   "options": [
+    "breach",
+    "broker",
+    "breakable",
+    "breaking"
+   ],
+   "answer": "breach",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৯-১০ , প্রাক-প্রাথমিক সহকারী শিক্ষক (বিটা)-১৪, বেঃরোঃবিঃ ( D ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0404-66",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which is the adjective of ‘Base’?",
+   "options": [
+    "Basic",
+    "Basement",
+    "Basically",
+    "Basics"
+   ],
+   "answer": "Basic",
+   "explanation": "",
+   "source": "কুঃবিঃ (A) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0405-67",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "“Bitter” শব্দটির Verb হচ্ছে -",
+   "options": [
+    "Bitter",
+    "Bitterness",
+    "Embitter",
+    "Bitterify"
+   ],
+   "answer": "Embitter",
+   "explanation": "",
+   "source": "পিটিআই এর ইনস্ট্রাক্টর-০৬, প্রাথ: প্রধান শিক্ষক (গোলাপ)-০৯, প্রাক-প্রাথ: সহ: শিক্ষক-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0405-68",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "“Blood” শব্দটির Adjective হবে-",
+   "options": [
+    "Blood",
+    "Bloody",
+    "Bloodshed",
+    "Bleeding"
+   ],
+   "answer": "Bloody",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক (রাজশাহী বিভাগ)-০৭, বেঃরোঃবিঃ ( D) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0405-69",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Noun of the word “bless” is -",
+   "options": [
+    "Blessing",
+    "None",
+    "of",
+    "them"
+   ],
+   "answer": "of",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী A Bliss B Blessed শিক্ষক-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0405-70",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Change the word “brevity” into adjective.",
+   "options": [
+    "brave",
+    "bravery",
+    "brief",
+    "briefly"
+   ],
+   "answer": "brief",
+   "explanation": "",
+   "source": "শ্রম পরিদপ্তরের পরিবার কল্যাণ কর্মকতার্-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0405-71",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb of the word “beautiful” is --",
+   "options": [
+    "beauty",
+    "beautify",
+    "beautification",
+    "beautifully"
+   ],
+   "answer": "beautify",
+   "explanation": "Beautiful (adj)- সুন্দর, beauty (n)- সৌন্দর্য, beautify- অলঙ্কৃত করা, beautifully- সুন্দর ভাবে ।",
+   "source": "১৩তম শিক্ষক নিবন্ধন ও প্রত্যায়ন পরীক্ষা (স্কুল/সমপযার্য়) -২০১৬, হুবহু কমন প্রশ্ন: বিভিন্ন মন্ত্রণালয়ের/বিভাগের ব্যক্তিগত কর্মকর্তা -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0405-72",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which is the noun of the word “brief”?",
+   "options": [
+    "brevity",
+    "short",
+    "briefly",
+    "briefing"
+   ],
+   "answer": "brevity",
+   "explanation": "",
+   "source": "সহকারী জজ প্রাথমিক বাছাই-০৭, প্রাথমিক প্রধান শিক্ষক-০৯, ব্যক্তিগত কর্মকতার্ (আইন , বিচার ও সংসদ সচিবালয়)-১২, প্রাক-প্রাথ. সহকারী শিক্ষক (আলফা)-১৪, হুবহু কমন প্রশ্ন: ১৬তম প্রভাষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়)-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0406-75",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Adjective form of ‘courage’ is---",
+   "options": [
+    "encourage",
+    "courageous",
+    "curiosity",
+    "courageable"
+   ],
+   "answer": "courageous",
+   "explanation": "Courage শব্দটি noun, যার অর্থ- সাহস, মনোবল। Courage- এর adjective form হলো courageous. শব্দটি verb form হলো encourage সাহস জোগানো।",
+   "source": "১৬তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (কলেজ/সমপর্যায়-২) - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0406-76",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adjective of the word “climax”-",
+   "options": [
+    "climatic",
+    "climatical",
+    "claimatics",
+    "climacteric"
+   ],
+   "answer": "climacteric",
+   "explanation": "climax- কোন ঘটনা/নাটকের মূল পযার্য়;/ চূড়া; climatic- জলবায়ু; climacteric ( নাটকের সন্ধিক্ষণ ); এই প্রশ্নটির উত্তর বিভিন্ন বইতে ভুল উত্তর( climatic ) দেওয়া আছে।",
+   "source": "খুঃবিঃ (সমাজবিজ্ঞান স্কুল) ০৪-০৫ , ঢাঃবিঃ (D) ১০-১১, কুয়েট ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0406-77",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adjective form of confidence’ is:",
+   "options": [
+    "confidential",
+    "confidencial",
+    "confident",
+    "confidant"
+   ],
+   "answer": "confident",
+   "explanation": "",
+   "source": "রাঃবিঃ (a) ১৯-২০ , Group - ১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0406-78",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Compel শব্দটির Noun হচ্ছে-",
+   "options": [
+    "Compelness",
+    "Compulsion",
+    "Tranquil",
+    "Compelled"
+   ],
+   "answer": "Compulsion",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক (ইছামতি)-১০, রাঃবিঃ (A, জোড়) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0406-79",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb for ‘culture’ is-",
+   "options": [
+    "Cultivation",
+    "Cultivated",
+    "Cultivate",
+    "Cultured"
+   ],
+   "answer": "Cultivate",
+   "explanation": "",
+   "source": "জনশক্তি ও কর্মসংস্থান বু্যরোর উপ-পরিচালক-০১, রাঃবিঃ ০৪-০৫, ০৯-১০, রাজশাহী কৃষি উন্নয়ন ব্যাংক (কোষাধ্যক্ষ)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0406-80",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "‘Courage’ শব্দটির verb হবে-",
+   "options": [
+    "Encourage",
+    "Courageous",
+    "Courageful",
+    "Courage"
+   ],
+   "answer": "Encourage",
+   "explanation": "",
+   "source": "প্রাক-প্রাথমিক সহকারী শিক্ষক (বুড়িগঙ্গা)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0406-81",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Change the word ‘Clear’ into verb-",
+   "options": [
+    "clarity",
+    "clarify",
+    "cleanse",
+    "clearify"
+   ],
+   "answer": "clarify",
+   "explanation": "",
+   "source": "জাঃবিঃ (দর্শন) ০৯-১০, স্বাস্থ্য মন্ত্রণালয়ের সহ. প্রকৌশলী (সিভিল)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0406-82",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Adjective of ‘circle’ is-",
+   "options": [
+    "Encircle",
+    "Circular",
+    "Circuler",
+    "Circle"
+   ],
+   "answer": "Circular",
+   "explanation": "",
+   "source": "রাঃবিঃ (লাইব্রেরি সায়েন্স) ০৬- ০৭ , (A৫ ) ১১-১২ , সহকারী পরিদর্শক (পাসপোর্ট অফিস)-০০, প্রাথমিক সহকারী শিক্ষক-০৮, মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তরের পরিদর্শক-১৩, মেরিন একাডেমি ১৬-১৭, সমাজসেবা অধিদপ্তরের ফিল্ড সুপারভাইজার-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0406-83",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the adjective of the word “corruption”?",
+   "options": [
+    "corrupt",
+    "corrupted",
+    "corruptly",
+    "corrupting"
+   ],
+   "answer": "corrupt",
+   "explanation": "corrupt- শব্দটি verb ও adjective উভয়ই হতে পারে।",
+   "source": "রাঃবিঃ (ব্যবস্থাপনা) ০৯-১০, ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0406-84",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which is the noun of the word “certain”?",
+   "options": [
+    "encertain",
+    "certainly",
+    "certainty",
+    "sure"
+   ],
+   "answer": "certainty",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0407-86",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun of “depart” is -",
+   "options": [
+    "department",
+    "depart",
+    "departure",
+    "departing"
+   ],
+   "answer": "departure",
+   "explanation": "",
+   "source": "Sonali, Janata and Agrani Bank-০৮, বাংলাদেশ কৃষি ব্যাংক-১০, হাঃবিঃপ্রঃবিঃ ( A) ১৪-১৫, জাঃকঃকাঃনঃইঃবিঃ ( B ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0407-87",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb of the word “Dark”?",
+   "options": [
+    "darkest",
+    "darken",
+    "darkly",
+    "darky"
+   ],
+   "answer": "darken",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণালয়ের অধীনে সহকারী পরিচালক-০৪, জাঃকঃকাঃনঃইঃবিঃ ( C ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0407-88",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Adjective of the word “danger”-",
+   "options": [
+    "dangerous",
+    "serious",
+    "dangerful",
+    "dangerly"
+   ],
+   "answer": "dangerous",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক (চট্টগ্রাম বিভাগ)-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0407-89",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Deny শব্দটির noun হচ্ছে-",
+   "options": [
+    "denial",
+    "refuses",
+    "deny",
+    "deniable"
+   ],
+   "answer": "denial",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহ র্শিক্ষক (৪র্থ- ধাপ)- ১৯, সেট নম্বর: ৮৪৩৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0407-91",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adjective of the word “decision”?",
+   "options": [
+    "decide",
+    "decisively",
+    "decisive",
+    "decesiveness"
+   ],
+   "answer": "decisive",
+   "explanation": "",
+   "source": "প্রাথমিক নিয়ন্ত্রণ অধিদপ্তরের উপ-পরিদর্শক-১৩, N.U. ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0407-93",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which is the noun of the word “Do”?",
+   "options": [
+    "deed",
+    "did",
+    "done",
+    "doing"
+   ],
+   "answer": "deed",
+   "explanation": "তবে deed শব্দটি verb ও হতে পারে। Adjective Adverb Economical (মিতব্যয়ী) Economically Economic (অর্থনৈতিক) (মিতব্যয়ীভাবে,অর্থনৈতিকভাবে) Educated( শিক্ষিত ) - Effective (কার্যকর) Effectively (কার্যকর ভাবে) Envious (হিংসুক) Enviously (হিংসায়) Elective (নির্বাচনযোগ্য) - Inimical (শত্র্রুভাবাপন্ন) Inimically (শত্র্রুতাবশত) - - Exciting/ Excited Excitedly Erroneous Erroneously (চলতি)/ Existing - Extreme (চরম/চূড়ান্ত) Extremely (অত্যন্ত, খুবই)",
+   "source": "সমাজসেবা অধিদপ্তরের অফিস সহকারী-১৮, চট্টগ্রাম ভেটেরেনারি এন্ড এ্যানিম্যাল সাইন্স বিশ্ববিদ্যালয় ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0408-94",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the noun of the word “enter”?",
+   "options": [
+    "entrap",
+    "entry",
+    "entrance",
+    "enterity , c"
+   ],
+   "answer": "entry",
+   "explanation": "",
+   "source": "সরকারী মাধ্যমিক সহকারী শিক্ষক-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0408-95",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Choose the adjective form of the following words.",
+   "options": [
+    "Excitement",
+    "Exciting",
+    "Excite",
+    "Excitingly"
+   ],
+   "answer": "Exciting",
+   "explanation": "",
+   "source": "NATP এর মাঠ সহকারী-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0408-96",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun from of the verb ‘educate’ is",
+   "options": [
+    "educative",
+    "education",
+    "educational",
+    "educated"
+   ],
+   "answer": "education",
+   "explanation": "",
+   "source": "ডাক অধিদপ্তরের অস্টিমেটর ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0408-97",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Verb of the word “economy”?",
+   "options": [
+    "economic",
+    "ecomicaly",
+    "economically",
+    "economize"
+   ],
+   "answer": "economize",
+   "explanation": "",
+   "source": "১৫ তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল/সমপর্যায়)-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0408-102",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Adjective of the word “Float- ভাসিয়া যাওয়া/ভাসা ” is -",
+   "options": [
+    "floaty",
+    "floating- ভাসন্ত",
+    "fleet",
+    "none of them"
+   ],
+   "answer": "floating- ভাসন্ত",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক-৮(ধানসিঁড়ি)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0408-103",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the verb form of “false”?",
+   "options": [
+    "falsificate",
+    "falsify",
+    "falsitite",
+    "enfalse"
+   ],
+   "answer": "falsify",
+   "explanation": "",
+   "source": "রাঃবিঃ A(even), ভাষা (বাং/ইং)১৪-১৫, সহকারী জজ-০, প্রাথ:সহ: শিক্ষক ১২ (পদ্মা)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0408-104",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which is the verb of the word “fool”?",
+   "options": [
+    "Foolish",
+    "Foolishness",
+    "fooled",
+    "befool"
+   ],
+   "answer": "befool",
+   "explanation": "",
+   "source": "৯ম প্রভষক নিবন্ধন-১৩, ব্যক্তিগত কর্মকর্তা (আইন, বিচার ও সংসদ সচিবালয়)- ১২, ইঃবিঃ (BBA) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0408-98",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The correct adverb form of the “economic” is -",
+   "options": [
+    "economy",
+    "ecomicaly",
+    "economically",
+    "economize"
+   ],
+   "answer": "economically",
+   "explanation": "",
+   "source": "চঃবিঃ (H) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0408-99",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Adjective form of the word “Enemy”",
+   "options": [
+    "jealous",
+    "animosity",
+    "inimical",
+    "enimity"
+   ],
+   "answer": "inimical",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0408-101",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Adjective form of the word “envy”-",
+   "options": [
+    "envity",
+    "envious",
+    "jealous",
+    "enviable"
+   ],
+   "answer": "envious",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক (কপোতাক্ষ)-১০, রাঃবিঃ (F ১ ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0408-105",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adjective of the word “Befool”?",
+   "options": [
+    "befool",
+    "foolish",
+    "fool",
+    "foolishly"
+   ],
+   "answer": "foolish",
+   "explanation": "",
+   "source": "উপজেলা/থানা সহকারী শিক্ষা অফিসার-১২, বেঃরোঃবিঃ (A) ১৪-১৫, উপরের টেবিল থেকে হুবহু কমন প্রশ্ন: সংস্কৃতি বিষয়ক মন্ত্রণ ালয়ের প্রত্নতত্ত্ব অধিদপ্তরের এস্টিমেটর-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0408-106",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Fly শব্দটির Noun হচ্ছে-",
+   "options": [
+    "plight",
+    "fleet",
+    "flew",
+    "flight"
+   ],
+   "answer": "flight",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক-১০ (ইছামতি)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0408-107",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Choose the adjective of “friend”?",
+   "options": [
+    "Friendly",
+    "befriend",
+    "friendfull",
+    "none."
+   ],
+   "answer": "Friendly",
+   "explanation": "",
+   "source": "রাঃবিঃ (F ১ ) ১১-১২, NU ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0409-108",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adverb form of the word “heart” is -",
+   "options": [
+    "heartened",
+    "heartily",
+    "hearty",
+    "heartening"
+   ],
+   "answer": "heartily",
+   "explanation": "",
+   "source": "১২তম শিক্ষক নিবন্ধন (স্কুল/সমপযার্য়)-১৫, পেট্রো বাংলার সহকারী ম্যানেজার-১১, সঞ্চয় পরিদপ্তরের সহকারী পরিচালক-০৭, ইঃবিঃ (A) ১৪-১৫, বেসাম. বিমান. কতৃর্. (নিরা. অপা.) - ০১ অক্টো. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0409-109",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the adjective of the word “heart”?",
+   "options": [
+    "heart",
+    "hearten",
+    "heartening",
+    "heartful"
+   ],
+   "answer": "heartening",
+   "explanation": "",
+   "source": "১২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০১",
+   "confidence": "high",
+   "bcs": 12
+  },
+  {
+   "id": "expert-ch24-0409-111",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adjective of “hardness” is -",
+   "options": [
+    "hardly",
+    "harder",
+    "hardy",
+    "hard"
+   ],
+   "answer": "hard",
+   "explanation": "",
+   "source": "শ্রম উপ সহকারী পরিচালক-০১, প্রাথমিক সহকারী শিক্ষক-১০ (খুলনা বিভাগ)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0409-112",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the adverb of “hope”?",
+   "options": [
+    "hopeful",
+    "hopefully",
+    "hopefulness",
+    "hopeless"
+   ],
+   "answer": "hopefully",
+   "explanation": "",
+   "source": "নগর উন্নয়ন অধিদপ্তরের সহকারী প্রকৌশলী-০৯, রাঃবিঃ ০৯-১০ , ইঃবিঃ ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0409-113",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the verb is the word “habit”?",
+   "options": [
+    "habitable",
+    "habitation",
+    "habitual",
+    "habituate"
+   ],
+   "answer": "habituate",
+   "explanation": "‘Habit হলো Noun যার অর্থ অভ্যাস। Habitable হলো Adjective যার অর্থ বাসযোগ্য। Habitation হলো Noun যার অর্থ আবাসভূমি। Habituate হলো Verb যার অর্থ নিজেকে কোনো কিছুতে অভ্যস্ত করানো।",
+   "source": "সরকারী মাধ্যমিক সহকারী শিক্ষক-৯৭, ইঃবিঃ (B) ০৮-০৯, হুবহু কমন প্রশ্ন: বাংলাদেশ পরিঃ বু্যঃ জুুনিয়র পরিঃ সহঃ (৩-১-২০২০), মাদক নিয়ন্ত্রণ অধি. - সিপাই (২৯ জানু. ২১)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0409-114",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the noun of the “hate”?",
+   "options": [
+    "hate",
+    "hatefulness",
+    "hatred",
+    "behated"
+   ],
+   "answer": "hatred",
+   "explanation": "",
+   "source": "৬ষ্ঠ বেসরকারী প্রভাষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা-১০, সরকারী মাধ্যমিক সহকারী শিক্ষক-১১, কুঃবিঃ (A) ১০-১১, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ( E) ১৩-১৪, সিলেট কৃষি বিশ্ববিদ্যালয় ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0410-116",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adjective of “imitate” is -",
+   "options": [
+    "imitation",
+    "imitator",
+    "imitative",
+    "imitating"
+   ],
+   "answer": "imitative",
+   "explanation": "",
+   "source": "প্রশাসনিক কর্মকর্তা (পররাষ্ট্র ও অর্থ)-০১, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ( G ) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0410-117",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the noun of “innocent”?",
+   "options": [
+    "innocently",
+    "innocence",
+    "innocentful",
+    "innocentness"
+   ],
+   "answer": "innocence",
+   "explanation": "",
+   "source": "উপজেলা/ থানা সহকারী শিক্ষা অফিসার-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0410-118",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adjective of “independence” is -",
+   "options": [
+    "independable",
+    "independing",
+    "independent",
+    "indepenuous"
+   ],
+   "answer": "independent",
+   "explanation": "",
+   "source": "পিটিআই এর ইনস্ট্রাক্টর-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0410-119",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the adjective of the word “information”?",
+   "options": [
+    "informal",
+    "informative",
+    "informed",
+    "information"
+   ],
+   "answer": "informative",
+   "explanation": "",
+   "source": "জঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0410-120",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Adjective of this word “joy” is -",
+   "options": [
+    "enjoy",
+    "jolly",
+    "Joyous",
+    "joyful"
+   ],
+   "answer": "Joyous",
+   "explanation": "",
+   "source": "সহকারী জজ- ০০, প্রাথ: সহকারী শিক্ষক ১০ (করতোয়া)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0410-121",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Verb of the word “justification” is -",
+   "options": [
+    "justice",
+    "justify",
+    "justified",
+    "justifiable"
+   ],
+   "answer": "justify",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ০৪-০৫ , ইঃবিঃ (F) ১০-১১, বেঃরোঃবিঃ (A) ১১-১২, SESIP এর থানা মাধ্যমিক শিক্ষা কর্মকাতার্-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0410-122",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the noun of “know”?",
+   "options": [
+    "knowing",
+    "known",
+    "knowable",
+    "knowledge"
+   ],
+   "answer": "knowledge",
+   "explanation": "",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০২",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-ch24-0411-123",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Change the verb “lose” into noun.",
+   "options": [
+    "lost",
+    "loose",
+    "loss",
+    "losing"
+   ],
+   "answer": "loss",
+   "explanation": "",
+   "source": "শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের অধীন শ্রম পরিদপ্তরের সহকারী পরিচালক-০৬, মাঃভাঃবিঃপ্রঃবিঃ (D) ১৬-১৭, ১০তম শিক্ষক নিবন্ধন (স্কুল/সমপযার্য়)-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0411-124",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adjective of the word ‘‘Mourn’’ is-",
+   "options": [
+    "Mourner",
+    "Mournful",
+    "Mourned",
+    "Mourn"
+   ],
+   "answer": "Mournful",
+   "explanation": "",
+   "source": "সিলেট কৃষি বিশ্ববিদ্যালয় (SYLAU) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0411-125",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb form of ‘memory’ is:",
+   "options": [
+    "memorize",
+    "memorable",
+    "memorably",
+    "memorily"
+   ],
+   "answer": "memorize",
+   "explanation": "",
+   "source": "গণপূর্ত অধি. উপ-সহ. প্রকৌ. ও ড্রাফটসম্যান/সিভিল-১৮, ইঃবিঃ ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0411-126",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Choose the verb of “Loss”",
+   "options": [
+    "lost",
+    "lose",
+    "loss",
+    "losing"
+   ],
+   "answer": "lose",
+   "explanation": "",
+   "source": "প্রাথমিক সহ শিক্ষক-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0411-127",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Noun of this word “laugh”-",
+   "options": [
+    "laugh",
+    "laughing",
+    "laughable",
+    "laughter"
+   ],
+   "answer": "laughter",
+   "explanation": "",
+   "source": "পল্লী উন্নয়ন বোর্ডের হিসাব সহকারী-১৪, প্রাথমিক সহকারী শিক্ষক-১০ (কপোতাক্ষ)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0411-133",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Verb of the word “numbering”",
+   "options": [
+    "number",
+    "numberous",
+    "numbering",
+    "enumerate"
+   ],
+   "answer": "enumerate",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় প্রধান শিক্ষক ০৯ (গোলাপ)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0411-134",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb form of ‘necessity’ is:",
+   "options": [
+    "necessary",
+    "necessitate",
+    "necessarily",
+    "necessities"
+   ],
+   "answer": "necessitate",
+   "explanation": "",
+   "source": "Islami Bank (Field Officer)-১৬, প্রতিরক্ষা মন্ত্রণালয়ের সহকারী পরিচালক-১৮, চঃবিঃ (D) ১০-১১, (I) ১৩-১৪, বেঃরোঃবিঃ (F) ১২-১৩, কুঃবিঃ (A) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0411-128",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun of “long”?",
+   "options": [
+    "longness",
+    "longy",
+    "length",
+    "large"
+   ],
+   "answer": "length",
+   "explanation": "",
+   "source": "১২ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) ২০১৫, ইঃবিঃ (F) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0411-129",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Abstract noun of the word “long” is -",
+   "options": [
+    "length",
+    "longer",
+    "lengthier",
+    "lengthen"
+   ],
+   "answer": "length",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0411-130",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which is the verb of the word “life”?",
+   "options": [
+    "enlife",
+    "living",
+    "live",
+    "livid"
+   ],
+   "answer": "live",
+   "explanation": "",
+   "source": "পরিসংখ্যান ব্যুরোর কম্পিউটার কর্মকতার্ -৯৫, রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0411-131",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Give the verb of the word “mourning”",
+   "options": [
+    "mournful",
+    "mourn",
+    "mournfully",
+    "mourned"
+   ],
+   "answer": "mourn",
+   "explanation": "",
+   "source": "পাসপোর্ট ও ইমিগ্রেশন অধিদপ্তরের সহকারী পরিচালক-০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0411-135",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the verb of “number”?",
+   "options": [
+    "number",
+    "enumerate",
+    "numerical",
+    "numbering"
+   ],
+   "answer": "enumerate",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৩",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch24-0411-136",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb of “origin’’ is:",
+   "options": [
+    "original",
+    "originated",
+    "origination",
+    "originate"
+   ],
+   "answer": "originate",
+   "explanation": "",
+   "source": "চঃবিঃ (D) ১০-১১, (F) ১৬-১৭, ঢাঃবিঃ (B) ১৭-১৮, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ( F ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0412-137",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adjective of the word “obligate”?",
+   "options": [
+    "obligato",
+    "obligation",
+    "obligatory",
+    "obligate"
+   ],
+   "answer": "obligatory",
+   "explanation": "",
+   "source": "DESCO এর ( ACP)-১৯, Sonali Bank (Officer)-১০, হুবহু কমন প্রশ্ন: জাতীয় নিরাপত্তা গোয়েন্দা সংস্থা (NSI) এর জুনিয়র ফিল্ড অফিসার- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0412-138",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Adverb of the word “object”",
+   "options": [
+    "objection",
+    "objective",
+    "objectable",
+    "objectively"
+   ],
+   "answer": "objectively",
+   "explanation": "",
+   "source": "দুর্নীতি দমন বু্যরোর সহকারী পরিদর্শক-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0412-141",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the verb form of ‘Power’?",
+   "options": [
+    "Powerful",
+    "Powerfully",
+    "Enpower",
+    "Empower"
+   ],
+   "answer": "Empower",
+   "explanation": "",
+   "source": "কারিগরি শিক্ষা অধি. (বিভিন্ন পদ) ২৭ আগস্ট ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0412-142",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the adjective of ‘purify’?",
+   "options": [
+    "Purity",
+    "Pureful",
+    "Pure",
+    "Purifying"
+   ],
+   "answer": "Pure",
+   "explanation": "",
+   "source": "১০ম বেসরকারি প্রভাষক নিবন্ধন-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0412-143",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The world ‘popularize’ is-",
+   "options": [
+    "adjective",
+    "verb",
+    "noun",
+    "adverb"
+   ],
+   "answer": "verb",
+   "explanation": "",
+   "source": "গনপূর্ত অধিদপ্তরের উপ- সহকারী প্রকৌশলী (সিভিল)-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0412-144",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb form of ‘Politics’ is:",
+   "options": [
+    "political",
+    "politically",
+    "politicize",
+    "policy"
+   ],
+   "answer": "politicize",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণা./বিভাগ./অধি. ব্যক্তিগত কর্মকর্তা ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0412-139",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which is the noun of the word “oblige”?",
+   "options": [
+    "obliged",
+    "oblligation",
+    "obligatory",
+    "obligation"
+   ],
+   "answer": "obligation",
+   "explanation": "",
+   "source": "উপসহকারী পরিচালক (শ্রম) -০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0412-140",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Adjective of “obey”-",
+   "options": [
+    "obey",
+    "obedient",
+    "obedience",
+    "none"
+   ],
+   "answer": "obedient",
+   "explanation": "",
+   "source": "সাব-রেজিষ্ট্রার-০১, রাঃবিঃ ০৫-০৬ , (A ৬ ) ১১-১২, ইঃবিঃ (খ) ১০-১১, (H) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0412-145",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb form of ‘population’ is-",
+   "options": [
+    "popular",
+    "popilarity",
+    "populate",
+    "popularize"
+   ],
+   "answer": "populate",
+   "explanation": "",
+   "source": "চঃবিঃ (J) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0412-147",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun form of the word ‘Prevent’ is—",
+   "options": [
+    "preventabel",
+    "prevention",
+    "prevented",
+    "preventing"
+   ],
+   "answer": "prevention",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রনা./বিভাগ/অধি. প্রশা. কর্মকর্তা (মুক্তিযোদ্ধা) ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0413-148",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun of the word ‘please’ is-",
+   "options": [
+    "pleasure",
+    "please",
+    "pleasance",
+    "pleasant"
+   ],
+   "answer": "pleasure",
+   "explanation": "please (সুখী করা) এর noun হলো pleasure (সুখ বা আনন্দ), adj. হলো pleasant ;",
+   "source": "তথ্য মন্ত্রণা. অধীন বিটিবি-এর সহকারী প্রকৌশলী (সিভিল) -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0413-149",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the verb word “public”?",
+   "options": [
+    "publicity",
+    "publish",
+    "press",
+    "publicise"
+   ],
+   "answer": "publish",
+   "explanation": "",
+   "source": "ডাটা প্রসেসিং অপারেটিং (পরিকল্পনা মন্ত্রণালয়)-০২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0413-150",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "নিচের কোনটি peace শব্দটির verb?",
+   "options": [
+    "Impeace",
+    "Peace loving",
+    "Pacify",
+    "Peaceful"
+   ],
+   "answer": "Pacify",
+   "explanation": "",
+   "source": "প্রাথ. শিক্ষক (পদ্মা)- ০৮, স্বাস্থ্য অধি. অফিস সহা.-১৮, কমিউনিটি হেলথ কেয়ার প্রোভাইডার-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0413-151",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the verb word “play”?",
+   "options": [
+    "playing",
+    "playable",
+    "play",
+    "plying"
+   ],
+   "answer": "play",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক (চট্টগ্রাম বিভাগ)-০৭, Dental ৯৫-৯৬, জাঃবিঃ (লোকপ্রশাসন) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0413-156",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Noun of the word “rely”-",
+   "options": [
+    "reliment",
+    "rely",
+    "reliance",
+    "reliement"
+   ],
+   "answer": "reliance",
+   "explanation": "",
+   "source": "প্রাক-প্রাথমিক সহকারী শিক্ষক (রাইন)-১৩, প্রাথমিক প্রধান শিক্ষক (বরিশাল বিভাগ)-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0413-157",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Recognise শব্দটির Noun কোনটি?",
+   "options": [
+    "Recognision",
+    "Recognition",
+    "Recognisable",
+    "Recognising"
+   ],
+   "answer": "Recognition",
+   "explanation": "",
+   "source": "কারিগরি শিক্ষা অধি. (বিভিন্ন পদ) ২৭ আগস্ট ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0413-152",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun form of “persuaded” is -",
+   "options": [
+    "persuasion",
+    "persecution",
+    "persistence",
+    "perseverance"
+   ],
+   "answer": "persuasion",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( D) ০৫-০৬, ০৭-০৮, রাঃবিঃ ০৭-০৮ , ইঃবিঃ (F) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0413-153",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb form of “poor”?",
+   "options": [
+    "poorify",
+    "impoverish",
+    "empoor",
+    "pooren"
+   ],
+   "answer": "impoverish",
+   "explanation": "",
+   "source": "স্থানীয় সরকার মন্ত্রণাণলয়ের সহকারী প্রকৌশলী (সিভিল)-১৭, রাঃবিঃ (B-Law) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0413-154",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Noun of “poor” is -",
+   "options": [
+    "poorify",
+    "poority",
+    "poorness",
+    "poverty"
+   ],
+   "answer": "poverty",
+   "explanation": "",
+   "source": "প্রধানমন্ত্রীর কাযার্লয় (প্রশাসনিক কর্মকতার্)-০৪, প্রাথমিক সহকারী শিক্ষক-০৮, রাঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0413-155",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Adjective of this word “people”",
+   "options": [
+    "popularity",
+    "population",
+    "popularize",
+    "populous"
+   ],
+   "answer": "populous",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক-০৭, (মেঘনা) ০৮, সমাজসেবা অধিদপ্তরের ইউনিয়ন সমাজকমীর্-১৬, বহু কমন প্রশ্ন: দুযোর্গ ব্যবস্থাপনা ও ত্রাণ মন্ত্রণালয়ের অডিটর-১৯, প্রাক-প্রাথমিক সহকারী শিক্ষক (মিসিপিসি)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0413-158",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun form of- ‘realize’?",
+   "options": [
+    "realized",
+    "realization",
+    "reality",
+    "real"
+   ],
+   "answer": "realization",
+   "explanation": "Realise (উপলব্ধি করা) এর noun form https://www.facebook.com/expertalim/",
+   "source": "স্থানীয় সরকার, পল্লী উন্নয়ন ও সম. মন্ত্রণা.সহকারী প্রকৌশলী (সিভিল) ২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0414-159",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adjective of ‘rigidity’ is-",
+   "options": [
+    "rigor",
+    "rigid",
+    "rigorous",
+    "rigidness"
+   ],
+   "answer": "rigid",
+   "explanation": "",
+   "source": "SESDP এর সহকারী থানা শিক্ষা কর্মকর্তা-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0414-160",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adjective of “restrict”?",
+   "options": [
+    "restriction",
+    "restricted",
+    "restrictive",
+    "both B & C"
+   ],
+   "answer": "both B & C",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ (C) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0414-161",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The word “response” is -",
+   "options": [
+    "an adjective",
+    "a verb",
+    "a noun",
+    "an adverb"
+   ],
+   "answer": "a noun",
+   "explanation": "",
+   "source": "জাতীয় রাজস্ব বোর্ডের সহকারী রাজস্ব কর্মকর্তা-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0414-162",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun of the word “refuse”?",
+   "options": [
+    "refusement",
+    "refuse",
+    "refusing",
+    "refusal"
+   ],
+   "answer": "refusal",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক (যমুনা)-১৩, প্রাথমিক সহকারী শিক্ষক (করতোয়া)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0414-163",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Convert into noun “remove”",
+   "options": [
+    "removing",
+    "remove",
+    "removal",
+    "re-movement"
+   ],
+   "answer": "removal",
+   "explanation": "",
+   "source": "রেজিস্টার্ড বেসরকারী প্রাথমিক শিক্ষক (গোলাপ)-১১, রাঃবিঃ (D) ১৭-১৮, চঃবিঃ ( ছ) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0414-164",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which one is an adjective?",
+   "options": [
+    "resolve",
+    "resolute",
+    "resolution",
+    "resolutely"
+   ],
+   "answer": "resolute",
+   "explanation": "",
+   "source": "প্রাক-প্রাথমিক সহকারী শিক্ষক (ডেলটা)-১৪, উপজেলা/থানা শিক্ষা অফিসার-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0414-165",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun form of the word “repeat”-",
+   "options": [
+    "repeatance",
+    "repeation",
+    "repeataion",
+    "repetition"
+   ],
+   "answer": "repetition",
+   "explanation": "",
+   "source": "জঃবিঃ (B) ১১-১২, ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0414-166",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun of the word “receive”-",
+   "options": [
+    "receivable",
+    "reception",
+    "receipt",
+    "receiver"
+   ],
+   "answer": "receipt",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0415-167",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun of the word ‘sure’ is-",
+   "options": [
+    "assurance",
+    "ensure",
+    "surety",
+    "sure"
+   ],
+   "answer": "surety",
+   "explanation": "",
+   "source": "রাঃবিঃ ( E ৩ ) ১৭-১৮, জাঃকঃকাঃনঃইঃবিঃ (ব্যবসায় শিক্ষা ও কারীগরী) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0415-168",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Noun form of the word ‘signify’",
+   "options": [
+    "significant",
+    "significance",
+    "significantly",
+    "insignificant"
+   ],
+   "answer": "significance",
+   "explanation": "",
+   "source": "সমাজসেবা অধিদপ্তরের প্রবেশন অফিসার-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0415-169",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb of ‘strength’ is:",
+   "options": [
+    "strengthen",
+    "strong",
+    "stronger",
+    "strengthening"
+   ],
+   "answer": "strengthen",
+   "explanation": "",
+   "source": "পরিসংখ্যান ও তথ্য ব্যবস্থাপনা অধিদপ্তরের পরিসংখ্যান কর্মকর্তা-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0415-171",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Noun of the word ‘simple’ is-",
+   "options": [
+    "simply",
+    "simplify",
+    "simplicity",
+    "simplication"
+   ],
+   "answer": "simplicity",
+   "explanation": "",
+   "source": "১১তম শিক্ষক নিবন্ধন (স্কুল/সমপর্যায় ২)-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0415-172",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adjective form of ‘sympathy’ is-",
+   "options": [
+    "sympathetically",
+    "sympathetic",
+    "sampathize",
+    "sympathy"
+   ],
+   "answer": "sympathetic",
+   "explanation": "",
+   "source": "গণপূর্ত অধিদপ্তরের উপ-সহকারী প্রকৌশলী ও ড্রাফটসম্যান/সিভিল-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0415-173",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the verb word “shortly”?",
+   "options": [
+    "short",
+    "shorten",
+    "shorter",
+    "shortness"
+   ],
+   "answer": "shorten",
+   "explanation": "",
+   "source": "১২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৭",
+   "confidence": "high",
+   "bcs": 12
+  },
+  {
+   "id": "expert-ch24-0415-174",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the noun of the word “stupid”?",
+   "options": [
+    "stupidity",
+    "Idiot",
+    "stupendous",
+    "stupefy"
+   ],
+   "answer": "stupidity",
+   "explanation": "",
+   "source": "সহকারী রাজস্ব কর্মকর্তা-১২, সহকারী পরিবার পরিকল্পনা কর্মকর্তা-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0415-176",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the noun of the word “See”",
+   "options": [
+    "sight",
+    "sought",
+    "seen",
+    "scene"
+   ],
+   "answer": "sight",
+   "explanation": "",
+   "source": "Uttara Bank-০৮, প্রাথমিক শিক্ষা অধিদপ্তরের হিসাব সহকারী-১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0415-177",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the noun of the word “save”?",
+   "options": [
+    "savage",
+    "secured",
+    "safety",
+    "suggest"
+   ],
+   "answer": "safety",
+   "explanation": "",
+   "source": "৮ম বেসরকারী প্রভাষক নিবন্ধন-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0415-178",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the noun from of the word ‘Solved’?",
+   "options": [
+    "Solution",
+    "Solved",
+    "Solveness",
+    "Solvent"
+   ],
+   "answer": "Solution",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ ( C) (Set-১/২), ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0415-179",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb of the word “short”?",
+   "options": [
+    "short",
+    "shorten",
+    "enshort",
+    "shorter"
+   ],
+   "answer": "shorten",
+   "explanation": "",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রনালয়ের উপ-সহকারী প্রকৌশলী (সিভিল) ১৯, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (এফ) , সেট-বি , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0415-180",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the verb of the “success”?",
+   "options": [
+    "succeed",
+    "successful",
+    "prosperity",
+    "succession"
+   ],
+   "answer": "succeed",
+   "explanation": "",
+   "source": "জাঃবিঃ (D) ১৩-১৪, ইঃবিঃ ০৪-০৫ , রাঃবিঃ ০৮-০৯, ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0415-181",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The word “substantiate” is a/an-",
+   "options": [
+    "verb",
+    "adjective",
+    "noun",
+    "adverb"
+   ],
+   "answer": "verb",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ১২-১৩, জাঃকঃকাঃনঃইঃবিঃ (ক) ১৫-১৬, ১৬-১৭, ইঃবিঃ (C) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0415-182",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb of ‘success’ is ---",
+   "options": [
+    "succeder",
+    "successive",
+    "succeed",
+    "success"
+   ],
+   "answer": "succeed",
+   "explanation": "",
+   "source": "বাংলাদেশ ডাক বিভাগের পোষ্টাল অপারেটর - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0415-183",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the noun form of “Successful”?",
+   "options": [
+    "successfully",
+    "succeed",
+    "success",
+    "successive"
+   ],
+   "answer": "success",
+   "explanation": "",
+   "source": "১৩তম শিক্ষক নিবন্ধন ও প্রত্যায়ন পরীক্ষা (স্কুল/সমপযার্য়)-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0416-185",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which is the right adjective form of the word “tyrant”?",
+   "options": [
+    "tyrannous",
+    "tyrannical",
+    "tyrannist",
+    "tyrannic"
+   ],
+   "answer": "tyrannous",
+   "explanation": "",
+   "source": "সহকারী থানা শিক্ষা অফিসার (ATEO -৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0416-186",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the adjective of the word ‘tax’?",
+   "options": [
+    "taxasion",
+    "taxing",
+    "taxable",
+    "taxability"
+   ],
+   "answer": "taxable",
+   "explanation": "",
+   "source": "নার্সি ও মিডওয়াইফারি অধি. সিনিয়র স্টাফ নার্স ১৮, কুঃবিঃ বি ইউনিট ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0416-190",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the verb of ‘vile’?",
+   "options": [
+    "vilefy",
+    "vilify",
+    "vility",
+    "vilisy"
+   ],
+   "answer": "vilify",
+   "explanation": "",
+   "source": "ইঃবিঃ (বি) সেট -ক , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0416-191",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is adjective of the word ‘vitality’?",
+   "options": [
+    "vitally",
+    "vitalize",
+    "vital",
+    "vitality"
+   ],
+   "answer": "vital",
+   "explanation": "",
+   "source": "জাঃবিঃ ( A ৪) ১৩-১৪, বেঃরোঃবিঃ E ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0416-189",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb form of ‘Television’ is-",
+   "options": [
+    "televise",
+    "telesite",
+    "telesight",
+    "televisioned"
+   ],
+   "answer": "televise",
+   "explanation": "Television- দূরদর্শন; এর verb হলো televise - টেলিভিশনের মাধ্যমে সম্প্রচার করা। Adjective Adverb United (ঐক্যবদ্ধ, সম্মিলিত) Unitedly (ঐক্যবদ্ধভাবে) Understood Understandingly ( বোধগম্য/উপলব্ধ ) Universal ( সর্বজনীন ) - Urgent ( জরুরি ) Urgently Usual Usually Various, variable (বিভিন্ন) Variously (বিভিন্ন রূপে) Varied (শূন্য, খালি, ফঁাকা) Vacantly (শূণ্যমনে) Vain (অহঙ্কারী, ব্যর্থ) Vainly (গর্বোদ্ধতভাবে) Valid (ˆবধ) Validly (ˆবধভাবে) (কন্ঠসমন্ধীয়) Vocally Vigorous( সাহস ) Vigorously Voracious (পেটুক) Voraciously (পেটুকতাভাবে) Vital ( গুরুত্বপূর্ণ ) -",
+   "source": "রাজশাহী কৃষি উন্ন. ব্যাংক (Supervisor)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0416-192",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Noun of the word “unite” is -",
+   "options": [
+    "unification",
+    "uniform",
+    "united",
+    "unity"
+   ],
+   "answer": "unity",
+   "explanation": "",
+   "source": "ইঃবিঃ ০৪- ০৫ , গণমাধ্যম ইনষ্টিটিউটের সহকারী পরিচালক (বেতার প্রকৌশল প্রশিক্ষণ)-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0417-194",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The Verb of ‘vigor’ is-",
+   "options": [
+    "vigorate",
+    "vigorous",
+    "en-vigor",
+    "vigourute"
+   ],
+   "answer": "en-vigor",
+   "explanation": "",
+   "source": "নোঃবিঃপ্রঃবিঃ (A) ১০-১১, রাজশাহী কৃষি উন্নয়ন ব্যাংক (কোষাধ্যক্ষ)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0417-195",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The noun form of “universal” is:",
+   "options": [
+    "universalty",
+    "university",
+    "universiality",
+    "unversality"
+   ],
+   "answer": "unversality",
+   "explanation": "",
+   "source": "রাঃবিঃ ২০১৮-১৯ ইউনিট এ (গ্র্রুপ-১)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0417-196",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The correct verb form of the word “valid” is -",
+   "options": [
+    "validity",
+    "validize",
+    "validate",
+    "envalidate"
+   ],
+   "answer": "validate",
+   "explanation": "",
+   "source": "রাঃবিঃ (B-Law) ১১-১২ , (A ৫ ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0417-200",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the noun of the word “waste”?",
+   "options": [
+    "wastage",
+    "waste",
+    "wasting",
+    "wastefull"
+   ],
+   "answer": "wastage",
+   "explanation": "",
+   "source": "১২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৯",
+   "confidence": "high",
+   "bcs": 12
+  },
+  {
+   "id": "expert-ch24-0417-201",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Adjective of “width” is -",
+   "options": [
+    "widen",
+    "wider",
+    "wide",
+    "none"
+   ],
+   "answer": "wide",
+   "explanation": "",
+   "source": "রাঃবিঃ (E-even roll) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0417-197",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which is the noun of the word “Vary”?",
+   "options": [
+    "variance",
+    "variety",
+    "very",
+    "variable"
+   ],
+   "answer": "variance",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৩-০৪ , ইঃবিঃ (B) ১২-১৩, Dental ৯৮-৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0417-199",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb of “variation”-",
+   "options": [
+    "vary",
+    "variety",
+    "various",
+    "variable"
+   ],
+   "answer": "vary",
+   "explanation": "",
+   "source": "SESDP এর থানা মাধ্যমিক শিক্ষা কর্মকতার্-১৫, বেঃরোঃবিঃ (B) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0417-202",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Noun of the word “wise” is -",
+   "options": [
+    "knowing",
+    "wisdom",
+    "Wisely",
+    "wiser"
+   ],
+   "answer": "wisdom",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0417-203",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the noun form of the word “ Weigh- ওয়ে ”?",
+   "options": [
+    "Weigh",
+    "Weight",
+    "Weighty",
+    "none"
+   ],
+   "answer": "Weight",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (খ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0420-204",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the noun form of the word “pious”?",
+   "options": [
+    "piouseness",
+    "pousity",
+    "piety",
+    "pity"
+   ],
+   "answer": "piety",
+   "explanation": "piety( পায়্টি )- ভক্তি।",
+   "source": "শিক্ষক নিবন্ধন (এবতেদায়ী প্রধান, জুনিয়র শিক্ষক ও ক্বারী)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0420-205",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Adjective form of the word “truth”",
+   "options": [
+    "truly",
+    "true",
+    "truism",
+    "none of these"
+   ],
+   "answer": "true",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (রাজশাহী বিভাগ -০০)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0420-206",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which of the following underline word is verb?",
+   "options": [
+    "He is dependent to me",
+    "Lean assure you.",
+    "It gave me trouble.",
+    "We stood silently."
+   ],
+   "answer": "Lean assure you.",
+   "explanation": "",
+   "source": "Medical. ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0420-208",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Verb of the word “full” is-",
+   "options": [
+    "filled",
+    "fulfillment",
+    "full",
+    "fill"
+   ],
+   "answer": "fill",
+   "explanation": "",
+   "source": "রেজিষ্টার্ড বেসরকারী প্রাথমিক শিক্ষক-১১ (গোলাপ)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0420-209",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Adjective of the word “study”",
+   "options": [
+    "studious",
+    "preserving",
+    "stupidity",
+    "study"
+   ],
+   "answer": "studious",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক-০৮ (ইছামতি)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0421-211",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Adjective form of the “passion”",
+   "options": [
+    "passionful",
+    "pastoral",
+    "emanation",
+    "passionate"
+   ],
+   "answer": "passionate",
+   "explanation": "",
+   "source": "রেজি: বেসরকারী প্রাথমিক শিক্ষক -১১ (গোলাপ) , প্রাথমিক সহ: শিক্ষক (যমুনা)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0421-212",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The function of the underlined word? “He sleeps sound sleep.”",
+   "options": [
+    "pronoun",
+    "noun",
+    "verb",
+    "adverb"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "হাঃমোঃদাঃবিঃপ্রঃবিঃ A, ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0421-213",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Identify the correct compound word “Noun + Noun”",
+   "options": [
+    "Lock-up",
+    "Tax-payer",
+    "Sweet-heart",
+    "Strong-hold"
+   ],
+   "answer": "Tax-payer",
+   "explanation": "",
+   "source": "হাঃমোঃদাঃবিঃপ্রঃবিঃ A, ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0421-214",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb of the word ‘survival’ is-",
+   "options": [
+    "Survey",
+    "Service",
+    "Survive",
+    "Swerve"
+   ],
+   "answer": "Survive",
+   "explanation": "",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রনালয়ের প্রত্নতত্ত্ব অধিদপ্তরের এস্টিমেটর- ১৯, বিভিন্ন মন্ত্রণালয়ের উপ-সহকারী প্রকিৗশলী (সিভিল)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0421-215",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb of the word “ Company ”? (সম্ভাব্য প্রশ্ন, অনুশীলন করুন)",
+   "options": [
+    "company",
+    "Accompanial",
+    "Acompany",
+    "Accompany"
+   ],
+   "answer": "Accompany",
+   "explanation": "",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0421-217",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Noun form of ‘guilty’ is –",
+   "options": [
+    "guiltness",
+    "guilt",
+    "guilting",
+    "guiultys"
+   ],
+   "answer": "guilt",
+   "explanation": "’ Guilty’ শব্দটি হলো Adjective আর এর noun হলো guilt. Position/ Identificaton of Parts of Speech Parts of Speech এর Position/ Identification নিয়ে বিভিন্ন নিয়মকানুন Adverb, Preposition, Conjunction, Interjection এই অধ্যায়গুলোর ১ম বা শেষ অংশে তাই নতুন করে আলোচনার প্রয়োজন নেই। বিরক্তি এড়াতে এখানে ইতিবাচক দৃষ্টিতে দেখবেন। তাই যারা Parts of Speech পড়লেই হবে। ধন্যবাদ।",
+   "source": "১৫ তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুলপর্যায়-২) ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0421-218",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The adjective of the word ‘include’?",
+   "options": [
+    "inclution",
+    "includable",
+    "inclusive",
+    "includness"
+   ],
+   "answer": "includable",
+   "explanation": "",
+   "source": "১৫ তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুলপর্যায়-২) ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0421-219",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb form of the ‘decit’ is:",
+   "options": [
+    "decitful",
+    "decitfully",
+    "decisive",
+    "deceive"
+   ],
+   "answer": "deceive",
+   "explanation": "Decit- (প্রতারনা)-এর verb form হলো decive যার অর্থ প্রতারিত করা; ধোঁকা দেওয়া।",
+   "source": "১৫ তম প্রভাষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (কলেজ/সম পর্যায়) ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0421-220",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the noun form of the word “defer”?",
+   "options": [
+    "difference",
+    "deferment",
+    "deferation",
+    "defermation"
+   ],
+   "answer": "deferment",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (C) ১৩-১৪, (A) ১৬-১৭, বেঃরোঃবিঃ (C) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0421-221",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the adjective form of the word ‘opal- বর্ণালি পাথর ’?",
+   "options": [
+    "opalescent( বর্ণময় )",
+    "opaque",
+    "opulent",
+    "opallant"
+   ],
+   "answer": "opalescent( বর্ণময় )",
+   "explanation": "",
+   "source": "ইঃবিঃ (C) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0421-222",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which pair is different?",
+   "options": [
+    "sure, ensure",
+    "false, falsify",
+    "weak, weaker",
+    "able, enable"
+   ],
+   "answer": "weak, weaker",
+   "explanation": "C এর শব্দ দুটি হচ্ছে positive: comparative এবং বঁাকি জোড়াগুলো হচ্ছে adjective: verb",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (সুপারভাইজার)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch24-0421-223",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Choose the odd pair:",
+   "options": [
+    "study: studious",
+    "prove: proof",
+    "live: life",
+    "examine: examination"
+   ],
+   "answer": "study: studious",
+   "explanation": "A এর শব্দ দুটি হচ্ছে noun/verb: adjective এবং বঁাকি জোড়াগুলো হচ্ছে verb: noun %%%%%%%%%%%0000000%%%%%%%%%%%% Noun, Pronoun, Verb, Adjective, MCQ সহ আলোচিত আছে। Repeat করা হলো না। প্রিয় পাঠক আশা করি বিষয়টি এর Position/ Identification জানতে চান ঐ অধ্যায়গুলো",
+   "source": "বঃবিঃ (খ) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১৩",
+   "confidence": "high"
+  }
+ ]
+}

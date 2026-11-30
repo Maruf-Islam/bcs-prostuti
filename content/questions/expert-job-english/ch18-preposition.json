@@ -1,0 +1,555 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch18",
+ "questions": [
+  {
+   "id": "expert-ch18-0270-01",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "‘Call me if you have any problems regarding your work’. ‘Regarding’ is a/an-",
+   "options": [
+    "gerund",
+    "apposition",
+    "preposition",
+    "conjunction"
+   ],
+   "answer": "preposition",
+   "explanation": "এখানে regarding শব্দটি দ্বারা পরের noun phrase এর সাথে বাক্যের সম্পর্ক স্থাপন করা হয়েছে বিধায় এটি Preposition । [ regarding = about] বাক্যের বাংলা: যদি তোমার কাজের বিষয়ে কোন সমস্যা থাকে, আমাকে ডেকো।",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬২",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-ch18-0270-02",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "Which 'but' is a preposition?",
+   "options": [
+    "It is but right to admit our faults.",
+    "What can we do but sit and wait?",
+    "We tried hard, but did not succeed",
+    "There is no one but likes him."
+   ],
+   "answer": "What can we do but sit and wait?",
+   "explanation": "১ম বাক্যে but একটি Adverb কারণ এটি পরের right (Adj) কে মডিফাই করেছে। ২য় বাক্যে ছাড়া অর্থে but একটি Preposition । এবং শেষ দুটি বাক্যে but হলো Conjunction ।",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬২",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-ch18-0270-03",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "In which sentence is the word “Past” used as a preposition.",
+   "options": [
+    "Writing letters is a think of the past.",
+    "I look back on the past without regret.",
+    "I called out to him as he ran past.",
+    "Tanina was a wonderful singer, but she’s past her prime."
+   ],
+   "answer": "Tanina was a wonderful singer, but she’s past her prime.",
+   "explanation": "১ম ও ২য় বাক্যে article (the) এর পর past শব্দটি noun । আর ৩য় বাক্যে main verb এর পর past শব্দটি adverb; এবং শেষ বাক্যটিতে “her prime” এই phrase টিকে যোগ করায় past শব্দটি preposition ।",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬২",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-ch18-0270-04",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "‘There was a small reception following the wedding’. The word ‘following’ in the sentence is a/an",
+   "options": [
+    "preposition",
+    "adjective",
+    "adverb",
+    "noun"
+   ],
+   "answer": "preposition",
+   "explanation": "এই বাক্যে following দ্বারা Article +noun/ gerund কে যুক্ত করা হয়েছে তাই এটা preposition . beside’ ‘besides’ থেকে ১টি প্রশ্ন-",
+   "source": "৩৯ তম বিসিএস (বিশেষ)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch18-0270-05",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "We need two hundred dollars --- this to pay for everything. (সবকিছুর মূল্য পরিশোধ করতে এই অর্থ ছাড়াও আমাদের আরও ২০০ ডলার প্রয়োজন )",
+   "options": [
+    "as well",
+    "also",
+    "beside",
+    "besides"
+   ],
+   "answer": "besides",
+   "explanation": "পার্শ্বে বোঝাতে beside , by , near বসে; He sat beside/by/near me (সে আমার পাশে বসল)। অতিরিক্ত/আরও বোঝাতে besides বসে। ছাড়া, ব্যতিত এবং না করে বোঝাতে- but/except বসে। আবার সীমানা/বিষয় ছাড়িয়ে বুঝাতে beyond বসে। No unauthorized personnel beyond this point. Between এবং among ব্যবহার থেকে ২টি প্রশ্ন-",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬২",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch18-0271-06",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "He divided money --- the two children. ( সে দুইজন শিশুকে টাকা ভাগ করে দিল )",
+   "options": [
+    "among",
+    "between",
+    "in between",
+    "over"
+   ],
+   "answer": "between",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৩",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch18-0271-07",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "‘Among’ is a preposition that is used when ---- people are involved.",
+   "options": [
+    "two",
+    "more than two",
+    "two or more than two",
+    "four only"
+   ],
+   "answer": "more than two",
+   "explanation": "দুটি ব্যি ক্ত বা বস্তুর মধ্যে বন্টন, ভাগ, তুলনা, পার্থক্য ইত্যাদি বোঝাতে between এবং দুইয়ের অধিক ব্যক্তি বা বস্তুর মধ্যে বন্টন, ভাগ, তুলনা , পার্থক্য ইত্যাদি বোঝাতে among ব্যবহৃত হয়। by এবং with ব্যবহার থেকে ২টি প্রশ্ন-",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৩",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch18-0271-08",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "Hurry up! We have to go --- five minutes . (আমাদের পঁাচ মিনিটের মধ্যে যেতে হবে)",
+   "options": [
+    "on",
+    "before",
+    "by",
+    "in"
+   ],
+   "answer": "in",
+   "explanation": "ভবিষ্যৎ কোন সময়ের মধ্যে কোন কাজ শেষ করতে হবে বা করা উচিত এরূপ অর্থে অনিদিষ্ট সময়বাচক শব্দের পূর্বে in বসে।",
+   "source": "২৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৩",
+   "confidence": "high",
+   "bcs": 27
+  },
+  {
+   "id": "expert-ch18-0271-09",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "I should appreciate it if you could complete this work --- Thursday.",
+   "options": [
+    "by",
+    "till",
+    "to",
+    "during"
+   ],
+   "answer": "by",
+   "explanation": "ভবিষ্যৎ কোন সময়ের মধ্যে কোন কাজ শেষ করতে হবে বা করা উচিত এরূপ অর্থে নিদিষ্ট সময়বাচক শব্দের পূর্বে by বসে।",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৩",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch18-0271-10",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "What is the time --- your watch? (তোমার ঘড়িতে (ঘড়ি অনুসারে) কয়টা বাজে ?)",
+   "options": [
+    "by",
+    "in",
+    "with",
+    "at"
+   ],
+   "answer": "by",
+   "explanation": "কোন বিষয় অনুসারে/ কোন কিছু হতে বোঝাতে by ব্যবহৃত হয় বিধায় ঘড়ির সময় অনুসারে বোঝাতে by watch ব্যবহৃত হয়। Over এবং On ব্যবহার থেকে ২টি প্রশ্ন-",
+   "source": "১২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৩",
+   "confidence": "high",
+   "bcs": 12
+  },
+  {
+   "id": "expert-ch18-0271-11",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "Noureen will discuss the issue with Nasir --- phone .",
+   "options": [
+    "over",
+    "through",
+    "by",
+    "with"
+   ],
+   "answer": "by",
+   "explanation": "ফোনে কথা বলা অর্থে on + the + phone /mobile আর the না থাকলে by phone/mobile",
+   "source": "৩৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৩",
+   "confidence": "high",
+   "bcs": 33
+  },
+  {
+   "id": "expert-ch18-0271-12",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "I will talk to you --- telephone. ( আমি তোমার সাথে ফোনে কথা বলবো)",
+   "options": [
+    "over",
+    "through",
+    "by",
+    "with"
+   ],
+   "answer": "over",
+   "explanation": "টেলিফোনে কথা বলা অর্থে on the telephone আর the না থাকলে over telephone",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৩",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch18-0271-13",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "Would you please find out Bangladesh -- -- the map?",
+   "options": [
+    "in",
+    "on",
+    "over",
+    "at"
+   ],
+   "answer": "on",
+   "explanation": "কোন কিছুর উপরে বুঝাতে on বসে।",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৩",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-ch18-0271-14",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "Please put the vase --- the table. ( দয়া করে ফুল রাখার পাত্রটি টেবিলের ওপর রাখ )",
+   "options": [
+    "in",
+    "for",
+    "on",
+    "over"
+   ],
+   "answer": "on",
+   "explanation": "কোন কিছুর উপরে বুঝাতে on বসে। Since এবং for ব্যবহার থেকে ২টি প্রশ্ন-",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৩",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch18-0271-15",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "He has been ill --- Friday/ Monday last.",
+   "options": [
+    "from",
+    "since",
+    "on",
+    "in"
+   ],
+   "answer": "since",
+   "explanation": "এটি present prefect continuous tense এর উদাহরণ। কোনো কাজ পূর্বে একটি নির্দিষ্ট সময়ে শুরু হয়ে বর্তমান সময় পর্যন্ত চলাকে present prefect continuous tense বলে। যেহেতু এখানে definite period of time বুঝানো হয়েছে তাই since ব্যবহৃত হবে।",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৩",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch18-0271-16",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "Julia has been ill --- three months. ( জুলিয়া তিন মাস যাবৎ অসুস্থ )",
+   "options": [
+    "since",
+    "for",
+    "in",
+    "during"
+   ],
+   "answer": "for",
+   "explanation": "এখানে three months দ্বারা অনির্দিষ্ট সময় বুঝানো হয়েছে তাই for উত্তর। “to” ব্যবহার থেকে ১টি প্রশ্ন-",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৩",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch18-0272-17",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "Credit T.K . 5000 --- my account. ( আমার হিসাবে ৫০০০ টাকা জমা কর )",
+   "options": [
+    "in",
+    "with",
+    "against",
+    "to"
+   ],
+   "answer": "to",
+   "explanation": "কোন দিকে বুঝাতে to বসে। বাংলায় কে, রে, তে, প্রতি, দিকে, উদ্দেশ্যে, বিপরীত ইত্যাদি বুঝাতে to বসে। যেমন: The clinic is to the police station. ( ক্লিনিকটি থানার বিপরীত দিকে ) Japan is to the east of India . (ভারতের পূর্বে দিকে জাপান অবস্থিত) WH word দ্বারা শুরু Preposition থেকে ২টি প্রশ্ন- নিয়ম: কোন বাক্যের শুরুতে উল্লেখিত WH word দ্বারা বিষয়ে বুঝালে about, ছোট স্থান/সময়বুঝালে at, বড় সময়/স্থান বুঝালে in, র/এর বুঝালে of, জন্যে বুঝাতে for, কে/কার সাথে বুঝাতে to বসে। নোট: বেশির ভাগ ক্ষেত্রেই preposition গুলো বাক্যের শেষে বসে। যেমন: Which restaurant do you want to eat at? ( তুমি কোন রেস্টুরে ে ন্ট খেতে চাও ) What are you so angry about ? (তুমি কোন/কি বিষয়ে এত রাগান্বিত?)",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৪",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch18-0272-18",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "What are you so angry ---? ( তুমি কোন/কি বিষয়ে এত রাগান্বিত? )",
+   "options": [
+    "about",
+    "at",
+    "with",
+    "for"
+   ],
+   "answer": "about",
+   "explanation": "",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৪",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch18-0272-19",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "Who were you talking ---? ( কে তোমা কে বলছে )",
+   "options": [
+    "on",
+    "off",
+    "with",
+    "to"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "১৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৪",
+   "confidence": "high",
+   "bcs": 18
+  },
+  {
+   "id": "expert-ch18-0272-20",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The train is running in time.",
+    "The train is running on time.",
+    "The train is running with time.",
+    "The train is running to time."
+   ],
+   "answer": "The train is running on time.",
+   "explanation": "নির্দিষ্ট সময়ে চলামান থাকা অর্থে এখানে on উত্তর। No preposition থেকে ১টি প্রশ্ন-",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৪",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch18-0272-21",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "The walls of the house have been painted --- green .",
+   "options": [
+    "by",
+    "no preposition",
+    "at",
+    "with"
+   ],
+   "answer": "no preposition",
+   "explanation": "Reach ( পেঁৗছানো ), resemble ( সদৃশ হওয়া ), recommend ( সুপারিশ করা ), resign( পদত্যাগ করা ), discuss, enter, go, meet, order, paint, sign, answer, investigate, emphasize, violate, comprise ইত্যাদি Transitive Verb গুলোর পর preposition বসে না;",
+   "source": "১৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৪",
+   "confidence": "high",
+   "bcs": 14
+  },
+  {
+   "id": "expert-ch18-0272-23",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "The family doesn’t feel ---- going out this season.",
+   "options": [
+    "in",
+    "on",
+    "like",
+    "of"
+   ],
+   "answer": "like",
+   "explanation": "কোন কাজ করতে ইচ্ছা পোষণ করা অর্থে Feel like বসে।",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৪",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-ch18-0272-24",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "Fill in the blank: You may go for a walk if you feel --- it.",
+   "options": [
+    "about",
+    "on",
+    "like",
+    "for"
+   ],
+   "answer": "like",
+   "explanation": "কোন কাজ করতে ইচ্ছা পোষণ করা অর্থে Feel like বসে। তাই উত্তর - c Our Facebook Page: যুক্ত হতে ক্লিক করুন। https://www.facebook.com/expertalim/ এখান থেকে বিস্তারিত শুরু",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৪",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-ch18-0275-21",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "He is very good --- reciting poem.",
+   "options": [
+    "for",
+    "with",
+    "by সঞ্চার করল)",
+    "into"
+   ],
+   "answer": "into",
+   "explanation": "",
+   "source": "পিএসসির সহ. সচিব-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch18-0276-40",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "Voting took place peacefully --- most of the country.",
+   "options": [
+    "across",
+    "besides",
+    "into",
+    "to"
+   ],
+   "answer": "besides",
+   "explanation": "",
+   "source": "সাউথ ইস্ট ব্যাংক (অফিসার)-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch18-0279-85",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "You must have this report finished --- Monday.",
+   "options": [
+    "while",
+    "since",
+    "at িভ িড ও by এবং বস্তুর/বিষয়ের পূর্বে with বসে। েদখে QR ত",
+    "by, with েক"
+   ],
+   "answer": "by, with েক",
+   "explanation": "",
+   "source": "সাধারণ বীমা কর্পোরেশন অ্যাসিসট্যান্ট ম্যানেজার- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch18-0282-125",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "She put a quilt --- me. ( সে আমাকে লেপ দিয়ে ঢেকে দিল)",
+   "options": [
+    "on",
+    "over",
+    "upon",
+    "at/at"
+   ],
+   "answer": "over",
+   "explanation": "",
+   "source": "খুঃবিঃ ১৮-১৯ ইউনিট ‘সি’ ( ২ nd shift)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch18-0284-145",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "I have been waiting --- five o’clock.",
+   "options": [
+    "since",
+    "for",
+    "at",
+    "by"
+   ],
+   "answer": "at",
+   "explanation": "",
+   "source": "কর্মসংস্থান ব্যাংক-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch18-0285-161",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "‘I want a pen for a writing pad.’ Here ‘for’ is used as-",
+   "options": [
+    "in favour of",
+    "in lieu of( পরিবর্তে )",
+    "in spite of",
+    "since ages"
+   ],
+   "answer": "in spite of",
+   "explanation": "",
+   "source": "রাঃবিঃ (D- অ-বাণিজ্য) ১২-১৩, নোঃবিঃপ্রঃবিঃ (D) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch18-0287-185",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "I fell asleep --- the film. ( সিনেমা চলাকালীন সময়ে আমি ঘুমিয়ে পড়েছিলাম",
+   "options": [
+    "in",
+    "during",
+    "for িভ িড ও ক্লিনিকটি থানার বিপরীত দিকে ) QR ত েদখে েক ােড",
+    "to, of ি"
+   ],
+   "answer": "to, of ি",
+   "explanation": "",
+   "source": "শাঃবিঃপ্রঃবিঃ ২০১৮-১৯; ‘বি’ ইউনিট (বিজ্ঞান)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch18-0290-220",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "Is there anything --- sale at the mall this week?",
+   "options": [
+    "for",
+    "in",
+    "on সারা দিন কাটালো)",
+    "during"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "স্বরাষ্ট্র মন্ত্রণালয়ের কারা তত্ত্বাবধায়ক-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮২",
+   "confidence": "high"
+  }
+ ]
+}

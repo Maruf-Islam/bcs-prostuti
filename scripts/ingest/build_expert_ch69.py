@@ -29,10 +29,16 @@ for (p, n), fx in FIXES.items():
     body = " ".join(blk)
     tag = re.search(r"\[([^\]]*BCS[^\]]*)\]", body) or re.search(r"(\d{2}\s*(?:th|st|nd|rd)\s*BCS[^\[]*)", body)
     q = fx[2] if len(fx) > 2 else re.sub(r"^\s*\d+\.\s*", "", body.split(tag.group(0))[0] if tag else blk[0])
+    q = q.split("[")[0] if len(fx) <= 2 else q
     if (p, n) == (1119, 25):
         q = q + " " + blk[1]
     expl = body.split("ব্যাখ্যা:", 1)[1] if "ব্যাখ্যা:" in body else ""
-    src, bcs = exam_source(tag.group(1))
+    if tag:
+        src, bcs = exam_source(tag.group(1))
+    else:  # fall back to the nearest "NN th BCS" heading above the question
+        heads = [l for l in lines[:i] if re.search(r"\d{2}\s*(th|st|nd|rd)\s*BCS", l)] or \
+                [l for pp in sorted(pg) if pp < p for l in pg[pp] if re.search(r"\d{2}\s*(th|st|nd|rd)\s*BCS", l)]
+        src, bcs = exam_source(heads[-1])
     qs.append({"id": f"expert-bcs-{p:04d}-{n:02d}", "subject": "English Language & Literature", "topic": topic_of(q),
                "question": nfc(q), "options": opts, "answer": opts["abcd".index(letter)], "explanation": nfc(expl),
                "source": src, "bcs": bcs, "answerSource": f"{BOOK}, পৃ. {str(p - 8).translate(BN)}", "confidence": "high"})

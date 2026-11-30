@@ -17,7 +17,11 @@ from bijoy import convert  # noqa: E402
 
 
 def page_lines(xml_path, cols):
-    root = ET.parse(xml_path).getroot()
+    raw = open(xml_path, encoding="utf-8", errors="replace").read()
+    raw = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", raw)  # pdftohtml sometimes emits control chars
+    raw = re.sub(r"<a\b[^>]*?(?:>|(?=</text>))", "", raw).replace("</a>", "")  # broken/unclosed link tags
+    raw = re.sub(r"</?(?:i|b)>", "", raw)  # unbalanced formatting tags; formatting isn't needed
+    root = ET.fromstring(raw)
     # pdftohtml declares each font once, on the first page that uses it -> collect them globally.
     fonts = {f.get("id"): f.get("family", "") for f in root.iter("fontspec")}
     out = []
@@ -33,18 +37,20 @@ def page_lines(xml_path, cols):
             if "MJ" in fam:
                 txt = convert(txt)
             left, top, w = float(t.get("left")), float(t.get("top")), float(t.get("width"))
+            h = float(t.get("height") or 12)
             col = 0 if cols == 1 or left < width / 2 - 10 else 1
-            spans.append((col, top, left, txt))
+            spans.append((col, top, left, txt, h))
         lines = []
         for col in range(cols):
-            cs = sorted((s for s in spans if s[0] == col), key=lambda s: (s[1], s[2]))
-            cur, cur_top = [], None
-            for _, top, left, txt in cs:
-                if cur_top is not None and abs(top - cur_top) > 6:
+            cs = sorted((s for s in spans if s[0] == col), key=lambda s: (s[1] + s[4] / 2, s[2]))
+            cur, band = [], None  # band = (top, bottom) of the current line
+            for _, top, left, txt, h in cs:
+                mid = top + h / 2
+                if band is not None and not (band[0] - 2 <= mid <= band[1] + 2):
                     lines.append(" ".join(x[1] for x in sorted(cur)).strip())
-                    cur = []
+                    cur, band = [], None
                 cur.append((left, txt.strip()))
-                cur_top = top if cur_top is None or abs(top - cur_top) > 6 else cur_top
+                band = (top, top + h) if band is None else (min(band[0], top), max(band[1], top + h))
             if cur:
                 lines.append(" ".join(x[1] for x in sorted(cur)).strip())
         out.append((n, [re.sub(r"\s+", " ", l) for l in lines if l]))

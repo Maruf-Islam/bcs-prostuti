@@ -1,0 +1,501 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch15",
+ "questions": [
+  {
+   "id": "expert-ch15-0226-01",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "Only after I --- home, did I remember my doctor’s appointment.",
+   "options": [
+    "going",
+    "go",
+    "went",
+    "gone"
+   ],
+   "answer": "went",
+   "explanation": "এই ব াক্যে পরবতীর্ অংশ inversion অবস্থায় past tense এ আছে বিধায় ১ম অংশে went হয়েছে।",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২১৮",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch15-0227-01",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "Never --- do it again. ( আমি পুনরায় এটা কখনোই করবো না )",
+   "options": [
+    "I will",
+    "will I",
+    "I’ll",
+    "I would"
+   ],
+   "answer": "will I",
+   "explanation": "",
+   "source": "খুঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0227-02",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "This is clearly a masterpiece. Never I had seen another piece of art so unique.",
+   "options": [
+    "Never I had",
+    "I have never not",
+    "Never have I",
+    "Never I have"
+   ],
+   "answer": "Never have I",
+   "explanation": "",
+   "source": "CGDF ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0227-03",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "Never --- heard of such a thing.",
+   "options": [
+    "I have",
+    "did I",
+    "I did",
+    "have I"
+   ],
+   "answer": "have I",
+   "explanation": "Never, hardly, seldom ইত্যাদি adverbial word গুলো বাক্যের শুরুতে বসলে বাক্যে structure হবে adverbial + auxiliary sub + verb. আর বাক্যে heard অর্থাৎ Verb এর p.p থাকাতে সটিক expression টি হবে have. তাহলে বাক্যটি Present perfect tense structure follow করবে।",
+   "source": "গ্যাস ট্রান্সমিশন কোম্পানি লিমিটেডের সহকারী ব্যবস্থাপক - ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0227-04",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "Find the correct sentence. (সে সেখানে কদাচিৎ যায়)",
+   "options": [
+    "He hardly does not go there.",
+    "He hardly goes there.",
+    "He does not go there hardly.",
+    "Hardly he goes there."
+   ],
+   "answer": "He hardly goes there.",
+   "explanation": "",
+   "source": "National Bank-১০, Southeast Bank-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0227-06",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "The word 'hardly' means-",
+   "options": [
+    "always",
+    "almost never",
+    "seriously",
+    "regularly"
+   ],
+   "answer": "almost never",
+   "explanation": "",
+   "source": "সমাজসেবা অফিসার (সমাজকল্যাণ মন্ত্রণালয়)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0227-07",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "Rarely --- seen far from water.",
+   "options": [
+    "spotted turtles",
+    "Spotted turtles are",
+    "are spotted turtles",
+    "have spotted turtles"
+   ],
+   "answer": "are spotted turtles",
+   "explanation": "spotted turtles অর্থ - ডোড়াকাটা কচ্ছপ; যা passive কর্তা; তাই passive গঠনে মূল বাক্যটি ছিল- Spotted turtles are rarely seen far from water . বাক্যের অর্থ: পানির দূর থেকে ডোড়াকাটা কচ্ছপ গুলো দেখা যায় না বললেই চলে। আর এই বাক্যটিরই inversion দ্বারা প্রশ্ন তৈরি হয়েছে- যার inversion হবে এরুপ- Rarely are spotted turtles seen far from water. তাই সঠিক উত্তর : c ।",
+   "source": "রাঃবিঃ ১০-১১, জাঃবিঃ ০৫-০৬, পরিসংখ্যান ও ত থ্য ব্যবস্থা অধি. পরিসংখ্যান কর্মকর্তা ২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0227-08",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "--- stay in that hotel. ( তারা কখনো আর ঐ হোটেলে থাকবেই না )",
+   "options": [
+    "Never again will they",
+    "Never again they will",
+    "Again never they will",
+    "Again they will never"
+   ],
+   "answer": "Never again will they",
+   "explanation": "",
+   "source": "রেলওয়ে সহকারী কমানডেন্ট -০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0228-12",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "-----, but also it filters out harmful rays. ( বায়ুমন্ডল আমাদেরকে শুধু নিশ্বাস নিতে বায়ুই দেয় না বরং ক্ষতিকর রশ্মিও পরিশোধন করে)",
+   "options": [
+    "The atmosphere gives us air to breathe",
+    "Not only the atmosphere gives us air to breathe",
+    "The atmosphere which gives us air to breathe",
+    "Not only does the atmosphere give us air to breathe"
+   ],
+   "answer": "Not only does the atmosphere give us air to breathe",
+   "explanation": "",
+   "source": "জঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0228-10",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "----- received law degree as today.",
+   "options": [
+    "Never so many women have",
+    "Never have so many women",
+    "The women aren’t ever",
+    "Women who have never"
+   ],
+   "answer": "Never have so many women",
+   "explanation": "Never (adv.) + have ( A.V .) + so many women (sub ) + received ( M.V .) --------------. (বাক্যের বাংলা: এখনকার মত পূর্বে কখনোই এত বেশী মহিলারা আইনে ডিগ্রী অর্জন করেনি) Source: CLIFFS TOEFL, Practice Test-3, Section- 2, Part-A, Question-7, হুবহু, P-384]",
+   "source": "রাঃবিঃ ( আইন) ০৫-০৬, বঃবিঃ (D) ১২-১৩, Sonali Bank (Senior Officer) - ১০, বঃবিঃ (D) ১২-১৩, চঃবিঃ (আইন) ০৬-০৭, (C ২ ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0228-11",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "--- received MBA degrees as today.",
+   "options": [
+    "Never so many students have",
+    "Never have so many students",
+    "The students aren’t ever",
+    "Students who have never"
+   ],
+   "answer": "Never have so many students",
+   "explanation": "",
+   "source": "রাঃবিঃ ( ফাইন্যান্স) ০৫ -০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0228-13",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "--- have goods returned to us because they are not faulty.",
+   "options": [
+    "Seldom we do",
+    "Seldom do we ( ত্র্রুটি না থাকার কারণে আমাদের কাছে ফেরতকৃত পণ্য একেবারেই নেই)",
+    "Seldomly we do",
+    "Rarely we"
+   ],
+   "answer": "Seldom do we ( ত্র্রুটি না থাকার কারণে আমাদের কাছে ফেরতকৃত পণ্য একেবারেই নেই)",
+   "explanation": "",
+   "source": "চঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0229-15",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "Only after I --- home, did I remember my doctor’s appointment.",
+   "options": [
+    "going",
+    "go",
+    "went",
+    "gone"
+   ],
+   "answer": "went",
+   "explanation": "এই বাক্যে পরবতীর্ অংশ inversion অবস্থায় past tense এ আছে বিধায় ১ম অংশে went হয়েছে।",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২১",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch15-0229-17",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "Not until a monkey is several years old , --- to exhibit signs of independence from its mother.",
+   "options": [
+    "it begins",
+    "does it begin",
+    "and begin",
+    "beginning"
+   ],
+   "answer": "does it begin",
+   "explanation": "",
+   "source": "রাঃবিঃ ( আইন) ০৭-০৮, জাঃবিঃ (F-Law) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0229-18",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "Not until every single reporter had gone outside, --- his front door again.",
+   "options": [
+    "did Alan step",
+    "stepped Alan",
+    "Alan stepped",
+    "Alan did step"
+   ],
+   "answer": "did Alan step",
+   "explanation": "",
+   "source": "বঃশেঃরঃবিঃপ্রঃবিঃ (F) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0230-19",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "No sooner had the teacher --- the class than the students stood up.",
+   "options": [
+    "enter",
+    "entering",
+    "entered",
+    "was entering"
+   ],
+   "answer": "entered",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0230-21",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "--- will Mr. Millon be able to regain control over the company. (শুধুমাত্র কঠোর পরিশ্র ম দ্বারাই জনাব মিলন কোম্পানির আধিপত্য ফিরে পেতে পারে)",
+   "options": [
+    "With hard only work",
+    "In spite of his hard work",
+    "Only if works hardly",
+    "Only with hard work"
+   ],
+   "answer": "Only with hard work",
+   "explanation": "",
+   "source": "রাকার (কর্মকতার্, ২য় শ্রেণী)-১৫, ঢাঃবিঃ (A) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0230-22",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "---- did Babul/Kamal/Arthur realize that there was danger.",
+   "options": [
+    "Upon entering the store",
+    "When he had entered the store",
+    "When he entered the store",
+    "Only after entering the store"
+   ],
+   "answer": "Only after entering the store",
+   "explanation": "প্রশ্নের বাক্যটি inversion রূপেই করা আছে। তাই বাক্যটি শুদ্ধ করতে হবে। কারণ কোন বাক্য এমনিতেই inversion করা যাবে না। কোন না কোন যুি ক্ত থাকতে হবে। তাই এখানে only after + phrase দ্বারা inversion টি শুদ্ধ হয়েছে। Source:",
+   "source": "চঃবিঃ (B) ০৬-০৭, ১৩-১৪, ( B ১ ) ১২-১৩, ( H, H ২ ) ১২-১৩, ঢাঃ বিঃ (B) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0230-20",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "No sooner --- I shut the door, when the telephone rang.",
+   "options": [
+    "had",
+    "did",
+    "will",
+    "would"
+   ],
+   "answer": "had",
+   "explanation": "",
+   "source": "চঃবিঃ (D) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0230-25",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "Only then ---- what she meant. ( সে যা বলেছিলো তখোনি বুঝেছিলাম )",
+   "options": [
+    "I understand",
+    "did I understand",
+    "I was understood",
+    "I had understood"
+   ],
+   "answer": "did I understand",
+   "explanation": "",
+   "source": "কুঃবিঃ ২০১৮- ১৯ ইউনিট সি",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0230-28",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "--- that Nowin was able to retire early.",
+   "options": [
+    "So profitable her investment",
+    "So profitable her investment was",
+    "So profitable was her investment",
+    "her investment so profiting"
+   ],
+   "answer": "So profitable was her investment",
+   "explanation": "",
+   "source": "চঃবিঃ (C ২ ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0231-29",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "--- no circumstances should you leave your luggage unattended. (কোনো অবস্থাতেই কাউকে না রেখে মালপত্র ফেলে রেখে যাওয়া উটিত নয়)",
+   "options": [
+    "Under",
+    "At",
+    "On",
+    "Over"
+   ],
+   "answer": "Under",
+   "explanation": "",
+   "source": "চঃবিঃ (B ২-৮ ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0231-01",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "Coward শব্দটির adjective হচ্ছে-",
+   "options": [
+    "Cerocious",
+    "Coward",
+    "Cowardly",
+    "Cowardeous"
+   ],
+   "answer": "Cowardly",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0231-03",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "The adjective of “love” is-",
+   "options": [
+    "lovely",
+    "lovable",
+    "loved",
+    "lovingly , b"
+   ],
+   "answer": "lovely",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0231-30",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "Which of the following has an QR ত emphasis? েক",
+   "options": [
+    "The boat sank down. ােড",
+    "The earth moves round the sun. ি",
+    "Here comes Rafiq. ক করু",
+    "The boat sinks down. ন"
+   ],
+   "answer": "Here comes Rafiq. ক করু",
+   "explanation": "",
+   "source": "জঃবিঃ (D) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0231-31",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "When my friend arrived I was about to ---.",
+   "options": [
+    "be leaving",
+    "leave",
+    "left",
+    "go"
+   ],
+   "answer": "leave",
+   "explanation": "",
+   "source": "১০তম শিক্ষক নিবন্ধন-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0231-04",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "He is --- weak to move/walk. ( সে এতই দূর্বল যে চলতে পারে না )",
+   "options": [
+    "very",
+    "quiet",
+    "quite",
+    "too"
+   ],
+   "answer": "too",
+   "explanation": "",
+   "source": "জঃবিঃ (D) ০৯-১০, হাঃবিঃপ্রঃবিঃ ( C ) ১৪-১৫, বেসাম. বিমান কতৃর্. (ফায়ার লিডার) ১১ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0231-05",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "I usually get up early.",
+   "options": [
+    "noun",
+    "adjective",
+    "adverb",
+    "none of these"
+   ],
+   "answer": "adverb",
+   "explanation": "",
+   "source": "মাঃভাঃবিঃপ্রঃবিঃ (A) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch15-0231-06",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "I found out that Rahim did --- in the test. ( আমি বুঝলাম যে রহিম খারাপভাবে পরীক্ষা দিয়েছিল ) (জঃবিঃ ০৬-০৭, রাঃবিঃ (I) ১৭-১৮) -He did --- in the test.",
+   "options": [
+    "worse",
+    "bad",
+    "poor",
+    "badly"
+   ],
+   "answer": "badly",
+   "explanation": "",
+   "source": "রাঃবিঃ ( I) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২৩",
+   "confidence": "high"
+  }
+ ]
+}

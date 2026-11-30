@@ -1,0 +1,624 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch36",
+ "questions": [
+  {
+   "id": "expert-ch36-0518-01",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "As the sun ---, I decided to go out. ( যেহেতু সূর্য আলো দিচ্ছিল, আমি বাইরে যাওয়ার সিদ্ধান্ত নিয়েছিলাম)",
+   "options": [
+    "has shine",
+    "shine",
+    "shines",
+    "was shining"
+   ],
+   "answer": "was shining",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১০",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch36-0518-03",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "An intensive search was conducted by the detective to locate those criminals who -----.",
+   "options": [
+    "have had escaped .",
+    "had escaped",
+    "are escaping.",
+    "have been escaping."
+   ],
+   "answer": "had escaped",
+   "explanation": "",
+   "source": "২০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১০",
+   "confidence": "high",
+   "bcs": 20
+  },
+  {
+   "id": "expert-ch36-0518-04",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "He said that he --- the previous day. ( সে বরলো যে সে আগের দিন এসেছিল)",
+   "options": [
+    "has come",
+    "had come",
+    "came",
+    "arrived"
+   ],
+   "answer": "had come",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১০",
+   "confidence": "high",
+   "bcs": 29
+  },
+  {
+   "id": "expert-ch36-0519-01",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "Choose the correct sentence. ( সে মনে করে যে সে সিলেটের উদ্দেশ্যে রওনা হয়েছে)",
+   "options": [
+    "He thinks that she has left for Sylhet.",
+    "He thinks that she leaving for sylhet.",
+    "He thought that she is left for Sylhet.",
+    "He is thinking that she leaves for Sylhet ."
+   ],
+   "answer": "He thinks that she has left for Sylhet.",
+   "explanation": "অপশন b ভুল কারণ She- র পর",
+   "source": "ঢাঃবিঃ (C) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0519-02",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "Babies ---- when they are hungry.",
+   "options": [
+    "cry",
+    "cries",
+    "cried",
+    "are crying"
+   ],
+   "answer": "cry",
+   "explanation": "",
+   "source": "প্রতিরক্ষা মন্ত্রনা. মিলিটারি ইঞ্জি. সার্ভিসেসের স্টোরম্যান ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0519-06",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "As the sun ---, I decided to go out. ( যেহেতু সূর্য আলো দিচ্ছিল, আমি বাইরে যাওয়ার সিদ্ধান্ত নিয়েছিলাম)",
+   "options": [
+    "has shine",
+    "shine",
+    "shines",
+    "was shining"
+   ],
+   "answer": "was shining",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১১",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch36-0519-03",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "The novel that you --- is known to me.",
+   "options": [
+    "have finished",
+    "finished",
+    "had finished",
+    "finishing"
+   ],
+   "answer": "have finished",
+   "explanation": "যে উপন্যাসটি তুমি পড়েছে সেটি আমি দেখেছি। মূল বাক্য: The novel is known to me, that You have finished it.",
+   "source": "ঢাঃবিঃ অধিভুক্ত ৭ কলেজ (বিজ্ঞান অনুষদ) ২০১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0519-04",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "‘The small child does whatever his father------.",
+   "options": [
+    "was done",
+    "did",
+    "does",
+    "had done"
+   ],
+   "answer": "does",
+   "explanation": "ছোট শিশুটি তাই করে যা তার বাবা করে- এরূপ অর্থ প্রদান করতে উত্তর- does clause টি কোন কোন tense হতে পারে? টি present/past tense হতে পারে কিন্তু Use the right form -১৬, পরিসংখ্যান ব্যুরোর ডাটা এন্ট্রি অপারেটর-১৬, পাঃবিঃপঃবিঃ ( A) ১০- ] D would set Ans:b clause টি কোন কোন tense হতে পারে? অর্থানুসারে যেকোন past tense হতে পারে। Hints: main clause (I decided to go out) Past তাই অপর clause টিও past tense হবে। উত্তর হতে পারে এমন অপশন একটাই আছে( d )। [কত সহজ ব্যাপার অথচ না বুঝে অনেকেই সারাদিন চিন্তা করেও ভুল করে।]",
+   "source": "জাঃবিঃ (এইচ) ইউনিট (আইআইটি) ২০১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0520-07",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "An intensive search was conducted by the detective to locate those criminals who---.",
+   "options": [
+    "have had escaped .",
+    "had escaped.",
+    "are escaping.",
+    "have been escaping."
+   ],
+   "answer": "had escaped.",
+   "explanation": "",
+   "source": "২০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১২",
+   "confidence": "high",
+   "bcs": 20
+  },
+  {
+   "id": "expert-ch36-0520-08",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "I carried an umbrella in case --- ( আমি সাথে ছাতা নিয়েছিলাম যদি বৃষ্টি হত)",
+   "options": [
+    "it was raining",
+    "it rained",
+    "it rains",
+    "its raining"
+   ],
+   "answer": "it rained",
+   "explanation": "",
+   "source": "১৩তম শিক্ষক নিবন্ধন(২)-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0520-15",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "He thought that it is raining.",
+    "He thought that it will be raining.",
+    "He thought that it will rain.",
+    "He thought that it would rain."
+   ],
+   "answer": "He thought that it would rain.",
+   "explanation": "",
+   "source": "রাঃবিঃ (ব্যবস্থাপনা) ০৯-১০, রাজশাহী কৃষি উন্নয়ন ব্যাংক (সুপারভাইজার)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0520-11",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "He --- the ball so hard that it flew over the tree.",
+   "options": [
+    "hitted",
+    "hitting",
+    "hit",
+    "hits"
+   ],
+   "answer": "hit",
+   "explanation": "Subordinate clause টি past tense এ আছে বিধায় main clause টিও past tense হবে। আর hit এর past form- hit আবার past participle form- ও hit, তাই সঠিক উত্তর- c ।",
+   "source": "ঢাঃ বিঃ ( D) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0520-12",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "The babysitter --- awake until the child’s parent got home.",
+   "options": [
+    "remained",
+    "will remain",
+    "has remained",
+    "remains"
+   ],
+   "answer": "remained",
+   "explanation": "",
+   "source": "রাঃবিঃ (D- গ্র্রুপ-১) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0520-13",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "We asked him why he --- telephoned earlier.",
+   "options": [
+    "did not",
+    "has not",
+    "had not",
+    "would not"
+   ],
+   "answer": "had not",
+   "explanation": "",
+   "source": "Bangladesh Bank (AD) ০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0520-14",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "I knew that they --- horribly expensive.",
+   "options": [
+    "were",
+    "are",
+    "have been",
+    "had been"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "জাঃবিঃ (গানিতিক ও পদার্থ বিষয়ক অনুষদ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0520-16",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "He said that --- be unable to come. (Pubali Bank (SO)-13, জাঃবিঃ (C 1 ) ১৫-১৬) করু ন He said that he --- attend the class.",
+   "options": [
+    "will",
+    "may",
+    "would",
+    "wants"
+   ],
+   "answer": "would",
+   "explanation": "",
+   "source": "শিক্ষা প্রকৌ. অধি. (অফিস সহা.). NSI ( ওয়াচার কনস্টে. ) ১৭ Sep. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0521-17",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "He said that he (go) home the next day. (সে বলেছিলো সে পরবতীর্দিন আসতো/আসবে)",
+   "options": [
+    "will go",
+    "goes",
+    "has go",
+    "would go"
+   ],
+   "answer": "would go",
+   "explanation": "",
+   "source": "রাঃবিঃ (বি) (Business & IBA ) অবাণিজ্য- Set-১/২/৩, ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0521-18",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "The son asked his mother if he ---",
+   "options": [
+    "can go out",
+    "may go out",
+    "might go out",
+    "did go out"
+   ],
+   "answer": "might go out",
+   "explanation": "If এর পূর্ববতী clause টি past tense হওয়ার এর পরবর্তী clause টিও past tense এ হবে। May এর past form হলো might আর might এর পর verb এর base form বসে। সুতরাং শূন্যস্থানে might go out বসবে।",
+   "source": "আমদনি ও রাপ্তানি নিয়ন্ত্রকের দপ্তরের সাঁট - লিপিকার/মুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর, উচ্চ সহকারী ও অফিস সহকারী কাম কম্পিউটার অপারেটর - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0521-19",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "It seemed that -------. ( মনে হয়েছিল যে দিনটি কখনও শেষ হবে না)",
+   "options": [
+    "the day will never end.",
+    "the day would never end.",
+    "the day never ends.",
+    "the day never ended."
+   ],
+   "answer": "the day would never end.",
+   "explanation": "",
+   "source": "মাধ্যমিক স্কুল সহকারী শিক্ষক-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0521-20",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "He died so that he --- save the flag.",
+   "options": [
+    "was",
+    "did",
+    "could",
+    "can"
+   ],
+   "answer": "could",
+   "explanation": "যেহেতু so that- এর পূর্বে past tense ব্যবহৃত হয়েছে তাই এরপর can- এর past- could বসবে।",
+   "source": "বাংলাদেশ প্রতিযোগিতা কমিশনের বিভিন্ন পদ-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0521-25",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "He said that he --- the previous day. ( সে বরলো যে সে আগের দিন এসেছিল)",
+   "options": [
+    "has come",
+    "had come",
+    "came",
+    "arrived"
+   ],
+   "answer": "had come",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৩",
+   "confidence": "high",
+   "bcs": 29
+  },
+  {
+   "id": "expert-ch36-0521-21",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "She told that she (visit) London next month. Here the right form verb will be ---",
+   "options": [
+    "had",
+    "visited",
+    "would",
+    "visit"
+   ],
+   "answer": "visit",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণালয়ের/বিভাগের ব্যক্তিগত A visited B will visit কর্মকর্তা- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0521-22",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "He said that ---. ( সে বলল যে সে পাঁচটায় আসতে পারবে না)",
+   "options": [
+    "he will not come at five",
+    "he may not come at five",
+    "he could not come at five",
+    "he cannot come at five"
+   ],
+   "answer": "he could not come at five",
+   "explanation": "",
+   "source": "রাঃবিঃ (C১) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0521-23",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "Nobody knew that he --- face a crisis.",
+   "options": [
+    "would",
+    "can",
+    "will",
+    "ought to"
+   ],
+   "answer": "would",
+   "explanation": "শেষ উদাহরণে knew এর পর that উহ্য আছে।",
+   "source": "NBR এর সহকারী রাজস্ব কর্মকতার্-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0521-24",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "We hoped/ prayed that she --- able to return in time.",
+   "options": [
+    "will be",
+    "would be",
+    "can be",
+    "likely to be"
+   ],
+   "answer": "would be",
+   "explanation": "",
+   "source": "চঃবিঃ ( D ৩ ) ১৬-১৭, চঃবিঃ (B৭) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0521-26",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "The thief said that he was ashamed of what he ------. (চোরটি বলেছিল সে তার পূর্বের ক ি কাজের জন্য লজ্জিত) করু",
+   "options": [
+    "has done",
+    "did ন",
+    "had done",
+    "done"
+   ],
+   "answer": "had done",
+   "explanation": "পূর্ববতীর্ কাজের জন্য লজ্জিত সেজন্য কাজটি Past Perfect Tense এ হবে।",
+   "source": "বঃবিঃ (A) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0522-27",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "The accused person confessed that he -- -- the car. ( অভিযুক্ত ব্যক্তিটি স্বীকার করলো যে সে গাড়ীটি চুরি করেছে )",
+   "options": [
+    "stole",
+    "had stolen",
+    "would stole",
+    "stolen"
+   ],
+   "answer": "had stolen",
+   "explanation": "",
+   "source": "স্বরাষ্ট্র মন্ত্রণালয়ের মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তরের উপ-পরিদর্শক - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0522-30",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "I thought that I --- her before. ( আমি ভেবেছিলাম আমি আগে তাকে দেখেছিলাম)",
+   "options": [
+    "have seen",
+    "had seen",
+    "saw",
+    "should see"
+   ],
+   "answer": "had seen",
+   "explanation": "",
+   "source": "NSI ( কম্পি. অপা.) ০৩ এপ্রিল ২১, বঃবিঃ (A) ১৩ -১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0522-31",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "I thought that the grass --- cutting. ( আমি ভেবেছিলাম যে ঘাস কাটার দরকার হয়েছিল )",
+   "options": [
+    "needed",
+    "needs",
+    "need",
+    "had needed"
+   ],
+   "answer": "had needed",
+   "explanation": "",
+   "source": "জঃবিঃ (C) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0522-32",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "He told me that he --- in Khulna in the previous year.",
+   "options": [
+    "had been working",
+    "has been working",
+    "has worked",
+    "was working"
+   ],
+   "answer": "had been working",
+   "explanation": "previous year আছে বিধায় বাক্যটি past perfect continuous tense হবে। that এর পরবতীর্ clause টি Present Ind. হয়? এর পরবতীর্ clause টিতে চিরন্তন সত্য বুঝালে clause টি Present Ind. হবে। চিরন্তন সত্য বাক্য ) Rupa said that she )",
+   "source": "ঢাঃবিঃ (C) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0523-36",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "I am tired. I (go) --- to bed now. Good night. ( আমি ক্লান্ত। (সুতরাং) আমি এখন ঘুমাতে যাচ্ছি )",
+   "options": [
+    "will go",
+    "am going",
+    "go",
+    "going"
+   ],
+   "answer": "am going",
+   "explanation": "",
+   "source": "কুঃবিঃ (B) ১৫-১৬ , সমাজ অধিদপ্তরের অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0523-38",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "I’m a teacher. I --- a teacher for 12 years. ( আমি শিক্ষক। ১২ বছর ধরে শিক্ষকতা করছি )",
+   "options": [
+    "was",
+    "have been",
+    "am",
+    "am being"
+   ],
+   "answer": "have been",
+   "explanation": "",
+   "source": "ইঃবিঃ © ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0523-42",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "The test is going on. We --- any problems.",
+   "options": [
+    "didn’t have",
+    "haven’t had",
+    "might have",
+    "couldn’t have"
+   ],
+   "answer": "haven’t had",
+   "explanation": "পরীক্ষা চলছে; সুতরাং আমাদের কোন সমস্যা",
+   "source": "ঢাঃবিঃ (B) ০৭-০৮, জাঃবিঃ ( ঙ) ১০-১১, কুঃবিঃ (A) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0523-44",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "The man waiting to take the list was nervous. He --- it before.",
+   "options": [
+    "hasn’t taken",
+    "didn’t took",
+    "wasn’t taking",
+    "hadn’t taken"
+   ],
+   "answer": "hadn’t taken",
+   "explanation": "",
+   "source": "চঃবিঃ (B১) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0523-41",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "My car is in the garage. It ------------.",
+   "options": [
+    "is being repaired",
+    "is repairing",
+    "have been repaired",
+    "repaired"
+   ],
+   "answer": "is being repaired",
+   "explanation": "এখানে it/car বাক্যের passive কর্তা তাই present continuous tense এর passive: am/is/are + being + V 3 হবে। সুতরাং উত্তর- a; হলে ২য় বাক্যটি কোন কোন tense হয়? present continuous বা present perfect হতে ছিলো না। এরূপ যৌক্তিকতায় উত্তর haven’t had;",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ সি ইউনিট ২০১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch36-0523-43",
+   "subject": "English Language & Literature",
+   "topic": "Sequence of Tense",
+   "question": "The dog is barking. It --- a terrible noise. (Select the best option.)",
+   "options": [
+    "makes",
+    "made",
+    "is making",
+    "has made"
+   ],
+   "answer": "is making",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৫",
+   "confidence": "high"
+  }
+ ]
+}

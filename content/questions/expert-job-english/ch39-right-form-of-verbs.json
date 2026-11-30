@@ -1,0 +1,2747 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch39",
+ "questions": [
+  {
+   "id": "expert-ch39-0545-01",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "The boy from the village said, “I --- starve than beg. ”",
+   "options": [
+    "better",
+    "rather",
+    "would rather",
+    "would better"
+   ],
+   "answer": "would rather",
+   "explanation": "",
+   "source": "১৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৭",
+   "confidence": "high",
+   "bcs": 13
+  },
+  {
+   "id": "expert-ch39-0545-02",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Travelers --- their reservations well in advance if they want to fly during the Eid holidays.",
+   "options": [
+    "had better to get",
+    "had to get better",
+    "had better get",
+    "had better got"
+   ],
+   "answer": "had better get",
+   "explanation": "",
+   "source": "১৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৭",
+   "confidence": "high",
+   "bcs": 18
+  },
+  {
+   "id": "expert-ch39-0545-03",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "He watched the boat --- down water. ( সে একটি নৌকা পানির নিচে ডুবে যেতে দেখল )",
+   "options": [
+    "to float",
+    "floating",
+    "was floating",
+    "had loating"
+   ],
+   "answer": "floating",
+   "explanation": "see ( দেখা ), hear ( শোনা ), feel ( অনুভব করা ), like ( পছন্দ করা ), smell ( ঘ্রাণ নেওয়া ), watch ( দৃষ্টি দিয়ে দেখা ), catch ( ধরা ), find, leave, notice, meet, imagine, remember ইত্যাদি verb + object + present participle/ (V 1 +ing) বসে। Preposition + Object থেকে ১টি প্রশ্ন",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৭",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch39-0545-04",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "He gave up --- football when he got married.",
+   "options": [
+    "to play",
+    "of playing",
+    "play",
+    "playing"
+   ],
+   "answer": "playing",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৭",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch39-0545-05",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I do not mind --- with the cooking but I am not going to washes the dishes.",
+   "options": [
+    "to help",
+    "help",
+    "helping",
+    "for helping"
+   ],
+   "answer": "helping",
+   "explanation": "Mind, will you mind, Would you mind, could not help ( কোন কিছু না করে পারলাম না ), cannot help, feel like( কিছু করার ইচ্ছা ), prefer, ইত্যাদির পরে gerund (v 1 +ing) হয়। to have (been) + V 3 থেকে ১টি প্রশ্ন",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৭",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch39-0545-07",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I forbade him from going.",
+    "I forbade him going.",
+    "I forbade him to go.",
+    "I forbade him not to go."
+   ],
+   "answer": "I forbade him from going.",
+   "explanation": "এই প্রশ্নটির উত্তর নিয়ে ভিন্ন ভিন্ন মতামত আছে। চূড়ান্ত সিদ্ধান্ত হলো অর্থগত ও নিয়মানুসারে a/c দুটোই সঠিক। তবে পরীক্ষার হলে হুবহু কমন পড়লে আপনি অপশন C I forbade him to go কে উত্তর করবেন।",
+   "source": "১৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৭",
+   "confidence": "high",
+   "bcs": 16
+  },
+  {
+   "id": "expert-ch39-0546-08",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "He advised me --- smoking.",
+   "options": [
+    "giving up",
+    "to give up",
+    "in giving up",
+    "from giving up"
+   ],
+   "answer": "to give up",
+   "explanation": "",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৮",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch39-0546-10",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "It is time (do) the work. ( কাজ করার এটাই উপযুক্ত সময় )",
+   "options": [
+    "did",
+    "doing",
+    "does",
+    "to do"
+   ],
+   "answer": "to do",
+   "explanation": "",
+   "source": "১৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৮",
+   "confidence": "high",
+   "bcs": 13
+  },
+  {
+   "id": "expert-ch39-0546-11",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Fill in the blank. If I --- a king! ( আমি যদি রাজা হতাম )",
+   "options": [
+    "am",
+    "was",
+    "were",
+    "shall be"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৮",
+   "confidence": "high",
+   "bcs": 34
+  },
+  {
+   "id": "expert-ch39-0546-12",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "The speaker failed to make the audience --- to him patiently.",
+   "options": [
+    "to listen",
+    "listen",
+    "listened",
+    "listening"
+   ],
+   "answer": "listen",
+   "explanation": "",
+   "source": "১৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৮",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch39-0546-14",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Choose the correct sentence-",
+   "options": [
+    "A few of the three boys got a prize",
+    "Each of the three boys got a prize",
+    "Every of the three boys got a prize",
+    "All of the three boys got a prize"
+   ],
+   "answer": "Each of the three boys got a prize",
+   "explanation": "",
+   "source": "১০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0548-01",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "No man can --- alone.",
+   "options": [
+    "live",
+    "lives",
+    "living",
+    "lived"
+   ],
+   "answer": "live",
+   "explanation": "",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রণালয়ের উপ-সহকারী প্রকৌশলী (সিভিল)-১৯, সহকারী উপ- খাদ্যপরিদর্শক-১২, সহকারী পরিবার পরিকল্পনা অফিসার-১৬, সিনিয়র স্টাফ নার্স-১৬, জনশক্তি, কর্মসংস্থান বু্যরোর ইন্সট্রাক্টর-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0548-02",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "It is raining, You need not --- today.",
+   "options": [
+    "go",
+    "going",
+    "to go",
+    "to be going"
+   ],
+   "answer": "go",
+   "explanation": "",
+   "source": "কুঃবিঃ (B) ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0548-03",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Travelers --- their reservations well in advance if they want to fly during the Eid holidays.",
+   "options": [
+    "had better to get",
+    "had to get better",
+    "had better get",
+    "had better got"
+   ],
+   "answer": "had better get",
+   "explanation": "",
+   "source": "১৮, ৩২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪০",
+   "confidence": "high",
+   "bcs": 32
+  },
+  {
+   "id": "expert-ch39-0548-04",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "The boy from the village said, “I --- starve than beg. ”",
+   "options": [
+    "better",
+    "rather",
+    "would rather",
+    "would better"
+   ],
+   "answer": "would rather",
+   "explanation": "",
+   "source": "১৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪০",
+   "confidence": "high",
+   "bcs": 13
+  },
+  {
+   "id": "expert-ch39-0548-05",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "He said I had better --- them.",
+   "options": [
+    "to tell",
+    "telling",
+    "would tell",
+    "tell"
+   ],
+   "answer": "tell",
+   "explanation": "",
+   "source": "ইঃবিঃ (বি) সেট-ক , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0548-06",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "We had better --- the schedule of the exam.",
+   "options": [
+    "to check",
+    "check",
+    "checking",
+    "checked"
+   ],
+   "answer": "check",
+   "explanation": "",
+   "source": "কন্ট্রোলার জেনা. ডিফেন্স ফাইন্যান্স-এর অধীন অডিটর-১৭, জঃবিঃ (D) ১২-১৩, ঢাঃবিঃ ( D) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0548-07",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I would rather --- coffee than tea.",
+   "options": [
+    "with have",
+    "have",
+    "had",
+    "to have"
+   ],
+   "answer": "have",
+   "explanation": "এই বাক্যে would rather এর পর have নিজেই main verb এর base form আকারে আছে।",
+   "source": "মাধ্যমিক ও উচ্চ মাধ্যমিক অধিদপ্তরের প্রদর্শক-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0548-08",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "She ought not --- him but she did. ( তার তাকে বলা উচিত ছিল না কিন্তু সে বলেছিল)",
+   "options": [
+    "to have told",
+    "to tell",
+    "to be telling",
+    "to be told"
+   ],
+   "answer": "to have told",
+   "explanation": "",
+   "source": "চঃবিঃ (E) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0548-09",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Everyone should --- the truth .",
+   "options": [
+    "to speak",
+    "speak",
+    "spoken",
+    "speaking"
+   ],
+   "answer": "speak",
+   "explanation": "",
+   "source": "স্বাস্থ্য ও পরি. মন্ত্রণা. নার্সিং সেবা অধিদপ্তরের মিডওয়াইফ -২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0548-10",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "You had better --- a doctor.",
+   "options": [
+    "to see",
+    "see",
+    "saw",
+    "seen"
+   ],
+   "answer": "see",
+   "explanation": "",
+   "source": "১০ম শিক্ষক নিবন্ধন-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0549-16",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I would rather that she ---- English fluently and impressively.",
+   "options": [
+    "speaks",
+    "doesn’t speak",
+    "has spoken",
+    "speak"
+   ],
+   "answer": "speak",
+   "explanation": "",
+   "source": "চঃবিঃ (ডি১) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0549-17",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I would rather that you ---. ( আমি চাই তুমি এই বইটি কিনো )",
+   "options": [
+    "bought this book",
+    "buy this book",
+    "should buy this book",
+    "to buy this book"
+   ],
+   "answer": "bought this book",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (F , অবাণিজ্য) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0549-14",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "To check for acidity one had better --- litmus paper.",
+   "options": [
+    "use",
+    "using",
+    "to use",
+    "useful"
+   ],
+   "answer": "use",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (A) ১৫-১৬, ইঃবিঃ (H) ১৭-১৮ Source: BARRON’S TOEFL, P-৮৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0549-18",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "He would rather that you --- tomorrow. করু ন",
+   "options": [
+    "come",
+    "will come",
+    "came",
+    "should come"
+   ],
+   "answer": "come",
+   "explanation": "বাক্যে tomorrow থাকায় present tense কে অগ্রাধিকার দিতে হবে বিধায় উত্তর- a",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (F , বাণিজ্য) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0549-19",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "--- that I could be a young man again!",
+   "options": [
+    "Were",
+    "Had",
+    "Might",
+    "Would"
+   ],
+   "answer": "Would",
+   "explanation": "",
+   "source": "চঃবিঃ ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0550-21",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "The right form of verb (to say) is used in which of the following sentence",
+   "options": [
+    "I heard him saying this.",
+    "I heard him to say this.",
+    "I heard him said this.",
+    "I heard him to have said this."
+   ],
+   "answer": "I heard him saying this.",
+   "explanation": "",
+   "source": "Medical. ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0550-22",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "He watched the boat --- down water. ( সে একটি নৌকা পানির নিচে ডুবে যেতে দেখল )",
+   "options": [
+    "to float",
+    "floating",
+    "was floating",
+    "had floating"
+   ],
+   "answer": "floating",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪২",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch39-0550-24",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I heard the baby --- for his/its food. ( আমি শিশুটিকে তার খাবারের জন্য কাঁদতে শুনলাম )",
+   "options": [
+    "cry",
+    "was crying",
+    "crying",
+    "cried"
+   ],
+   "answer": "crying",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক-৯৩, জাঃকঃকাঃনঃইঃবিঃ ( BBA ) ১২-১৩, কুঃবিঃ (A) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0550-25",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "The driver saw a minor boy --- helpless sitting on the rail line.",
+   "options": [
+    "cry",
+    "was crying",
+    "crying",
+    "cried"
+   ],
+   "answer": "crying",
+   "explanation": "",
+   "source": "শাঃবিঃপ্রঃবিঃ (খ) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0550-26",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "He watched you (to go) away .",
+   "options": [
+    "went",
+    "gone",
+    "going",
+    "are going"
+   ],
+   "answer": "going",
+   "explanation": "",
+   "source": "প্রতিরক্ষা মন্ত্রণালয়ের জরিপ অধিদপ্তরের সহকারী সুপারিনটেনডেন্ট-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0550-27",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Did you see her --- towards you?",
+   "options": [
+    "to come",
+    "coming",
+    "was coming",
+    "came"
+   ],
+   "answer": "coming",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণা./ বিভাগ/অধি. ব্যক্তিগত কর্মকর্তা (সাধারণ)-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0550-28",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Which of the following sentences is correct.",
+   "options": [
+    "I saw him enter the room.",
+    "I saw him entering the room.",
+    "I saw him to enter the room.",
+    "None of the above"
+   ],
+   "answer": "I saw him entering the room.",
+   "explanation": "",
+   "source": "অর্থ মন্ত্রণালয়ে অফিস সহকারী-১১, বাংলাদেশ টারিফ কমিশনে গবেষণা কর্মকতার্-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0550-29",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "We met a girl --- a basket of flowers.",
+   "options": [
+    "carries",
+    "to carry",
+    "carrying",
+    "to have carried"
+   ],
+   "answer": "carrying",
+   "explanation": "",
+   "source": "পিএসসি সচিবালয়ে সহকারী সচিব-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0550-30",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "As I reached home , I saw my sister --- for help.",
+   "options": [
+    "to shout",
+    "shouting",
+    "shouted",
+    "shout"
+   ],
+   "answer": "shouting",
+   "explanation": "",
+   "source": "ন্যাশনাল ব্যাংক (প্রবশনারি অফিসার) ১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0550-31",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I saw a girl --- in the pool.",
+   "options": [
+    "to swim",
+    "swim",
+    "swimming",
+    "to bathe"
+   ],
+   "answer": "swimming",
+   "explanation": "",
+   "source": "স্থানীয় সরকার, পল্লী উন্নয়ন ও সমবায় মন্ত্রণালয়ের সহকারী প্রকৌশলী (সিভিল)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0550-32",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I saw him (to go) up the hill.",
+   "options": [
+    "going",
+    "gone",
+    "went",
+    "having gone"
+   ],
+   "answer": "going",
+   "explanation": "",
+   "source": "মাদ্রাসা শিক্ষা অধি. (স্টোর কিপার) ১৯ জুন ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0550-33",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I heard him (to say) so. Identify the correct one.",
+   "options": [
+    "I heard him saying so.",
+    "I heard him says so.",
+    "I heard him say so.",
+    "I heard him so saying."
+   ],
+   "answer": "I heard him saying so.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮ , Medical- ৯৪-৯৫, ১২-১৩, স্ট্যান্ডার্ড ব্যাংক ১২, জাঃবিঃ (E) ১৩-১৪, রাঃবিঃ (D) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0550-34",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Don’t let the teacher catch you ---.",
+   "options": [
+    "cheat",
+    "cheating",
+    "cheats",
+    "to cheat"
+   ],
+   "answer": "cheating",
+   "explanation": "",
+   "source": "জঃবিঃ (C) ১০-১১, (চঃভেঃএ্যঃবিঃবিঃ ) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0550-35",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Choose the appropriate word. I saw the tree --- down.",
+   "options": [
+    "To fall",
+    "felling",
+    "falling",
+    "fallen"
+   ],
+   "answer": "falling",
+   "explanation": "",
+   "source": "মাধ্যমিক সহকারী শিক্ষক-০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0550-36",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I saw a man --- on a rope.",
+   "options": [
+    "was walking",
+    "to walk",
+    "walking",
+    "do walking"
+   ],
+   "answer": "walking",
+   "explanation": "",
+   "source": "চঃবিঃ ( ঘ) ০৮-০৯, ( I) ১২-১৩, জাঃবিঃ (A) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0551-38",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "The play --- over , we left the field. ( খেলা শেষ হলে আমরা মাঠ ত্যাগ করলাম)",
+   "options": [
+    "is",
+    "being",
+    "was",
+    "were"
+   ],
+   "answer": "being",
+   "explanation": "",
+   "source": "রাঃবিঃ (A জোড়) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0551-39",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "The sun --- set , the cheering crowd home.",
+   "options": [
+    "had",
+    "having",
+    "has",
+    "was"
+   ],
+   "answer": "having",
+   "explanation": "",
+   "source": "চঃবিঃ (B১) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0551-40",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "--- the letter to night , he will post in tomorrow.",
+   "options": [
+    "To finish",
+    "Finishing",
+    "Finish",
+    "Finished"
+   ],
+   "answer": "Finishing",
+   "explanation": "",
+   "source": "PSC-০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0551-44",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "He/ Rana gave up --- football when he got married.",
+   "options": [
+    "to play",
+    "of playing",
+    "play",
+    "playing"
+   ],
+   "answer": "playing",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৩",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch39-0551-45",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "While (walk) in the morning. I saw them playing.",
+   "options": [
+    "walk",
+    "walked",
+    "walking",
+    "walks"
+   ],
+   "answer": "walking",
+   "explanation": "",
+   "source": "NSI ( ফিল্ড অফি.) ০৮ নভে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0551-46",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "He kept on (sing) as passed.",
+   "options": [
+    "singing",
+    "to sing",
+    "to have sung",
+    "sang"
+   ],
+   "answer": "singing",
+   "explanation": "",
+   "source": "৭ম প্রভাষক নিবন্ধন-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0551-47",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Mr. Rakib went away (to leave) --- me alone.",
+   "options": [
+    "left",
+    "leaving",
+    "leave",
+    "have left"
+   ],
+   "answer": "leaving",
+   "explanation": "",
+   "source": "খুঃবিঃ (BBA) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0551-43",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "The beggar was found --- at the door. ( ভিক্ষুককে দরজার সামনে পাওযা গেল )",
+   "options": [
+    "stands",
+    "standing",
+    "stood",
+    "stand"
+   ],
+   "answer": "standing",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0551-48",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I like --- carefully about things before -- - a decision.",
+   "options": [
+    "to think, making",
+    "thinking, make",
+    "to think, make",
+    "think, make"
+   ],
+   "answer": "to think, making",
+   "explanation": "",
+   "source": "রাঃবিঃ (D-even/ অ-বাণিজ্য ), ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0551-49",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "He worked instead of ---.",
+   "options": [
+    "having played",
+    "play",
+    "played",
+    "playing"
+   ],
+   "answer": "playing",
+   "explanation": "",
+   "source": "পাসপোর্ট ও ইমিগ্রেশন অধিদপ্তর-০৭, চঃবিঃ ( B ২ ) ১২-১৩, রাঃবিঃ ( Law ) ০৭-০৮,( E -জোড়)১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0551-51",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "It has been raining and I am sure it will go --- all afternoon as well.",
+   "options": [
+    "on rain",
+    "on to rain",
+    "on raining",
+    "raining"
+   ],
+   "answer": "on raining",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ০২-০৩, রাঃবিঃ ( আইন ০৩-০৪, কারিগরী শিক্ষা দপ্তরের অধীনে ইনস্ট্রঠক্টর (নন-টেক)-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0552-52",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "She is fond of --- to music. (সে গান শুনতে আসক্ত)",
+   "options": [
+    "listen",
+    "listens",
+    "listening",
+    "listened"
+   ],
+   "answer": "listening",
+   "explanation": "",
+   "source": "জনপ্রশাসন মন্ত্রণালয়ের ব্যক্তিগত কর্মকর্তা-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0552-53",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "My father never approved of ------- a foreigner.",
+   "options": [
+    "her to marry",
+    "her marrying",
+    "she marrying",
+    "she to marry"
+   ],
+   "answer": "her marrying",
+   "explanation": "",
+   "source": "সমাজ কল্যাণ মন্ত্রণালয়ের সমাজসেবা অফিসার-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0552-56",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Rubel/My friend is looking forward to - -- to America/London.",
+   "options": [
+    "goes",
+    "go",
+    "going",
+    "have gone"
+   ],
+   "answer": "going",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ (C) ১৪-১৫, মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তরে উপ-পরিদর্শক-১৮, ঢাঃবিঃ অধিভুক্ত ৭ কলেজ (বিজ্ঞান অনুষদ) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0552-57",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Alice went to market with a view to (to purchase) a dress.",
+   "options": [
+    "purchase",
+    "purchased",
+    "purchases",
+    "purchasing"
+   ],
+   "answer": "purchasing",
+   "explanation": "",
+   "source": "১৪তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল/সমপযার্য়)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0552-58",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I look forward to ---. ( শীঘ্রই তোমার সাথে সাক্ষাতের প্রতিক্ষায় আছি)",
+   "options": [
+    "meet you soon",
+    "meeting you soon",
+    "have met you soon",
+    "be meeting you soon"
+   ],
+   "answer": "meeting you soon",
+   "explanation": "",
+   "source": "৮ম বিজেএস (সহকারী জজ) -১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0552-54",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "There are many ways of --- nervous breakdown.",
+   "options": [
+    "overcoming",
+    "overcome",
+    "to overcome",
+    "over coming"
+   ],
+   "answer": "overcoming",
+   "explanation": "",
+   "source": "বঃবিঃ (B) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0552-55",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "‘The engineer insists on --- good materials.’",
+   "options": [
+    "use",
+    "using",
+    "to use",
+    "the use"
+   ],
+   "answer": "using",
+   "explanation": "",
+   "source": "ডাক অধিদপ্তরের বিল্ডিং ওভারশিয়ার-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0552-59",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "He/I went to the market with a view to - ----- a pen/a book.",
+   "options": [
+    "buy",
+    "buying",
+    "being bought",
+    "bought"
+   ],
+   "answer": "buying",
+   "explanation": "",
+   "source": "সহকারী পরিচালক, গণমাধ্যম ইনিস্টিটিউটের সহকারী পরিচালক-০৩ , বিমান বাংলাদেশ এয়ারলাইন্স লি. গ্রাউন্ড সার্ভিস অ্যাসিসটেন্ট - ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0552-60",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I am looking forward --- you.",
+   "options": [
+    "to seeing",
+    "seeing",
+    "to see",
+    "to have seen"
+   ],
+   "answer": "to seeing",
+   "explanation": "সাধারণত infinitive ‘to’ এর পর verb এর present form ব্যবহৃত হয়। কিন্তু ‘with a view to’ forward to’ প্রভৃতি ক্ষেত্রে ব্যতিক্রম দেখা যায়। এসব ক্ষেত্রে preposition ‘to’ এর পর ‘verb + ing’ form ব্যবহৃত হয়। এ নিয়ম অনুসারে ‘ক’ উত্তরটি সঠিক।",
+   "source": "NSI- এর ফিল্ড অফিসার-১৭, খুঃবিঃ ১১-১২, ইঃবিঃ ( A & H ) ১৪-১৫, SESDP এর থানা মাধ্যমিক শিক্ষা কর্মকর্তা-১৫, কারিগরি শিক্ষা অধি. (বিভিন্ন পদ) ২০ আগস্ট ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0553-61",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I had committed myself to --- it when I sent for a rifle.",
+   "options": [
+    "do",
+    "doing",
+    "be done",
+    "have done"
+   ],
+   "answer": "doing",
+   "explanation": "",
+   "source": "মাধ্যমিক সহকারী প্রধান শিক্ষক-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0553-62",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I am looking forward to --- you.",
+   "options": [
+    "seeing",
+    "see",
+    "saw",
+    "sees"
+   ],
+   "answer": "seeing",
+   "explanation": "",
+   "source": "খাদ্য অধি. (উপ-পরিদর্শক)- ১৯ নভে. ২১, ঢাঃবিঃ ( C ) ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0553-63",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Tawfiq went to library with a view to -- ---.",
+   "options": [
+    "read a book",
+    "reads a book",
+    "reading a book",
+    "buy some books"
+   ],
+   "answer": "reading a book",
+   "explanation": "",
+   "source": "১২ তম বেস. শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0553-70",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I came to England --- English. ( আমি ইংরেজি শিখতে লন্ডনে আসলাম)",
+   "options": [
+    "for to learn",
+    "for learn",
+    "to learn",
+    "to learning"
+   ],
+   "answer": "to learn",
+   "explanation": "",
+   "source": "বঃবিঃ ( C ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0553-71",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I went back to work (close) the door. Hints: আমি দরজা বন্ধ করিয়া/ বন্ধ করে কাজে ফেরত গেলাম)",
+   "options": [
+    "closing",
+    "by closed",
+    "closed",
+    "to close"
+   ],
+   "answer": "closing",
+   "explanation": "",
+   "source": "রাঃবিঃ (মার্কেটিং) ০৭-০৮, ( I , চারুকলা) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0553-66",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I look forward to ----. ( তোমার কাছ থেকে দ্র্রুত শোনার প্রতিক্ষা করছি )",
+   "options": [
+    "hear for you soon",
+    "hearing from you soon",
+    "see you soon",
+    "have heard from you soon"
+   ],
+   "answer": "hearing from you soon",
+   "explanation": "",
+   "source": "পোস্টমাস্টার জেনারেল/পোস্টাল অপারেটর-১৬, বিভিন্ন মন্ত্রণালয়ের/ বিভাগের/অধিদপ্তরের প্রশাসনিক কর্মকর্তা (সাধারণ) - ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0553-69",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Fill in the blank: I look forward to--- from you/in no time.",
+   "options": [
+    "hear",
+    "hearing",
+    "heard",
+    "have heard"
+   ],
+   "answer": "hearing",
+   "explanation": "",
+   "source": "জাতীয় বিশ্বঃ (ব্যবসায় শিক্ষা) ১৩- ১৪, চঃবিঃ (G) ১৬-১৭, রাঃবিঃ ( K) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0553-72",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I lay for sometime --- the clouds in the ন sky. ( আকাশে মেঘ দেখিয়া কিছু সময় থাকলাম )",
+   "options": [
+    "watch",
+    "watching",
+    "watched",
+    "see"
+   ],
+   "answer": "watching",
+   "explanation": "",
+   "source": "চঃবিঃ (G) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0553-73",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I went to shop --- a newspaper/a book.",
+   "options": [
+    "for buying",
+    "for buy",
+    "to buy",
+    "buying"
+   ],
+   "answer": "to buy",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ৯৮-৯৯, রাঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0554-74",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "--- as fast as she could, she managed to arrive on time. ( যত দ্র্রুত সম্ভব গাড়ি চালিয়ে, সে নির্দিষ্ট সময়ে পেঁৗছানোর ব্যবস্থা করলো )",
+   "options": [
+    "being driver",
+    "driver",
+    "having driving",
+    "driving"
+   ],
+   "answer": "driving",
+   "explanation": "",
+   "source": "গণপূর্ত অধি. উপ-সহ. প্রকৌ. ও ড্রাফটসম্যান/ সিভিল-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0554-76",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "She was used to --- the poor.",
+   "options": [
+    "help",
+    "helped",
+    "helping",
+    "to help"
+   ],
+   "answer": "helping",
+   "explanation": "",
+   "source": "১৬তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা(স্কুল পর্যায়)- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0554-78",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "When I was young, I used to -- stamps. ( যখন আমি যুবক ছিলাম, আমি স্টাম্প সংগ্রহ করতাম )",
+   "options": [
+    "collecting",
+    "collected",
+    "collect",
+    "collects"
+   ],
+   "answer": "collect",
+   "explanation": "",
+   "source": "জঃবিঃ (D) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0554-79",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "People--airplanes now-a-days .",
+   "options": [
+    "used to see",
+    "were used to seeing",
+    "used to seeing",
+    "are used to seeing"
+   ],
+   "answer": "are used to seeing",
+   "explanation": "বর্তমানের অভ্যাস বোঝাতে am/is/are+ used to ব্যবহার করা হয়। অতীতের অভ্যাস বোঝাতে was/ were+ used to / শুধু used to ব্যবহার করা হয়। বাক্যে now-a-days phrase টি বর্তমান সময়কে নির্দেশ করে বিধায় উত্তর- d ।",
+   "source": "চঃবিঃ (R) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0554-80",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Very few of us --- long distance .",
+   "options": [
+    "used to walking",
+    "are used to walk",
+    "are used to walking",
+    "used to walk"
+   ],
+   "answer": "are used to walking",
+   "explanation": "",
+   "source": "চঃবিঃ (D) ১১-১২, চঃবিঃ (D ৩ ) ১৬-১৭, ইঃবিঃ ( B) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0554-81",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "He was used to --- (smoke) in his youth.",
+   "options": [
+    "smoke",
+    "smoked",
+    "smoking",
+    "have smoked"
+   ],
+   "answer": "smoking",
+   "explanation": "",
+   "source": "পাঃবিঃপ্রঃবিঃ (C -বিজ্ঞান ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0554-82",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I am not used to --- at this time of the day.",
+   "options": [
+    "walking",
+    "walk",
+    "walked",
+    "have walked"
+   ],
+   "answer": "walking",
+   "explanation": "",
+   "source": "কর্মসংস্থান ও প্রশিক্ষণ বু্যরোর উপ-পরিচালক-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0554-83",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "It is difficult to got used --- outdoors after having a comfortable bed to lie on.",
+   "options": [
+    "to have slept",
+    "to sleep",
+    "having slept",
+    "to sleeping"
+   ],
+   "answer": "to sleeping",
+   "explanation": "",
+   "source": "চঃবিঃ (H১) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0554-84",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "You will soon get used to – in such an environment. ( তুমি শীঘ্রই এমন পরিবেশে কাজ করতে অভ্যস্ত হয়ে যাবে)",
+   "options": [
+    "work",
+    "working",
+    "have worked",
+    "be working"
+   ],
+   "answer": "working",
+   "explanation": "",
+   "source": "ডাচ বাংলা ব্যাংক-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0555-85",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I have finished (to read) the book.",
+   "options": [
+    "I have finished read the book.",
+    "I have been finished reading the book.",
+    "I have finished reading the book.",
+    "I finished reading the book."
+   ],
+   "answer": "I have finished reading the book.",
+   "explanation": "",
+   "source": "প্রাক- প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (যমুনা)-১৩, সমাজকল্যাণ মন্ত্রণালয়ের অধীন উপজেলা সমাজসেবা অফিসার-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0555-86",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I prefer --- what I like ever thought it -- ---- not having much money.",
+   "options": [
+    "to doing , mean",
+    "doing , mean",
+    "to do , may",
+    "doing , means"
+   ],
+   "answer": "doing , means",
+   "explanation": "",
+   "source": "সোনালী ব্যাংক - ১৩, ঢাঃবিঃ (B) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0555-87",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "The teacher asked the boys to stop ----.",
+   "options": [
+    "to write",
+    "for write",
+    "writing",
+    "write"
+   ],
+   "answer": "writing",
+   "explanation": "",
+   "source": "বাংলাদেশ রেলওয়ের উপ-সহকারী প্রকৌশলী-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0555-88",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "My uncle considered --- his business , when it was running really low.",
+   "options": [
+    "sell",
+    "selling",
+    "to sell",
+    "to be selling"
+   ],
+   "answer": "selling",
+   "explanation": "",
+   "source": "বাখরাবাদ গ্যাস ডিসট্রিবিউশন কোম্পানি লি. (সহকারী ম্যানেজার, জেনারেল) -১৭, বাংলাদেশ টু্যরিজম বোর্ড (হিসাবরক্ষক)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0555-90",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "As he owed me money, he tried to avoid ---- me . ( যেহেতু সে আমার কাছে ঋণি, তাই সে আমাকে এড়িয়ে চলতে চেষ্টা করছিলো )",
+   "options": [
+    "meet",
+    "to meet",
+    "meeting",
+    "be meeting"
+   ],
+   "answer": "meeting",
+   "explanation": "",
+   "source": "শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের অধীন শ্রম পরিদপ্তরের প্রভাষক, শিল্প সম্পর্ক শিক্ষায়ন -০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0555-91",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I don’t enjoy --- very much.",
+   "options": [
+    "to drive",
+    "drive",
+    "driving",
+    "to be driving"
+   ],
+   "answer": "driving",
+   "explanation": "",
+   "source": "সহকারী সচিব, ড্র্াফটিং (আইন মন্ত্রণালয়) -০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0555-92",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Shayla finished --- homework.",
+   "options": [
+    "written",
+    "write",
+    "to write",
+    "writing"
+   ],
+   "answer": "writing",
+   "explanation": "",
+   "source": "কারা তত্ত্বাবধায়ক-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0556-94",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "It is worth --- the Noman completed the assignment 3 days before the deadline!",
+   "options": [
+    "to mention",
+    "of mention",
+    "mentioning",
+    "in mention"
+   ],
+   "answer": "mentioning",
+   "explanation": "",
+   "source": "বাংলাদেশ জুট মিল করপোরেশনের অফিসার-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0556-98",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I do not mind --- with the cooking but I am not going to washes the dishes.",
+   "options": [
+    "to help",
+    "help",
+    "helping",
+    "for helping"
+   ],
+   "answer": "helping",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৮",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch39-0556-100",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I would --- to class there boys away from my kitchen garden.",
+   "options": [
+    "have",
+    "run",
+    "sell",
+    "like"
+   ],
+   "answer": "like",
+   "explanation": "",
+   "source": "সহকারী ভূত্ত্ববিদ-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0556-101",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Would you mind --- the window/door.",
+   "options": [
+    "open",
+    "opening",
+    "have opened",
+    "to open"
+   ],
+   "answer": "opening",
+   "explanation": "",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রণালয়ের প্রত্নতত্ত্ব অধিদপ্তরের এস্টিমেটর-১৯, উপ-সহকারী কৃষি কর্মকতার্-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0556-96",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "She is busy --- some letters. ( সে কিছু চিঠি লেখায় ব্যস্ত)",
+   "options": [
+    "writting",
+    "write",
+    "written",
+    "writing"
+   ],
+   "answer": "writing",
+   "explanation": "",
+   "source": "চঃবিঃ (G) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0556-104",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I cannot help -- there.",
+   "options": [
+    "for going",
+    "going",
+    "gone",
+    "go"
+   ],
+   "answer": "going",
+   "explanation": "বাক্যে cannot help থাকলে এর পরের verb এর সাথে ing যুক্ত হয়।",
+   "source": "মাদ্রাসা শিক্ষা অধি. (স্টোর কিপার) ১৯ জুন ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0557-105",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "He could not help (write) the letter.",
+   "options": [
+    "to write",
+    "wrote",
+    "writing",
+    "written"
+   ],
+   "answer": "writing",
+   "explanation": "",
+   "source": "৬ষ্ঠ বেসরকারী প্রভাষক নিবন্ধন-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0557-106",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Would you mind (to take) simply a cup of tea? ( এক কাপ চা খেতে আপনার আপত্তি আছে কী?)",
+   "options": [
+    "to take",
+    "taking",
+    "take",
+    "taken"
+   ],
+   "answer": "taking",
+   "explanation": "",
+   "source": "সমাজসেবা অধিদপ্তরে ইনস্ট্রাক্টর-০৫, ১২তম প্রভাষক নিবন্ধন-১৪, জাঃকঃকাঃনঃইঃবিঃ (A) ১৩-১৪/ ১৫-১৬, ( ক) ১৫-১৬, বেঃরোঃবিঃ (C) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0557-107",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Will you mind --- the accounts one more time? (হিসাবগুলো আরেকবার যাচাই করে দেখবেন কি?)",
+   "options": [
+    "checking",
+    "to check",
+    "checked",
+    "check"
+   ],
+   "answer": "checking",
+   "explanation": "",
+   "source": "বাংলাদেশ জুট মিল করপোরেশনের অফিসার-১৭, উপজেলা পোস্টমাষ্টার-১০, সিটি ব্যাংক (প্রবেশনারী অফিসার)-১১, জাঃবিঃ (E) ১৪- ১৫, চঃবিঃ (A ১ ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0557-108",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "The old man cannot help --- a cup of tea.",
+   "options": [
+    "take",
+    "drink",
+    "to drink",
+    "having"
+   ],
+   "answer": "having",
+   "explanation": "",
+   "source": "১৪ তম বেস. শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0557-111",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I can’t help ----- seeing his funny behavior.",
+   "options": [
+    "laughing",
+    "laugh",
+    "laughter",
+    "laughing to"
+   ],
+   "answer": "laughing",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (এফ) , সেট-বি , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0557-115",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I can’t help ----.",
+   "options": [
+    "to smoke",
+    "smoking",
+    "for smoking",
+    "but smoke"
+   ],
+   "answer": "smoking",
+   "explanation": "",
+   "source": "খাদ্য অধি. (উপ-পরিদর্শক)- ১৯ নভে. ২১, পরিসংখ্যান বু্যরোর জুনিয়র পরিসংখ্যান সহকারী-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0557-118",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Would you mind --- to my house? ( আমার বাসায় আসতে আপনার আপত্তি আছে কি?)",
+   "options": [
+    "to come",
+    "coming",
+    "came",
+    "go"
+   ],
+   "answer": "coming",
+   "explanation": "",
+   "source": "ইঃবিঃ (C) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0557-119",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Would you mind --- a folk song?",
+   "options": [
+    "to sing",
+    "sung",
+    "sang",
+    "singing"
+   ],
+   "answer": "singing",
+   "explanation": "",
+   "source": "রাঃবিঃ (সমাজবিজ্ঞান) ০৫-০৬, পরিবার কল্যাণ পরিদর্শিকা প্রশিক্ষণার্থী-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0558-120",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "A friend of mine phoned --- me to party.",
+   "options": [
+    "to invite",
+    "for inviting",
+    "for invite",
+    "for to invite"
+   ],
+   "answer": "to invite",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (২য় শ্রেণি=কর্মকর্তা)-১৫, রাঃবিঃ ( D -বাণিজ্য) ১২-১৩, ( F ) ১৫-১৬, জাঃবিঃ ( B ) ১১-১২, ( C ১ ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0558-122",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "George is a detective. He likes --- mysteries.",
+   "options": [
+    "to solve",
+    "solution of",
+    "to solution",
+    "to solving"
+   ],
+   "answer": "to solve",
+   "explanation": "",
+   "source": "সহকারী সচিব, ড্র্াফটিং (আইন মন্ত্রণালয়) -০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0558-123",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Find out the correct sentence.",
+   "options": [
+    "I want that you should meet him.",
+    "I want to meet him.",
+    "I wanted that you should meet him.",
+    "I want that you would meet him."
+   ],
+   "answer": "I want to meet him.",
+   "explanation": "",
+   "source": "রাঃবিঃ ( মার্কেটিং) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0558-124",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I like --- the kitchen as often as possible.",
+   "options": [
+    "cleaning",
+    "clean",
+    "to clean",
+    "that I clean"
+   ],
+   "answer": "to clean",
+   "explanation": "",
+   "source": "জাঃবিঃ ( C ) ০৯-১০, রাজশাহী কৃষি উন্নয়ন ব্যাংক (কর্মকর্তা, ২য় শ্রেণি)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0558-125",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Fast-food restaurants have become popular in our country because many working people want ---.",
+   "options": [
+    "to eat quickly and cheaply",
+    "eat quickly and cheaply",
+    "eating quickly and cheaply",
+    "eaten quickly and cheaply"
+   ],
+   "answer": "to eat quickly and cheaply",
+   "explanation": "",
+   "source": "Exim bank-০৪ , চঃবিঃ (E-Law) ০৭-০৮, রাঃবিঃ (Law) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0559-126",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Acting on her advice , I decided --- smoking.",
+   "options": [
+    "from giving up",
+    "to give up",
+    "in giving up",
+    "giving up"
+   ],
+   "answer": "to give up",
+   "explanation": "",
+   "source": "খুঃবিঃ ( জীববিজ্ঞান স্কুল)১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0559-128",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "The miscreant seems --- the wallet. ( মনে হয় দুর্বৃত্ত মানিব্যাগটি চুরি করেছে)",
+   "options": [
+    "to steal",
+    "to have stolen",
+    "to has stolen",
+    "having stolen"
+   ],
+   "answer": "to have stolen",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ ( গ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0559-133",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Mukta knows --- sing. ( মুক্তা গান গাইতে জানে )",
+   "options": [
+    "well to",
+    "to",
+    "herself to",
+    "how to"
+   ],
+   "answer": "how to",
+   "explanation": "",
+   "source": "৮ম প্রভাষক নিবন্ধন -১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0559-134",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "A bird has to learn --- its wings.",
+   "options": [
+    "using",
+    "to use",
+    "to using",
+    "how to use"
+   ],
+   "answer": "how to use",
+   "explanation": "",
+   "source": "রাঃবিঃ ( সমাজবিজ্ঞান) ০৭-০৮, ইঃবিঃ ( গ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0559-127",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Jasim appears --- happy with his examination result.",
+   "options": [
+    "to be",
+    "be",
+    "been",
+    "having been"
+   ],
+   "answer": "to be",
+   "explanation": "",
+   "source": "জঃবিঃ (B) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0559-132",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I am sorry --- you last night. (গত রাত্রে তোমাকে বিরক্ত করায় আমি দুঃখিত)",
+   "options": [
+    "to disturb",
+    "disturbing",
+    "to have disturbed",
+    "by disturbing"
+   ],
+   "answer": "to have disturbed",
+   "explanation": "",
+   "source": "জঃবিঃ (E) ১৪-১৫, (A) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0559-135",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "A good student must know ---.",
+   "options": [
+    "to student hard",
+    "to be a good student",
+    "the effective student",
+    "how to study effectively"
+   ],
+   "answer": "how to study effectively",
+   "explanation": "",
+   "source": "চঃবিঃ (B , E) ০৭-০৮, ইঃবিঃ (F) ০৫-০৬, ১১-১২, MBSTU (B) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0560-136",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "He advised me --- smoking.",
+   "options": [
+    "giving up",
+    "to give up",
+    "in giving up",
+    "from giving up"
+   ],
+   "answer": "to give up",
+   "explanation": "",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫২",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch39-0560-137",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I forbade him from going.",
+    "I forbade him going.",
+    "I forbade him to go.",
+    "I forbade him not to go."
+   ],
+   "answer": "I forbade him from going.",
+   "explanation": "এই প্রশ্নটির উত্তর নিয়ে ভিন্ন ভিন্ন মতামত আছে। চূড়ান্ত সিদ্ধান্ত হলো অর্থগত ও নিয়মানুসারে a/c দুটোই সঠিক। তবে পরীক্ষার হলে হুবহু কমন পড়লে আপনি অপশন C I forbade him to go. কে উত্তর করবেন।",
+   "source": "১৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫২",
+   "confidence": "high",
+   "bcs": 16
+  },
+  {
+   "id": "expert-ch39-0560-138",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "My beloved mother forbade me ---.",
+   "options": [
+    "not to get involved in militancy",
+    "not to involve in militancy",
+    "to get involved in militancy",
+    "to be involve in militancy"
+   ],
+   "answer": "to get involved in militancy",
+   "explanation": "forbade যুক্ত বাক্যে not বসে না তাই অপশন a/b ভুল। আর অপশন d ভুল কারণ involv ed হবে।",
+   "source": "চঃবিঃ (G) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0560-140",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "You can’t stop me --- what I want.",
+   "options": [
+    "doing",
+    "do",
+    "to do",
+    "that I do"
+   ],
+   "answer": "to do",
+   "explanation": "",
+   "source": "চঃবিঃ (D) ০২-০৩, রাঃবিঃ ( ব্যবস্থাপনা) ০৬-০৭, জাঃবিঃ (B) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0560-141",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "She asked me --- the place until she comes back.",
+   "options": [
+    "to not leave",
+    "not to leave",
+    "do not leave",
+    "to no leave"
+   ],
+   "answer": "not to leave",
+   "explanation": "",
+   "source": "রাঃবিঃ (B , Law) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0560-142",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I wanted to stop --- some presents , But we didn’t have enough time .",
+   "options": [
+    "to color",
+    "to buy",
+    "buying",
+    "to buying"
+   ],
+   "answer": "to buy",
+   "explanation": "",
+   "source": "খুঃবিঃ ( জীববিজ্ঞান) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0561-145",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "It was high time we --- our habits.",
+   "options": [
+    "changed",
+    "change",
+    "had changed",
+    "should change"
+   ],
+   "answer": "changed",
+   "explanation": "",
+   "source": "১৬তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0561-146",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "It is time for --- his bad habits.",
+   "options": [
+    "changer",
+    "changed",
+    "changing",
+    "change"
+   ],
+   "answer": "changing",
+   "explanation": "এই বাক্যে It is time এর পর subject নাই বরং preposition for আছে বিধায় v 2 না হয়ে verb+ ing হয়েছে।",
+   "source": "পরিবার পরিকল্পনা অধি. পরিবার কল্যাণ পরিদর্শিকা-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0561-147",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "It is time (do) the work. ( কাজ করার এটাই উপযুক্ত সময় )",
+   "options": [
+    "did",
+    "doing",
+    "does",
+    "to do"
+   ],
+   "answer": "to do",
+   "explanation": "",
+   "source": "১৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৩",
+   "confidence": "high",
+   "bcs": 13
+  },
+  {
+   "id": "expert-ch39-0561-148",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "It is high time you --- up smoking.",
+   "options": [
+    "give",
+    "gave",
+    "have given",
+    "will give"
+   ],
+   "answer": "gave",
+   "explanation": "",
+   "source": "প্রাক প্রাথমিক সহকারী শিক্ষক -১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0561-154",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I wish I --- a king/queen.",
+   "options": [
+    "is",
+    "were",
+    "are",
+    "was"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "চঃবিঃ ( B-২ ) ১২-১৩, ঢাঃবিঃ ( C) ১৬-১৭ , হুবহু কমন প্রশ্ন: বাংলাদেশ কোস্ট গার্ড ও কৃষি প্রশি. একাডেমীর নার্স এবং ফায়ার সার্ভিস অ্যান্ড সিভিল ডিফেন্স-এর ফোরম্যান ১৯, ইঃবিঃ (H) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0561-149",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "It’s time (you realize) your mistakes. (তোমার নিজের ভুল উপলব্ধি করা এখনই সময়)",
+   "options": [
+    "you realized",
+    "that you realized",
+    "you would realize",
+    "you have realize"
+   ],
+   "answer": "you realized",
+   "explanation": "",
+   "source": "১৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৩",
+   "confidence": "high",
+   "bcs": 13
+  },
+  {
+   "id": "expert-ch39-0561-153",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "It is high time we --- the people conscious about our national interest. (জনগণকে আমাদের জাতীয় স্বার্থ সর্ম্পকে সচেতন করার এটাই উপযুক্ত সময়)",
+   "options": [
+    "should make",
+    "made",
+    "must make",
+    "will make"
+   ],
+   "answer": "made",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ০৯-১০, ( C ) ১৩-১৪, যঃবিঃপ্রঃবিঃ ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0562-159",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Which is the correct sentence?",
+   "options": [
+    "I wish I was in your shoes.",
+    "I wish I were in your shoes.",
+    "I wish I got into your shoes.",
+    "I wish I get into your shoes."
+   ],
+   "answer": "I wish I were in your shoes.",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ (বিজনেস স্ট্যাডিজ অনুষদ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0562-160",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I wish I --- leave my boring job and travel the world , instead of working here. ( যদি আমি আমার বিরক্তিকর চাকুরিটা ছাড়তে পারতা-- --- )",
+   "options": [
+    "would",
+    "should",
+    "could",
+    "have"
+   ],
+   "answer": "could",
+   "explanation": "পারতো অর্থে could হয় আর হতো অর্থে would হয়। এখানে could হবে কারণ বাংলায় পারতো অর্থ প্রয়োজন। ║║ অপশন তুলে দেওয়া সমজাতীয় আরো",
+   "source": "জাঃবিঃ (G) ১৪-১৫, বেঃরোঃবিঃ (B) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0562-161",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "There are many helpless people, I wish - -- .",
+   "options": [
+    "I could help them",
+    "I can help them",
+    "I could have help them",
+    "I should help them"
+   ],
+   "answer": "I could help them",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( চ) ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0562-162",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I wish I --- a baby camel/a chid again. ( যদি আমার একটি ছোট উট থাকত )",
+   "options": [
+    "have",
+    "shall have",
+    "have had",
+    "had"
+   ],
+   "answer": "had",
+   "explanation": "",
+   "source": "১৩ তম শিক্ষক নিবন্ধন (পযার্য়-২)-১৪, চঃবিঃ (C) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0562-163",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I fancy I --- pale. (আমি যদি ফেকাশে/বর্ণহীন হয়ে যেতাম)",
+   "options": [
+    "turn",
+    "would turn",
+    "turned",
+    "were turned"
+   ],
+   "answer": "turned",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (সুপারভাইজার)-১৫, বেঃরোঃবিঃ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0562-164",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I wish I ---. ( যদি আমি মরে যেতাম )",
+   "options": [
+    "was dead",
+    "were dead",
+    "am dead",
+    "had been dead"
+   ],
+   "answer": "were dead",
+   "explanation": "",
+   "source": "ডাক অধিদপ্তরের এস্টিমেটর-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0562-165",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I wish the prices of the essential commodities --- come down soon.",
+   "options": [
+    "would",
+    "will",
+    "should",
+    "can"
+   ],
+   "answer": "would",
+   "explanation": "",
+   "source": "আমদানি- রপ্তানি অধিদপ্তরে নির্বাহী অফিসার-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0562-166",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I wish I --- a lawyer/cricketer.",
+   "options": [
+    "am",
+    "was",
+    "were",
+    "shall be"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "NSI- এর অফিস অ্যাসিসটেন্ট-১৭, NSI- এর সহকারী পরিচালক-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0563-175",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "If I (know) you before! ( আহ! যদি আমি তোমাকে পূর্বে থেকে চিনতাম )",
+   "options": [
+    "known",
+    "knew",
+    "know",
+    "will know"
+   ],
+   "answer": "knew",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0563-177",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "That room --- for a meeting today. ( ঐ রুমটি আজকে একটা মিটিংয়ের জন্য ব্যবহৃত হচ্ছে)",
+   "options": [
+    "is used",
+    "used",
+    "is being used",
+    "was used"
+   ],
+   "answer": "is being used",
+   "explanation": "বাক্যে today আছে বিধায় continuous tense এর passive (is being used) উত্তর করা হয়েছে;",
+   "source": "চঃবিঃ (G) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0563-178",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "If a bar magnet is --- , the two pieces form two complete magnets , each with north and South Pole.",
+   "options": [
+    "broken",
+    "broke",
+    "breaking",
+    "break"
+   ],
+   "answer": "broken",
+   "explanation": "",
+   "source": "বাংলাদেশ রেলওয়ে হাসপাতালসমূহে সহকারী সার্জন-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0563-179",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "In the fear of --- , he escaped elsewhere.",
+   "options": [
+    "arresting",
+    "arrested",
+    "having arrested",
+    "being arrested"
+   ],
+   "answer": "being arrested",
+   "explanation": "গ্রেপতার হওয়ার ভয়ে, সে অন্যকোথাও পালিয়ে গেল। [থাকা অর্থে having আর হওয়া অর্থে being বসে]",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ( খ) ১২-১৩, জঃবিঃ (A) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0563-180",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "The car --- by the side of the road.",
+   "options": [
+    "have parked",
+    "parking",
+    "was parked",
+    "none of these"
+   ],
+   "answer": "was parked",
+   "explanation": "",
+   "source": "উপ- খাদ্য পরিদর্শক -০৯, বিভিন্ন মন্ত্রণালয়ের সহকারী প্রকৌশলী-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0563-176",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Fill in the blank. If I --- a king! ( আমি যদি রাজা হতাম )",
+   "options": [
+    "am",
+    "was",
+    "were",
+    "shall be"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৫",
+   "confidence": "high",
+   "bcs": 34
+  },
+  {
+   "id": "expert-ch39-0563-182",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "The criminal --- last night. ( গতরাত্রে অপরাধীটিকে গ্রেপ্তার করা হলো)",
+   "options": [
+    "had arrested",
+    "is arrested",
+    "was arrested",
+    "arrested"
+   ],
+   "answer": "was arrested",
+   "explanation": "বাক্যে last night আছে বিধায় Past ind. tense এর passive (was arrested) উত্তর করা হয়েছে।",
+   "source": "চঃবিঃ (D) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0563-184",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "A new house --- at the corner of the road.",
+   "options": [
+    "been built",
+    "is being built",
+    "building",
+    "is building"
+   ],
+   "answer": "is being built",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ০২-০৩, রাজশাহী কৃষি উন্নয়ন ব্যাংক-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0564-185",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "In the past, a large quantity of jute --- from Bangladesh. ( অতীতে বাংলাদেশ থেকে অনেক পাট রপ্তানি হয়েছিল )",
+   "options": [
+    "were exported",
+    "exported",
+    "was exported",
+    "were being exported"
+   ],
+   "answer": "were exported",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ০৭-০৮, বেঃরোঃবিঃ (A) ১৩-১৪, ইঃবিঃ (G) ১৩-১৪, খুঃবিঃ (L) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0564-186",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "The letter --- a year ago. ( চিঠিটি এক বছর আগে লেখা হয়েছিল)",
+   "options": [
+    "is written",
+    "was written",
+    "wrote",
+    "has written"
+   ],
+   "answer": "was written",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0564-187",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Computer --- all over the world at the moment.",
+   "options": [
+    "is using",
+    "has used",
+    "has been using",
+    "is being used"
+   ],
+   "answer": "is being used",
+   "explanation": "বাক্যে Now/at the moment আছে বিধায় continuous tense এর passive (is being used) উত্তর।",
+   "source": "পোস্টমাস্টার জেনারেল/পোস্টাল অপরেটর -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0564-192",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "The speaker failed to make the audience --- to him patiently.",
+   "options": [
+    "to listen",
+    "listen",
+    "listened",
+    "listening"
+   ],
+   "answer": "listen",
+   "explanation": "",
+   "source": "১৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৬",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch39-0564-188",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Let the sentence be --- thought. -",
+   "options": [
+    "pen",
+    "penned",
+    "with pen",
+    "cut"
+   ],
+   "answer": "penned",
+   "explanation": "",
+   "source": "১২ তম শিক্ষক নিবন্ধন (স্কুল/সমপর্যায়) -১৫, রাঃবিঃ (F , অবাণিয্য) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0564-190",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Honey is (taste) --- sweet. (মধু স্বাদে মিষ্টি লাগে)",
+   "options": [
+    "taste",
+    "tasting",
+    "tasted",
+    "being tasted"
+   ],
+   "answer": "tasted",
+   "explanation": "",
+   "source": "১০তম শিক্ষক নিবন্ধন-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0564-191",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "English --- across the world. (বিশ্বব্যাপী ইংরেজী বলা হয়)",
+   "options": [
+    "speaks",
+    "is speaking",
+    "is spoken",
+    "his spoken"
+   ],
+   "answer": "is spoken",
+   "explanation": "Have – এর পর ব্যক্তিবাচক complement বসলে এরপর verb এর present form ব্যবহৃত হয়।",
+   "source": "জনপ্রশাসন মন্ত্রণালয়ের ব্যাক্তিগত কর্মকতার্- ১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0564-194",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "It costs about sixty/fifty dollars to have a tooth ---. (একটি দাঁত ফিলিং করতে ৬০/৫০ ডলার লাগে)",
+   "options": [
+    "filling",
+    "to fill",
+    "filled",
+    "fill"
+   ],
+   "answer": "filled",
+   "explanation": "",
+   "source": "রাঃবিঃ (Law) ০৭-০৮, ১৫-১৬, ঢাঃবিঃ (C) ১১-১২, (D) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0565-01",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I had (have) my meal before you came.",
+   "options": [
+    "had",
+    "have",
+    "been",
+    "have been"
+   ],
+   "answer": "had",
+   "explanation": "একসাথে দুটি had থাকলে ১ম টি auxiliary verb এবং ২য় টি main verb হয়।",
+   "source": "৬ষ্ঠ বেসরকারী প্রভাষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0565-02",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Have you ever --- abroad?",
+   "options": [
+    "went",
+    "been",
+    "visit",
+    "have been"
+   ],
+   "answer": "been",
+   "explanation": "",
+   "source": "রাঃবিঃ (E) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0565-03",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Which of the following is appropriate?",
+   "options": [
+    "Would you mind to go to my home?",
+    "Would you mind going to my home?",
+    "Would you mind went to my home?",
+    "Would you mind for going to my home?"
+   ],
+   "answer": "Would you mind going to my home?",
+   "explanation": "",
+   "source": "ইঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0565-05",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I fancy I --- pale. (আমি যদি ফেকাশে/বর্ণহীন হয়ে যেতাম)",
+   "options": [
+    "turn",
+    "would turn",
+    "turned",
+    "were turned"
+   ],
+   "answer": "turned",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (সুপারভাইজার)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0565-06",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I’ll get an electrician --- the heating .( আমি একজন বিদু্যৎ মিস্ত্রী দ্বারা উত্তাপকটি ঠিক কবর )",
+   "options": [
+    "repair",
+    "to mend",
+    "for mending",
+    "for repairing"
+   ],
+   "answer": "to mend",
+   "explanation": "get নামক causative verb এর পর ব্যাক্তিবাচক কর্ম [ an electrician ( বৈদু্যতিক মিস্ত্রি ) ] থাকার কারণে এর পর to+V 1 হবে। তাই সঠিক উত্তর- b । নোট: Mend শব্দের অর্থ মেরামত করা। সম্পূর্ণ অধ্যায়টির কিছু উত্তর আলোচনা দেখতে পাশের কোড স্ক্যান করুন- https://www.facebook.com/expertalim/ সঠিকঃ----ভুলঃ---- প্রাপ্ত নম্বরঃ -------",
+   "source": "চঃবিঃ (D) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0565-07",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Would you mind --- the window?",
+   "options": [
+    "close",
+    "closed",
+    "closing",
+    "to close"
+   ],
+   "answer": "closing",
+   "explanation": "",
+   "source": "১০ম শিক্ষক নিবন্ধন-১৪, জাঃবিঃ (C ২ ) ১৫-১৬, (C) ১৬-১৭, রাঃবিঃ (E- odd roll) ১২-১৩ near same, N.U.(Arts) ১২-১৩ , ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0565-08",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "“আমি কাজটি করিয়েছি” -কোন অনুবাদটি সঠিক?",
+   "options": [
+    "I did the work.",
+    "I have done the work.",
+    "I got the work done.",
+    "I finished the work."
+   ],
+   "answer": "I got the work done.",
+   "explanation": "",
+   "source": "রাঃ বিঃ (E) বিজোড় ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0565-09",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I wish I --- dead. ( যদি আমি মৃত হতাম )",
+   "options": [
+    "am",
+    "was",
+    "have",
+    "were"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "জঃবিঃ (D) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0565-10",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Would you mind --- to my house.",
+   "options": [
+    "to come",
+    "coming",
+    "came",
+    "go"
+   ],
+   "answer": "coming",
+   "explanation": "",
+   "source": "ইঃবিঃ ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0565-11",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "I saw the baby (weep). ( আমি শিশুটিকে কঁাদতে দেখলাম )",
+   "options": [
+    "is weeping",
+    "wept",
+    "weeps",
+    "weeping"
+   ],
+   "answer": "weeping",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৬-০৭, ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch39-0565-12",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "question": "Choose the incorrect word or phrase:",
+   "options": [
+    "The Nineteenth Amendment to the Constitution",
+    "gives women the right",
+    "িভ to vote in",
+    "the elections of 1920. , ও িড"
+   ],
+   "answer": "gives women the right",
+   "explanation": "অতীত সময়(১৯২০) আছে বিধায় gives এর েদখে স্থলে gave হবে] QR ত লিখিত প্রশ্ন- েকা েড QR ক ি করু ন",
+   "source": "BARRON’S TOEFL, Prob-৩, Part-B, P-২৫৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৭",
+   "confidence": "high"
+  }
+ ]
+}

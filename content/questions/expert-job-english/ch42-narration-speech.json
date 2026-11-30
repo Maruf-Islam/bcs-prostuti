@@ -1,0 +1,74 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch42",
+ "questions": [
+  {
+   "id": "expert-ch42-0635-20",
+   "subject": "English Language & Literature",
+   "topic": "Narration",
+   "question": "I said to you, “He has done his duty.” বাক্যের",
+   "options": [
+    "I said to you that you have done your duty.",
+    "I said to you that he had done his duty.",
+    "I told you that you had done your duty.",
+    "I told you that he has done your duty."
+   ],
+   "answer": "I said to you that you have done your duty.",
+   "explanation": "",
+   "source": "বি), ১৯ - ২০] B He said to me, “I may come with him.” D He said to me, “I could go with him.”",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch42-0637-31",
+   "subject": "English Language & Literature",
+   "topic": "Narration",
+   "question": "The indirect of - Sara said to Yusuf, “I will go to school.”",
+   "options": [
+    "Sara told Yusuf that she would go to school.",
+    "Sara told Yusuf that she will go to school.",
+    "Sara told Yusuf that he would go to school.",
+    "Sara told Yusuf that they will go to school. (সে প্রতিদিন এক মাইল হঁাটে)"
+   ],
+   "answer": "Sara told Yusuf that she will go to school.",
+   "explanation": "",
+   "source": "অর্থ মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch42-0649-99",
+   "subject": "English Language & Literature",
+   "topic": "Narration",
+   "question": "The manager said to the strikers, “Resume your work”",
+   "options": [
+    "The manager requested the strikers to resume their work.",
+    "The manager ordered the strikers to resume their work.",
+    "The manager told the strikers to resume their work.",
+    "The manager requested to the strikers to resume their work. - লিপিকার/মুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর, উচ্চ"
+   ],
+   "answer": "The manager told the strikers to resume their work.",
+   "explanation": "",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৪১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch42-0654-126",
+   "subject": "English Language & Literature",
+   "topic": "Narration",
+   "question": "Change the narration. We said, “Long live Bangladesh.”",
+   "options": [
+    "We wished that Bangladesh might live long.",
+    "We prayed that Bangladesh might live long.",
+    "We wished Bangladesh a long life.",
+    "All the above. https://www.facebook.com/expertalim/"
+   ],
+   "answer": "All the above. https://www.facebook.com/expertalim/",
+   "explanation": "",
+   "source": "ইঃবিঃ ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৪৬",
+   "confidence": "high"
+  }
+ ]
+}

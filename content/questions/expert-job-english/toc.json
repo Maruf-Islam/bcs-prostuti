@@ -36,7 +36,9 @@
    "pdfStart": 16,
    "pdfEnd": 43,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 163,
+   "pending": 69
   },
   {
    "n": 4,
@@ -46,7 +48,9 @@
    "pdfStart": 44,
    "pdfEnd": 56,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 78,
+   "pending": 40
   },
   {
    "n": 5,
@@ -56,7 +60,9 @@
    "pdfStart": 57,
    "pdfEnd": 81,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 165,
+   "pending": 37
   },
   {
    "n": 6,
@@ -66,7 +72,9 @@
    "pdfStart": 82,
    "pdfEnd": 100,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 150,
+   "pending": 25
   },
   {
    "n": 7,
@@ -76,7 +84,9 @@
    "pdfStart": 101,
    "pdfEnd": 111,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 94,
+   "pending": 50
   },
   {
    "n": 8,
@@ -86,7 +96,9 @@
    "pdfStart": 112,
    "pdfEnd": 157,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 285,
+   "pending": 125
   },
   {
    "n": 9,
@@ -106,7 +118,9 @@
    "pdfStart": 160,
    "pdfEnd": 165,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 29,
+   "pending": 10
   },
   {
    "n": 11,
@@ -116,7 +130,9 @@
    "pdfStart": 166,
    "pdfEnd": 197,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 249,
+   "pending": 80
   },
   {
    "n": 12,
@@ -126,7 +142,9 @@
    "pdfStart": 198,
    "pdfEnd": 209,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 93,
+   "pending": 31
   },
   {
    "n": 13,
@@ -146,7 +164,9 @@
    "pdfStart": 213,
    "pdfEnd": 225,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 85,
+   "pending": 34
   },
   {
    "n": 15,
@@ -156,7 +176,9 @@
    "pdfStart": 226,
    "pdfEnd": 231,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 29,
+   "pending": 10
   },
   {
    "n": 16,
@@ -176,7 +198,9 @@
    "pdfStart": 250,
    "pdfEnd": 269,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 120,
+   "pending": 46
   },
   {
    "n": 18,
@@ -186,7 +210,9 @@
    "pdfStart": 270,
    "pdfEnd": 292,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 31,
+   "pending": 234
   },
   {
    "n": 19,
@@ -196,7 +222,9 @@
    "pdfStart": 293,
    "pdfEnd": 361,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 71,
+   "pending": 570
   },
   {
    "n": 20,
@@ -206,7 +234,9 @@
    "pdfStart": 362,
    "pdfEnd": 382,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 155,
+   "pending": 38
   },
   {
    "n": 21,
@@ -226,7 +256,9 @@
    "pdfStart": 384,
    "pdfEnd": 389,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 36,
+   "pending": 8
   },
   {
    "n": 23,
@@ -236,7 +268,9 @@
    "pdfStart": 390,
    "pdfEnd": 397,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 50,
+   "pending": 8
   },
   {
    "n": 24,
@@ -246,7 +280,9 @@
    "pdfStart": 398,
    "pdfEnd": 421,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 186,
+   "pending": 314
   },
   {
    "n": 25,
@@ -286,7 +322,9 @@
    "pdfStart": 439,
    "pdfEnd": 448,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 40,
+   "pending": 17
   },
   {
    "n": 29,
@@ -296,7 +334,9 @@
    "pdfStart": 449,
    "pdfEnd": 457,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 32,
+   "pending": 30
   },
   {
    "n": 30,
@@ -306,7 +346,9 @@
    "pdfStart": 458,
    "pdfEnd": 462,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 25,
+   "pending": 14
   },
   {
    "n": 31,
@@ -316,7 +358,9 @@
    "pdfStart": 463,
    "pdfEnd": 465,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 21,
+   "pending": 5
   },
   {
    "n": 32,
@@ -326,7 +370,9 @@
    "pdfStart": 466,
    "pdfEnd": 473,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 60,
+   "pending": 19
   },
   {
    "n": 33,
@@ -346,7 +392,9 @@
    "pdfStart": 491,
    "pdfEnd": 506,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 90,
+   "pending": 55
   },
   {
    "n": 35,
@@ -356,7 +404,9 @@
    "pdfStart": 507,
    "pdfEnd": 517,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 73,
+   "pending": 43
   },
   {
    "n": 36,
@@ -366,7 +416,9 @@
    "pdfStart": 518,
    "pdfEnd": 523,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 36,
+   "pending": 13
   },
   {
    "n": 37,
@@ -386,7 +438,9 @@
    "pdfStart": 528,
    "pdfEnd": 544,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 106,
+   "pending": 54
   },
   {
    "n": 39,
@@ -396,7 +450,9 @@
    "pdfStart": 545,
    "pdfEnd": 565,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 160,
+   "pending": 60
   },
   {
    "n": 40,
@@ -406,7 +462,9 @@
    "pdfStart": 566,
    "pdfEnd": 590,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 159,
+   "pending": 46
   },
   {
    "n": 41,
@@ -416,7 +474,9 @@
    "pdfStart": 591,
    "pdfEnd": 628,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 169,
+   "pending": 101
   },
   {
    "n": 42,
@@ -426,7 +486,9 @@
    "pdfStart": 629,
    "pdfEnd": 659,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 4,
+   "pending": 171
   },
   {
    "n": 43,
@@ -466,7 +528,9 @@
    "pdfStart": 668,
    "pdfEnd": 686,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 0,
+   "pending": 193
   },
   {
    "n": 47,
@@ -496,7 +560,9 @@
    "pdfStart": 689,
    "pdfEnd": 705,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 113,
+   "pending": 39
   },
   {
    "n": 50,
@@ -506,7 +572,9 @@
    "pdfStart": 706,
    "pdfEnd": 731,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 142,
+   "pending": 63
   },
   {
    "n": 51,
@@ -536,7 +604,9 @@
    "pdfStart": 748,
    "pdfEnd": 850,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 0,
+   "pending": 728
   },
   {
    "n": 54,
@@ -586,7 +656,9 @@
    "pdfStart": 860,
    "pdfEnd": 936,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 404,
+   "pending": 166
   },
   {
    "n": 59,
@@ -596,7 +668,9 @@
    "pdfStart": 937,
    "pdfEnd": 942,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 33,
+   "pending": 103
   },
   {
    "n": 60,
@@ -606,7 +680,9 @@
    "pdfStart": 943,
    "pdfEnd": 989,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 381,
+   "pending": 112
   },
   {
    "n": 61,
@@ -616,7 +692,9 @@
    "pdfStart": 990,
    "pdfEnd": 1034,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 273,
+   "pending": 107
   },
   {
    "n": 62,
@@ -626,7 +704,9 @@
    "pdfStart": 1035,
    "pdfEnd": 1050,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 93,
+   "pending": 27
   },
   {
    "n": 63,
@@ -636,7 +716,9 @@
    "pdfStart": 1051,
    "pdfEnd": 1083,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 262,
+   "pending": 106
   },
   {
    "n": 64,
@@ -646,7 +728,9 @@
    "pdfStart": 1084,
    "pdfEnd": 1101,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 0,
+   "pending": 141
   },
   {
    "n": 65,
@@ -656,7 +740,9 @@
    "pdfStart": 1102,
    "pdfEnd": 1103,
    "bcsSkip": false,
-   "status": "pending"
+   "status": "partial",
+   "questions": 1,
+   "pending": 24
   },
   {
    "n": 66,

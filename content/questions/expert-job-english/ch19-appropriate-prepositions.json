@@ -1,0 +1,1269 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch19",
+ "questions": [
+  {
+   "id": "expert-ch19-0293-01",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "The ministers arrived --- a decision last night. ( মন্ত্রীরা গতরাতে একটি সিদ্ধান্তে পেঁৗছাল )",
+   "options": [
+    "to",
+    "at",
+    "on",
+    "by"
+   ],
+   "answer": "at",
+   "explanation": "Arrived at a decision অর্থ সিদ্ধান্তে পৌঁছা। সুতরাং শূন্যস্থানে at বসবে।",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৫",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch19-0293-02",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "What are you so angry ---? ( তুমি কোন/কি বিষয়ে এত রাগান্বিত? )",
+   "options": [
+    "about",
+    "at",
+    "with",
+    "for"
+   ],
+   "answer": "about",
+   "explanation": "",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৫",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch19-0293-03",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "She/ Mithila argued --- me about the marriage. ( সে বিবাহ সমন্ধে আমার সাথে যুক্তি খন্ডন করল)",
+   "options": [
+    "with",
+    "for",
+    "to",
+    "from"
+   ],
+   "answer": "with",
+   "explanation": "",
+   "source": "২১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৫",
+   "confidence": "high",
+   "bcs": 21
+  },
+  {
+   "id": "expert-ch19-0293-04",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "We have not arrived --- any decision.",
+   "options": [
+    "to",
+    "at",
+    "on",
+    "by"
+   ],
+   "answer": "at",
+   "explanation": "Arrived at a decision অর্থ সিদ্ধান্তে পৌঁছা। সুতরাং শূন্যস্থানে at বসবে।",
+   "source": "১৩ তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch19-0293-05",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Your conduct admits --- no excuse . ( তোমার আচরণ ক্ষমার যোগ্য নয় )",
+   "options": [
+    "for",
+    "in",
+    "of",
+    "to"
+   ],
+   "answer": "of",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৫",
+   "confidence": "high",
+   "bcs": 29
+  },
+  {
+   "id": "expert-ch19-0293-06",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "There is no alternative --- training/ education. ( প্রশিক্ষণ এর বিকল্প নেই )",
+   "options": [
+    "to",
+    "for",
+    "than",
+    "of"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৫",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch19-0293-07",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Jalal asked --- a loan of TK.500/-",
+   "options": [
+    "over",
+    "for",
+    "at",
+    "through"
+   ],
+   "answer": "for",
+   "explanation": "",
+   "source": "১৫তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৫",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch19-0293-08",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Credit T.K . 5000 --- my account. ( আমার হিসাবে ৫০০০ টাকা জমা কর )",
+   "options": [
+    "for",
+    "to",
+    "with",
+    "in"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৫",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch19-0293-09",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Eight/Nine men were concerned --- the plot.",
+   "options": [
+    "at",
+    "with",
+    "in",
+    "for"
+   ],
+   "answer": "in",
+   "explanation": "কোন ষড়যন্ত্রে জড়িত থাকা বা সংশ্লিষ্ট থাকা অর্থে Concern in বসে। কিন্তু কোনো কিছুর জন্য উদ্বিগ্ন হওয়া অর্থে Concern for বসে। বাক্যের অর্থ: দশজন লোকে ষড়যন্ত্র নিয়ে উদ্বিগ্ন ছিল।",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৫",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch19-0293-10",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "He was convinced --- Mr. Khan’s innocence.",
+   "options": [
+    "with",
+    "on",
+    "in",
+    "of"
+   ],
+   "answer": "of",
+   "explanation": "",
+   "source": "১২তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৫",
+   "confidence": "high",
+   "bcs": 12
+  },
+  {
+   "id": "expert-ch19-0294-11",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Nothing can compensate --- this kind of loss . (এই ক্ষতির ক্ষতিপূরণ হয় না)",
+   "options": [
+    "at",
+    "on",
+    "with",
+    "in"
+   ],
+   "answer": "with",
+   "explanation": "",
+   "source": "১৫তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৬",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch19-0294-12",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "I have no confidence --- him. (তার উপর আমার কোনো আস্থা নে ই)",
+   "options": [
+    "to",
+    "in",
+    "of",
+    "off"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "১৭তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৬",
+   "confidence": "high",
+   "bcs": 17
+  },
+  {
+   "id": "expert-ch19-0294-13",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "I count --- your help.",
+   "options": [
+    "with",
+    "on",
+    "in",
+    "by"
+   ],
+   "answer": "on",
+   "explanation": "count after এবং count with বলে কোনো phrase নেই | count upon - নির্ভর করা, বিশ্বাস করা যে, কোনো কিছু ঘটবেই। count for -গুরুত্বপূর্ণ বলে বিবেচনা করা। সুতরাং দুটির মধ্যে count upon অর্থাৎ A সঠিক। D- Group থেকে ২টি প্রশ্ন-",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৬",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch19-0294-14",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "I don’t you any difficulty --- a driving license.",
+   "options": [
+    "to get",
+    "in getting",
+    "for getting",
+    "get"
+   ],
+   "answer": "in getting",
+   "explanation": "",
+   "source": "১৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৬",
+   "confidence": "high",
+   "bcs": 18
+  },
+  {
+   "id": "expert-ch19-0294-15",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "The young woman was dressed --- rare silk.",
+   "options": [
+    "on",
+    "in",
+    "into",
+    "with"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৬",
+   "confidence": "high",
+   "bcs": 32
+  },
+  {
+   "id": "expert-ch19-0294-16",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Government has been entrusted --- elected politicians.",
+   "options": [
+    "to",
+    "with",
+    "of",
+    "from"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "২২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৬",
+   "confidence": "high",
+   "bcs": 22
+  },
+  {
+   "id": "expert-ch19-0294-17",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "We have recently entered --- an agreement with the Inland Co-operative Society.",
+   "options": [
+    "no preposition",
+    "upon",
+    "in",
+    "into"
+   ],
+   "answer": "into",
+   "explanation": "",
+   "source": "১৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৬",
+   "confidence": "high",
+   "bcs": 13
+  },
+  {
+   "id": "expert-ch19-0294-18",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "The children were entrusted --- the care of their uncle. ( শিশুদেরকে তাে দর চাচার দ্বায়িত্বে অর্পন করা হলো)",
+   "options": [
+    "to",
+    "with",
+    "of",
+    "from"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৬",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch19-0294-19",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "The student was exempted --- paying his fees.",
+   "options": [
+    "from",
+    "of",
+    "to",
+    "under"
+   ],
+   "answer": "from",
+   "explanation": "",
+   "source": "১১তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৬",
+   "confidence": "high",
+   "bcs": 11
+  },
+  {
+   "id": "expert-ch19-0294-20",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "He fantasized --- winning the lottery.",
+   "options": [
+    "about",
+    "for",
+    "in",
+    "with"
+   ],
+   "answer": "about",
+   "explanation": "",
+   "source": "২১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৬",
+   "confidence": "high",
+   "bcs": 21
+  },
+  {
+   "id": "expert-ch19-0294-21",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Almost everyone fails --- on the first try.",
+   "options": [
+    "in passing his driver’s test",
+    "to his driver’s test",
+    "to have passed his driver’s test",
+    "passing his driver’s test"
+   ],
+   "answer": "in passing his driver’s test",
+   "explanation": "",
+   "source": "১৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৬",
+   "confidence": "high",
+   "bcs": 18
+  },
+  {
+   "id": "expert-ch19-0294-22",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "John Smith is good ---- Mathematics. ( জন স্মিথ অংকে দক্ষ )",
+   "options": [
+    "at",
+    "of",
+    "in",
+    "after"
+   ],
+   "answer": "at",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৬",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch19-0294-23",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Identify the correct sentence:",
+   "options": [
+    "She had faith in and hopes for the future.",
+    "She had faith and hopes for the future.",
+    "She had faith and hopes in the future.",
+    "She had faith in and hopes in future."
+   ],
+   "answer": "She had faith in and hopes for the future.",
+   "explanation": "বিশ্বাস অর্থে faith in এবং আশা অর্থে hopes for ব্যবহৃত হয়। I-Group থেকে ৬টি প্রশ্ন-",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৬",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch19-0294-24",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "I am indebted --- my father for supporting my venture.",
+   "options": [
+    "at",
+    "to",
+    "with",
+    "for"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "১১তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৬",
+   "confidence": "high",
+   "bcs": 11
+  },
+  {
+   "id": "expert-ch19-0294-25",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "The house is infected --- rats .",
+   "options": [
+    "to",
+    "on",
+    "with",
+    "over"
+   ],
+   "answer": "with",
+   "explanation": "",
+   "source": "১৭তম বিসিএস (লিখিত) ও অন্যান্য",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch19-0294-26",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "He insisted me --- there.",
+   "options": [
+    "over going",
+    "on my going",
+    "to go",
+    "is to go"
+   ],
+   "answer": "on my going",
+   "explanation": "",
+   "source": "৩৬ তম বিসিএস ও অন্যান্য",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch19-0295-27",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "A new tax was imposed ------ cigarettes/ car. ( সিগারেটের উপর/ গাড়ির উপর এক ধরনের নতুন কর আরোপ করা হয়েছিল)",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "for"
+   ],
+   "answer": "on",
+   "explanation": "",
+   "source": "১১তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৭",
+   "confidence": "high",
+   "bcs": 11
+  },
+  {
+   "id": "expert-ch19-0295-28",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Which is the correct sentence? (সে তাকে দেখার জন্য জিদ করলো)",
+   "options": [
+    "He insisted on seeing her.",
+    "He insisted in seeing her.",
+    "He insisted for seeing her.",
+    "He insisted to be seeing her."
+   ],
+   "answer": "He insisted on seeing her.",
+   "explanation": "",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৭",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-ch19-0295-29",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Wordsworth introduced the readers --- a new kind of poetry.",
+   "options": [
+    "for",
+    "with",
+    "at",
+    "to"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "৩১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৭",
+   "confidence": "high",
+   "bcs": 31
+  },
+  {
+   "id": "expert-ch19-0295-30",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "He is jealous --- my fame. ( সে আমার সফলতায় ঈর্ষাপরায়ণ )",
+   "options": [
+    "on",
+    "for",
+    "of",
+    "with"
+   ],
+   "answer": "of",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৭",
+   "confidence": "high",
+   "bcs": 32
+  },
+  {
+   "id": "expert-ch19-0295-31",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Now-a-days many villages are lit --- electricity .",
+   "options": [
+    "with",
+    "by",
+    "from",
+    "on"
+   ],
+   "answer": "with",
+   "explanation": "",
+   "source": "১৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৭",
+   "confidence": "high",
+   "bcs": 14
+  },
+  {
+   "id": "expert-ch19-0295-32",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "The intellectuals can no longer be said to live --- the margins of the society.",
+   "options": [
+    "against",
+    "beyond",
+    "inside",
+    "before"
+   ],
+   "answer": "beyond",
+   "explanation": "",
+   "source": "২০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৭",
+   "confidence": "high",
+   "bcs": 20
+  },
+  {
+   "id": "expert-ch19-0295-33",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "She was oblivious --- the presence of her friend.",
+   "options": [
+    "of",
+    "about",
+    "for",
+    "on"
+   ],
+   "answer": "of",
+   "explanation": "",
+   "source": "১০তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৭",
+   "confidence": "high",
+   "bcs": 10
+  },
+  {
+   "id": "expert-ch19-0295-34",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "His illness is a mere pretext --- his absence.",
+   "options": [
+    "to",
+    "with",
+    "for",
+    "from"
+   ],
+   "answer": "for",
+   "explanation": "",
+   "source": "২১তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৭",
+   "confidence": "high",
+   "bcs": 21
+  },
+  {
+   "id": "expert-ch19-0295-35",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Many prefer donating money --------- distribution clothes.",
+   "options": [
+    "to",
+    "for",
+    "on",
+    "with"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৭",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch19-0295-36",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Every driver must be held --- his own actions. ( প্রত্যেক গাড়ী চালককে তার কাজের জন্য দায়ী করা হবে )",
+   "options": [
+    "responsible",
+    "for",
+    "blame",
+    "to"
+   ],
+   "answer": "responsible",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৭",
+   "confidence": "high",
+   "bcs": 27
+  },
+  {
+   "id": "expert-ch19-0295-37",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Choose the correct sentence:",
+   "options": [
+    "He refrained to take any drastic action.",
+    "He refrained on taking any drastic action.",
+    "He refrained in taking any drastic action.",
+    "He refrained from taking any drastic action."
+   ],
+   "answer": "He refrained from taking any drastic action.",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৭",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch19-0295-38",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "My wife reminded me --- .",
+   "options": [
+    "of my appointment",
+    "to go my appointment",
+    "to my appointment",
+    "my appointment"
+   ],
+   "answer": "of my appointment",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৭",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch19-0295-39",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Your answer is not relevant --- the question.",
+   "options": [
+    "Through",
+    "with",
+    "by",
+    "to"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "১৫তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৭",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch19-0295-41",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "I am not susceptible --- hypnotic influence. (15 th BCS (Written)) -His words are susceptible --- flattery. ( তার কথাগুলো তোষামদের উপযু্ক্ত )",
+   "options": [
+    "as",
+    "for",
+    "to",
+    "into"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "২৪তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৭",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch19-0296-42",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "He is suspected --- receiving stolen good.",
+   "options": [
+    "of",
+    "for",
+    "about",
+    "with"
+   ],
+   "answer": "of",
+   "explanation": "",
+   "source": "২৬তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৮",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch19-0296-43",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "He warned me --- the danger. (সে বিপদটির ব্যাপারে আমাকে সর্তক করল)",
+   "options": [
+    "about",
+    "on",
+    "of",
+    "for"
+   ],
+   "answer": "of",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৮",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch19-0296-44",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "I am not good --- translation. (আমি ভালো অনুবাদ করতে পারি না)",
+   "options": [
+    "about",
+    "for",
+    "in",
+    "at"
+   ],
+   "answer": "at",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৮",
+   "confidence": "high",
+   "bcs": 27
+  },
+  {
+   "id": "expert-ch19-0296-45",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "I am not bad --- tennis.",
+   "options": [
+    "in",
+    "at",
+    "with",
+    "on"
+   ],
+   "answer": "at",
+   "explanation": "",
+   "source": "১০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৮",
+   "confidence": "high",
+   "bcs": 10
+  },
+  {
+   "id": "expert-ch19-0296-46",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "There must be some remedy --- corruption.",
+   "options": [
+    "of",
+    "to",
+    "for",
+    "from"
+   ],
+   "answer": "for",
+   "explanation": "কোন রোগের প্রতিকার অর্থে: Remedy, cure, panacea; ইত্যাদির পর for বসে।",
+   "source": "১৫তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৮",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch19-0296-47",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Only graduates are eligible --- the post. (শুধু স্নাতক ডিগ্রিধারীই পদটির যোগ্য)",
+   "options": [
+    "with",
+    "in",
+    "to",
+    "for"
+   ],
+   "answer": "for",
+   "explanation": "কোন কাজে যোগ্য/ সক্ষম বুঝাতে competent, eligible, fit, suitable, qualified; ইত্যাদির পর for বসে।",
+   "source": "১৭তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৮",
+   "confidence": "high",
+   "bcs": 17
+  },
+  {
+   "id": "expert-ch19-0296-48",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "His illness is a mere pretext --- his absence.",
+   "options": [
+    "to",
+    "with",
+    "for",
+    "from"
+   ],
+   "answer": "for",
+   "explanation": "কোন কিছুর জন্য ছল/অজুহাত বুঝাতে Excuse, pretext; ইত্যাদির পর for বসে। সমজাতীয় অর্থে of এর ব্যবহার থেকে ৩টি প্রশ্ন-",
+   "source": "২১তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৮",
+   "confidence": "high",
+   "bcs": 21
+  },
+  {
+   "id": "expert-ch19-0296-49",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "He has assured me --- safety.",
+   "options": [
+    "of",
+    "for",
+    "with",
+    "at"
+   ],
+   "answer": "of",
+   "explanation": "",
+   "source": "১১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৮",
+   "confidence": "high",
+   "bcs": 11
+  },
+  {
+   "id": "expert-ch19-0296-50",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "The judge acquitted him --- the charge.",
+   "options": [
+    "from",
+    "of",
+    "for",
+    "out"
+   ],
+   "answer": "of",
+   "explanation": "Acquit somebody of something- কাউকে কোনো কিছু থেকে অব্যাহতি দেয়। সমজাতীয় অর্থে to এর ব্যবহার থেকে ৪টি প্রশ্ন",
+   "source": "৩২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৮",
+   "confidence": "high",
+   "bcs": 32
+  },
+  {
+   "id": "expert-ch19-0296-51",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Early rising is beneficial --- health.",
+   "options": [
+    "to",
+    "for",
+    "on",
+    "at"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "১৭তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৮",
+   "confidence": "high",
+   "bcs": 17
+  },
+  {
+   "id": "expert-ch19-0296-52",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "No country should yield --- foreign pressure.",
+   "options": [
+    "in",
+    "from",
+    "to",
+    "with"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "১৫তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৮",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch19-0296-53",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "They gave me a form and told me to ---.",
+   "options": [
+    "fill on",
+    "fell into",
+    "fill into",
+    "fill in"
+   ],
+   "answer": "fill in",
+   "explanation": "",
+   "source": "৩৫তম বিসিএস লিখিত ও অন্যান্য",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch19-0296-54",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "He was accused --- a crime which he did not commit.",
+   "options": [
+    "to",
+    "in",
+    "on",
+    "of"
+   ],
+   "answer": "of",
+   "explanation": "",
+   "source": "১১তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৮",
+   "confidence": "high",
+   "bcs": 11
+  },
+  {
+   "id": "expert-ch19-0296-55",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Are you doing anything special --- the weekend? (সাপ্তাহিক ছুটির দিনে তুমি কি বিশেষ কিছু করছ )",
+   "options": [
+    "in",
+    "for",
+    "on",
+    "at"
+   ],
+   "answer": "at",
+   "explanation": "",
+   "source": "১৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৮",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch19-0297-56",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "She said nothing --- reply. (সে জবাবে কিছুই বললো না)",
+   "options": [
+    "to",
+    "by",
+    "in",
+    "on"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "২২তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৯",
+   "confidence": "high",
+   "bcs": 22
+  },
+  {
+   "id": "expert-ch19-0297-57",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Some writers sink --- oblivion in course of time. (কিছু লেখক সময়ের বিবর্তনে বিস্মৃত হয়ে যায়)",
+   "options": [
+    "on",
+    "from",
+    "under",
+    "into"
+   ],
+   "answer": "into",
+   "explanation": "",
+   "source": "৩৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৯",
+   "confidence": "high",
+   "bcs": 33
+  },
+  {
+   "id": "expert-ch19-0297-58",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "I decided to go --- with my friend as I needed some exercise.",
+   "options": [
+    "to a walk",
+    "for a walk",
+    "for a walking",
+    "walk"
+   ],
+   "answer": "for a walk",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৯",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch19-0297-59",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "They travelled to saver ---. ( তারা পায়ে হেঁটে সাভার গেল)",
+   "options": [
+    "on foot",
+    "by walking",
+    "on their foot",
+    "by foot"
+   ],
+   "answer": "on foot",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৯",
+   "confidence": "high",
+   "bcs": 29
+  },
+  {
+   "id": "expert-ch19-0297-60",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "He has paid the penalty --- his crimes --- five years of prison.",
+   "options": [
+    "for , with",
+    "for , for",
+    "about , at",
+    "for , in"
+   ],
+   "answer": "for , with",
+   "explanation": "",
+   "source": "২২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৯",
+   "confidence": "high",
+   "bcs": 22
+  },
+  {
+   "id": "expert-ch19-0297-61",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "My wife reminded/reminds me -----.",
+   "options": [
+    "of my appointment",
+    "to go my appointment",
+    "to my appointment",
+    "my appointment"
+   ],
+   "answer": "of my appointment",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৯",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch19-0303-34",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "I acceded --- his request.",
+   "options": [
+    "by",
+    "on",
+    "কে প্রাধান্য দিতে হবে। তবে upon না থাকলে on উত্তর করা ( ঢাঃবিঃ (E) ০৩-০৪, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (G) ১৭-১৮)",
+    "with"
+   ],
+   "answer": "by",
+   "explanation": "",
+   "source": "বাংলাদেশ কৃষি ব্যাংক-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch19-0307-82",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Do not brood so much --- your misfortune",
+   "options": [
+    "in",
+    "at",
+    "on on",
+    "upon"
+   ],
+   "answer": "on on",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক (সুরমা)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch19-0317-163",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "The poor are deprived --- their rights.",
+   "options": [
+    "of",
+    "to",
+    "for ( বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ( B ) ১১-১২, বেঃরোঃবিঃ (F) ১৩-১৪) ) ( শ্রম অধিদপ্তরের শ্রম অফিসার -৯৬ ) of",
+    "on"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "প্রতিরক্ষা মন্ত্রণালয়ের সিভিলিয়ান স্টাফ অফিসার-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch19-0320-191",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "He was equal --- the task. ( সে কাজটিতে উপযুক্ত ছিল",
+   "options": [
+    "of",
+    "for",
+    "াঁকতে সুদক্ষ)",
+    "at"
+   ],
+   "answer": "at",
+   "explanation": "",
+   "source": "প্রাক-প্রাথমিক সহকারী শিক্ষক (হোয়াংহো) -১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch19-0335-306",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Find the correct sentence from the following.",
+   "options": [
+    "Karim takes pride for wealth.",
+    "Karim takes pride over wealth.",
+    "Karim takes pride from wealth.",
+    "Karim takes pride in wealth. (শব্দটি কেটে দাও)"
+   ],
+   "answer": "Karim takes pride in wealth. (শব্দটি কেটে দাও)",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (G) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch19-0348-412",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "I was surprised --- your absent-mindedness.",
+   "options": [
+    "with",
+    "for",
+    "at ) for",
+    "on"
+   ],
+   "answer": "on",
+   "explanation": "",
+   "source": "রাঃবিঃ (সমাজবিজ্ঞান) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch19-0349-424",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "There must be some remedy --- corruption.",
+   "options": [
+    "of",
+    "to",
+    "for abstain, ban, hinder, deter, রোগে ভুগা: suffer; রোগ হতে মুক্তি: MCQ দেখুন) (সে সাতদিন ধরে জ্বরে ভুগছে)",
+    "for"
+   ],
+   "answer": "of",
+   "explanation": "",
+   "source": "রাঃবিঃ (সমাজকর্ম) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৪১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch19-0352-460",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "I am inclined -- stick -- it. (আমি এটাতেই লেগে থাকতে ইচ্ছুক)",
+   "options": [
+    "to , to",
+    "to , for",
+    "for",
+    "by"
+   ],
+   "answer": "to , to",
+   "explanation": "",
+   "source": "প্রাক-প্রাথমিক সহকারী শিক্ষক (তিতাস) -১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch19-0353-478",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "There is no hindrance --- his going there.",
+   "options": [
+    "of,",
+    "in",
+    "to,",
+    "at"
+   ],
+   "answer": "at",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্ন. ব্যাংক (Supervisor)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch19-0356-511",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "She said nothing --- reply. (সে জ বাবে কিছুই বললো না)",
+   "options": [
+    "to",
+    "by",
+    "in",
+    "within"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "বাংলাদেশ কমার্স ব্যাংক লি. সহকারী অফিসার, সাধারণ-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch19-0357-520",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "I am fed up --- waiting for her to telephone.",
+   "options": [
+    "in",
+    "with",
+    "by )",
+    "for"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "মহা-হিসাব নিরীক্ষকের অধীন অডিটর-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৪৯",
+   "confidence": "high"
+  }
+ ]
+}

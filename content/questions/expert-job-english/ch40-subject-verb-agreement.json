@@ -1,0 +1,2722 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch40",
+ "questions": [
+  {
+   "id": "expert-ch40-0566-01",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "“Subject-Verb Agreement” refers to-",
+   "options": [
+    "person only",
+    "number, person and gender",
+    "number and person",
+    "number only"
+   ],
+   "answer": "number and person",
+   "explanation": "",
+   "source": "৩৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৮",
+   "confidence": "high",
+   "bcs": 33
+  },
+  {
+   "id": "expert-ch40-0566-02",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The Arabian Nights --- still a great favourite.",
+   "options": [
+    "has",
+    "are",
+    "is",
+    "were"
+   ],
+   "answer": "is",
+   "explanation": "The Arabian Nights- ( আরব্য রজনী) হচ্ছে একটি বইয়ের নাম তাই verb টি singular হবে এবং “ হওয়া ” অর্থে be verb (am, is, are, was, were ) ব্যবহৃত হয় বিধায় has এর পরিবর্তে is হবে। And যুক্ত Phrase থেকে ১টি প্রশ্ন",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৮",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch40-0566-03",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Slow and steady --- the race. (ধীর-স্থির (ব্যক্তিই) জয়লাভ করেন/ সবুরে মেওয়া ফলে)",
+   "options": [
+    "will win",
+    "won",
+    "wins",
+    "has won"
+   ],
+   "answer": "wins",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৮",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch40-0566-04",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Neither Rahim nor Rini --- qualified for the job.",
+   "options": [
+    "are",
+    "is",
+    "was",
+    "were"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৮",
+   "confidence": "high",
+   "bcs": 29
+  },
+  {
+   "id": "expert-ch40-0566-05",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Neither Rini nor Simi --- qualified for the job.",
+   "options": [
+    "are",
+    "is",
+    "were",
+    "had"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৮",
+   "confidence": "high",
+   "bcs": 29
+  },
+  {
+   "id": "expert-ch40-0566-06",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "At least one of the students --- full marks every time.",
+   "options": [
+    "get",
+    "are getting",
+    "gets",
+    "have got"
+   ],
+   "answer": "gets",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৮",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch40-0566-07",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Everybody have gone there.",
+    "Everybody has gone there.",
+    "Everybody are gone there.",
+    "Everybody has went there."
+   ],
+   "answer": "Everybody has gone there.",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৮",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch40-0566-08",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The correct sentence:",
+   "options": [
+    "All of it depend on you.",
+    "All of it are depending on you.",
+    "All of it depends on you.",
+    "All of it are depended on you."
+   ],
+   "answer": "All of it depends on you.",
+   "explanation": "",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৮",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-ch40-0567-10",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Three-fourths of the work --- finished.",
+   "options": [
+    "have been",
+    "was",
+    "were",
+    "has been"
+   ],
+   "answer": "has been",
+   "explanation": "work অনুসারে verb হতে পারবে was/has been । এখানে উভয় ক্ষেত্রেই passive voice আছে। তাহলে বাস্তব অর্থ দিয়ে চিন্তা করি:: যদি was বসাই",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৯",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch40-0567-01",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "“Subject-Verb Agreement” refers to-",
+   "options": [
+    "person only",
+    "number, person and gender",
+    "number and person",
+    "number only"
+   ],
+   "answer": "number and person",
+   "explanation": "",
+   "source": "৩৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৯",
+   "confidence": "high",
+   "bcs": 33
+  },
+  {
+   "id": "expert-ch40-0567-02",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Verb agrees with",
+   "options": [
+    "noun",
+    "pronoun",
+    "adjective",
+    "subject , number and person"
+   ],
+   "answer": "subject , number and person",
+   "explanation": "",
+   "source": "ইঃবিঃ (C) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0568-03",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The big room --- air-conditioned. ( বড় রুমটি শিতাতপ নিয়ন্ত্রিত )",
+   "options": [
+    "is",
+    "are",
+    "should",
+    "do"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "জঃবিঃ (A) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0568-04",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "None (to show) respect there. Right from of verb is--",
+   "options": [
+    "shows",
+    "show",
+    "is showing",
+    "was showing"
+   ],
+   "answer": "show",
+   "explanation": "প্রশ্নটিতে none কে plural বিবেচনা করে উত্তর b । সেখানেই কেউ সম্মান করেনি। এরূপ অর্থে বুঝা যায় none = plural বুঝাচ্ছে।",
+   "source": "রাঃবিঃ (E) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0568-05",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Education for all people --- a mammoth task .",
+   "options": [
+    "are",
+    "is",
+    "be",
+    "have"
+   ],
+   "answer": "is",
+   "explanation": "বাক্যে সর্বদা subject এর number ও person অনুসারে verb নির্ধারিত হয়। বাক্যে subject এর মূল কর্তা হচ্ছে education যা third person singular number । একে মনে মনে It ধরুন। তাই https://www.facebook.com/expertalim/ হলে verb কেমন হবে? িভ singular রূপ হয় এবং বাক্যের subject ও িড বলতে কোন একটিমাত্র ব্যক্তি, বস্তু, েদখে The boys are not lazy. Plural QR ত Plural subject singular subject tense, voice কে They কে মনে মনে ও অন্যান্য ভাবুন; কারণ যেকোন factor He/It বিবেচনা করলে ভাবুন; কারণ plural ক ি েকা েড করু ন",
+   "source": "১৪তম বেসর. শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0568-06",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The dangers of a storm --- torrential rains, high winds and storm surges.",
+   "options": [
+    "include",
+    "includes",
+    "including",
+    "to include"
+   ],
+   "answer": "include",
+   "explanation": "",
+   "source": "বাংলাদেশ জুট মিল করপোরেশনের অফিসার-২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0568-07",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Twenty thousand roses --- nothing in comparison to this marigold.",
+   "options": [
+    "is",
+    "are",
+    "have",
+    "be"
+   ],
+   "answer": "are",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (B) সেট-এ/বি/সি , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0568-08",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The machinery --- working well.",
+   "options": [
+    "is",
+    "were",
+    "are",
+    "should"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "৬ষ্ঠ বেসরকারী প্রভাষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0569-09",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Which of the following sentence is correct? ( সে এবং আমি সুস্থ আছি)",
+   "options": [
+    "He and I am well.",
+    "He and I is well.",
+    "He and I are well.",
+    "He and I was well."
+   ],
+   "answer": "He and I are well.",
+   "explanation": "২ বা ততোধিক pronoun subject",
+   "source": "রাঃবিঃ (E-even), ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0569-13",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "These grapes --- sour. ( ্্এই আঙ্গুরগুলো টক )",
+   "options": [
+    "tasting",
+    "are tasting",
+    "tastes",
+    "taste"
+   ],
+   "answer": "taste",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ০৬-০৭, রাঃবিঃ (E-odd), ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0569-10",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "They each --- informed last night. ( তাদের প্রত্যেককে গত রাত্রে জানানো হয়েছিল)",
+   "options": [
+    "are",
+    "was",
+    "were",
+    "has been"
+   ],
+   "answer": "were",
+   "explanation": "each এর পূর্বপদ plural তাই verb হবে plural, এবং বাক্যে last night আছে বিধায় উত্তর- were ইত্যাদি subject হলে verb কেমন হয়? বর্ণ( A, B, I, X, Z, ক, ঘ, ফ),সংখ্যা/ হলে তা 3 rd person singular I is a pronoun. I is a English letter. িড িভ যোগ/+ কোন কিছু একত্রিত করা ও person (I have a book- আমার একটি বই আছে ) েদখে I ) হচ্ছে ইংরেজি বর্ণমালার ৯ম তম বর্ণ] [রাঃবিঃ সমাজবি. ০৯-১০] QR ত বর্ণের নাম)। সুতরাং D will be verb টি am না হয়ে is হবে। Ans:a েকা েড Verb এর সাথে s/es কিভাবে বসে? ক ি এ বাক্যের subject করু যেমন: The headmaster wants to ন subject 3 rd person singular অবস্থায় verb এর সাথে যুক্ত না থাকলে verb টি plural হয়। ( অর্থাৎ plural [noun এর সাথে s/es থাকলে তা plural] কে He এবং সকল plural noun কে they ভাবুন ] Indefinite tense করেলেই তা continuous অর্থ প্রকাশ ব্যাখ্যা: These grapes হচ্ছে plural subject মনে মনে they ভাবুন সুতরাং verb টি they এর সাথে মিলিয়ে পড়ুন। they are tasting/ they taste হতে পারে। এখন taste এর continuous tense হয় না বিধায় b ভুল।",
+   "source": "বঃবিঃ (A) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0569-14",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "This book --- to my uncle.",
+   "options": [
+    "belonging",
+    "belongs",
+    "was belonging",
+    "is belonging"
+   ],
+   "answer": "belongs",
+   "explanation": "belong verb এর continuous tense হয় না বিধায় singular verb হওয়া সত্ত্বেও option(c,d) ভুল।",
+   "source": "ঢাঃবিঃ ( A ) ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0570-15",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Gulliver’s Travels --- wonderful to read. (গালিভারের ভ্রমণ কাহিনী পড়তে খুব ভালো লাগে)",
+   "options": [
+    "has",
+    "are",
+    "is",
+    "were"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "রাঃ বিঃ (A- জোড়) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0570-16",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The United States of America --- a rich country.",
+   "options": [
+    "are",
+    "were",
+    "was",
+    "is"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "হাঃদাঃবিঃপ্রঃবিঃ (E) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0570-17",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The Arabian Nights --- still a great favourite.",
+   "options": [
+    "has",
+    "are",
+    "is",
+    "were"
+   ],
+   "answer": "is",
+   "explanation": "The Arabian Nights- ( আরব্য রজনী) হচ্ছে একটি বইয়ের নাম তাই verb টি singular হবে এবং “ হওয়া ” অর্থে be verb(am, is, are, was, were ) ব্যবহৃত হয় বিধায় has এর পরিবর্তে is হবে।",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬২",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch40-0570-18",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Cultural Studies --- a new meaning of culture.",
+   "options": [
+    "gives",
+    "give",
+    "offer",
+    "showing"
+   ],
+   "answer": "gives",
+   "explanation": "Cultural Studies- একটি বিষয়ের নাম (সাংস্কৃতিক শিক্ষা) তাই verb টি singular হবে। অর্থাৎ Subject 3 rd person Singular number হলে verb এর সাথে s/es যুক্ত হয়।",
+   "source": "জঃবিঃ Adv. Eng ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0570-19",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Mars --- a planet in our solar system.",
+   "options": [
+    "are",
+    "is",
+    "was",
+    "will be"
+   ],
+   "answer": "is",
+   "explanation": "Mars আমাদের সৌরজগতের একটি গ্রহের নাম (মঙ্গলগ্রহ) তাই verb টি singular এবং বাক্যটি চিরন্তন সত্য তাই Present Indefinite tense এ হবে। সুতরাং verb টি was/are না হয়ে is হবে। থাকলেও তা singular noun + singular verb হয়? গুলো পড়াশোনার Subject ( বিষয়) এর নাম পদার্থবিদ্যা আমার পছন্দের বিষয় ) Physics Economics Innings ( পদার্থবিদ্যা ) ( অর্থনীতি ) (পর্ব) Linguistics Civics Politics ( ভাষা বিজ্ঞান) (পৌরণীতি) ( রাজনীতি ) Forestry বিশেষ সতর্কতা: Gallows শব্দটি (অরণ্যবিদ্যা) plural ও হতে পারে। ইত্যাদি থাকলে এদের দ্বারা His Physics are low. ( তার পদার্থের জ্ঞান কম ) ‘s’ থাকলেও তা Singular হয়।",
+   "source": "জঃবিঃ D ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0571-20",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Physics/ Economics/ Mathematics (be) my favorite subject.",
+   "options": [
+    "are",
+    "will be",
+    "be",
+    "is"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "City Bank-১১, মাধ্যমিক সহকারী শিক্ষ-০৯, পরিবেশ ও বনমন্ত্রণালয়ে অধিদপ্তরেও পরিবেশ এবং রিসার্চ অফিসার: ০৬, খাদ্য অধি. (উপ-পরিদর্শক)- ১৯ নভে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0571-21",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Ill news ----- apace. ( দুঃসংবাদ বাতাসের আগে যায়)",
+   "options": [
+    "run",
+    "runs",
+    "running",
+    "ran"
+   ],
+   "answer": "runs",
+   "explanation": "",
+   "source": "সমাজসেবা অধিদপ্তরের প্রবেশনারি অফিসার -১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0571-23",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Forestry --- favourite subject.",
+   "options": [
+    "are",
+    "is",
+    "are about",
+    "deal"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "চঃ বিঃ (C) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0571-24",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "His mathematics --- weak. ( তার গাণিতিক দক্ষতাগুলো দুর্বল )",
+   "options": [
+    "is",
+    "are",
+    "have",
+    "none"
+   ],
+   "answer": "are",
+   "explanation": "উপরের টেবিলে “Advanced Learning” অংশটি দেখুন-",
+   "source": "জাঃবিঃ ( C) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0571-25",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Economics --- my favourite subject. ( অর্থনীতি হচ্ছে আমার প্রিয় বিষয় )",
+   "options": [
+    "is",
+    "are",
+    "had",
+    "have"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ ( ঘ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0571-28",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Majority --- present in the meeting.",
+   "options": [
+    "am",
+    "are",
+    "is",
+    "have"
+   ],
+   "answer": "are",
+   "explanation": "",
+   "source": "কুঃবিঃ (B) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0572-30",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Complete the sentence: The news --- always bad now-a-days.",
+   "options": [
+    "is",
+    "are",
+    "was",
+    "were"
+   ],
+   "answer": "is",
+   "explanation": "News- singular এবং প্রদত্ত প্রশ্নে always থাকায় sentence টি present Ind. tense এ is উত্তর।",
+   "source": "ঢাঃবিঃ D ০০-০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0572-32",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The wages of sin (be) death.",
+   "options": [
+    "are",
+    "is",
+    "has been",
+    "have been"
+   ],
+   "answer": "is",
+   "explanation": "The wages of sin is death. ( পাপে মৃতু্য আনে) এটি একটি প্রবাদবাক্য। এখানে wages দ্বারা পরিণাম বুঝাচ্ছে তাই verb টি singular হবে। Sub. এরপর Verb singular না plural হয়? noun গুলো আলাদা ব্যক্তি বা বস্তুকে ( আমার পরিবার এবং আমি ভাল আছি) িভ tense, voice they ভাবুন উত্তর করা সহজ হবে। ও অন্যান্য factor বিবেচনা করতে হবে। ও িড েদখে",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0573-37",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Two and two --- four. (NSI অফিস এসিসট্যান্ট ১৭ ) Four and four --- eight .",
+   "options": [
+    "made",
+    "are",
+    "makes",
+    "make"
+   ],
+   "answer": "makes",
+   "explanation": "",
+   "source": "বাংলাদেশ কোস্ট গার্ড ও কৃষি প্রশিক্ষণ একাডেমীর নার্স এবং ফায়ার সার্ভিস অ্যান্ড সিভিল ডিফেন্স- ফোরম্যান ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0573-40",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Each boy and each girl (dress) with a new dress.",
+   "options": [
+    "was dressed",
+    "were dressed",
+    "dresses",
+    "have dressed"
+   ],
+   "answer": "was dressed",
+   "explanation": "dress এর passive voice এ preposition “ with ” বসে। তাই বাক্যটি passive গঠনে হবে।",
+   "source": "রাঃবিঃ মার্কেটিং ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0573-43",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Coffee and tea --- now a day’s offered as alternative.",
+   "options": [
+    "are",
+    "had",
+    "have",
+    "will"
+   ],
+   "answer": "are",
+   "explanation": "",
+   "source": "চঃবিঃ ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0573-44",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Coffee and tea --- served in the evening.",
+   "options": [
+    "was",
+    "were",
+    "have",
+    "had"
+   ],
+   "answer": "were",
+   "explanation": "কফি এবং চা আলাদা আলাদা দেওয়া হয়। তাই plural হিসেবে বিবেচনা করে উত্তর করা হয়েছে were;",
+   "source": "রাঃবিঃ (E২) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0573-38",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Twenty divided by ten --- two. ( বিশ দশ দ্বারা ভাগ করলে দুই হয়)",
+   "options": [
+    "are",
+    "were",
+    "make",
+    "is"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "নোঃবিঃপ্রঃবিঃ (B) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0573-42",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Every leaf and every flower --- fallen off the tree.",
+   "options": [
+    "has",
+    "have",
+    "is",
+    "was"
+   ],
+   "answer": "has",
+   "explanation": "",
+   "source": "কুঃবিঃ (B) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0573-45",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Bread and Butter --- my favourite breakfast.",
+   "options": [
+    "was",
+    "are",
+    "were",
+    "is"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "জাঃবিঃ (ঘ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0573-46",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Bread and jelly (be) her favourite breakfast.",
+   "options": [
+    "is",
+    "are",
+    "have been",
+    "were"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৩-০৪ , জাঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0574-50",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "My friend and benefactor --- come.",
+   "options": [
+    "have",
+    "has",
+    "have been",
+    "has been"
+   ],
+   "answer": "has",
+   "explanation": "",
+   "source": "এনএসটিইউ (ডি) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0574-51",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The Headmaster and Secretary --- present at the last meeting.",
+   "options": [
+    "is",
+    "was",
+    "have",
+    "were"
+   ],
+   "answer": "was",
+   "explanation": "",
+   "source": "পরিবেশ অধিদপ্তরে ফিল্ড ইনভেস্টিগেটর রিসার্চ অ্যাসিস্টেন্ট-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0574-52",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The chairman and secretary --- present at the last meeting.",
+   "options": [
+    "were",
+    "is",
+    "have",
+    "was"
+   ],
+   "answer": "was",
+   "explanation": "বাক্যের subject singular এবং বাক্যে last থাকার কারণে is না হয়ে was হয়েছে। হলে Verb singular না plural হয়? Well and woe- সুখ-দুঃখ , Slow and ) ইত্যাদি phrase গুলো Singular তাই এই বাক্যের subject plural ধরা হয়েছে। He/It ভাবুন; Plural subject কে They ভাবুন; A will win B won C wins D has won Ans:c ব্যাখ্যা: দুটি noun, and দ্বারা যুক্ত হয়ে যদি একই ভাব অর্থ প্রকাশ করে, তবে সেটি singular হয়। এজন্য শূন্যস্থানে wins হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক-১৮ (স্থগিত ১৪) ২০ জেলা, কুঃবিঃ (C) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0575-54",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The bed and breakfast --- charming. ( অতিথিসেবা মনোমুগ্ধকর ছিল)",
+   "options": [
+    "are",
+    "were",
+    "was",
+    "have been"
+   ],
+   "answer": "was",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (G) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0575-57",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The virtuous (be) always happy.",
+   "options": [
+    "have been",
+    "are",
+    "is",
+    "none of these"
+   ],
+   "answer": "are",
+   "explanation": "",
+   "source": "Medical ০৫-০৬ , রাঃবিঃ ০৭-০৮ , হাঃদাঃবিঃপ্রঃবিঃ (C) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0575-58",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The poor --- in rain days. ( গরীবেরা বৃষ্টির দিনে অনাহারে থাকে)",
+   "options": [
+    "starves",
+    "starve",
+    "depend",
+    "stays https://www.youtube.com/c/ExpertEnglishAdda"
+   ],
+   "answer": "starve",
+   "explanation": "",
+   "source": "খুঃবিঃ ( বিজ্ঞন, স্কুল) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0575-59",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The poor --- much in winter.",
+   "options": [
+    "suffer",
+    "gaining",
+    "gained",
+    "be gained"
+   ],
+   "answer": "suffer",
+   "explanation": "Adj.- এর পূর্বে The ব্যবহৃত হলে, তা সবসময় Common Plural noun হিসেবে ব্যবহৃত হয়। এখানে suffer অর্থ-কষ্টে ভোগা। the poor অর্থ গরিবেরা। বাক্যের বাংলা: গরিবেরা শীতে কষ্ট ভোগ করে।",
+   "source": "১২ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0575-60",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The cautious --- not always cowards.",
+   "options": [
+    "is",
+    "was",
+    "are",
+    "were"
+   ],
+   "answer": "are",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (সুপারভাইজার)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0576-61",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Every member of my family --- here tonight.",
+   "options": [
+    "be",
+    "is",
+    "are",
+    "were"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "দুযোর্গ ব্যবস্থাপনা মন্ত্রণালয়ের অফিস সহকারী-১৯, রাঃবিঃ ( B- অবাণিজ্য) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0576-63",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "--- pair of socks --- too small for me. ( আমার জন্য এই মোজা জোড়া অনেক ছোট )",
+   "options": [
+    "This , is",
+    "These , are",
+    "These , is",
+    "This , are"
+   ],
+   "answer": "This , is",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0576-64",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Millions of office workers --- most of their time sitting in front of computer screens.",
+   "options": [
+    "to",
+    "spend",
+    "are",
+    "spent"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "Modhumoti Bank Ltd. Probationary Officer A spend B spending (PO) ২০১ ৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0576-65",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "A day on Mars --- slightly --- than a day on earth.",
+   "options": [
+    "are, long",
+    "can be as longer",
+    "was, long",
+    "is, longer"
+   ],
+   "answer": "is, longer",
+   "explanation": "বাক্যের অর্থ- পৃথিবীর একটি দিনের চেয়ে মঙ্গলগ্রহের একটি দিন সামান্য বড়। একদিকে subject- A day হচ্ছে singular আবার এই বাক্যটি বিজ্ঞানসম্মত তাই present indefinite tense এ singular verb(is) হয়েছে। এবং than থাকার কারণে comparative word(longer) হয়েছে।",
+   "source": "ঢাঃবিঃ (খ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0576-66",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "I stretched for tissue but the box of the tissues --- nearly empty.",
+   "options": [
+    "was",
+    "were",
+    "has",
+    "have"
+   ],
+   "answer": "was",
+   "explanation": "এই বাক্যে subject ( the box ) যা singular যাকে মনে মনে it ধরলে, উত্তর হতে পারে it has/ it was । এখন উত্তর was হয়েছে। আর has হবে না কারণ tense বিবেচনায় ১ম অংশ past tense আছে।",
+   "source": "উপজেলা পোস্টমাস্টার-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0576-67",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The capacity of the students --- to be evaluated.",
+   "options": [
+    "are",
+    "has",
+    "were",
+    "will"
+   ],
+   "answer": "has",
+   "explanation": "",
+   "source": "রাঃবিঃ (B-Law) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0576-68",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The scenery of Cox’s Bazar -- charming.",
+   "options": [
+    "was",
+    "are",
+    "were",
+    "is"
+   ],
+   "answer": "is",
+   "explanation": "Scenery Uncountable Noun বিধায় verb হবে singular; অন্যদিকে (ককা্রবাজারের দৃশ্য মনোরম) যা এখনও আছে তাই বাক্যটি present tense হবে বিধায় উত্তর- d ।",
+   "source": "রাঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0576-69",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The father with his seven daughters --- left the house.",
+   "options": [
+    "have",
+    "are",
+    "has",
+    "was"
+   ],
+   "answer": "has",
+   "explanation": "",
+   "source": "১৬তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়)- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0576-70",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The taste of mangoes --- me very much. ( আমের স্বাদ আমাকে প্রলুব্ধ করে)",
+   "options": [
+    "tempting",
+    "tempts",
+    "tempt",
+    "have tempted"
+   ],
+   "answer": "tempts",
+   "explanation": "",
+   "source": "স্থানীয় সরকার, পল্লী উন্নয়ন ও সমবায় মন্ত্রণালয়ের সহকারী প্রকৌশলী (সিভিল) -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0576-71",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The price of rice --- rising.",
+   "options": [
+    "is",
+    "was",
+    "have",
+    "are"
+   ],
+   "answer": "is",
+   "explanation": "বর্তমান সময়ে চালের দাম বৃদ্ধি পাচ্ছে। তাই এরূপ অর্থে Present tense এর “is” verb ব্যবহার হবে।",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্র. উপ-সহ. প্রকৌশলী (সিভিল) ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0576-72",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The presence of students is important. Here ----- .",
+   "options": [
+    "subject differs from verb",
+    "subject agrees with verb",
+    "subject and verb do not go together",
+    "subject is in plural number"
+   ],
+   "answer": "subject agrees with verb",
+   "explanation": "এখানে singular subject(presence) এর সাথে is বসেছে বিধায় বলা যায় subject এর সাথে verb এর agreement হয়েছে।",
+   "source": "বহিরাগমন ও পাসপোর্ট অধিদপ্তরের সহকারী পরিচালক-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0577-73",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "A writer of stories -------------- need of imagination.",
+   "options": [
+    "does",
+    "have",
+    "is",
+    "has"
+   ],
+   "answer": "has",
+   "explanation": "এ বাক্যে has main verb এবং need noun হিসেেবে কাজ করেছে। Advanced Learning: Subject এর অবস্থানে কোনো noun এর apposition হিসেবে দুই কমার মাঝে অতিরিক্ত যাই থাক তা বাক্যে অর্থ ছাড়া কোন প্রভাব ফেলবে না। দ্বিধাগ্রস্থ হওয়ার কারণ নেই। এক্ষেত্রে আসল subject থেকে verb অনেক দুরে থাকতেই পারে। যেমন: নিচের বাক্যগুলোতে decoration ও scopes হলো subject আর বেশ দুরে শূন্যস্থানে বসবে verb ।",
+   "source": "শ্রম পরিদপ্তরের সহ: শ্রম পরিচালক-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0577-76",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "‘Karim as well as Nayeem --- praise.",
+   "options": [
+    "are deserving",
+    "deserves",
+    "deserve",
+    "is deserving"
+   ],
+   "answer": "deserves",
+   "explanation": "deserve verb এর সাধারণত continuous tense হয় না বিধায় উত্তর- d না হয়ে উত্তর হবে- b",
+   "source": "রেজিস্টার্ড বেসরকারী প্রাথমিক সহকারী শিক্ষক (টগর) -১১, হুবহু কমন প্রশ্ন: প্রাথমিক বিদ্যালয় সহকারী র্শিক্ষক (৪- ধাপ)- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0577-77",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The man along with her neighbours -- working for the welfare of the people.",
+   "options": [
+    "have",
+    "is",
+    "were",
+    "are"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "পিএসসি-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0577-78",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The principal along with his students --- planting trees for two hours .",
+   "options": [
+    "have been",
+    "has been",
+    "is",
+    "are"
+   ],
+   "answer": "has been",
+   "explanation": "",
+   "source": "১৫তম প্রভাষক নিবন্ধন (কলেজ/সমপযার্য়): ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0577-74",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The decoration of the new office block , including the furniture and curtains , --- ----.",
+   "options": [
+    "is more pleasing",
+    "are more pleasing",
+    "have most pleasing",
+    "is most pleasing"
+   ],
+   "answer": "is most pleasing",
+   "explanation": "",
+   "source": "জনতা ব্যাংক ( AEO) - ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0577-75",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Each learner of English --- a good dictionary.",
+   "options": [
+    "need",
+    "is",
+    "are",
+    "needs"
+   ],
+   "answer": "needs",
+   "explanation": "",
+   "source": "সমাজসেবা অধিদপ্তরে সহকারী শিক্ষক-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0577-79",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Mr. Salim, accompanied by his ক daughter sumi and his only son Dipu, --- করু killed yesterday.",
+   "options": [
+    "was",
+    "were",
+    "have been",
+    "had"
+   ],
+   "answer": "was",
+   "explanation": "",
+   "source": "ন বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (জি) সেট-সি , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0577-81",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The headmaster along with his colleagues --- coming here today. (প্রধান শিক্ষক তার সহকামীর্দের সাথে নিয়ে আজ এখানে আসতেছেন)",
+   "options": [
+    "have",
+    "is",
+    "were",
+    "are"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "১১তম শিক্ষক নিবন্ধন (স্কুল/সমপর্যায়-২)-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0578-83",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Everything including to the books --- bought.",
+   "options": [
+    "were",
+    "was",
+    "are",
+    "have"
+   ],
+   "answer": "was",
+   "explanation": "",
+   "source": "আনসার দপ্তর সার্কেল এডজুটেন্ট (স্বরাষ্ট্র মন্ত্রণালয়-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0578-84",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The chief competitor , as well as ourselves , --- prices this summer.",
+   "options": [
+    "is obliged to raise",
+    "is obliged to rising",
+    "are obliged to raise",
+    "are obliged in rising"
+   ],
+   "answer": "is obliged to raise",
+   "explanation": "",
+   "source": "জনতা ব্যাংক ( AEO)- ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0578-88",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Neither Rahim nor Rini --- qualified for the job.",
+   "options": [
+    "are",
+    "is",
+    "was",
+    "were"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭০",
+   "confidence": "high",
+   "bcs": 29
+  },
+  {
+   "id": "expert-ch40-0578-89",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Neither Jane nor her brothers -- a consent form for tomorrow’s field trip.",
+   "options": [
+    "need",
+    "needs",
+    "is needing",
+    "has need"
+   ],
+   "answer": "need",
+   "explanation": "nor- এরপর plural noun থাকলে verb অবশ্যই plural হয়; তাই উত্তর হবে ( need ) ।",
+   "source": "ঢাঃবিঃ (C) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0578-85",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Her brother along with her parents insist that She remain in school.",
+   "options": [
+    "are insisting",
+    "have insisting",
+    "insists",
+    "were insisting"
+   ],
+   "answer": "insists",
+   "explanation": "",
+   "source": "বাংলাদেশ হাউজ বিল্ডিং কর্পোরেশন (অফিসার)-১১, খুঃবিঃ (L) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0578-86",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Mr Ali as well as his two sons (to be) present there yesterday.",
+   "options": [
+    "was",
+    "were",
+    "is",
+    "are"
+   ],
+   "answer": "was",
+   "explanation": "as well as পূর্বের noun Mr. Ali হচ্ছে singular বিধায় verb টি singular হবে এবং বাক্যে yesterday আছে বিধায় verb এর past indefinite tense হবে। তাই verb হিসেবে was ্বসবে।",
+   "source": "রাঃবিঃ (F ১ ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0578-87",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Nipa as well as her brothers (come) to me.",
+   "options": [
+    "have come",
+    "are coming",
+    "was gone",
+    "has come"
+   ],
+   "answer": "has come",
+   "explanation": "",
+   "source": "৬ষ্ঠবেসরকারী প্রভাষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0578-90",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Neither the moon nor the stars --- ন visible last night. The verb to fill in the gap should be-",
+   "options": [
+    "was",
+    "were",
+    "are",
+    "had been"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণা. অধীন বিটিবি-এর সহকারী প্রকৌশলী (সিভিল) -২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0578-91",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Neither the salesman nor the marketing manager --- of the system.",
+   "options": [
+    "is favouring",
+    "are for favour",
+    "are in favour",
+    "is in favour"
+   ],
+   "answer": "is in favour",
+   "explanation": "",
+   "source": "জনতা ব্যাংক ( AEO)- ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0579-93",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Neither Mr. Karim nor his friend are invited to speak at the seminar.",
+   "options": [
+    "is invited to speak at the seminar.",
+    "are invited to speak at the seminar .",
+    "is to speak at the seminar.",
+    "are speaking at the seminar."
+   ],
+   "answer": "is invited to speak at the seminar.",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ১২-১৩, Pubali Bank -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0579-95",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Many a man --- succumbed to such temptation.",
+   "options": [
+    "get",
+    "are",
+    "have",
+    "has"
+   ],
+   "answer": "has",
+   "explanation": "",
+   "source": "Southeast Bank (Trainee Officer) -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0579-96",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Many a student --- to qualify the driving test on the first try.",
+   "options": [
+    "fail",
+    "fails",
+    "pass",
+    "passes"
+   ],
+   "answer": "fails",
+   "explanation": "সাধারণ বাস্তব চিন্তা করুন- বেশির ভাগ ছাত্রই ১ম বার driving test এ ব্যার্থ হয় বিধায় উত্তর b;",
+   "source": "চঃ বিঃ (A) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0579-99",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Each of the students who filled out the admission form --- the test.",
+   "options": [
+    "have appeared at",
+    "has appeared at",
+    "are appearing at",
+    "is appearing"
+   ],
+   "answer": "has appeared at",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ১৫-১৬, মার্কেন্টাইল ব্যাংক ( MTO) - ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0579-94",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Either they or I are wrong.",
+    "Either they or I is wrong.",
+    "Either they or I am wrong.",
+    "Either they or I were wrong."
+   ],
+   "answer": "Either they or I am wrong.",
+   "explanation": "",
+   "source": "সহকারী থানা/উপজেলা শিক্ষা কর্মকর্তা ( ATEO)- ১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0579-98",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Many a --- tried to complete the work.",
+   "options": [
+    "men has",
+    "men have",
+    "man have",
+    "man has"
+   ],
+   "answer": "man has",
+   "explanation": "",
+   "source": "রেলওয়ে সহকারী কমাডেন্ট-০৭, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ( E ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0580-101",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "One of my friends ------ a student of Rajshahi University.",
+   "options": [
+    "is",
+    "are",
+    "is being",
+    "being"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "রাঃবিঃ (D) অবাণিজ্য) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0580-102",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Which one is correct?",
+   "options": [
+    "One of my friends lives in Brighton.",
+    "One of my friend lives in Brighton",
+    "One of my friends live in Brighton.",
+    "One of my friend live in Brighton."
+   ],
+   "answer": "One of my friends lives in Brighton.",
+   "explanation": "",
+   "source": "রাঃবিঃ (Unit-Law): ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0580-104",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "One of the common -----.",
+   "options": [
+    "phenomenon is that most people are doing crimes now.",
+    "phenomena is that most people are committing crimes now.",
+    "phenome is that most people are committing crimes now .",
+    "phenomena is that most people are committed crimes now."
+   ],
+   "answer": "phenomena is that most people are committing crimes now.",
+   "explanation": "one of এর পর plural noun হিসেবে phenomena( অপশন: b/d) হবে আর committing এর active voice হিসেবে continuous(are committing) হবে তাই সঠিক উত্তর- b",
+   "source": "চঃবিঃ (B-১) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0580-105",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Neither of the books --- interesting.",
+   "options": [
+    "was",
+    "were",
+    "have been",
+    "are"
+   ],
+   "answer": "was",
+   "explanation": "",
+   "source": "ঢাঃবিঃ অধিভুক্ত ৭ কলেজ (বিজ্ঞান অনুষদ) ২০১৮-১৯, তথ্য ও যোগাযোগ প্রযুক্তি বিভাগের সহকারী নেটওয়ার্ক ইঞ্জিনিয়ার- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0580-106",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Which one is correct?",
+   "options": [
+    "One of my sisters are a nurse.",
+    "One of my sister is a nurse.",
+    "One of my sisters is a nurse.",
+    "One of my sister are a nurse."
+   ],
+   "answer": "One of my sisters is a nurse.",
+   "explanation": "",
+   "source": "নির্বাচন কমেশন সচিবালয়ে উচ্চমান সহকারী-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0580-108",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Last year, one of the major --- load shedding.",
+   "options": [
+    "problems",
+    "is",
+    "problem",
+    "was"
+   ],
+   "answer": "problem",
+   "explanation": "",
+   "source": "চঃবিঃ (ডি- ইউনিট)ঃ ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0580-110",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Each of the radioisotopes produced artificially --- its own distinct structure.",
+   "options": [
+    "have",
+    "has",
+    "having",
+    "have had"
+   ],
+   "answer": "has",
+   "explanation": "কোন বাক্যের গঠনে Each /Either + of + plural Noun থাকলেও verb হবে singular.",
+   "source": "সম্ভাব্য প্রশ্ন - BARRON’S TOEFL, P-২৬২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0581-111",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Which of the following sentence is incorrect-",
+   "options": [
+    "Are you on this committee?",
+    "What’s the time by your watch?",
+    "He repented of his action.",
+    "Each of the boys have a pen ."
+   ],
+   "answer": "Each of the boys have a pen .",
+   "explanation": "অপশন d ভুল কারণ Each- singular subject থাকায় have এর স্থলে has হবে।",
+   "source": "জাতীয় কবি কাজী ন: ই: বি: (ডি - -ইউনিট): ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0581-112",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Each of the Olympic athletes --- for months , even years.",
+   "options": [
+    "have been training",
+    "were training",
+    "has been training",
+    "been training"
+   ],
+   "answer": "has been training",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ (C) ১৫-১৬, খুঃবিঃ ( প্রযুক্তিবিদ্যা স্কুল) ১৩-১৪, জনতা ব্যাংক ( E. O) - ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0581-115",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Everybody have gone there.",
+    "Everybody has gone there.",
+    "Everybody are gone there.",
+    "Everybody has went there."
+   ],
+   "answer": "Everybody has gone there.",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৩",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch40-0581-116",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "কোটির পর Singular verb বসে?",
+   "options": [
+    "Somebody",
+    "Nobody",
+    "No one",
+    "সব কয়টি হবে"
+   ],
+   "answer": "সব কয়টি হবে",
+   "explanation": "",
+   "source": "প্রাথমিক শিক্ষা অধিদপ্তররে হিসাব সহকারী : ১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0581-117",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Everybody (go) there.",
+   "options": [
+    "have gone",
+    "has gone",
+    "are gone",
+    "are going"
+   ],
+   "answer": "has gone",
+   "explanation": "",
+   "source": "স্বরাষ্ট্র মন্ত্রণালয়ে মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তরের উপর-পরিদর্শক: ১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0581-118",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Everybody wants to go the cinema but nobody --- willing to pay for the tickets.",
+   "options": [
+    "is seeming",
+    "seem",
+    "seems",
+    "are seem"
+   ],
+   "answer": "seems",
+   "explanation": "seem verb টি সাধারণত present indefinite tense হয় বিধায় উত্তর- c",
+   "source": "চঃবিঃ (E , Law) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0581-113",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Each of the girls -- the class regularly. ( মেয়েদের প্রত্যেকে নিয়মিত ক্লাস করে)",
+   "options": [
+    "attended",
+    "attends",
+    "attending",
+    "attend"
+   ],
+   "answer": "attends",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ ( বানিজ্য) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0581-114",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "We found , one of the boys --- ill . ( আমরা বালকদের একজনকে অসুস্থ পেয়েছিলাম)",
+   "options": [
+    "is",
+    "were",
+    "are",
+    "was"
+   ],
+   "answer": "was",
+   "explanation": "",
+   "source": "পাঃবিঃপ্রঃবিঃ (A) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0581-119",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "It --- you who should have completed ক the task in time. (জাঃবিঃ (C) ১৬-১৭) করু It --- I who helped you take preparations ন for the examination last years. (জাঃবিঃ (C) ১৬-১৭) It --- the students who should not miss any class.",
+   "options": [
+    "are",
+    "is",
+    "has",
+    "have"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "NU (C) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0581-120",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Everybody --- flowers. ( প্রত্যেকে ফুল ভালবাসে)",
+   "options": [
+    "love",
+    "loves",
+    "like",
+    "loving"
+   ],
+   "answer": "loves",
+   "explanation": "",
+   "source": "রাঃবিঃ সমাজবিজ্ঞান ০৭-০৮, ইঃবিঃ ( D ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0581-121",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Choose the correct sentence .",
+   "options": [
+    "Everybody hate the liar.",
+    "Everybody hates a liar",
+    "Everybody do hate a liar",
+    "Everybody do not hate a liar"
+   ],
+   "answer": "Everybody hates a liar",
+   "explanation": "",
+   "source": "খাদ্য ও দুযোর্গ ব্যবস্থাপনা মন্ত্রণালয়ে এাণ ও পুনবার্সন অধিদপ্তররে প্রকল্প বাস্থবায়ন কর্মকর্তা:০৬/ তথ্যমন্ত্রণালয়ে অধীনে সহকারী পরিচালক:০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0582-122",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Many goats are grazing and few sheep - -- sleeping in the field.",
+   "options": [
+    "is",
+    "are",
+    "has been",
+    "was"
+   ],
+   "answer": "are",
+   "explanation": "",
+   "source": "রাঃবিঃ (সমাজবিজ্ঞান) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0582-125",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Choose the correct sentence:",
+   "options": [
+    "All of it depend on you.",
+    "All of it are depending on you.",
+    "All of it depends on you.",
+    "All of it are depended on you."
+   ],
+   "answer": "All of it depends on you.",
+   "explanation": "",
+   "source": "মাঃভাঃবিঃপ্রঃবিঃ (সি) (সেট-২) , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0582-126",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Where --- all the boys ---? ( সব ছেলেরা কোথায় গিয়েছে?)",
+   "options": [
+    "has , gone",
+    "have , gone",
+    "did , went",
+    "does , go"
+   ],
+   "answer": "have , gone",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ১১-১২, জাঃকঃকাঃনঃইঃবিঃ ( খ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0582-127",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "No news --- good news. ( কোন সংবাদই ভাল সংবাদ নয়)",
+   "options": [
+    "is",
+    "are",
+    "was",
+    "were"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "জঃবিঃ ( D ) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0582-123",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Both of the mice --- underfed . ( ইঁদুর দুটি দেখতে অপুষ্ট )",
+   "options": [
+    "is",
+    "like",
+    "was",
+    "will"
+   ],
+   "answer": "like",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0582-124",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Those --- the type I like . ( ঐগুলি আমার পছন্দের ধরন নয়)",
+   "options": [
+    "isn’t",
+    "aren’t",
+    "won’t",
+    "don’t"
+   ],
+   "answer": "aren’t",
+   "explanation": "",
+   "source": "রাঃবিঃ (E , জোড়) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0583-129",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "None of the students --- a car.",
+   "options": [
+    "has",
+    "have",
+    "have got",
+    "own"
+   ],
+   "answer": "have",
+   "explanation": "এখানে none দ্বারা students কে নির্দেশ করেছে বিধায় উত্তর- have",
+   "source": "রাঃবিঃ (b) ০৯- ১০, ১০ম শিক্ষক নিবব্ধন(স্কুল/-২)-১৪, জাঃকঃকাঃনঃইঃবিঃ (C) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0583-131",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "I, who --- your friend, will help you in all possible ways. ( আমিই তোমার বন্ধু যে সকল সম্ভাব্য উপায়ে তোমাকে সাহায্য করবে )",
+   "options": [
+    "am",
+    "are",
+    "is",
+    "ware"
+   ],
+   "answer": "am",
+   "explanation": "",
+   "source": "ঢাঃবিঃ অধিভুক্ত ৭ কলেজ (বিজ্ঞান অনুষদ) ২০১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0583-133",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Everybody who --- a fever must go home immediately.",
+   "options": [
+    "have",
+    "had",
+    "has",
+    "none"
+   ],
+   "answer": "has",
+   "explanation": "",
+   "source": "জঃবিঃ (C) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0583-130",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Which of these correct?",
+   "options": [
+    "No one of his friends has taken breakfast.",
+    "None of his friends has taken breakfast.",
+    "None of his friends have taken breakfast .",
+    "Both A & C"
+   ],
+   "answer": "Both A & C",
+   "explanation": "",
+   "source": "জাঃবিঃ (C) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0583-134",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "It is I who --- to blame. ( আমিই দোষী )",
+   "options": [
+    "was",
+    "are",
+    "am",
+    "were"
+   ],
+   "answer": "am",
+   "explanation": "",
+   "source": "ATEO ি -০৫ , প্রাথ: সহ: শিক্ষক (ঢাকা)-০৬, ট্রাস্ট ব্যাংক-১০, টিসি ব্যাংক-১১, ক জাঃবিঃ (E) ১৪-১৫, সহকারী পরিবার পরিকল্পনা অফিসার -১৬, NSI- এর করু সহকারী পরীচালক-১৭, বিটিবি’র সহকারী প্রকৌশলী (সিভিল)-১৭ , ৬ষ্ঠ ন বেসরকারী প্রভাষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0583-135",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "You are the man who --- always troubled me.",
+   "options": [
+    "is",
+    "have",
+    "has",
+    "were"
+   ],
+   "answer": "has",
+   "explanation": "",
+   "source": "বিমান বাংলাদেশ Air. সহ. ব্যব . (TG). ০৯ জানু. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0583-136",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Joe is one of the boys who --- on time. ( বালকদের মধ্যে জয় একজন যে সময়নিষ্ঠ)",
+   "options": [
+    "is",
+    "are",
+    "do",
+    "being"
+   ],
+   "answer": "are",
+   "explanation": "",
+   "source": "বিভিন্ন্ মন্ত্রণালয়ের উপ- সহকারী প্রকৌশলী ১৭, রাঃবিঃ (সমাজবিজ্ঞান) ০৯-১০, জঃবিঃ ( H ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0584-139",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "What is the correct expression of the fraction 5 2/3 ?",
+   "options": [
+    "Five and two-third",
+    "Five and two-thirds",
+    "Five and a two-thirds",
+    "Five and a two third"
+   ],
+   "answer": "Five and two-thirds",
+   "explanation": "",
+   "source": "সরকারী মাধ্যমিক শিক্ষা-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0584-141",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Three-fourths of the work --- finished.",
+   "options": [
+    "have been",
+    "was",
+    "were",
+    "has been"
+   ],
+   "answer": "has been",
+   "explanation": "work অনুসারে verb হতে পারবে was/has been । এখানে উভয় ক্ষেত্রেই passive voice আছে। তাহলে বাস্তব অর্থ দিয়ে চিন্তা করি:: যদি was বসাই তাহলে বাংলা হবে, ৩/৪ অংশ কাজ শেষ হয়েছিলো অর্থাৎ অতীতে অসমাপ্ত। আর যদি has been বসাই তাহলে বাংলা, হবে ৩/৪ অংশ কাজ শেষ হয়েছে অর্থাৎ বর্তমানে অসমাপ্ত কিন্তু কাজ এখনও চলমান। তাই বাস্তবে সাধারণ দৃষ্টিতে নির্দিষ্ট রাস্তার কাজ অতীতে অসমাপ্ত রাখা হয় না বিধায় ইতিবাচক চিন্তায় সঠিক উত্তর করা হয়েছে d । তবে অপশনে d না থাকলে b উত্তর করা যাবে। Verb ব্যবহারের নিয়ম তিনটি কি কি? উদাহরণ দাও িড িভ ও েদখে গণিতে ১/৩ = এক তৃতীয়াংশ = one- QR ত অর্থাৎ লব ১ এর অধিক হলে হরের সাথে দুই-চতুথার্ংশ = ( ২ / ৪ ) = Two-fourths s যুক্ত করতে হয়। ইত্যাদি। ি েকা েড",
+   "source": "দূর্যোগ ব্যবস্থাপনা ও ত্রাণ মন্ত্রাণালয়-১৯, পরামাণু শক্তি কমিশন অফিস সহকারী ১৮, সংস্থাাপন মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা-০৭, পেট্রোবাংলার সহকারী ম্যানেজার-১১, হুবহু কমন প্রশ্ন: প্রাথমিক বিদ্যালয় সহকারী র্শিক্ষক (৩য় ধাপ)- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0584-140",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Which one is correct sentence? ( আমি ক করু কাজটার দুই-তৃতীয়াংশ শেষ করেছি) ন",
+   "options": [
+    "I have finished two-third of the works.",
+    "have finished two-thirds of the work.",
+    "I have finished two-thirds of the works.",
+    "I have finished two-third of the work."
+   ],
+   "answer": "have finished two-thirds of the work.",
+   "explanation": "অপশন a, c ভুল কারণ third এর সাথে s যুক্ত হতো। আর অপশন c ভুল কারণ work uncountable noun যার সাথে s যুক্ত হয় না। এতএব সবদিক থেকে সঠিক উত্তর- b; এর পরের noun/Pro. অনুসারে verb বসবে। যাইহোক এরপর of + (uncountable বা হয়। যেমন: Two-thirds of the apple has Two-thirds of it is fine. ( এটার দুই তৃতীয়াংশ ) [1/4 th = one-fourth]",
+   "source": "মাধ্যমিক প্রধান শিক্ষক-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0584-143",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The correct sentence is-",
+   "options": [
+    "Two-third of it is fine.",
+    "Two-thirds of it is fine. ( ইহার দুই তৃতীয়াংশ খঁাটি)",
+    "Two-thirds of it are fine.",
+    "Two-third is fine."
+   ],
+   "answer": "Two-thirds of it is fine. ( ইহার দুই তৃতীয়াংশ খঁাটি)",
+   "explanation": "এখানে of এর পর it দ্বারা কোন এক singular noun কে নির্দেশ করছে বিধায় verb singular; Verb with Fraction/ ভগ্নাংশ: এককথায় fraction/ Percent বিস্তারিত নিয়ম-০২: Fraction/% (singular/plural) Plural Pronoun) থাকলে verb Plural হয়। যেমন: Two-thirds of the jackfruits have been eaten. One-third of the students are absent. ( ছাত্রছাত্রীদের তিনের এক অংশ অনুপস্থিত [ Remind : লব 1 এর বেশি হলে হরের সাথে s/es যোগ হয়, যেমন: দুই-তৃতীয়াংশ আরো বিস্তারিত দেখুতে চাইলে লিঙ্ক: https://www.youtube.com/watch?v=p6NqbF58qL8&t=4s",
+   "source": "প্রতিরক্ষা মন্ত্রণালয়ের সাইবার অফিসার-০৫, ১২ তম প্রভাষক নিবন্ধন- ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0585-144",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Nearly 71% of the members --- in favor of the policy.",
+   "options": [
+    "is",
+    "have",
+    "are",
+    "was"
+   ],
+   "answer": "are",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ (ডি - ইউনিট) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0585-145",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Two-third of the children --- present in the function.",
+   "options": [
+    "is",
+    "was",
+    "were",
+    "have"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রণালয়ের উপ-সহকারী প্রকৌশলী (সিভিল) -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0585-146",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Three-fourths of the books --- sold.",
+   "options": [
+    "have been",
+    "has been",
+    "had",
+    "was"
+   ],
+   "answer": "have been",
+   "explanation": "",
+   "source": "স্বাস্থ্য মন্ত্রণা লয়ের উপসহকারী প্রকৌশলী (সিভিল) -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0585-147",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "One third of the students --- present in the class.",
+   "options": [
+    "is",
+    "are",
+    "remains",
+    "do not"
+   ],
+   "answer": "are",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( D ) ১৪-১৪, মার্কেনটাইল ব্যাংক ( MTO ) ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0585-151",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "1/4 th of the work --- finished. ( কাজের এক চতুর্থাংশ শেষ হইয়াছে )",
+   "options": [
+    "has been",
+    "were",
+    "have been",
+    "had"
+   ],
+   "answer": "has been",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0585-152",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Two- thirds of the mega city ------.",
+   "options": [
+    "have been destroyed by dynamite",
+    "have destroyed by dynamite",
+    "has been destroyed by dynamite",
+    "has destroyed by dynamite"
+   ],
+   "answer": "has been destroyed by dynamite",
+   "explanation": "মেগাসিটির দুই তৃতীয়াংশ ডিনামাইট দ্বারা ধ্বংস হইয়াছে।",
+   "source": "চঃবিঃ (D) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0585-153",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Two third of the crops are damaged.",
+    "Two third of the crops is damaged.",
+    "Two thirds of the crops are damaged.",
+    "Two third of the crop is damaged."
+   ],
+   "answer": "Two thirds of the crops are damaged.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯, মাঃভাঃবিঃপ্রঃবিঃ ( D) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0586-155",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "To err --- human . ( মানুষ মাত্রই ভুল/ মানুষই ভুল করে)",
+   "options": [
+    "are",
+    "be",
+    "is",
+    "not"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "বিআরসি সিনিয়র অফিসার পরীক্ষা-২০০০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0586-157",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Telling lies --- a great sin. ( মিথ্যা বলা মহা পাপ)",
+   "options": [
+    "am",
+    "are",
+    "was",
+    "is"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "রেলওয়ের উপসহকারী প্রকৌশলী-১৩, ৮ম বিজেএস (সহকারী জজ)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0586-158",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Educating all people --- a mammoth task.",
+   "options": [
+    "are",
+    "is",
+    "be",
+    "have"
+   ],
+   "answer": "is",
+   "explanation": "বাক্যে Sub- এর head word “educating” হলো third person singular সেজন্য এখানে verb হিসেবে is বসবে।",
+   "source": "১৩ তম বেস: শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) ১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0586-159",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "All that glitters --- not gold.",
+   "options": [
+    "are",
+    "were",
+    "is",
+    "make"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "গণপূর্ত অধিদপ্তরের উপসহকারী প্রকৌশলী (সিভিল) -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0586-160",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "What you say --- true. বাস্তুব ) ( তুমি যা বল তা সত্য/ ক করু ন",
+   "options": [
+    "is",
+    "do",
+    "are",
+    "does"
+   ],
+   "answer": "is",
+   "explanation": "বাক্যে what you say একটি clause যা singular তাই verb(is) হয়েছে।",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0586-161",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Studying lots of books (make) a person knowledgeable and wise.",
+   "options": [
+    "makes",
+    "make",
+    "is made",
+    "making"
+   ],
+   "answer": "makes",
+   "explanation": "",
+   "source": "কুঃবিঃ (A) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0586-162",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Reading novels --- my passion. ( উপন্যাস পড়া আমার আসক্তি )",
+   "options": [
+    "is",
+    "are",
+    "were",
+    "are being"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "চঃবিঃ (B) ০৯-১০, বেঃরোঃবিঃ ( D ) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0586-163",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "--- trees is a custom that many people engage in to celebrate Arbor Day.",
+   "options": [
+    "The plant",
+    "Plant",
+    "Planting",
+    "To planting"
+   ],
+   "answer": "Planting",
+   "explanation": "প্রদত্ত বাক্যে is singular এবং trees plural তাই বোঝা যাচ্ছে is verb এর subject trees নয়। তাই শূন্যস্থানে subject দরকার বিধায় এখানে গাছ লাগানো অর্থে ( planting ) বাক্যের noun / subject হিসেবে কাজ করেছে। হিসেবে কোনটি singular/plural, উদাহরণ দাও? অনির্দিষ্ট করে বোঝায় বিধায়, A (---) বসে। আবার- নির্দিষ্ট করে বোঝায় বিধায়, বসে। কে মনে মনে He/It ভাবুন; কারণ singular noun/He/It এর plural noun/they এর সাথে একই verb বসে।",
+   "source": "BARRON’S TOEFL, P-১৫১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0587-165",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The number of boys present in the function ---- satisfactory.",
+   "options": [
+    "was",
+    "have",
+    "were",
+    "have been"
+   ],
+   "answer": "was",
+   "explanation": "",
+   "source": "পররাষ্ট মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0587-167",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "A number of the students ------- joined together to form a club for hockey fans.",
+   "options": [
+    "has",
+    "have",
+    "is",
+    "are"
+   ],
+   "answer": "have",
+   "explanation": "",
+   "source": "DBBL- ১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0587-169",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Ten thousand dollars --- a lot of money (for a cup of tea)",
+   "options": [
+    "have been",
+    "are",
+    "is",
+    "were"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "জঃবিঃ C ১৪-১৫ ), সমাজসেবা অধিদপ্তর সহকারি শিক্ষক-১৭, ঢাঃবিঃ (C), ১৪-১৫, যঃবিঃবিঃপ্রঃ ( A ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0588-170",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Which is correct? ( দশ মাইল একটি দীর্ঘ দূরত্ব )",
+   "options": [
+    "Twenty miles are a long distance.",
+    "Twenty miles is a long distance.",
+    "Twenty miles are very distant.",
+    "Twenty miles is long distance."
+   ],
+   "answer": "Twenty miles is a long distance.",
+   "explanation": "",
+   "source": "twenty = ২০ দ্বারা কাছাকাছি অপশন ছিলো: ইঃবিঃ ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0588-171",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Which one is correct?",
+   "options": [
+    "Two hours is a long time.",
+    "Two hour is a long time.",
+    "Two hours are a long time.",
+    "Two hours are long time."
+   ],
+   "answer": "Two hours is a long time.",
+   "explanation": "",
+   "source": "রাঃবিঃ (A১) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0588-174",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "------- there any nursing schools ------- Chittagong?",
+   "options": [
+    "Is , at",
+    "Are , on",
+    "Was , in",
+    "Are , in"
+   ],
+   "answer": "Are , in",
+   "explanation": "any nursing schools হচ্ছে plural subject তাই are হবে এবং Chittagong এর পূর্বে in হবে।",
+   "source": "ঢাঃবিঃ (B) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0588-175",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "There --- twelve months in a year.",
+   "options": [
+    "were",
+    "was",
+    "are",
+    "have"
+   ],
+   "answer": "are",
+   "explanation": "প্রদত্ত বাক্যের sub হলো twelve month যা plural । সুতরাং প্রদত্ত বাক্যের be verb “are” হবে। Hints: Two hours এটি plural হওয়া স্বত্ত্বেও সমন্বিত বুঝাতে এটি singular verb (is) গ্রহণ করবে। এখন is আছে অপশন a/b তে। কিন্তু Two এর পর hour s হবে তাই b ভুল। সুতরাং সঠিক উত্তর- a ।",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রণালে য়র উপ-সহ. প্রকৌশলী (সিভিল) -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0588-172",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "A “decade” is the same as:",
+   "options": [
+    "twelve years",
+    "ten years",
+    "twenty years",
+    "thirty years"
+   ],
+   "answer": "ten years",
+   "explanation": "",
+   "source": "ঢাঃ বিঃ (B) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0588-173",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Nine thousand taka --- a good amount of money.",
+   "options": [
+    "are",
+    "is",
+    "was",
+    "were"
+   ],
+   "answer": "is",
+   "explanation": "subject singular তাই is/was হতে পারে। কিন্তু এসব বাক্যগুলো সাধারণ সত্য বিধায় present tense (is) সঠিক উত্তর। টি কি অনুসারে হয়? উদাহরণ দিয়ে বুঝিয়ে দাও। দ্বারা বাক্য শুরু হলে, এক্ষেত্রে verb এর ও িড িভ হয়। অর্থাৎ পরের noun singular হলে verb েদখে উল্লেখ্য- বাক্যটি interrogative হলেও এই নিয়ম প্রযোজ্য। QR ত are no lessons today. েকা েড ি car on the street? ক করু ন",
+   "source": "তথ্য মন্ত্রণালয়ের অধীন বাংলাদেশ টেলিভিশন এবং বিজ্ঞাপন আধিকারিক (গ্রেড ২)-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0588-176",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "In those days there (to be) no steamships.",
+   "options": [
+    "were",
+    "was",
+    "would",
+    "are"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "জঃবিঃ (C) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0588-177",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "---there any car on the street?",
+   "options": [
+    "Is",
+    "Are",
+    "Am",
+    "Isn’t"
+   ],
+   "answer": "Is",
+   "explanation": "",
+   "source": "কৃ ষিসম্প্রসারণ অধিদপ্তরের সহকারী কৃষি কর্মকর্তা : ১৩/১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0589-179",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Which of the following is a correct sentence?",
+   "options": [
+    "There is no lessons today.",
+    "There are no lessons today.",
+    "There are no lesson today.",
+    "None of the above"
+   ],
+   "answer": "There are no lessons today.",
+   "explanation": "অপশন a ভুল কারণ no lesson s এর সাথে are হবে। অপশন c ভুল কারণ no lesson এর সাথে is হবে। Advanced Learning: বিশেষ সতর্কতা: Here/There+ Verb এর পর a group of/a number of + plural noun অর্থগতভাবে noun এর একত্রিত বুঝালে তা singular বুঝায়। তাই গঠন: Here/There+ Verb(singular) + a group of/a number of + plural noun--------. যেমন: There is a large number of boys playing in the field আবার আর একটু ভিন্ন নিয়ম- A group of/A number of + Plural noun যেমন: A large number of boys are playing in the field Das Chapter-11 }",
+   "source": "ঢাঃবিঃ ০০-০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0589-180",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Sweet --- the uses of adversity. ( প্রতিকুলতার ফলাফলই সুমিষ্ট হয়)",
+   "options": [
+    "is",
+    "are",
+    "has",
+    "have"
+   ],
+   "answer": "are",
+   "explanation": "",
+   "source": "শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের শ্রম পরিদর্শক (সেফটি); মেকানিক্যালর টেকনোলজি- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0589-181",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Here -- the notebook and report that I promised you last week.",
+   "options": [
+    "is",
+    "are",
+    "was",
+    "has been"
+   ],
+   "answer": "are",
+   "explanation": "( notebook and report) plural হওয়ায় verb plural হবে। থাকলে এভাবে here/there এর পরবর্তী verb টি Singular হয়। .( খেলার জন্য একদল বালক মাঠে একত্রিত হয়েছে ) বাক্যে প্রথমেই থাকলে verb plural হয়; . ( একদল বালক মাঠে খেলা করছে) { Reference: PC- C There has a large number of boys playing in the field. D There is a large number of boy playing in the field. Ans:a ব্যাখ্যা: একদল বালক মাঠে একসাথে খেলা করছে/খেলার জন্য একদল বালক মাঠে একত্রিত হয়েছে। এরূপ একত্রিত অর্থ প্রদানে subject singular তাই verb singular । ও Conjunction, Model Test/Chapter Review",
+   "source": "ঢাঃবিঃ ( B-Elective English) ০৮-০৯ , চঃবিঃ ০৬-০৭, (D) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0590-01",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Find out the correct sentence .",
+   "options": [
+    "Who does not know that two and two make four?",
+    "Who do not know that two and two make four?",
+    "Who does not know that two and two makes four?",
+    "Who does not know that two and two have make four? , c"
+   ],
+   "answer": "Who does not know that two and two make four?",
+   "explanation": "",
+   "source": "উপজেলা নির্বাচন অফিসার-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0590-02",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Two-thirds of the road --- repaired. ( রাস্তার দুইতৃতীয়াংশ মেরামত হইয়াছে)",
+   "options": [
+    "have been",
+    "were",
+    "are",
+    "has been"
+   ],
+   "answer": "has been",
+   "explanation": "",
+   "source": "National Bank Officer - ১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0590-03",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Select the correct sentence. ( সম্পদ চিরদিন থাকে না)",
+   "options": [
+    "The rich do not last for ever.",
+    "Riches does not last for ever.",
+    "Rich do not last for ever.",
+    "Riches do not last for ever."
+   ],
+   "answer": "Riches do not last for ever.",
+   "explanation": "the rich(plural noun) = গরিবেরা, Riches (plural noun)- সম্পদ, rich- ধনি যা adj.",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (D) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0590-04",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Neither of the students ---- turned in the term papers to the teachers yet.",
+   "options": [
+    "is",
+    "has",
+    "have",
+    "was"
+   ],
+   "answer": "has",
+   "explanation": "yet আছে বিধায় verb এর present perfect tense হবে।",
+   "source": "চঃবিঃ (D) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0590-05",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "It is you who --- to blame .",
+   "options": [
+    "was",
+    "are",
+    "is",
+    "were"
+   ],
+   "answer": "are",
+   "explanation": "",
+   "source": "ATEO-০৫, Trust Bank -১০, City Bank -১১, এনএসআই এর সহকারী পরিচালক-১৭, বিটিভি’র সহকারী প্রকৌশলী (সিভিল) ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0590-06",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Buying clothes ----- often a very time consuming practice.",
+   "options": [
+    "are",
+    "was",
+    "is",
+    "has"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "চঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0590-07",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Five miles --- a long distance.",
+   "options": [
+    "are",
+    "is",
+    "had",
+    "were"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "ইঃবিঃ ( C) ১০- ১১, জনপ্রশাসন মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0590-08",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The memoranda --- not important. ( স্মারকগুলো গুরুত্বপূর্ণ নয়)",
+   "options": [
+    "is",
+    "has",
+    "have",
+    "are"
+   ],
+   "answer": "are",
+   "explanation": "memoranda হচ্ছে memorandum এর plural । সুতরাং verb টি plural হবে।",
+   "source": "রাঃবিঃ (সমাজবিজ্ঞান) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0590-09",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Many a flower --- born to blush unseen.",
+   "options": [
+    "are",
+    "were",
+    "was",
+    "is"
+   ],
+   "answer": "is",
+   "explanation": "Many a flower is born to blush unseen (কত ফুল ফুটেই শুকিয়ে যায়) এটি একটি চিরন্তন সত্য। সুতরাং verb এর present indefinite tense হবে। তাই verb হিসেবে is বসবে।",
+   "source": "রাঃবিঃ ০৯-১০, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ( D ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0590-10",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Fill in the gap. The United States --- a big Navy . ( যুক্তরাষ্ট্রের একটি বড় নৌবাহিনী আছে )",
+   "options": [
+    "has",
+    "have",
+    "is",
+    "wase) were"
+   ],
+   "answer": "has",
+   "explanation": "The United States (মার্কিন যুক্তরাষ্ট্র) একটি দেশের নাম তাই verb টি singular হবে এবং “ থাকা ” অর্থে have verb (have, has, had) ব্যবহৃত হয় বিধায় be verb (is, was, were) এর পরিবর্তে has হবে।",
+   "source": "চঃবিঃ (G,H) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch40-0590-11",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Which one is correct?",
+   "options": [
+    "The news are true.",
+    "A few has come.",
+    "The wages of sin is death.",
+    "The number of student are seventy."
+   ],
+   "answer": "The wages of sin is death.",
+   "explanation": "",
+   "source": "নোঃবিঃপ্রঃবিঃ (C) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮২",
+   "confidence": "high"
+  }
+ ]
+}

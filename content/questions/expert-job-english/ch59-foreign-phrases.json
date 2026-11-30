@@ -1,0 +1,578 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch59",
+ "questions": [
+  {
+   "id": "expert-ch59-0937-01",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "Full expression of “N.B” is-",
+   "options": [
+    "note before",
+    "nota bene",
+    "note beside",
+    "note better"
+   ],
+   "answer": "nota bene",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২৯",
+   "confidence": "high",
+   "bcs": 34
+  },
+  {
+   "id": "expert-ch59-0937-02",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "N.B. (Nota Bene) means-",
+   "options": [
+    "Note well",
+    "take notice",
+    "look into",
+    "a+b"
+   ],
+   "answer": "a+b",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২৯",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch59-0937-03",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "‘Salarium’ is a Latin word that means-",
+   "options": [
+    "salt",
+    "salary",
+    "soldiers",
+    "the salt Road"
+   ],
+   "answer": "salary",
+   "explanation": "",
+   "source": "১৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২৯",
+   "confidence": "high",
+   "bcs": 18
+  },
+  {
+   "id": "expert-ch59-0937-04",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "“Debut” means -",
+   "options": [
+    "first appearance",
+    "conclusion",
+    "contradiction",
+    "gracious response"
+   ],
+   "answer": "first appearance",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২৯",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch59-0937-05",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "The phrase “nouveau riche” means -",
+   "options": [
+    "Riche rich",
+    "well of",
+    "New high class",
+    "New rich"
+   ],
+   "answer": "New rich",
+   "explanation": "",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২৯",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-ch59-0937-06",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "Cul-de-sac means-",
+   "options": [
+    "selection",
+    "dead end",
+    "error",
+    "bubble"
+   ],
+   "answer": "dead end",
+   "explanation": "",
+   "source": "২২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২৯",
+   "confidence": "high",
+   "bcs": 22
+  },
+  {
+   "id": "expert-ch59-0939-01",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "An affidavit is-",
+   "options": [
+    "oral oath taking in the court",
+    "written statement of a witness",
+    "written statement made under oath",
+    "written statement made in a court"
+   ],
+   "answer": "written statement made under oath",
+   "explanation": "",
+   "source": "চঃবিঃ ( E ) ০৯-১০, ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0939-03",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "De jure শব্দের অর্থ কী?",
+   "options": [
+    "in fact",
+    "in law",
+    "indeed",
+    "in action"
+   ],
+   "answer": "in law",
+   "explanation": "",
+   "source": "১০ম বিজেএস (সহকারী জজ)-১৬, হুবহু কমন প্রশ্ন: আমদনি ও রাপ্তানি নিয়ন্ত্রকের দপ্তরের সাঁট- লিপিকার/মুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর, উচ্চ সহকারী ও অি ফস সহকারী কাম কম্পিউটার অপারেটর - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0939-05",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "“ad hoc” is a --- word.",
+   "options": [
+    "French",
+    "German",
+    "English",
+    "Latin"
+   ],
+   "answer": "Latin",
+   "explanation": "",
+   "source": "শ্রম অধিদপ্তরের শ্রম কর্মকর্তা, জনসংখ্যা ও পরিবার কল্যাণ কর্মকতার্-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0940-09",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "What does the abbreviation “A.D.” stands for",
+   "options": [
+    "Anno Domino",
+    "Anti-dote",
+    "After death",
+    "Add date"
+   ],
+   "answer": "Anno Domino",
+   "explanation": "",
+   "source": "ব্যক্তিগত কর্মকতার্ (আইন, বিচারও সংসদ সচিবালয)-১২, সমাজসেবা অফিসার (সমাজকল্যাণ মন্ত্রণালয়)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0940-12",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "The term “Habeas corpus” relates to-",
+   "options": [
+    "cross-fire",
+    "fundamental rights of prisoners",
+    "withdrawal of Embassy",
+    "freedom of speech"
+   ],
+   "answer": "fundamental rights of prisoners",
+   "explanation": "Habeas corpus অর্থ- বিচারের পূর্বে কাউকে আদালতে হাজিরের নির্দেশ বা এরূপ অধিকার।",
+   "source": "বাংলাদেশ টারিফ কমিশন গবেষণা কর্মকতার্-১৮, রাঃবিঃ ০৫-০৬, চঃবিঃ (আইন) ০৫-০৬ সহকারী পরিচালক (পাসপোর্ট অফিসার-০০, কারা তত্ত্বাবধায়ক (স্বরাষ্ট্র মন্ত্রণালয়)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0940-13",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "‘De facto’ means-",
+   "options": [
+    "in reality/ In fact",
+    "by rights",
+    "evidence",
+    "as per facts"
+   ],
+   "answer": "in reality/ In fact",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী র্শিক্ষক (৪র্থ- ধাপ)- ১৯, সেট নম্বর: ৫১২৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0940-15",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "The expression “Ipso facto” means-",
+   "options": [
+    "By that very law",
+    "By that very fact ( সংশ্লিষ্ট বিষয়ে সত্য )",
+    "By the evidence itself",
+    "Both the law and fact"
+   ],
+   "answer": "By that very fact ( সংশ্লিষ্ট বিষয়ে সত্য )",
+   "explanation": "",
+   "source": "চঃবিঃ ( E- আইন) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0940-16",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "What is the meaning of the word “inter alia”?",
+   "options": [
+    "Between the place",
+    "Among other things",
+    "Above all",
+    "None of the above"
+   ],
+   "answer": "Among other things",
+   "explanation": "",
+   "source": "মাধ্যমিক সহকারী শিক্ষক-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0940-17",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "“Novel” means something new and derived from –",
+   "options": [
+    "French",
+    "Arabic",
+    "Latin",
+    "Greek"
+   ],
+   "answer": "Latin",
+   "explanation": "",
+   "source": "সহকারী থানা শিক্ষা অফিসার-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0940-18",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "Full expression of “N.B.” is–",
+   "options": [
+    "note before",
+    "nota bene",
+    "note beside",
+    "note better"
+   ],
+   "answer": "nota bene",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩২",
+   "confidence": "high",
+   "bcs": 34
+  },
+  {
+   "id": "expert-ch59-0940-19",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "N.B. (Nota Bene) means-",
+   "options": [
+    "Note well",
+    "take notice",
+    "look into",
+    "a+b"
+   ],
+   "answer": "a+b",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩২",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch59-0940-20",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "“Nota bene” means-",
+   "options": [
+    "for example",
+    "suitable object",
+    "next page",
+    "mark well"
+   ],
+   "answer": "mark well",
+   "explanation": "",
+   "source": "থানা শিক্ষা কর্মকতার্-১০, রাঃবিঃ (E ২ ) ১৭-১৮, এই নিয়মে হুবহু কমন প্রশ্ন: সরকারি মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক- ১৯ , এই নিয়মে হুবহু কমন প্রশ্ন: FBSTA-২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0940-21",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "The meaning of “modus operandi” is-",
+   "options": [
+    "method of keeping files",
+    "method of thinking",
+    "method of working",
+    "method of dealing with parties"
+   ],
+   "answer": "method of working",
+   "explanation": "",
+   "source": "চঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0940-22",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "“Prima facie” means-",
+   "options": [
+    "primary face",
+    "at first view",
+    "prime figure",
+    "main cause"
+   ],
+   "answer": "at first view",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ১৮-১৯ ইউনিট ডি, Sonali Bank Ltd. (SO) - ১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0940-23",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "“Novel” means something new and derived from –",
+   "options": [
+    "French",
+    "Arabic",
+    "Latin",
+    "Greek"
+   ],
+   "answer": "Latin",
+   "explanation": "",
+   "source": "সহকারী থানা শিক্ষা অফিসার-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0941-26",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "What is the meaning of the word “inter alia”?",
+   "options": [
+    "Between the place",
+    "Among other things",
+    "Above all",
+    "None of the above"
+   ],
+   "answer": "Among other things",
+   "explanation": "",
+   "source": "মাধ্যমিক সহকারী শিক্ষক-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0941-28",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "“Post mortem” means-",
+   "options": [
+    "post –mortal",
+    "post-medical",
+    "postural",
+    "autopsy"
+   ],
+   "answer": "autopsy",
+   "explanation": "",
+   "source": "চঃবিঃ ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0941-30",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "Salarium’ is a Latin word that means-",
+   "options": [
+    "soldiers",
+    "the",
+    "salt",
+    "Road"
+   ],
+   "answer": "the",
+   "explanation": "",
+   "source": "১৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩৩",
+   "confidence": "high",
+   "bcs": 18
+  },
+  {
+   "id": "expert-ch59-0941-31",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "What is the meaning of the word “Viva versa”?",
+   "options": [
+    "For example",
+    "Face to face",
+    "Namely",
+    "The terms being exchanged"
+   ],
+   "answer": "The terms being exchanged",
+   "explanation": "",
+   "source": "ইঃবিঃ ০৫-০৬, বাংলাদেশ টেলিভিশন এবং বিজ্ঞাপন অধিকারিক গ্রেড-২)-০৬, জাতীয় সংসদ সচিবালয়ের সহকারী পরিচালক-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0941-32",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "What is the meaning of the word “ultra vires”?",
+   "options": [
+    "Hanker after money",
+    "Beyond the legal power",
+    "within the legal power",
+    "within the legal authority"
+   ],
+   "answer": "Beyond the legal power",
+   "explanation": "",
+   "source": "তুলা উন্নয়ন কর্মকতার্-৯৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0941-33",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "He is not for changing things; he is for preserving the-",
+   "options": [
+    "vice versa",
+    "bona fide",
+    "ex officio",
+    "status quo"
+   ],
+   "answer": "status quo",
+   "explanation": "",
+   "source": "জঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0941-34",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "“Sub Judice” – এর সঠিক অর্থ বাংলায় নিচের কোনটি?",
+   "options": [
+    "বিচারকের বেঞ্চ",
+    "বিশেষ আদালত",
+    "বিচারাধীন",
+    "আলোচনা"
+   ],
+   "answer": "বিচারাধীন",
+   "explanation": "",
+   "source": "স্বাস্থ্য অধিদপ্তরের স্বস্থ্য সহকারী-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0941-36",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "“Viz” means-",
+   "options": [
+    "namely",
+    "that is",
+    "for example",
+    "by way of"
+   ],
+   "answer": "namely",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0942-37",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "Cul-de-sac means-",
+   "options": [
+    "selection",
+    "dead end",
+    "error",
+    "bubble"
+   ],
+   "answer": "dead end",
+   "explanation": "",
+   "source": "২২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩৪",
+   "confidence": "high",
+   "bcs": 22
+  },
+  {
+   "id": "expert-ch59-0942-38",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "“A la mode” means-",
+   "options": [
+    "according to the current fashion",
+    "out of mood",
+    "in the menu",
+    "way of doing"
+   ],
+   "answer": "according to the current fashion",
+   "explanation": "",
+   "source": "সমাজসেবা অফিসার (সমাজকল্যাণ মন্ত্রণালয়ের)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0942-43",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "“Mens Legis” means-",
+   "options": [
+    "mens rea",
+    "Legal status of the men",
+    "purpose of the law",
+    "Preamble of the law"
+   ],
+   "answer": "purpose of the law",
+   "explanation": "",
+   "source": "৮ম বিজেএস (সহকারী জজ)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch59-0942-44",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "The phrase “nouveau riche” means-",
+   "options": [
+    "Riche rich",
+    "well of",
+    "New high class",
+    "New rich"
+   ],
+   "answer": "New rich",
+   "explanation": "",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩৪",
+   "confidence": "high",
+   "bcs": 35
+  }
+ ]
+}

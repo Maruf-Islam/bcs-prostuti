@@ -1,0 +1,2788 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch03",
+ "questions": [
+  {
+   "id": "expert-ch03-0016-01",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "What kind of noun is “girl ”",
+   "options": [
+    "Proper noun",
+    "Common noun",
+    "Material noun",
+    "Collective noun"
+   ],
+   "answer": "Common noun",
+   "explanation": "এখানে Girl শব্দটি দ্বারা একটি সাধারন নাম বুঝাচ্ছে। তাই এটি একটি Common noun Collective noun থেকে ১টি প্রশ্ন:",
+   "source": "১০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮",
+   "confidence": "high",
+   "bcs": 10
+  },
+  {
+   "id": "expert-ch03-0016-02",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "What kind of noun “cattle” is-",
+   "options": [
+    "Proper noun",
+    "Common noun",
+    "Collective noun",
+    "Material noun"
+   ],
+   "answer": "Collective noun",
+   "explanation": "Cattle অর্থ গবাদি পশু- গরু বা ছাগলের পাল/ দল। যা গ্র্রুপ প্রকাশ করে। তাই এটি Collective Noun Position or Identify থেকে ২টি প্রশ্ন:",
+   "source": "১০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮",
+   "confidence": "high",
+   "bcs": 10
+  },
+  {
+   "id": "expert-ch03-0016-03",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The warning of the authority falls on deaf ears. Here warning-",
+   "options": [
+    "adjective",
+    "noun",
+    "adverb",
+    "verb"
+   ],
+   "answer": "noun",
+   "explanation": "Determiner(the) এবং Preposition (of) এর মাঝে একটি মাত্র word থাকলে তা noun হয়।",
+   "source": "৩৯ তম বিসিএস (বিশেষ)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0016-04",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "I am in the process of collecting material for my story. The underlined word is-",
+   "options": [
+    "adjective",
+    "noun",
+    "adverb",
+    "verb"
+   ],
+   "answer": "noun",
+   "explanation": "Preposition এর আগের word সাধারণত Noun হয়। তাই এখানে Material একটি noun- Function of noun থেকে ১টি প্রশ্ন:",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-ch03-0016-05",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Frailty thy name is woman. Here ‘frailty ( ভঙ্গুরতা)’ is-",
+   "options": [
+    "a noun",
+    "an adjective",
+    "an adverb",
+    "a verb"
+   ],
+   "answer": "a noun",
+   "explanation": "এই বাক্যে Frailty শব্দটি বাক্যের subject এর কাজ করছে। তাই এটি noun । Uncountable noun এর ব্যবহার থেকে ২টি প্রশ্ন:",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-ch03-0016-06",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "--- is not the only thing that tourists want to see.",
+   "options": [
+    "A scenery",
+    "Scenery",
+    "The sceneries",
+    "Sceneries"
+   ],
+   "answer": "Scenery",
+   "explanation": "Uncountable noun কে s/es যোগ করে plural expressin করা যায় না। তাই Scenery কে s/es/the ছাড়া সরাসরি ব্যবহার করতে হবে।",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch03-0016-07",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which word is correct?",
+   "options": [
+    "Furnitures",
+    "Informations",
+    "Scenaries",
+    "Proceeds"
+   ],
+   "answer": "Proceeds",
+   "explanation": "Proceeds (noun)- অর্থ আয় বা লাভ বা ফলাফল। অন্য অপশনগুলো ভুল কারণ এগুলোর সাথে s যুক্ত যাবে না। নিয়ম: uncountable noun এর Plural করা যায় না। -----০০---- টপিকভিত্তিক Basic + Advanced Rules",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-ch03-0017-01",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Find out the noun from the following -",
+   "options": [
+    "Wonderful",
+    "Wonderfully",
+    "Wondering",
+    "Wonder"
+   ],
+   "answer": "Wonder",
+   "explanation": "wonderful (Adj), wonderfully(adv), wondering ( ভুল শব্দ); wonder(N)- বিস্ময়/ বিস্ময়জনক বস্তু।",
+   "source": "পররাষ্ট্র মন্ত্রণালয়ের সহকারী সাইফার কর্মকতার্-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0017-02",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which one is noun?",
+   "options": [
+    "Nostalgic adj .",
+    "Nostalgical",
+    "Nostalgia",
+    "Nostalgica"
+   ],
+   "answer": "Nostalgia",
+   "explanation": "",
+   "source": "Standard Bank Ltd. Trainee Assistant Officer (TAO)-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0017-03",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which is a noun?",
+   "options": [
+    "Cute",
+    "Acute",
+    "Flute",
+    "Mute"
+   ],
+   "answer": "Flute",
+   "explanation": "Cute- আকর্ষণীয় ( Adj. ); Acute- তীক্ষ্ণ/সূক্ষ্ম ( adj. ) Flute- বঁাশি( n ) Mute অনুচ্চারিত/ বাক্শক্তিহীন ( Adj. ) সহ বিস্তারিত আলোচনা কি বলেছেন? কিছু উদাহরণ দাও - িডও িভ , এরূপ- QR েত েদখ ) Accessory Furniture ( Tyranny/Tyrant ( আসবাবপত্র আনুষক্সিগক বস্তু ( স্বৈরশাসন ) ) ) ক করুন ােড ি েক Nostalgia ( গৃহকাতরতা) ( বিশৃঙ্খল ) Undertaker ( ঠিকাদার ব্যক্তি) Word ( শব্দ/স্বৈরশাসন/হুকুম/আদেশ) (n), etc. । কোন নামবাচক পদকেই noun বলে ) QR কোডটি স্ক্যান করে দেখুন- Expert English Adda চ্যানেলে।",
+   "source": "১টি বাড়ী ১টি খামার প্রকল্প-১৭, সড়ক ও জনপথ গণপূর্ত অধিদপ্তর উপ-সহকারী প্রকৌশল (সিভিল)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0017-04",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which of the following is a noun?",
+   "options": [
+    "imprimatur",
+    "ordain",
+    "pontificate",
+    "ricochet"
+   ],
+   "answer": "imprimatur",
+   "explanation": "imprimatur( ইমপ্রিমাটার ) -অগ্রিম প্রদত্ত/অগ্রদত্ত টাকা (n) ; ordain - সাজিয়ে রাখা (v); pontificate - (পন্টিফিকেট) পোপগিরি করা/নিজেকে সঠিক ভাবা (v); ricochet( রিকোশেট ) - লাফিয়ে উঠা (v)",
+   "source": "Medical-১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0017-06",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "কোন শব্দটি Noun?",
+   "options": [
+    "Sing- গান গাওয়া",
+    "Song- গান",
+    "Feed- খাওয়ানো",
+    "tell- কথা বলা"
+   ],
+   "answer": "Song- গান",
+   "explanation": "",
+   "source": "SESIP এর সহকারী থানা শিক্ষা কর্মকতার্- ১৫, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0018-07",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which word is not a noun?",
+   "options": [
+    "Articulation",
+    "Simulation",
+    "Defame",
+    "Indemnity"
+   ],
+   "answer": "Defame",
+   "explanation": "articulation (স্পষ্ট উচ্চার ণ ); simulation (ছলনা) , indemnity (নিরাপত্তা বিধান) এগুলো noun এবং defame- মানহানি করা যা কাজ করা বুঝায় বিধায় এটি verb ।",
+   "source": "গণপূর্ত অধিদপ্তরের উপসহ. প্রকোশলী (সিভিল)-১১, প্রাক-প্রাথমিক সহ:শিক্ষক -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0018-10",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The word “Noun” is a/an-",
+   "options": [
+    "pronoun",
+    "noun",
+    "adjective",
+    "verb"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0018-09",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "“Jealousy” ( ঈষার্/সন্দেহ ) is- (তথ্য মন্ত্রণা. অধীনে তথ্য অফি. -০৫) The word “Accessory” is- (রাঃবিঃ (Law) ১২-১৩) The word “Tyranny” is-",
+   "options": [
+    "noun",
+    "verb",
+    "adjective",
+    "adverb"
+   ],
+   "answer": "noun",
+   "explanation": "Accessory = ( আনুষক্সিগক বস্তু ), Tyrant- ( স্বৈরশাসন ), Tyranny = ( স্বৈরশাসন ) মনে রাখবেন ইংরেজি শিখাটা শুধু আনন্দেরই নয় বরং সারাজীবনের ক্যারিয়ার গড়তে সহায়ক Word ? ও িড িভ েদ",
+   "source": "রাঃবিঃ (F ১ ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0019-12",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The word “Gravity” is-",
+   "options": [
+    "a noun",
+    "an adverb",
+    "an adjective",
+    "a gerund"
+   ],
+   "answer": "a noun",
+   "explanation": "gravity/gravitation অর্থ-মাধ্যাকর্ষণ; এটি একটি theory বা তত্ত্ব যার প্রবক্তা বিজ্ঞানী স্যার আইজ্যাক নিউটন।",
+   "source": "প্রাথমিক সহকারী শিক্ষক-১৮ (স্থগিত-১৮)-১৫ জেলা, ঢাঃবিঃ (C) ১১-১২, বেঃরোঃবিঃ (B) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0019-13",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "What is the noun form of the word \"defer\"?",
+   "options": [
+    "Defer",
+    "Deferment",
+    "Defference",
+    "Different"
+   ],
+   "answer": "Deferment",
+   "explanation": "",
+   "source": "NSI (AD & others) ০৮ Oct ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0019-14",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "“Goodwill” parts of speech?",
+   "options": [
+    "pronoun",
+    "noun",
+    "verb",
+    "adverb"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "বাংলা. পল্লী বিদু্যতায়ন বোর্ডের সহ. এফোর্সমেন্ট কো - অর্ডিনেটর - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0019-15",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "What part of speech is ‘scarcity’?",
+   "options": [
+    "verb",
+    "adverb",
+    "noun",
+    "adjective"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "এই নিয়মে কমন: বিদু্যৎ জ্বালানি ও খনিজ সম্পদ মন্ত্রণা . নিরাপত্তা কর্মকর্তা - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0019-16",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The word ‘wisdom’ is-",
+   "options": [
+    "noun",
+    "pronoun",
+    "verb",
+    "adverb"
+   ],
+   "answer": "noun",
+   "explanation": "Dom prefix যুক্ত শব্দ যেমন freedom, wisdom, boredom সাধারণত Noun হয়।",
+   "source": "সড়ক পরিবহন ও সেতু মন্ত্রণা. উপ - সহকারী প্রকৌশলী ৯ যান্ত্রিক ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0019-17",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which one is a noun?",
+   "options": [
+    "acceptable",
+    "accepted",
+    "acceptance",
+    "acception"
+   ],
+   "answer": "acceptance",
+   "explanation": "acceptable adj - গ্রহণীয়, accepted adj - গৃহীত, acceptance- গ্রহণ/ স্বীকৃতি, acception- এটি ভুল শব্দ। মালিকানা ) Accommodation ( বাসস্থান), Reproduction( জন্মদান) । তবে বাক্যে ব্যবহার অনুসারে, অন্য কোন parts of speech- QR কোডটি স্ক্যান করে দেখুন-",
+   "source": "গণপূর্ত অধি. উপ-সহ. প্রকৌ. ও ড্রাফটসম্যান/সিভিল -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0019-18",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which one is a noun? ( নিশ্চয়তা )",
+   "options": [
+    "Assure",
+    "Assurance",
+    "Assured",
+    "Assuredly"
+   ],
+   "answer": "Assurance",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণালয়ের গণযোগাযোগ অধিদপ্তরের সহকারী তথ্য অফিসার-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0019-20",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "“Advice” ( ্উপদেশ ) is a- থ াকু",
+   "options": [
+    "verb",
+    "noun যু",
+    "adjective",
+    "proverb ত,"
+   ],
+   "answer": "noun যু",
+   "explanation": "",
+   "source": "প্রাথমিক প্রধান শিক্ষক-৯৯, রাঃবিঃ - ন ০৮-০৯, ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0019-24",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The word “practice” ( চর্চা) is a/an:",
+   "options": [
+    "verb",
+    "noun",
+    "adjective",
+    "adverb"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "সড়ক পরি. ও সেতু মন্ত্রণা. - উপ - সহ. প্রকো. (যান্ত্রিক) - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0019-26",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The word “Poverty” ( দরিদ্রতা) is -",
+   "options": [
+    "Verb",
+    "Adjective",
+    "Adverb",
+    "Noun"
+   ],
+   "answer": "Noun",
+   "explanation": "",
+   "source": "খুঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0019-28",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "This is the fashion of the day. Here ‘fashion’ is-",
+   "options": [
+    "Adjective",
+    "Verb",
+    "Noun",
+    "Adverb"
+   ],
+   "answer": "Noun",
+   "explanation": "",
+   "source": "রাঃবিঃ ( E ৩ ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0020-29",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "“Genocide” ( গণহত্যা ) is –",
+   "options": [
+    "a verb",
+    "a preposition",
+    "a noun",
+    "an adverb"
+   ],
+   "answer": "a noun",
+   "explanation": "",
+   "source": "NATP এর মাঠকর্মী - ১৯, বেঃরোঃবিঃ (B) ১৬-১৬, পরিবার পরিকল্পনা অধিদপ্তরের সহকারী পরিকল্পনা কর্মকর্তা-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0020-32",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The noun form of “grand” is -",
+   "options": [
+    "grandness",
+    "grandsome",
+    "grandeur",
+    "grand"
+   ],
+   "answer": "grandeur",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (A) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0020-33",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The noun form of ‘broad’ is- (১৪তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা ১৭)",
+   "options": [
+    "broadly",
+    "breath",
+    "broaden",
+    "breadth"
+   ],
+   "answer": "breadth",
+   "explanation": "",
+   "source": "স্কুল/সমপযার্য়-২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0020-31",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "“Frequency” ( পুনঃপুন সংঘটন) is-",
+   "options": [
+    "pronoun",
+    "adjective",
+    "noun",
+    "adverb"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "প্রাথ. বিদ্যালয় সহ. শিক্ষক (তৃতীয় ধাপ) - ১৯, সহ. জজ নিয়োগ পরীক্ষা-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0020-34",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "What is the noun form of “Pious”?",
+   "options": [
+    "piousness",
+    "pousity",
+    "piety",
+    "pity"
+   ],
+   "answer": "piety",
+   "explanation": "",
+   "source": "শিক্ষক নিবন্ধন (এবতেদায়ী প্রধান, জুনি শিক্ষক ও কারী)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0020-35",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Noun form of “Young” is -",
+   "options": [
+    "younger",
+    "youth",
+    "youngest",
+    "tender"
+   ],
+   "answer": "youth",
+   "explanation": "",
+   "source": "৯ম বেসর শিক্ষক নিবন্ধন-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0021-36",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "hich word is both a noun and a verb?",
+   "options": [
+    "advice",
+    "practice",
+    "belief",
+    "brush"
+   ],
+   "answer": "brush",
+   "explanation": "",
+   "source": "৬ষ্ঠ বেসরকারী প্রভাষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0021-43",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Noun কত প্রকার? (এভাবে বললে সর্বমোট ৫ প্রকার উত্তর করতে হবে)",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "5"
+   ],
+   "answer": "5",
+   "explanation": "",
+   "source": "প্রাথমিক ও গণশিক্ষা অধিদপ্তরের হিসার সহকারি-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0021-40",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "What is the verb form of ‘father’ ?",
+   "options": [
+    "fathern",
+    "father",
+    "fathering",
+    "fatherity"
+   ],
+   "answer": "father",
+   "explanation": "",
+   "source": "স্থানীয় সরকার, পল্লী উন্নয়ন ও সম. মন্ত্র ণা. সহকারী প্রকৌশলী (সিভিল) -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0021-41",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which word can be used as noun and verb?",
+   "options": [
+    "furniture",
+    "information",
+    "book",
+    "today"
+   ],
+   "answer": "book",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (৪র্থ ধাপ) ১৯, সেট নম্বর: ৮৪৩৩, কুঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0021-42",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which word is both a noun and a verb?",
+   "options": [
+    "believe",
+    "water",
+    "advise",
+    "maker"
+   ],
+   "answer": "water",
+   "explanation": "",
+   "source": "(কলেজ/সমপর্যায়) নিবন্ধন ও প্রত্যয়ন পরীক্ষা-১১, রাঃ বিঃ (D) অবাণিজ্য ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0021-44",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Noun প্রধানত কত প্রকার?",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "5"
+   ],
+   "answer": "2",
+   "explanation": "",
+   "source": "সমবায় অধিদপ্তর পরীক্ষা ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0022-46",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "What type of noun the word ‘Chemistry’ is-",
+   "options": [
+    "material",
+    "proper",
+    "common",
+    "abstract"
+   ],
+   "answer": "abstract",
+   "explanation": "Chemistry- শব্দটি দ্বারা কোন বাক্যে subject / বইকে বুঝালে তা proper noun কিন্তু এখানে সাধারণভাবে অস্পর্শ বা একটি ধারণা/বিষয় (রসায়ন) বুঝাচ্ছে তাই এটি abstract noun উত্তর করা হয়েছে। Reference : Learning English the easy way (8 th Edition) Sadurddin Ahmed, page-8 , দেখুন-",
+   "source": "প্রা. সহ. শিক্ষক ১৮ (স্থগিত ১৮) ১৪ জেলা",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0022-48",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The word ‘infancy’ ( শৈশব ) is-",
+   "options": [
+    "proper",
+    "abstract",
+    "common",
+    "material"
+   ],
+   "answer": "abstract",
+   "explanation": "",
+   "source": "শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের শ্রম পরিদর্শক সেফটি); মেকানিক্যাল টেকনোলজি-১৯, খুঃবিঃ জীববিজ্ঞান স্কুল ১০-১১, প্রাথমিক সহকরী শিক্ষক ১৮ (স্থগিত ১৮) ২০ জেলা",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0022-49",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "What kind of noun is the word ‘kindness’?",
+   "options": [
+    "proper",
+    "abstract",
+    "common",
+    "material"
+   ],
+   "answer": "abstract",
+   "explanation": "",
+   "source": "সমবায় দপ্তরের দ্বিতীয় শ্রেণির গেজেটেড অফিসার- ৯৭, থানা সহ শিক্ষা অফিসার-০৪, কারা তত্বাবধায়ক -০৬, জাঃবিঃ ( H) ১৪- ১৫, বিভিন্ন মন্ত্রণা সহ. মেইনটেন্যান্স অফি. -৯৭, নার্সিং মিডওয়াইফারি অধি. সিনিয়র স্টাফ নার্স-১৮, তথ্য ও যোগাযোগ প্রযুক্তি বিভাগের সহ. প্রোগ্রামার - ১৭, রাঃবিঃ ( E ১ ) ১৭-১৮, পরিবার কল্যাণ পরিদর্শিকা প্রশিক্ষণার্থী-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0022-50",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "কোনটি Abstract noun?",
+   "options": [
+    "long",
+    "height",
+    "man",
+    "jury"
+   ],
+   "answer": "height",
+   "explanation": "long- Adj . অথার্ৎ এটি noun নয়, length (N) height- Abstract noun , man- common noun , Jury- collective noun",
+   "source": "প্রাথমিক বিদ্যালয় সহঃ শিক্ষক-০৬, (বুড়িগঙ্গা)-১৩, পরিবার পরিকল্পনা পরিদর্শিকা পশিক্ষণাথীর্-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0022-54",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Noun form of the word ‘Beautiful’ is- েয",
+   "options": [
+    "beautify",
+    "beauteous",
+    "beautiful",
+    "beauty"
+   ],
+   "answer": "beauty",
+   "explanation": "",
+   "source": "নাসিং ও মিড. সিনি. নার্স. (২৮ জানু. ২১)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0022-55",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which of the following is not an abstract noun?",
+   "options": [
+    "goodness ( সদিচ্ছা)",
+    "family",
+    "bravery",
+    "childhood"
+   ],
+   "answer": "family",
+   "explanation": "goodness, bravery, childhood হলো abstract noun আর family হচ্ছে collective noun;",
+   "source": "ঢাঃবিঃ (B) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0023-56",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Abstract noun of the word “Long” ( দীর্ঘ ) is-",
+   "options": [
+    "Length ( দৈর্ঘয )",
+    "Longer",
+    "Lengthier",
+    "Lengther"
+   ],
+   "answer": "Length ( দৈর্ঘয )",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সরকারী শিক্ষক (কংস)-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0023-57",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "A noun referring to things that our five senses can’t detect is called:",
+   "options": [
+    "proper noun",
+    "common noun",
+    "material noun",
+    "abstract noun"
+   ],
+   "answer": "abstract noun",
+   "explanation": "যে noun গুলো পঁাচটি ইন্দ্রিয় (চোখ, কান, নাক, জিভ, ত্বক) দ্বারা বোঝা যায় না সেগুলো abstract noun হয়। ║ সমজাতীয় আরো MCQ , Practice করুন ║ বুঝে বুঝে পড় ন – - যেকোনো বিষয়/প্রশ্ন না বুঝলে তা ছবি তুলে আমাদের Expert English গ্র্রুপে পোস্ট দিয়ে সাথে সাথে",
+   "source": "সমাজসেবা অধিদপ্তরের অফিস সহকারী কাম কম্পিউটার মুদ্রাাক্ষরিক -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0023-58",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which is abstract noun?",
+   "options": [
+    "Child",
+    "Boy",
+    "Family",
+    "Childhood"
+   ],
+   "answer": "Childhood",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৬-০৭ , মাধ্যমিক ও উচ্চ শিক্ষা অধি. উচ্চমান সহকারী-১৩, প্রাথমিক প্রধান শিক্ষক (জবা) ০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0023-60",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Without health, there is no happiness. এখানে Happiness শব্দটি-",
+   "options": [
+    "Proper noun",
+    "Common noun",
+    "Collective noun",
+    "Abstract noun"
+   ],
+   "answer": "Abstract noun",
+   "explanation": "",
+   "source": "প্রাথমিক সহ. শিক্ষক (সুরমা)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0023-61",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The best word stands for Abstract noun is-",
+   "options": [
+    "Beauty",
+    "Boat",
+    "Sail",
+    "Bird"
+   ],
+   "answer": "Beauty",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণালয়ের অধীনে সহকারী পরিচালক-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0023-63",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Broad শব্দটির Abstract Form হবেÑ",
+   "options": [
+    "Breadth( প্রস্থ/প্রসস্থ )",
+    "Broadness",
+    "Broader",
+    "Broadship"
+   ],
+   "answer": "Breadth( প্রস্থ/প্রসস্থ )",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক (তিতাস) ১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0023-64",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "কোনটি Abstract noun?",
+   "options": [
+    "Manhood",
+    "Friend",
+    "Fleet",
+    "Anwar"
+   ],
+   "answer": "Manhood",
+   "explanation": "",
+   "source": "রেজি: প্রাথ: সহ: শিক্ষক (হাসনাহেনা) ১১, সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশনের ডাটা এন্ট্রি অফি. ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0023-65",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "কোনটি Abstract noun?",
+   "options": [
+    "Agency",
+    "Infant",
+    "Anxious",
+    "Grand"
+   ],
+   "answer": "Agency",
+   "explanation": "Grand- প্রধান, adj., Agency ( প্রতিনিধিত্ব), Infant- শিশু ( common noun ), Anxious- উদ্বিগ্ন, adj.,",
+   "source": "প্রাথ. প্রধান শিক্ষক(ক্রিসানথিমাম) ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0023-66",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "কোনটি Abstract noun?",
+   "options": [
+    "Elephant",
+    "Harnour",
+    "strength",
+    "Dhaka"
+   ],
+   "answer": "strength",
+   "explanation": "",
+   "source": "প্রাথ. সহ. শিক্ষক (কর্ণফুলি-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0023-67",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which one is an abstract noun?",
+   "options": [
+    "Class",
+    "Rice",
+    "Intelligence",
+    "Team"
+   ],
+   "answer": "Intelligence",
+   "explanation": "Class/ Team হলো collective; Rice- material noun; Intelligence- abstract noun; dda",
+   "source": "সড়ক ও সেতু পরি. মন্ত্রাণ. উপ -সহ. প্রকৌশলী (যান্ত্রিক) -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0023-70",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "He is a man of sound judgement. Here ‘Judgement’ is-",
+   "options": [
+    "Common noun",
+    "abstract noun",
+    "Collective noun",
+    "Material noun"
+   ],
+   "answer": "abstract noun",
+   "explanation": "",
+   "source": "মেকানিকাল এন্ড পাওয়ার ইঞ্জিনিয়ারিং-৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0024-71",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The name of one particular person, thing, or place is called-",
+   "options": [
+    "Material noun",
+    "collective noun",
+    "Common noun",
+    "Proper noun"
+   ],
+   "answer": "Proper noun",
+   "explanation": "",
+   "source": "পটুঃবিঃপ্রঃবিঃ CSE, ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0024-72",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which is a proper noun?",
+   "options": [
+    "Man",
+    "Group",
+    "Run",
+    "Dhaka"
+   ],
+   "answer": "Dhaka",
+   "explanation": "",
+   "source": "কর্মসংস্থান ব্যাংক (সহকারী অফিসার, সাধারণ /ক্যাশ) ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0024-73",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "নিচের কোনটি Proper noun?",
+   "options": [
+    "Cow",
+    "Dhaka",
+    "Water",
+    "Group"
+   ],
+   "answer": "Dhaka",
+   "explanation": "",
+   "source": "পরিবার পরিকল্পনা অধি. হিসাবরক্ষক-১১, কর্মসংস্থান ব্যাংক (Assistant Officer)- ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0024-74",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which one is a proper noun?",
+   "options": [
+    "Teacher",
+    "Dhaka",
+    "Flower",
+    "Girl"
+   ],
+   "answer": "Dhaka",
+   "explanation": "",
+   "source": "মাদ্রাসা শিক্ষা অধি. (স্টোর কিপার) ১৯ জুন ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0024-75",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which of the following is a noun?",
+   "options": [
+    "add",
+    "abhor",
+    "mention",
+    "attend"
+   ],
+   "answer": "mention",
+   "explanation": "",
+   "source": "NSI ( ওয়াচার কনস্টে. ) ১৭ Sep. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0025-77",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Dhaka is a big city. এখানে Dhaka শব্দটি কোন প্রকারের noun",
+   "options": [
+    "proper",
+    "common",
+    "collective",
+    "material"
+   ],
+   "answer": "proper",
+   "explanation": "",
+   "source": "বাংলা. ˆতল, গ্যাস ও খনিজ সম্পদ কর. পেট্র্বোবাংলা’র হিসাব সহ. ১৯, কর্মসংস্থান ব্যাংক-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0025-78",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The Padma is a river. Which form of noun the underlined word is?",
+   "options": [
+    "proper",
+    "common",
+    "collective",
+    "material"
+   ],
+   "answer": "proper",
+   "explanation": "",
+   "source": "রাঃবিঃ( D) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0025-80",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "‘River’ is a/an -- noun.",
+   "options": [
+    "proper",
+    "abstract",
+    "collective",
+    "common"
+   ],
+   "answer": "common",
+   "explanation": "",
+   "source": "সরকারী কর্ম কমি. (সিনি. ইন্সট্রাক্টর) ১৮ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0025-81",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "What kind of noun is “girl ”",
+   "options": [
+    "Proper noun",
+    "Common noun",
+    "Material noun",
+    "Collective noun"
+   ],
+   "answer": "Common noun",
+   "explanation": "",
+   "source": "১০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭",
+   "confidence": "high",
+   "bcs": 10
+  },
+  {
+   "id": "expert-ch03-0025-79",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "নিচের Proper noun গুলোর মধ্যে কোনটির বাংলা অনুবাদ করা যাবে?",
+   "options": [
+    "Europe",
+    "Spain",
+    "United states",
+    "Japan"
+   ],
+   "answer": "United states",
+   "explanation": "",
+   "source": "স্বাস্থ্য অফিদপ্তরের অধীন স্বাস্থ্য সহকারী-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0025-82",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "কোনটি Common noun?",
+   "options": [
+    "March",
+    "Class",
+    "Jute ( পাট )",
+    "Mount ( পর্বত )"
+   ],
+   "answer": "Mount ( পর্বত )",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক-১১, প্রাথমিক সহকারী শিক্ষক (সুরমা) ১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0026-84",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Drive the nail into the table. এখানে Nail কোন প্রকারের noun?",
+   "options": [
+    "Proper",
+    "Common",
+    "Collective",
+    "Material"
+   ],
+   "answer": "Common",
+   "explanation": "Nail ( পেরেক) হচ্ছে Iron থেকে উৎপন্ন বস্তু যা গণনা করা যায়। পেরেক বিভিন্ন ধরনের হয়। এখানে এক নামে সব ধরনের পেরেককেই বুঝিয়েছে। বিধায় এটি Common Noun ।",
+   "source": "প্রাথমিক প্রধান শিক্ষক (পদ্ম)-০৯, ইঃবিঃ( B) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0026-85",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which one is a common noun?",
+   "options": [
+    "Salt",
+    "Army",
+    "Studentship",
+    "Infant ( শিশু )"
+   ],
+   "answer": "Infant ( শিশু )",
+   "explanation": "Salt- লবণ ( uncountable/ Material noun ); Army- সৈন্যদল ( Collective noun ); Studentship- ছাত্রত্ব ( uncountable/Abstract noun ); Infant- শিশু ( Common noun );",
+   "source": "প্রাথমিক সহ. শিক্ষক (মুক্তিযোদ্ধা)-১৬, পরিবার কল্যাণ পরিদর্শিকা প্রশিক্ষণার্থী- ১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0026-86",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "কোনটি Common Noun?",
+   "options": [
+    "Starve",
+    "Pirate( জলদসু্য )",
+    "Human",
+    "Roguery"
+   ],
+   "answer": "Pirate( জলদসু্য )",
+   "explanation": "",
+   "source": "প্রাথমিক প্রধান শিক্ষক (বাগানবিলাস) ১২, জাঃকঃকাঃনঃইঃবিঃ ( ঘ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0026-91",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "I think --- should pay more taxes. ( আমি মনে করি ধনীদের অধিক কর প্রদান করা উচিত )",
+   "options": [
+    "the rich",
+    "the riches",
+    "rich",
+    "riches"
+   ],
+   "answer": "the rich",
+   "explanation": "Rich ( ধনী) হচ্ছে adjective এবং the rich ( ধনীরা ) হচ্ছে plural common noun, কারণ adjective এর সামনে the বসালে উক্ত adjective টি noun (plural common noun) এ পরিণত হয়।",
+   "source": "রাঃবিঃ ( law ) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0026-87",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which of the following is not a common noun?",
+   "options": [
+    "man",
+    "village",
+    "Chittagong",
+    "river"
+   ],
+   "answer": "Chittagong",
+   "explanation": "Chittagong- Proper Noun, আর বাকি সবগুলো common noun;",
+   "source": "Social Islami Bank - ০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0026-88",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "কোনটি Common noun?",
+   "options": [
+    "February",
+    "jute",
+    "Month",
+    "None"
+   ],
+   "answer": "Month",
+   "explanation": "",
+   "source": "রেজিস্ট্রার্ড প্রাথমিক বিদ্যালয় সহ. শিক্ষক (হাসনাহেনা)-১১, প্রাথমিক সহ. শিক্ষক সুরমা) ১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0026-89",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The elephant has great strength. এখানে elephant শব্দটি-",
+   "options": [
+    "proper noun",
+    "common noun",
+    "collective noun",
+    "material noun"
+   ],
+   "answer": "common noun",
+   "explanation": "",
+   "source": "প্রাথমিক প্রধান শিক্ষক-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0026-90",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "কোনটি Common noun?",
+   "options": [
+    "Pupils",
+    "Shamim",
+    "Class",
+    "Team"
+   ],
+   "answer": "Pupils",
+   "explanation": "Pupils ( ছাত্র-ছাত্রী) এটি common noun), Shamim ( proper ), Class/Team- ( Collective ) হতে Common Noun ˆতরীর নিয়ম লিখুন। Common Noun এ রূপান্তর : িডও িভ plural common noun এ পরিণত হয়। যেমন: । QR েত েদখ ); honest- Adj. ( সৎ ) the honest- Plu. N. ( সৎ ব্যক্তিরা ); Adj. ( যুবক ) the young- Plu. N. ( যুবকেরা ) ইত্যাদি। ােড েক Noun গুলো নিজেই plural তাই অন্য কোনভাবে plural ক ি হয়। যেমন: The poor are always unhappy. করুন QR কোডটি স্ক্যান করে দেখুন- b, d ভুল কারণ adjective এর সাথে s/es যোগ করে plural করা যায় না। c- ভুল কারণ এটি Adj. যা বাক্যের Sub. হতে পারে না। তাই উত্তর- a",
+   "source": "প্রাথ. সহ. শিক্ষক-১২ (করতোয়া)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0026-92",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The poor are always unhappy. Here “The poor” is --- noun.",
+   "options": [
+    "Plural common",
+    "Plural proper",
+    "Collective",
+    "Material"
+   ],
+   "answer": "Plural common",
+   "explanation": "",
+   "source": "ইঃবিঃ ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0027-93",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "What kind of noun the word “cattle” is-",
+   "options": [
+    "Proper noun",
+    "Common noun",
+    "Collective noun",
+    "Material noun"
+   ],
+   "answer": "Collective noun",
+   "explanation": "",
+   "source": "১০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯",
+   "confidence": "high",
+   "bcs": 10
+  },
+  {
+   "id": "expert-ch03-0027-94",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "কোনটি Collective Noun নয় ?",
+   "options": [
+    "Cattle",
+    "Police",
+    "Audience",
+    "City"
+   ],
+   "answer": "City",
+   "explanation": "city শব্দটি common noun আর বাকিগুলো collective noun;",
+   "source": "প্রাথমিক সহকারী শিক্ষা অধিদপ্তরের হিসাব সহকারী-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0027-95",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "What is the collective noun for knives, forks, spoons, and other eating utensils -",
+   "options": [
+    "crockery",
+    "cutlery",
+    "weaponry",
+    "eatery"
+   ],
+   "answer": "cutlery",
+   "explanation": "Cutlery ( কাটলারি ) অর্থ- খাবার টেবিলে ব্যবহৃত knife/knives (নাইভ)- ছুরি, fork -কাটা চামচ, spoon - চামচ, ইত্যাদি তাই সবকিছুকে সমষ্টিগত ভাবে একসাথে বোঝাতে cutlery একটি collective noun । িডও িভ Government, Herd Library Minority ( (বই সমষ্টি/সংগ্রহশালা), সংখ্যালঘু ), ( গবাদি পশুর দল ) QR েত েদখ Army, Organization, Public Navy/fleet ( নৌ-বাহিনী ), Police, ( জনগণের নির্দিষ্ট ােড ি েক School দল ), School শব্দটি (মাছের ঝঁাক; তবে বিদ্যালয় অর্থ দিলে common noun ) ক করুন Team( দল ), Troop( দল/পাল ) Mass ( গণ/জোট ) Jury ( আইনজীবীদের সভা যেখানে কয়েকজন আইনজীবী থাকে ), Archipelago( দীপপুঞ্জ )",
+   "source": "ইঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0027-96",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The police dispersed the crowd. এখানে police শব্দটি-",
+   "options": [
+    "Proper noun",
+    "Collective noun",
+    "Common noun",
+    "Abstract noun"
+   ],
+   "answer": "Collective noun",
+   "explanation": "",
+   "source": "প্রাথমিক প্রধান শিক্ষক-০৯/১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0027-97",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which group of words are Collective nouns?",
+   "options": [
+    "Sajib, America",
+    "Water, Milk, Steel",
+    "Cattle, Army, class",
+    "Unity, Health, Poverty"
+   ],
+   "answer": "Cattle, Army, class",
+   "explanation": "",
+   "source": "উপজেলা সমাজসেবা অফিসার-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0027-98",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which is not collective noun?",
+   "options": [
+    "Navy",
+    "Public",
+    "Love",
+    "Orchestra"
+   ],
+   "answer": "Love",
+   "explanation": "Navy অর্থ- নৌবাহিনী , Public, Orchestra ( বাদকদল ), এগুলো collective, আর love-abstract Advanced Learning: School শব্দটির দুইটি অর্থ ১. বিদ্যালয়, আর বিদ্যালয় অর্থ দিতে এটি common noun; ২. মাছের ঝঁাক, আর মাছের ঝঁাক অর্থ দিতে এটি Collective noun; তাই প্রশ্নের ধরন অনুসারে অর্থ বিবেচনা করতে হবে।",
+   "source": "সহকারী রাজস্ব কর্মকর্তা (মুক্তিযোদ্ধ ও ক্ষুদ্র নৃগোষ্ঠী)- ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0028-99",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which word is not similar to “School”?",
+   "options": [
+    "flock",
+    "herd",
+    "college",
+    "pack"
+   ],
+   "answer": "college",
+   "explanation": "এখানে school অর্থ মাছের ঝঁাক যা collective noun । প্রশ্নে বলেছে নিচের কোনটি school/ collective noun এর সাথে মিল নেই। উত্তর college কারণ এটি common noun আর বাকিগুলো collective noun । ▒☼║ More MCQ, Practice Later ║☼▒ যে কোনো বিষয়/প্রশ্ন না বুঝলে তা ছবি তুলে আমাদের Expert English",
+   "source": "ইঃবিঃ চ (৩য় শিফট) ১০-১১, ( BBA) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0028-103",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which of the following is close to ‘archipelago’ in meaning .",
+   "options": [
+    "A group of archives",
+    "Archeological sites",
+    "A group of islands",
+    "Arch of a building"
+   ],
+   "answer": "A group of islands",
+   "explanation": "",
+   "source": "ডাক অধিদপ্তরের এস্টিমেটর-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0028-104",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which of the following is not a collective noun?",
+   "options": [
+    "Class",
+    "Audience",
+    "Peer",
+    "Public"
+   ],
+   "answer": "Peer",
+   "explanation": "peer অর্থ স্তর/মেধা যা abstract noun আর অন্য option গুলো collective noun । dda",
+   "source": "জনপ্রশাসন মন্ত্রণা. প্রশাসনিক কর্মকর্তা ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0028-105",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "What kind of noun is ‘Committee’? h",
+   "options": [
+    "lis A abstract",
+    "proper Eng",
+    "collective",
+    "common pert"
+   ],
+   "answer": "collective",
+   "explanation": "",
+   "source": "গণপূর্ত অধিদপ্তরের উপ-সহকারী প্রকৌ. ও ড্রাফটসম্যান/সিভিল -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0029-113",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The mob --- dispersed. ( উচ্ছৃঙ্খল জনতা ছত্রভঙ্গ হয়েছে)",
+   "options": [
+    "is",
+    "are",
+    "have",
+    "has"
+   ],
+   "answer": "has",
+   "explanation": "এই প্রশ্নটি একটু ভিন্নভাবে চিন্তা করতে হবে। এখানে বাক্যটিতে কর্তা( mob ) সক্রিয় অবস্থায় একত্রিত ছিলো। তাই এটিকে একত্রিত/গ্র্রুপ ধরে singular বিবেচনা করা হয়েছে। আর নিজেরাই আলাদা হওয়ার কাজটি করেছে। বিধায় active voice (has) হয়েছে।",
+   "source": "মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তরের উপপরিদর্শক -১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0029-114",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Choose the correct sentence. ( বিচারকমন্ডলী নিজেদের মধ্যে তর্ক করেছেন)",
+   "options": [
+    "The jury are arguing among themselves.",
+    "The jury is arguing among themselves.",
+    "The jury has argued among themselves.",
+    "The jury has arguing among themselves."
+   ],
+   "answer": "The jury are arguing among themselves.",
+   "explanation": "এখানে the jury হলো plural তাই",
+   "source": "ঢাঃবিঃ (a) ১২-১৩ , হামোদাবিপ্রবি (E) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0029-116",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The jury found the prisoner guilty. এখানে jury শব্দটি কোন প্রকারের noun ?",
+   "options": [
+    "Proper",
+    "Collective",
+    "Common",
+    "Abstract"
+   ],
+   "answer": "Collective",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক (তিতাস) -১০, কুঃবিঃ (B) ১২-১৩, জুনিয়র অডিটর-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0030-117",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which one is a collective noun?",
+   "options": [
+    "friendship",
+    "gang",
+    "doctor",
+    "honesty"
+   ],
+   "answer": "gang",
+   "explanation": "gang- ডাকাতের দল; friendship বন্ধুত্ব / honesty (abstract noun) , doctor- common noun,",
+   "source": "৭ম প্রভাষক নিবন্ধন কলেজ/ সমপর্যায় নিবন্ধন-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0030-118",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Questions will be answered by a --- of experts.",
+   "options": [
+    "panel",
+    "staff",
+    "bunch",
+    "band"
+   ],
+   "answer": "panel",
+   "explanation": "expert দের নির্দিষ্ট দল বুঝাতে এর সামনে panel বসে তাই উত্তর- a Common Noun Collective Noun ( সব/সাধারণ/যেকোন- নাম বুঝায় ) ( কিছু অংশ/দল/গুচ্ছ বুঝায় Flower( ফুল ) A bunch of flowers/bunch না ম Bus, Car, Pen, Pencil - A bundle of pen/pencil / বস্তু Chair, Table, Ring( আংটি ) - ng File( নথিপত্র ) Heap of files( Thi Banknotes Wad of banknote( Book, Novel, Story, Library াম ীর ন ্রাণ Cow, Sheep, monkey, dog, A herd of cattle /Cattle/ Fish School of fish (মাছের ঝঁাক)/ র প flock/ troop of monkeys al/ ইত lion, bee ( মৌমাছি ), partridges Covey( তিতির পাখির ছানার দল A nim Locust( Tiger( বাঘ বড় পোকা, ঘুগরা পোকা ), Elephant ( হাতি ), ) A group of Tiger Swarm of locust River, Sea, Ocean - e college, school( বিদ্যালয়), Board, Faculty Pl ac Bank, Capital( রাজধানী) , city Planet (গ্রহ) , Country - Un it না ম Day, week Month , year, -",
+   "source": "উত্তরা ব্যাংক লি. অফিসার (ক্যাশ)১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0030-119",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Our team is better than yours. বাক্যে team শব্দটি কোন প্রকারের Noun?",
+   "options": [
+    "Common noun",
+    "collective noun",
+    "material noun",
+    "Proper noun"
+   ],
+   "answer": "collective noun",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক (হেমন্ত, মুক্তিযোদ্ধা কোটা -১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0030-120",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which one is collective noun?",
+   "options": [
+    "Books",
+    "Girl",
+    "Library",
+    "Soldiers ( সৈন্য )"
+   ],
+   "answer": "Library",
+   "explanation": "Books/ Girl/ Soldiers ( সৈন্য )- এগুলো common noun; Library- Collective noun Proper Name ) ( এক/বিশেষ/নির্দিষ্ট নামকে বুঝায় ) Rose, Chamely, etc. নথির স্তুপ ) Account File Good luck pen, Econodex Hanif bus, Noah car Otobi Chair/table, - ত, থ ন যু াকু টাকার বান্ডিল a school ) - Hilsha, Katla, Pabda Unfinished memory ত সম াধ ান েপে Laika, Tomi কু র ির ) Bumble bee, চা ান েক - েয R.B. Tiger, Puma, Leopard The Padma, Dead sea Rajshahi college, Sonali Bank, Dhaka Neptune, Mars, India January, February, Saturday, 1971, 5 th week",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (চতুর্থ ধাপ) ১৯, সরঃ প্রাথঃ সহঃ শিক্ষক (রাজশাহী) ০৬, প্রাথমিক সহকারী শিক্ষক (শীতলক্ষ্যা)-১৩, রেজিস্ট্রার প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (শাপলা) -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0031-121",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "I saw a --- of monkeys in the forest. ( আমি জঙ্গলে একদল বানর দেখলাম)",
+   "options": [
+    "troop",
+    "group",
+    "flock",
+    "herd"
+   ],
+   "answer": "troop",
+   "explanation": "বানরের দল বুঝাতে সাধারণত troop of monkeys হয় তাই সঠিক উত্তর- a",
+   "source": "চঃবিঃ ( A ১ ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0031-122",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "I saw --- of cows in the field. ( আমি মাঠে গরুর পাল দেখলাম )",
+   "options": [
+    "group",
+    "herd",
+    "swarm",
+    "flock"
+   ],
+   "answer": "herd",
+   "explanation": "গরুর পাল বুঝাতে সাধারণত herd of",
+   "source": "বিসিআইসি’র সহ: ব্যবস্থাপক (প্রশাসন)১১ - রাজশাহী, রাজশাহী কৃষি উন্নয়ন ব্যাংক (ক্যাশিয়ার) -১৭, এই নিয়মে কমন প্রশ্ন: ইঃবিঃ (বি) ৩য় শিপট: সেট-এ , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0031-123",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "What is the collective noun for a group of young partridges?",
+   "options": [
+    "gaggle",
+    "covey",
+    "Flock",
+    "School"
+   ],
+   "answer": "covey",
+   "explanation": "partridge- তিতির পাখি, Covey- তিতির পাখির ঝাঁক, Gaggle- রাজহংসীর ঝাঁক, School- মাছের ঝাঁক, Flock- পাখির ঝাঁক,",
+   "source": "সহকারী থানা শিক্ষা অফিসার- ৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0031-124",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "A --- of fish. ( মাছের ঝাঁক)",
+   "options": [
+    "flock",
+    "group",
+    "fleet",
+    "school"
+   ],
+   "answer": "school",
+   "explanation": "মাছের ঝঁাক বুঝাতে school হয় তাই সঠিক উত্তর- d",
+   "source": "জাঃবিঃ ( C২)- ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0031-125",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "A --- of banknotes.( টাকার গঁাট)",
+   "options": [
+    "bunch",
+    "wad",
+    "batch",
+    "group"
+   ],
+   "answer": "wad",
+   "explanation": "",
+   "source": "জাঃবিঃ (C২) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0031-126",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "An enormous --- of locusts ate all of the crops. ( পঙ্গপাল সব ফসল খেয়েছিলো )",
+   "options": [
+    "Swarm",
+    "Bunch",
+    "hard",
+    "navy"
+   ],
+   "answer": "Swarm",
+   "explanation": "কিট-পতঙ্গের দল বুঝাতে সাধারণত Swarm of locusts হয়, তাই উত্তর- a এর ১৫টি উদাহরণ লিখুন। িডও িভ common noun common noun বলে। যেমন: ] gold- QR েত েদখ হতে হবে] Uncountable ) কিন্তু স্পর্শ করা যায় বা আকার, আয়তন, ােড েক বলে। যেমন: Gold( সোনা ), Diamond ( হীরা ), ক ি চাল/ভাত ), Paper ( কাগজ ), Meat( মাংস ), Milk( দুধ), করুন মাখন ), Tea, Wood ( কাঠ ), Steel ( ইস্পাত ) ইত্যাদি।",
+   "source": "চঃবিঃ (a) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0031-128",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which one is material noun?",
+   "options": [
+    "Ring",
+    "River",
+    "Book",
+    "Paper"
+   ],
+   "answer": "Paper",
+   "explanation": "Ring/ River/ Book- এগুলো common noun, Paper- material noun",
+   "source": "ইউনিয়ন সমাজকমীর্, সরকারী প্রাথ. সহ. শিক্ষক -০৬, প্রাথমিক সহকারী শিক্ষক (নাগলিঙ্গম) -১১, রেজিস্ট্রর্ড প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (শিউলি) -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0032-129",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which one is a material noun?",
+   "options": [
+    "Group",
+    "Meat",
+    "Seriousness",
+    "Party"
+   ],
+   "answer": "Meat",
+   "explanation": "",
+   "source": "সড়ক ও সেতু পরিবহন মন্ত্রাণা. উপ-সহ প্রকৌশলী (যান্ত্রিক)-১৯ , বেসাম. বিমান কতৃর্. (Inspector) ১০ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0032-132",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Diamond is a precious metal. Here “diamond” belongs to",
+   "options": [
+    "proper noun",
+    "material noun",
+    "common",
+    "collective"
+   ],
+   "answer": "material noun",
+   "explanation": "",
+   "source": "ইঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0032-133",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Iron is a useful metal. এখানে iron শব্দটি কোন প্রকারের noun?",
+   "options": [
+    "proper noun",
+    "material noun",
+    "common",
+    "collective"
+   ],
+   "answer": "material noun",
+   "explanation": "",
+   "source": "প্রাথমিক সহ. শিক্ষক (সিলেট)-০৬/ (খুলনা) -০৭, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক -০২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0032-130",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "“Salt/ Mutton/ Rice/ Gold’’ কোন noun?",
+   "options": [
+    "Proper noun",
+    "Common noun",
+    "Collective noun",
+    "Material noun"
+   ],
+   "answer": "Material noun",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় প্রধান শিক্ষক-৯৪, পরিবেশ ও বন মন্ত্রণা. অধীনে রিসার্চ অফি.-০৬, NSI এর সঁাটমুদ্রাক্ষরিক-কাম- কম্পিউটার অপারেটর-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0032-134",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "This necklace is made of gold. বাক্যে ‘gold’ প্রকারের noun?",
+   "options": [
+    "proper noun",
+    "material noun",
+    "common",
+    "collective"
+   ],
+   "answer": "material noun",
+   "explanation": "",
+   "source": "প্রাক-প্রাথমিক সহ শি. (দাজলা)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0032-135",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "“ This ring is made of gold” বাক্যে ‘gold’ শব্দটি কোন প্রকারের noun? ( এই আংটিটা স্বর্ণের ˆতরি )",
+   "options": [
+    "proper noun",
+    "material noun",
+    "common",
+    "collective"
+   ],
+   "answer": "material noun",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক মুক্তিযোদ্ধা কোটা-০৫, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (দাজলা) -১৩, প্রাথমিক বিদ্যাল সহকারী শিক্ষক (হেমন্ত) -১০, ইঃবিঃ ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0033-136",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which one is correct?",
+   "options": [
+    "Kazi Nazrul Islam is the Shelly of Bangladesh.",
+    "Kazi Nazrul Islam is the Shelly of the Bangladesh.",
+    "Kazi Nazrul Islam is a Shelly of Bangladesh.",
+    "Kazi Nazrul Islam is a Shelly of the Bangladesh. Nazrul Shelly"
+   ],
+   "answer": "Kazi Nazrul Islam is the Shelly of Bangladesh.",
+   "explanation": "",
+   "source": "স্বরাষ্ট মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা ও কারা তত্ত্বাবধায়ক -০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0033-137",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Nazrul is the Byron of Bangladesh. The underlined word used as-",
+   "options": [
+    "Proper noun",
+    "Common Noun",
+    "Material noun",
+    "Abstract Noun"
+   ],
+   "answer": "Common Noun",
+   "explanation": "",
+   "source": "চঃবিঃ (F) ১২-১৩, সহকারী পরিচালক (হিসাবরক্ষণ) বাংলাদেশ টি এ্যান্ড টি বোর্ড -৯৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0034-140",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Seeing the baby the mother rose in her. Here ‘mother’ is used as-",
+   "options": [
+    "a common noun",
+    "an abstract noun",
+    "a proper noun",
+    "a collective noun"
+   ],
+   "answer": "an abstract noun",
+   "explanation": "",
+   "source": "নোঃবিঃপ্রঃবিঃ ( b) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0034-142",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "They praised the honesty of the girl. Here the underlined word is a/an-",
+   "options": [
+    "material noun",
+    "abstract noun",
+    "common noun",
+    "proper noun"
+   ],
+   "answer": "common noun",
+   "explanation": "",
+   "source": "সড়ক পরিবহণ ও সেতু মন্ত্রণালয়ের অধীন বিআরটিএর মোটরজান পরিদর্শক -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0034-143",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The abstract noun form of ‘Hero’?",
+   "options": [
+    "Heroism",
+    "Heroic",
+    "Heroine",
+    "Hero-like"
+   ],
+   "answer": "Heroism",
+   "explanation": "",
+   "source": "সোনালী ব্যাংক-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0034-145",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The Charity of Hatem Tai is known to all. The word “Charity ” is-",
+   "options": [
+    "material noun",
+    "common noun",
+    "abstract noun",
+    "collective noun"
+   ],
+   "answer": "common noun",
+   "explanation": "বাক্যে the দ্বারা ব্যক্তির গুণ নির্দিষ্ট করা হয়েছে, তাই এটি common noun ।",
+   "source": "সহ. থানা শিক্ষা অফি.-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0035-148",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which of the following is a compound noun?",
+   "options": [
+    "Bay of Bengal",
+    "Team",
+    "Sunlight",
+    "Country"
+   ],
+   "answer": "Sunlight",
+   "explanation": "",
+   "source": "জাঃবিঃ (H) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0035-149",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which of the following noun is made up for two noun?",
+   "options": [
+    "Happiness",
+    "Classroom",
+    "Whitepen",
+    "Obscurity"
+   ],
+   "answer": "Classroom",
+   "explanation": "",
+   "source": "জঃবিঃ (C) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0035-150",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "This is my writing table. Here writing table is-",
+   "options": [
+    "Complement",
+    "object",
+    "compound noun",
+    "adjective"
+   ],
+   "answer": "compound noun",
+   "explanation": "",
+   "source": "পরিবার পরিকল্পনা অধিদপ্তরের অফিস সহকারী-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0035-154",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The reading of history is interesting. ( ইতিহাসের পড়া আনন্দদায়ক )",
+   "options": [
+    "verbal noun",
+    "gerund",
+    "present participle",
+    "simple verb"
+   ],
+   "answer": "verbal noun",
+   "explanation": "",
+   "source": "খুঃবিঃ (জীব বিজ্ঞান স্কুল) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0035-153",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which one is a compound noun?",
+   "options": [
+    "Headmaster",
+    "Information",
+    "Friday",
+    "Examination"
+   ],
+   "answer": "Headmaster",
+   "explanation": "",
+   "source": "১১ তম প্রভাষক নিবন্ধন (কলেজ/সমপর্যায়) ২০১৪, পল্লী উন্নয়ন ও সমবায় বিভাগের ১টি বাড়ি ১টি খামার প্রকল্পে জেলা সমন্বয়কারী-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0035-155",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "I like travelling to visit different places of the world. Here the verbal noun is-",
+   "options": [
+    "travelling",
+    "visit",
+    "world",
+    "places"
+   ],
+   "answer": "travelling",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ১৮- ১৯; ‘খ’",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0036-156",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Frailty thy name is woman. Here ‘frailty ( ভঙ্গুরতা)’ is-",
+   "options": [
+    "a noun",
+    "an adjective",
+    "an adverb",
+    "a verb"
+   ],
+   "answer": "a noun",
+   "explanation": "",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-ch03-0036-157",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Lovely Comes here regularly. Here “Lovely” is-",
+   "options": [
+    "adjective",
+    "adverb",
+    "noun",
+    "pronoun"
+   ],
+   "answer": "noun",
+   "explanation": "বাক্যে Lovely শব্দটি একটি মেয়ের নাম যা Comes verb এর কর্তার নাম বিধায় এটি noun ।",
+   "source": "১০ম বেসরকারি শিক্ষক নিবন্ধন-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0036-161",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "I walked for a while. ( আমি কিছু সময়ের জন্য হাটলাম )",
+   "options": [
+    "verb",
+    "adverb",
+    "conjunction",
+    "noun"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "রাঃবিঃ (D- অ-বাণিজ্য ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0036-158",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "In the sentence ‘Copying is prohibited করুন in the examination. ‘copying’ is a/an-",
+   "options": [
+    "noun",
+    "adjective",
+    "adverb",
+    "verb"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "প্রবাসী কল্যাণ ও বৈ. কর্মসংস্থান মন্ত্রণা. উপ-সহকারী পরিচালক- ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0036-159",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Painters study art. The underlined word is-",
+   "options": [
+    "an adjective",
+    "a verb",
+    "a noun",
+    "a conjunction"
+   ],
+   "answer": "a noun",
+   "explanation": "",
+   "source": "পিটিআই এর ইন্সট্রাক্টর -০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0036-162",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The case resulted in an acquittal.’ What is ‘acquittal’ here-",
+   "options": [
+    "verb",
+    "adverb",
+    "conjunction",
+    "noun"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "খুঃবিঃ (B) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0037-174",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "You have no right to do waste water though you pay for it.",
+   "options": [
+    "adjective",
+    "noun",
+    "adverb",
+    "verb"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "বঃবিঃ (D) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0037-166",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The doctor took the round in the hospital. Here “round’ is a/an-",
+   "options": [
+    "noun",
+    "adjective",
+    "adverb",
+    "pronoun"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "শিক্ষা মন্ত্রণালয়ের শিক্ষা প্রকৌশলী (পুর) ১৯, Dental ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0037-167",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "We shall not see his look again. Here “look” is a/an-",
+   "options": [
+    "Noun",
+    "Verb",
+    "adjective",
+    "Adverb"
+   ],
+   "answer": "Noun",
+   "explanation": "",
+   "source": "৮ম বেসরকারী শিক্ষক নিবন্ধন-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0037-168",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "My needs are few.",
+   "options": [
+    "verb",
+    "noun - ন",
+    "pronoun",
+    "adverb থ াকু"
+   ],
+   "answer": "noun - ন",
+   "explanation": "",
+   "source": "বেসাম. বিমান কতৃর্ (সহ. নিরা. কর্ম.) ১৮ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0037-175",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "There has been a breakthrough in the treatment of dengue patients. Here ‘breakthrough’ is a/an",
+   "options": [
+    "adjective",
+    "verb",
+    "noun",
+    "adverb"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "পাঃবিঃপ্রঃবিঃ (B) ১৯ - ২০ , রাঃবিঃ (ক) (গ্র্রুপ - ২) ১৯ - ২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0037-176",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "People from all walks of life all ended the meaning. The underlined words is a/an—",
+   "options": [
+    "verb",
+    "noun",
+    "adverb",
+    "adjective"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণা উপ-সহ. পরি.-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0038-177",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "The underlined Part is - Handle with care. ( সাবধানে চালান/ যত্ন সহকারে ব্যবহার করুন) ( বশেমুরবিপ্রবি ( খ) ১১-১২) It needs to be done with care. (চবি (B) ০৩-০৪ ) This is the go of life. Here ‘go’ is- ( এই হলো জীবনের হালচাল )",
+   "options": [
+    "noun",
+    "adjective",
+    "pronoun",
+    "verb"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "রাঃবিঃ (D- অবাণিজ্য) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0038-178",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "He kept the fast for a week. Here “fast” is-",
+   "options": [
+    "verb",
+    "adjective",
+    "noun",
+    "adverb"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "প্রাথমিক সহ. শিক্ষক-০৯, ১৪, প্রাক-প্রাথমিক সহ. শিক্ষক-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0038-179",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "It is the talk of the campus. Which parts of speech is “talk”?",
+   "options": [
+    "pronoun",
+    "verb",
+    "adverb",
+    "noun"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "বাংলাদেশ ডাক বিভাগের পোষ্টাল অপারেটর ১৯, শাঃবিঃপ্রঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0038-180",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "This is the fashion of the day. Here “fashion” is a-",
+   "options": [
+    "pronoun",
+    "verb",
+    "adverb",
+    "noun"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "সওজ অধিদপ্তরের উপ-সহকারী প্রকৌশলী-১০, ফুড ইন্সপেক্টর -৯৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0038-181",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "You have no right to do it. The underlined word is-",
+   "options": [
+    "an adjective",
+    "a noun",
+    "an adverb",
+    "a verb"
+   ],
+   "answer": "a noun",
+   "explanation": "প্রশ্নোক্ত বাক্যে right (অধিকার) শব্দটিকে noun হিসেবে ব্যবহার করেছে। কারণ have no এর পরে noun বসে।",
+   "source": "তথ্য মন্ত্রণালয় অধীদপ্তরের বিটিবি- সহকারী প্রকৌশলী (সিভিল)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0038-182",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "“There is some cause for concern but no need for alarm” (উপজেলা মহিলা বিষয়ক কর্মকর্তা-০৬) This is the go of the world. Here “Go” is a/an- ( এই হলো দুনিয়ার অবস্থা )",
+   "options": [
+    "adjective",
+    "noun",
+    "verb",
+    "adverb"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "কুঃবিঃ ( B ) ১৪-১৫, পরিবেশ ও বন মন্ত্রণালয়ের অধীন রিসার্চ অফিসার- ০৬, বিভিন্ন মন্ত্রণালয়ের সহকারী মেইনটেন্যান্স ইঞ্জিনিয়ার -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0038-183",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "He is an eyesore to me. Which parts of speech “eyesore” is-",
+   "options": [
+    "pronoun",
+    "adjective",
+    "noun",
+    "adverb"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "খুঃবিঃ ০৮-০৯ ( বিজ্ঞান, প্রকৌশল স্কুল) ০৮-০৯, ইঃবিঃ (F) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0039-184",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which word is correct?",
+   "options": [
+    "Furnitures",
+    "Informations",
+    "Scenaries",
+    "Proceeds"
+   ],
+   "answer": "Proceeds",
+   "explanation": "অপশন a,b,c ভুল কারণ uncountable noun এর সাথে s যুক্ত হয় না। অন্যদিকে Proceeds শব্দটির সাথে s সাধারণভাবেই যুক্ত। যার অর্থ মুনাফা/ profit-",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩১",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-ch03-0039-185",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "What kind of noun is “Money”?",
+   "options": [
+    "Collective",
+    "Countable",
+    "Uncountable",
+    "Abstract"
+   ],
+   "answer": "Uncountable",
+   "explanation": "",
+   "source": "শিক্ষা মন্ত্রণা. শিক্ষা প্রকৌশলী (পুর) ১৯, শ্রম ও কর্মসংস্থান মন্ত্রণা. শ্রম পরিদর্শক সেফটি; মেকানিক্যাল টেকনো. ১৯, ইঃবিঃ ( H ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0039-186",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "We need as --- people as possible.",
+   "options": [
+    "many",
+    "much",
+    "most",
+    "enough"
+   ],
+   "answer": "many",
+   "explanation": "People শব্দটি countable plural noun তাই এর সাথে much, most, enough না বসে many বসে।",
+   "source": "বিভিন্ন মন্ত্রণা./ বিভাগ/ অধি. ব্যক্তিগত কর্মকর্তা (সাধারণ ও প্রশাসন) -১৮, শিক্ষা প্রকৌ. অধি. (অফিস সহা.)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0039-187",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which one of the following is not an uncountable noun?",
+   "options": [
+    "scenery",
+    "work",
+    "luggage",
+    "student"
+   ],
+   "answer": "student",
+   "explanation": "",
+   "source": "খুঃবিঃ (BBA) ১১ - ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0039-188",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which of the following is an uncountable noun?",
+   "options": [
+    "Pen",
+    "Shirt",
+    "Book",
+    "Food"
+   ],
+   "answer": "Food",
+   "explanation": "",
+   "source": "কারা অধিদপ্তরের কারাতত্ত্বাবধায়ক -১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0040-189",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Choose the countable noun.",
+   "options": [
+    "Newspaper",
+    "water",
+    "fine",
+    "magic"
+   ],
+   "answer": "Newspaper",
+   "explanation": "মনে রাখবেন news( সংবাদ ) হলো uncountable আর newspaper( সংবাদপত্র/পত্রিকা ) হলো countable; Reference: Cambridge advance learner dictionary (3 rd edition)",
+   "source": "NSI এর অফিস সহকারী কাম- কম্পিউটার মুদ্রাক্ষরিক -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0040-190",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Choose the countable noun from below:",
+   "options": [
+    "Love",
+    "Music",
+    "Sand",
+    "Message"
+   ],
+   "answer": "Message",
+   "explanation": "Love, music, sand গণনা করা যায় না। কিন্তু message গণনা করা যায়। সুতরাং উত্তর (d) ।",
+   "source": "জাতীয় নিরাপত্তা গোয়েন্দ সংস্থা ( NSI) এর ফিল্ড অফিসার- ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0040-193",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "--- is not the only things that tourists want to see.",
+   "options": [
+    "A scenery",
+    "Scenery",
+    "The sceneries",
+    "Sceneries"
+   ],
+   "answer": "Scenery",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩২",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch03-0040-191",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "What kind of noun is “fun”?",
+   "options": [
+    "a",
+    "countable",
+    "an",
+    "uncountable"
+   ],
+   "answer": "countable",
+   "explanation": "",
+   "source": "পরিবেশ অধিদপ্তরের সহকরী পরিচালক -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0040-192",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Choose the uncountable noun from below-",
+   "options": [
+    "Dream",
+    "Salt",
+    "Thought",
+    "Table"
+   ],
+   "answer": "Salt",
+   "explanation": "Dream(verb/uncountable noun), salt শুধুই uncountable noun তাই উত্তর হিসেবে এটি আগে প্রাধান্য দিতে হবে। Thought(verb/adj.), Table (Common noun); কে সরাসরি s/es যোগ করে plural িডও িভ কে s/es এগুলো বসতে পারে। ছাড়া সরাসরি ব্যবহার 1, 3, many, Q R েত েদখ েক furniture ব্যাখ্যা: সব আসবাবপত্রকে নির্দিষ্ট করে বুঝাতে হয়। প্রশ্নে the উল্লেখ আছে তাই উত্তর- a the । ক ােড ি",
+   "source": "জাতীয় নিরা. গোয়েন্দ সংস্থা ( NSI)- এর ফিল্ড অফিসার- ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0040-195",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Choose the correct sentence-",
+   "options": [
+    "I have many works to perform.",
+    "I have many work to perform.",
+    "I have much works to perform.",
+    "I have much work to perform."
+   ],
+   "answer": "I have much work to perform.",
+   "explanation": "",
+   "source": "১৫তম প্রভাষক করুন নিবন্ধন (কলেজ/সমপর্যায়) ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0041-198",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "--- in this display is on sale. ( প্রদর্শনে রাখা আসবাসপত্রগুলো বিক্রয়ের জন্য রাখা)",
+   "options": [
+    "Each furniture",
+    "Each pieces of furniture",
+    "Each piece of furniture",
+    "Each furnitures"
+   ],
+   "answer": "Each piece of furniture",
+   "explanation": "",
+   "source": "প্রবাসী কল্যাণ ও ˆবদেশিক কর্ম মন্ত্রণা. কর্মসংস্থান ও প্রশিক্ষণ বু্যরোর উপ-পরি-০৭, এই নিয়মে হুবহু কমন প্রশ্ন: বঃশেঃমুঃরঃবিঃপ্রঃবি: (B) সেট - এ/বি/সি , ১৯ - ২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0041-197",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "In order to improve farming methods, we need----. ( চাষাবাদ প্রক্রিয়া উন্নত করতে আমাদের সরঞ্জাম প্রয়োজন )",
+   "options": [
+    "machine",
+    "machinery",
+    "machineries",
+    "a machinery"
+   ],
+   "answer": "machinery",
+   "explanation": "",
+   "source": "শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের শ্রম পরিদর্শক সেফটি; মেকানিক্যাল টেকনোলজি ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0041-199",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Translate into English: তিনি আমাকে অনেক উপদেশ দিয়েছিল।",
+   "options": [
+    "He gave me a lot of advice.",
+    "He gave me many advice.",
+    "He gave me many advices.",
+    "He gave me too much advice."
+   ],
+   "answer": "He gave me a lot of advice.",
+   "explanation": "uncountable তথা Abstract noun এর অধিক পরিমাণ বুঝাতে advice এর সামনে many, too much বসে না বিধায় b, c, d ভুল। Uncountable (Advice) এর অধিক/ অনেক বুঝাতে a lot of সঠিক।",
+   "source": "কুঃবিঃ (B) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0042-200",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "I need --- soap to wash my dress with.",
+   "options": [
+    "any",
+    "a piece of",
+    "a piece",
+    "much"
+   ],
+   "answer": "a piece of",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ০২-০৩, কুঃবিঃ (সি) ০৭- ০৮, বিদু্যৎ উন্নয়ন বোর্ডের সহ. পরিচালক (প্রশাসন) ১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0042-202",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Would you like to have --- tea?",
+   "options": [
+    "a little",
+    "any",
+    "some",
+    "a cup of"
+   ],
+   "answer": "a cup of",
+   "explanation": "",
+   "source": "মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তরের সহকারী পরিচালক-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0042-203",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Find out the correct sentence.",
+   "options": [
+    "I shall buy two breads.",
+    "I shall buy two loaves of breads.",
+    "I shall buy two bread.",
+    "I shall buy two pieces of bread."
+   ],
+   "answer": "I shall buy two pieces of bread.",
+   "explanation": "",
+   "source": "উপজেলা মহিলা বিষয়ক কর্মকর্তা ১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0042-204",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Hybrids have one more --- per plant than the other varieties.",
+   "options": [
+    "corns",
+    "ear of corn",
+    "corn ears",
+    "corn’s ears"
+   ],
+   "answer": "ear of corn",
+   "explanation": "",
+   "source": "Premier Bank -০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0042-205",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "All we need to complete the case is a single ---.",
+   "options": [
+    "information",
+    "pieces of information",
+    "items of information",
+    "item of information"
+   ],
+   "answer": "item of information",
+   "explanation": "",
+   "source": "চঃবিঃ (E) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0042-207",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "( The reading of history is interesting. ইতিহাসের পড়া আনন্দদায়ক ) ক করুন",
+   "options": [
+    "verbal noun",
+    "gerund",
+    "present participle",
+    "simple verb"
+   ],
+   "answer": "verbal noun",
+   "explanation": "",
+   "source": "খুঃবিঃ (জীব বিজ্ঞান স্কুল) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0043-02",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which is not a proper noun?",
+   "options": [
+    "Sun",
+    "Karim",
+    "River",
+    "Padma"
+   ],
+   "answer": "River",
+   "explanation": "",
+   "source": "বাংলাদেশ কোস্ট গার্ড ও কৃষি প্রশিক্ষণ একাডেমীর নার্স এবং ফায়ার সার্ভিস অ্যান্ড সিভিল ডিফেন্স -এর ফোরম্যান ২০১৯, রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0043-03",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which underlined word is a noun?",
+   "options": [
+    "That is the last of the butter.",
+    "This is the last bus.",
+    "He came last in the race",
+    "This lesson will not last long."
+   ],
+   "answer": "That is the last of the butter.",
+   "explanation": "অপশন (A) তে last হচ্ছে noun (B) adjective (C) adverb (D) verb",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (সুপারভাইজার)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0043-07",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which of the following is abstract noun?",
+   "options": [
+    "Childhood",
+    "Child",
+    "Boy",
+    "Family"
+   ],
+   "answer": "Childhood",
+   "explanation": "",
+   "source": "বাংলাদেশ কৃষি ব্যাংক-১২, মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তরের উচ্চমান সহকারী-১৩, প্রাথমিক বিদ্যালয় প্রধান শিক্ষক (জাবা) -০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0043-08",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "Which one is the noun form?",
+   "options": [
+    "horrible",
+    "horror",
+    "horrify",
+    "horribly"
+   ],
+   "answer": "horror",
+   "explanation": "",
+   "source": "কমন:তথ্য মন্ত্রনালয়ের অধীন চলচ্চিত্র ও প্রকাশনা অধিদপ্তরের ক্যামেরাম্যান ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0043-11",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "কোনটি Abstract noun?",
+   "options": [
+    "েক",
+    "City",
+    "Boy",
+    "েয"
+   ],
+   "answer": "েয",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ (ঘ) ১৬-১৭ চা ান প্রাথমিক সহকারী শিক্ষক-১২ (বাগানবিলাস)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0043-12",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "কোনটি Material Noun?",
+   "options": [
+    "Wood",
+    "Mouth",
+    "Team",
+    "Knife"
+   ],
+   "answer": "Wood",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক-১২ (সুরমা)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch03-0043-13",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "কোনটি Abstract noun?",
+   "options": [
+    "manhood",
+    "Shamim",
+    "Class",
+    "Team িডও িভ"
+   ],
+   "answer": "manhood",
+   "explanation": "",
+   "source": "প্রাথঃ সহকারী শিক্ষক-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৫",
+   "confidence": "high"
+  }
+ ]
+}

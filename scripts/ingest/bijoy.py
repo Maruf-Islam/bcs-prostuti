@@ -28,7 +28,7 @@ MAP = {
     "Û": "ন্ড", "Ü": "ন্ধ", "Ý": "ন্স", "Þ": "প্ট", "ß": "প্ত", "à": "প্প", "á": "প্স", "â": "ব্জ", "ã": "ব্দ", "ä": "ব্ধ",
     "å": "ভ্র", "ç": "ম্ফ", "é": "ল্ক", "ê": "ল্গ", "ë": "ল্ট", "ì": "ল্ড", "í": "ল্প", "î": "ল্ফ", "ï": "শু", "ð": "শ্চ",
     "ñ": "শ্ছ", "ò": "ষ্ণ", "ó": "ষ্ট", "ô": "ষ্ঠ", "õ": "ষ্ফ", "ö": "স্খ", "÷": "স্ট", "ù": "স্ফ", "û": "হু", "ý": "হ্ন",
-    "þ": "হ্ম", "ü": "হৃ", "´": "ক্ম", "•": "ক্স",
+    "þ": "হ্ম", "ÿ": "ক্ষ", "¿": "ত্র", "Ð": "ণ্ড", "ü": "হৃ", "´": "ক্ম", "•": "ক্স",
     # vowels
     "A": "অ", "B": "ই", "C": "ঈ", "D": "উ", "E": "ঊ", "F": "ঋ", "G": "এ", "H": "ঐ", "I": "ও", "J": "ঔ",
     # consonants
@@ -61,6 +61,7 @@ CLUSTER = f"(?:{C1}(?:{HASANTA}\u200d?{C1})*)"
 def convert(text: str) -> str:
     s = _PAT.sub(lambda m: MAP[m.group(0)], text)
     s = unicodedata.normalize("NFD", s).replace("্্", "্")
+    s = re.sub(r"[\ue000-\uf8ff]", "", s)  # symbol-font private-use glyphs
     # (2) reph: X + র্ → র্ + X  (X = preceding consonant cluster)
     s = re.sub(f"({CLUSTER})র্", r"র্\1", s)
     # (3) pre-base vowel signs move after the following cluster (a reph before the cluster stays inside it)

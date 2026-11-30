@@ -1,0 +1,4464 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch63",
+ "questions": [
+  {
+   "id": "expert-ch63-1051-01",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘ সকাল থেকে গুড়ি গুডি বৃষ্টি হচ্ছে’ is-",
+   "options": [
+    "It is raining from morning.",
+    "It has been raining from morning",
+    "It has been drizzling since morning.",
+    "It is drizzling since morning."
+   ],
+   "answer": "It has been drizzling since morning.",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৩",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch63-1051-03",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘ কর্তৃপক্ষ তাকে তিরস্কার করল’",
+   "options": [
+    "The authorities criticized him.",
+    "The authorities took him to book.",
+    "The authorities reins to him.",
+    "The authorities took him to task."
+   ],
+   "answer": "The authorities took him to task.",
+   "explanation": "",
+   "source": "৩৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৩",
+   "confidence": "high",
+   "bcs": 33
+  },
+  {
+   "id": "expert-ch63-1051-03b",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Translate into English: তিনি আমাকে অনেক উপদেশ দিয়েছিলেন।",
+   "options": [
+    "He gave me a lot of advice.",
+    "He gave me many advice.",
+    "He gave me many advices.",
+    "He gave me to much advice."
+   ],
+   "answer": "He gave me a lot of advice.",
+   "explanation": "",
+   "source": "কুঃবিঃ (B) ০৮-০৯, বেঃরোঃবিঃ (D) ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1051-04",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘আমার তিন জোড়া জুতা আছে’ -সঠিক অনুবাদ কোনটি?",
+   "options": [
+    "I have three pair of shoes.",
+    "I have three pair of shoe.",
+    "I have three pairs of shoes.",
+    "I have three pairs of shoe."
+   ],
+   "answer": "I have three pair of shoes.",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক ( IDA/ADB Project) - ০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1052-05",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Correct translation. They had barely slept last night.",
+   "options": [
+    "তারা গতরাতে উন্মুক্ত মাঠে ঘুমিয়েছিল।",
+    "তারা গতরাতে খুব ঘুমিয়েছিল।",
+    "তারা গতরাতে ঘুমায়নি।",
+    "তারা গতরাতে খুব অল্প ঘুমিয়েছিল।"
+   ],
+   "answer": "তারা গতরাতে খুব অল্প ঘুমিয়েছিল।",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ ১৮-১৯ ইউনিট এ-এল",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1052-06",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমার বন্ধু নাই বললেই চলেÑ ইংরেজিতে শুদ্ধ অনুবাদ কোনটি?",
+   "options": [
+    "I have a few friends.",
+    "I have no friend.",
+    "I have few friends.",
+    "I have little friends."
+   ],
+   "answer": "I have few friends.",
+   "explanation": "মনে রাখবেন a few/a little দ্বারা হ্যঁাবোধক অর্থ দেয়। আর শুধু few/little দ্বারা নাবোধক অর্থ দেয়।",
+   "source": "একটি বাড়ি একটি খামার প্রকল্পের ফিল্ড সুপারভাইজার ২০১৮, কমন প্রশ্ন: ১৬তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল সমপর্যায়-২) -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1052-08",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "I have few books. এর অর্থ কি-",
+   "options": [
+    "আমার অল্প কিছু বই আছে।",
+    "আমার বই নেই বললেই চলে।",
+    "আমার কিছু বই আছে।",
+    "আমার বই আছে তবে অল্প।"
+   ],
+   "answer": "আমার বই নেই বললেই চলে।",
+   "explanation": "",
+   "source": "জাঃবিঃ (c) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1052-10",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“ এটি একটি পাঁচশত টাকার নোট”-এর সঠিক অনুবাদ কোনটি?",
+   "options": [
+    "This is a five hundred rupee note.",
+    "This is a five hundred rupees note.",
+    "This is a five hundred taka note.",
+    "None of these"
+   ],
+   "answer": "This is a five hundred taka note.",
+   "explanation": "বাক্যের a অনুসারে শেষ noun(note) টি singular হয়েছে। বাক্যে common noun কে সাধারণ অর্থে plural করে অনুবাদ করতে হয়; যেমন: Books = বই",
+   "source": "প্রাথমিক সহকারী শিক্ষক-৮৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1052-13",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "প্রথমে আমিই তোমাকে সাহায্য করেছিলাম।",
+   "options": [
+    "It had been I who first helped you.",
+    "It is I who have helped you first.",
+    "It is I who helped you first.",
+    "I helped you first."
+   ],
+   "answer": "It is I who helped you first.",
+   "explanation": "",
+   "source": "থানা/উপজেলা প্রকৌশলী-৯৯ রাঃবিঃ ০৬-০৭, বেঃরোঃবিঃ (C) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1053-14",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমি, তুমি, ও সে স্কুলে যাবো’- এর ইংরেজী অনুবাদ কোনটি?",
+   "options": [
+    "You, he and I will go to school.",
+    "He, you and I will go to school.",
+    "L you and he will go to school.",
+    "You, I and he will go to school."
+   ],
+   "answer": "You, he and I will go to school.",
+   "explanation": "",
+   "source": "ন্যাশনাল ক্যাডেট কোর অধি. (অফিস সহ.) ৫ মার্চ ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1053-17",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Whoever comes here suffers.",
+   "options": [
+    "যার জন্য আসা সেই কষ্ট পায়।",
+    "যেই এখানে আসে সেই কষ্ট পায়।",
+    "যে এখানে আসে সে জ্বরে পড়ে।",
+    "যে এখানে আসে সে রাত্রে খায়।"
+   ],
+   "answer": "যেই এখানে আসে সেই কষ্ট পায়।",
+   "explanation": "",
+   "source": "রাঃবিঃ ( A-Odd ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1053-18",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "What is the correct translation of: ’অনেক গৃহকমীর্ আছেন যারা বাড়িতে প্রায় সারাদিন কাজ করেন’",
+   "options": [
+    "There are many housewives who work almost all day.",
+    "Many housewives work at home almost all day.",
+    "Many housewives works almost all day almost.",
+    "Housewives work at home all day almost."
+   ],
+   "answer": "There are many housewives who work almost all day.",
+   "explanation": "",
+   "source": "উপজেলা মহিলা বিষয়ক কর্মকতার্-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1053-19",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Choose the correct translation of. কারো কর্তব্যে অবহেলা করা উচিত নয়।",
+   "options": [
+    "No one should neglect their duty.",
+    "No one should neglect his duty.",
+    "One should not neglect one’s duty.",
+    "One should not neglect duty."
+   ],
+   "answer": "One should not neglect one’s duty.",
+   "explanation": "",
+   "source": "জঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1053-20",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The translation of “দুজনের একজন যেতে পারো” is-",
+   "options": [
+    "Either of two may go.",
+    "One go the two may go.",
+    "One of tWo may go.",
+    "Either of the two may go."
+   ],
+   "answer": "Either of the two may go.",
+   "explanation": "",
+   "source": "চঃবিঃ (E) ০৩-০৪, ০৭-০৮, রাঃবিঃ লোকপ্রশাসন ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1053-22",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "He has killed himself.",
+   "options": [
+    "সে তোমাকে হত্যা করেছে।",
+    "সে তাক হত্যা করেছে।",
+    "সে মারা গিয়েছে।",
+    "সে আত্মহত্যা করেছে।"
+   ],
+   "answer": "সে আত্মহত্যা করেছে।",
+   "explanation": "",
+   "source": "৭ম শিক্ষক নিবন্ধন-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1054-24",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“আমি না হেসে পারলাম না” বাক্যটির সঠিক অনুবাদ কোনটি?",
+   "options": [
+    "We laughed and did nothing.",
+    "We could but not laugh.",
+    "We could not but laugh.",
+    "We could not laugh but do."
+   ],
+   "answer": "We could not but laugh.",
+   "explanation": "",
+   "source": "কাছাকাছি অপশন ছিলো , রাঃবিঃ (F, অবানিজ্য) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1054-28",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "বর্ষা শুরু হয়েছে।",
+   "options": [
+    "The rain has set in.",
+    "The rarins have set in.",
+    "The rains have set on.",
+    "The arins has set out."
+   ],
+   "answer": "The rarins have set in.",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক-৯৩, ৭ম শিক্ষক নিবন্ধন-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1054-29",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘I know how to drive’ এর সঠিক অনুবাদ কোনটি?",
+   "options": [
+    "কেন করে গাড়ী চালায় আমি জানি।",
+    "গাড়ী চালানো আমার জানার মধ্যে।",
+    "আমি গাড়ী চালাতে জানি।",
+    "আমার গাড়ী চালানো জানা আছে।"
+   ],
+   "answer": "আমি গাড়ী চালাতে জানি।",
+   "explanation": "",
+   "source": "রাঃবিঃ ( সমাজকর্ম) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1054-30",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "সে সঁাতরাতে জানে না।",
+   "options": [
+    "He does not know swim.",
+    "He does not know to swimming.",
+    "He does not know how to swim.",
+    "He don’t know swimming."
+   ],
+   "answer": "He does not know how to swim.",
+   "explanation": "Know এর পর verb আসলে verb +ing বা to+verb ব্যবহার হয় না। সেক্ষেত্রে know + how to + verb নিয়মটি প্রযোজ্য হবে।",
+   "source": "বাংলাদেশ প্রতিযোগিতা কমিশনের বিভিন্ন পদ ২০১৯, ১৪ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) ২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1054-31",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The translation of ‘এটি কিভাবে করতে হয় তা জানি’",
+   "options": [
+    "I know to doing it.",
+    "I know to do it how.",
+    "I know how to do it.",
+    "I know about doing it."
+   ],
+   "answer": "I know how to do it.",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ০৪-০৫, ইঃবিঃ (G) ১৪-১৫, কুঃবিঃ (A) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1055-36",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমি আজ জ্বর জ্বর বোধ করছি। এর সঠিক অনুবাদ কী?",
+   "options": [
+    "I am suffering from fever today.",
+    "I feel feverish today.",
+    "I have fever today.",
+    "I fell fever today."
+   ],
+   "answer": "I feel feverish today.",
+   "explanation": "",
+   "source": "ইঃবিঃ (G) ১১-১২, রাঃবিঃ (Social Science) ০৯-১০, (History, Philosophy) ১০-১১, মাঃভাঃবিঃপ্রঃবিঃ (D) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1055-37",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“ হলুদ ও নীল মিলে সবুজ রং হয়”",
+   "options": [
+    "Yellow and blue makes green colour.",
+    "Yellow and blue are green colour.",
+    "Yellow and equal green colour.",
+    "Yellow and blue green colour."
+   ],
+   "answer": "Yellow and blue makes green colour.",
+   "explanation": "",
+   "source": "রাঃবিঃ ( I) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1055-39",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "What is the English translation of “ তাকে শাড়িতে খুব সুন্দর দেখায় ”",
+   "options": [
+    "She sees beautiful in share.",
+    "She looks beautiful in share.",
+    "She beautiful in share.",
+    "She shows beautiful in share."
+   ],
+   "answer": "She looks beautiful in share.",
+   "explanation": "",
+   "source": "রাঃবিঃ (A) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1055-40",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The correct translation of “আমার বমি বমি লাগছে।” is-",
+   "options": [
+    "I feel nausea.",
+    "I am about to vomit.",
+    "I fancy I will vomit.",
+    "I feel vomiting."
+   ],
+   "answer": "I feel nausea.",
+   "explanation": "",
+   "source": "Medical. ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1055-41",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "তোমাকে খুবই বিষন্ন দেখাচ্ছে। এর সঠিক ইংরেজি কোনটি?",
+   "options": [
+    "You looks very gloomy.",
+    "You are looking gloomy.",
+    "You look very gloomy.",
+    "None of the above"
+   ],
+   "answer": "You look very gloomy.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1055-44",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "ে স হাঁপাতে হাঁপাতে এখানে আসল। (১৪তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা -২০১৭)",
+   "options": [
+    "He has come here exhausted.",
+    "He had come here running.",
+    "He came here hurriedly.",
+    "He came here panting."
+   ],
+   "answer": "He came here panting.",
+   "explanation": "",
+   "source": "স্কুল/সমপযার্য়-২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1056-46",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "লোকটি হাসতে হাসতে আমার কাছে আসলো।",
+   "options": [
+    "The man comes to me by laughing.",
+    "The man came to me by laugh.",
+    "The man came to me laughing.",
+    "The man coming to me laugh."
+   ],
+   "answer": "The man came to me laughing.",
+   "explanation": "",
+   "source": "১০তম শিক্ষক নিবন্ধন (২য় পযার্য়) -১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1056-48",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The girl entered the room laughing- বাক্যটির সঠিক বাংলা অনুবাদ",
+   "options": [
+    "মেয়েটি ঘরে ঢুকেই হাসতে লাগলো।",
+    "ঘরের মধ্যে মেয়েটির হাসির শব্দ শোনা গেল।",
+    "ঘরে ঢুকে মেয়েটি হাসিতে ফেটে পড়লো।",
+    "মেয়েটি হাসতে হাসতে ঘরে ঢুকলো।"
+   ],
+   "answer": "মেয়েটি হাসতে হাসতে ঘরে ঢুকলো।",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1056-49",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“ মেয়েটি হাঁসিতে হাঁসিতে আমার দিকে আসিল” Correct translation is-",
+   "options": [
+    "The girl comes to me with laughing.",
+    "The girl is coming to me with laugh.",
+    "The girl came to me with laughing.",
+    "The girl comes at me with laugh."
+   ],
+   "answer": "The girl came to me with laughing.",
+   "explanation": "",
+   "source": "রাঃবিঃ (D- বাণিজ্য) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1056-52",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমি তোমাকে খাওয়াবো।",
+   "options": [
+    "I shall eat you.",
+    "I shall feed you.",
+    "I shall be eating you.",
+    "I shall give you a party."
+   ],
+   "answer": "I shall feed you.",
+   "explanation": "",
+   "source": "১২তম শিক্ষক নিবন্ধন-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1056-54",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The translation of – “ সে ভাত না খেয়ে কেবল পানি খায়”",
+   "options": [
+    "He drank water instead of eating rice",
+    "He drank water without rice.",
+    "He drank water without having rice.",
+    "He drank water with rice."
+   ],
+   "answer": "He drank water without having rice.",
+   "explanation": "",
+   "source": "ইঃবিঃ ( গ) ১০-১১, MBSTU (D) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1056-56",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমি আমার চুল কাটাবো। (Translate into English)",
+   "options": [
+    "I will cut my hair .",
+    "I need my hair cut.",
+    "I shall get my hair cut.",
+    "I have to cut my hair."
+   ],
+   "answer": "I shall get my hair cut.",
+   "explanation": "",
+   "source": "মাঃভাঃবিঃপ্রঃবিঃ A, ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1056-58",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমি তাকে দিয়ে চিঠিটি লিখালাম।",
+   "options": [
+    "I wrote the letter by him.",
+    "I had written the letter by him.",
+    "I had the letter written by him.",
+    "I got letter being written by him."
+   ],
+   "answer": "I had the letter written by him.",
+   "explanation": "",
+   "source": "৬ষ্ঠ শিক্ষক নিবন্ধন-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1057-59",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "What is the appropriate translation of “ আমি কাজটি করিয়েছি?”",
+   "options": [
+    "I have done the work.",
+    "I did the work.",
+    "I have got is very work done.",
+    "I got the work done."
+   ],
+   "answer": "I got the work done.",
+   "explanation": "",
+   "source": "স্থানীয় সরকার মন্ত্রণালয়ের অধীনে এলজিইডিতে সহকারী প্রকৌশলী-০৫, হাঃদাঃবিঃপ্রঃবিঃ (E) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1057-62",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "I will teach you a lesson. Appropriate translation is -",
+   "options": [
+    "আমি তোমার একটা শিক্ষা দেব।",
+    "আমি তোমার এমন শিক্ষা দেব।",
+    "আমি তোমার শিক্ষা দিয়ে ছাড়ল।",
+    "আমি তোমাকে শিখিয়ে দেব।"
+   ],
+   "answer": "আমি তোমাকে শিখিয়ে দেব।",
+   "explanation": "",
+   "source": "পল্লী বিদু্যতায়ন বোর্ড সহকারী সচিব-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1057-63",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“ কাজটি আমি অবশ্যই করিয়ে নেবা। ” -বাক্যটির সঠিক ইংরেজি কি?",
+   "options": [
+    "I must do the work.",
+    "The work must be done.",
+    "I will have done the work surely.",
+    "I must have the work done."
+   ],
+   "answer": "I must have the work done.",
+   "explanation": "",
+   "source": "Medical ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1057-64",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "সে গভীর রাতে পড়তে অভ্যস্ত হয়ে পড়েছিল।",
+   "options": [
+    "He used to reading at late night.",
+    "He got used to reading at late night.",
+    "He got to reading at late night.",
+    "He used to read at late night."
+   ],
+   "answer": "He got used to reading at late night.",
+   "explanation": "",
+   "source": "রাঃবিঃ ( A-Odd ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1057-66",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমি বরং মরব কিন্তু ভিক্ষা করব না।",
+   "options": [
+    "I would rather die than beg.",
+    "I would rather to die than to beg.",
+    "I would die than beg.",
+    "I would die rather beg."
+   ],
+   "answer": "I would rather die than beg.",
+   "explanation": "",
+   "source": "৭ম শিক্ষক নিবন্ধন-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1058-68",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘Put out the lamp.’",
+   "options": [
+    "প্রদীপটি জ্বালাও।",
+    "প্রদীপটি রাখ।",
+    "প্রদীপটি বাইরে রাখ।",
+    "প্রদীপটি নিভাও।"
+   ],
+   "answer": "প্রদীপটি নিভাও।",
+   "explanation": "",
+   "source": "বাংলাদেশ বেতারের সহ- সম্পাদক ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1058-69",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The correct Bengali of “One must lay by something against the rainy day”",
+   "options": [
+    "সঞ্চয় দুর্দিনের বন্ধু।",
+    "বৃষ্টির দিনে শুয়ে থাকা ভাল।",
+    "বৃষ্টির সময়ে অবশ্যই বিশ্রাম নিতে হবে।",
+    "দুর্দিনের জন্য সঞ্চয় করা উচিত।"
+   ],
+   "answer": "দুর্দিনের জন্য সঞ্চয় করা উচিত।",
+   "explanation": "",
+   "source": "চঃবিঃ (D) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1058-70",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“ সে কলেরায় মারা গেছে ” Choose the correct translation.",
+   "options": [
+    "He was died of cholera.",
+    "He died of cholera .",
+    "He died from cholera.",
+    "He died for cholera."
+   ],
+   "answer": "He died of cholera .",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ (D) ০৩-০৪, (B) ১২-১৩, ডাক ও টেলিযোগাযোগ বিভাগের অধীনে ডাক অধিদপ্তরের এস্টিমেটর - ১৮, খাদ্য পরিদর্শক-৯৬, ইঃবিঃ (G ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1058-71",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The boy takes after his father.",
+   "options": [
+    "বালকটি তার বাবার প্রতি যত্নশীল।",
+    "বালকটি তার বাবার মতো হতে চায়।",
+    "বালকটি তার বাবাকে অনুসরণ করে।",
+    "বালকটি তার বাবার মতো।"
+   ],
+   "answer": "বালকটি তার বাবার মতো।",
+   "explanation": "",
+   "source": "পায়রা বন্দর কতৃর্পক্ষের সহ: সাব-ইন্সপেক্টর-১৮, রাঃবিঃ (E-) ১৪-১৫, ঢাঃবিঃ (B) ৯৮-৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1058-72",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The correct translation of ‘ সে আমার মনের মত লোক ’ is-",
+   "options": [
+    "He is a man of my mind.",
+    "He is a man after my heart.",
+    "He is a man like my mind.",
+    "He is a man to my mind."
+   ],
+   "answer": "He is a man after my heart.",
+   "explanation": "",
+   "source": "রাঃবিঃ (E-Odd) ১৪-১৫, প্রতিরক্ষা মন্ত্রণালয়ের প্রশাসনিক কর্মকতার্-১৩, বাংলাদেশ রেলওয়ের উপ-সহকারী প্রকৌশলী-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1058-73",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "He has given up smoking. এর বাংল----",
+   "options": [
+    "সে ধূমপান ধরেছে।",
+    "সে ধুূমপান ছেড়েছে।",
+    "সে ধূমপান করেছে।",
+    "সে ধূমপান করা দেখছে।"
+   ],
+   "answer": "সে ধুূমপান ছেড়েছে।",
+   "explanation": "",
+   "source": "অর্থ মন্ত্রণালয়ে অফিস সহকারী-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1058-74",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Which is the correct English translation? ছেলেটি দেখতে তার বাবার মত।",
+   "options": [
+    "The boy takes after his father.",
+    "The boy looks after his father.",
+    "The boy resembles his father.",
+    "The boy looks like his father."
+   ],
+   "answer": "The boy takes after his father.",
+   "explanation": "",
+   "source": "৭ম প্রভাষক নিবন্ধন-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1058-75",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“তার বাড়ি যশোর” বাক্যটির ইংরেজি অনুবাদ কি?",
+   "options": [
+    "His house is in Jessore.",
+    "He lives in Jessore.",
+    "He hails from Jessore.",
+    "His home is in Jessore."
+   ],
+   "answer": "He hails from Jessore.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় প্রধান শি.৯৮,বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (F- বাণিজ্য) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1058-76",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "এক টাকার ভাংতি দাও।",
+   "options": [
+    "Give me one taka change.",
+    "Give me a change for taka.",
+    "Give me a taka change.",
+    "Give me change for a taka."
+   ],
+   "answer": "Give me change for a taka.",
+   "explanation": "",
+   "source": "৬ষ্ঠ শিক্ষক নিবন্ধন-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1058-77",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Which one is the correct English translation of “এখন আমার হাত খালি?”",
+   "options": [
+    "I am empty handed now.",
+    "I am empty pocket.",
+    "I am hard up now.",
+    "I am without money."
+   ],
+   "answer": "I am hard up now.",
+   "explanation": "",
+   "source": "১০ম প্রভাষক নিবন্ধন-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1058-78",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "I am badly hard up.",
+   "options": [
+    "আমি অসহ্য হয়ে উঠেছি।",
+    "আমি এক কথার মানুষ।",
+    "আমি কঠিন অসুখে ভুগছি।",
+    "আমার টাকার খুব টান হয়েছে।"
+   ],
+   "answer": "আমার টাকার খুব টান হয়েছে।",
+   "explanation": "",
+   "source": "৭ম শিক্ষক নিবন্ধন-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1059-80",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘সে অত্যন্ত ধূর্ত।’ এর ইংরেজি হল-",
+   "options": [
+    "He is very cunning.",
+    "He is very clever.",
+    "He is very sloppy.",
+    "He is very witty."
+   ],
+   "answer": "He is very cunning.",
+   "explanation": "",
+   "source": "রাঃবিঃ (E-Even) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1059-81",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমি তোমার নিকট বিশেষ কৃতজ্ঞ। the correct English translation?",
+   "options": [
+    "I am much obliged to you.",
+    "I am very much grateful to you.",
+    "I am very grateful to you.",
+    "I am most obliged to you."
+   ],
+   "answer": "I am very grateful to you.",
+   "explanation": "",
+   "source": "মেডি: কলেজ ভর্তি পরীক্ষা ২০১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1059-82",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“আমি তোমার নিকট বিশেষ কৃতজ্ঞ।” বাক্যটির সঠিক ইংরেজী কোনটি ?",
+   "options": [
+    "I am much obliged to you.",
+    "I am very grateful to you.",
+    "I am very much grateful to you.",
+    "I am most obliged to you"
+   ],
+   "answer": "I am very grateful to you.",
+   "explanation": "",
+   "source": "Medical. ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1059-83",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The best translation of- এই বছর খুব শীত পড়েছে।",
+   "options": [
+    "This year cold has fallen.",
+    "It is very cold this year.",
+    "It was a very cold this year.",
+    "This year will be cold."
+   ],
+   "answer": "It is very cold this year.",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ০২-০৩, ( B ) ০৯-১০, মাঃভাঃবিঃপ্রঃবিঃ (D) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1059-84",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "What is the correct translation of, “নদীটি খুবই গভীর”",
+   "options": [
+    "The river is very profound.",
+    "The river is too deep.",
+    "The river is full profound.",
+    "The river is very deep."
+   ],
+   "answer": "The river is very deep.",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ৯৮-৯৯ , জঃবিঃ (C) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1059-85",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The best translation of the sentence? সে খুবই আবেগ প্রবণ।",
+   "options": [
+    "He is very passionate. ( ধৈর্যশীল )",
+    "He is very proud.",
+    "He is very conscientious.",
+    "He is very emotional."
+   ],
+   "answer": "He is very emotional.",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ০৭-০৮, কুঃবিঃ (D) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1059-86",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Choose the correct translation in English-“ রহিম প্রায় পুরো মাছটাই খেলো ”",
+   "options": [
+    "Rahim ate almost the whole fish.",
+    "Rahim almost ate the whole fish.",
+    "Almost Rahim ate whole fish.",
+    "Rahim ate the whole fish almost."
+   ],
+   "answer": "Rahim ate almost the whole fish.",
+   "explanation": "",
+   "source": "বাংলাদেশ পরমানু শক্তি কমিশনে অফিস অ্যাসিসটেন্ট কাম ক ম্পিউটার টাইপিস্ট-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1059-87",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "তুমি প্রায় আমাকে আজ মারতে বসেছিলে-এর সঠিক ইংরেজি কোনটি?",
+   "options": [
+    "You are killing about me today.",
+    "You are about killing me today.",
+    "You were about to kill me today.",
+    "You are about to kill me today."
+   ],
+   "answer": "You were about to kill me today.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1059-88",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "লোকটি মরমর অবস্থা -এর ইংরেজি কোনটি?",
+   "options": [
+    "The man is to die.",
+    "The man is about to die.",
+    "The man is died.",
+    "The man had died."
+   ],
+   "answer": "The man is about to die.",
+   "explanation": "",
+   "source": "১২ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) ২০১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1060-90",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "সে কদাচিৎ মিথ্যা কথা বলেন- এর ইংরেজী কি?",
+   "options": [
+    "He sometimes tells a lie.",
+    "He never tells a lie.",
+    "He seldom tells a lie.",
+    "He sometimes tell a lie."
+   ],
+   "answer": "He seldom tells a lie.",
+   "explanation": "",
+   "source": "১২তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়-২)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1060-91",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Death is --- to dishonor.",
+   "options": [
+    "prefer",
+    "preferrence",
+    "preferable",
+    "prefering"
+   ],
+   "answer": "preferable",
+   "explanation": "",
+   "source": "১১ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল/সমপর্যায়) ২০১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1060-92",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "অপমানের চেয়ে মৃতু্য শ্রেয়- সঠিক অনুবাদ কি?",
+   "options": [
+    "Death is preferable than dishonor.",
+    "Death is more preferable to dishonor.",
+    "Death is more preferable than dishonor.",
+    "Death is preferable to dishonor."
+   ],
+   "answer": "Death is preferable to dishonor.",
+   "explanation": "",
+   "source": "প্রাক- প্রাথমিক সহকারী শিক্ষক-১৫, সরকারী মাধ্যমিক সহকারী শিক্ষক-০৬, ১০ম শিক্ষক নিবন্ধন-১৪, ১টি বাড়ী ১টি খামার প্রকল্পের উপজেলা সমন্বয়কারী-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1060-94",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "ফুলটি রক্তের মত লালÑ",
+   "options": [
+    "The flower is red like blood.",
+    "The flower is blood like red.",
+    "The flower is as red as blood.",
+    "The flower is bloody red."
+   ],
+   "answer": "The flower is as red as blood.",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ ২০১৮-১৯ ইউনিট সি",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1060-95",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Man gets as much as he wants- এর সঠিক বাংলা অনুবাদ কোনটি?",
+   "options": [
+    "মানুষের চাওয়া বেশী, পাওয়া বেশী।",
+    "মানুষ যত পায়, তত চায়।",
+    "মানুষের চাওয়ার শেষ নেই।",
+    "মানুষ যা চায় তা পায় না।"
+   ],
+   "answer": "মানুষ যত পায়, তত চায়।",
+   "explanation": "",
+   "source": "১৪তম শিক্ষক নিবন্ধন (২য় পযার্য়) -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1060-96",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "পেয়ালাটি গরম যেন আগুন।",
+   "options": [
+    "The cup is hot as fire.",
+    "The cup is hot like fire.",
+    "The cup is as hot as fire.",
+    "The cup is so hot as fire."
+   ],
+   "answer": "The cup is as hot as fire.",
+   "explanation": "",
+   "source": "খুবিঃ ( জীববিজ্ঞান স্কুল) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1060-98",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The elephant is the largest quadruped animal in the world.",
+   "options": [
+    "হাতি পৃথিবীব সবচেয়ে বৃহৎ তৃণভোজী প্রাণী।",
+    "হাতি পৃথিবীব সবচেয়ে বৃহৎ স্থলজ প্রাণী।",
+    "হাতি পৃথিবীব সবচেয়ে বৃহৎ বনজ প্রাণী।",
+    "হাতি প ৃথিবীব সবচেয়ে বৃহৎ চতুষ্পদ প্রা ণী।"
+   ],
+   "answer": "হাতি প ৃথিবীব সবচেয়ে বৃহৎ চতুষ্পদ প্রা ণী।",
+   "explanation": "",
+   "source": "প্রভাষক নিবন্ধন-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1061-100",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "দুপুর ১টায় মিটিংয়ে তুমি সাড়ে বারোটায় এসেছো। এমতাবস্থায় তোমাকে বলা হচ্ছে, তুমি সময় মত এসেছো।",
+   "options": [
+    "You are on time.",
+    "You are in time.",
+    "You are within time.",
+    "You are at time."
+   ],
+   "answer": "You are in time.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1061-101",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The bangla translation of ‘I have come on time, ’ is-",
+   "options": [
+    "আমি সময় শেষ হওয়ার আগেই এসেছি।",
+    "আমি সময় হওয়া মাত্রই এসেছি।",
+    "আমি সময়ে এসেছি।",
+    "আমি সঠিক সময়ে এসেছি।"
+   ],
+   "answer": "আমি সঠিক সময়ে এসেছি।",
+   "explanation": "",
+   "source": "রাঃবিঃ (A) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1061-102",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Human beings are not beyond relationship. means-",
+   "options": [
+    "মানুষ সম্পর্কে র ভেতরে নয়।",
+    "মানুষ সামাজিক জীব।",
+    "মানুষ সম্পর্কের উর্ধ্বে নয়।",
+    "মানুষ সমাজের বাইরে থাকে।"
+   ],
+   "answer": "মানুষ সম্পর্কের উর্ধ্বে নয়।",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ ১৮-১৯ ইউনিট ডি",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1061-103",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আয়ের অধিক ব্যয় করিওনা।",
+   "options": [
+    "Don’t live beyond your means.",
+    "Don’t spend more than you earn.",
+    "Don’t spend much than you earn.",
+    "Your expense should not exceed you income."
+   ],
+   "answer": "Don’t live beyond your means.",
+   "explanation": "",
+   "source": "খুবিঃ (BB A) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1061-104",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "রেল গাড়িটি ছাড়ে ছাড়ে- এর বাংলা অনুবাদ কী?",
+   "options": [
+    "The train is about to start.",
+    "The train is almost start.",
+    "The train is nearly to start.",
+    "The train is at the point of start."
+   ],
+   "answer": "The train is about to start.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৯-১০, জাঃকঃকাঃনঃইঃবিঃ ( A ) ১২-১৩, কুঃবিঃ ( A) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1061-105",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "সন্ধ্যা হয় হয়। এর সঠিক অনুবাদ কী?",
+   "options": [
+    "It is about to evening.",
+    "It is evening now.",
+    "It is close to evening.",
+    "It is to evening."
+   ],
+   "answer": "It is about to evening.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1061-108",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“5 এর মধ্যে আমি GPA 4.8 পেয়েছি ”- Which translation is correct?",
+   "options": [
+    "I have got GPA 4.8 from 5.",
+    "I have got GPA 4.8 among 5.",
+    "Out of 5 I have got GPA 4.8.",
+    "Out of 4.8 I have got GPA 5."
+   ],
+   "answer": "Out of 5 I have got GPA 4.8.",
+   "explanation": "",
+   "source": "হাঃমোঃদাঃবিঃপ্রঃবিঃ B, ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1061-109",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমি তাকে উপহাস করিনি।",
+   "options": [
+    "I did not laugh at him.",
+    "I did not laugh.",
+    "I did not laugh in him.",
+    "I did not laugh upon him."
+   ],
+   "answer": "I did not laugh at him.",
+   "explanation": "",
+   "source": "১৫তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা ( স্কুল/ সমপর্যায়-২)- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1061-111",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমরা বিষয়টি আলোচনা করব।",
+   "options": [
+    "shall",
+    "discuss",
+    "the",
+    "matter."
+   ],
+   "answer": "matter.",
+   "explanation": "Discuss যখন verb তখন এর সাথে preposition বসে না। ~ 1053 ~ 01740- 073569 বিভিন্ন Appropriate Preposition ব্যবহারে অনুবাদ- absorbed in- চিন্তায় নিমগ্ন to the point- ঠিক ঠিক to the point- ঠিক ঠিক",
+   "source": "১৫তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা ( স্কুল/ সমপর্যায়) - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1062-112",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘ সে গভীর চিন্তায় নিমগ্ন হল’",
+   "options": [
+    "He was absorbed in thought.",
+    "He went deep to the mind.",
+    "He was lost thought.",
+    "He was lost in thought."
+   ],
+   "answer": "He was absorbed in thought.",
+   "explanation": "",
+   "source": "রাঃবিঃ ( D- বাণিজ্য) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1062-113",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Pen through the line. এর সঠিক বাংলা অনুবাদ কোনটি?",
+   "options": [
+    "লাইনের উপর কলম ছোড়।",
+    "লাইর বরাবর কলম চালাও।",
+    "লাইনটি কেটে দাও।",
+    "লাইনটি মুছে দাও।"
+   ],
+   "answer": "লাইনটি কেটে দাও।",
+   "explanation": "",
+   "source": "সমাজসেবা অধিঃ অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1062-114",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "শব্দটি কেটে দাও। এর ইংরেজি কি?",
+   "options": [
+    "Pen through the word.",
+    "Cut the word.",
+    "Cut through the word.",
+    "Cut out the word."
+   ],
+   "answer": "Pen through the word.",
+   "explanation": "",
+   "source": "১৫তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা ( স্কুল/ সমপর্যায়) - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1062-117",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Tears came in his eyes.",
+   "options": [
+    "সে কাঁদ কাঁদ হইল।",
+    "তার চোখে কান্না।",
+    "সে কাঁদিতেছে।",
+    "তার চোখে কন্নার ভাব।"
+   ],
+   "answer": "সে কাঁদ কাঁদ হইল।",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1062-118",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The translation of ‘আমি যদি তোমার জায়গায় হতাম’",
+   "options": [
+    "If I were in your shoes.",
+    "If I were in your condition.",
+    "If I as in your situation.",
+    "If I was in tour place."
+   ],
+   "answer": "If I were in your shoes.",
+   "explanation": "",
+   "source": "পল্লী সঞ্চয় ব্যাংক (ক্যাশ অফিসার)-১৮, ঢাঃবিঃ (B) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1062-119",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "তুমি আমাকে এটি আগে দিতে পারলে ভালো হতো- বাক্যটির সঠিক translate কোনটি?",
+   "options": [
+    "It would have been better if you could give it to me earlier",
+    "It could have been better if you could give it earlier",
+    "It should have been better if you gave it to me earlier",
+    "Giving it to me earlier should have been earlier"
+   ],
+   "answer": "It would have been better if you could give it to me earlier",
+   "explanation": "",
+   "source": "পল্লী উন্নয়ন ও সমবায় বিভাগের ১টি বাড়ি ১টি খামার প্রকল্পে জেলা সমন্বয়কারী-১৭, ঢাঃবিঃ (B) ১৪- ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1062-120",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Choose the appropriate translation of ‘ আমি তোমার জয়গায় হলে ঝুঁকিটি নিতাম না’",
+   "options": [
+    "Was I you would take th risk in your shoes.",
+    "I f I were you I could not have taken the risk.",
+    "If I was you I would not take the risk.",
+    "If I were in your shoes, I would not have taken the risk."
+   ],
+   "answer": "If I were in your shoes, I would not have taken the risk.",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1063-123",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমি এইমাত্র তোমার চিঠি পেয়েছি। (১৪তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা -২০১ ৭)",
+   "options": [
+    "I received your letter just now.",
+    "I have just received your letter.",
+    "I just have received you letter.",
+    "Just I have received your letter."
+   ],
+   "answer": "I have just received your letter.",
+   "explanation": "",
+   "source": "স্কুল/সমপযার্য়-২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1063-126",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "তিনি একটি স্বপ্ন দেখলেন- এর সঠিক অনুবাদ কোনটি?",
+   "options": [
+    "He saw a dream.",
+    "Hr viewed a dream.",
+    "He looked a dream.",
+    "He dreamt a dream."
+   ],
+   "answer": "He dreamt a dream.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1063-127",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "কোনটি সঠিক Translation? আমি জানি আমির ভীতু।",
+   "options": [
+    "I know Ameer is a coward.",
+    "I know Ameer is coward.",
+    "I know Ameer being a coward.",
+    "I know Ameer was coward."
+   ],
+   "answer": "I know Ameer is a coward.",
+   "explanation": "",
+   "source": "Medical.০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1063-129",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "কোনটি সঠিক Translation? আমরা অলস লোকদের পছন্দ করি না।",
+   "options": [
+    "We do not like idle people.",
+    "We did not like idle people.",
+    "We are not like be idle people.",
+    "Idle people are not our liking."
+   ],
+   "answer": "We do not like idle people.",
+   "explanation": "",
+   "source": "Medical.০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1063-131",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "একজন নতুন শিক্ষাথীর্কে ডাক্তার হবার জন্য পঁাচ বছর কঠোর পরিশ্রম করতে হয়। Which one is the correct English translation?",
+   "options": [
+    "An entrant will been working hard for five years to make him physician.",
+    "An entrant will be working hard for five years to be a physician.",
+    "An entrant will have to require to work hard for five years to become a physician.",
+    "An entrant will be to required to work hard to be a physician."
+   ],
+   "answer": "An entrant will have to require to work hard for five years to become a physician.",
+   "explanation": "",
+   "source": "মেডিকেল কলেজ ভর্তি পরীক্ষা ২০১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1063-132",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Correct translation of “আমাকে তাহার সহিত দেখা করিতে হয়।”",
+   "options": [
+    "I want to see him.",
+    "I am to see him.",
+    "I wanted to see him.",
+    "I shall see him."
+   ],
+   "answer": "I am to see him.",
+   "explanation": "",
+   "source": "Medical. ৯৪-৯৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1063-133",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Choose the correct translation of “ লোকটিকে ক্লান্ত বলে মনে হয়। ”",
+   "options": [
+    "I think he is too tried.",
+    "The man seems to be tired.",
+    "He seem to tire.",
+    "The man seems that he is tired."
+   ],
+   "answer": "The man seems to be tired.",
+   "explanation": "",
+   "source": "মাঃভাঃবিঃপ্রঃবিঃ A, ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1064-135",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "গত সন্ধ্যা থেকে মুষলধারে বৃষ্টি হচ্ছে।",
+   "options": [
+    "It is raining in torrents from last evening.",
+    "It rains heavily from last evening.",
+    "It has been raining since last evening.",
+    "It has been raining cats and dogs since last evening."
+   ],
+   "answer": "It has been raining cats and dogs since last evening.",
+   "explanation": "",
+   "source": "মেকানিক্যাল এন্ড পাওয়ার ইঞ্জিনিয়ারিং-৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1064-136",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Choose the correct translation of “গত চারদিন যাবৎ সে জ্বরে ভুগছে” )",
+   "options": [
+    "He has been suffering from fever for the last four days.",
+    "He had fever for the last four days.",
+    "He has suffered from fever for four days.",
+    "He has fever for the last four days"
+   ],
+   "answer": "He has been suffering from fever for the last four days.",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ০৮-০৯ , কুঃবিঃ (C ১১ -১২, রাঃবিঃ (A- বিজোড়) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1064-137",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The translation of ‘ সকাল থেকে গুঁড়ি গুঁড়ি বৃষ্টি হচ্ছে’ is-",
+   "options": [
+    "It is raining from morning.",
+    "It has been raining from morning",
+    "It has been drizzling since morning.",
+    "It is drizzling since morning."
+   ],
+   "answer": "It has been drizzling since morning.",
+   "explanation": "",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৬",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch63-1064-138",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমি তাকে অনেক দিন থেকে চিনি।",
+   "options": [
+    "I had knows him for a long time.",
+    "I knew him for a long time.",
+    "I have known him for a long time.",
+    "I know him for a long time."
+   ],
+   "answer": "I have known him for a long time.",
+   "explanation": "",
+   "source": "NU ( মানবিক) ০২-০৩ , ঢাঃবিঃ (A) ০৪-০৫, জঃবিঃ (C) ০৫-০৬, রাঃবিঃ (BBA) ০৮-০৯, বেঃরোঃবিঃ (BBA) ১০-১১, বাংলাদেশ পল্লী উন্নয়ন বোর্ডের মাঠ সংগঠক-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1064-139",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমি তাকে দু’বছর যাবৎ চিনি।",
+   "options": [
+    "I have been knowing her for two years.",
+    "I have known her for two years.",
+    "I have know her for two years.",
+    "I am knowing her for two years."
+   ],
+   "answer": "I have known her for two years.",
+   "explanation": "",
+   "source": "৮ম শিক্ষক নিবন্ধন-১২, যঃবিঃপ্রঃবিঃ (B) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1064-140",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমি একটা কাক দেখছি। Translation is-",
+   "options": [
+    "I am seeing a crow.",
+    "I see a crow.",
+    "I am seen a crow.",
+    "I can see a crow."
+   ],
+   "answer": "I see a crow.",
+   "explanation": "",
+   "source": "খুঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1064-141",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "তোকে ক্লান্ত দেখাচ্ছে-",
+   "options": [
+    "You are looking tired.",
+    "You are tired looking.",
+    "Your are tired to look.",
+    "You look tired."
+   ],
+   "answer": "You look tired.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1064-142",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The English translation of “ কাল এখানে বৃষ্টি হয়েছিল? ” is-",
+   "options": [
+    "Was it rained here yesterday?",
+    "What was rained here yesterday?",
+    "Did it rain here yesterday?",
+    "Did here rain yesterday."
+   ],
+   "answer": "Did it rain here yesterday?",
+   "explanation": "",
+   "source": "রাঃবিঃ (C) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1064-143",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "জাতিসংঘ মায়ানমার থেকে তাদের উচ্চপদস্থ কর্মকর্তাকে ডেকে পাঠিয়েছে। Translate in English:",
+   "options": [
+    "The UN has resent its top officer form Myanmar.",
+    "The UN has called forth its top official form Myanmar.",
+    "The UN has rescinded its top official from Myanmar.",
+    "The UN has recalled its top Official from Myanmar."
+   ],
+   "answer": "The UN has recalled its top Official from Myanmar.",
+   "explanation": "",
+   "source": "ইঃবিঃ ইউনিট বি (প্রথম সিফ্ট) ২০১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1065-145",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Culture is constantly evolving.",
+   "options": [
+    "সংস্কৃতি সর্বদায় বিবর্তিত হচ্ছে।",
+    "সংস্কৃতি সর্বদায় বিকৃত হচ্ছে।",
+    "সংস্কৃতি সর্বদায় বিসর্জিত হচ্ছে।",
+    "কোনটাই নয়।"
+   ],
+   "answer": "সংস্কৃতি সর্বদায় বিবর্তিত হচ্ছে।",
+   "explanation": "",
+   "source": "খাদ্য অধিদপ্তরে উপখাদ্য পরিদর্শক-০৯, ইঃবিঃ (C) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1065-146",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“ আপনার সাথে সাক্ষাৎ হবে বলে আশা করছি” এর ইংরেজি অনুবাদ কি?",
+   "options": [
+    "I look forward to meet you.",
+    "I look forward to meeting you.",
+    "I look forward and I will meet you.",
+    "I hope we will meet."
+   ],
+   "answer": "I look forward to meeting you.",
+   "explanation": "",
+   "source": "খুবিঃ ( মানবিক স্কুল) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1065-147",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "লোকটি গতকাল নিহত হয়েছেন।",
+   "options": [
+    "The",
+    "man",
+    "killed",
+    "yesterday."
+   ],
+   "answer": "man",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1065-148",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "He starts for London tonight.",
+   "options": [
+    "সে আজ রাতে লন্ডন যায়।",
+    "সে আজ রাতে লন্ডন শুরু করে।",
+    "সে আজ রাতে লন্ডন যাত্রা করে।",
+    "সে আজ রাতে লন্ডন রওয়ানা হবে।"
+   ],
+   "answer": "সে আজ রাতে লন্ডন রওয়ানা হবে।",
+   "explanation": "",
+   "source": "বিশেষ শিক্ষক নিবন্ধন-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1065-149",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "ঘন্টা বাজার পূর্বে ট্রেনটি ছাড়িয়া দিল- কোন translation টি ঠিক?",
+   "options": [
+    "The train had left before the bell rang.",
+    "The train left before the bell had rung.",
+    "The train left before the bell has rung.",
+    "The train has left before the bell has rung."
+   ],
+   "answer": "The train had left before the bell rang.",
+   "explanation": "",
+   "source": "কন্ট্রোলার জেনারেল ডিফেন্স ফাইনান্স এর অধীন জুনিয়র অডিটর-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1065-150",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Translate into English: আমি যখন ছেলেটিকে দেখলাম, তখন সে কয়েক ঘন্টা ধরে কঁাদছিল’Ñ",
+   "options": [
+    "When I saw the boy, he was crying for several hours.",
+    "When I had met the boy, he had been crying for several hours.",
+    "When I met the boy, he had been crying for several hours.",
+    "When I met the boy, he has been crying for several hours."
+   ],
+   "answer": "When I met the boy, he had been crying for several hours.",
+   "explanation": "",
+   "source": "BSC Senior Officer (৮ Banks) ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1065-151",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Translate into English : ট্রেন ছাড়ার আগেই আমরা স্টেশনে পৌঁছেছিলাম।",
+   "options": [
+    "We had reached the station before the train left.",
+    "We reached the station before the train leave.",
+    "We reach the station before the train left.",
+    "We had reached the station before the train leave."
+   ],
+   "answer": "We had reached the station before the train left.",
+   "explanation": "",
+   "source": "আমদনি ও রাপ্তানি নিয়ন্ত্রকের দপ্তরের সাঁট-লিপিকার/মুদ্রাক্ষ রিক কাম কম্পিউটার অপারেটর, উচ্চ সহকারী ও অফিস সহকারী কাম কম্পিউটার অপারেটর - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1065-152",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The correct translation of- আমি না আসা পর্যন্ত তুমি এখানে অপেক্ষা কর।",
+   "options": [
+    "Wait here until I come.",
+    "Wait here till I come.",
+    "Wait here until I do not come.",
+    "Wait here still I do not come."
+   ],
+   "answer": "Wait here until I come.",
+   "explanation": "",
+   "source": "হাঃমোঃদাঃবিঃপ্রঃবিঃ B, ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1065-153",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“ সে বলল যে সে কখনো এখানে আসবে না। ” কোনটি সঠিক?",
+   "options": [
+    "He said that he will never come here.",
+    "He said that he would never come here.",
+    "He told that he will never come here.",
+    "He was said that he would never come here."
+   ],
+   "answer": "He said that he would never come here.",
+   "explanation": "",
+   "source": "হাঃমোঃদাঃবিঃপ্রঃবিঃ ( B) ১০-১১, মাধ্যমিক সহ . শিক্ষক-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1065-154",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Wait here till the chairman ----.",
+   "options": [
+    "come",
+    "comes",
+    "came",
+    "went"
+   ],
+   "answer": "comes",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ২০১৮-১৯ সি ইউনিট",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1066-156",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Translation into English: “Everyone wants peace and like the principles of non-violence”",
+   "options": [
+    "সবাই শান্তি ও অহিংসা পছন্দ করে।",
+    "সকলেই শান্তি ও অহিংসা পথ চায়।",
+    "সকলেই শান্তি চায় এবং অহিংসা নীতি পছন্দ করে।",
+    "সকলেই শান্তিকামী এবং নীতির সাধক।"
+   ],
+   "answer": "সকলেই শান্তি চায় এবং অহিংসা নীতি পছন্দ করে।",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1066-157",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“ তুমি গেলেও যা, না গেলেও তা” এর ইংরেজি অনুবাদ হলো-",
+   "options": [
+    "It is same whether you go or not.",
+    "It is all the same whether you go or not.",
+    "It is all the same whether you go or not go.",
+    "None of these"
+   ],
+   "answer": "It is all the same whether you go or not.",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1066-160",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Choose the correct translation of “লোকটিকে হতাশাগ্রস্ত করা ঠিক হয়নি”",
+   "options": [
+    "The man shouldn’t be disappointed.",
+    "The man shouldn’t be flustered.",
+    "The man have been made disappointed.",
+    "The man shouldn’t have been made disappointed."
+   ],
+   "answer": "The man shouldn’t have been made disappointed.",
+   "explanation": "",
+   "source": "খুবিঃ ( বিজ্ঞান ও প্র: স্কুল) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1066-161",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Translate the sentence into English: ‘ কাজটি শেষ করা হোক’",
+   "options": [
+    "Let the work done.",
+    "Let the work be done.",
+    "Let the work to be done.",
+    "Let the be doing."
+   ],
+   "answer": "Let the work be done.",
+   "explanation": "",
+   "source": "জাঃবিঃ ( H) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1066-162",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আজ খুব ঠান্ডা, তাই না? এর সঠিক ইংরেজী কোনটি?",
+   "options": [
+    "Today is very cold, is it true?",
+    "Today is very cold, is not it?",
+    "It’s very cold today, isn’t it?",
+    "It ’s very cold, isn’t today?"
+   ],
+   "answer": "It’s very cold today, isn’t it?",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1066-163",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "তিনি সৎ লোক ছিলেন, তাই না? (১৪তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা -২০১৭)",
+   "options": [
+    "He was truthful, was he?",
+    "He was an honest man, wasn’t he?",
+    "He was an honest man, did not he?",
+    "He was really an honest man?"
+   ],
+   "answer": "He was an honest man, wasn’t he?",
+   "explanation": "",
+   "source": "স্কুল/সমপযার্য়-২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1066-164",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "মাছ উড়তে পারে না, পারে কি? এর সঠিক অনুবাদ কী?",
+   "options": [
+    "Fishes cannot fly, what can?",
+    "Fishes cannot fly, is it?",
+    "Fishes cannot fly, do it?",
+    "Fishes cannot fly, can they?"
+   ],
+   "answer": "Fishes cannot fly, can they?",
+   "explanation": "",
+   "source": "রাঃবিঃ ( সমাজবিজ্ঞান ) ০৯-১০ , (E-Even) ১৫-১৬, রাজশাহী কৃষি উন্নয়ন ব্যাংক (২য় শ্রেণী)-১৫, ইঃবিঃ (B) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1067-167",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The English translation of- তোমার বাবার পেশা কী?",
+   "options": [
+    "What job is your father with?",
+    "Who is your father?",
+    "What is your father doing?",
+    "What does your father do?"
+   ],
+   "answer": "What does your father do?",
+   "explanation": "",
+   "source": "রাঃবিঃ ২০১৮-১৯ ইউনিট ‘এ’ (গ্র্রুপ-২)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1067-168",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“ তুমি কিভাবে তাহার ব্যাগটি পাইলে” এর সঠিক অনুবাদ কোনটি?",
+   "options": [
+    "How did you come across his purse?",
+    "How did you come to his purse?",
+    "How did you come round his purse?",
+    "How did you come by his purse?"
+   ],
+   "answer": "How did you come by his purse?",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক-৯৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1067-169",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The correct translation of “ দুর্ঘটনাটি কখন ঘটেছিল?”",
+   "options": [
+    "When was the accident occurred?",
+    "When did the accident occur?",
+    "What time has the accident occurred?",
+    "When the accident occurred?"
+   ],
+   "answer": "When did the accident occur?",
+   "explanation": "the accident বাক্যের কর্তা হলে বাক্যটি active হয়।",
+   "source": "গণপূর্ত অধিদপ্তরের উপসহকারী প্রকৌশলী (সিভিল) -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1067-170",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Why do you fight sight of me? কথাটির বাংলা বঙ্গানুবাদ (ঢাঃবিঃ (D- বাংলা অংশ) ০৯-১০)",
+   "options": [
+    "কেন তুমি আমাকে এড়িয়ে চলছ?",
+    "কেন তুমি আমার সঙ্গে ঝগড়া করছ?",
+    "কেন তুমি আমাকে আঘাত করছ?",
+    "কেন তুমি আমাকে ফঁাকি দিচ্ছ?"
+   ],
+   "answer": "কেন তুমি আমাকে এড়িয়ে চলছ?",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1067-171",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The English Translation of “ দুর্ঘটনাটি কোথায় ঘটেছিল”",
+   "options": [
+    "Where happened the accident?",
+    "Where was the accident happened?",
+    "Where the accident happen?",
+    "Where did the accident happen?"
+   ],
+   "answer": "Where did the accident happen?",
+   "explanation": "",
+   "source": "NU (মানবিক)১২-১৩, রাঃবিঃ (J) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1067-174",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“ তুমি কোন শ্রেণীতে পড়” এর শুদ্ধতম ইংরেজি অনুবাদ-",
+   "options": [
+    "What class do you read in?",
+    "What class are you reading in?",
+    "What class are you in?",
+    "What class are you on?"
+   ],
+   "answer": "What class do you read in?",
+   "explanation": "",
+   "source": "ইঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1067-175",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "সে কি গতকাল এসেছে?",
+   "options": [
+    "Did he come yesterday?",
+    "Did he came yesterday?",
+    "Had he come yesterday?",
+    "Has he come yesterday?"
+   ],
+   "answer": "Did he come yesterday?",
+   "explanation": "",
+   "source": "১০ম শিক্ষক নিবন্ধন-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1067-176",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "তুমি কি ইংরেজীতে কোন ছেলে ভুলানো ছড়া জানো?",
+   "options": [
+    "You know any nursery rhyme in English ?",
+    "Do you know any nursery rhyme in English?",
+    "You know any English verse to forget boys, do you?",
+    "Do you know any English forgetfulness verse for boys?"
+   ],
+   "answer": "Do you know any nursery rhyme in English?",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (A) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1068-177",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The correct translation of- “ তুমি কি ধরনের মানুষ? ” কোনটি সঠিক?",
+   "options": [
+    "What kind of men are you?",
+    "What kind of man you are?",
+    "What kind of a man are you?",
+    "What kind of man are you?"
+   ],
+   "answer": "What kind of man are you?",
+   "explanation": "",
+   "source": "হাঃবিঃপ্রঃবিঃ ( B) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1068-178",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আকাশ কি নীল? এর সঠিক অনুবাদ কী?",
+   "options": [
+    "Has the sky blue?",
+    "Is the sky blue?",
+    "Does the sky blue?",
+    "None"
+   ],
+   "answer": "Is the sky blue?",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1068-179",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Choose the translation of the Bengali sentence, মানুষ কোথা থেকে এল, সে যাবেই বা কোথায়?",
+   "options": [
+    "Where is man coming from, from where is he going?",
+    "Where did man coming from, where will he be go to?",
+    "Where is man’s past, where is his future?",
+    "Where was man found, where will he enter?"
+   ],
+   "answer": "Where is man’s past, where is his future?",
+   "explanation": "",
+   "source": "অর্থ মন্ত্রণালয়ের প্রশাসনিক কর্মকতার্-০৪, সমাজসেবা অধিদপ্তরে সমাজসেবা অফিসার-০৬, ঢাঃবিঃ (D) ৯৯-০০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1068-180",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“ আর কে কে সেখানে উপস্থিত ছিল” বাক্যেটির সঠিক ইংরেজি কোনটি?",
+   "options": [
+    "Who else were present there?",
+    "Whom else were present there?",
+    "Who have been present there?",
+    "Who were present there?"
+   ],
+   "answer": "Who else were present there?",
+   "explanation": "",
+   "source": "জঃবিঃ (A) ১৫-১৬, রাঃবিঃ ( E) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1068-181",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Were the birds chirping?",
+   "options": [
+    "পাখিরা কি গান করছিল?",
+    "পাখিরা কি গান করছে?",
+    "পাখিরা কি কিচিরমিচির করছিল?",
+    "পাখিরা কি কিচিরমিচির করছে?"
+   ],
+   "answer": "পাখিরা কি কিচিরমিচির করছিল?",
+   "explanation": "",
+   "source": "বিশেষ শিক্ষক নিবন্ধন-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1068-182",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "এটা কি ধরনের ফুল?",
+   "options": [
+    "What kind of flower this is?",
+    "This is what a kind of flower?",
+    "What kind of flower that is?",
+    "What kind of flower is it?"
+   ],
+   "answer": "What kind of flower is it?",
+   "explanation": "",
+   "source": "বিশেষ শিক্ষক নিবন্ধন-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1068-183",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Is everything in order? কথাটির বাংলা বঙ্গানুবাদ",
+   "options": [
+    "সবকিছু নির্দেশমতো হয়েছে কি?",
+    "সবকিছু ক্রমানুসারে সাজানো আছে কি?",
+    "সবকিছু কি ঠিক?",
+    "সবকিছু ঠিকঠাক আছে তো?"
+   ],
+   "answer": "সবকিছু ঠিকঠাক আছে তো?",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D- বাংলা অংশ) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1068-184",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“ তুমি কি আজ রাতে আসবে? ” -বাক্যটির সঠিক ইংরেজি কি?",
+   "options": [
+    "Will you come today night?",
+    "Will you come tonight?",
+    "Will you come this night?",
+    "Will you come present night?"
+   ],
+   "answer": "Will you come tonight?",
+   "explanation": "",
+   "source": "Medical ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1068-185",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The translation of ‘ কখন থেকে বৃষ্টি হচ্ছে?’ Is-",
+   "options": [
+    "When has it been raining?",
+    "Since when has it been raining?",
+    "How long has it been raining?",
+    "From when has it been raining?"
+   ],
+   "answer": "How long has it been raining?",
+   "explanation": "",
+   "source": "পরিবেশ অধিদপ্তরের সহকারী পরিচালক (কারিগরি) -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1068-186",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Can you recall his name? এর সঠিক বঙ্গানুবাদ কি?",
+   "options": [
+    "তুমি কি তার নাম মনে করতে পার?",
+    "তুমি কি তাকে নাম ধরে ডকতে পার?",
+    "তুমি কি তার নাম রাখতে পার?",
+    "তুমি কি তার নাম আবার ডাকতে পার?"
+   ],
+   "answer": "তুমি কি তার নাম মনে করতে পার?",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B- বাংলা অংশ) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1068-187",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“বইটি কেমন কাটছে?”",
+   "options": [
+    "How does the book cut readers?",
+    "Does the book cut well?",
+    "Is the book leaving the market?",
+    "How is the book selling?"
+   ],
+   "answer": "How is the book selling?",
+   "explanation": "কেমন কাটছে মানে কেমন বিক্রি হচ্ছে। বিক্রি হওয়া অর্থে verb হিসেবে sell ব্যবহৃত হয়। তবে translation টি ি নম্নোক্ত ভাবেও করা যায়। “বইটি কেমন কাটছে?” ( How does the book sell?)",
+   "source": "ঢাঃবিঃ (D) ১১-১২, ইঃবিঃ (BB A) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1068-188",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘ রাতের খাবার নিমন্ত্রণে কে এসেছিল’ -সঠিক ইংরেজি অনুবাদ কোনটি?",
+   "options": [
+    "Who did come to dinner?",
+    "Who was coming to dinner?",
+    "Who went to dinner?",
+    "Who came to dinner?"
+   ],
+   "answer": "Who came to dinner?",
+   "explanation": "",
+   "source": "পিএসসির সহকারী পরিচালক-০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1069-189",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "তুমি পূর্বে কখনো রাজশাহী বিশ্ববিদ্যালয়ে গিয়েছো কি? বাক্যেটির সঠিক ইংরেজি কোনটি?",
+   "options": [
+    "Have you ever go to Rajsahi University?",
+    "Have you ever been to Rajshahi University?",
+    "Have you ever goes to Rajshahi University?",
+    "Have you ever gone to Rajshahi University?"
+   ],
+   "answer": "Have you ever been to Rajshahi University?",
+   "explanation": "",
+   "source": "রাঃবিঃ ( I) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1069-190",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Correct translation of ‘ তুমি কি কখনো বিদেশ গিয়েছ?’",
+   "options": [
+    "Have you been to abroad?",
+    "Have you ever been to abroad?",
+    "You have been to abroad?",
+    "You have to abroad?"
+   ],
+   "answer": "Have you ever been to abroad?",
+   "explanation": "",
+   "source": "ভূতাত্তিক জরিপ অধিদপ্তরের সহকারী ড্রিলিং প্রকৌশলী-০৫, জঃবিঃ (B) ১৫-১৬ , ইঃবিঃ (BBA ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1069-191",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The correct translation of ‘ ঢাকা কোন দেশের রাজধানী? ’",
+   "options": [
+    "Dhaka is which country’s capital?",
+    "Which country is Dhaka the capital of?",
+    "Which country Dhaka is capital of?",
+    "Is Dhaka which country’s capital?"
+   ],
+   "answer": "Which country is Dhaka the capital of?",
+   "explanation": "এই বাক্যটির অনুবাদে- দেশের(দেশ+এর) শব্দটির সাথে “ এর ” থাকার কারণে interrogative pronoun এর সাথে of বসাতে হবে। আর এরূপ of সাধারণত বাক্যে শুরূতে অথবা শেষে বসানো যায়। তাই এই বাক্যটি- Of which country is Dhaka the capital?/ Which country is Dhaka the capital of? দুই ভাবেই লেখা যায়। https://www.youtube.com/c/ExpertEnglishAdda",
+   "source": "রাঃবিঃ ( A-Even) ১৪-১৫, ভাষা (বাং/ইং) ১৪-১৫, পাঃবিঃপ্রঃবিঃ (A ১ ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1069-192",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "ঢাকা কি জন্য বিখ্যাত?",
+   "options": [
+    "What is Dhaka famous for?",
+    "Why Dhaka is famous?",
+    "What Dhaka is famous for?",
+    "What for Dhaka is famous?"
+   ],
+   "answer": "What is Dhaka famous for?",
+   "explanation": "",
+   "source": "পায়রা বন্দর কতৃর্পক্ষের সহঃ সাব- ইন্সপেক্টর-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1069-193",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Have patience in danger. এর সঠিক অনুবাদ কি?",
+   "options": [
+    "বিপদ একা আসে না।",
+    "বিপদে ˆধর্যয ধারণ কর।",
+    "ধীর ভাবে কাজ করলে বিপদ হয় না।",
+    "ে কনটাই নয়।"
+   ],
+   "answer": "বিপদে ˆধর্যয ধারণ কর।",
+   "explanation": "",
+   "source": "ইঃবিঃ (BBA) ০৯-১০, ১০-১১, খাদ্য অধিদপ্তর-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1069-194",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The translation of- Exterminate all the brutes.",
+   "options": [
+    "পশুদেরকে নিমূর্ল করে দাও।",
+    "পশুদেরকে খোয়াড়ে পাঠিয়ে দাও।",
+    "নরপশুদেরকে সাবাড় করে দাও।",
+    "অমানুষদেরকে বের করে দাও।"
+   ],
+   "answer": "নরপশুদেরকে সাবাড় করে দাও।",
+   "explanation": "",
+   "source": "ইঃবিঃ ইউনিট বি (দ্বিতীয় সিফ্ট) ২০১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1069-195",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "বাঁচ এবং বঁাচতে দাও- এর সঠিক Translation-",
+   "options": [
+    "Live and let to live.",
+    "Live and let live.",
+    "Live and give to live.",
+    "Live and give live."
+   ],
+   "answer": "Live and let live.",
+   "explanation": "",
+   "source": "প্রতিরক্ষা মন্ত্রণা. মিলিটারি ইঞ্জি সার্ভিসেসের স্টোরম্যান ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1069-196",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Correct translation of ‘ কখনো অপরের নিন্দা করো না। ’ is-",
+   "options": [
+    "Never tell bad of others.",
+    "Never tell sick of others.",
+    "Never speak evil of others.",
+    "Never speak ill of others."
+   ],
+   "answer": "Never speak ill of others.",
+   "explanation": "",
+   "source": "রাঃবিঃ (E-Even) ১৪-১৫, ৭ম প্রভাষক নিবন্ধন-১১, পল্লী উন্নয়ন ও সমবায় বিভাগের উপ-আঞ্চলিক ব্যবস্থাপক-১৩, BRDB এর ডাক মাঠ সংগঠক-১৩, হাঃবিঃপ্রঃবিঃ (A) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1070-198",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "নতুন করে শুরু কর।",
+   "options": [
+    "Start afresh.",
+    "Start from the beginning.",
+    "Restart.",
+    "Start again"
+   ],
+   "answer": "Start afresh.",
+   "explanation": "",
+   "source": "রাঃবিঃ ( A-Odd) ১৬-১৭, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (খ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1070-199",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Translate into Bangla of- “ তার জন্য জায়গা করে নাও ”",
+   "options": [
+    "Make place for him.",
+    "Manage place for him.",
+    "Make room for him.",
+    "Make accommodation for him."
+   ],
+   "answer": "Make room for him.",
+   "explanation": "",
+   "source": "গণপূর্ত অধিদপ্তরের হিসাব সহকারী-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1070-200",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "নিজের কাজে মন দাও।",
+   "options": [
+    "Mind your self work.",
+    "Mind your self job.",
+    "Mind your own job.",
+    "Mind your own business."
+   ],
+   "answer": "Mind your own business.",
+   "explanation": "",
+   "source": "ইঃবিঃ ( G) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1070-201",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Which is the correct translation of, “ চিঠিটি ডাকে ফেলতে ভুলে যেও না”",
+   "options": [
+    "Don not be oblivious of putting the letter to the mail box.",
+    "Mail the letter does not forget.",
+    "Remember not to forget the letter.",
+    "Do not forget to mail the letter."
+   ],
+   "answer": "Do not forget to mail the letter.",
+   "explanation": "",
+   "source": "গণমাধ্যম ইনষ্টিটিউটের সহকারী পরিচালক (গণযোগাযোগ প্রশিক্ষণ) -০৩, ঢাঃবিঃ (D) ০১-০২ , রাঃবিঃ ( ফাইন্যান্স এন্ড ব্যাংকিং ) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1070-202",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Translation into Bangla ‘Keep an eye on my luggage’",
+   "options": [
+    "আমার মালামালের উপর একটু নজর দাও।",
+    "আমার মালামালের দিকে তাকাও।",
+    "আমার মালামাল দেখে রেখো।",
+    "তুমি আমার মালামাল দেখতে পারো।"
+   ],
+   "answer": "আমার মালামাল দেখে রেখো।",
+   "explanation": "",
+   "source": "জাঃবিঃ ( গ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1070-203",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "শিশুটি দীর্ঘজীবী হোক । এর সঠিক অনুবাদ কি?",
+   "options": [
+    "Child live long.",
+    "Child should live.",
+    "The child lives long.",
+    "Long live the child."
+   ],
+   "answer": "Long live the child.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1070-204",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "তুমি সুখী হও, Translation is-",
+   "options": [
+    "May you happy.",
+    "May you are happy.",
+    "May you be happy.",
+    "You may be happy."
+   ],
+   "answer": "May you be happy.",
+   "explanation": "",
+   "source": "খুবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1070-205",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আল্লাহ্ তোমার মঙ্গল করুন।",
+   "options": [
+    "May Allah bless you.",
+    "May Allah do you good.",
+    "May Allah save you.",
+    "Might Allah bless you."
+   ],
+   "answer": "May Allah bless you.",
+   "explanation": "",
+   "source": "ডাক বিভাগের পোস্টাল অপারেটর-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1070-206",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘ ভাবছি যদি রাজা হতাম’! -বাক্যটির সঠিক ইংরেজি কোনটি?",
+   "options": [
+    "Thinking, if I could be a king!",
+    "I wish I was a king!",
+    "I wish I were a king!",
+    "I wished I were a king!"
+   ],
+   "answer": "I wish I were a king!",
+   "explanation": "",
+   "source": "Medical ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1070-207",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমি যদি তার মত হতে পারতাম!",
+   "options": [
+    "I wish I were him!",
+    "I wish I were he!",
+    "I wish I was him!",
+    "I wish to be him!"
+   ],
+   "answer": "I wish I were he!",
+   "explanation": "",
+   "source": "রাঃবিঃ ( ফাইন্যান্স এন্ড ব্যাংকিং) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1070-208",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘ আমি যদি তার নামটি জানতাম’-সঠিক ইংরেজি অনুবাদ কোনটি?",
+   "options": [
+    "Had I known his name before!",
+    "If has known his name before",
+    "Have I known his name before",
+    "If I have known his name before!"
+   ],
+   "answer": "Had I known his name before!",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক-০২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1070-209",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘সূর্য অস্ত গেলে আমরা বাড়ি ফিরলাম।’ - English translation is-",
+   "options": [
+    "The sun having set, we returned home.",
+    "Having set the sun, we returned home.",
+    "Setting the sun, we returned home.",
+    "When the sun setting, we returned home."
+   ],
+   "answer": "The sun having set, we returned home.",
+   "explanation": "",
+   "source": "কুঃবিঃ ২০১৮-১৯ ‘বি’ ইউনিট",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1071-210",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "তুমি কি জানো সে কোথায় থাকে? Correct one is-",
+   "options": [
+    "Do you know where does he live?",
+    "Do you know where he live?",
+    "Do you know where he is live?",
+    "Do you know where he lives?"
+   ],
+   "answer": "Do you know where he lives?",
+   "explanation": "",
+   "source": "১৪তম শিক্ষক নিবন্ধন-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1071-213",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The anti-social elements are still at large- এর বঙ্গানুবাদ হচ্ছে-",
+   "options": [
+    "সমাজবিরোধীরা এখনো ধরা ছেঁায়ার বাইরে।",
+    "সামাজবিরোধী শক্তি এখনও বেশ বড়।",
+    "সমাজবিরোধীরা এখনও বেশ দূরে।",
+    "সমাজবিরোধীরা ধীর হয়ে অপেক্ষা করছে।"
+   ],
+   "answer": "সমাজবিরোধীরা এখনো ধরা ছেঁায়ার বাইরে।",
+   "explanation": "",
+   "source": "একটি বাড়ি একটি খামার প্রকল্পের ফিল্ড সুপারভাইজার-১৮, গণ-মাধ্যম ইন্সিটিটিউটের সহকারী পরিচালক (গণযোগাযোগ প্রশিক্ষক)-০৩, সহকারী উপ-খাদ্য পরিদর্শক-০৯, স্বরাষ্ট্র মন্ত্রণালয়ের মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তর (পরিদর্শক)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1071-214",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "\"You should fight shy of an evil company\".(Translation)",
+   "options": [
+    "তোমার খারাপ সংস্থা থেকে দূরে থাকা উচিত।",
+    "তোমার খারাপ সংস্থার লোকদের সাথে মারামারি করা উচিত।",
+    "তোমার বাজে লোকদের সাথে মারামারি করা উচিত।",
+    "তোমার বাজে সঙ্গ এড়িয়ে চলা উচিত।"
+   ],
+   "answer": "তোমার বাজে সঙ্গ এড়িয়ে চলা উচিত।",
+   "explanation": "",
+   "source": "NSI (AD & others) ০৮ Oct ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1071-215",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Correct translation of ‘মানব জাতি এখন সংকটাপন্ন ’",
+   "options": [
+    "Mankind are at a stake now.",
+    "Mankind are at danger now.",
+    "Man is at a stake now.",
+    "Mankind is at stake now."
+   ],
+   "answer": "Mankind is at stake now.",
+   "explanation": "",
+   "source": "১৬তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল সমপর্যায়-২) - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1071-212",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The translation of- ‘ ঢাকায় তুমি কোথায় উঠবে আমাকে বল’ Tell me where you will----.",
+   "options": [
+    "put up in Dhaka",
+    "get up in Dhaka",
+    "take shelter in Dhaka",
+    "take seat in Dhaka"
+   ],
+   "answer": "put up in Dhaka",
+   "explanation": "put up = কোথাও অস্থায়ীভাবে থাকা বা উঠা। put (Sb ) up- কাউকে থাকতে দেয়া বা থাকার ব্যবস্থা করে দেয়া। অনুবাদ-",
+   "source": "থানা সহ. শিক্ষা অফিসার-৯৫, জাঃবিঃ ( গ) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1071-217",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The correct translation of “He is out for your blood” is-",
+   "options": [
+    "সে তোমার জন্য রক্ত খুঁজছে।",
+    "সে তোমার রক্তের জন্য বেরিয়েছে।",
+    "সে তোমাকে আক্রমণ করতে দৃঢ় সংকল্প।",
+    "সে তোমার রক্তের সম্পর্কের বাইরে।"
+   ],
+   "answer": "সে তোমাকে আক্রমণ করতে দৃঢ় সংকল্প।",
+   "explanation": "",
+   "source": "রাঃবিঃ (E-Odd) ১৪-১৫, মাধ্যমিক ও উচ্চ মাধ্যমিক অধিদাপ্তরের হিসাব সহকারী-১৩, ঢাঃবিঃ (D- বাংলা অংশ) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1071-218",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“The boy is set on becoming a teacher.” এর সঠিক অনুবাদ কি?",
+   "options": [
+    "ে ছলেটি শিক্ষক হতে চায়।",
+    "ে ছলেটি শিক্ষক হবে মনে হচ্ছে।",
+    "ে ছলেটি শিক্ষক হবে ভাবছে।",
+    "ে ছলেটি শিক্ষক হতে বদ্ধপরিকর।"
+   ],
+   "answer": "ে ছলেটি শিক্ষক হতে বদ্ধপরিকর।",
+   "explanation": "",
+   "source": "রাঃবিঃ ( সমাজবিজ্ঞান) ০৭-০৮, NU (মানবিক-বাংলা অংশ) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1071-220",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The correct translation of ‘সমাজ বিরোধীরা এখনো ধরা ছেঁায়ার বাইরে।” :",
+   "options": [
+    "The anti-socials are still at large.",
+    "The anti-socials are still now at large.",
+    "The anti-socials are at large.",
+    "The anti-socials are till at large."
+   ],
+   "answer": "The anti-socials are still at large.",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ২০১৮-১৯ ‘ক’ ইউনিট",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1072-221",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The correct translation of ‘আমি অল্পকাল সেখানে ছিলাম।”",
+   "options": [
+    "I hardly stayed there.",
+    "I was there for a short-lived time.",
+    "I was there for a short time.",
+    "I was there for a small time."
+   ],
+   "answer": "I was there for a short time.",
+   "explanation": "",
+   "source": "রাঃবিঃ (E) ১৮-১৯, ঢঃবিঃ (A) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1072-222",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The translation of ‘তিনি আমাকে আপদে বিপদে সাহায্য করেন’",
+   "options": [
+    "He helps me thick and thin.",
+    "He helps me in thick and thin.",
+    "He helps me through thick and thin.",
+    "He helps me with thick and thin."
+   ],
+   "answer": "He helps me through thick and thin.",
+   "explanation": "",
+   "source": "ডাক অধিদপ্তরের বিল্ডিং ওভারশিয়ার ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1072-223",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The correct translation of the sentence ‘সে কিংকর্তব্যবিমূঢ় হয়ে গেল’ is —",
+   "options": [
+    "He found himself at his witt’s end.",
+    "He found himself at his wits’ end.",
+    "He found himself at witts’ end.",
+    "He found himself at wit’s end."
+   ],
+   "answer": "He found himself at his wits’ end.",
+   "explanation": "",
+   "source": "প্রবাসী কল্যাণ ও বৈ. কর্মসংস্থান মন্ত্রণা.উপ-সহকারী পরিচালক-২০১৭, কমন প্রশ্ন: পররাষ্ট মন্ত্রণালয়ের ব্যক্তিগত কর্মকর্তা - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1072-225",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "To play second fiddle. The correct meaning of the proverb/idiom is:",
+   "options": [
+    "To be happy, cheerful and healthy.",
+    "To reduce importance of one’s senior. ( নিজের প্রাধান্যকে কমিয়ে উপস্থাপন )",
+    "To support the role and view of another person.",
+    "To do back seat driving."
+   ],
+   "answer": "To reduce importance of one’s senior. ( নিজের প্রাধান্যকে কমিয়ে উপস্থাপন )",
+   "explanation": "",
+   "source": "জাঃবিঃ ২০১৮-১৯ জি ইউনিট (ব্যবসায় প্রশাসন)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1072-226",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“ তোমার ধূমপান থেকে মুক্তি পাওয়া উচিত ”- কোনটি সঠিক?",
+   "options": [
+    "You should get rid of smoking.",
+    "You should get off smoking.",
+    "You should get up smoking.",
+    "You should getting up smoking."
+   ],
+   "answer": "You should get rid of smoking.",
+   "explanation": "",
+   "source": "হাঃমোঃদাঃবিঃপ্রঃবিঃ A, ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1072-227",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The saying “Enough is enough” used to mean—",
+   "options": [
+    "something to stop",
+    "something to continue",
+    "to stop behaving badly",
+    "instructions are clear"
+   ],
+   "answer": "something to stop",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৪",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-ch63-1072-228",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "তিনি কানে কম শোনেন-এর সঠিক অনুবাদ কোনটি?",
+   "options": [
+    "He is a deaf.",
+    "He has shortage of hearing.",
+    "He is hard of hearing.",
+    "He can hear very little."
+   ],
+   "answer": "He is hard of hearing.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1072-229",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Which is the correct meaning of “I have no hesitation to call spade a spade”",
+   "options": [
+    "অপ্রিয় সত্য কথা আমার পক্ষে বলা অসম্ভব।",
+    "আমার অপ্রিয় সত্য কথা কারো ভালো লাগে না।",
+    "আমার অপ্রিয় সত্য কথা কোদালের মতো কাটে।",
+    "আমি অপ্রিয় সত্য কথা বলতে দ্বিধা করি না।"
+   ],
+   "answer": "আমি অপ্রিয় সত্য কথা বলতে দ্বিধা করি না।",
+   "explanation": "",
+   "source": "হাঃমোঃদাঃবিঃপ্রঃবিঃ A, ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1072-230",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The correct meaning of “Try to get rid of that rogue.”?",
+   "options": [
+    "দুষ্ট লোকের সঙ্গ ত্যাগ কর।",
+    "ভালো লোককে সম্মান দেখাতে চেষ্টা কর।",
+    "লাফ দিয়ে ঘোড়ায় চড়তে চেষ্টা কর।",
+    "আমি অপ্রিয় সত্য কথা বলতে দ্বিধা করি না।"
+   ],
+   "answer": "দুষ্ট লোকের সঙ্গ ত্যাগ কর।",
+   "explanation": "",
+   "source": "হাঃমোঃদাঃবিঃপ্রঃবিঃ A, ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1072-232",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“Do not cry down your enemy”- বাক্যটির সঠিক অনুবাদ কোনটি?",
+   "options": [
+    "শত্র্রুর মায়া কান্নায় ভুলে যেওনা।",
+    "শত্র্রুকে খাটো করে দেখো না।",
+    "শত্র্রুর সঙ্গে মেলামেশা করো না।",
+    "শত্র্রু থেকে দূরে থেকো।"
+   ],
+   "answer": "শত্র্রুকে খাটো করে দেখো না।",
+   "explanation": "",
+   "source": "রাঃবিঃ ( রাষ্ট্রবিজ্ঞান ) ১২-১৩, ০৯-১০, ( G) ১২-১৩, ৮ম শিক্ষক নিবন্ধন-১২, জাঃবিঃ (E ৩ ) ১৩-১৪, কুঃবিঃ (D ১ , D ২ ) ১৬- ১৭, রাঃবিঃ (E-Even) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1073-233",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The correct translation of ‘ কর্তৃপক্ষ তাকে তিরস্কার করল। ’",
+   "options": [
+    "The authority criticized him.",
+    "The authority took him to book.",
+    "The authority gave reins to him.",
+    "The authority took him to task."
+   ],
+   "answer": "The authority took him to task.",
+   "explanation": "",
+   "source": "রাঃবিঃ (E-odd), ১৪-১৫, স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণা.কমিউ. হেল্থ কেয়ার প্রোভাইডার ২০১৮, কমন প্রশ্ন: ১৬তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1073-234",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The correct translation of “সে গোল্লায় গেছে।” is-",
+   "options": [
+    "He has gone to dogs.",
+    "He went to dogs.",
+    "He loves dogs.",
+    "He is having dogs."
+   ],
+   "answer": "He has gone to dogs.",
+   "explanation": "",
+   "source": "রাঃবিঃ (A ৫ ) ১২-১৩, জাঃবিঃ ০৯-১০, ( C) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1073-236",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The correct English translation of ‘ সে হাড়ে হাড়ে বদমায়েশ। ’ is-",
+   "options": [
+    "He is wicked from the backbone.",
+    "He is wicked form bone.",
+    "He is wicked to the backbone.",
+    "He is wicked thorough his bones."
+   ],
+   "answer": "He is wicked to the backbone.",
+   "explanation": "",
+   "source": "রাঃবিঃ (F-non-science), ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1073-237",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "তিনি অল্প কথার মানুষ। এর সঠিক অনুবাদ কোনটি?",
+   "options": [
+    "He is a man of short word.",
+    "He is a man of no word.",
+    "He is a man of few words.",
+    "He is a man of few word."
+   ],
+   "answer": "He is a man of few words.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৫-০৬, পাঃবিঃপ্রঃবিঃ ( BBA) ০৮-০৯, হাঃবিঃপ্রঃবিঃ (C) ১৩-১৪, ইঃবিঃ (আইন) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1073-242",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Please make room for her. এর সঠিক অনুবাদ কোনটি?",
+   "options": [
+    "ওকে বসার জায়গা দাও।",
+    "ওর জন্য কক্ষের ব্যবস্থা করো।",
+    "ওকে ওর কক্ষে যেতে দাও।",
+    "ওর কক্ষটা ঠিকঠাক করে দাও।"
+   ],
+   "answer": "ওকে বসার জায়গা দাও।",
+   "explanation": "",
+   "source": "জাঃবিঃ (গ) ১১-১২, রাঃবিঃ ( J) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1073-244",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "স্বাধীনতা যুদ্ধে আমারও অংশ ছিল।",
+   "options": [
+    "I also took part in our freedom fighting.",
+    "I also had a part of our freedom fighting.",
+    "I also was a part of freedom fighting.",
+    "I also had taken part of our freedom fighting."
+   ],
+   "answer": "I also took part in our freedom fighting.",
+   "explanation": "",
+   "source": "হাঃবিঃপ্রঃবিঃ (C) ১১-১২, ইঃবিঃ (C) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1074-245",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "সে আনন্দে আত্মহারা হয়ে গেলো। Translation into English.",
+   "options": [
+    "He was exceedingly happy.",
+    "He was excited with joy.",
+    "His joy knew no bounds.",
+    "He was beside himself with joy."
+   ],
+   "answer": "He was beside himself with joy.",
+   "explanation": "",
+   "source": "চঃবিঃ ( C ৩ ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1074-246",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "ঝমঝম করে বৃষ্টি আসিল।",
+   "options": [
+    "The rain came down with torrents.",
+    "The rain came down in torrents.",
+    "The rain down of torrents.",
+    "The rain come down torrents."
+   ],
+   "answer": "The rain came down in torrents.",
+   "explanation": "",
+   "source": "কুঃবিঃ (কলা ও মানবিক স্কুল) ০৫-০৬, মাঃভাঃবিঃপ্রঃবিঃ (D) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1074-248",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The law is lax- এর বাংলা অনুবাদ-",
+   "options": [
+    "আইনটি শিথিল।",
+    "আইনটি পরম।",
+    "আইনটি দুর্বল।",
+    "আইনটি পালনীয়।"
+   ],
+   "answer": "আইনটি শিথিল।",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1074-249",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "I left no stone unturned. এর বাংলা--",
+   "options": [
+    "আমি কোনো পাথর সরাতে বাকি রাখিনি।",
+    "আমি কোনো পাথর পেছনে ফেলে রেখে আসিনি।",
+    "আমি চেষ্টার কোনো ত্র্রুটি করিনি।",
+    "আমি চেষ্টার ত্র্রুটি করেছি।"
+   ],
+   "answer": "আমি চেষ্টার কোনো ত্র্রুটি করিনি।",
+   "explanation": "",
+   "source": "অর্থ মন্ত্রণালয়ে অফিস সহকারী-১১, পাঃবিঃপ্রঃবিঃ (C- মানবিক) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1074-250",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "জাভেদ অগ্রিম বিল পরিশোধ করে।",
+   "options": [
+    "Javed ahead the time paid the bill.",
+    "Javed pays the bill before the time.",
+    "Javed paid bills before its time.",
+    "Javed pays the bill ahead of time."
+   ],
+   "answer": "Javed pays the bill ahead of time.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1074-252",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Translation into English: সে এসেছিল বন্ধুর বেশে।",
+   "options": [
+    "He came in the colour of a friend.",
+    "He came in the guise of a friend.",
+    "He came in the form of a friend.",
+    "He came in the view of a friend."
+   ],
+   "answer": "He came in the guise of a friend.",
+   "explanation": "",
+   "source": "শাঃবিঃপ্রঃবিঃ (B) ০৭-০৮, রাঃবিঃ ( ব্যবস্থাপনা ) ০৯-১০, নোঃবিঃপ্রঃবিঃ (C) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1074-254",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘He is out of luck’ এর সঠিক অনুবাদ কোনটি?",
+   "options": [
+    "তার কপাল পুড়েছে।",
+    "সে ভাগ্যের বাইরে।",
+    "তার পোড়া কপাল।",
+    "তার ভাগ্য দূরে।"
+   ],
+   "answer": "তার পোড়া কপাল।",
+   "explanation": "",
+   "source": "সরকারী মাধ্যমিক শিক্ষক-০১, ইঃবিঃ (H) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1074-256",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "the Bangla translation of “I can make neither head nor tail of it”",
+   "options": [
+    "আমি এ থেকে কিছুই বুঝলাম না।",
+    "আমি মাথা ও লেজ কোনোটিই দেখি না।",
+    "আমি মাথা আর লেজ এক করতে পারি না।",
+    "কোনোটিই নয়"
+   ],
+   "answer": "আমি এ থেকে কিছুই বুঝলাম না।",
+   "explanation": "",
+   "source": "সাইফার অফিসার-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1074-257",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The man is off his head. বাক্যটির বঙ্গানুবাদ-",
+   "options": [
+    "লোকটির সম্মান নষ্ট হয়েছে ।",
+    "লোকটির মাথা খারাপ হয়েছে।",
+    "লোকটির মাথায় কিছু নাই।",
+    "লোকটির মাথা কাটা গিয়েছে।"
+   ],
+   "answer": "লোকটির মাথা খারাপ হয়েছে।",
+   "explanation": "",
+   "source": "অগ্রণী ব্যাংক লি. ডসনিয়র অফিসার-১৭, বঃবিঃ (B) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1074-258",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "He has gone to dogs. সঠিক বঙ্গানুবাদ কোনটি?",
+   "options": [
+    "সে কুকুরের কাছে গেছে।",
+    "সে কুকুর খুব ভালোবাসে।",
+    "সে কুকুর নিয়ে গেছে।",
+    "সে গোল্লায় গেছে।"
+   ],
+   "answer": "সে গোল্লায় গেছে।",
+   "explanation": "",
+   "source": "মাধ্য: সহ: শিক্ষক-০১, প্রাথ: প্রধান শিক্ষক-০২, জাঃবিঃ (K) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1075-260",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘গরীবেরা দিন আনে দিন খায়’ Correct translation is-",
+   "options": [
+    "The poor live from hand to mouth.",
+    "The poor lives from hand to mouth.",
+    "The poor lives on hand to mouth.",
+    "The poor people purchase and eat day today ."
+   ],
+   "answer": "The poor live from hand to mouth.",
+   "explanation": "",
+   "source": "রাঃবিঃ ( D- বাণিজ্য) ১১-১২, ইঃবিঃ (C) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1075-261",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "সে দিন এনে দিন খায়।",
+   "options": [
+    "He lives from hand to mouth.",
+    "He lives by hand to mouth.",
+    "He lives day by day.",
+    "He eats day by day."
+   ],
+   "answer": "He lives from hand to mouth.",
+   "explanation": "",
+   "source": "৭ম শিক্ষক নিবন্ধন-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1075-262",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "He lives from hand to mouth.",
+   "options": [
+    "সে রোজগারের উপর খায়।",
+    "সে কষ্ট করে খায়।",
+    "সে হাতে রোজগার করে, মুখে খায়।",
+    "সে দিন আনে দিন খায়।"
+   ],
+   "answer": "সে দিন আনে দিন খায়।",
+   "explanation": "",
+   "source": "খাদ্য অধিদপ্তরের নিয়োগ পরীক্ষা-০৯, ১২তম শিক্ষক নিবন্ধন (২) -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1075-265",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Choose the right Bangla translation of “He came off with flying colours”",
+   "options": [
+    "তিনি গৌরবময় সাফল্য অর্জন করেন।",
+    "তিনি উড়ন্ত রং নিয়ে এসেছিলেন।",
+    "তিনি রং ছিটাতে এসেছিলেন।",
+    "তিনি বিজয়ের গৌরব নিয়ে এসেছিলেন।"
+   ],
+   "answer": "তিনি গৌরবময় সাফল্য অর্জন করেন।",
+   "explanation": "",
+   "source": "৭ম,প্রভাষক নিবন্ধন-১১, প্রাক-প্রাথমিক সহকারী শিক্ষক (কুষ্টিয়া, খুলনা....) - ১৫, ইঃবিঃ (F) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1075-266",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The man is in great trouble.",
+   "options": [
+    "লোকটা মহা সঙ্কটে পড়েছে।",
+    "লোকটা বিপদে পড়েছে।",
+    "লোকটা সমস্যায় পড়েয়ে।",
+    "লোকটা খুবই অসহায়।"
+   ],
+   "answer": "লোকটা মহা সঙ্কটে পড়েছে।",
+   "explanation": "",
+   "source": "বিশেষ শিক্ষক নিবন্ধন-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1075-267",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "বাংলাদেশ দিনে দিনে উন্নতি করুক।",
+   "options": [
+    "Bangladesh is prospering day by day.",
+    "Bangladesh is developing day by day.",
+    "May Bangladesh succeed day by day.",
+    "May Bangladesh prosper day by day."
+   ],
+   "answer": "May Bangladesh prosper day by day.",
+   "explanation": "",
+   "source": "বিশেষ শিক্ষক নিবন্ধন-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1075-268",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "চরিত্র জীবনের মুঁকুট।",
+   "options": [
+    "Character is the crown of life.",
+    "Character is the goal of life.",
+    "Character is the result of life.",
+    "Character is the motte of life."
+   ],
+   "answer": "Character is the crown of life.",
+   "explanation": "",
+   "source": "বিশেষ শিক্ষক নিবন্ধন-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1075-269",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "দয়া একটি মহৎ গুণ।",
+   "options": [
+    "Kindness is a great virtue.",
+    "Kindness is a real virtue.",
+    "Kindness is a brave virtue.",
+    "Kindness is a unique virtue."
+   ],
+   "answer": "Kindness is a great virtue.",
+   "explanation": "",
+   "source": "বিশেষ শিক্ষক নিবন্ধন-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1075-270",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "To keep up appearances. কথাটির বাংলা বঙ্গানুবাদ",
+   "options": [
+    "বাইরের ঠঁাট বজায় রাখ",
+    "আবির্ভূত হওয়া",
+    "উপস্থিতি বজায় রাখা",
+    "নিজেকে দেখানো"
+   ],
+   "answer": "বাইরের ঠঁাট বজায় রাখ",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B- বাংলা অংশ) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1075-273",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "It is drizzling- বাংলা অনুবাদ-",
+   "options": [
+    "মূষলধারে",
+    "টিপ টিপ করে।",
+    "ঝড়ের সঙ্গে",
+    "একটানা"
+   ],
+   "answer": "টিপ টিপ করে।",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1076-274",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘The leader gave a telling speech’ এর সঠিক অনুবাদ ---",
+   "options": [
+    "নেতা জ্বালাময়ী বক্তৃতা দিলেন।",
+    "নেতা অসাদারণ বক্তৃতা দিলেন। telling – কার্যকর",
+    "নেতা মারাত্মক বক্তৃতা দিলেন।",
+    "নেতা কার্যকর বক্তৃতা দিলেন।"
+   ],
+   "answer": "নেতা কার্যকর বক্তৃতা দিলেন।",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ৯৯-০০ , জাঃবিঃ (C-৩) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1076-275",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘He saw himself the next leader’ বাক্যটির বঙ্গানুবাদ ---",
+   "options": [
+    "সে নিজেকে পরবর্তী নেতা হিসেবে ভাবল।",
+    "সে নিজেকে পরবর্তী নেতা রূপে গ্রহণ করল।",
+    "সে পরবর্তী নেতা গ্রহন করল।",
+    "সে তাকে পরবর্তী নেতা মনে করল।"
+   ],
+   "answer": "সে নিজেকে পরবর্তী নেতা হিসেবে ভাবল।",
+   "explanation": "",
+   "source": "জঃবিঃ (B- বাংলা অংশ) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1076-276",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘He was no business to say that’ বাক্যটির যথাযথ বঙ্গানুবাদ--",
+   "options": [
+    "সেটি বলার কোন অধিকার তার নেই।",
+    "সেটি বলার কোন অবস্থা তার নেই।",
+    "সেটি বলার কোন ক্ষমতা তার নেই।",
+    "ঐ ব্যবসা করার কথা তার নয়।"
+   ],
+   "answer": "সেটি বলার কোন অধিকার তার নেই।",
+   "explanation": "",
+   "source": "জঃবিঃ (C- বাংলা অংশ) ০৭-০৮, জাঃকঃকাঃনঃইঃবিঃ (E) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1076-277",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The situation has come to a head- এর অর্থ",
+   "options": [
+    "পরিস্থিতির উন্নতি ঘটেছে।",
+    "পরিস্থিতির অবনতি ঘটেছে।",
+    "পরিস্থিতির চরম অবস্থায় পেঁৗছেছে।",
+    "পরিস্থিতি পূর্বের তুলনায় ভালো।"
+   ],
+   "answer": "পরিস্থিতির চরম অবস্থায় পেঁৗছেছে।",
+   "explanation": "",
+   "source": "জঃবিঃ (B- বাংলা অংশ) ১০-১১, NU ( মানবিক) ০৯-১০ , ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1076-279",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "I cannot spare a moment. Appropriate translation is-",
+   "options": [
+    "আমি এক মুহূর্ত ব্যয় করতে পারি না",
+    "আমার মুহর্তেও ছাড় নেই।",
+    "আমার তিলমাত্র সময় নাই।",
+    "আমার এক তিল সময় ছিল না।"
+   ],
+   "answer": "আমার তিলমাত্র সময় নাই।",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B- বাংলা অংশ) ১১-১২, পল্লী বিদু্যতায়ন বোর্ড সহকারী সচিব-১৩, রাঃবিঃ (E- জোর) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1076-281",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "সে হাড়ে হাড়ে দুষ্টু।",
+   "options": [
+    "He is rogue ( রৌগ) in bones.",
+    "He is a rogue to the backbone.",
+    "He is a rogue through bones.",
+    "He is rogue from bone to bone."
+   ],
+   "answer": "He is a rogue to the backbone.",
+   "explanation": "",
+   "source": "ইঃবিঃ (G) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1076-283",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "He is hard nut to crack. বাক্যটির সটিক বাংলা অনুবাদ",
+   "options": [
+    "তিনি হলেন শক্ত বাদাম যা ভাঙ্গা যায় না।",
+    "তিনি ভেঙ্গে লোক নন।",
+    "তিনি কঠিন লোক।",
+    "তিনি ভাঙবেন তবু মচকাবেন না।"
+   ],
+   "answer": "তিনি কঠিন লোক।",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B- বাংলা অংশ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1076-285",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "You should accept this job to cut your teeth on. এ বাক্যের বঙ্গানুবাদ কোনটি?",
+   "options": [
+    "খেয়ে-পরে বঁাচার জন্য তোমার চাকরিটি নেওয়া উচিত।",
+    "অভিজ্ঞতা লাভের জন্য তোমার চাকরিটি নেওয়া উচিত।",
+    "সম্মান বঁাচানে ার জন্য তোমার চাকরিটি নেওয়া উচিত।",
+    "উন্নতির জন্য তোমার চাকরিটি নেওয়া উচিত।"
+   ],
+   "answer": "অভিজ্ঞতা লাভের জন্য তোমার চাকরিটি নেওয়া উচিত।",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B- বাংলা অংশ) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1077-287",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘Round the clock’ এর সঠিক অর্থ হচ্ছে--",
+   "options": [
+    "গোলাকৃতি",
+    "ঘড়ি",
+    "সঠিক",
+    "পদার্থ"
+   ],
+   "answer": "গোলাকৃতি",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) A সমস্ত দিন B সব সময় ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1077-289",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘Friends and foes’ means-",
+   "options": [
+    "বন্ধুগণ",
+    "শত্র্রু-মিত্র",
+    "মিত্র-শত্র্রু",
+    "বন্ধুবর"
+   ],
+   "answer": "শত্র্রু-মিত্র",
+   "explanation": "",
+   "source": "রাঃবিঃ (E- জোড়) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1077-293",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘What is he like?’ what is its translation?",
+   "options": [
+    "তিনি কী?",
+    "তিনি কী পছন্দ করেন?",
+    "তিনি কীসের মতো?",
+    "তিনি কেমন লোক?"
+   ],
+   "answer": "তিনি কেমন লোক?",
+   "explanation": "What does he like? এই বাক্যের বাংলা হলো: তিনি কী পছন্দ করেন?",
+   "source": "বঃবিঃ (C) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1077-294",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "What is he? - এর বাংলা অনুবাদ কোনটি?",
+   "options": [
+    "তিনি কি?",
+    "তিনি কি হন?",
+    "তিনি কী করেন?",
+    "কোনটই নয়"
+   ],
+   "answer": "তিনি কী করেন?",
+   "explanation": "",
+   "source": "বঃবিঃ (D) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1077-295",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "তার পেশা কি? এর সঠিক English কি?",
+   "options": [
+    "What is his position.",
+    "What is his capacity?",
+    "What does he does?",
+    "What is he?"
+   ],
+   "answer": "What is he?",
+   "explanation": "",
+   "source": "Medical ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1077-296",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "অবাক কাজ। এর ইংরেজি---",
+   "options": [
+    "The wonderful work.",
+    "The beautiful work.",
+    "The work wonderful.",
+    "What is strange?"
+   ],
+   "answer": "The wonderful work.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী র্শিক্ষক (৩য় - ধাপ) - ১৯, সেট নম্বর: ৩৬৯৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1077-290",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘Odds and ends’ এর অর্থ কোনটি?",
+   "options": [
+    "এটা সেটা",
+    "মাঝে মাঝে",
+    "সতর্ক",
+    "কারণে"
+   ],
+   "answer": "এটা সেটা",
+   "explanation": "",
+   "source": "রাঃবিঃ ( সমাজবিজ্ঞান) ০৯-১০, জাঃবিঃ (A) ১৩-১৪, বেঃরোঃবিঃ (B) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1077-291",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘Ecstasy of happiness’ এর অর্থ-",
+   "options": [
+    "আনন্দাশ্র্রু",
+    "পরমানন্দ",
+    "আনন্দময়ী",
+    "আনন্দিত"
+   ],
+   "answer": "পরমানন্দ",
+   "explanation": "",
+   "source": "রাঃবিঃ (E- বিজোড়) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1077-292",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘Veracious’ means-",
+   "options": [
+    "সত্যবাদী",
+    "পেটুক",
+    "সত্য",
+    "ধার্মিক"
+   ],
+   "answer": "সত্যবাদী",
+   "explanation": "veracious- সত্যবাদী; voracious- পেটুক, সর্বগ্রাসী, অত্যন্ত ক্ষুধার্ত।",
+   "source": "রাঃবিঃ ( বিজোড়) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1077-298",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "সময় শেষ হয়েছে।",
+   "options": [
+    "The time is over.",
+    "Time is over.",
+    "Time is end.",
+    "The time end."
+   ],
+   "answer": "Time is over.",
+   "explanation": "",
+   "source": "রাবি (মার্কেটিং) ০৪-০৫, বেঃরোঃবিঃ (B) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1077-299",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘ যেতে পারি কিন্তু কেন যাব’ - Translate into English.",
+   "options": [
+    "I can go, but why I should go.",
+    "I can go, but why I will go.",
+    "I can go, but why I shall go.",
+    "I can go, but why do I."
+   ],
+   "answer": "I can go, but why do I.",
+   "explanation": "",
+   "source": "রাঃবিঃ ( A-Even) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1078-300",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমার ঘড়িতে এখন দশটা বাজতে দশ মিনিট বাকি।",
+   "options": [
+    "It is ten minutes to ten in my watch.",
+    "It is tem minutes part past ten in my watch.",
+    "It is ten minutes to ten by my watch.",
+    "It is ten minutes to ten according to my watch."
+   ],
+   "answer": "It is ten minutes to ten by my watch.",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ১৮-১৯ এফ ইউনিট",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1079-303",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "অন্ধজনে দেহে আলো। Translate into English.",
+   "options": [
+    "The body of her blind gives light.",
+    "The blind holds the light.",
+    "Give light to the body of the blind.",
+    "Give light to the blind."
+   ],
+   "answer": "Give light to the blind.",
+   "explanation": "",
+   "source": "রাঃবিঃ ( A-Even) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1079-304",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Every man is for himself’- এর বাংলা কি?",
+   "options": [
+    "ইচ্ছা থাকলে উপায় হয়",
+    "চাচা আপন জান বঁাচা",
+    "প্রত্যেক আমরা পরের তরে",
+    "সবার উপরে মানুষ সত্য"
+   ],
+   "answer": "চাচা আপন জান বঁাচা",
+   "explanation": "",
+   "source": "NSI (AD & others) ০৮ Oct ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1079-306",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "’বোবার শত্রু নেই’",
+   "options": [
+    "Deaf has no enemy.",
+    "Closed mouth catches no fly.",
+    "Clear moon, frost soon.",
+    "Barking dogs seldom bite."
+   ],
+   "answer": "Closed mouth catches no fly.",
+   "explanation": "",
+   "source": "খুঃবিঃ (সমাজবিজ্ঞান স্কুল) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1079-312",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "ক্ষুধার রাজ্যে পৃথিবী গদ্যময়। এর ইংরেজী অনুবাদ করুন-",
+   "options": [
+    "The",
+    "world",
+    "is",
+    "hungry."
+   ],
+   "answer": "world",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1079-307",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Greek meets a Greek. এই বাক্যটির ঠিক বাংলা অনুবাদ-",
+   "options": [
+    "গ্রামবাসীর দেখা মেলে গ্রীসে।",
+    "চতুর কাছে চতুরালী।",
+    "গ্রীক দেশে গ্রীসবাসির দেখা পায়।",
+    "চতুর লোকের সঙ্গে দেখা মেলে গ্রিসে।"
+   ],
+   "answer": "চতুর কাছে চতুরালী।",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1079-308",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Forgiveness is divine. এর বাংলা অনুবাদ-",
+   "options": [
+    "ক্ষমা মহৎ",
+    "ক্ষমা স্বগীর্য়",
+    "ক্ষমা মহত্ত্বের",
+    "ক্ষমা পূণ্যে"
+   ],
+   "answer": "ক্ষমা স্বগীর্য়",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1079-310",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "ভাই ভাই ঠঁাই ঠঁাই।",
+   "options": [
+    "Brothers part.",
+    "Brothers will part.",
+    "Brothers will be part.",
+    "Brothers have parted."
+   ],
+   "answer": "Brothers will part.",
+   "explanation": "",
+   "source": "খুবিঃ ( সমাজবিজ্ঞান স্কুল) ০৮-০৯, ১১তম শিক্ষক নিবন্ধণ (স্কুল/সমগর্যায় ২) -১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1079-313",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "’এমন দেশটি কোথাও খঁুজে পাবে নাকো তুমি’ -এর ইংরেজি অনুবাদ কর-",
+   "options": [
+    "You will find such a country nowhere.",
+    "Now here you will find such a country.",
+    "Nowhere will you find such a country.",
+    "You will find a country like this nowhere."
+   ],
+   "answer": "Nowhere will you find such a country.",
+   "explanation": "",
+   "source": "১৫তম শিক্ষক নিবন্ধন- ১৯, খুবিঃ ( মানবিক স্কুল) ০৯-১০ , ইঃবিঃ (F) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1079-314",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The translation of ‘ দুঃখের প্রয়োজনীয়তা মধুর’",
+   "options": [
+    "Sweet are the uses of adversity.",
+    "Sweet is the uses of adversity.",
+    "Sweet uses of adversity",
+    "Sweet do not use the adversity."
+   ],
+   "answer": "Sweet are the uses of adversity.",
+   "explanation": "",
+   "source": "চঃবিঃ (E) ১৩-১৪, ১৪তম শিক্ষক নিবন্ধণ (স্কুল পর্যায়-২) -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1080-316",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "ডাক্তার রোগীটির নাড়ী দেখলেন।",
+   "options": [
+    "The doctor saw the pulse of the patient.",
+    "The doctor felt the pulse of the patient.",
+    "The doctor feels the pulse of the patient.",
+    "The doctor has seen the pulse of the patient."
+   ],
+   "answer": "The doctor felt the pulse of the patient.",
+   "explanation": "",
+   "source": "৬ষ্ঠ শিক্ষক নিবন্ধন-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1080-317",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Translate into English: তার কোনো জোরালো রাজনৈতিক আদর্শ নেই।",
+   "options": [
+    "He has no political axe to grind.",
+    "He has no political will to move on.",
+    "He has no political idol to follow.",
+    "He rain came down in torrent."
+   ],
+   "answer": "He has no political will to move on.",
+   "explanation": "",
+   "source": "BB Asst. Director ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1080-318",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "কতই না বিস্ময়কর মানুষের জীবন!",
+   "options": [
+    "How strange man’s life was!",
+    "How strange man’s life is!",
+    "What an wonder man’s life is!",
+    "How wonderful a man’s life!"
+   ],
+   "answer": "How strange man’s life is!",
+   "explanation": "",
+   "source": "১১ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল/সমপর্যায়-২)-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1080-319",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The correct English of- দেখতে পেলেই বিশ্বাস হয়। is-:",
+   "options": [
+    "Seeing is believing.",
+    "To see is to believe.",
+    "If you see you will believe.",
+    "Believe depends in fact."
+   ],
+   "answer": "Seeing is believing.",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ২০১৮-১৯ অধিভুক্ত ৭ কলেজ (বিজ্ঞান অনুষদ)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1080-320",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The correct translation “I am sick of him” is-",
+   "options": [
+    "আমি তার কারণে অসুস্থ ।",
+    "সে আমকে রোগাগ্রস্ত করে দিয়েছে।",
+    "তাকে আমার অসহ্য লাগে।",
+    "সে যে অসুস্থ আমি তা জানি।"
+   ],
+   "answer": "তাকে আমার অসহ্য লাগে।",
+   "explanation": "",
+   "source": "রাঃবিঃ (E-Odd) ১৪-১৫, জাঃবিঃ (C) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1081-328",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "মানুষ বায়ু ছাড়া বঁাচতে পারে না। কোনটি সঠিক অনুবাদ?",
+   "options": [
+    "Man do not live without air.",
+    "Man is not without air.",
+    "Man cannot live without air.",
+    "Man dies not live without air."
+   ],
+   "answer": "Man cannot live without air.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1081-329",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "এই গৃহটি ভাড়া দেওয়া হইবে (Translate into English):",
+   "options": [
+    "This house is to let.",
+    "The house is for let.",
+    "This house is to be let.",
+    "This house is meant for let."
+   ],
+   "answer": "This house is to let.",
+   "explanation": "",
+   "source": "মাঃভাঃবিঃপ্রঃবিঃ ( B) ১২-১৩, ৬ষ্ঠ শিক্ষক নিবন্ধন-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1081-330",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Which of the correct translation of- আমি তাকে জিজ্ঞোস করলাম সে আমাকে চিনে কিনা।",
+   "options": [
+    "I asked him if he had known me.",
+    "I told him if he had know me.",
+    "I said to him if he know me.",
+    "I asked him if he had knows me."
+   ],
+   "answer": "I asked him if he had known me.",
+   "explanation": "",
+   "source": "Medical. ৯৭-৯৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1081-331",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“বইটি পোকায় কেটেছে।” এই বাক্যটির শুদ্ধ ইংরেজী অনুবাদ-",
+   "options": [
+    "The moths have damaged the book.",
+    "The insects have destroyed the book.",
+    "The insects have eaten the book.",
+    "Moths have eaten into the book."
+   ],
+   "answer": "Moths have eaten into the book.",
+   "explanation": "",
+   "source": "Medical ৯৯-০০, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ( E ) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1081-332",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Which is the correct “তার দুঃখের সীমা নেই।”",
+   "options": [
+    "His sorrows knows no bounds.",
+    "His sorrows knew no hounds.",
+    "His sorrow knows no bounds.",
+    "His sorrow know no bounds."
+   ],
+   "answer": "His sorrow knows no bounds.",
+   "explanation": "",
+   "source": "মাঃভাঃবিঃপ্রঃবিঃ (D) ১৬-১৭, Medical.-৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1081-333",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "“The rose is fragrant flower”- এর সঠিক বাংলা অনুবাদ কোনটি?",
+   "options": [
+    "ে গালাপ নয়ন নন্দন ফুল।",
+    "ে গালাপ কমনীয় ফুল ।",
+    "ে গালাপ সুগন্ধি ফুল।",
+    "ে গালাপ সুন্দর ও আকর্ষণীয় ফুল।"
+   ],
+   "answer": "ে গালাপ সুগন্ধি ফুল।",
+   "explanation": "",
+   "source": "Bangldesh Bank-০৬, রাঃবিঃ (A ৩ - Even ) ১২-১৩, কুঃবিঃ (C) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1081-334",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "হায়! তার মা আজ জীবিত নেই- এর ইংরেজি কোনটি?",
+   "options": [
+    "Alas! His mother is no more today.",
+    "Ah! His mother is dead.",
+    "Alas! His mother has dead.",
+    "Alas! His mother has lost her life."
+   ],
+   "answer": "Alas! His mother is no more today.",
+   "explanation": "",
+   "source": "১৩তম শিক্ষক নিবন্ধন (স্কুল/সমপর্যায়-২) ২০১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1081-335",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "সরবরাহ কমে গেল-এর ইংরেজী কোনটি?",
+   "options": [
+    "Supplies are out of order.",
+    "Supplies were low.",
+    "Supplies ran low.",
+    "Supplies are low."
+   ],
+   "answer": "Supplies ran low.",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1081-336",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "সে হঁাপাতে হঁাপাতে এখানে আসল।",
+   "options": [
+    "He has come here exhausted.",
+    "He had come here running.",
+    "He came here hurriedly.",
+    "He came here panting."
+   ],
+   "answer": "He came here panting.",
+   "explanation": "panting- হঁাপাতে হঁাপাতে। panting- এর ব্যবহার অনুযায়ী (ঘ) অপশনের বাক্যটি সঠিক।",
+   "source": "১৪ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) ২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1081-337",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "ট্রেনটি ঢাকা যাবে।",
+   "options": [
+    "The train is going to Dhaka.",
+    "The train is bound for Dhaka .",
+    "The train is leaving for Dhaka.",
+    "The train will go to Dhaka."
+   ],
+   "answer": "The train is bound for Dhaka .",
+   "explanation": "Bound for- কোথাও বা কোনো দিকে যেতে প্রস্তুত। সঠিক উত্তর (খ)",
+   "source": "১৩তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়)-১৬, ১টি বাড়ী ১টি খামার প্রকল্পের উপজেলা সমন্বয়কারী-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1081-338",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The shirt is -----.",
+   "options": [
+    "After my taste.",
+    "Before my tease.",
+    "After one`s taste.",
+    "According to my taste."
+   ],
+   "answer": "After my taste.",
+   "explanation": "The shirt is after my taste- মানে জামাটি আমার পছন্দ বা প্রিয়। ~ 1073 ~ 01740- 073569",
+   "source": "১৩ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) ২০১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1082-339",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমার মানিকগগঞ্জ যাবার কথা ছিল।",
+   "options": [
+    "I was to go to Manikganj.",
+    "I am to go to Manikganj.",
+    "I have to go to Manikganj.",
+    "I need to go to Manikganj."
+   ],
+   "answer": "I was to go to Manikganj.",
+   "explanation": "আমরা মানকিগঞ্জ যাবার কথা ছিলো- বাক্যটির সঠিক অনুবাদ - I was supposed to go to anikganj. তবে এই translation - টি না থাকায় অপশন ( a ) উত্তর করা হলো।",
+   "source": "১৩ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) ২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1082-341",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "কেটলিতে পানি টগ্ বগ্ করছে।",
+   "options": [
+    "The water is simmering in the kettle.",
+    "The water is boiling in the kettle.",
+    "The water is rising high in the kettle.",
+    "The kettle is over flowing."
+   ],
+   "answer": "The water is simmering in the kettle.",
+   "explanation": "simmer ( v) অর্থ টগ্ বগ্ করে ফোটা বা সিদ্ধ হওয়া। সঠিক উত্তর (ক)",
+   "source": "১৩ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) ২০১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1082-342",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "সে আমার আপন ভাই- এর ইংরেজী কি?",
+   "options": [
+    "He is my brother.",
+    "He is my step brother.",
+    "He is my elder brother.",
+    "He is my own brother."
+   ],
+   "answer": "He is my brother.",
+   "explanation": "",
+   "source": "১২ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) ২০১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1082-343",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "আমার লিখিবার কলম নাই- এর ইংরেজী কি?",
+   "options": [
+    "I have no pen to write.",
+    "I have no written pen.",
+    "I have no pen to write with.",
+    "I have no pen for writing."
+   ],
+   "answer": "I have no pen to write with.",
+   "explanation": "লিখিবার কলম/লেখার জন্য কলম ইত্যাদির সঠিক ইংরেজী হচ্ছে ‘pen to write with’",
+   "source": "১২ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) ২০১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1082-344",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "মেয়েটি চা অপেক্ষা দুধ বেশি পছন্দ করে।",
+   "options": [
+    "The girl likes milk more than tea.",
+    "The girl prefers milk to tea.",
+    "The girl prefers milk than tea.",
+    "The girl prefers tea to milk."
+   ],
+   "answer": "The girl prefers milk to tea.",
+   "explanation": "একটি জিনিসের তুলনায় অপর কোনো জিনিস পছন্দ করা বোঝাতে prefer শব্দ ব্যবহৃত হয় এবং এক্ষেত্রে than – এর পরিবর্তে to ব্যবহৃত হয় । সঠিক উত্তর (খ)।",
+   "source": "১৩ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) ২০১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1082-346",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "শিশুটি কাঁদতে কাঁদতে আমার কাছে এলো।",
+   "options": [
+    "The child comes to me run.",
+    "The child came to me running.",
+    "The child came to me crying.",
+    "The child came to me cy."
+   ],
+   "answer": "The child came to me crying.",
+   "explanation": "",
+   "source": "১১ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল/সমপর্যায়-২) ২০১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1082-347",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "দাঁড়াও, আমি আসছি।",
+   "options": [
+    "Stand, I come now.",
+    "Wait, I am coming now.",
+    "Keep standing, I am coming.",
+    "Stand here, I am coming."
+   ],
+   "answer": "Wait, I am coming now.",
+   "explanation": "",
+   "source": "১১ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল/সমপর্যায়) ২০১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1082-348",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "We mean business. বাক্যেটির যথার্থ অনুবাদ-",
+   "options": [
+    "আমরা ব্যবসা বুঝিয়ে থাকি।",
+    "আমরা আসলেই কাজ করি।",
+    "আমরা কাজ নিয়ে থাকি।",
+    "আমরা ব্যবসা বুঝি।"
+   ],
+   "answer": "আমরা কাজ নিয়ে থাকি।",
+   "explanation": "",
+   "source": "প্রধানমন্ত্রীর কাযার্লয়ে প্রশাসনিক কর্মকতার্-০৪, DPE- এর সহকারী লাইব্রেরী কাম ক্যাটালগার, উচ্চমান সহকারী কাম হিসাবরক্ষক-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1082-349",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "This collar is too limp- এর অর্থ কি?",
+   "options": [
+    "এই কলারটি বড্ড শক্ত।",
+    "এই কলারটি বড্ড খসখসে।",
+    "এই কলারটি বড্ড নরম।",
+    "এই কলারটি বড্ড দৃঢ়।"
+   ],
+   "answer": "এই কলারটি বড্ড নরম।",
+   "explanation": "",
+   "source": "১০ম শিক্ষক নিবন্ধন (২য় পর্যায়) -১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1083-351",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘But a mother’s love endures through all’-correct Bengali translation is-",
+   "options": [
+    "কিন্তু মায়ের ভালোবাসা সবার জন্য",
+    "কিন্তু মা সবার স্নেহে বেঁচে থাকে",
+    "কিন্তু মায়ের স্নেহ সবার ওপর টিকে থাকে",
+    "কিন্তু সবকিছুর মধ্যে মায়ের স্নেহ টিকে থাকে।"
+   ],
+   "answer": "কিন্তু সবকিছুর মধ্যে মায়ের স্নেহ টিকে থাকে।",
+   "explanation": "",
+   "source": "শ্রম ও কর্মসংস্থান মন্ত্রণা: অধীনে মেডি: অফিসার-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1083-352",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "I cannot stand rich dishes.",
+   "options": [
+    "আমি গরম থালার পাশে দাঁড়াতে পারি না।",
+    "গুরুপাক আমার সহ্য হয় না।",
+    "দামি থালার পাশে আমি দাঁড়াতে পারি না।",
+    "গুরুপাক খাবারে আমার আগ্রহ নেই।"
+   ],
+   "answer": "গুরুপাক আমার সহ্য হয় না।",
+   "explanation": "rich dishes এর অর্থ গুরুপাক, যে খাবারে প্রচুর oil, butter, eggs, cream ইত্যাদি থাকে; stand- সহ্য করা।",
+   "source": "৬ষ্ঠ শিক্ষক নিবন্ধন-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1083-353",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The translation of ‘ আমি করি না” is-",
+   "options": [
+    "I do not.",
+    "Do I not.",
+    "I do not do.",
+    "Do I not do."
+   ],
+   "answer": "I do not do.",
+   "explanation": "",
+   "source": "খুবিঃ ( জীববিজ্ঞান স্কুল) ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1083-354",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘ পঁাচ টাকা হলেই চলবে’- এই বাক্যটির সঠিক ইংরেজী অনুবাদ কোনটি?",
+   "options": [
+    "Five taka is enough.",
+    "Five taka is sufficient.",
+    "Five taka will do.",
+    "Five taka will meet the demand."
+   ],
+   "answer": "Five taka will do.",
+   "explanation": "",
+   "source": "যুব উন্নয়ন অধিদপ্তরের সহকারী পরিচালক-৯৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1083-356",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "তার হাতের লেখা কঁাচা । -এই বাক্যটির কোন অনুবাদটি শুদ্ধ?",
+   "options": [
+    "He is not a set hand in writing.",
+    "He does not write well.",
+    "His hand writing is bad.",
+    "His hand writing is raw."
+   ],
+   "answer": "His hand writing is bad.",
+   "explanation": "",
+   "source": "হিসাবরক্ষক কর্মকর্তা-৯৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1083-357",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "‘The ship was scuttled’ কথাটির অর্থ হলো-",
+   "options": [
+    "জাহাজটিতে আগুন লাগানো হলো।",
+    "জাহাজটি ডুবানো হলো।",
+    "জাহাজটি মেরামত করা হলো।",
+    "জাহাহটিতে বোমা নিক্ষেপ করা হলো।"
+   ],
+   "answer": "জাহাজটি ডুবানো হলো।",
+   "explanation": "",
+   "source": "প্রতিরক্ষা মন্ত্রণালয়ের সাইফার অফিসার-৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1083-358",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Choose the correct translation: “আমি আম পছন্দ করি”",
+   "options": [
+    "I like mango.",
+    "I would like amango.",
+    "I like mangoes.",
+    "I like the mango."
+   ],
+   "answer": "I like mangoes.",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ০৮-০৯ , (A) ১১-১২, জঃবিঃ (A) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1083-359",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "মোস্তারীরা চার বোন।",
+   "options": [
+    "Mostari has four sisters",
+    "Montu has two brothers.",
+    "Mostari has three sisters.",
+    "Mostaris have four sisters."
+   ],
+   "answer": "Mostari has three sisters.",
+   "explanation": "",
+   "source": "৮ম শিক্ষক নিবন্ধন-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1083-360",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "Water has no colour of its own. - সঠিক ইংরেজি অনুবাদ কোনটি",
+   "options": [
+    "নিজস্ব",
+    "কোনো",
+    "রং",
+    "নেই।"
+   ],
+   "answer": "কোনো",
+   "explanation": "",
+   "source": "খাদ্য পরিদর্শক-৯৬, ০০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch63-1083-362",
+   "subject": "English Language & Literature",
+   "topic": "Translations",
+   "question": "The fire is out. বাক্যটির সঠিক অনুবাদ-",
+   "options": [
+    "আগুন ছড়িয়ে পড়েছে।",
+    "আগুন নিভে গেছে।",
+    "আগুন এখন বাইরে।",
+    "বাইরে আগুন।"
+   ],
+   "answer": "আগুন নিভে গেছে।",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (C- বাংলা অংশ) ১১-১২, ১৪তম শিক্ষক নিবন্ধন-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭৫",
+   "confidence": "high"
+  }
+ ]
+}

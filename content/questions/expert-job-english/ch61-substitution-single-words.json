@@ -1,0 +1,4700 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch61",
+ "questions": [
+  {
+   "id": "expert-ch61-0990-01",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A “pilgrim” is a person who undertakes a journey to a -",
+   "options": [
+    "Holy place",
+    "New country",
+    "Mosque",
+    "Bazar"
+   ],
+   "answer": "Holy place",
+   "explanation": "",
+   "source": "১৬, ২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮২",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch61-0990-05",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who believes that laws and governments are not necessary is known as- ( যে ব্যক্তি আইন ও সরকারের প্রয়োজন নেই বলে বিশ্বাস করে সে একজন নৈরাজ্যবাদী হিসেবে পরিচিত )",
+   "options": [
+    "a militant",
+    "an anarchist",
+    "a terrorist",
+    "an extremist"
+   ],
+   "answer": "an anarchist",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮২",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-ch61-0990-06",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "When we want to mean a government by the richest class we use the term---",
+   "options": [
+    "Oligarchy",
+    "plutocracy (ধনতন্ত্র)",
+    "autocracy",
+    "Aristocracy"
+   ],
+   "answer": "plutocracy (ধনতন্ত্র)",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮২",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-ch61-0990-07",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Omnivorous” means-",
+   "options": [
+    "eating all types of food",
+    "eating only fruits",
+    "eating only meat",
+    "eating grass and plants only"
+   ],
+   "answer": "eating all types of food",
+   "explanation": "",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮২",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-ch61-0990-08",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "If a person cannot stop taking drugs, he or she is ------.",
+   "options": [
+    "attached to them",
+    "committed to them",
+    "addicted to them",
+    "devoted to them"
+   ],
+   "answer": "addicted to them",
+   "explanation": "",
+   "source": "৩৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮২",
+   "confidence": "high",
+   "bcs": 33
+  },
+  {
+   "id": "expert-ch61-0990-09",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Geriatrics is the branch of medicine concerned with the diseases and care of-",
+   "options": [
+    "newly-weds",
+    "old women",
+    "newborn babies",
+    "old people"
+   ],
+   "answer": "old people",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস (বিশেষ)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0990-10",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Climate is a --- of the environment.",
+   "options": [
+    "state",
+    "situation",
+    "rank",
+    "size"
+   ],
+   "answer": "state",
+   "explanation": "",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮২",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch61-0991-14",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A formal composition or speech expressing high praise of somebody-",
+   "options": [
+    "elegy (শোকগাথা)",
+    "situation",
+    "rank",
+    "size"
+   ],
+   "answer": "elegy (শোকগাথা)",
+   "explanation": "",
+   "source": "৩১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৩",
+   "confidence": "high",
+   "bcs": 31
+  },
+  {
+   "id": "expert-ch61-0991-15",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Time after twilight and before night-",
+   "options": [
+    "Evening",
+    "Dawn",
+    "Dusk ( গোধূলি )",
+    "Eclipse"
+   ],
+   "answer": "Dusk ( গোধূলি )",
+   "explanation": "A Evening- সন্ধ্যা; B Dawn- ভোর; C Dusk ( গোধূলি ); D Eclipse- অন্ধকার",
+   "source": "৩০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৩",
+   "confidence": "high",
+   "bcs": 30
+  },
+  {
+   "id": "expert-ch61-0991-17",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word ‘electorate’ means -",
+   "options": [
+    "election office",
+    "a body of voters",
+    "many elections",
+    "candidates"
+   ],
+   "answer": "a body of voters",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৩",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch61-0991-18",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A fantasy is- ( কল্পনা/কাল্পনিক )",
+   "options": [
+    "a funny film",
+    "a history record",
+    "an imaginary story",
+    "a real-life event"
+   ],
+   "answer": "an imaginary story",
+   "explanation": "",
+   "source": "১৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৩",
+   "confidence": "high",
+   "bcs": 16
+  },
+  {
+   "id": "expert-ch61-0991-19",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word “Homogenous” means-",
+   "options": [
+    "of the same kind",
+    "of the same place",
+    "of the same race",
+    "of the same density"
+   ],
+   "answer": "of the same kind",
+   "explanation": "",
+   "source": "১৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৩",
+   "confidence": "high",
+   "bcs": 16
+  },
+  {
+   "id": "expert-ch61-0991-20",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A song embodying religious and sacred emotions-",
+   "options": [
+    "Lyric",
+    "Ode",
+    "Hymn",
+    "Ballad"
+   ],
+   "answer": "Hymn",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৩",
+   "confidence": "high",
+   "bcs": 30
+  },
+  {
+   "id": "expert-ch61-0991-22",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "First language means the --- language.",
+   "options": [
+    "important",
+    "main",
+    "natural",
+    "official"
+   ],
+   "answer": "natural",
+   "explanation": "",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৩",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch61-0991-23",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word “omnivorous” means:",
+   "options": [
+    "eating all types of food",
+    "eating only fruits",
+    "eating only meat",
+    "eating grass and plants"
+   ],
+   "answer": "eating all types of food",
+   "explanation": "",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৩",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-ch61-0991-24",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Stockings are --- socks.",
+   "options": [
+    "long",
+    "small",
+    "big",
+    "short"
+   ],
+   "answer": "long",
+   "explanation": "Stockings ( লম্বা মোজা ); long socks- মোজা",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৩",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch61-0991-26",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word ‘plurality’ means- ( একক অধিকার)",
+   "options": [
+    "plural number",
+    "men and women",
+    "The holding of more than one office at a time",
+    "Chaos and confusion"
+   ],
+   "answer": "The holding of more than one office at a time",
+   "explanation": "",
+   "source": "১৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৩",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch61-0991-27",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "In English grammar, --- deals with formation of sentences.",
+   "options": [
+    "Morphology",
+    "Etymology",
+    "Syntax",
+    "Semantics"
+   ],
+   "answer": "Syntax",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৩",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch61-0992-28",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "‘Razzmatazz’ means--",
+   "options": [
+    "A musical instrument",
+    "A well-planned programmer",
+    "A noisy activity",
+    "A musical drama"
+   ],
+   "answer": "A noisy activity",
+   "explanation": "",
+   "source": "১৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৪",
+   "confidence": "high",
+   "bcs": 17
+  },
+  {
+   "id": "expert-ch61-0992-29",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Ruminant” means- (রোমন্থনকারী পশু/জাবরকাটা প্রাণী)",
+   "options": [
+    "Cud-chewing animal",
+    "Soup",
+    "Gossip",
+    "Noise-maker"
+   ],
+   "answer": "Cud-chewing animal",
+   "explanation": "",
+   "source": "২২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৪",
+   "confidence": "high",
+   "bcs": 22
+  },
+  {
+   "id": "expert-ch61-0992-30",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Love for the world is called-",
+   "options": [
+    "Philanthropy",
+    "Misogyny",
+    "Benevolence",
+    "Misanthropy"
+   ],
+   "answer": "Philanthropy",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস (বিশেষ)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0992-31",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "‘Stagflation’ means- ( দরপতন )",
+   "options": [
+    "Prices controls",
+    "Rising prices",
+    "Galloping",
+    "Economic slow down"
+   ],
+   "answer": "Economic slow down",
+   "explanation": "",
+   "source": "১৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৪",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch61-0992-33",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A man whose wife has died is called -",
+   "options": [
+    "widow",
+    "spinster",
+    "widower",
+    "Bachelor"
+   ],
+   "answer": "widower",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৪",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-ch61-0992-34",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The people who carry a coffin at a funeral are called-",
+   "options": [
+    "Undertakers",
+    "Supporter",
+    "Pallbearers",
+    "Mourners"
+   ],
+   "answer": "Pallbearers",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৪",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch61-0992-35",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Plebiscite” is a term related to-",
+   "options": [
+    "Medicine",
+    "Politics",
+    "Law",
+    "Technology"
+   ],
+   "answer": "Politics",
+   "explanation": "A Medicine- ঔষুধ; B Politics- রাজনীতি; C Law- আইন; D Technology- প্রযুক্তি;",
+   "source": "১৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৪",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch61-0992-36",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word officials mean-",
+   "options": [
+    "Plural number of official.",
+    "Language used in offices.",
+    "Plural number of office.",
+    "Vague expression."
+   ],
+   "answer": "Language used in offices.",
+   "explanation": "",
+   "source": "৩৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৪",
+   "confidence": "high",
+   "bcs": 33
+  },
+  {
+   "id": "expert-ch61-0992-37",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Something which is obnoxious means that it is -----.",
+   "options": [
+    "very dangerous",
+    "very pleasant",
+    "very ugly",
+    "very unpleasant"
+   ],
+   "answer": "very unpleasant",
+   "explanation": "আপত্তিকর বা অপ্রীতিকর কোন কিছুকে বলা হয় obnoxious/ very unpleasant thing",
+   "source": "১৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৪",
+   "confidence": "high",
+   "bcs": 16
+  },
+  {
+   "id": "expert-ch61-0992-38",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Many islands make up-",
+   "options": [
+    "an isles",
+    "an archipelago",
+    "a peninsula",
+    "a continent"
+   ],
+   "answer": "an archipelago",
+   "explanation": "vulnerable person- দুর্বল ব্যক্তি; রোগ বা আহত হতে গ্রাহী ব্যক্তি",
+   "source": "১৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৪",
+   "confidence": "high",
+   "bcs": 14
+  },
+  {
+   "id": "expert-ch61-0992-39",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "If a substance is cohesive, it tends to-",
+   "options": [
+    "retain heat",
+    "bend without too much difficulty",
+    "stick together",
+    "break easily"
+   ],
+   "answer": "stick together",
+   "explanation": "",
+   "source": "২০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৪",
+   "confidence": "high",
+   "bcs": 20
+  },
+  {
+   "id": "expert-ch61-0992-40",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Someone who is capricious is--",
+   "options": [
+    "easily irritated",
+    "wise and willing to cooperate",
+    "exceedingly conceited and arrogant",
+    "know for sudden changes in attitude or behaviour"
+   ],
+   "answer": "know for sudden changes in attitude or behaviour",
+   "explanation": "",
+   "source": "৪০তম বিসিএস - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0992-41",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Class relations and societal conflict is the key understanding of ---.",
+   "options": [
+    "feminism",
+    "structuralism",
+    "formalism",
+    "Marxism"
+   ],
+   "answer": "Marxism",
+   "explanation": "Marxism হচ্ছে কার্ল মার্কসের দেয়া রাজনৈতিক এবং অর্থনৈতিক মতকবাদসমূহ যেগুলো সমাজে বিভিন্ন শ্রেণীর মধ্যে বিরোধিতা বা দ্বন্দ্বের সৃষ্ট সামাজিক পরিবর্তন ও বিকাশ ব্যাখা করেছে। =======০০====== https://www.facebook.com/expertalim/ Source: এই অধ্যায় আলোচনা সহায়তায় প্রধান উৎসসমূহ: Higher English Grammar- P.K. DE SARKAR; Applied English Grammar & composition-PC Das; Pocket oxford Dictionary (POD); Concise Oxford Dictionary (COD); Cambridge dictionary BCS, Bank ও অন্যান্য পরীক্ষার জন্য এই অধ্যায়টি খুবই খুবই গুরুত্বপূর্ণ। কারণ এখান থেকে প্রশ্ন হয়েই থাকে। অধ্যায়টি যেভাবে সাজানো- Part-01: এই অংশে বিষয় অনুসারে সাজানো (একজাতীয় Part-02: (A-Z) বর্ণ ক্রমানুসারে সাজানো (অন্যান্য সাধারণ Start Part-01: বিষয় অনুসারে সাজানো (একজাতীয় যে সব বিষয়ে আলোচনা আছে সেগুলো একনজরে দেখে নিন, তারপর বিস্তারিত পড়–ন-",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৪",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-ch61-0994-02",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A “pilgrim” is a person who undertakes a journey to a -",
+   "options": [
+    "Holy place",
+    "New country",
+    "Mosque",
+    "Bazar"
+   ],
+   "answer": "Holy place",
+   "explanation": "",
+   "source": "১৬, ২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৬",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch61-0994-04",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Which one means “unlimited power”?",
+   "options": [
+    "omnipresent",
+    "omniscient",
+    "omnipotent",
+    "omnibus"
+   ],
+   "answer": "omnipotent",
+   "explanation": "",
+   "source": "সমাজসেবা অফি. (সমাজকল্যাণ মন্ত্রণালয়)-১০, ইঃবিঃ (G) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0994-05",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "‘Theology’ is a term related to —",
+   "options": [
+    "Study of education",
+    "Study of vote",
+    "Study of religion ( ধর্মতত্ত্ব )",
+    "Study of politics"
+   ],
+   "answer": "Study of religion ( ধর্মতত্ত্ব )",
+   "explanation": "",
+   "source": "সেকেন্ডারি এডুকেশন সেক্টরে ডেভেলপমেন্ট প্রোগ্রাম গবেষণা কর্মকর্তা-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0994-08",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The person who believes in one God is called-",
+   "options": [
+    "Theist",
+    "Theologies",
+    "Pantheist",
+    "Monotheist"
+   ],
+   "answer": "Monotheist",
+   "explanation": "",
+   "source": "নোঃবিঃপ্রঃবিঃ (D) ১৪-১৫, রাজশাহী কৃষি উন্ন. ব্যাংক (Cashier)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0995-10",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "If Socrates had written the events of his life, this would have been called ----",
+   "options": [
+    "a biopic",
+    "a biography",
+    "an autobiography",
+    "a life story"
+   ],
+   "answer": "an autobiography",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ডি, ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0995-12",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Choose the appropriate word which can be substituted for the given sentence. A funny imitation of a poem.",
+   "options": [
+    "Counterfeit",
+    "Sonnet",
+    "Caricature",
+    "Parody"
+   ],
+   "answer": "Parody",
+   "explanation": "",
+   "source": "Standard Bank Ltd. Recr. Test for TAO -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0995-13",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The first forty years of life give us the text: the next thirty supply the --- .",
+   "options": [
+    "abridgement",
+    "bibliography",
+    "epitaph",
+    "commentary"
+   ],
+   "answer": "commentary",
+   "explanation": "abridgement- সংক্ষিপ্ত, bibliography- কোন লেখকের বইয়ের তালিকা, epitaph- সমাধিলিপি, commentary- বিবরণী। Expert- English Literature বইটা পড়তে পারেন।",
+   "source": "Standard Bank Ltd. Officer (TAO)- ১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0995-14",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A thing kept in the memory of a person—",
+   "options": [
+    "memento",
+    "epitaph",
+    "elegy",
+    "gift"
+   ],
+   "answer": "memento",
+   "explanation": "memento- স্মৃতিস্মারক, elegy- শোকের কবিতা, epitaph- কবরে খোদাইকৃত লেখা।",
+   "source": "Agrani Bank Ltd. Senior Officer- ১৫, One Bank Ltd. (Special Cadre Officer) - ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0995-17",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "What do you mean by 'bibliography'?",
+   "options": [
+    "collection of bible",
+    "worshiper of books",
+    "history of bible",
+    "Collection of books"
+   ],
+   "answer": "Collection of books",
+   "explanation": "",
+   "source": "ঢাঃবিঃ অধিভুক্ত ৭ কলেজ (বিজ্ঞান অনুষদ) ১৮-১৯, ATEO-০৫, প্রতিরক্ষা মন্ত্রণালয়ের অধীনে সাইফার অফিসার-০৫, SESIP এর থানা একাডেমিক সুপারভাইজার-১৫, বাংলাদেশ কৃষি ব্যাংক (সুপারভাইজার)-১২, কুঃবিঃ (B) ০৯-১০, রাঃবিঃ (F ১ ) ১২-১৩, বেঃরোঃবিঃ ( D) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0996-19",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Words inscribed on a tomb is an-",
+   "options": [
+    "epitome",
+    "epithet",
+    "epitaph",
+    "episode"
+   ],
+   "answer": "epitaph",
+   "explanation": "",
+   "source": "Cash Officer (Bangladesh Bank) - ১১, প্রতিরক্ষা মন্ত্রণাঃ অধীন এডমিনিষ্ট্রেশন অফিসার ও পারসোনাল অফিসার-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0996-22",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“A speech full of too many words” is-",
+   "options": [
+    "An unimportant speech",
+    "A big speech",
+    "Maiden speech",
+    "A verbose speech"
+   ],
+   "answer": "A verbose speech",
+   "explanation": "অনেক কথাপূর্ণ বক্তব্যকে বলে A verbose speech. Status/ Work of Person ( বিগত সাল ভিত্তিক - Table 32 Alien/Foreigner বিদেশী One residing in a foreign country 33 Architect স্থপতি One who plans and draws the designs of building 34 Auctioneer নিলামকারী One who sells things at public auction 35 Cartographer মানচিত্রকর One who draws maps 36 Cobbler মুচি One who mends shoes 37 Colleague সহকর্মী One who works in the same place 38 Contemporary সমকালীন One who is living at the same time with another/ /সমসাময়িক Two persons living in the same age. 39 Cosmopolitan বিশ্বপ্রেমিক One who is free from national prejudices or looking upon the whole as his own. 40 Drover পশু ব্যবসায়ী One who deals in cattle 41 Emigrant, প্রবাসী One leaving country to settle in another Expatriate ব্যাখ্যা: A Biography- জীবনী, জীবন ইতিহাস; B History- ইতিহাস; C Manuscript- পান্ডুলিপি; D Autobiography- আত্নজীবনী,আত্নচরিত্ত",
+   "source": "১৪, ৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৮",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch61-0996-21",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Bibliography” means-",
+   "options": [
+    "History of book",
+    "Book on biology",
+    "Worshipper of books",
+    "Collection of books"
+   ],
+   "answer": "Collection of books",
+   "explanation": "",
+   "source": "রাঃবিঃ (F ১ ) ১২-১৩ , বেঃরোঃবিঃ (D) ১২-১৩ , ইঃবিঃ ০৭-০৮, কুঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0996-23",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Select the right word for “A speech made without previous preparation.”",
+   "options": [
+    "Extempore speech",
+    "Memorized speech",
+    "Instant speech",
+    "Composed speech"
+   ],
+   "answer": "Extempore speech",
+   "explanation": "",
+   "source": "পল্লী কর্মসংস্থান ফাউন্ডেশন (সহকারী ম্যানেজার)-১৪, Janata Bank (ATO, Teller)-১৫, ATEO- ১০, Bangladesh Bank (AD) ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0998-24",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Misanthropist” means-",
+   "options": [
+    "One who flirts with ladies",
+    "One who believe that God is in everything",
+    "A hater of mankind",
+    "A person of narrow views"
+   ],
+   "answer": "A hater of mankind",
+   "explanation": "",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯০",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch61-0998-25",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“A person unable to pay his debt” is called-",
+   "options": [
+    "poor",
+    "solvent",
+    "mister",
+    "insolvent"
+   ],
+   "answer": "insolvent",
+   "explanation": "A poor- দরিদ্র; B solvent- দ্রাবক; C mister- মশাই; D insolvent - দেউলিয়া একাধিক পরীক্ষায় কমন পড়া- BCS, Bank, Varsity",
+   "source": "বাংলাদেশ কোস্ট গার্ড ও কৃষি প্রশিক্ষণ একাডেমীর নার্স-১৯, ফায়ার সার্ভিস অ্যান্ড সিভিল ডিফেন্স-এর ফোরম্যান-১৯, চঃবিঃ (A) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0998-28",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Who is a misogynist?-( নারীবিদ্বেষী)",
+   "options": [
+    "A man who loves women.",
+    "A man who hates women.",
+    "A man who lives with women.",
+    "A man who kills women."
+   ],
+   "answer": "A man who hates women.",
+   "explanation": "",
+   "source": "পররাষ্ট্র মন্ত্রলয়ের সহকারী সাইফার অফিসার ১২, বেঃরোঃবিঃ (A) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0998-29",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One who sacrifices his life for a noble cause -",
+   "options": [
+    "Revolutionary",
+    "Martyr",
+    "Patriot",
+    "Soldoer"
+   ],
+   "answer": "Martyr",
+   "explanation": "",
+   "source": "ক্ষুদ্র ও কুটির শিল্প অফিসার-১৪, জনতা ব্যাংক লি: এক্সিকিউটিভ অফিসার-১৭, পল্লী সঞ্চয় ব্যাংক (ক্যাশ অফিসার)-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0998-30",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“ A person who has come to live permanently in a country form his own ” is-",
+   "options": [
+    "an immigrant",
+    "an emigrant",
+    "a foreigner",
+    "a traveler"
+   ],
+   "answer": "an immigrant",
+   "explanation": "",
+   "source": "যোগাযোগ মন্ত্রণালয়ের অধীনে প্রশাসনিক কর্মকর্তা-০৬, Dhaka bank -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0998-32",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One who hates mankind is a/an (মনুষ্যবিদ্বেষী)",
+   "options": [
+    "misanthrope",
+    "sadist",
+    "philanthropist",
+    "atheist"
+   ],
+   "answer": "misanthrope",
+   "explanation": "",
+   "source": "জাঃবিঃ (C২) ১২-১৩, Bangladesh Bank(Officer)১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0998-26",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who knows several foreign languages well is called-",
+   "options": [
+    "spokesman",
+    "linguist",
+    "geologist",
+    "polyglot"
+   ],
+   "answer": "polyglot",
+   "explanation": "A spokesman- মুখপাত্র; B linguist- ভাষাবিদ; C geologist- ভ‚বিজ্ঞানী; D polyglot- বহুভাষিক",
+   "source": "গণপূর্ত অধিদপ্তরের উপ- সহকারী প্রকৌশলী ও ড্রাফটসম্যান/সিভিল-১৮, হুবহু কমন প্রশ্ন: স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণা. প্র. অধি. এস্টিমেটর (তড়িৎ) - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0998-27",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“A person who knows many languages” is called-",
+   "options": [
+    "a multi lingual",
+    "bilingual",
+    "polyglot",
+    "monolingual"
+   ],
+   "answer": "polyglot",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রনালয়ের অধীন চলচ্চিত্র ও প্রকাশনা অধিদপ্তরের ক্যামেরাম্যান-১৯, চঃবিঃ (D) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0998-34",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“One who loves and serves mankind” is-",
+   "options": [
+    "a",
+    "philanthropist",
+    "an",
+    "optimist"
+   ],
+   "answer": "a",
+   "explanation": "",
+   "source": "রাঃবিঃ (F) ১৩-১৪, (B-Law) ১৫-১৬, প্রতিরক্ষা মন্ত্রণালয়ের অধীন এডমিনিস্ট্রেশন অফিসার ও পারসোনাল অফিসার-০৬, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ( E ) ১২-১৩, (G) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0998-35",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“A person who was before another” refers to-",
+   "options": [
+    "Predecessor",
+    "Successor",
+    "Progeny",
+    "Posterity"
+   ],
+   "answer": "Predecessor",
+   "explanation": "",
+   "source": "স্বরাষ্ট্র মন্ত্রণালয়ের মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তরের উপ- পরিদর্শক-১৩, চঃবিঃ (E) ১০-১১ , খুঃবিঃ ( সমাজবিজ্ঞান ) ১১-১২, (জীববিজ্ঞান স্কুল) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0998-36",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who performs the art of making status using clay is called-",
+   "options": [
+    "clay man",
+    "miniature",
+    "sculptor",
+    "mediator"
+   ],
+   "answer": "sculptor",
+   "explanation": "A clay man- মাটির মানুষ; B miniature- ক্ষুদ্র; C sculptor- ভাস্কর; D mediator- মধ্যস্থ",
+   "source": "রাঃবিঃ (B-Law, set-৪), ১৪-১৫, Dhaka Bank Ltd. (MTO)-১১, Trust Bank-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0999-38",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who draws maps is a --- .",
+   "options": [
+    "painter",
+    "sculptor",
+    "cartographer",
+    "geologist"
+   ],
+   "answer": "cartographer",
+   "explanation": "painter- চিত্রশিল্পী; sculptor- ভাস্কর; cartographer- মানচিত্রাকর; geologist- ভুতত্ত্ববিদ;",
+   "source": "রাঃবিঃ (Social Science) ১০-১১, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ( D ) ১১-১২, জাঃকঃকাঃনঃইঃবিঃ (ব্যবসায় শিক্ষা ও কারিগরী) ১২-১৩, স্বরাষ্ট্র মন্ত্রণালয়ের মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তর (পরিদর্শক)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0999-39",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Someone who designs house” is ---.",
+   "options": [
+    "a designer",
+    "an architect",
+    "a builder",
+    "a plumber"
+   ],
+   "answer": "an architect",
+   "explanation": "",
+   "source": "SESIP এর থানা একাডেমিক সুপারভাইজার-১৫, জঃবিঃ (D) ১০-১১, NSI ( কম্পি. অপা.) ০৩ এ প্রিল ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0999-44",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who regard the whole world as his country-",
+   "options": [
+    "Cosmopolitan",
+    "Nationalist",
+    "patriot",
+    "Metropolitan"
+   ],
+   "answer": "Cosmopolitan",
+   "explanation": "A Cosmopolitan- বি শ্বজনীন/অসাম্প ্রদায়িক; B Nationalist- জাতীয়তাবাদী; C patriot- দেশপ্রেমিক; D Metropolitan- মহানগর",
+   "source": "Shahjalal Islami Bank -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0999-40",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A cobbler is a person who ----.",
+   "options": [
+    "sells shoes",
+    "mends shoes",
+    "imports shoes",
+    "exports shoes"
+   ],
+   "answer": "mends shoes",
+   "explanation": "",
+   "source": "নিবার্চন কমিশন সচিবালয়ে থানা শিক্ষা অফিসার-০৪, চঃবিঃ (E) ১০-১১, ঢাঃবিঃ ( D ) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0999-42",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who writes plays is called a --- --.",
+   "options": [
+    "play write",
+    "playwright",
+    "play writer",
+    "player"
+   ],
+   "answer": "playwright",
+   "explanation": "B playwright- নাট্যকার Repeat হতে পারে) ভালভাবে পড়–ন - ║",
+   "source": "Sonali Bank (SO) -১৪, রাঃবিঃ (Arts) ১০-১১, বঃশেঃমুঃরঃ বিঃপ্রঃবিঃ ( E ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0999-47",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“One versed in horsemanship” is called-",
+   "options": [
+    "Horseman",
+    "Rider",
+    "Jockey",
+    "Lancer"
+   ],
+   "answer": "Jockey",
+   "explanation": "",
+   "source": "সহকারী উপজেলা/ থানা শিক্ষা অফিসার-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0999-49",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One looking only to the drake side of things -",
+   "options": [
+    "Optimist",
+    "Pessimist",
+    "Theist",
+    "Atheist"
+   ],
+   "answer": "Pessimist",
+   "explanation": "Optimist - আশাবাদী ব্যক্তি; Pessimist - হতাশাপ্রবণ ব্যক্তি; Theist - আস্তিক; Atheist - নাস্তিক।",
+   "source": "প্রবাসী কল্যাণ ব্যাংক অফিসার-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-0999-50",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who knows many foreign languages-",
+   "options": [
+    "Linguist",
+    "Grammarian",
+    "Polyglot",
+    "Bilingual"
+   ],
+   "answer": "Polyglot",
+   "explanation": "A Linguist- ভাষাবিদ; B Grammarian- বৈয়াকরণিক; C Polyglot- বহুভাষিক; D Bilingual- দ্বিভাষিক",
+   "source": "Trust Bank -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1000-51",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "He knows and speaks many languages. Choose the appropriate sentence that best matches the above description.",
+   "options": [
+    "He is a interpreter.",
+    "He is a polyglot.",
+    "He is an infidel.",
+    "He is a tycoon."
+   ],
+   "answer": "He is a polyglot.",
+   "explanation": "",
+   "source": "পরিবেশ ও বন অধিদপ্তর সহঃ পরিচালক-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1000-53",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A tattletale is----",
+   "options": [
+    "A person who tells tales",
+    "An ancient folk tale",
+    "A person under the influence of alcohol",
+    "A collector of children’s fairy tale books"
+   ],
+   "answer": "A person who tells tales",
+   "explanation": "",
+   "source": "জঃ বিঃ ( D ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1000-54",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A philanthropist is one who helps ----.",
+   "options": [
+    "the poor and those in need of money",
+    "people earn money is easy ways",
+    "the government by giving money",
+    "those working for saving money"
+   ],
+   "answer": "the poor and those in need of money",
+   "explanation": "",
+   "source": "জঃবিঃ (B) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1000-55",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One who deals in wine is called---. ( সম্ভাব্য প্রশ্ন )",
+   "options": [
+    "Predecessor",
+    "Vintner( মদব্যবসায়ী )",
+    "Progeny",
+    "Posterity"
+   ],
+   "answer": "Vintner( মদব্যবসায়ী )",
+   "explanation": "",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1000-52",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word ‘teetotaler’ means---",
+   "options": [
+    "Person who abstains completely from alcoholic liquor ( যে ব্যক্তি পুরোপুরি মদ অপছন্দ করে )",
+    "Person who likes drinking wing",
+    "Person who hates drinking wine",
+    "Person who is heavily drink"
+   ],
+   "answer": "Person who abstains completely from alcoholic liquor ( যে ব্যক্তি পুরোপুরি মদ অপছন্দ করে )",
+   "explanation": "",
+   "source": "নিবার্চন কমিশন সচিবালয়ে জেলা নিবার্চন অফিসার সহকারী সচিব-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1000-59",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word lexicography relates to- ( ডিকশনারি প্রণেতা )",
+   "options": [
+    "editor",
+    "spell checker",
+    "dictionary",
+    "bibliographer"
+   ],
+   "answer": "dictionary",
+   "explanation": "",
+   "source": "জঃবিঃ (A) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1001-60",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word ‘Monogamy’ relates to- (একক বিবাহ প্রথা)",
+   "options": [
+    "marriage",
+    "divorce",
+    "dower",
+    "maintenance"
+   ],
+   "answer": "marriage",
+   "explanation": "",
+   "source": "ইঃবিঃ (H-Law) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1001-61",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The practice of keeping many husbands at the same time -is called? ( স ম্ভাব্য প্রশ্ন, )",
+   "options": [
+    "Monogamy",
+    "Polygamy",
+    "polyandry",
+    "Paramour"
+   ],
+   "answer": "polyandry",
+   "explanation": "",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1001-63",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Elimination of racial group by killing-",
+   "options": [
+    "Regicide",
+    "Patricide",
+    "Genocide",
+    "Homicide"
+   ],
+   "answer": "Genocide",
+   "explanation": "",
+   "source": "প্রবাসী কল্যাণ ব্যাংক (সিনিয়র অফিসার)-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1001-64",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Homicide is the murder of a-- (নরহত্যা)",
+   "options": [
+    "king",
+    "father",
+    "child",
+    "man"
+   ],
+   "answer": "man",
+   "explanation": "",
+   "source": "বঃবিঃ (C) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1001-65",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "An act of mass destruction and loss of life--",
+   "options": [
+    "Oregon",
+    "Cannibal",
+    "Holocaust",
+    "Homicide"
+   ],
+   "answer": "Holocaust",
+   "explanation": "Holocaust- সামগ্রিকভাবে হত্যাকান্ড; Cannibal- নরখাদক; Homicide- নরহত্যা। ব্যাখ্যা: a) Monogamy- একবিবাহ; b) Polygamy- বহু স্ত্রী গ্রহণ; c) polyandry- বহু স্বামী গ্রহণ; d) Paramour- প্রণয়ী;",
+   "source": "Sonali Bank Ltd. (SO)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1001-62",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A girl who is going to be married is:",
+   "options": [
+    "Wife( স্ত্রী )",
+    "Bride( কনে )",
+    "Bridegroom( বর )",
+    "Beloved( প্রিয় )"
+   ],
+   "answer": "Bride( কনে )",
+   "explanation": "",
+   "source": "নার্সিং ও মিডওয়াইফারি অধি. সিনিয়র স্টাফ নার্স ১৮ , এই নিয়মে হুবহু কমন প্রশ্ন: বাংলাদেশ কোস্ট গার্ড ও কৃষি প্রশিক্ষণ একাডেমীর নার্স এবং ফায়ার সার্ভিস অ্যান্ড সিভিল ডিফেন্স-এর ফোরম্যান ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1001-66",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Destruction of unborn baby in mother’s womb.",
+   "options": [
+    "foeticide",
+    "infanticide",
+    "abortion",
+    "regicide"
+   ],
+   "answer": "foeticide",
+   "explanation": "foeticide- মাতৃগর্ভের ভ্র্রুণ হত্যা, infanticide - শিশু হত্যা, abortion- গর্ভপাত, regicide- রাজহত্যা।",
+   "source": "Pubali Bank Ltd. (SO)- ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1001-67",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "What is the meaning of ‘genocide’?- (গণহত্যা)",
+   "options": [
+    "deliberate killing of a whole group or race of people",
+    "killing of women and children",
+    "general destruction",
+    "killing of a king"
+   ],
+   "answer": "deliberate killing of a whole group or race of people",
+   "explanation": "",
+   "source": "রাঃবিঃ (A১) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1002-68",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Murder or murderer of one’s brother-",
+   "options": [
+    "Homicide",
+    "Parricide",
+    "Matricide",
+    "Fratricide"
+   ],
+   "answer": "Fratricide",
+   "explanation": "",
+   "source": "প্রবাসী কল্যাণ ব্যাংক সিনিয়র অফিসার-১৪, যঃবিঃপ্রঃবিঃ (D) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1002-70",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "What dose ‘regicide’ mean? (রাজা হত্যা)",
+   "options": [
+    "Killing someone of a royal family",
+    "the act of killing a king or queen",
+    "destroying a kingdom",
+    "mass killing"
+   ],
+   "answer": "the act of killing a king or queen",
+   "explanation": "",
+   "source": "রাঃবিঃ (A২) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1003-71",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One who treats cancer patients is called a/an--",
+   "options": [
+    "pathologist",
+    "nephrologists",
+    "oncologist",
+    "neurologist"
+   ],
+   "answer": "oncologist",
+   "explanation": "A pathologist- রোগবিদ্যাবিদ; B nephrologists- কিডনি রোগ বিশেষজ্ঞ; C oncologist- ক্যান্সার বিশেষজ্ঞ; D neurologist- স্নায়ু চিকিৎসক",
+   "source": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণা. প্র. অধি. এস্টিমেটর (তড়িৎ) ১৯, ডাক অধিদপ্তরের বিল্ডিং ওভারশিয়ার ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1003-72",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word ‘neuron’ is related to -",
+   "options": [
+    "brain",
+    "stomach",
+    "kidney",
+    "heart"
+   ],
+   "answer": "brain",
+   "explanation": "A brain- মস্তিষ্ক; B stomach- পেট; C kidney- বৃক্ক; D heart- হৃদয় tumors চশমা ). (হাড়) ctor who treats the bone diseases (bone specialist) . Table/ MCQ থেকে কমন ছিলো",
+   "source": "বাংলাদেশ কোস্ট গার্ড ও কৃষি প্রশিক্ষণ একাডেমীর নার্স এবং ফায়ার সার্ভিস অ্যান্ড সিভিল ডিফেন্স-এর ফোরম্যান ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1003-73",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The doctor who treats diseases of the brain is known as a/an-",
+   "options": [
+    "pathologist",
+    "cardiology",
+    "nephrology",
+    "neurology"
+   ],
+   "answer": "neurology",
+   "explanation": "",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রনালয়ের প্রত্নতত্ত্ব অধিদপ্তরের এস্টিমেটর ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1003-75",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One who is a specialist in heart and its diseases is -- -.",
+   "options": [
+    "a pharmacologist",
+    "an ophthalmologist",
+    "a cardiologist",
+    "a neurologist"
+   ],
+   "answer": "a cardiologist",
+   "explanation": "",
+   "source": "সরকারি মাধ্যমিক বিদ্যালয় সহ: শিক্ষক ১৯, আমদানী-রপ্তানি নির্বাহী অফিসার-০৭, সিনিয়র স্টাফ নার্স-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1004-76",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Itinerary means? (ভ্রমণবিদ্যা)",
+   "options": [
+    "Plan of journey",
+    "list of items to be discussed",
+    "record of events occurred in a day",
+    "list of events of a fixed time"
+   ],
+   "answer": "Plan of journey",
+   "explanation": "",
+   "source": "উপজেলা আনসার ও ভিডিপি কর্মকতার্-১৫, সহকারী সার্কেল অ্যাডজুটেন্ট-১৫, জাঃকঃকাঃনঃইঃবিঃ (ঘ) ১৬-১৭, IFIC Bank (TAO)-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1004-78",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Study of language is- ( ভাষা বিজ্ঞান )",
+   "options": [
+    "Philosophy",
+    "Philology",
+    "Theology",
+    "Anthropology"
+   ],
+   "answer": "Philology",
+   "explanation": "",
+   "source": "খুঃবিঃ ২০১৮-১৯ ইউনিট এ, জঃবিঃ (B) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1004-81",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Cosmology deals with ------.",
+   "options": [
+    "cell Formation",
+    "cell",
+    "creation of the Universe",
+    "origin and Growth of plants"
+   ],
+   "answer": "creation of the Universe",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণালয়ের উপ -সহকারী প্রকৌশলী (সিভিল)-১৭, Standard Bank-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1004-82",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "What is “Linguistics”?",
+   "options": [
+    "The study of history",
+    "The study of literature",
+    "The study of prose",
+    "The scientific study of language"
+   ],
+   "answer": "The scientific study of language",
+   "explanation": "",
+   "source": "জনসংখ্যা ও পরিবার কল্যাণ কর্মকর্তা-০৯, জেলা প্রাথমিক শিক্ষা অফিসার-০৫, সহকারী থানা শিক্ষা অফিসার-০৬, পিটিআই এর সুপারিনটেডেন্ট-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1004-85",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word “anthropology” is related to-",
+   "options": [
+    "The study of diseases",
+    "The study of evolution",
+    "The study of minerals",
+    "The study of mankind"
+   ],
+   "answer": "The study of mankind",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ০৯-১০ , জঃবিঃ ১০-১১, ( B-EE) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1004-86",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "‘Oncology’ relates to- ( রোগবিদ্যা)",
+   "options": [
+    "law",
+    "medicine",
+    "ecology",
+    "environment"
+   ],
+   "answer": "medicine",
+   "explanation": "A law- আইন; B medicine- ওষুধ; C ecology- বাস্তুসংস্থান; D environment- পরিবেশ",
+   "source": "ঢাঃবিঃ (A) ১৩- ১৪ , জঃবিঃ (C) ১৪-১৫ , বেঃরোঃবিঃ F ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1004-87",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The science of heredity is ---. ( বংশ বিজ্ঞান )",
+   "options": [
+    "Pathology",
+    "Genetics",
+    "Hematology",
+    "Orthopedics"
+   ],
+   "answer": "Genetics",
+   "explanation": "",
+   "source": "উপজেলা পরিসংখ্যান কর্মকতার্-১০, চঃবিঃ (A) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1004-88",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The study of ancient societies- (প্রাচীন জনপদ নিয়ে অধ্যয়ন)",
+   "options": [
+    "Anthropology",
+    "Archaeology",
+    "History",
+    "Ethnology"
+   ],
+   "answer": "Archaeology",
+   "explanation": "",
+   "source": "Medical ১৩-১৪, বিসিআইসি এর সহ: ব্যবস্থাপক (প্রশাসন)-১১, Bank Asia Ltd. Probationary Officer- ১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1004-89",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Pediatric”/Paediatric” related to the treatment of- ( শিশু রোগ বিশারদ )",
+   "options": [
+    "Adults",
+    "Children",
+    "Women",
+    "Old people"
+   ],
+   "answer": "Children",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (C) ১২-১৩ , রাঃবিঃ ০৪-০৫ , ০৭-০৮ , চঃবিঃ (E-Law) ০৫-০৬ , ০৪-০৫, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ( F- বাণিজ্য) ১৪-১৫, ১৫-১৬, সঞ্চয় পরিদপ্তরের সহকারী পরিচালক-০৯, মাধ্যমিক সহকারী শিক্ষক-০৮, ১১, স্বরাষ্ট্র মন্ত্রণালয়ের মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তর (উপ-পরিদর্শক)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1005-90",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who studies the atmosphere, weather forecasting is known as --",
+   "options": [
+    "sinologist",
+    "radiologist",
+    "meteorologist",
+    "hydrologist"
+   ],
+   "answer": "meteorologist",
+   "explanation": "",
+   "source": "বাংলাদেশ ব্যাংক (সহকারী পরিচালক) -১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1005-91",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The art of cultivating and managing gardens is called-",
+   "options": [
+    "Horticulture",
+    "Gardening",
+    "Trimming",
+    "Beautification"
+   ],
+   "answer": "Horticulture",
+   "explanation": "",
+   "source": "Rupali Bank Officer (Cash) -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1005-92",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Theology” is-",
+   "options": [
+    "study of Education",
+    "study of vote",
+    "study of Religion",
+    "study of politics"
+   ],
+   "answer": "study of Religion",
+   "explanation": "",
+   "source": "সেকেন্ডারি এডুকেশন সেক্টর ডেভেলপমেন্ট প্রোগ্রাম ও গবেষণা কর্মকতার্-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1005-94",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The scientific study and treatment of tumors in the body. is—",
+   "options": [
+    "Oncology",
+    "Cardiology",
+    "Ophthalmology",
+    "Neurology"
+   ],
+   "answer": "Oncology",
+   "explanation": "",
+   "source": "নার্সিং ও মিডওয়াইফারি অধি. সিনিয়র স্টাফ নার্স ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1005-95",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Meteorology” is the science of-",
+   "options": [
+    "Weather",
+    "Meteors",
+    "Metals",
+    "Earthquakes"
+   ],
+   "answer": "Weather",
+   "explanation": "",
+   "source": "Social Islami Bank-১১, Pubali Bank -১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1005-97",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Linguistics is the science of :-",
+   "options": [
+    "Music",
+    "Language",
+    "Behaveiour",
+    "Visuals"
+   ],
+   "answer": "Language",
+   "explanation": "",
+   "source": "ইনভেস্টমেস্ট কর্পোরেশন অব বাংলাদেশ সিনিয়র অফিসার-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1005-98",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "--- the science of the origin and history of words.",
+   "options": [
+    "Etymology",
+    "Phonetics",
+    "Rhetoric",
+    "Prosody"
+   ],
+   "answer": "Etymology",
+   "explanation": "",
+   "source": "জনসংখ্যা ও পরিবার কল্যাণ কর্মকর্তা-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1005-99",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The study of origin of words is called : (শব্দ প্রকরণ)",
+   "options": [
+    "anthology",
+    "epitaph",
+    "vocabulary",
+    "etymology"
+   ],
+   "answer": "etymology",
+   "explanation": "",
+   "source": "স্থাননীয় সরকার, পল্লী উন্নয়ন ও সমবায় মন্ত্রণালয় সহকারী প্রকৌশলী (সিভিল)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1005-101",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Geriatrics is the branch of medicine concerned with the diseases and care of—",
+   "options": [
+    "newly-weds",
+    "old women",
+    "newborn babies",
+    "old people"
+   ],
+   "answer": "old people",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৭",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-ch61-1005-103",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The doctor who treats kidney patients is called a/an:",
+   "options": [
+    "pathologist",
+    "neurologist",
+    "nephrologists",
+    "cardiologist"
+   ],
+   "answer": "nephrologists",
+   "explanation": "",
+   "source": "ডাক অধিদপ্তরের এস্টিমেটর ২০১৮, নাসিং ও মিড. সিনি. নার্স. (২৮ জানু. ২১)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1006-105",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word 'apiculture' is related to",
+   "options": [
+    "the culture of apple",
+    "the culture for fish",
+    "the culture of bees for honey",
+    "the culture of agriculture"
+   ],
+   "answer": "the culture of bees for honey",
+   "explanation": "",
+   "source": "রাঃবিঃ১৮-১৯ ইউনিট ডি (গ্র্রুপ-১)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1006-106",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A record of the order in which a series of events happened is-",
+   "options": [
+    "cosmology",
+    "chronology",
+    "typography",
+    "chronocoty"
+   ],
+   "answer": "chronology",
+   "explanation": "A cosmology- সৃষ্টিতত্ত্ব; B chronology- সময় নিরুপণ বিদ্যা; C typography- ছাপাখানার বিদ্যা; D chronocoty- ভুল শব্দ। Government System and Related terms to it- বিগত সাল ভিত্তিক - Table 138 Autocracy স্বৈরতন্ত্র A government by one man 139 Democracy গণতন্ত্র A government of the people, by the people and for the people 140 Diplomacy কূটনীতি The art practiced by the statesmen-( 141 Meritocracy শাসন ব্যবস্থা A social system in which people have power because of their abilities, not because of their money or social position 142 Monarchy রাজতন্ত্র A government by a king 143 Oligarchy রাজ্যশাসন A government by a few bodies for short time. 144 Secular ধর্ম নিরপেক্ষ A state where all religions are respected equally 145 Theocracy ঈশ্বরধর্ম/ধর্মতত্ত্ব A government by the diving guidance (church authorities) নতুন সম্ভাবনা ভিত্তিক Table 146 Aristocracy অভিজাততন্ত্র A government by the nobles 147 Autonomy স্বা য়ত্ত্বশাসন The right of self-government 148 Bureaucracy আমলাতন্ত্র A government of officials ( 149 Mutiny সিপাহী বিদ্রোহ Revolt against a lawful authority 150 Plutocracy ধনতন্ত্র A government by rich 151 Rebellion সশস্ত্রবিদ্রোহ An armed rising against a government 152 Revolt গণবিদ্রোহ General uprising against a government 153 Sovereignty সার্বভৌমত্ব The supreme power of a state",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (G) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1006-110",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A government by one man is-",
+   "options": [
+    "Oligarchy",
+    "monarchy",
+    "autocracy",
+    "Aristocracy"
+   ],
+   "answer": "Aristocracy",
+   "explanation": "",
+   "source": "Shahjalal Islani Bank Ltd. Trainee (SO)- ১৩, চঃবিঃ (E) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1006-107",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "'Itinerary' means-",
+   "options": [
+    "plan of journey",
+    "list of items to discussed in a meeting",
+    "record of events",
+    "record of history"
+   ],
+   "answer": "plan of journey",
+   "explanation": "",
+   "source": "চঃবিঃ ২০১৮-১৯ ইউনিট ডি (সকাল)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1006-109",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Substitution for a neurologist will be-",
+   "options": [
+    "heart specialist",
+    "bone specialist",
+    "nerve specialist",
+    "eye specialist"
+   ],
+   "answer": "nerve specialist",
+   "explanation": "",
+   "source": "জঃবিঃ (A) ১৩-১৪ , (ATEO)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1006-111",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "State in which the few govern the many-",
+   "options": [
+    "Monarchy",
+    "Plutocracy",
+    "Oligarchy",
+    "Autocracy"
+   ],
+   "answer": "Oligarchy",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮, বিসিআইসি’এর সহ: ব্যবস্থাপক (প্রশাসন)-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1007-112",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "When we want to mean a government by the richest class we use the term---",
+   "options": [
+    "Oligarchy",
+    "plutocracy",
+    "autocracy",
+    "Aristocracy"
+   ],
+   "answer": "plutocracy",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৯",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-ch61-1007-113",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Government by the few for many” in one word is-",
+   "options": [
+    "Oligarch",
+    "Democracy",
+    "Oligarchy",
+    "Capitalism"
+   ],
+   "answer": "Oligarchy",
+   "explanation": "Oligarch- গোষ্ঠীশাসন; Democracy- গণতন্ত্র; Oligarchy- রাজ্যশাসন; Capitalism- পঁুজিবাদ; বিভিন্ন প্রাণী, পশুদের বসবাস, উৎপাদন, আবদ্ধ রাখার স্থান- Place relating to Dwelling/Keeping/Production/Confinement of animals. বিগত সাল ভিত্তিক - Table 154 Apiary মৌ আশ্রয়স্থল A place for keeping Bees 155 Den হিংস্র জন্তুর গুহা The lying place of the wild beasts 156 Hutch খরগোশের খঁাচা A place where rabbits are kept 157 Kennel কুকুরশালা A place for keeping dogs/ A house or shelter for a dog 158 Lair মটির ভেতরের আশ্রয়ের গর্ত A place where a wild animal lives. 159 Mint টাকশালা A place where currency money is coined( 160 Vault ভোল্ট Place where currency notes and coins are kept in a bank নতুন সম্ভাবনা ভিত্তিক Table এগুলোও পড়তে হবে কারণ এখন নতুনভাবেও অনেক প্রশ্ন সেট হয়। 161 Aquarium মৎস্যাধার 162 Auditorium মিলনায়তন 163 Aviary পক্ষিশালা 164 Booth মেলার অস্থায়ী দোকানঘর 165 Brewery মদের কারখানা/ ভাটিখানা 166 Burrow মাটির ভেতরের আশ্রয়ের গর্ত 167 Cellar সংরক্ষিত মদ ভান্ডার 168 Cow shed গোয়াল/ গরুর ঘর 169 Dairy গব্যশালা, দোহনশালা 170 Dray কাঠবিড়ালির বাসা 171 Garage গ্যারেজ 172 Hangar বিমানাগার 173 Kindergarten শিশুমন বিকাশ বিদ্যালয় 174 Laundry ধোপাখানা",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1007-114",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A state where all religions are respected is in nature:- (ধর্মনিরপেক্ষ)",
+   "options": [
+    "democratic",
+    "secular",
+    "holy state",
+    "socialist"
+   ],
+   "answer": "secular",
+   "explanation": "A democratic- গণতান্ত্রিক; B secular- ধর্মনিরপেক্ষ; C holy state- পবিত্র রাষ্ট্র; D socialist- সমাজতান্ত্রিক।",
+   "source": "রাঃবিঃ (B-Law) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1007-115",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A statemen( রাষ্ট্রদূত ) practices the art of --. ( কূটনীতি নিয়ে কাজ করে statemen)",
+   "options": [
+    "bureaucracy",
+    "Plutocracy",
+    "theocracy",
+    "diplomacy"
+   ],
+   "answer": "diplomacy",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1008-116",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A place for keeping dogs is-",
+   "options": [
+    "Hutch",
+    "Stable",
+    "Sty",
+    "Kennel"
+   ],
+   "answer": "Kennel",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণালয়ের অধীনে সহকারী পরিচালক (গ্রেড-০২)-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1008-117",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A place where a wild animal lives.",
+   "options": [
+    "forest",
+    "stable",
+    "lair( গর্ত )",
+    "sanctuary"
+   ],
+   "answer": "lair( গর্ত )",
+   "explanation": "",
+   "source": "Exim Bank Ltd. Trainee Assistant Teller - ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1008-119",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A place for keeping rabbits is-",
+   "options": [
+    "Hutch",
+    "Stable",
+    "Sty",
+    "Kennel"
+   ],
+   "answer": "Hutch",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1008-123",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One who eats everything is called-",
+   "options": [
+    "Omniscient",
+    "omnipresent",
+    "Omnipotent",
+    "Omnivorous"
+   ],
+   "answer": "Omnivorous",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ (C) ১২-১৩ , চঃবিঃ (A) ১৩-১৪, উপজেলা পরিসংখ্যান কর্মকতার্- ১০, পরিবার কল্যাণ পরিদর্শিকা ( FWV) প্রশিক্ষণাথীর্, Janata Bank (ATO, Teller)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1008-120",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The place where money is confined is-",
+   "options": [
+    "pen",
+    "quarry",
+    "mint (টাকশালা)",
+    "laboratory"
+   ],
+   "answer": "mint (টাকশালা)",
+   "explanation": "",
+   "source": "ব্যাংক অ্যাসিসটেন্ট এক্সিকিউটিভ অফিসার ক্যাশ-০৯, জঃবিঃ (D) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1008-121",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A Place for keeping bees-",
+   "options": [
+    "Apiary",
+    "Apiculture",
+    "Aerie",
+    "Den"
+   ],
+   "answer": "Apiary",
+   "explanation": "",
+   "source": "Exim Bank Ltd. Trainee Assistant Teller - ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1008-122",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The lying place of the wild beasts is called-",
+   "options": [
+    "Igloo",
+    "burrow",
+    "aviary",
+    "den"
+   ],
+   "answer": "den",
+   "explanation": "A Igloo- ইগলু; B burrow- গর্ত করা; C aviary- পক্ষিশালা; D den- হিংস্র জন্তুর গর্ত প্রাণীর ধরণ ও খাদ্যাভাস) Animals living in both land and water Animals living in water One who eats human flesh Animals living on meat One who lives on herbs Animals living on herbs Animals sucking their mother’s breast One who eats everything Animals eating all kinds of food A person who does not eat meat Animals living on vegetables",
+   "source": "রাঃবিঃ ০৪-০৫ , ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1008-125",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "An Omnivore is an animal that eats-",
+   "options": [
+    "All types of food.",
+    "Only plants",
+    "All types of insects",
+    "Only meat"
+   ],
+   "answer": "All types of food.",
+   "explanation": "",
+   "source": "নাসিং ও মিড. সিনি. নার্স. (২৮ জানু. ২১)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1008-126",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Animals who eat flesh of another animal--",
+   "options": [
+    "carnivorous",
+    "benevolent",
+    "insectivorous",
+    "omnivorous"
+   ],
+   "answer": "carnivorous",
+   "explanation": "",
+   "source": "Probasy Kalyan Bank Ltd. Officer (Cash)- ১৪, প্রবাসী কল্যাণ ব্যাংক -১৪ বাংলাদেশ ব্যাংক (এডি) ১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1009-127",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who eats human flesh is a-",
+   "options": [
+    "carnivore",
+    "cobbler",
+    "cannibal",
+    "cartographer"
+   ],
+   "answer": "cannibal",
+   "explanation": "",
+   "source": "N.U. ০৮-০৯ , রাঃবিঃ (A ৩ ) ১৮-১৯, ইঃবিঃ ( খ) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1009-128",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A vegetarian animal is called---. (তৃণভোজী প্রাণী)",
+   "options": [
+    "a herbivore",
+    "a carnivore",
+    "a vegetarian",
+    "omnivore"
+   ],
+   "answer": "a herbivore",
+   "explanation": "A a herbivore- তৃণভোজী প্রাণী; B a carnivore- মাংসাশী, C a vegetarian- নিরামিষ; D omnivore- সর্বভুক। Sound of Different Animals ( জম্ভর নাম ও জম্ভর ডাক জম্ভর নাম ও জম্ভর 189 Ape( উল্লুক)- Gibber Cuckoo( কোকিল)- 190 Ass( গাধা)- Bray Duck (পাতি হঁাস)- 191 Bears ( ভাল্লুক)- Growl Elephant( 192 Bee (মৌমাছি)- Hum Fly (মাছি)- 193 Bird( পাখি)- Sing, chirp, twitter Goat( ছাগল)/ 194 Bull( বলদ, ষঁাড়)- Bellow Hen( মুরগী)- 195 Cat( বিড়াল)- Mew or purr Horse( ঘোড়া 196 Cock( মোরগ)- Crew Kitten( বিড়ালের বাচ্চা)- 197 Crow (কাক)- Caw Monkey( বানর)-",
+   "source": "জঃবিঃ (B) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1009-131",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "What is the sound made by a goat?",
+   "options": [
+    "Cooing",
+    "hooting",
+    "bleating",
+    "squeaking"
+   ],
+   "answer": "bleating",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রনালয়ের অধীনে বাংলাদেশ টেলিভিশন রির্সাস অফিসার-০৬, পিএসসি’র সহকারী পরিচালক-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1009-132",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Dogs bark, what do horses do?",
+   "options": [
+    "Hum",
+    "Neigh",
+    "Hiss",
+    "Croak"
+   ],
+   "answer": "Neigh",
+   "explanation": "",
+   "source": "সরকারি মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক-১৯, জাতীয় রাজস্ব বোর্ড (পরিদর্শক)-১০, রাঃবিঃ (A ৪ ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1009-129",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word “omnivorous” means:",
+   "options": [
+    "eating only fruits",
+    "eating all types of food",
+    "eating only meat",
+    "eating grass and plants only"
+   ],
+   "answer": "eating all types of food",
+   "explanation": "",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০১",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-ch61-1009-130",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Cannibal” means- ( যে মানুষের মাংস খায়)",
+   "options": [
+    "a person who eats human flesh",
+    "a person who eats animal flesh",
+    "an animal who eats human flesh",
+    "an animal who eats bird flesh."
+   ],
+   "answer": "a person who eats human flesh",
+   "explanation": "",
+   "source": "ইঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1009-135",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Fill in the blank. The owl-",
+   "options": [
+    "bleats",
+    "howls",
+    "hoots",
+    "murmurs"
+   ],
+   "answer": "hoots",
+   "explanation": "",
+   "source": "সমাজসেবা অধিদপ্তরের উপ -সহকারী পরিচালক-০৫, রাঃবিঃ (ভূগোল) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1009-136",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word “Growl” is related to-",
+   "options": [
+    "Wolf",
+    "Hounds",
+    "Tiger",
+    "Elephant"
+   ],
+   "answer": "Tiger",
+   "explanation": "",
+   "source": "মাধ্যমিক সহকারি শিক্ষক নিয়োগ-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1012-143",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Many islands make up-",
+   "options": [
+    "an isles",
+    "an archipelago",
+    "a peninsula",
+    "a continent"
+   ],
+   "answer": "an archipelago",
+   "explanation": "অনেকগুলো দ্বীপ মিলে ˆতরি হয় দ্বীপপুঞ্জ বা archipelago",
+   "source": "১৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৪",
+   "confidence": "high",
+   "bcs": 14
+  },
+  {
+   "id": "expert-ch61-1012-144",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "If a substance is cohesive, it tends to--",
+   "options": [
+    "retain heat",
+    "bend without too much difficulty",
+    "stick together",
+    "break easily"
+   ],
+   "answer": "stick together",
+   "explanation": "যদি কোন কিছুর প্রবণতা হয় আঠালো তবে তা কাজ হলো একসাথে লেগে যাওয়া; Table/ MCQ থেকে কমন ছিলো",
+   "source": "২০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৪",
+   "confidence": "high",
+   "bcs": 20
+  },
+  {
+   "id": "expert-ch61-1012-140",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A statement that can have a double meaning is-",
+   "options": [
+    "Epigraph",
+    "Verbose",
+    "Ambivalent",
+    "Ambiguous"
+   ],
+   "answer": "Ambiguous",
+   "explanation": "",
+   "source": "সিকিউরিটিজ এক্সচেঞ্জ কমিশন (ব্যক্তিগত কর্ম. ) ১৯ জুন ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1012-142",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "‘A person in a family who lived a long time ago is called.",
+   "options": [
+    "Ancestor",
+    "Follower",
+    "Past",
+    "Successor"
+   ],
+   "answer": "Ancestor",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণালয়ের অধীন চলচ্চির ও প্রকাশনা অধিদপ্তরের ক্যামেরাম্যান -১৯, এই নিয়মে হুবহু কমন প্রশ্ন: ICB Capital Management Ltd. Asst. Programmer- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1012-145",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The best describe best describe “the cuckoo”?",
+   "options": [
+    "the scavenger of nature",
+    "a bird that does not sleep at night",
+    "the harbinger of spring",
+    "the queen of the forest"
+   ],
+   "answer": "the harbinger of spring",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B-EE) ১০-১১, জঃবিঃ (B) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1012-146",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One who is on charge of museum-",
+   "options": [
+    "Curator (যাদুঘরের কর্মধক্ষ্য)",
+    "Supervisor",
+    "Caretaker",
+    "Warden"
+   ],
+   "answer": "Curator (যাদুঘরের কর্মধক্ষ্য)",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণালয়ের উপ-সহকারী প্রকৌশলী-১৬, Exim Bank - ১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1013-147",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Climate is a --- of the environment.",
+   "options": [
+    "state",
+    "situation",
+    "rank",
+    "size"
+   ],
+   "answer": "state",
+   "explanation": "পরিবেশের একটা অবস্থা হলো জলবায়ু। এরূপ “অবস্থা ” অর্থ প্রদানে সঠিক অর্থযুক্ত শব্দ state উত্তর।",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৫",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch61-1013-148",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Animals that can live on land and water are-",
+   "options": [
+    "insectivorous",
+    "dinosaurs",
+    "amphibians",
+    "reptiles"
+   ],
+   "answer": "amphibians",
+   "explanation": "যেসব প্রাণী জলে এবং স্থলে বাস করতে পারে তাদেরকে Amphibian (উভচর প্রাণী) বলে।",
+   "source": "Rupali Bank Ltd. (Senior Officer)- ১৩, পরিসংখ্যান ও তথ্য ব্যবস্থাপনা অধি. পরিসংখ্যান কর্মকতার্ -২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1013-149",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Blockbuster” means-( শক্তিশালী কোন কিছু )",
+   "options": [
+    "A large solid piece of stone",
+    "A device to cut off a person’s hefty as a punishment",
+    "Something that makes movement difficult",
+    "A powerful explosive to demolish buildings"
+   ],
+   "answer": "A powerful explosive to demolish buildings",
+   "explanation": "",
+   "source": "১৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৫",
+   "confidence": "high",
+   "bcs": 17
+  },
+  {
+   "id": "expert-ch61-1013-153",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person without manners or polish-",
+   "options": [
+    "Barbarian",
+    "Boorish",
+    "Rustic",
+    "Naive"
+   ],
+   "answer": "Boorish",
+   "explanation": "Barbarian- অসভ্য, Boorish- বর্বর, Rustic- গ্রাম্য, Naive- কথাবার্তা ও আচরণে সাদাসিধে।",
+   "source": "Shajalal Islami Bank Ltd. Trainee Officer (Cash)- ১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1013-154",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Fear of being enclosed in a small closed space.",
+   "options": [
+    "agoraphobia",
+    "claustrophobia",
+    "xenophobia",
+    "paranoia"
+   ],
+   "answer": "claustrophobia",
+   "explanation": "claustrophobia- ছোট জায়গায় আবদ্ধ হয়ে যাওয়ার ভয়ের ব্যাধি; agoraphobia- ভিতরের ভয়ের ব্যাধি; xenophobia- বিদেশি ও তাদের প্রথা সম্বন্ধে ভয় ব্যাধি; paranoia- বিকৃত মস্তিষ্ক বিশেষ।",
+   "source": "Pubali Bank Ltd. Officer/Senoir Officer- ১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1013-150",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A man who is averse to change and progress is said to be- ( যে ব্যক্তি কোন অবস্থার পরিবর্তন ও অগ্রগতি করতে বিতৃষ্ণা করে তাকে conservative বলে )",
+   "options": [
+    "liberal",
+    "democratic",
+    "conservative",
+    "radical"
+   ],
+   "answer": "conservative",
+   "explanation": "liberal- উদার; conservative - রক্ষণশীল; radical - আমূল সংস্কারে বিশ্বাসী ব্যক্তি।",
+   "source": "২৭তম বিসিএস (লিখিত)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৫",
+   "confidence": "high",
+   "bcs": 27
+  },
+  {
+   "id": "expert-ch61-1013-155",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A sneering person who always finds faults---",
+   "options": [
+    "cynic",
+    "cupid",
+    "kleptomaniac",
+    "crone"
+   ],
+   "answer": "cynic",
+   "explanation": "cynic- নাক সিটকানো ব্যক্তি যে সর্বদাই অপরের ভুল ধরে, crone- বৃদ্ধা/ ugly evil-looking old woman, cupid- ধন- সম্পত্তির জন্য লোভাতুর, kleptomaniac- চৌর্যবৃত্তির বাতিক আছে এমন।",
+   "source": "Bangladesh Bank (AD)- ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1013-156",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who is out to destroy government.",
+   "options": [
+    "anarchist",
+    "destroyer",
+    "atheist",
+    "theist"
+   ],
+   "answer": "anarchist",
+   "explanation": "anarchist- নৈরাজ্যবাদী , destroyer- ধ্বংস/বিনাস কারি, atheist- আস্তিক, theist- নাস্তিক। https://www.facebook.com/expertalim/",
+   "source": "Pubali Bank Ltd. (SO)- ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1014-157",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person interested in reading books and nothing else.",
+   "options": [
+    "book-keeper",
+    "scholar",
+    "bookworm ( গ্রন্থকীট )",
+    "students"
+   ],
+   "answer": "bookworm ( গ্রন্থকীট )",
+   "explanation": "",
+   "source": "Janata Bank Ltd. Executive Officer (Afternoon) - ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1014-158",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A mayor is an elected person who runs a-",
+   "options": [
+    "city ( শহর )",
+    "state",
+    "village",
+    "Country"
+   ],
+   "answer": "city ( শহর )",
+   "explanation": "",
+   "source": "নার্সিং ও মিডওয়াইফারি অধি. সিনিয়র স্টাফ নার্স ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1014-159",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "What is the meaning of the word 'post- mortem'?",
+   "options": [
+    "before death",
+    "autopsy",
+    "surgical operation",
+    "declare dead"
+   ],
+   "answer": "autopsy",
+   "explanation": "",
+   "source": "নার্সিং ও মিডওয়াইফারি অধি. সিনিয়র স্টাফ নার্স ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1014-160",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Highly attractive and able to arouse hope or desire- ( লোভনীয়/প্রলুব্ধকর )",
+   "options": [
+    "Alluring",
+    "Elusiveness",
+    "Tenacity",
+    "Knotty"
+   ],
+   "answer": "Alluring",
+   "explanation": "",
+   "source": "Sonali Bank Ltd. (SO)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1014-161",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "To do away with a rule- ( উচ্ছেদ করা )",
+   "options": [
+    "Cancel",
+    "Repeal",
+    "Obliterate",
+    "Abrogate"
+   ],
+   "answer": "Abrogate",
+   "explanation": "",
+   "source": "Social Islami Bank-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1014-162",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One who plays game for pleasure and not professionally-",
+   "options": [
+    "Veteran",
+    "Player",
+    "Connoisseur",
+    "Amateur"
+   ],
+   "answer": "Amateur",
+   "explanation": "Amateur- শৌখিন/ অপেশাদার ক্রীড়াবিদ; Connoisseur - রসপন্ডিত; Veteran - খুব অভিজ্ঞ ব্যক্তি",
+   "source": "Pimeyar Bank Ltd. (MTO)- ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1014-164",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A place that provides refuge-",
+   "options": [
+    "Asylum ( আশ্রয়স্থল)",
+    "Sanatorium",
+    "Shelter",
+    "Orphanage"
+   ],
+   "answer": "Asylum ( আশ্রয়স্থল)",
+   "explanation": "",
+   "source": "জনতা ব্যাংক ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1014-166",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A general pardon granted by the government to political offenders-",
+   "options": [
+    "Pardon",
+    "Excuse",
+    "Honesty",
+    "Amnesty"
+   ],
+   "answer": "Amnesty",
+   "explanation": "A Pardon- ক্ষমা; B Excuse- ক্ষমা; C Honesty- সততা; D Amnesty (রাজক্ষমা)",
+   "source": "জনতা ব্যাংক ( AEO, টেলার) ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1014-168",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Single word for “the man who is not married” is-",
+   "options": [
+    "spinster",
+    "virgin",
+    "bachelor",
+    "non-married"
+   ],
+   "answer": "bachelor",
+   "explanation": "",
+   "source": "সার্কেল এডমিনেসস্ট্রেশন-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1014-169",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who rules without consulting other-",
+   "options": [
+    "democrat",
+    "bureaucrat",
+    "autocrat",
+    "fanatic"
+   ],
+   "answer": "autocrat",
+   "explanation": "",
+   "source": "শ্রম ও কর্মসংস্থান এর সহকারী প্রধান পরিদর্শক-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1014-171",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "An inclination to do kind or charitable acts- ( দয়াশীলতা )",
+   "options": [
+    "Deference",
+    "Besmirch",
+    "Honorary",
+    "Benevolence"
+   ],
+   "answer": "Benevolence",
+   "explanation": "",
+   "source": "National Bank-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1014-172",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Cul-de-sac - ( কানাগলি )",
+   "options": [
+    "selection",
+    "dead end",
+    "error",
+    "bubble"
+   ],
+   "answer": "dead end",
+   "explanation": "",
+   "source": "বাংলাদেশ পল্লী বিদু্যতায়ন সহ. জেনারেল ম্যানে.(অর্থ-হিসাব/অর্থ-রাজস্ব)-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1015-176",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The ability to use language appropriately indifferent circumstances is called--",
+   "options": [
+    "communicative capability",
+    "communicative competence",
+    "communicative skill",
+    "linguistic skill"
+   ],
+   "answer": "communicative competence",
+   "explanation": "communicative competence - হচ্ছে বিভিন্ন পরিস্থিতিতে সঠিকভাবে ভাষা ব্যবহারে দক্ষতা।",
+   "source": "শাঃবিঃপ্রঃবিঃ (A১) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1015-177",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The planting and care of woody plants, especially trees, is known as--",
+   "options": [
+    "arboriculture",
+    "husbandry",
+    "pisciculture",
+    "aquaculture"
+   ],
+   "answer": "arboriculture",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (A) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1015-178",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Camouflage is- ( ছদ্মবেশ ধারণ )",
+   "options": [
+    "an important means of defense",
+    "a tribe",
+    "an insect",
+    "a kin of vegetables"
+   ],
+   "answer": "an important means of defense",
+   "explanation": "",
+   "source": "কুঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1015-179",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Brittle is a substance---. (ভঙ্গুর)",
+   "options": [
+    "which is very bright",
+    "which can be easily broken",
+    "which cannot be easily broken",
+    "which is used for making bars"
+   ],
+   "answer": "which can be easily broken",
+   "explanation": "",
+   "source": "রাঃবিঃ (B) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1015-181",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Under the Marxist theory, Bourgeois an adjective that refers-",
+   "options": [
+    "people who own property",
+    "people who are rich",
+    "people who have power",
+    "people who work for others"
+   ],
+   "answer": "people who are rich",
+   "explanation": "মার্কস তত্ত্ব অনুসারে বুজুর্য়া হচ্ছে মধ্যবিত্ত রক্ষণশীল ধনি শ্রেনী।",
+   "source": "ইঃবিঃ (E) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1015-182",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“To state or believe that somebody is responsible for something bad”?",
+   "options": [
+    "cottage",
+    "crowd",
+    "complaint",
+    "blame"
+   ],
+   "answer": "blame",
+   "explanation": "A cottage- কুঁটির; B crowd- ভিড় C complaint- অভিযোগ; D blame- দোষ import into a country 275 Eccentric খেয়ালী A person who has unusual habit 276 Edifice প্রাসাদ/ A large impressive building অট্টালিকা 277 Egoist স্বার্থপর ব্যি ক্ত A person who thinks and talks too much about himself- 278 Elysium চিরশান্তির দেশ A place of ideal peace and happiness 279 Electorate নিবার্চকমন্ডলী A body of voters 280 Elegy অন্ত্যেষ্টি গাথা/ A formal composition or speech expressing high praise শোকগাথা of somebody 281 Embassy দূতাবাস The group of people who represent their country in a foreign country 282 Encyclopedia বিশ্বকোষ A book containing information of all subjects 283 Epicure/ ভোগবাদী A person who believes in the theory of eat, Epicurean drink & be merry 284 Equivocation দ্বার্থবোধকতা Two contrary things in the same statement 285 Erratic অনিশ্চিতকারী an unreliable person/ 286 Exodus দলবদ্ধভাবে Large scale departure of people প্রস্থান 287 Ecocide প্রকৃতি ধ্বংস The deliberate destruction of the natural environment- 288 Espionage গুপ্ত চরবৃত্তি The act of spying 289 Exhume কবরস্থান To dig up a corpse ( 290 Exiled নির্বাসিত One who is banished from his own country 291 Extrovert বহিমুর্খ Shares his cheerful feelings with others 292 Extravagant অমিতব্যায়ী One who spends lavishly 293 Fastidious খঁুতখঁুতে One who is not easily pleased by anything 294 Fantasy কল্পনা An imaginary story 295 Fatal মারাত্মক that which ends in death 296 Fishmonger মৎস্য ব্যবসায়ী One who deals in fish 297 Flexible নমনীয় (Capable of being/that can be) easily bent 298 Flora উদ্ভিদকুল All the plants of an area/a particular area 299 Florist ফুল বিক্রেতা One who sells flowers 300 Foreclosure নিষ্ক্রয়-সমাপ্তি Foreclosure of a borrower’s right to redeem a mortgage 301 Fortitude সহ্য, বীরত্বপূর্ণ The quality of courage in adverse circumstance 302 Frighten আতঙ্কিত/ভীত To make someone feel fear করা 303 Funambulist দড়াবাজীকর One who walks on ropes 304 Eco পরিবেশগত The word related to environment. খামখেয়ালী মানুষের মৃতদেহ) Recent প্রশ্ন: প্রায় সবই এই বইয়ের",
+   "source": "ইঃবিঃ ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1017-183",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word ‘Emancipation’ means-",
+   "options": [
+    "advocate",
+    "freedom( মুক্তি )",
+    "engage",
+    "portrait"
+   ],
+   "answer": "freedom( মুক্তি )",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ইউনিট- বি, ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1017-184",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word ‘Diaspora’ is related to ----",
+   "options": [
+    "appearance",
+    "concentration",
+    "entrance",
+    "migration"
+   ],
+   "answer": "migration",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ইউনিট- বি, ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1017-187",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word 'Domicile' means- (স্থায়ী বাসস্থান)",
+   "options": [
+    "permanent residence of person",
+    "non-resident",
+    "immigrant",
+    "foreigner"
+   ],
+   "answer": "permanent residence of person",
+   "explanation": "",
+   "source": "চঃবিঃ ( D- সকাল) ১৮-১৯, ( E) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1017-188",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Dessert is--",
+   "options": [
+    "course of fruit, at the end of a meal",
+    "barren land",
+    "go away from",
+    "to be rewarded"
+   ],
+   "answer": "course of fruit, at the end of a meal",
+   "explanation": "Dessert- আহারের পর পরিবেষ্টিত হয় এমন মিষ্টান্ন; ফল পরিবেশন।",
+   "source": "অধিদপ্তরের নিবাহী অফিসার-০৬ , বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (A,E) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1017-190",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A place of ideal peace and happiness-",
+   "options": [
+    "Asylum",
+    "Utopia",
+    "El Dorado",
+    "Elysium"
+   ],
+   "answer": "Utopia",
+   "explanation": "",
+   "source": "Janata Bank Ltd. (JO) – ১১, শাহজালাল ইসলামী ব্যাংক-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1017-185",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The expression ‘distinctive qualities- “ পৃথকীকরণ গুণাগুন ’ means those qualities of a person which.",
+   "options": [
+    "are the same as those of others.",
+    "make him/her different from others.",
+    "emphasize honesty in him/her.",
+    "depend on his/her instincts."
+   ],
+   "answer": "make him/her different from others.",
+   "explanation": "Asylum- আশ্রয়, Utopia- কাল্পনি ক স্বর্গরাজ্য; El Dorado- সুখ শান্তিতে ভরা দেশ; Elysium- চিরশান্তির দেশ;",
+   "source": "ঢাঃবিঃ ইউনিট- সি, ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1017-192",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "‘An extrovert’ is a person who- ( বহিমুর্খ )",
+   "options": [
+    "likes isolation",
+    "shares his cheerful feelings with others",
+    "behaves like a stoic",
+    "keeps himself aloof from others"
+   ],
+   "answer": "shares his cheerful feelings with others",
+   "explanation": "",
+   "source": "নোঃবিঃপ্রঃবিঃ (B) ১১-১২ , চঃবিঃ (B-১) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1017-194",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word ‘electorate’ means -",
+   "options": [
+    "election office",
+    "a body of voters",
+    "many elections",
+    "candidates"
+   ],
+   "answer": "a body of voters",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৯",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch61-1018-199",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Deciduous trees are trees that ----.",
+   "options": [
+    "lost the leaves annually",
+    "are extremely big",
+    "have small leaves",
+    "have fleshy leaves"
+   ],
+   "answer": "lost the leaves annually",
+   "explanation": "Deciduous- ক্ষণস্থায়ী: যেসব গাছ প্রতিবছর পাতা পরিবর্তন করে তাদেরকে Deciduous trees বলে।",
+   "source": "BB Officer ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1018-200",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A man who pays too much attention to his clothes and personal appearance",
+   "options": [
+    "Snob",
+    "Duffer",
+    "Dandy",
+    "Licentious"
+   ],
+   "answer": "Dandy",
+   "explanation": "Snob- নি ম্নমানের লোকদের অবজ্ঞাকারী; Duffer- নির্বোধ লোক, Licentious- দুশ্চরিত্র লোক, Dandy- যে ব্যক্তি নিজের কাপড় চোপড় ও ব্যক্তিত্ব নিয়ে অধিক সময়ক্ষেপণ করে তাকে ( Dandy/ ফুলবাবু ) বলে।",
+   "source": "Agrani Bank Ltd. Senior Officer- ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1018-201",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A book containing information on all subjects--",
+   "options": [
+    "Dictionary",
+    "Appendix",
+    "Informatics",
+    "Encyclopedia"
+   ],
+   "answer": "Encyclopedia",
+   "explanation": "",
+   "source": "পূবালী ব্যাংক (জুনিয়র অফিসার)-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1018-197",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One whose attitude is: ‘eat, drink, and be merry’-",
+   "options": [
+    "Epicurean",
+    "Cynic",
+    "Materialistic",
+    "Stoic"
+   ],
+   "answer": "Epicurean",
+   "explanation": "Epicurean- এমন ব্যক্তি যে খায়, পান করে, আর আনন্দ করে, Cynic- যে শুধু ভুল খুঁজে, Materialistic- বস্তুবাদি/ পার্থিব; Stoic- দার্শনিক ব্যক্তি;",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১০",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-ch61-1018-198",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A fantasy is- ( কল্পনা/কাল্পনিক )",
+   "options": [
+    "a funny film",
+    "a history record",
+    "an imaginary story",
+    "a real-life event"
+   ],
+   "answer": "an imaginary story",
+   "explanation": "",
+   "source": "১৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১০",
+   "confidence": "high",
+   "bcs": 16
+  },
+  {
+   "id": "expert-ch61-1018-202",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A political leader who tries to stir up people = ----.",
+   "options": [
+    "Statesman",
+    "Dictator",
+    "Demagogue",
+    "Martinet"
+   ],
+   "answer": "Demagogue",
+   "explanation": "Demagogue = A leader of the people; but more a rabble rouser. যে রাজনৈতিক নেতা যুক্তি তর্ক উপস্থাপনের বদলে আবেগ উদ্দিপ্ত করার জন্য জনসাধারণকে খেপানোর চেষ্টা করে ।",
+   "source": "Janata Bank Ltd. (JO) - ১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1018-203",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who thinks and talks too much about himself is called a/an-",
+   "options": [
+    "selfish",
+    "egocentric",
+    "egotism",
+    "egoist"
+   ],
+   "answer": "egoist",
+   "explanation": "A selfish- স্বার্থপ র; B egocentric- আত্মকেন্দ্রিক; C egotism- অহংবোধ; D egoist- স্বার্থপর;",
+   "source": "বিভিন্ন মন্ত্রণা./ বিভাগ/ অধি. ব্যক্তিগত কর্মকর্তা (মুক্তিযোদ্ধা) ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1018-204",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One who is not easily pleased by anything- ( খঁুতখঁুতে )",
+   "options": [
+    "Maiden",
+    "Mediaeval",
+    "Precarious",
+    "Fastidious"
+   ],
+   "answer": "Fastidious",
+   "explanation": "Mediaeval- মধ্যযুগীয়; Precarious- অনিশ্চিত; Maiden- অবিবাহিত তরুণী; Fastidious- খঁুতখঁুতে ;",
+   "source": "Turst Bank-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1019-205",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who sells flowers- ( যে ফুল বিক্রি করে )",
+   "options": [
+    "floweriest",
+    "florist( ফুলবিক্রেতা )",
+    "gardener",
+    "hawker"
+   ],
+   "answer": "florist( ফুলবিক্রেতা )",
+   "explanation": "A floweriest- পুষ্পময়; B florist- ফুলবিক্রেতা; C gardener- মালী; D hawker- হকার ║ শুধু ভার্সিটি পরীক্ষায় একবার আসা প্রশ্ন (",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক কোষাধ্যক্ষ)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1019-207",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Choose the meaning of ‘durable’- ( টেকসই )",
+   "options": [
+    "capable of lasting",
+    "unsustainable",
+    "incapable of lasting",
+    "incompatible"
+   ],
+   "answer": "capable of lasting",
+   "explanation": "",
+   "source": "ইঃবিঃ ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1019-208",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A story, with animals as the main characters, and a moral, is called a-",
+   "options": [
+    "legend",
+    "fiction",
+    "parody",
+    "fable"
+   ],
+   "answer": "fable",
+   "explanation": "A legend- কিংবদন্তি; B fiction- উপন্যাস; C parody- প্যারডি; D fable- উপকথা। G-H-I-J 305 Garrulous, বাচাল/ Talkative A person who talks much 306 Globalization বিশ্বায়ন the process by which businesses or other organizations develop international influence or start operating on an international scale. 307 Glossary শব্দকোষ A list of special or technical words with definitions 308 Graffiti দেত্তয়ালের ছবি Drawing or writing on a wall, etc, in a public place 309 Granary গোলা, খামারবাড়ি A place to keep grains 310 Greengrocer সবজিওয়ালা A person who sells fruits and vegetables. 311 Gratis বিনামূল্যে, মাগনা Without making any payment, Free of charge 312 Hawk বাজপাখি A large size bird 313 Hearse শবযান/লাশবাহী গাড়ী A vehicle for carrying dead bodies to the ceremony 314 Heed মনোযোগ দেওয়া Pay careful attention to something. 315 Henpecked স্ত্রৈণ্য, স্ত্রীর বশীভূত A husband who follows the dictates of his wife 316 Heresy প্রচলিত মতের বিরুদ্ধে Belief or opinion contrary to what is generally বিশ্বাস accepted 317 Heterosexual বিপরীতকামী Love or attraction for the opposite sex",
+   "source": "চঃবিঃ (B) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1019-210",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "‘Decennial’ means consisting of or occurring every --",
+   "options": [
+    "five years",
+    "ten years",
+    "six years",
+    "twenty years"
+   ],
+   "answer": "ten years",
+   "explanation": "",
+   "source": "রাঃবিঃ (A ৩ ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1021-212",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "‘An odious crime’ means-",
+   "options": [
+    "punishable",
+    "suicidal",
+    "hateful",
+    "trivial"
+   ],
+   "answer": "hateful",
+   "explanation": "An odious/hateful crime- ঘৃণ্য অপরাধ, punishable- শাস্তিযোগ্য, trivial- নগণ্য, suicidal- আত্মঘাতী",
+   "source": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণা. প্র. অধি. এস্টিমেটর (তড়িৎ) ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1021-213",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A hawk is- ( বাজপাখি )",
+   "options": [
+    "an animal",
+    "a reptile",
+    "an insect",
+    "a bird"
+   ],
+   "answer": "a bird",
+   "explanation": "",
+   "source": "বাংলাদেশ কোস্ট গার্ড ও কৃষি প্রশিক্ষণ একাডেমীর নার্স এবং ফায়ার সার্ভিস অ্যান্ড সিভিল ডিফেন্স-এর ফোরম্যান ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1021-214",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Pay careful attention to something is meant by word.",
+   "options": [
+    "look",
+    "see",
+    "attend",
+    "heed"
+   ],
+   "answer": "heed",
+   "explanation": "",
+   "source": "বাংলাদেশ বেতারের সহ- সম্পাদক -১৯, পরিবার কল্যাণ পরিদর্শিকা-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1021-218",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "- A person who cannot be changed is called in a word:",
+   "options": [
+    "unintelligible",
+    "Indelible",
+    "Illegible",
+    "Incorrigible"
+   ],
+   "answer": "Incorrigible",
+   "explanation": "যে ব্যক্তিকে পরিবর্তন করতে পারা যায় না এক কথায় তাকে বলে incorrigible (অংশোধনীয়; পরিবর্তন করা যায় না এমন।",
+   "source": "Janata Bank (Ass. Executive Off.)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1021-219",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A place where earth and sky seem to meet.",
+   "options": [
+    "admiral",
+    "vortex",
+    "horizon",
+    "rainbow"
+   ],
+   "answer": "horizon",
+   "explanation": "admiral- নৌ-সেনাপতি; vortex- জলের ঘূর্ণি; horizon- দিগন্ত; rainbow- রংধনু। Table/ MCQ থেকে কমন ছিলো",
+   "source": "Bank Asia (TO)-১৬, ঢাঃবিঃ (A) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1021-215",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A den for small animals is called -----.",
+   "options": [
+    "Dyke",
+    "Shed",
+    "Cave",
+    "Hutch"
+   ],
+   "answer": "Hutch",
+   "explanation": "Hutch- খরগোশ রাখার ছোট খাঁচা; Shed- চালা বা চাল; Cave- গর্ত; Dyke- কোন জমির আল/ আলি;",
+   "source": "Bangladesh Development Bank Ltd. SO - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1021-216",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who sells fruits and vegetables is-",
+   "options": [
+    "a vegetable man",
+    "a vegetarian",
+    "a greengrocer",
+    "a hawker"
+   ],
+   "answer": "a greengrocer",
+   "explanation": "A a vegetable man- ভুল ব্যবহার; B a vegetarian- নিরামিষ; C a greengrocer- সবজিওয়ালা; D a hawker- ফেরিওয়ালা। ও অন্যান্য প্রশ্ন- ভালভাবে পড়–ন -",
+   "source": "সরকারি মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক- ১৯, বিভিন্ন মন্ত্রণালয়ের সহকারী মেইনটেন্যান্স ইঞ্জিনিয়ার-২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1021-220",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word “Homogenous” means-",
+   "options": [
+    "of the same kind",
+    "of the same place",
+    "of the same race",
+    "of the same density"
+   ],
+   "answer": "of the same kind",
+   "explanation": "",
+   "source": "১৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৩",
+   "confidence": "high",
+   "bcs": 16
+  },
+  {
+   "id": "expert-ch61-1021-222",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who reads and thinks a lot----. ( বুদ্ধিজীবী )",
+   "options": [
+    "spiritual",
+    "intellectual",
+    "witty",
+    "angry"
+   ],
+   "answer": "intellectual",
+   "explanation": "",
+   "source": "চঃবিঃ (D) ১২-১৩ , PSC -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1022-223",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who thinks and reads a lot is-- -. ( বুদ্ধিজীবী )",
+   "options": [
+    "a spiritual person",
+    "an intellectual",
+    "a humorous person",
+    "a sad person"
+   ],
+   "answer": "an intellectual",
+   "explanation": "",
+   "source": "চঃবিঃ (B) ০৯-১০ , (D) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1022-225",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One who travels from place to place",
+   "options": [
+    "Itinerant",
+    "Mendicant",
+    "Journeymen",
+    "Tramp"
+   ],
+   "answer": "Itinerant",
+   "explanation": "Itinerant - ভ্রমণকারী; পর্যটনশীল; Mendicant - ভিক্ষাজীবী; Journeymen - অভিযাত্রীক; দিনমজুর; Tramp - ভবঘুরে/ পদব্রজে ভ্রমণ/ পায়ে হেঁটে ভ্রমণ। ║ শুধু চাকুরি পরীক্ষায় একবার আসা প্রশ্ন (",
+   "source": "স্ট্যান্ডার্ড ব্যাংক-০৯, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (G) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1022-229",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Gratis” means- ( বিনামূল্যে, মাগনা )",
+   "options": [
+    "Without taking any money",
+    "Without making any payment",
+    "Without taking any care",
+    "Without paying any attention"
+   ],
+   "answer": "Without making any payment",
+   "explanation": "",
+   "source": "জনসংখ্যা ও পরিবার কল্যাণ কর্মকর্তা-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1022-230",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who is skilled in horsemanship --- --.",
+   "options": [
+    "Equestrian",
+    "Jockey",
+    "Cavalier",
+    "Cavalryman"
+   ],
+   "answer": "Jockey",
+   "explanation": "Equestrian- চতুর অশ্বারোহী, Jockey- ঘোড়া দৌড়ের পেশাদার ঘোড়া সওয়ার, Cavalier- অশ্বারোহী সেনাদল, Cavalryman- অশ্বরোহী। যে ব্যক্তি ঘোড়ায় চড়তে দক্ষ তাকে Jockey বলে।",
+   "source": "Shajalal Islami Bank Ltd. Trainee Officer (Cash)- ১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1022-231",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who eats too much ---",
+   "options": [
+    "glutton",
+    "reveler",
+    "sensualist",
+    "omnivorous"
+   ],
+   "answer": "glutton",
+   "explanation": "",
+   "source": "Probasy Kalyan Bank Ltd. (Cash) - ১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1022-227",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Decision that cannot be taken back-",
+   "options": [
+    "irrevocable (স্থির)",
+    "rigid",
+    "order",
+    "brief"
+   ],
+   "answer": "irrevocable (স্থির)",
+   "explanation": "",
+   "source": "Bangladesh Commerce Bank-০৮, Standard Bank-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1022-228",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Hydrophobia” is the fear of-",
+   "options": [
+    "closed space",
+    "examination",
+    "water",
+    "snakes"
+   ],
+   "answer": "water",
+   "explanation": "examination- পরীক্ষা; snakes- সাপ; পানি দেখে ভয় পাওয়ার নাম হলো Hydrophobia Repeat হতে পারে) ভালভাবে পড়–ন - ║",
+   "source": "মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তর (উপ-পরিদর্শক)-১৩, চঃবিঃ (G) ০৯-১০ , ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1022-232",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Drawing or writing on a wall, etc, in a public place is called- : ( দেত্তয়ালের ছবি )",
+   "options": [
+    "graffiti",
+    "painting",
+    "wall writing",
+    "chika mara"
+   ],
+   "answer": "graffiti",
+   "explanation": "",
+   "source": "সমাজসেবা অধিদপ্তরের ফিল্ড সুপারভাইজার-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1022-233",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A place to keep grains- (গোলা,খামারবাড়ি/শস্য জমা রাখার স্থান)",
+   "options": [
+    "Store room",
+    "Storage",
+    "Granary",
+    "Pantry"
+   ],
+   "answer": "Granary",
+   "explanation": "",
+   "source": "সমাজ সেবা অধিদপ্তর ইনস্ট্রাক্টর-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1022-234",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A disease that cannot be cured is called a/an-",
+   "options": [
+    "incurable disease",
+    "uncurable disease",
+    "incorrigible disease",
+    "dicurable disease"
+   ],
+   "answer": "incurable disease",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণা./বিভাগ/অধি.ব্যক্তিগত কর্মকর্তা (সাধারণ) ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1022-235",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A sound which cannot be heard--",
+   "options": [
+    "Audible",
+    "Inaudible",
+    "Obsolete",
+    "Whisper"
+   ],
+   "answer": "Inaudible",
+   "explanation": "",
+   "source": "Pubali Bank (Junior Officer, Cash) -০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1023-236",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Work for which no regular salary is paid-( অবৈতনিক পদ )",
+   "options": [
+    "Honorable",
+    "Honorary",
+    "Temporary",
+    "Ad-hoc"
+   ],
+   "answer": "Honorary",
+   "explanation": "",
+   "source": "প্রবাসী কল্যাণ ব্যাংক সিনিয়র অফিসার -০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1023-237",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Heptagon” means-",
+   "options": [
+    "five sides",
+    "seven sides",
+    "triangle",
+    "straight"
+   ],
+   "answer": "seven sides",
+   "explanation": "A five sides- পঁাচ পক্ষ; B seven sides- সাত পক্ষ; C triangle- ত্রিভ‚জ; D straight- সোজা।",
+   "source": "শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের সহকারী প্রধান পরিদর্শক -০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1023-240",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The right and power to apply the law-",
+   "options": [
+    "Nugatory",
+    "Jurisdiction",
+    "Lawrence",
+    "Judiciary"
+   ],
+   "answer": "Jurisdiction",
+   "explanation": "Nugatory- তুচ্ছ; Jurisdiction- এখতিয়ার, আইনগত অধিকার; Judiciary- বিচার বিভাগ; 373 Myopia ক্ষীণদৃষ্টি A stage of short-sightedness 374 Musk সুগন্ধি ˆতরীতে A substance used in making perfume. ব্যবহৃত পদার্থ 375 Narcissism আত্মরতি/স্বকাম The habit of admiring one’s own appearance 376 Nepotism স্বজনপ্রীতি Undue favour shown by a person in power 377 Netizen নেটওয়ার্ক A person who uses the internet ব্যবহারকারী 378 Numismatist মুদ্রা সংগ্রাহক One who collects coins as hobby 379 Obscure অস্প ষ্ট An area or individual that is not well-known is 380 Octogenarian অশীতিপর/ ৮০-৮৯ A person whose age is in 80-90 is called 381 Opaque অস্বচ্ছ (Incapable of being/that cannot be) seen through 382 Ordinance অধ্যাদেশ, রায় authoritative order/ An Ordinance is a law. 383 Marxism মার্কসের তত্ত্ব The key of the theory is Class relations and societal conflict. Recent প্রশ্ন: প্রায় সবই এই বইয়ের",
+   "source": "Sonali Bank Ltd. (SO)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1024-241",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Who is a Netizen?",
+   "options": [
+    "one who uses the internet",
+    "a bad citizen",
+    "one who is not citizen of a country",
+    "a citizen of Nottingham"
+   ],
+   "answer": "one who uses the internet",
+   "explanation": "",
+   "source": "রাঃবিঃ ইউনিট- এ, (কলা অনুষদ, সকাল-গ্রুপ-১) ১৯-২০; রাবি: ইউনিট- এ (গ্রুপ-১) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1024-246",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Incapable of being seen through ---. ( অস্বচ্ছ)",
+   "options": [
+    "Ductile",
+    "Opaque",
+    "Obsolete",
+    "Probable"
+   ],
+   "answer": "Opaque",
+   "explanation": "",
+   "source": "Exim Bank- ১১ , Trust Bank Ltd. (MTO) -১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1024-242",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "‘A legal authorization of debtors to postpone payment’ is known as-",
+   "options": [
+    "Moratorium",
+    "Deferment",
+    "Preemption",
+    "Bad debt"
+   ],
+   "answer": "Moratorium",
+   "explanation": "",
+   "source": "BTRC উপ- সহ. পরি.-কারিগরি, (১৯ ফেব্র্রু-২১)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1024-243",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "An ordinance is-",
+   "options": [
+    "a book",
+    "a law",
+    "an arms factory",
+    "a news"
+   ],
+   "answer": "a law",
+   "explanation": "",
+   "source": "NSI ( কম্পি. অপা.) ০৩ এপ্রিল ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1024-248",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who is always dissatisfied-",
+   "options": [
+    "Heretic",
+    "Felon",
+    "Malcontent",
+    "Surrogate"
+   ],
+   "answer": "Malcontent",
+   "explanation": "Heretic- প্রচলিত মতবিরোধী ব্যক্তি; Felon- নৃশংস; গুরুতর অপরাধে দোষী ব্যক্তি; Malcontent- কোন কিছুতে খুশি নয় এমন অসন্তষ্ট লোক; Surrogate- প্রতিনিধি;",
+   "source": "বাংলাদেশ কমার্স ব্যাংক-০৮, আল-আরাফা ইসলামি ব্যাংক-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1024-249",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One who is neither intelligent nor dull-",
+   "options": [
+    "Tolerable",
+    "Commoner",
+    "Mediocre",
+    "Diligent"
+   ],
+   "answer": "Mediocre",
+   "explanation": "Tolerable- সহনীয়; Commoner- সাধারণ লোক; Mediocre- মাঝারি মানের; Diligent- পরিশ্রমী;",
+   "source": "Social Islami Bank-১০, PSTU (BS C) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1025-250",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "First language means the --- language.",
+   "options": [
+    "important",
+    "main",
+    "natural",
+    "official"
+   ],
+   "answer": "natural",
+   "explanation": "First language বলতে মূলত মায়ের ভাষাকে বুঝায় তাই উত্তর হিসেবে natural না থাকলে main/ important উত্তর করা যাবে।",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৭",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch61-1025-253",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A mental illness in which somebody has a strong desire, which they cannot control to steal things’ is expressed by- (চুরি করিবার বাতিক)",
+   "options": [
+    "insomnia",
+    "kleptomania",
+    "anemia",
+    "amnesia"
+   ],
+   "answer": "kleptomania",
+   "explanation": "নিয়ন্ত্রণ করতে পারে না এমন চুরি করার মানসিক রোগ; ইংরেজি প্রকাশ- kleptomania ( ক্লিপটোমেনিয়া )",
+   "source": "জনপ্রশাসন মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1025-255",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Transferring part of management responsibility to a third party is called-",
+   "options": [
+    "brokering",
+    "outsourcing",
+    "merchandizing",
+    "forwarding"
+   ],
+   "answer": "outsourcing",
+   "explanation": "",
+   "source": "Sonali Bank Ltd. (SO)- ১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1025-256",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who tries to deceive people by claiming to be able to do wonderful things",
+   "options": [
+    "trickster",
+    "impostor",
+    "magician",
+    "mountebank"
+   ],
+   "answer": "mountebank",
+   "explanation": "",
+   "source": "Janata Bank Ltd. AEO (Teller)- ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1025-252",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Giving undue favour to one’s own kith and kin-",
+   "options": [
+    "Nepotism",
+    "Favoritism",
+    "Worldliness",
+    "Corruption"
+   ],
+   "answer": "Nepotism",
+   "explanation": "নিজের আত্ম ীয়স্বজন দের পক্ষে অযৌক্তিক পক্ষপাতিত্ব করা; যাকে এককথায় বলা হয়- Nepotism - স্বজনপ ্রীতি; Favoritism - প্রিয় ব্যক্তিদের প্রতি পক্ষপাতিত্ব; Worldliness - পার্থিবজ্ঞান; Corruption- দুনীর্তি; Repeat হতে পারে) ভালভাবে পড়–ন - ║ ব্যাখ্যা: mountebank- যে ব্যক্তি চটকদার কথা বলে মানুষকে ঠকাবার চেষ্টা করে। trickster- প্রতারক, impostor- ভন্ড, magician - জাদুকর;",
+   "source": "Exim Bank-১১, ক্ষুদ্র ্ও কুটির শিল্প অফিসার-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1025-257",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person with the same as another—",
+   "options": [
+    "Nickname",
+    "Namesake",
+    "Anonymous",
+    "Pseudonym"
+   ],
+   "answer": "Namesake",
+   "explanation": "Nickname- ডাকনাম; Namesake- মিতা/সমনামে ব্যক্তি; Anonymous- বেনামী; Pseudonym- ছদ্মনাম;",
+   "source": "Sonali Bank Ltd. (SO)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1025-258",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word officials means-",
+   "options": [
+    "Plural number of official.",
+    "Language used in offices.",
+    "Plural number of office.",
+    "Vague expression."
+   ],
+   "answer": "Language used in offices.",
+   "explanation": "officials মানে অফিসে বা আনুষ্ঠানিক পরিবেশে ব্যবহৃত ভাষা।",
+   "source": "৩৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৭",
+   "confidence": "high",
+   "bcs": 33
+  },
+  {
+   "id": "expert-ch61-1025-259",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The meaning of the word ‘orchestrate’ is:",
+   "options": [
+    "organize orchestra party",
+    "meeting requirements",
+    "stage-manage",
+    "applying special musical skill"
+   ],
+   "answer": "stage-manage",
+   "explanation": "orchestrate – অর্কেষ্ট্রার জন্য রচনা করা, বিন্যস্ত করা, সুর সংযোজন করা; গানের মঞ্চ তৈরি করা;",
+   "source": "Bangladesh Development Banka Ltd. Senior Officer (General) - ১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1026-260",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A Mediator is ---. ( মধ্যবতীর্ কেউ )",
+   "options": [
+    "A thoughtful Person",
+    "A Middle man",
+    "A media expert",
+    "A settler of disputes ( বিবাদ মিমাংশা )"
+   ],
+   "answer": "A settler of disputes ( বিবাদ মিমাংশা )",
+   "explanation": "",
+   "source": "Bangladesh Krishi Bank Ltd. Cashier- ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1026-261",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Class relations and societal conflict is the key understanding of -----.",
+   "options": [
+    "feminism",
+    "structuralism",
+    "formalism",
+    "marxism"
+   ],
+   "answer": "marxism",
+   "explanation": "Marxism হচ্ছে কার্ল মার্কসের দেয়া রাজনৈতিক এবং অর্থনৈতিক মতবাদসমূহ যেগুলো সমাজে বিভিন্ন শ্রেণীর মধ্যে বিরোধিতা বা দ্বন্দ্বের সৃষ্ট সামাজিক পরিবর্তন ও বিকাশ ব্যাখা করেছে।",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৮",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-ch61-1026-262",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One millionth of a second is called:",
+   "options": [
+    "nano-second",
+    "micro-second",
+    "mini-second",
+    "mili-second"
+   ],
+   "answer": "micro-second",
+   "explanation": "micro-second = একসেকেন্ডের দশলক্ষ ভাগের একভাগ; ( 10 −6 seconds ) [সাধারণত US এ ব্যবহৃত] ║ শুধু ভার্সিটি পরীক্ষায় একবার আসা প্রশ্ন (",
+   "source": "সমাজসেবা অধিদপ্তরে অফিসার সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1026-267",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Who is a Netizen?",
+   "options": [
+    "a good citizen",
+    "a bad citizen",
+    "a person who uses the internet",
+    "a foreign tourist"
+   ],
+   "answer": "a person who uses the internet",
+   "explanation": "",
+   "source": "রাঃবিঃ ১৮-১৯ ইউনিট এ (গ্র্রুপ-১)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1026-268",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word ‘lexicography’ relates to ----.",
+   "options": [
+    "Geography",
+    "Psychology",
+    "Dictionary",
+    "Biology"
+   ],
+   "answer": "Dictionary",
+   "explanation": "",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1026-270",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "‘Manifesto’ means- ( ইস্তেহার/ঘোষণাপত্র )",
+   "options": [
+    "various forms",
+    "manifold thing",
+    "policy statement",
+    "well behaved"
+   ],
+   "answer": "policy statement",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ (D) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1026-263",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "What is the word which means, ‘a flash of light which is followed by a thunder’? ( ঝড়ের সময় সে আলোর ঝলকানি হয় তার নাম কি? )",
+   "options": [
+    "thunder storm",
+    "avalanche",
+    "lightning ( বজ্র )",
+    "lightish"
+   ],
+   "answer": "lightning ( বজ্র )",
+   "explanation": "",
+   "source": "থানা সহকারী শিক্ষা অফিসার-৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1026-264",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "What is the single word for ‘the inability to see things clearly when they are far away?",
+   "options": [
+    "myopia (ক্ষীণদৃষ্টি)",
+    "myefoma",
+    "myalgia",
+    "anelmia"
+   ],
+   "answer": "myopia (ক্ষীণদৃষ্টি)",
+   "explanation": "",
+   "source": "ভূূমি ও প্রতিরক্ষা মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা এবং বাংলাদেশ রেল্ওয়ের উপ-সহকারী প্রককৌশলী-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1026-265",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Myopia is connected with ---- (চোখের সমস্যার সাথে জড়িত- ক্ষীণদৃষ্টি)",
+   "options": [
+    "ears",
+    "eyes",
+    "lungs",
+    "legs"
+   ],
+   "answer": "eyes",
+   "explanation": "",
+   "source": "Trust Bank-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1026-266",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word “omnivorous” means:",
+   "options": [
+    "eating all types of food",
+    "eating only fruits",
+    "eating only meat",
+    "eating grass and plants"
+   ],
+   "answer": "eating all types of food",
+   "explanation": "",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৮",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-ch61-1026-271",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "‘Millennium’ is a period of--- ( সহস্র বৎসর )",
+   "options": [
+    "100 years",
+    "500 years",
+    "1000 years",
+    "2500 years"
+   ],
+   "answer": "1000 years",
+   "explanation": "",
+   "source": "ইঃবিঃ (F) - ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1026-272",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Which of the following refers to a person?",
+   "options": [
+    "octagon",
+    "octave",
+    "octogenarian",
+    "octopus"
+   ],
+   "answer": "octogenarian",
+   "explanation": "a) octagon- অষ্টভূজ; b) octave- অষ্টক; c) octogenarian( ৮০-৯০ বছর বয়সী ); d) ctopus( অক্টোপাস )",
+   "source": "পাঃবিঃপ্রঃবিঃ (B) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1026-273",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "An area or individual that is not well- known is: ( অস্পষ্ট )",
+   "options": [
+    "unknown",
+    "common",
+    "obvious",
+    "obscure"
+   ],
+   "answer": "obscure",
+   "explanation": "",
+   "source": "রাঃবিঃ (A) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1029-274",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A remedy for all diseases is ---.",
+   "options": [
+    "stoic",
+    "marvel",
+    "panacea",
+    "recompense"
+   ],
+   "answer": "panacea",
+   "explanation": "",
+   "source": "মাদক নিয়ন্ত্রণ অধি.-সিপাই (২৯ জানু. ২১)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1029-275",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Write down the minutes of the meeting. Here the word ‘minutes’ means---",
+   "options": [
+    "time limit",
+    "written records",
+    "details of the meeting",
+    "summary of the meeting"
+   ],
+   "answer": "written records",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণালয়ের অধীন চলচ্চির ও প্রকাশনা অধিদপ্তরের ক্যামেরাম্যান -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1029-276",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One who retires from society to live a solitary life is known as:",
+   "options": [
+    "Recluse",
+    "Teetotaler",
+    "Iconoclast",
+    "Epicure"
+   ],
+   "answer": "Recluse",
+   "explanation": "",
+   "source": "রপ্তানি প্রক্রিয়া. কতৃর্. (সহ. ব্যব.) ০২ ফেব্র্রু ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1029-279",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Stockings are --- socks.",
+   "options": [
+    "long",
+    "small",
+    "big",
+    "short"
+   ],
+   "answer": "long",
+   "explanation": "Stockings ( লম্বা মোজা ); long socks- লম্ব া মোজা Table/ MCQ থেকে কমন ছিলো",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২১",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch61-1029-277",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "What do you mean by the word ‘syllable’?",
+   "options": [
+    "Parts of a syllabus",
+    "Synonym of a syllabus",
+    "Part of a word",
+    "None of the above"
+   ],
+   "answer": "Part of a word",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রনালয়ের অধীন চলচ্চিত্র ও প্রকাশনা অধিদপ্তরের ক্যামেরাম্যান-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1029-280",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A remedy for all diseases. ( সর্বরোগের ঔষধ )",
+   "options": [
+    "Exorcism",
+    "Incantation",
+    "Panacea",
+    "antibiotic"
+   ],
+   "answer": "Panacea",
+   "explanation": "Exorcism- ভুত ঝাড়ানোর মন্ত্র; Incantation- যাদুমন্ত্রচ্চারণ; antibiotic- জীবাণু প্রতিরোধী-",
+   "source": "Al-Arafah Islami Bank Ltd. (MTO) – ১৩, রাঃবিঃ ( ভাষা ) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1030-281",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A remedy for all diseases.",
+   "options": [
+    "Cure",
+    "Panacea",
+    "Panorama",
+    "Polyglot"
+   ],
+   "answer": "Panacea",
+   "explanation": "",
+   "source": "IFIC Bank Ltd. (MTO) – ১৩, কারিগারি শিক্ষা অধিদপ্তরে ইনস্ট্রাক্টর-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1030-282",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "‘Razzmatazz’ means--",
+   "options": [
+    "A musical instrument",
+    "A well-planned programmer",
+    "A noisy activity",
+    "A musical drama"
+   ],
+   "answer": "A noisy activity",
+   "explanation": "",
+   "source": "১৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২২",
+   "confidence": "high",
+   "bcs": 17
+  },
+  {
+   "id": "expert-ch61-1030-283",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Syntax” means",
+   "options": [
+    "Manner of speech",
+    "Sentence building ( বাক্যতত্ত্ব )",
+    "Supplementary",
+    "Synchroming act"
+   ],
+   "answer": "Sentence building ( বাক্যতত্ত্ব )",
+   "explanation": "",
+   "source": "১১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২২",
+   "confidence": "high",
+   "bcs": 11
+  },
+  {
+   "id": "expert-ch61-1030-284",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A process involving too much official formality--",
+   "options": [
+    "Nepotism",
+    "Diplomacy",
+    "Red-tapism",
+    "Bureaucracy"
+   ],
+   "answer": "Red-tapism",
+   "explanation": "Nepotism- স্বজনপ্রাীতি; Diplomacy -কূটনীতি; Red-tapism - সরকারী কাজকর্মে ব্যাপক আনুষ্ঠানিক প্রক্রিয়া- Bureaucracy- আমলাতন্ত্র;",
+   "source": "Al-Arafah Islami Bank Ltd. (MTO)- ১১, চঃবিঃ (A ১ ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1030-285",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A name adopted by an author in his writings-",
+   "options": [
+    "Pseudonym",
+    "Nickname",
+    "Title",
+    "Nomenclature"
+   ],
+   "answer": "Pseudonym",
+   "explanation": "Pseudonym- ছদ্মনাম; Nickname- ডাকনাম; Title- শিরোনাম; Nomenclature- নামকরণের পদ্ধতি;",
+   "source": "Jamuna Bank Ltd. (PO) -১৪, IFIC Bank -১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1030-287",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who performs the art of making statues using clay---",
+   "options": [
+    "Mediator",
+    "Arbitrator",
+    "Sculptor",
+    "Miniature"
+   ],
+   "answer": "Sculptor",
+   "explanation": "Mediator - মধ্যস্থকারী; Arbitrator - দুপক্ষের মধ্যে মধ্যস্থতাকারী; Sculptor - ভাস্কর; Miniature - ক্ষুদ্র",
+   "source": "Dhaka Bank- ১১, Trust Bank-১২-১৩, রাঃবিঃ (B-Law) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1030-288",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Anything written in a letter after it is signed.",
+   "options": [
+    "Posterity",
+    "Post diction",
+    "Postscript",
+    "Corrigendum"
+   ],
+   "answer": "Postscript",
+   "explanation": "Posterity- বংশধরগণ, উত্তরপুরুষ; Postscript- সর্বশেষ তথ্য; Corrigendum- শুদ্ধিপত্র",
+   "source": "Shahjalal Islani Bank Ltd. Trainee (SO)- ১৩, United Commercial Bank-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1030-289",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "In English grammar, --- deals with formation of sentences.",
+   "options": [
+    "Morphology",
+    "Etymology",
+    "Syntax",
+    "Semantics"
+   ],
+   "answer": "Syntax",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২২",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch61-1030-290",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The profession of teaching is known as- (শিক্ষাদানবিদ্যা)",
+   "options": [
+    "tulor",
+    "pedagogy",
+    "linguistic",
+    "teachology"
+   ],
+   "answer": "pedagogy",
+   "explanation": "",
+   "source": "পল্লী উন্নয়ন ও সমবায় বিভাগের ১টি বাড়ি ১টি খামার প্রকল্পের জেলা সমন্বয়কারী-১৭, NSI- এর সহকারী পরিচালক-১৫, তথ্য মন্ত্রণালয়ের সহকারী পরিচালক (গ্রেড-২)-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1030-292",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Rhetoric” is- ( শুদ্ধ ভাষার ব্যবহার )",
+   "options": [
+    "The ability to lie without revealing it with body language.",
+    "A technique used to speak faster.",
+    "The skill of using language persuasively.",
+    "The ability to interpret complex"
+   ],
+   "answer": "The skill of using language persuasively.",
+   "explanation": "",
+   "source": "চঃবিঃ ( D- সকাল) ১৮-১৯, ইঃবিঃ (C) ১১-১২, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ( D ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1031-293",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Plebiscite” is a term related to-",
+   "options": [
+    "Medicine",
+    "Politics",
+    "Law",
+    "Technology"
+   ],
+   "answer": "Politics",
+   "explanation": "A Medicine- ঔষুধ; B Politics- রাজনীতি; C Law- আইন; D Technology- প্রযুক্তি;",
+   "source": "১৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৩",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch61-1031-294",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Ring Master” is a person in charge of ---.",
+   "options": [
+    "a bus counter",
+    "a circus performance",
+    "a cinema hall",
+    "a dramatic performance"
+   ],
+   "answer": "a circus performance",
+   "explanation": "",
+   "source": "সহকারী আবহাওয়াবিদ-০৭, জঃবিঃ (C) ১৪-১৫, খুঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1031-297",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who always doubts is called a/an:",
+   "options": [
+    "anarchist",
+    "stoic",
+    "skeptic",
+    "pessimist"
+   ],
+   "answer": "skeptic",
+   "explanation": "skeptic (সংশয়বাদী) হলো এমন ব্যক্তি যে সর্বদা সংশয় প্রকাশ করে। anarchist- নৈরাজ্যবাদী, stoic - নির্বিকার ব্যক্তি, pessimist - ˆনরাশ্যবাদী।",
+   "source": "রেলপথ মন্ত্রণালয়ের অধীন বাংলাদেশ রেলওয়ের উপসহকারী প্রকৌশলী (ব্রিজ) - ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1031-298",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A temporary stay at a place ---.",
+   "options": [
+    "Sojourn",
+    "Oriental",
+    "Utopian",
+    "Wanton"
+   ],
+   "answer": "Sojourn",
+   "explanation": "Sojourn- করো সাথে কোথাও কিছু কালের জন্য থাকা, Oriental- প্রাচ্য সম্বন্ধীয়, Utopian- আকর্ষণীয়/ আকাশকুসুম, Wanton- খেয়ালি।",
+   "source": "Shajalal Islami Bank Ltd. Trainee Officer (Cash)- ১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1031-299",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A place for sick people who need long periods for recovery.",
+   "options": [
+    "clinic",
+    "hospital",
+    "sanatorium",
+    "asylum"
+   ],
+   "answer": "sanatorium",
+   "explanation": "sanatorium- অসুস্থলোকদের জন্য স্থায়ীভাবে স্বাস্থ্যনিবাস; hospital- হাসপাতাল; asylum- আশ্রয়স্থান;",
+   "source": "Probasy Kalyan Bank Ltd. (Cash) - ১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1031-300",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A child unusual or remarkable talent.",
+   "options": [
+    "scholar",
+    "diligent",
+    "freak",
+    "prodigy"
+   ],
+   "answer": "prodigy",
+   "explanation": "অত্যন্ত Talented Unusual শিশুকে Prodigy বলে।",
+   "source": "Rajshahi Krishi Unnoyon Bank (Officer)- ১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1031-295",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word 'Paranoid' is connected with-",
+   "options": [
+    "Philosophy",
+    "Psychology",
+    "theology",
+    "anthropology"
+   ],
+   "answer": "Psychology",
+   "explanation": "",
+   "source": "রাঃবিঃ (D ১ ) ১৮-১৯, কারিগরী অধিদপ্তরে চিফ ইন্সট্রাক্ট্রর (নন টেক)-০৩, নার্সিং ও মিডওয়াইফারি অধিদপ্তরের মিডওয়াইফ-১৭, চঃবিঃ ( ঘ) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1031-301",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The meaning of the word ‘species’ is:",
+   "options": [
+    "ingredient used in cooking",
+    "sample of creation",
+    "group of human being",
+    "group of animals, plants"
+   ],
+   "answer": "group of animals, plants",
+   "explanation": "জীব ও প্রাণীর জাতি নির্দেশ শব্দ প্রজাতি হলো species;",
+   "source": "Bangladesh Development Banka Ltd. Senoir Officer (General) - ১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1031-302",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One who conceals his identity as a writer under an assumed pen-name",
+   "options": [
+    "pompous",
+    "plagiarist",
+    "pseudonym",
+    "philistine"
+   ],
+   "answer": "pseudonym",
+   "explanation": "pompous- জঁাকজমকপূর্ণ; plagiarist- কুম্ভীলক /চন্দ্ররেণু/হুবহু নকলকারী; pseudonym- ছদ্মনাম; philistine- সংকীর্ণমনা ব্যক্তি;",
+   "source": "পল্লী কর্ম উন্নয়ন ফাউন্ডেশনের সহকারী ম্যানেজার -১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1031-303",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Be the embodiment is the perfect example of---. ( ব্যক্তিত্ব দান করা )",
+   "options": [
+    "Idol",
+    "Characterize",
+    "Personify",
+    "Signify"
+   ],
+   "answer": "Personify",
+   "explanation": "A Idol - দেবমূর্তি/ প্রতিমা; B Characterize- বৈশিষ্ট্যযুক্ত; C Personify- ব্যক্তি রুপে প্রকাশ/ ব্যক্তিত্ব আরোপ করা। D Signify- অর্থ বোঝানো, সূচিত করা;",
+   "source": "Jamuna Bank-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1032-309",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "An expression of mild disapproval is—",
+   "options": [
+    "warning",
+    "denigration",
+    "impertinence",
+    "reproof"
+   ],
+   "answer": "reproof",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ২০১৮-১৯ (এফ) ইউনিট",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1032-310",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Who is a puppeteer? One who:",
+   "options": [
+    "make puppets",
+    "performs with puppets( পুতুল )",
+    "sells puppets",
+    "dances with puppets"
+   ],
+   "answer": "performs with puppets( পুতুল )",
+   "explanation": "",
+   "source": "রাঃবিঃ (A২) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1032-311",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Posthumous” means- ( পিতার মৃতু্যর পর জাত সন্তান )",
+   "options": [
+    "human qualities",
+    "occurring before birth",
+    "occurring after death",
+    "being rational"
+   ],
+   "answer": "occurring after death",
+   "explanation": "",
+   "source": "জঃবিঃ (D) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1032-307",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A religious discourse- ( নৈতিক/ধমীর্য় বক্তৃতা )",
+   "options": [
+    "Preach",
+    "Stanza",
+    "Sanctorum",
+    "Sermon"
+   ],
+   "answer": "Sermon",
+   "explanation": "",
+   "source": "Probasy Kalyan Bank Ltd. Officer (Cash)- ১৪, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (D) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1032-314",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word ‘prerogative’ most nearly means-- ( বিশেষ ক্ষমতা )",
+   "options": [
+    "a harsh, grating sound",
+    "a trite, common or flat remark",
+    "a slight or surface burn",
+    "an exclusive right or privilege"
+   ],
+   "answer": "an exclusive right or privilege",
+   "explanation": "",
+   "source": "ইঃবিঃ (E) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1032-315",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The expression 'straw vote' means- (সাধারণ ভোট)",
+   "options": [
+    "unofficial survey of public opinion",
+    "yes-no vote",
+    "manipulated election",
+    "universal franchise"
+   ],
+   "answer": "unofficial survey of public opinion",
+   "explanation": "",
+   "source": "চঃবিঃ ২০১৮-১৯ ইউনিট (ডি) (সকাল)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1032-316",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "'A prodigy' is- ( বিস্ময়কর লোক/ ˆদত্য )",
+   "options": [
+    "an extra-ordinary person",
+    "a wasteful person",
+    "a common man",
+    "a musician"
+   ],
+   "answer": "an extra-ordinary person",
+   "explanation": "",
+   "source": "চঃবিঃ ২০১৮-১৯ ইউনিট (ডি) (সকাল)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1032-317",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The word 'ringleader' is connected with:",
+   "options": [
+    "politics",
+    "sports",
+    "business",
+    "crime"
+   ],
+   "answer": "crime",
+   "explanation": "A politics- রাজনীতি; B sports- খেলাধুলা; C business- ব্যবসায়ী; D crime- অপরাধ T-U-V-W-X-Y-Z 457 Tangible স্পর্শীয় Something that is perceptible by touch-- 458 Tanner চামার One who converts raw hide into leather. 459 Tannery চামরা প্রক্রিয়ার A place/ workshop where animal hides( কারখানা 460 Telepathy মন জানাজানি The power of reading the thoughts of others 461 Temperate সংযত A ‘Mild-mannered’ person is a person who is temperate 462 Tout পতিতার দালাল A person who bring customers for a prostitute 463 Tribute রাজস্ব Something given or done as an expression of esteem 464 Truant স্কুল পালানো, কর্ম A student who stays from the school/class without ফঁাকিবাজ permission or One who pretends illness to escape duty 465 Unwavering দ্বিধাহীন One who is assertive is called Unwavering 466 Usurer সুদখোর One who lends money at a very high interest 467 Utopia স্বপ্নরাষ্ট্র An imaginary state of society is called 468 Vegetarian নিরামিষভোষী never eats any animal products 469 Versatile বহুমুখী A person who is able to do many different things 470 Veteran খুব অভিজ্ঞ ব্যক্তি A person with a long experience of any occupation 471 Wheel Wright চক্রনির্মাতা One who makes wheels for carriages and carts 472 Wick পলিতা The piece of string in the centre of a candle 473 Widow বিধবা A woman who has lost her husband 474 Widower বিপত্নীক A man who has lost his wife by death or other cause. 475 Windfall দৈবধন An unexpected piece of good fortune 476 Wink চক্ষুর পলক To close one eye briefly একাধিক পরীক্ষায় কমন পড়া- BCS, Bank, Varsity",
+   "source": "রাঃবিঃ ২০১৮-১৯ ইউনিট (এ) (গ্র্রুপ-২)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1033-318",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One who pretends illness to escape duty- (স্কুল পালানো, কর্ম ফঁাকিবাজ)",
+   "options": [
+    "Truant",
+    "Malingerer",
+    "hypocrite",
+    "Concubine"
+   ],
+   "answer": "Truant",
+   "explanation": "",
+   "source": "Janata Bank Ltd. (JO) – ১১, IFIC Bank-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1033-319",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A strict vegetarian-",
+   "options": [
+    "rarely eats animal products",
+    "sometimes eats eggs",
+    "never eats any animal products",
+    "never eats protein"
+   ],
+   "answer": "never eats any animal products",
+   "explanation": "",
+   "source": "জঃবিঃ (B) ০৯-১০ , ঢাঃবিঃ (A) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1033-320",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A man whose wife has died is called-",
+   "options": [
+    "widow",
+    "spinster",
+    "widower",
+    "Bachelor"
+   ],
+   "answer": "widower",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৫",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-ch61-1034-323",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The piece of string in the centre of a candle .",
+   "options": [
+    "Yoke",
+    "Wick",
+    "Vane",
+    "Tenor"
+   ],
+   "answer": "Wick",
+   "explanation": "Yoke - জোয়াল/ দাসত্বের চিহ্ন; Wick- পলিতা; Vane- বায়ুনিশান/পাখা; Tenor- মর্ম, প্রচলিত ধারা।",
+   "source": "Dhaka Bank Ltd. (MTO)-১১, Trust Bank-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1034-327",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Something that lasts only for a while ---",
+   "options": [
+    "Perpetual",
+    "Vivid",
+    "Venal",
+    "Transient"
+   ],
+   "answer": "Transient",
+   "explanation": "Transient- ক্ষণস্থায়ী, Perpetual- চিরস্থায়ী, Vivid- স্পষ্ট, প্রাণবন্ত, Venal- টাকার জন্য অসৎ বা অনৈতিক কিছু করার প্রস্ততি।",
+   "source": "Dhaka Bank Ltd. (MTO) - ১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1034-328",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A place where everything is perfect--- ( এমন একটি স্থা যেখানে সব সঠিক )",
+   "options": [
+    "Heaven",
+    "Platoon",
+    "Cosmos",
+    "Utopia"
+   ],
+   "answer": "Utopia",
+   "explanation": "Utopia- স্বপ্ন রাষ্ট্র; Heaven- স্বর্গ, বেহেশ ত্; Platoon- পদাতিক সৈন্যের দল; Cosmos- মহাজগৎ;",
+   "source": "One Bank-১৪, Agrani Bank Ltd. Senior Officer- ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1034-325",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "One who possesses many talents-",
+   "options": [
+    "Versatile",
+    "Gifted",
+    "Exceptional",
+    "Nubile"
+   ],
+   "answer": "Versatile",
+   "explanation": "Versatile- বহুমুখী; Gifted- প্রতিভাধর; Exceptional- ব্যাতিক্রম; Nubile- বিবাহযোগ্য;",
+   "source": "BCIC- এর সহকারী ব্যবস্থাপক (প্রশাসন)-১১, National Bank Ltd. (PO) – ১২, বেঃরোঃবিঃ (D) ১৭-১৮, খুঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch61-1034-332",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "“Thesaurus” means- ( জ্ঞানভান্ডার )",
+   "options": [
+    "a large animal",
+    "a dictionary of idioms",
+    "a dictionary of quotations",
+    "a dictionary of words arranged in group that have similar meaning"
+   ],
+   "answer": "a dictionary of words arranged in group that have similar meaning",
+   "explanation": "",
+   "source": "ইঃবিঃ ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৬",
+   "confidence": "high"
+  }
+ ]
+}

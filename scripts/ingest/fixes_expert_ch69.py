@@ -18,6 +18,11 @@ FIXES = {
     (1123, 11): (["The doctor found my pulse.", "The doctor took my pulse.", "The doctor examined my pulse.", "The doctor saw my pulse."], "b"),
     (1127, 10): (["A traitor is trusted.", "A traitor should not be trusted.", "Everybody hates a traitor.", "A traitor is not trusted by anybody."], "d"),
     (1127, 16): (["to be genuine", "to reflect", "to bend the knee", "to be flexible"], "c"),
+    # trailing notes glued to option D in the text layer
+    (1115, 8): (["A noun", "An adjective", "An adverb", "A verb"], "a"),
+    (1116, 13): (["watch out for falling animals.", "make sure you take an umbrella.", "keep your pets inside.", "keep the windows open."], "b"),
+    (1122, 12): (["easily irritated", "wise and willing to cooperate", "exceedingly conceited and arrogant", "know for sudden changes in attitude or behaviour"], "d"),
+    (1127, 11): (["The girl burst out tears.", "The girl burst into tears.", "The girl burst with tears.", "The girl bursted out tears."], "b"),
     # question text missing/garbled in the text layer -> written from the page image
     (1121, 2): (["gerund", "verbal noun", "gerundial infinitive", "participle"], "d", "‘A lost opportunity never returns.’ Here ‘lost’ is a-"),
     (1125, 14): (["gerund", "participle", "verbal noun", "gerundial infinitive"], "b", "The word \"flying\" in the sentence \"Look at the flying bird\" is-"),

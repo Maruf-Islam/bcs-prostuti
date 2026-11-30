@@ -1,0 +1,1263 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch35",
+ "questions": [
+  {
+   "id": "expert-ch35-0507-01",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "I opened the door as soon as I --- the bell.",
+   "options": [
+    "have heard",
+    "was hearing",
+    "heard",
+    "am heard"
+   ],
+   "answer": "heard",
+   "explanation": "As soon as যুক্ত একটি clause past indefinite tense- এ হলে অপর টিও past indefinite tense হয়। বাক্যের বাংলা “ আমি বেল শুনেই/ শোনা মাত্রই দরজা খুললাম ” As if/ as though এর ব্যবহার থেকে ১টি প্রশ্ন",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৯",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch35-0507-02",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "He walks as if he --- lame.",
+   "options": [
+    "was",
+    "were",
+    "had been",
+    "is"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৯",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-ch35-0507-05",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "The correct sentence:",
+   "options": [
+    "I have looked for a doctor before I met you.",
+    "I had looked for a doctor before I met you.",
+    "I looked for a doctor before I met you.",
+    "I am looking for a doctor before meeting you."
+   ],
+   "answer": "I had looked for a doctor before I met you.",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৯",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch35-0507-06",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "When water --- , it turns into ice.",
+   "options": [
+    "will freeze",
+    "freezes",
+    "would freeze",
+    "froze"
+   ],
+   "answer": "freezes",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৯",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch35-0507-07",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Neela ---- her hand when she was cooking dinner. ( নীলা রান্না করার সময় তার হাত পোড়ালো)",
+   "options": [
+    "is burning",
+    "burnt",
+    "will burn",
+    "was burning"
+   ],
+   "answer": "burnt",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৯",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch35-0507-08",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "My uncle arrived while I --- the dinner. ( যখন আমি রাতের খাবার রান্না করছিলাম তখন আমার চা পেঁৗছেছিলো )",
+   "options": [
+    "would cook",
+    "had cooked",
+    "cook",
+    "was cooking"
+   ],
+   "answer": "was cooking",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৯",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch35-0508-09",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "As they waited Rahim argued against war ----.",
+   "options": [
+    "while his brother discusses the effects of pollution.",
+    "while his brother discussed the effects of pollution.",
+    "while his brother was discussing the effects of pollution.",
+    "while his brother had discussing the effects of pollution."
+   ],
+   "answer": "while his brother was discussing the effects of pollution.",
+   "explanation": "",
+   "source": "২১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০০",
+   "confidence": "high",
+   "bcs": 21
+  },
+  {
+   "id": "expert-ch35-0508-10",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Do not make a noise while your father - - --- . (তোমার পিতা ঘুমাচ্ছে গোলমাল করো না)",
+   "options": [
+    "is",
+    "sleeping",
+    "has",
+    "slept"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "২৪, ২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০০",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch35-0508-01",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "I opened the door as soon as I --- the bell.",
+   "options": [
+    "have heard",
+    "was hearing",
+    "heard",
+    "am heard"
+   ],
+   "answer": "heard",
+   "explanation": "As soon as যুক্ত একটি clause past indefinite tense- এ হলে অপর টিও past indefinite tense হয়। বাক্যের বাংলা “ আমি বেল শুনেই/ শোনামাত্রই দরজা খুললাম ”",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০০",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch35-0508-11",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "They suffered much --- tornado had hit their village?",
+   "options": [
+    "until",
+    "since",
+    "as if",
+    "let alone"
+   ],
+   "answer": "since",
+   "explanation": "“ যেহেতু/ কারণ ” অর্থে যেই অংশে কারণ থাকে সেটি since যুক্ত past perfect tense, অপর অংশ/ফলাফল অংশ Past Ind. tense হয়। গঠন: Past Ind. + since+ past perfect. যেমন: They suffered much since tornado had hit the village. ( তারা অনেক ভুগেছিলো কারণ গ্রামে টর্নেডো আঘাত হেনেছিলো ) Till/ Until/ Unless এর ব্যবহার থেকে ১টি প্রশ্ন",
+   "source": "৩১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০০",
+   "confidence": "high",
+   "bcs": 31
+  },
+  {
+   "id": "expert-ch35-0508-03",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "As soon as he saw me, he --- away.",
+   "options": [
+    "has fled",
+    "fled",
+    "fleed",
+    "had fled"
+   ],
+   "answer": "fled",
+   "explanation": "",
+   "source": "NSI ( ফিল্ড অফি.) ০৮ নভে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0509-05",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "He talks/ speaks as if he --- a mad. ( সে এমনভাবে কথা বলে যেন সে পাগল ছিলো )",
+   "options": [
+    "was",
+    "were",
+    "had been",
+    "is"
+   ],
+   "answer": "were",
+   "explanation": "as if এর পূর্বের clause টি present indefinite tense হলে এর পরের clause টিতে be verb আসলে be verb টি সবসময় were হবে।",
+   "source": "SESDP এর থানা মাধ্যমিক শিক্ষা কর্মকর্তা- ১৫, সহকারি পল্লী উন্নয়ন কর্মকর্তা-১২, Medical. ৯৮-৯৯, ১২তম শিক্ষক নিবন্ধন-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0509-06",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Rina proceeded as though she (know) everything.",
+   "options": [
+    "knows",
+    "had known",
+    "knew",
+    "known"
+   ],
+   "answer": "had known",
+   "explanation": "As though- এর পূর্বে past indefinite হলে পরের clause টি past perfect tense অগ্রাধিকার হবে।",
+   "source": "১৫ তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুলপর্যায়-২) ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0509-12",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Thousands of people will see the art exhibit by the time it----.",
+   "options": [
+    "will close",
+    "closes",
+    "would close",
+    "closed"
+   ],
+   "answer": "closes",
+   "explanation": "",
+   "source": "বঃবিঃ (D) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0509-13",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Arif --- his work by the time his friends arrive.",
+   "options": [
+    "will finish",
+    "had finished",
+    "has finish",
+    "will finished"
+   ],
+   "answer": "will finish",
+   "explanation": "",
+   "source": "দুদকের উপসহকারী পরিচালক-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0509-07",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "সে এমনভাবে কথা বলে যেন সব জানে। -বাক্যটির সঠিক ইংরেজি কি?",
+   "options": [
+    "He talks after knowing everything.",
+    "He talks like he knows everything.",
+    "He talks knowing everything.",
+    "He talks as if he knew everything."
+   ],
+   "answer": "He talks as if he knew everything.",
+   "explanation": "",
+   "source": "১২ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়-২) ২০১৫, প্রাক-প্রাথমিক সহঃ শিঃ নিঃ পরিক্ষা-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0509-08",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "He spoke as though he --- everything.",
+   "options": [
+    "knew",
+    "has known",
+    "had known",
+    "knows"
+   ],
+   "answer": "had known",
+   "explanation": "",
+   "source": "১৩তম শিক্ষক নিবন্ধন (২) -১৬, হুবহু কমন প্রশ্ন: পররাষ্ট মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0509-09",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "They are very kind to me. They treat me --- their own son.",
+   "options": [
+    "like I am",
+    "as if I were",
+    "as if I am",
+    "as if I are"
+   ],
+   "answer": "as if I were",
+   "explanation": "",
+   "source": "Junior-officer (Pubali Bank) -১২, কুঃবিঃ ( B ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0509-10",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Sabita talks to her pet bird as if it --- her.",
+   "options": [
+    "understanding",
+    "understands",
+    "talk back",
+    "understood"
+   ],
+   "answer": "understood",
+   "explanation": "",
+   "source": "NU (ARTS) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0509-15",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "We are late. The film --- by the time we get to the cinema.",
+   "options": [
+    "will already start",
+    "will be already started",
+    "will already have started",
+    "will already be starting"
+   ],
+   "answer": "will already have started",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ (ক) ১৫-১৬, ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0510-18",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Moti --- his mobile upgraded just before he lost it.",
+   "options": [
+    "had had",
+    "has have",
+    "has had",
+    "had have"
+   ],
+   "answer": "had had",
+   "explanation": "এখানে ১ম had হলো present perfect tense এর auxiliary verb আর ২য় had হলো main verb /v 3",
+   "source": "রাঃবিঃ (D-odd), ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0510-20",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "There was a big celebration after my করু friend-----.",
+   "options": [
+    "arrives",
+    "had arrived",
+    "arrival",
+    "None of these"
+   ],
+   "answer": "had arrived",
+   "explanation": "",
+   "source": "খাদ্য অধিদপ্তরের সহকারী উপ-খাদ্য পরিদর্শক/সহকারী ন অপারেটর/সাঁট মুদ্রাক্ষরিক-০৯, জাঃকঃকাঃনঃইঃবিঃ (ডি) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0510-21",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "He ---- before my father went home.",
+   "options": [
+    "is arrived",
+    "has arrived",
+    "had arrived",
+    "have arrived"
+   ],
+   "answer": "had arrived",
+   "explanation": "",
+   "source": "শ্রম অধিদপ্তরে শ্রম অফিসার-৯৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0510-22",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "My friend --- before I came . ( আমি আসার পূর্বেই আমার বন্ধু চলে গিয়েছিল )",
+   "options": [
+    "would be leaving",
+    "had been leaving",
+    "had left",
+    "will leave"
+   ],
+   "answer": "had left",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( D) ০২-০৩, গণমাধ্যম ইনস্টিটিউটের সহকারী পরিচালক-০৩, সহকারী পল্লী উন্নয়ন কর্মকতার্-০৬, কুঃবিঃ ( কম্বাইন্ড স্কুল) ০৭ -০৮, খুঃবিঃ (জীববিজ্ঞান স্কুল) ১০-১১, গ্যাস ট্রান্সমিশন কোম্পানি লিমিটেডের সহকারী ব্যবস্থাপক -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0510-23",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "The Examination --- before I reached the Hall.",
+   "options": [
+    "has",
+    "started",
+    "did",
+    "start"
+   ],
+   "answer": "start",
+   "explanation": "পরীক্ষা ( The Examination ) subject টি passive কর্তা তাই past perfect tense এর passive (had+ been +V 3 ) হবে;",
+   "source": "রাঃবিঃ (D) অবাণিজ্য ১৫-১৬ , (F) ১৫-১৬, জনসংখ্যা ও পরিবার কল্যাণ কর্মকর্তা-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0510-24",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "The cyclist --- he crossed the main street. ( সাইকেল চালক মুল সড়ক পার হওয়ার পূর্বে সতর্কতার সহীত আশেপাশে দেখে নিল)",
+   "options": [
+    "looked with caution after",
+    "had looked cautiously before",
+    "has looked cautiously after",
+    "will leave"
+   ],
+   "answer": "had looked cautiously before",
+   "explanation": "",
+   "source": "চঃবিঃ (গ) ০৪-০৫ , ০৯-১০, জঃবিঃ (C) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0511-26",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "We shall --- the work before he comes.",
+   "options": [
+    "finish",
+    "have finished",
+    "finished",
+    "be finishing"
+   ],
+   "answer": "have finished",
+   "explanation": "",
+   "source": "দুর্নীতি দমন বুরে‍্যার পরিচালক-০৩, সহকারী উপ-পরিদর্শক-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0511-27",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Before my father --- a house on the plot , paddy was grown here.",
+   "options": [
+    "constructing",
+    "constructed",
+    "constructs",
+    "did construct"
+   ],
+   "answer": "constructed",
+   "explanation": "",
+   "source": "সাইফার অফিসার-৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0511-31",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "I shall go home after I (to finish) the work.",
+   "options": [
+    "have finished",
+    "had finished",
+    "shall finish",
+    "have to finish"
+   ],
+   "answer": "have finished",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0511-32",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "He will apply for the post of a professor after he --- a PhD.",
+   "options": [
+    "will have",
+    "will earn",
+    "has earned",
+    "will do"
+   ],
+   "answer": "has earned",
+   "explanation": "",
+   "source": "বঃবিঃ (A) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0511-29",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Put your money somewhere safe --- it is stolen.",
+   "options": [
+    "before",
+    "so quick as",
+    "until",
+    "because"
+   ],
+   "answer": "before",
+   "explanation": "",
+   "source": "রাঃবিঃ (E-even), ১৪-১৫, ( D) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0511-30",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "I’d scarcely any time to think about it before they -- me for my opinion.",
+   "options": [
+    "had asked",
+    "did ask",
+    "asked",
+    "have asked"
+   ],
+   "answer": "asked",
+   "explanation": "",
+   "source": "চঃবিঃ (E) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0511-33",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "She will go to Europe for higher studies after she --- her study at Chittagong University.",
+   "options": [
+    "had finished",
+    "has finished",
+    "will finish",
+    "finishing"
+   ],
+   "answer": "has finished",
+   "explanation": "",
+   "source": "চঃবিঃ (H২) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0511-34",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "We will tell him about it after he ---.",
+   "options": [
+    "had arrived",
+    "had come",
+    "has reached",
+    "arrives"
+   ],
+   "answer": "has reached",
+   "explanation": "",
+   "source": "NU- ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0512-35",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "When water --- , it turns into ice.",
+   "options": [
+    "will freeze",
+    "freezes",
+    "would freeze",
+    "froze"
+   ],
+   "answer": "freezes",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৪",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch35-0512-37",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "When I --- money , I will buy a dictionary/book.",
+   "options": [
+    "may get",
+    "may be got",
+    "will get",
+    "get"
+   ],
+   "answer": "get",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ৯৭-৯৮, ইঃবিঃ (B) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0512-41",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "We were watching the news when the telephone ----. ( যখন ফোন বাজলো তখন আমরা টিভি দেখছিলাম)",
+   "options": [
+    "had rung",
+    "rang",
+    "rung",
+    "ringing"
+   ],
+   "answer": "rang",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণালয়ের গণযোগাযোগ প্রশিক্ষণ সহকারী পরিচালক-০১, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (D) ১৬-১৭, অগ্রণী ব্যাংক-০৮, প্রাথমিক সহকারী শিক্ষক-১৮ (স্থগিত-১৮) ১৫ জেলা",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0512-43",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Neela --- her hand when she was cooking dinner. ( নীলা রান্না করার সময় তার হাত পোড়ালো)",
+   "options": [
+    "will",
+    "burn",
+    "was",
+    "burning"
+   ],
+   "answer": "burn",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৪",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch35-0512-44",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "It --- heavily when he --- up. (সে যখন জেগে উঠলো তখন খুব তুষারপাত হচ্ছিল )",
+   "options": [
+    "had snowed , woke",
+    "snows , wake",
+    "was snowing, woke",
+    "is snowing , wakes"
+   ],
+   "answer": "was snowing, woke",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (A) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0512-38",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "When metal becomes hot , it ---. ( ধাতু যখন উত্তপ্ত হয় তখন তা প্রসারিত হয়)",
+   "options": [
+    "expanding",
+    "expanded",
+    "expands",
+    "expand"
+   ],
+   "answer": "expands",
+   "explanation": "",
+   "source": "বঃবিঃ (B) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0512-40",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "When Rumana --- back tonight , she’ll cook diner.",
+   "options": [
+    "Will be coming",
+    "will come",
+    "comes",
+    "shall come"
+   ],
+   "answer": "comes",
+   "explanation": "",
+   "source": "চঃবিঃ (I) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0512-45",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "When she arrived home after a hard day at work , ---.",
+   "options": [
+    "her husband has been sleeping",
+    "her husband was sleeping",
+    "her husband had slept",
+    "her husband slept."
+   ],
+   "answer": "her husband was sleeping",
+   "explanation": "",
+   "source": "চঃবিঃ (D১) ১৫-১৬, চঃবিঃ (d৩) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0512-48",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "When I saw the gardener, he --- tree.",
+   "options": [
+    "I cutting down",
+    "will be cutting down",
+    "cut down",
+    "was cutting down"
+   ],
+   "answer": "was cutting down",
+   "explanation": "",
+   "source": "চঃবিঃ (E) ০৭-০৮, প্রাক.সহ. শিক্ষক-১৮ (স্থগিত-১৪) ১৪ জেলা",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0513-49",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Everyone --- when a thief entered our house.",
+   "options": [
+    "would sleep",
+    "were sleeping",
+    "was asleep",
+    "were asleep"
+   ],
+   "answer": "was asleep",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (D) ৯৬-৯৭, পাঃবিঃপ্রঃবিঃ (B) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0513-50",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "He --- there for three years when she joined the company.",
+   "options": [
+    "worked",
+    "working",
+    "had worked",
+    "have worked"
+   ],
+   "answer": "had worked",
+   "explanation": "",
+   "source": "চঃবিঃ (H) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0513-52",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Mary ------ her homework when we arrived, So we all went out for the evening.",
+   "options": [
+    "has finished",
+    "is finishing",
+    "had finished",
+    "was finished"
+   ],
+   "answer": "had finished",
+   "explanation": "",
+   "source": "চঃবিঃ (E) ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0513-53",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "We --- dinner when the phone rang.",
+   "options": [
+    "had",
+    "have had",
+    "have",
+    "were having"
+   ],
+   "answer": "were having",
+   "explanation": "",
+   "source": "NSI ( ওয়াচার কনস্টে. ) ১৭ Sep. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0514-67",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "My uncle arrived while I --- the dinner. ( যখন আমি রাতের খাবার রান্না করছিলাম তখন আমার চা পেঁৗছেছিলো )",
+   "options": [
+    "would cook",
+    "had cooked",
+    "cook",
+    "was cooking"
+   ],
+   "answer": "was cooking",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৬",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch35-0514-69",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "As they waited Rahim argued against war ----.",
+   "options": [
+    "while his brother discusses the effects of pollution.",
+    "while his brother discussed the effects of pollution.",
+    "while his brother was discussing the effects of pollution.",
+    "while his brother had discussing the effects of pollution."
+   ],
+   "answer": "while his brother was discussing the effects of pollution.",
+   "explanation": "",
+   "source": "২১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৬",
+   "confidence": "high",
+   "bcs": 21
+  },
+  {
+   "id": "expert-ch35-0514-70",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "While you --- in the garden , someone arrived at home.",
+   "options": [
+    "were",
+    "working",
+    "had",
+    "worked"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "বাংলাদেশ ব্যাংক (সহ. পরিচালক) -১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0514-71",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Do not make a noise while your father - -- . (তোমার পিতা ঘুমাচ্ছে গোলমাল করো না)",
+   "options": [
+    "is",
+    "sleeping",
+    "has",
+    "slept"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "২৪, ২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৬",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch35-0514-72",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "He found the gold coin --- the floor.",
+   "options": [
+    "as he had cleaned",
+    "while he cleans",
+    "which he is cleaning",
+    "while cleaning"
+   ],
+   "answer": "while cleaning",
+   "explanation": "এই বাক্যে while এর পর he was উহ্য আছে। আর ১ম অংশে Found হচ্ছে past indefinite tense । ║║║ সমজাতীয় আরো MCQ , Practice করুন ║║║",
+   "source": "প্রতিরক্ষা মন্ত্রণালয়ের প্রধান প্রশাসনিক কর্মকতার্র কাযার্লয়ের সহকারী পরিচালক ২০১৯, প্রতিরক্ষা মন্ত্রণা. সহ. পরিচালক-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0514-73",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "While the man --- in the field, suddenly a dog came and --- him.",
+   "options": [
+    "was, bite",
+    "was working, bit",
+    "worked, bitten",
+    "was working, bite"
+   ],
+   "answer": "was working, bit",
+   "explanation": "",
+   "source": "ঢাঃবিঃ (B), ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0515-77",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "--- since he settled in London. ( সে লন্ডনে স্থায়ী হবার পর থেকে দশ বছর অতিবাহিত হয়েছে)",
+   "options": [
+    "ten years have passed",
+    "ten years had passed",
+    "ten years passed",
+    "ten years had been passed"
+   ],
+   "answer": "ten years have passed",
+   "explanation": "",
+   "source": "জঃবিঃ (B) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0515-78",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Some days --- since my father died.",
+   "options": [
+    "are passed",
+    "passed",
+    "have passed",
+    "had passed"
+   ],
+   "answer": "have passed",
+   "explanation": "",
+   "source": "স্বাস্থ্য ও পরি. কল্যাণ মন্ত্রণা. নার্সিং অধি. মিডওয়াইফ- ১৭, পাবলিক সার্ভিস কমিশনের সহকারী পরিচারক ১৯৯৪ , পিএসসি’র সহকারী পরিচালক-৯৪, সংস্থাপন মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা ০৭, খুঃবিঃ ( জীববিজ্ঞান স্কুল) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0515-79",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Change the underline part: It was many years since he first meet.",
+   "options": [
+    "first",
+    "have first met",
+    "had first met",
+    "first meeting"
+   ],
+   "answer": "had first met",
+   "explanation": "",
+   "source": "রাঃবিঃ (B) ১৮- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0515-80",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Ten years passed since Rahim --- you again.",
+   "options": [
+    "meet",
+    "met",
+    "had met",
+    "has met"
+   ],
+   "answer": "had met",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ ২০১৮-১৯, ইউনিট (ডি)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0515-81",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "He had been at the orphanage --- he was four.",
+   "options": [
+    "only",
+    "since",
+    "due to",
+    "during"
+   ],
+   "answer": "since",
+   "explanation": "",
+   "source": "চঃবিঃ (বি-৭,ইউনিট) কলা ও মানববিদ্যা অনুষদ: ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0515-82",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Jerry --- at the orphanage since he was four.",
+   "options": [
+    "is",
+    "has been",
+    "is being",
+    "had been"
+   ],
+   "answer": "had been",
+   "explanation": "Jerry , Text টি past tense এ বর্ণনা করা; তাই since এর পূর্বে past perfect tense হয়েছে। Advanced learning: “ কোন ঘটনা ঘটার পর থেকে বা যখন----তখন থেকে----- এখনও চলছে এরূপ অর্থে ” যে ঘটনা ঘটেছিলো সেটি since যুক্ত present Ind. হয় আর অপর অংশ present Perfect হয়। গঠন: Present Perfect + since + Past Ind. হয়। যেমন: I have known him since I joined the University.",
+   "source": "ঢাঃবিঃ ৯৯-০০, চঃবিঃ (B&) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0516-85",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "They suffered much --- tornado had hit their village?",
+   "options": [
+    "until",
+    "since",
+    "as if",
+    "let alone"
+   ],
+   "answer": "since",
+   "explanation": "",
+   "source": "৩১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৮",
+   "confidence": "high",
+   "bcs": 31
+  },
+  {
+   "id": "expert-ch35-0516-86",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "He had changed so much since I last saw him that I hardly --- him .",
+   "options": [
+    "noticed",
+    "distinguished",
+    "glanced",
+    "recognized"
+   ],
+   "answer": "recognized",
+   "explanation": "",
+   "source": "চঃবিঃ (সি ১ ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0516-89",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "I waited for my friend until he ---.",
+   "options": [
+    "have come",
+    "came",
+    "had come",
+    "has come"
+   ],
+   "answer": "had come",
+   "explanation": "অর্থগতভাবে অপশন c না থাকলে অপশন b উত্তর করা যাবে। কারণ দুটোই সঠিক।",
+   "source": "বাংলাদেশ প্রতিযোগিতা কমিশনের বিভিন্ন পদ ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0516-90",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Stay where you are until help ---.",
+   "options": [
+    "arrives",
+    "arrived",
+    "to arrive",
+    "arriving"
+   ],
+   "answer": "arrives",
+   "explanation": "subject হিসাবে help বসেছে যা singular ফলে Verb টি singular হয়েছে। অনুবাদ: যখন আমি তাকে সর্বশেষ দেখেছিলাম তখন থেকে সে অনেক পরিবর্তন হয়েছে যা আমি খুব কমই বুঝতে পেরেছিলাম।",
+   "source": "জঃবিঃ (D) ০৭-০৮, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (G) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0516-92",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "I waited until the plane ---. (আমি অপেক্ষা করলাম যতক্ষণ না প্লেন অবতরণ করেছিল)",
+   "options": [
+    "had taken off",
+    "has took off কর্মকর্তা- ১৯",
+    "take off",
+    "had no off"
+   ],
+   "answer": "had taken off",
+   "explanation": "",
+   "source": "কুঃবিঃ (বি) ইউনিট ২০১৮-১৯, হুবহু কমন প্রশ্ন: বিদু্যৎ, জ্বালানি ও খনিজ সম্পদ মন্ত্রণালয়ের নিরাপত্তা",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0516-94",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Stay here until I ---.",
+   "options": [
+    "do not return",
+    "not return",
+    "return",
+    "should return"
+   ],
+   "answer": "return",
+   "explanation": "",
+   "source": "খুঃবিঃ ( বিজ্ঞান, প্রকৌশল ও প্রযুক্তি বিদ্যা স্কুল) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0517-95",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "No sooner had the teacher --- the class than the students stood up.",
+   "options": [
+    "enter",
+    "entering",
+    "entered",
+    "was entering"
+   ],
+   "answer": "entered",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0517-96",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Hardly had the train stopped ----.",
+   "options": [
+    "then was got down",
+    "when we got down",
+    "as we got down",
+    "than we got down"
+   ],
+   "answer": "when we got down",
+   "explanation": "",
+   "source": "স্বাস্থ্য প্রকৌশল অধিদপ্তরের সহকারী প্রকৌশলী (পুর) -২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0517-97",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "No sooner--- I shut the door, when the telephone rang.",
+   "options": [
+    "had",
+    "did",
+    "will",
+    "would"
+   ],
+   "answer": "had",
+   "explanation": "",
+   "source": "চঃবিঃ (D) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0517-101",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "সে এমনভাবে কথা বলে যেন সব জানে। -বাক্যটির সঠিক ইংরেজি কি?",
+   "options": [
+    "He talks after knowing everything.",
+    "He talks like he knows everything.",
+    "He talks knowing everything.",
+    "He talks as if he knew everything."
+   ],
+   "answer": "He talks as if he knew everything.",
+   "explanation": "",
+   "source": "প্রাক-প্রাথমিক সহঃ শিঃ নিঃ পরিক্ষা-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0517-102",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "He --- up at 7 O’clock every morning. ( সে প্রতিদিন সকাল ৭টায় ঘুম হতে উঠে )",
+   "options": [
+    "got",
+    "getting",
+    "get",
+    "gets"
+   ],
+   "answer": "gets",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0517-98",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "He was too clever to grasp the point.",
+    "Scarcely had we started when it began to rain.",
+    "Why you have done this?",
+    "A gold is a precious metal."
+   ],
+   "answer": "Scarcely had we started when it began to rain.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় প্রধান শিক্ষক (রাজশাহী ন বিভাগ)-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0517-103",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Which is the example of present indefinite tense?",
+   "options": [
+    "He had an Indian cow.",
+    "The boy was seriously punished.",
+    "The train left the station in time.",
+    "None."
+   ],
+   "answer": "None.",
+   "explanation": "",
+   "source": "ইঃবিঃ ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch35-0517-104",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "“I have been waiting --- half past three.” ( সে সাড়ে তিনটা হতে অপেক্ষা করছে )",
+   "options": [
+    "from",
+    "over",
+    "till",
+    "since"
+   ],
+   "answer": "since",
+   "explanation": "half past three অর্থ ৩টা ৩০মিনিট যা ঘড়ির নির্দিষ্ট সময় নির্দেশ করে বিধায় since বসেছে। =======Chapter Close======",
+   "source": "চঃবিঃ ০৮- ০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৯",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,2431 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch50",
+ "questions": [
+  {
+   "id": "expert-ch50-0706-01",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct sentence. ( ধনীরা সবসময় সুখী নয়/সুখী হয় না)",
+   "options": [
+    "The rich is not always happy.",
+    "Rich is not always happy.",
+    "The rich is not happy always.",
+    "The rich are not always happy."
+   ],
+   "answer": "The rich are not always happy.",
+   "explanation": "Rich (Adjective) subject হয় না বিধায় অপশন- b ভুল; আর the rich ( ধনীরা ) যা plural noun যার পর verb হয় plural হয় ; তাই a, c ভুল এবং সঠিক উত্তর- d;",
+   "source": "১১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৮",
+   "confidence": "high",
+   "bcs": 11
+  },
+  {
+   "id": "expert-ch50-0706-02",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which one is a correct sentence?",
+   "options": [
+    "The doctor found my pulse.",
+    "The doctor took my pulse.",
+    "The doctor examined my pulse.",
+    "The doctor saw my pulse."
+   ],
+   "answer": "The doctor took my pulse.",
+   "explanation": "",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৮",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-ch50-0706-03",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which of the following is a correct sentence?",
+   "options": [
+    "He was so clever to miss the point.",
+    "He was too clever not to miss the point.",
+    "He is too clever to miss the point.",
+    "He was clever to grasp the point."
+   ],
+   "answer": "He is too clever to miss the point.",
+   "explanation": "Sub + verb + too + adj. + to + V 1 -- আর Sub + verb + so + adj. + that + sub + V 1 --- এবং Suggestion যে পরিক্ষার যে Topic গুলো বেশি পড়তে হবে- Full Chapter পড়তে হবে Full Chapter পড়তে হবে Full Chapter পড়তে হবে Full Chapter পড়তে হবে BCS প্রশ্নসমূহ-",
+   "source": "১৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৮",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch50-0706-04",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Rahim ate almost the whole fish.",
+    "Rahim almost ate the whole fish",
+    "Almost Rahim ate the whole fish.",
+    "Rahim ate the whole fish almost."
+   ],
+   "answer": "Rahim ate almost the whole fish.",
+   "explanation": "কোন কিছুর প্রায়/কাছাকাছি বুঝাতে almost/ nearly/about +--- Noun বসে। ( রহিম প্রায় পুরো মাছটি খেয়ে নিলো) এরূপ অর্থ প্রদানে [প্রায় পুরো মাছটি] = [the whole fish] এর পূর্বে almost বসেছে Group Verb Related correction:",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৮",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch50-0706-05",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which of the following sentence is correct one?",
+   "options": [
+    "Paper is made of wood.",
+    "Paper is made from wood.",
+    "Paper is made by wood.",
+    "Paper is made on wood."
+   ],
+   "answer": "Paper is made from wood.",
+   "explanation": "Make of এবং make from এর পার্থক্যঃ তৈরীকৃত বস্তুটি মূল উপাদান হতে রূপ পরিবর্তন হলে make from, যেমন, Paper is made from bamboo.( বঁাশ থেকে পেপার তৈরী হয়-এখানে বঁাশ এবং পেপার এর রূপ ভিন্ন তাই make from), আবার তৈরীকৃত বস্তুটি মূল উপাদান হতে রূপ পরিবর্তন না হলে make of যেমন, This ring is made of gold. (Gold থেকে ring তৈরী হলেও উভয়ের রূপ স্বর্ণই থাকে ) https://www.facebook.com/expertalim/",
+   "source": "৩৬, ২১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৮",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch50-0707-08",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which sentence is correct?",
+   "options": [
+    "That shirt which bought is blue in colour.",
+    "The shirt that which be bought is blue in colour.",
+    "Which shirt he bought is blue in colour.",
+    "The shirt which he bought is blue in colour."
+   ],
+   "answer": "The shirt which he bought is blue in colour.",
+   "explanation": "পূর্বপদ + adjective clause + main clause বসে। এরূপ গঠনে সঠিক উত্তর- d; বাক্যের বাংলা: সে যে জামাটি কিনেছিল সেটি ছিল নীল রংয়ের। The farmers are poor. The book is worth reading. Ans:c correction MCQ পাবেন মূল অধ্যায়ে।",
+   "source": "১৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৯",
+   "confidence": "high",
+   "bcs": 16
+  },
+  {
+   "id": "expert-ch50-0707-02",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct sentence. ( ধনীরা সবসময় সুখী নয়/সুখী হয় না)",
+   "options": [
+    "The rich is not always happy.",
+    "Rich is not always happy.",
+    "The rich is not happy always.",
+    "The rich are not always happy."
+   ],
+   "answer": "The rich are not always happy.",
+   "explanation": "Rich (Adjective) subject হয় না বিধায় অপশন- b ভুল; আর the rich( ধনীরা ) যা plural noun যার পর verb plural হয় ; তাই a, c ভুল এবং সঠিক উত্তর- d;",
+   "source": "১১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৯",
+   "confidence": "high",
+   "bcs": 11
+  },
+  {
+   "id": "expert-ch50-0708-03",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which is correct?",
+   "options": [
+    "Pious man is happy.",
+    "Pious are happy.",
+    "The pious are happy.",
+    "The pious is happy."
+   ],
+   "answer": "The pious are happy.",
+   "explanation": "adjective(pious) বাক্যের subject হয় না বিধায় অপশন- a, b ভুল; The + Adjective দ্বারা plural noun হয় যা subject হলে verb plural হয়, বিধায় সঠিক বাক্য- The pious are happy( ধার্মিকেরা সুখি ).",
+   "source": "পরিবার পরিকল্পনা অধিদপ্তর অফিস সহকার ী/কম্পিউটার অপরেটর -১১, ইঃবিঃ ( ছ) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0708-04",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which is correct? ( গরীবরা কষ্ট ভোগ করার জন্যই জন্মায়)",
+   "options": [
+    "The poor is born to suffer.",
+    "The poor are born to suffer.",
+    "Poor is born to suffer.",
+    "Poors are born to suffer."
+   ],
+   "answer": "The poor are born to suffer.",
+   "explanation": "Poor (Adjective) subject হয় না বিধায় অপশন- c, d ভুল; the poor( গরিবেরা ) যা plural যার পর verb plural হয় ; তাই a ভুল এবং b সঠিক।",
+   "source": "ইঃবিঃ ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0708-05",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the right sentence.",
+   "options": [
+    "Gold is a precious metal.",
+    "Gold is previous metal.",
+    "The gold is a precious metal.",
+    "A gold is precious metal."
+   ],
+   "answer": "Gold is a precious metal.",
+   "explanation": "Material noun(gold) এর পূর্বে article বসে না বিধায় অপশন c, d ভুল। অন্যদিকে common noun(metal) এর জন্য article প্রয়োজন তাই b ভুল এবং a সঠিক।",
+   "source": "প্রাথমিক ও গণশিক্ষা মন্ত্রণা. প্রাথমিক শিক্ষা অধিদপ্তর, পিটিআই ইন্সট্রাক্টর (সাধারণ) ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0708-06",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "His hairs are not straight and curly.",
+    "His hair is not straight but curly.",
+    "His hair are straight and curly. (কারলিÑকোঁকড়ানো)",
+    "His hairs is not straight but curly."
+   ],
+   "answer": "His hair is not straight but curly.",
+   "explanation": "hair(uncountable noun) এর plural হয় না বিধায় অপশন a, d ভুল। আর hair এর পরে verb singular হয় বিধায় অপশন c ভুল। সবমিলিয়ে অপশন b সঠিক উত্তর। Adjective/Adverb Related correction",
+   "source": "ঢাঃবিঃ (B) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0708-07",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which of the following sentence is the correct one?",
+   "options": [
+    "I feel some better.",
+    "I feel somewhat better.",
+    "I feel to some extent better.",
+    "I feel some sort of better."
+   ],
+   "answer": "I feel somewhat better.",
+   "explanation": "কিছুটা অর্থে adjective এর পূর্বে ( adv) হিসেবে somewhat ব্যবহৃত হয়। বাক্যের অর্থ: আমি কিছুটা ভালো/ সুস্থতা বোধ করছি। তাই সঠিক উত্তর- b",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0708-08",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Mita was deadly wounded.",
+    "Mita was fatally wounded.",
+    "Mita was madly wounded.",
+    "Mita was vitally wounded."
+   ],
+   "answer": "Mita was fatally wounded.",
+   "explanation": "মারাত্বক বা সাংঘাতিকভাবে আহত বুঝাতে adverb হিসেবে fatally বসে, তাই সঠিক উত্তর- b;",
+   "source": "মহিলা বিষয় অধিদপ্তরের অধিনে উপজেলা মহিলা কর্মকর্তা: ০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0708-09",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which of the following is a correct sentence?",
+   "options": [
+    "He was so clever to miss the point.",
+    "He was too clever not to miss the point.",
+    "He is too clever to miss the point.",
+    "He was clever to grasp the point."
+   ],
+   "answer": "He is too clever to miss the point.",
+   "explanation": "option- a ভুল কারণ so--- that বসে। অপশন b ভুল কারণ too ---- to যুক্ত বাক্য এমনিতেই নেগেটিভ তাই ঐ বাক্যে no/not বসে না। অপশন c সঠিক। আর option- d, too --- to এর মত গঠনগত হয়নি তাই ভুল।",
+   "source": "১৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০০",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch50-0708-10",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the best alternative:",
+   "options": [
+    "I already twice have read this book.",
+    "I have already read this book twice.",
+    "I have already twice read this book.",
+    "I twice have already read this book."
+   ],
+   "answer": "I have already read this book twice.",
+   "explanation": "Once , twice , thrice ইত্যাদি adverb গুলো সাধারণত sentence এর শেষে বসে। তাই সঠিক বাক্য- b;",
+   "source": "ঢাঃবিঃ (B) ৯৭-৯৮, কারিগরী শিক্ষা অধিদপ্তরের অধিদপ্তরের চীফ ইন্সট্রাক্টর (ননটেক)-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0709-11",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which of the following is the correct sentence? (স্বাস্থ্য অধিদপ্তরের স্বাস্থ্য সহকারী -১০)",
+   "options": [
+    "I earned nearly a hundred dollars last week.",
+    "I earned a nearly hundred dollars last week.",
+    "I earned a hundred dollars nearly last week.",
+    "I earned a hundred dollars nearly next week."
+   ],
+   "answer": "I earned nearly a hundred dollars last week.",
+   "explanation": "nearly একটি adverb যা main verb এর ঠিক পরেই বসবে তাই অপশন a সঠিক উত্তর।",
+   "source": "ঢাঃবিঃ (D) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0709-12",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Rahim ate almost the whole fish.",
+    "Rahim almost ate the whole fish",
+    "Almost Rahim ate the whole fish.",
+    "Rahim ate the whole fish almost."
+   ],
+   "answer": "Rahim ate almost the whole fish.",
+   "explanation": "কোন কিছুর প্রায়/ কাছাকাছি বুঝাতে almost/ nearly/ about ইত্যাদি main verb এর ঠিক পরেই বসে তাই অপশন a সঠিক উত্তর। Chapter Link: এ অধ্যায় সংক্রান্ত আরো অনেক Correction MCQ পাবেন মূল অধ্যায়ে। Article Related Correction",
+   "source": "২৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০১",
+   "confidence": "high",
+   "bcs": 23
+  },
+  {
+   "id": "expert-ch50-0709-14",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct sentence:",
+   "options": [
+    "Omar Khayyam is rarely born.",
+    "A Omar Khayyam is rarely born.",
+    "An Omar Khayyam is rarely born.",
+    "The Omar Khayyam is rarely born."
+   ],
+   "answer": "An Omar Khayyam is rarely born.",
+   "explanation": "শব্দের শুরুতে vowel থাকলে সাধারণত an বসে তাই Omar এর পূর্বে an যুক্ত অপশন c সঠিক উত্তর।",
+   "source": "প্রতিরক্ষা মন্ত্রণাঃ উপ -সহঃ পরিচালক-১৬, প্রাথমিক ও গণশিক্ষা বিভাগ সহঃ পরিঃ -০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0709-15",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which of the following is the correct sentence?",
+   "options": [
+    "He earns hundred taka a day.",
+    "He earns a hundred taka a day.",
+    "He earned a hundred taka a day.",
+    "None of these"
+   ],
+   "answer": "He earns a hundred taka a day.",
+   "explanation": "সে দিনে একশত টাকা উপার্জন করে। এরূপ অর্থে বাক্যটি present Indefinite হবে। শুধু hundred অর্থ শত; আর a hundred অর্থ একশত। তাই সঠিক অর্থ প্রদানে উত্তর- b;",
+   "source": "শ্রম অধিদপ্তরের দ্বিতীয় শ্রেনীভূক্ত শ্রম কর্মকর্তা এবং জনসংখ্যা ও পরিবার কল্যাণ কর্মকর্তা -০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0709-16",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which one is correct?",
+   "options": [
+    "He saw an one eyed deer.",
+    "He saw a one eyed deer.",
+    "He saw the one eyed deer.",
+    "He saw one eyed deer."
+   ],
+   "answer": "He saw a one eyed deer.",
+   "explanation": "Article এর নিয়মানুসারে one এর পূর্বে a বসে। a one-eyed যুক্ত অপশন b সঠিক উত্তর।",
+   "source": "রাঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0709-18",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct answer.",
+   "options": [
+    "Idle man cannot prosper in life.",
+    "An idle man cannot prosper in life.",
+    "The idle man cannot prosper of life.",
+    "Idle man cannot prosper at life."
+   ],
+   "answer": "An idle man cannot prosper in life.",
+   "explanation": "অলস লোক জীবনে সফল হতে পারে না। এরূপ অর্থে সঠিক উত্তর b । আর man একটি common noun যেটি article ছাড়া বসতে পারে না। বিধায় অপশন a, d ভুল। the দ্বারা নির্দিষ্ট করে বুঝায় কিন্তু বাক্যে নির্দিষ্ট না করে যে কোনো অলস ব্যক্তিকেই বুঝিয়েছে তাই the ব্যবহারের কারণে এটিও ভুল।",
+   "source": "বিভিন্ন মন্ত্রণালয়/বিভাগ/অধিদপ্তরের ব্যাক্তিগত কর্মকর্তা (সাধারণ) -১৮/ রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0710-19",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোনটি সঠিক বাক্য?",
+   "options": [
+    "Meghna is big river.",
+    "Meghna is a big river.",
+    "The Meghna is a big river.",
+    "কোনটিই সঠিক নয়"
+   ],
+   "answer": "The Meghna is a big river.",
+   "explanation": "Padma, Meghna, Jamuna ইত্যাদি proper noun এর পূর্বে the বসে তাই c সঠিক উত্তর।",
+   "source": "পরিবার পরিকল্পনা সহকারী/ পরিবার পরিকল্পনা পরিদর্শক এবং পরিবার কল্যাণ সহকারী -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0710-23",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Find out the correct sentence.",
+   "options": [
+    "A flower is gift of nature.",
+    "Flowers are a gift of nature.",
+    "A flower is a gift of nature.",
+    "The flower is a gift of nature."
+   ],
+   "answer": "The flower is a gift of nature.",
+   "explanation": "বিভিন্ন প্রাকৃতিক বিষয়ের মধ্যে flower একটি ধরণ, একে নির্দিষ্ট করে বুঝাতে এর আগে the বসবে। এতএব উত্তর হবে d ।",
+   "source": "বশেমুরবিপ্রবি (B) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0710-27",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "Among my friends he is eldest.",
+    "He is comparatively better today.",
+    "He is better than all the boys.",
+    "He is the best boy in the class."
+   ],
+   "answer": "He is the best boy in the class.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক -০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0711-28",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "Dhaka is the biggest city in the Bangladesh.",
+    "The Dhaka is biggest city in Bangladesh.",
+    "Dhaka is the biggest city in Bangladesh.",
+    "Dhaka is biggest city in Bangladesh."
+   ],
+   "answer": "Dhaka is the biggest city in Bangladesh.",
+   "explanation": "",
+   "source": "প্রতিরক্ষা মন্ত্রণালয়ের অধীনে সাইফার অফিসার -৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0711-29",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which of the following sentence is correct one?",
+   "options": [
+    "Paper is made of wood.",
+    "Paper is made from wood.",
+    "Paper is made by wood.",
+    "Paper is made on wood."
+   ],
+   "answer": "Paper is made from wood.",
+   "explanation": "",
+   "source": "৩৬, ২১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৩",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-ch50-0711-30",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which one is correct ?",
+   "options": [
+    "The chair is made of wood.",
+    "The chair is made from wood.",
+    "The chair is made by wood.",
+    "The chair is made in wood."
+   ],
+   "answer": "The chair is made of wood.",
+   "explanation": "কাঠ থেকে চেয়ার বানানো হলে চেয়ারে কাঠ ষ্পষ্ট বুঝা যায় বিধায় make of দ্বারা option a সঠিক উত্তর। https://www.youtube.com/c/ExpertEnglishAdda Verb Related correction",
+   "source": "রাঃবিঃ ( দর্শন) ০৬-০৭, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (B) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0711-31",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which of the following sentence is correct?",
+   "options": [
+    "The country has adopted a new industrial policy.",
+    "The country has effected the new industrial policy.",
+    "The country has affected new industrial policy.",
+    "The country has adapted a new industrial policy."
+   ],
+   "answer": "The country has adopted a new industrial policy.",
+   "explanation": "নতুন নীতি গ্রহণ করা অর্থে adopt হয়, তাই a উত্তর-",
+   "source": "ঢাঃবিঃ (D) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0711-32",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Trace the correct sentence.",
+   "options": [
+    "You had better home.",
+    "You had better to going home.",
+    "You would better go home.",
+    "You had better going home."
+   ],
+   "answer": "You would better go home.",
+   "explanation": "বরং ভালো অর্থে had better/ would better + V 1 বসে। যেহেতু অন্যান্য অপশনে had better এর পর V 1 নেই। তাই would better go যুক্ত বাক্যই সঠিক। [আধুনিক ইংরেজীতে would better এর ব্যবহার খুবই কম]",
+   "source": "তথ্য মন্ত্রনালয়ের অধীন চলচ্চিত্র ও প্রকাশনা অধিদপ্তরের ক্যামেরাম্যান ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0711-33",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which one is the correct sentence?",
+   "options": [
+    "I used to get early in the morning.",
+    "I did get up early in the morning.",
+    "I had got up early in the morning.",
+    "I used get up early in the morning."
+   ],
+   "answer": "I used to get early in the morning.",
+   "explanation": "অতীতে কোন কাজে অভ্যস্ত বুঝাতে সাধারণ গঠন: subject + used to + V 1 বসে। তাই উত্তর- a Preposition related correction",
+   "source": "রাঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0711-34",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "I have no pen (to write). (আমার লেখার কোনো কলম নেই)",
+   "options": [
+    "I have no pen to write with.",
+    "I have no pen to write.",
+    "I have no pen to writing.",
+    "I have no pen to write in."
+   ],
+   "answer": "I have no pen to write with.",
+   "explanation": "লেখার কলম বুঝাতে pen to write with বসে। তাই with যুক্ত অপশন a সঠিক উত্তর।",
+   "source": "ইঃবিঃ ০৯-১০, সহ: পরিচালক (মাদক নিয়ন্ত্রণ)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0712-36",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the incorrect sentence.",
+   "options": [
+    "She was marry with a rich man.",
+    "The doctor cured the patient.",
+    "The patient died of cholera.",
+    "He will succeed in his life."
+   ],
+   "answer": "She was marry with a rich man.",
+   "explanation": "incorrect হিসেবে অপশন a উত্তর। কারণ কারও সাথে বিবাহ বন্ধনে আবদ্ধ অর্থে marry with এর স্থলে married to হবে। অন্য অপশনগুলো সঠিক।",
+   "source": "ইঃবিঃ (B) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0712-37",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Find the correct use of ‘with’-",
+   "options": [
+    "He was very nice with me.",
+    "Be patient with him.",
+    "The teacher was trembling with rage.",
+    "I am cross with you. , d"
+   ],
+   "answer": "The teacher was trembling with rage.",
+   "explanation": "দয়ালু/সদয় অর্থে nice to হয় তাই a ভুল। সহিষ্ণু অর্থে patient of হয় বিধায় b ভুল। cross with (sb ) - রাগান্বিত; tremble with- কাঁপা, রাগে গা কাঁপা; তাই এই c, d দুটি অপশনই সঠিক উত্তর।",
+   "source": "তথ্য মন্ত্রণালয়ের অধীন টেলিভিশন প্রকৌশলী (গ্রেড-২)-০৪, প্রাক-প্রাথঃ সহঃ শিক্ষক (গামা)-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0712-38",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোনটি সঠিক বাক্য নয়?",
+   "options": [
+    "Look at her.",
+    "Go to home.",
+    "Back off.",
+    "Do it."
+   ],
+   "answer": "Go to home.",
+   "explanation": "বাড়ীতে যাওয়া বা শপিং করতে যাওয়া বুঝাতে go verb এর পর preposition বসে না তাই b ভুল।",
+   "source": "কন্ট্রোলার জেনারেল ডিফেন্স ফাইনান্স এর অধীন অডিটর-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0712-39",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the right sentence. (আমি তার কাছে বইটা রাখলাম)",
+   "options": [
+    "I left the book to him.",
+    "I left the book with him.",
+    "I left the book by him.",
+    "I left the book near him."
+   ],
+   "answer": "I left the book with him.",
+   "explanation": "কারো কাছে কিছু রাখা বুঝাতে leave + sth + with + sb বসে। তাই এরূপ গঠনে অপশন b উত্তর।",
+   "source": "সহকারী উপজেলা/থানা শিক্ষা অ ফিসার (ATEO) -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0712-40",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the appropriate sentence.",
+   "options": [
+    "I shall inform this to your father.",
+    "I shall inform your father of this.",
+    "I shall inform your father to this.",
+    "I shall inform this of your father"
+   ],
+   "answer": "I shall inform your father of this.",
+   "explanation": "কোনো বিষয়ে কাউকে তথ্য দেওয়া অর্থে inform + sb + of + sth এই গঠন হয়। তাই b উত্তর।",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (D) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0712-41",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ? (সে কি তোমার কাছ থেকে বিদায় নিয়েছিল?)",
+   "options": [
+    "Did he take leave of you?",
+    "Did he take your leave?",
+    "Did he take leave from you?",
+    "Did he take leave off you?"
+   ],
+   "answer": "Did he take leave of you?",
+   "explanation": "কাউকে ছেড়ে যাওয়া অর্থে leave of বসে। তাই leave of যুক্ত অপশন a উত্তর।",
+   "source": "প্রাক-প্রাথমিক সহকারী শিক্ষক (শীতলক্ষ্যা)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0712-42",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "He is ambitious for fame.",
+    "He is ambitious of fame.",
+    "He is ambitious to fame.",
+    "He is ambitious in fame."
+   ],
+   "answer": "He is ambitious of fame.",
+   "explanation": "কোনো কিছুর প্রতি উচ্চাকাঙ্খা অর্থে ambitious of বসে। তাই of যুক্ত অপশন b উত্তর।",
+   "source": "রাজশাহী কৃষি উন্নয় ন ব্যাংক (কর্মকতার্, ২য় শ্রেণী)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0712-43",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which one is correct?",
+   "options": [
+    "He casted his vote for you.",
+    "He offered his vote for you.",
+    "He cast his vote for you.",
+    "He dropped his vote for you."
+   ],
+   "answer": "He cast his vote for you.",
+   "explanation": "কারো পক্ষে ভোট দেওয়া অর্থে cast হয়। অপশন a ভুল কারণ cast এর তিনটি রুপ একই cast- cast-cast",
+   "source": "ঢাঃবিঃ (A) ০৮-০৯, ( C ) ১৪- ১৫, ইঃবিঃ (D) ১২-১৩, ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0712-44",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct option.",
+   "options": [
+    "Come at nine o’clock in Friday.",
+    "Come on nine o’clock in Friday.",
+    "Come at nine o’clock on Friday.",
+    "Come at nine o’clock a Friday."
+   ],
+   "answer": "Come at nine o’clock on Friday.",
+   "explanation": "দিনকে নির্দিষ্ট করে বুঝালে তার পূর্বে on বসে। তাই সঠিক উত্তর- c; বাক্যের বাংলা: শুক্রবারে ঠিক নয়টায় এসো Conjunction, Parallelism ও Correlatives Related Correction",
+   "source": "বঃবিঃ (D) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0713-46",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "The correct sentence is:",
+   "options": [
+    "I asked Javed had he passed.",
+    "I asked Javed if he had passed.",
+    "I asked Javed if you had passed.",
+    "I asked Javed that she had passed."
+   ],
+   "answer": "I asked Javed if he had passed.",
+   "explanation": "আমি জাবেদকে জিজ্ঞাসা করলাম সে পাশ করেছিলো কিনা। এই অর্থে সঠিক উত্তর- b [ এই বাক্যে if অর্থ “ কিনা ”]",
+   "source": "১০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৫",
+   "confidence": "high",
+   "bcs": 10
+  },
+  {
+   "id": "expert-ch50-0713-47",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোনটি সঠিক? ( সে আমাকে জিজ্ঞেস করলো আমি পাশ করেছি কিনা)",
+   "options": [
+    "He asked me did I pass.",
+    "He asked me if I pass.",
+    "He asked me if I had passed.",
+    "He asked me if I have pass."
+   ],
+   "answer": "He asked me if I had passed.",
+   "explanation": "সে আমাকে জিজ্ঞাসা করলো আমি পাশ করলাম কিনা। এই অর্থে সঠিক উত্তর- c [ এই বাক্যে if অর্থ “ কিনা ”] Sentence Related Correction",
+   "source": "প্রাথমিক সহকারী শিক্ষক-৯৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0713-49",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "--- there? ( সেখানে কি কোনো কিছু ঘটেছিল?)",
+   "options": [
+    "Was anything occurred",
+    "Did anything occur",
+    "Did anything occurred",
+    "Was anything occur"
+   ],
+   "answer": "Did anything occur",
+   "explanation": "did + subject + V 1 বসে বিধায় উত্তর- b",
+   "source": "রাঃবিঃ ০৮-০৯, ইঃবিঃ (C) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0713-50",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Do he have a house?",
+    "Does he have a house?",
+    "Does he has a house?",
+    "Do he has a house?"
+   ],
+   "answer": "Does he have a house?",
+   "explanation": "interrogative বাক্যে শুরুতে do/does আসলে এরপর + Sub + V 1 বসে। বাক্যে he এর সাথে does আর verb এর base form- have হবে। বিধায় সবগুলো ভুল আর সঠিক উত্তর- b; Chapter Link: এই অধ্যায় সংক্রান্ত আরো অনেক Correction MCQ পাবেন মূল অধ্যায়ে। Tense Related Correction",
+   "source": "খাদ্য ও দুর্যোগ ব্যবস্থাপনা মন্ত্রণালয়ের প্রকল্প বাস্তবায়ন কর্মকতার্-০৪, রাঃবিঃ (A৩) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0713-52",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which one is a wrong sentence?",
+   "options": [
+    "How long have you been unemployed?",
+    "How long do you know her?",
+    "My sister got married to a teacher.",
+    "She has been ill for a long time."
+   ],
+   "answer": "How long do you know her?",
+   "explanation": "অপশন b ভুল কারণ how long যুক্ত বাক্যে present perfect tense হয়। আর ভুল চেয়েছে তাই এটি উত্তর",
+   "source": "উপজেলা/থানা শিক্ষা অফিসার (টিইও)-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0714-53",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which one of the following is correct?",
+   "options": [
+    "Did you finish the work yet?",
+    "Did you finished the work yet?",
+    "Have you finish the work yet?",
+    "Have you finished the work yet?"
+   ],
+   "answer": "Have you finished the work yet?",
+   "explanation": "সাধারণত yet থাকলে বাক্যটি present perfect tense হয়। তাই past tense এ থাকায় a, b ভুল। আর c ভুল কারণ have + ---- finished হতো; আর সব দিক থেকে সঠিক উত্তর- d; Right Form of Verb Related Correction",
+   "source": "পররাষ্ট্র মন্ত্রণাঃ প্রশাসনিক কর্মকতার্-০১, অর্থ মন্ত্রণাঃ অফিস সহঃ-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0714-54",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct sentence:",
+   "options": [
+    "He is keen on play football.",
+    "He is keen on to play football.",
+    "He is keen on playing football.",
+    "He is keen on for playing football."
+   ],
+   "answer": "He is keen on playing football.",
+   "explanation": "",
+   "source": "জঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0714-55",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which is the correct sentence?",
+   "options": [
+    "I wish I was in your shoes.",
+    "I wish I were in your shoes.",
+    "I wish I got in your shoes.",
+    "I wish I gets in your shoes."
+   ],
+   "answer": "I wish I were in your shoes.",
+   "explanation": "হওয়া অর্থে wish + subject + were বসে; আমি যদি তোমার জায়গায় হতাম। [ in one’s shoes = অন্যজনের স্থানে] তাই এরূপ গঠনে উত্তর- b",
+   "source": "ঢাঃবিঃ (D) ০৭-০৮, জঃবিঃ (B) ০৯-১০, বেঃরোঃবিঃ ( গ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0714-56",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which one is an incorrect sentence?",
+   "options": [
+    "I watched him he eats.",
+    "I watched him eating.",
+    "I watched how he ate.",
+    "I watched him to eat."
+   ],
+   "answer": "I watched him to eat.",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রালয়ের সহকারী প্রোগ্রামার-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0714-57",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the best answer.",
+   "options": [
+    "He discourages me with borrow.",
+    "He discourages me from borrowing.",
+    "He discourages from me borrowing.",
+    "He discourages me to borrow."
+   ],
+   "answer": "He discourages me from borrowing.",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণালয়ের অধীন সহকারী পরিচালক-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0714-58",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Select the correct sentence:",
+   "options": [
+    "One my uncle is lawyer.",
+    "One of my uncles are lawyer.",
+    "One of my uncles is a lawyer.",
+    "One of my uncle is lawyer."
+   ],
+   "answer": "One of my uncles is a lawyer.",
+   "explanation": "",
+   "source": "রাঃবিঃ (Unit-A ৭ ): ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0714-59",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোনটি শুদ্ধ?",
+   "options": [
+    "Sceneries of Rangamati are beautiful.",
+    "Sceneries of Rangamati were beautiful.",
+    "Scenery of Rangamati are beautiful.",
+    "Scenery of Rangamati is beautiful."
+   ],
+   "answer": "Scenery of Rangamati is beautiful.",
+   "explanation": "",
+   "source": "বাংলাদেশ টি অ্যান্ড টি বোর্ডের সহকারী পরিচালক: ৯৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0714-60",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which sentence is correct?",
+   "options": [
+    "I wish is was as tall as my brother.",
+    "I wish I was as tall as my brother was.",
+    "I wish I were as tall as my brother.",
+    "I wish I am as tall my brother."
+   ],
+   "answer": "I wish I were as tall as my brother.",
+   "explanation": "",
+   "source": "শ্রম অধিদপ্তরে জনশক্তি, কর্মসংস্থান ও প্রশিক্ষণ বু্যরো উপ -সহকারী পরিচালক-০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0715-61",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which one is a correct sentence.",
+   "options": [
+    "Every students are present today.",
+    "Ten kilometres are too far to walk.",
+    "Two-third of the students got degrees.",
+    "All the information is correct"
+   ],
+   "answer": "All the information is correct",
+   "explanation": "অপশন a/b ভুল কারণ are এর স্থলে is হতো; c ভুল কারণ Two-third এর স্থলে Two-thirds হতো;",
+   "source": "১৫তম প্রভাষক নিবন্ধন (কলেজ/সমপযার্য়): ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0715-62",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which of the following sentence is incorrect -",
+   "options": [
+    "Are you on this committee?",
+    "What’s the time by your watch?",
+    "He repented of his action.",
+    "Each of the boys have a pen."
+   ],
+   "answer": "Each of the boys have a pen.",
+   "explanation": "",
+   "source": "জাতীয় কবি কাজী ন: ই: বি: (ডি - - ইউনিট): ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0715-64",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Identify the correct sentence.",
+   "options": [
+    "We paid a visit to his village.",
+    "We made a visit to his village.",
+    "We paid visit to his village.",
+    "We paid a visiting to his village."
+   ],
+   "answer": "We paid a visit to his village.",
+   "explanation": "কোন কিছু দেখে আসা অর্থে pay a visit ব্যবহৃত হয়। বাক্যের অর্থ: আমরা তার গ্রাম দেখতে গিয়েছিলাম। https://www.youtube.com/c/ExpertEnglishAdda",
+   "source": "ইসলামী ব্য্ংক সহকারী অফিসার-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0715-65",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct sentence. ( তুমি কি তার সাথে দেখা করেছিলে?)",
+   "options": [
+    "Did you give him a visit?",
+    "Did you pay him a visit?",
+    "Did you take him a visit?",
+    "Did you permit him a visit?"
+   ],
+   "answer": "Did you pay him a visit?",
+   "explanation": "কারো সাথে দেখা করা অর্থে pay +sb + a visit ব্যবহৃত হয়। তাই সঠিক উত্তর- b; Speaking Related Correction",
+   "source": "রাঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0715-66",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct answer.",
+   "options": [
+    "He gave me good-bye.",
+    "He bade me good-bye.",
+    "He told me good-bye.",
+    "He wished me good-bye."
+   ],
+   "answer": "He bade me good-bye.",
+   "explanation": "",
+   "source": "১৬তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (কলেজ/সমপর্যায়)- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0715-67",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which one is correct?",
+   "options": [
+    "It is quarter past ten.",
+    "It is a quarter past ten.",
+    "It is 15 plus ten.",
+    "It is quarter minutes past ten."
+   ],
+   "answer": "It is a quarter past ten.",
+   "explanation": "সময় বলার ক্ষেত্রে ১৫ মিনিট বুঝাতে a quarter হয়। তাই উত্তর b; বাক্যের বাংলা: এখন সোয়া দশটা বাজে।",
+   "source": "পরিবার পরিকল্পনা অধিদপ্তরে সহকারী পরিকল্পনা কর্মকর্তা -১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0715-68",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Identify the faulty sentence.",
+   "options": [
+    "It is eleven-thirty.",
+    "It is half past eleven.",
+    "It is quarter to past-eleven.",
+    "It is eleven O’clock."
+   ],
+   "answer": "It is quarter to past-eleven.",
+   "explanation": "ভুল অপশন বের করতে বলেছে। অপশন c তে quarter এর আগে a নাই তাই এটিই ভুল হিসেবে উত্তর। Mixed Chapter Based MCQ যে সমস্ত সমস্যা বেশি দেখানো হয়েছে- সেগুলো সংক্ষেপে বুঝে নিন, Slow and steady এর পর win( ভুল ) কিন্তু wins Time and tide এর পর waits( ভুল ) কিন্তু wait সঠিক: স্বাক্ষর করা অর্থে Sign( চিহ্ন ) ভুল: কিন্তু Signature( বাড়ীতে যাওয়া অর্থে go/ went to home( ভুল ) কিন্তু কালি দিয়ে লিখার ক্ষেত্রে by/with ink এর স্থলে in ink শারিরীক অসুস্থ অর্থে sick (ভুল) ill সঠিক, My father is sick/ ill. [sick জীবিকা নির্বাহ অর্থে Bread and butter are( ভুল ) কিন্তু সন্দেহের সুযোগ নেই/ পর্যাপ্ত সুযোগ নেই /জায়গা নেই /উপায় no room সঠিক; There is no room for doubt in it. There is no room in the bench. Since + নির্দিষ্ট সময়, for + অনির্দিষ্ট সময়: যুক্ত বাক্যটি I have been waiting here since morning. He has been reading for six months.",
+   "source": "অর্থ মন্ত্রণালয়ের অধীন জাতীয় সঞ্চয় পরিদপ্তরের সহকারী পরিচালক -০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0716-69",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which one is correct? ( এতে কোনো সন্দেহের অবকাশ নেই )",
+   "options": [
+    "There is no place for doubt in it.",
+    "There is no space to doubt in it.",
+    "There in no room for doubt in it.",
+    "There is no area to doubt in it."
+   ],
+   "answer": "There in no room for doubt in it.",
+   "explanation": "সন্দেহের সুযোগ/অবকাশ নেই এরূপ অর্থে no room for doubt হয় তাই c সঠিক আর সবগুলো ভুল।",
+   "source": "রাঃবিঃ ০৬-০৭, ইঃবিঃ (C) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0716-71",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which of the following sentence is correct?",
+   "options": [
+    "Time and tide waits for none.",
+    "Slow and steady win the race.",
+    "Either he or his brother is guilty.",
+    "I , you and Habib are present."
+   ],
+   "answer": "Either he or his brother is guilty.",
+   "explanation": "অপশন- A তে waits ভুল, wait হতো। B তে win না হয়ে wins হতো; D তে অপরাধ স্বীকারমূলক বাক্যে 123 এবং অন্যান্য বাক্যে 231 বসে। MCQ সমাধান করতে সহজ হবে। সঠিক: Slow and steady wins the race. Time and tide wait for none. স্বাক্ষর ) সঠিক: Put your signature here/note. go/went + home সঠিক: He went home. হবে। অর্থাৎ We write in ink. এটি সঠিক বাক্য। অর্থ বিরক্ত/ক্লান্ত/মানসিক রোগ;] are এর স্থলে is সঠিক কারণ এটি singular phrase; নেই / অবকাশ নেই ইত্যাদি অর্থে no place( ভুল ) কিন্তু present perfect continuous tense হয়। তাই I , you and Habib এর স্থলে you , habib and I হতো।",
+   "source": "জাঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0716-72",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "He gave me a piece of advice.",
+    "I went to my house.",
+    "He applied for freeship.",
+    "The meat is hard."
+   ],
+   "answer": "He gave me a piece of advice.",
+   "explanation": "B বাড়ী যাওয়া অর্থে I went home. হবে। C freeship ভুল শব্দ তাই এর স্থলে free studentship হতে পারে। D কাজের ক্ষেত্রে কঠিন বুঝাতে hard আর কোন দ্রব্য/খাবার শব্দ বুঝাতে tough হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক(কর্ণফুলী)-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0717-74",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "She is always fond to talk.",
+    "Is today’s film worth seeing?",
+    "I asked him if he is going.",
+    "It has much hot in the summer."
+   ],
+   "answer": "Is today’s film worth seeing?",
+   "explanation": "A তে আসক্ত বুঝাতে fond of talking হবে। C if এর আগের অংশ past tense বিধায় was going হবে। D (hot) কে জোড় প্রদান করতে much hotter/ very hot হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক(বরিশাল বিভাগ)-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0717-75",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "I suffered fever for a week.",
+    "She found the boy crying.",
+    "Let you and he be the witness.",
+    "Rahim play everyday."
+   ],
+   "answer": "She found the boy crying.",
+   "explanation": "অপশন a) তে for a week আছে বিধায় have been suffering হবে। c) তে let এর পর objective pronoun হয় তাই he এর স্থানে him হবে। d) play এর স্থানে plays হবে কারণ Rahim 3 rd person singular-",
+   "source": "প্রাথমিক সহকারী শিক্ষক (মেঘনা)-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0717-77",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "Mathin is good than his brother.",
+    "Why you have done this?",
+    "He was too clever to miss the point.",
+    "Your conduct admits at no excuse."
+   ],
+   "answer": "He was too clever to miss the point.",
+   "explanation": "A তে than এর পূর্বে comparative হয় বিধায় good এর স্থানে better হবে। B তে interrogative বাক্যে subject এর আগে auxiliary verb হয় বিধায় why have you --- হবে। D admits এর সাথে of হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (মেঘনা)-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0717-78",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "He was too clever to grasp the point.",
+    "Scarcely had we started when it began to rain.",
+    "Why you have done this?",
+    "A Gold is a precious metal."
+   ],
+   "answer": "Scarcely had we started when it began to rain.",
+   "explanation": "a) অর্থগত কারণে grasp বাদ দিয়ে miss হবে। c) তে interrogative বাক্যে subject এর আগে auxiliary verb হয় বিধায় why have you --- হবে। d) Gold একটি uncountable noun বিধায় এর সামনে a বসবে না।",
+   "source": "প্রাথমিক সহকারী শিক্ষক(রাজশাহী)-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0717-79",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which is the correct sentence?",
+   "options": [
+    "He spoke me to wait.",
+    "He wishes for me to wait.",
+    "The boat was drowned.",
+    "Two-thirds of it is true."
+   ],
+   "answer": "Two-thirds of it is true.",
+   "explanation": "a) তে- কাউকে অপেক্ষা করতে বলা অর্থে spoke এর স্থলে asked হবে। অপশন b) তে for হবে না। c) তে ব্যক্তি ছাড়া অন্য কিছু ডুবে যাওয়া অর্থে drowned এর স্থালে sank হবে।",
+   "source": "সহকারী পরিবার পরিকল্পনা কর্মকর্তা -১২ , কারি. ও মাদ্রাসা শিক্ষা মন্ত্র. (অফিস সহ. কাম কম্পি.) ১১ জুন ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0717-80",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "Panna is only present.",
+    "The man was born in 1968.",
+    "I feel myself hungry.",
+    "The sheeps are quite healthy."
+   ],
+   "answer": "The man was born in 1968.",
+   "explanation": "অপশন a) ভুল কারণ only যাকে নির্দেশ করে তার সামনে বসে তাই Only Panna is present হবে। অপশন- c তে feel মানেই কেউ নিজে নিজে অনুভব করা তাই myself বসবে না। d) তে sheep নিজেই plural তাই ‘s’ বাদ যাবে;",
+   "source": "প্রাথমিক সহকারী শিক্ষক (যমুনা)-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0717-81",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "I feel hungry.",
+    "I feel myself hungry.",
+    "I am a man of words.",
+    "The sheeps are quite healthy."
+   ],
+   "answer": "I feel hungry.",
+   "explanation": "অপশন- b তে feel মানেই কেউ নিজে নিজে অনুভব করা তাই myself বসবে না। c তে অল্প কথার লোক অর্থে a man of few words হবে D তে sheep নিজেই plural তাই ‘s’ বাদ যাবে;",
+   "source": "প্রাথমিক সহকারী শিক্ষক(কপোতাক্ষ)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0718-83",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which sentence is correct?",
+   "options": [
+    "She’s the parson for the job only.",
+    "She’s the only person for the job.",
+    "She’s only the person for the job.",
+    "She’s the person only for the job."
+   ],
+   "answer": "She’s the only person for the job.",
+   "explanation": "only দ্বারা যেই শব্দকে জোড় প্রদান করতে নির্দেশ করে এটি ঠিক সেই শব্দের সামনেই বসাতে হয়। যেমন: এই প্রশ্নের বাংলা অর্থ: কাজটির জন্য সেই একমাত্র ব্যক্তি। বিধায় person এর আগে only সঠিক। [ only = শুধুমাত্র/ একমাত্র/ শুধুই]",
+   "source": "ইঃবিঃ ( চ) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0718-84",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "The cart was laden fully.",
+    "Your information is false.",
+    "Listen to my advices.",
+    "Who brought these news?"
+   ],
+   "answer": "Your information is false.",
+   "explanation": "A গাড়ী বোঝাই করা অর্থে laden এর স্থানে loaded হবে। C advices এর স্থানে advice হবে কারণ uncountable noun এর plural হয় না। D news শব্দটি singular তাই এর পূর্বে these এর স্থানে this হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক(সুরমা)-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0718-85",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which of these sentence is incorrect?",
+   "options": [
+    "We are sitting an exam.",
+    "We are taking an exam.",
+    "Students are giving an exam.",
+    "Teachers are going an exam."
+   ],
+   "answer": "Students are giving an exam.",
+   "explanation": "পরীক্ষা দেওয়া অর্থে take, sit, appear ইত্যাদি হয়। পরীক্ষা নেওয়া অর্থে going হয়। তাই a, b, d তিনটিই সঠিক বাক্য। অপশন- c ভুল কারণ giving হবে না। প্রশ্নে incorrect চাওয়া হয়েছে; তাই c উত্তর।",
+   "source": "রাঃবিঃ (A) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0718-87",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "The horse and carriage are at the door.",
+    "Time and tide wait for none.",
+    "You are not devoted to gambling.",
+    "We get up in dawn."
+   ],
+   "answer": "Time and tide wait for none.",
+   "explanation": "অপশন A তে The horse and carriage ( ঘোড়ার গাড়ি) singular তাই verb টি is হবে। অপশন C তে জুয়া বা খারাপ কাজের ক্ষেত্রে devoted to না হয়ে addicted to হবে। D তে ছোট সময় dawn ( উষা/ ভোর) তাই at হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (করতোয়)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0719-91",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "He appeared at the examination.",
+    "The more he gets , more he wants.",
+    "We write with ink.",
+    "He got the work being done."
+   ],
+   "answer": "He appeared at the examination.",
+   "explanation": "যত তত বোঝাতে উভয় comparative এর পূর্বে the বসে তাই অপশন- B তে the more হবে। C তে কালি দিয়ে লিখা অর্থে write in ink হবে। অপশন D তে Get+ passive object+ V 3 হয় বিধায় being হবে না শুধু done হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (গোলাপ ) -০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0719-92",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "Either he or me is mistaken.",
+    "Many a man has done so.",
+    "Everyone of the girls love to dance.",
+    "He gave me an advice."
+   ],
+   "answer": "Many a man has done so.",
+   "explanation": "অপশন A তে me is ভুল এখানে I am হবে। C তে everyone অনুসারে loves হবে। D তে a piece of advice হবে। কারণ uncountable noun এর আগে a/an বসে না।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (কংস)-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0719-94",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "Sohel is taller than I.",
+    "We write with ink.",
+    "Sohel is taller than me.",
+    "I did not think it was her."
+   ],
+   "answer": "Sohel is taller than I.",
+   "explanation": "b) তে কালি দিয়ে লিখা অর্থে write in ink হবে; than/ was এর পরে subjective pronoun হয় বিধায় c) তে me এর স্থলে I হবে। d) তে her এর স্থলে she হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (ইছামতি)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0719-96",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which is the correct sentence of the following?",
+   "options": [
+    "Hot and cold are apposite.",
+    "Hot and cold are opposites.",
+    "Hot and cold is opposite.",
+    "Hot and cold is opposites."
+   ],
+   "answer": "Hot and cold are opposites.",
+   "explanation": "and দ্বারা যুক্ত plural subject এর verb plural হয় এবং verb এর পরবতীর্ noun টিও plural হয়। যেমন: He and I are friends. ( সে এবং আমি বন্ধু ) Hot and cold are opposites. ( ঠান্ডা ও গরম পরস্পর বিরোধি )",
+   "source": "রাঃবিঃ ( অর্থনীতি) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0719-97",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Find out the correct sentence.",
+   "options": [
+    "He succeed to get a job.",
+    "He is suffering from fever for a week.",
+    "Guard the children against bad company .",
+    "The train is running in time."
+   ],
+   "answer": "Guard the children against bad company .",
+   "explanation": "option- A ভুল কারণ succeed in হয়; B ভুল কারণ for a week আছে তাই has been suffering হতো; অপশন- C সঠিক; অপশন D ভুল কারণ সাধারণত ট্রেন নির্দিষ্ট সময়ে চলে বিধায় run on time হতো।",
+   "source": "সহকারী বিস্কোরক পরিদর্শক-০৩, প্রাক-প্রথমিক সহকারী শিক্ষক (গামা) -১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0720-99",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which is the incorrect sentence?",
+   "options": [
+    "He sat before me.",
+    "The earth goes round the sun.",
+    "She is good at drawing.",
+    "He is suffering of illness."
+   ],
+   "answer": "He is suffering of illness.",
+   "explanation": "option- d ভুল কারণ রোগে ভোগা অর্থে suffering এর পরে from হবে। প্রশ্নে ভুল চেয়েছে তাই এটাই উ:",
+   "source": "ইঃবিঃ (G) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0720-101",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the incorrect sentence:",
+   "options": [
+    "Do not live beyond your means.",
+    "Do not go through the book.",
+    "Do not tell a lie.",
+    "Do not laugh into the poor."
+   ],
+   "answer": "Do not laugh into the poor.",
+   "explanation": "কারো দিকে তাকিয়ে ঠাট্টা করা বুঝাতে laugh এর পরে into এর পরিবর্তে at হতো তাই উত্তর- d;",
+   "source": "ইঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0720-104",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which of the following is incorrect?",
+   "options": [
+    "Are you on this committee?",
+    "What’s the time by your watch?",
+    "He repented of his action.",
+    "Each of the boys have a pen."
+   ],
+   "answer": "Each of the boys have a pen.",
+   "explanation": "Each of এর পর noun plural হয় কিন্তু verb singular হয়। বিধায় have এর স্থলে has হতো-",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ ( খ) ১৬-১৭, বেঃরোঃবিঃ (B) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0720-106",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "Suffice to say , he is wrong.",
+    "Lake Chilka is in Orissa.",
+    "See the word in the Dictionary.",
+    "There is no place for doubt in it."
+   ],
+   "answer": "Lake Chilka is in Orissa.",
+   "explanation": "অপশন A ভুল কারণ suffice it to say- হবে, বাক্যের বাংলা: আমি এটা বলবো যে, সে ভুল ছিলো; c) শব্দ খেঁাজা অর্থে see না বসে look up- বসবে; D সন্দেহের সুযোগ/অবকাশ নেই এরূপ অর্থে no place এর স্থলে no room হবে।",
+   "source": "প্রাথমিক প্রধান শিক্ষক (ড্যাফোডিল)-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0721-108",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which one of the following is not grammatically correct?",
+   "options": [
+    "I shook him by the hand.",
+    "I have a piece of business.",
+    "Whole Bangladesh mourned his death.",
+    "He is a perfect administrator."
+   ],
+   "answer": "Whole Bangladesh mourned his death.",
+   "explanation": "Everyone in Bangladesh mourned for his death. বাক্যটি এভাবে হতো; বাক্যের অর্থ: বাংলাদেশের প্রত্যেকে তার মৃতু্যর জন্য শোক প্রকাশ করল।",
+   "source": "জঃবিঃ (D) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0721-110",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "I saw him write something.",
+    "I saw him writing something.",
+    "There is no place for doubt in it.",
+    "He is deaf for hearing."
+   ],
+   "answer": "I saw him writing something.",
+   "explanation": "see+ object+ verb+ing হয় বিধায় a) তে writing হবে এবং b সঠিক আছে। C সন্দেহের সুযোগ/ অবকাশ নেই এরূপ অর্থে no room for doubt হয়; D তে কানে না শোনা বা বধির অর্থে deaf of হবে;",
+   "source": "প্রাথমিক সহকারী শিক্ষক (করতোয়)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0721-114",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "She is an imaginative girl.",
+    "Chameli is an imaginary type of girl.",
+    "She is an imagining girl.",
+    "She is an imaginable girl."
+   ],
+   "answer": "She is an imaginative girl.",
+   "explanation": "",
+   "source": "নির্বাচন কমিশন সচিবালয়ে প্রশাসনিক কর্মকর্তা-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0722-118",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "He got the work done.",
+    "A Daniel has come to the judgement.",
+    "He went to his elder.",
+    "I have read a poetry."
+   ],
+   "answer": "He got the work done.",
+   "explanation": "অপশন b) ভুল কারণ the হবে না, অপশন C তে elder এর পর noun হিসেবে brother/sister হবে, অপশন D Poetry এর আগে article বসবে না। অপশন A সঠিক কারণ- (get) + passive object + V 3 বসে",
+   "source": "প্রাথমিক প্রধান শিক্ষক (ডালিয়া)-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0722-120",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Identify the correct sentence.",
+   "options": [
+    "She and her sister fights everyday.",
+    "Both sister fight each other everyday.",
+    "She fights with her sister everyday.",
+    "Everyday she and her sister fights."
+   ],
+   "answer": "She fights with her sister everyday.",
+   "explanation": "সাধারণত ঝগড়া শুরু হয় এক পক্ষের উসকানিতে তাই বাক্যের subject হতে হবে singular; a,b,d তিনটিতেই plural subject বিধায় এগুলো ভুল। সে তার বোনের সাথে প্রতিদিন ঝগড়া করে। এরূপ অর্থে উত্তর- c;",
+   "source": "ঢাঃবিঃ (D) ০১- ০২, ইঃবিঃ ( খ) ০৩-০৪, রাঃবিঃ ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0723-123",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোনটি শুদ্ধ বাক্য?",
+   "options": [
+    "I forbade him to go.",
+    "The moon shines by night. ( রাতে চঁাদ আলো দেয় )",
+    "Did they wrote the book?",
+    "He stopped to write letters to me."
+   ],
+   "answer": "I forbade him to go.",
+   "explanation": "b) তে night ছোট সময় তাই At হবে। c) did সামনে থাকেল subject + V 1 হয় বিধায় wrote এর স্থলে write হবে। d) তে stop এর gerund হয় বিধায় to write এর স্থলে Writing হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (যমুনা) -১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0723-125",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোনটি শুদ্ধ বাক্য?",
+   "options": [
+    "I am not bad with tennis.",
+    "He has assured me of safety.",
+    "He parted with his friends to tears.",
+    "The rich is not always happy."
+   ],
+   "answer": "He has assured me of safety.",
+   "explanation": "দক্ষ অর্থে bad at হয় বিধায় A ভুল। ব্যক্তির থেকে আলাদা হওয়া বুঝাতে part from হয় বিধায় C ভুল। the + Adjective দ্বারা plural noun হয় বিধায় অপশন D তে the rich( ধনীরা ) এর পর is ভুল।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (পদ্মা)-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0723-126",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which one is correct?",
+   "options": [
+    "Both sentence are correct.",
+    "Judy often reads magazines.",
+    "She arrive always late in the morning .",
+    "Judy reads often magazines ."
+   ],
+   "answer": "Judy often reads magazines.",
+   "explanation": "অপশন a ভুল কারণ both এর পর plural noun হিসেবে sentences হতো; c ভুল কারণ she হলো 3 rd person singular number বিধায় arrives হতো; আর often শব্দটি মুল verb এর সামনে বসে বিধায় d ভুল;",
+   "source": "ইঃবিঃ (C) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0723-128",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct one.",
+   "options": [
+    "I shall know him for a long time.",
+    "I have knowing him for a long time.",
+    "I am knowing him for a long time.",
+    "I have known him for a long time."
+   ],
+   "answer": "I have known him for a long time.",
+   "explanation": "কোনো কাজ অতীত কালে আ রম্ভ হয়ে বর্তমান পর্যন্ত চলমান বুঝাতে verb এর present perfect continuous tense হয়। তবে know এর continuous tense হয় না। তাই know verb এর ক্ষেত্রে present perfect tense হবে। এতএব উত্তর- d; ( বাক্যের অর্থ: আমি তাকে অনেক দিন থেকে চিনি)",
+   "source": "রাঃবিঃ (English) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0723-129",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "He cannot pronounce the word.",
+    "I saw his pulse.",
+    "Tell me where are you going.",
+    "Dog is a faithful animal."
+   ],
+   "answer": "He cannot pronounce the word.",
+   "explanation": "b ) saw এর স্থলে felt হবে। কারণ, রোগীর নাড়ী দেখা/স্পন্দন অনুভব করা বুঝাতে feel বসে। C sub- ordinating clause সর্বদা assertive হয় বিধায় সঠিক হতো where you are going. আর অপশন d) তে dog একটি common noun যা সরাসরি ব্যবহার করা যায় না। তাই সঠিক হতো- a dog/ the dog/ dogs থাকলে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (গোলাপ) - ০৯, প্রাথমিক প্রধান শিক্ষক (ডালিয়া)-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0724-130",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "I have read a poetry.",
+    "I have read a piece of poetry.",
+    "I saw his pulse.",
+    "The man took his birth in 1968."
+   ],
+   "answer": "I have read a piece of poetry.",
+   "explanation": "অপশন a) ভুল কারণ a piece of poetry হয়। c) saw এর স্থলে felt হবে। কারণ, রোগীর নাড়ী দেখা/স্পন্দন অনুভব বুঝাতে feel বসে। d) জন্মগ্রহণ করা অর্থে passive হয় বিধায় took his birth এর স্থলে was born হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (ইচামতি)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0724-131",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which of the following is not a correct sentence?",
+   "options": [
+    "He insists that he go there.",
+    "The government is going to bring a change.",
+    "The farmers are poor.",
+    "The book is worth reading."
+   ],
+   "answer": "The farmers are poor.",
+   "explanation": "উৎস দ্বারা নির্দিষ্ট না থাকলে সমগ্র শ্রেণী বুঝতে plural common noun পূর্বে কখনোই the বসে না। তাই c) তে সঠিক বাক্য হতো Farmers are poor. তবে নির্দিষ্ট অর্থে plural common noun এর পূর্বে the বসে। যেমন: The farmers of Bangladesh are very unhappy .",
+   "source": "NU ( ব্যবসায় শিক্ষা) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0724-132",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which one is incorrect?",
+   "options": [
+    "He has put on much weight.",
+    "He does not know how read the watch.",
+    "My watch is very slow everyday.",
+    "I saw only once after that."
+   ],
+   "answer": "He does not know how read the watch.",
+   "explanation": "know এর পর কোন কাজ জানা অর্থে how to + V 1 বসে তাই ভুল আছে option- b তে। বাক্যে know how to read থাকলে তা সঠিক হতো;",
+   "source": "বেঃরোঃবিঃ (F) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0724-133",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "His brother is sick.",
+    "I took my meal.",
+    "Do not throw the milk.",
+    "He took offence at my words."
+   ],
+   "answer": "He took offence at my words.",
+   "explanation": "অপশন a ভুল কারণ অসুস্থ অর্থে sick এর স্থলে ill হবে। B খাবার খাওয়া অর্থের্ took এর স্থলে had হবে। C তরল কোন কিছু ছিটকে ফেলা বুঝাতে throw এর স্থলে spill/drop হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (শাপলা)-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0724-134",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which one of the following is correct?",
+   "options": [
+    "He came this morning.",
+    "Asad is sick.",
+    "Anis told me a liar.",
+    "Put your sing here."
+   ],
+   "answer": "He came this morning.",
+   "explanation": "অপশন b ভুল কারণ sick এর স্থলে ill হবে। কাউকে কোন নামে ডাকা অর্থে c তে told এর স্থলে called হবে। অপশন d) sing এর স্থলে signature হবে। আর [সে আজ সকালে এসেছিল] এরূপ বাংলা অর্থে সঠিক উত্তর- a",
+   "source": "সোশ্যাল ডেভেলপমেন্ট এর ডাটা এন্ট্রি অফিসার-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0724-135",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "He went to his house.",
+    "Put your signature here.",
+    "Rasel only is reliable.",
+    "He told me a liar."
+   ],
+   "answer": "Put your signature here.",
+   "explanation": "A বাড়ী যাওয়া অর্থে went home হবে। C only শব্দটি যাকে নির্দেশ করে তার পাশেই বসে বিধায় only Rasel হবে (শুধু রাসেলই বিশ্বস্ত) D কাউকে কোন নামে ডাকা বুঝাতে told এর স্থলে called হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (চট্টগ্রাম বিভাগ)-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0724-136",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ ?",
+   "options": [
+    "Quote this from memory.",
+    "I got boarding and lodging.",
+    "Put your sign here.",
+    "My father is sick."
+   ],
+   "answer": "Quote this from memory.",
+   "explanation": "B তে বাসস্থান পাওয়া বুঝাতে শুধু got lodging হবে। C sign অর্থ চিহ্ন; বাক্যে স্বাক্ষর অর্থে signature হবে , D শারিরীক অসুস্থ অর্থে sick এর স্থলে ill হবে, sick অর্থ বিরক্ত/ক্লান্ত/মানসিক রোগ;",
+   "source": "রেজিস্টার্ড বেসরকারী প্রাথমিক সহকারী শিক্ষক (শি উলী) -১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0724-137",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "He came this morning.",
+    "Asad is sick.",
+    "Anis told me a liar.",
+    "Put your sign here."
+   ],
+   "answer": "He came this morning.",
+   "explanation": "B শারিরীক অসুস্থ অর্থে sick এর স্থলে ill হবে, sick অর্থ বিরক্ত/ক্লান্ত/মানসিক রোগ; C কাউকে কোন নামে ডাকা বুঝাতে told এর স্থলে called হবে। D sign অর্থ চিহ্ন; বাক্যে স্বাক্ষর অর্থে signature হবে ;",
+   "source": "প্রাথমিক সহকারী শিক্ষক (কর্ণফুলী)-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0725-138",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ -",
+   "options": [
+    "A big number of money.",
+    "He told me a fool.",
+    "Put your sing here.",
+    "I have paid my school fees."
+   ],
+   "answer": "I have paid my school fees.",
+   "explanation": "A money হচ্ছে uncountable noun বিধায় এর পূর্বে number এর স্থানে amount হবে। B কাউকে কোন নামে ডাকা বুঝাতে told এর স্থলে called হবে। C sign অর্থ চিহ্ন; বাক্যে স্বাক্ষর অর্থে signature হবে ;",
+   "source": "প্রাথমিক সরকারী শিক্ষক (করতোয়া) -১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0725-139",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which one is the correct sentence?",
+   "options": [
+    "He appeared at the exam.",
+    "My parents always gives me good advices.",
+    "She absented from college.",
+    "Our student went to a picnic."
+   ],
+   "answer": "He appeared at the exam.",
+   "explanation": "পরীক্ষা দিতে বসে এই অর্থে appeared at সঠিক। অপশন b তে advice noun এর plural হয় না বিধায় advice হতো। অপশন c তে she absent herself হতো; অপশন d তে went for a picnic হতো;",
+   "source": "রাঃবিঃ (A , জোড়) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0725-140",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের বাক্যগুলোর মধ্যে শুদ্ধ বাক্য কোনটি ?",
+   "options": [
+    "I hanged my shirt on the wall.",
+    "I saw him playing football.",
+    "One must do his duty.",
+    "He has no appetite in food."
+   ],
+   "answer": "I saw him playing football.",
+   "explanation": "a) বস্তু ঝুলানো অর্থে hanged না হয়ে hung হবে, c) one বাক্যের subject হলে possessive হিসেবে one’s হয়; d) কোন খাদ্যর জন্য ইচ্ছা/ক্ষুধা অর্থে appetite for ( ক্ষুধা) হয়; b) [saw + obj. + verb+ing] সঠিক;",
+   "source": "প্রাথমিক সহকারী শিক্ষক-৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0725-142",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Identify the correct sentence.",
+   "options": [
+    "He is wearing a sunglass.",
+    "He is wearing a pair of sunglass.",
+    "He wears a sunglass.",
+    "He wears the sunglass."
+   ],
+   "answer": "He is wearing a pair of sunglass.",
+   "explanation": "চশমার দুটি কাচ থাকে বিধায় এর পূর্বে pair of বসে। এরূপ অন্যান্য যেসব জিনিস এর দুটি অংশ থাকে তাদের পূর্বেও a pair বসে। যেমন: a pair of shoes, a pair of pants, a pair of hand gloves ইত্যাদি।",
+   "source": "বেঃরোঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0725-145",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "I feel out of sort today.",
+    "He tried hardly to succeed.",
+    "I have great deal of work to do.",
+    "Please give me attendance."
+   ],
+   "answer": "Please give me attendance.",
+   "explanation": "অপশন- a) ভুল কারণ অসুস্থ বোধ করা এর সঠিক phrase হলো out of sorts; b) কঠোর প্ররিশ্রম করা অর্থে hardly ( কদাচিৎ ) এর স্থলে hard( কঠোর ) হবে। c) ভুল কারণ প্রচুর অর্থে a great deal of ব্যবহৃত হয়।",
+   "source": "প্রাক-প্রাথমিক সহকারী শিক্ষক (ঝিলাম)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0726-146",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোনটি শুদ্ধ বাক্য?",
+   "options": [
+    "I feel somewhat well.",
+    "They are united together.",
+    "He is sick of fever.",
+    "She did not confess her guilt."
+   ],
+   "answer": "I feel somewhat well.",
+   "explanation": "আমি কিছুটা ভালো অনুভব করছি- এই অর্থে অপশন a) সঠিক উত্তর-; অপশন- b) তে united এবং together সমজাতীয় তাই together বাদ দিতে হতো; c) রোগ দ্বারা অসুস্থ বুঝতে ill of হবে। আর d) তে confess to হবে",
+   "source": "প্রাথমিক প্রধান শিক্ষক (ঢাকা বিভাগ)-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0726-149",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "She resembled to her mother.",
+    "I was not at my home.",
+    "I could not but shed tears.",
+    "He reached at Sylhet."
+   ],
+   "answer": "I could not but shed tears.",
+   "explanation": "resemble , reach এর preposition বসে না বিধায় a, d ভুল। b) subject (I) আছে বিধায় at home হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (ঢাকা বিভাগ)-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0726-150",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "What is the correct sentence?",
+   "options": [
+    "The reason of my silence is due to my illness. ( বাক্যে the reason আছে তাই due to বাদ যাবে )",
+    "My silence is due to my illness. ( আমার নিরবতার কারণ আমার অসুস্থতা ) এটি সঠিক বাক্য",
+    "The reason of my silence is a due to my illness. (the reason আছে তাই a due to বাদ যাবে )",
+    "My silence is due the my illness. ( কারণে বুঝাতে due the এর স্থলে due to হবে )"
+   ],
+   "answer": "My silence is due to my illness. ( আমার নিরবতার কারণ আমার অসুস্থতা ) এটি সঠিক বাক্য",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক (চট্টগ্রাম বিভাগ)-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0726-152",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "No pains were spared.",
+    "Do not make noise.",
+    "He caught my hand.",
+    "We shall walk on foot."
+   ],
+   "answer": "No pains were spared.",
+   "explanation": "B make a noise হবে। C caught by হবে। D হঁাটা অর্থে go on foot হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (ঢাকা বিভাগ) -০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0726-153",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "Inform the accident to him.",
+    "He succeded for winning the prize.",
+    "I could not do justice to him.",
+    "I sold my furnitures."
+   ],
+   "answer": "I could not do justice to him.",
+   "explanation": "a) কোন তথ্য দেওয়া অর্থে inform him of the accident হবে। b) succeeded in হবে। d) furniture হবে",
+   "source": "প্রাথমিক সহকারী শিক্ষক (চট্টগ্রাম বিভাগ)-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0727-155",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "It is raining for three days.",
+    "You are an Hercules.",
+    "We write in ink.",
+    "He got the work by doing."
+   ],
+   "answer": "We write in ink.",
+   "explanation": "A for three days থাকায় has been raining হবে। B Article এর নিয়মানুসারে a Hercules হবে। D get + object + V3 হয় বিধায় by doing এর স্থলে done হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (ড্যাফোডির) -১২, ডাক ও টেলিযোগাযোগ বিভাগের অধীনে ডাক অধিদপ্তরের বিল্ডিং ওভারশিয়ার- ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0727-156",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "One of my friends are a lawyer.",
+    "It rained for three days.",
+    "Do you have a complain against me?",
+    "You are proud of Bangladesh."
+   ],
+   "answer": "You are proud of Bangladesh.",
+   "explanation": "A One subject হলে verb singular হয় বিধায় are এর স্থানে is হবে। B for three days থাকায় rained এর স্থলে has been raining হবে। C article + noun বসে বিধায় a complain (v ) এর স্থলে a complaint (n) হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (রাজশাহী) -০৮, সরকারি মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0727-158",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ? (সে তার সবোর্চ্চ আওয়াজ দিয়ে চিৎকার দিল)",
+   "options": [
+    "He shouted in the top of this voice.",
+    "He shouted with the top of his voice.",
+    "He shouted on the top of his voice.",
+    "He shouted at the top of his voice."
+   ],
+   "answer": "He shouted at the top of his voice.",
+   "explanation": "সবোর্চ্চ সীমায়/ শক্তি দিয়ে চিৎকার করা অর্থে shouted at the top of হয় তাই উত্তর- d;",
+   "source": "প্রাথমিক সহকারী শিক্ষক (হেমন্ত, মুক্তিযোদ্ধা কোটা)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0727-159",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কেনটি শুদ্ধ বাক্য?",
+   "options": [
+    "He is my elder brother.",
+    "He went for the examination.",
+    "It is raining for three days.",
+    "He was bitten by the snake while walking in the garden."
+   ],
+   "answer": "He is my elder brother.",
+   "explanation": "B পরীক্ষা দেয়া অর্থে went for এর পরিবর্তে sit for হয়। C for three days থাকায় has been raining হবে। D সাপকে অনির্দিষ্ট করে বুঝাচ্ছে তাই the snake এর স্থলে a snake হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (জবা)-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0727-160",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "I do not take fruits.",
+    "I have no appetite in food.",
+    "He gave me some good advices.",
+    "Neither of us was present."
+   ],
+   "answer": "Neither of us was present.",
+   "explanation": "uncountable noun (fruit/ advice) এর সাথে s যোগ হবে না বিধায় a, c ভুল। B ক্ষুধা অর্থে appetite for হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (তিতাস) -১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0728-163",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "I have an urgent business.",
+    "We get up at dawn.",
+    "The reason for success are known to me.",
+    "Suffice to say she did very well."
+   ],
+   "answer": "We get up at dawn.",
+   "explanation": "A business একটি uncountable noun বিধায় a piece of urgent business হবে। C the reason হচ্ছে singular subject বিধায় are এর স্থলে is হবে। D এটা বলা যায় অর্থে suffice it to say হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (পদ্মা)-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0728-164",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কেনটি শুদ্ধ বাক্য? ( প্রাথমিক সহকারী শিক্ষক (বেলী)-০৯ )",
+   "options": [
+    "We write by ink. ( কালি দিয়ে লিখা অর্থে write in ink হয় )",
+    "An Akbar is not born in every age. ( আকবর বছর বছর জন্মে না ) সঠিক বাক্য",
+    "More he gets , more he wants. ( যত --- তত বুঝাতে- the more he gets , the more he wants হবে )",
+    "He got the work by doing."
+   ],
+   "answer": "An Akbar is not born in every age. ( আকবর বছর বছর জন্মে না ) সঠিক বাক্য",
+   "explanation": "",
+   "source": "get + passive object + V ৩ হয় বিধায় done হবে",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0728-166",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "Many died by the accident.",
+    "The examiner looked over my paper.",
+    "He came today morning.",
+    "I am feeling unwell."
+   ],
+   "answer": "The examiner looked over my paper.",
+   "explanation": "A বাক্যটি Passive হবে তাই died এর স্থলে are died হবে। C আজ সকালে অর্থে today morning এর স্থলে this morning হবে। D feel সধারণত continuous tense এ হয় না। তাই d ভুল;",
+   "source": "প্রাথমিক সহকারী শিক্ষক (পদ্মা)-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0728-167",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "I will go after a month.",
+    "He absented from the school.",
+    "One of the passers-by rescued her.",
+    "One of the passer- by rescued her."
+   ],
+   "answer": "One of the passers-by rescued her.",
+   "explanation": "A future tense এ নির্দিষ্ট সময়ের মধ্যে বুঝাতে after এর স্থলে by/in হবে; B নিজে নিজে অনুপস্তিত থাকা অর্থে absented + himself হবে। D one of এর পরের noun টি plural হয় বিধায় passers-by হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (পদ্মা)-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0728-168",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "He refused the debt.",
+    "I could not do justice to it.",
+    "I could not make justice to it.",
+    "I took a bath."
+   ],
+   "answer": "I could not do justice to it.",
+   "explanation": "কাউকে ফিরিয়ে দেওয়া অর্থে refused হয় আর সত্য অস্বীকার করা অর্থে denied হয়। তাই ঋণ অস্বীকার করা অর্থে refuse এর স্থলে deny হবে। C ন্যায় বিচার করা অর্থে make justice এর স্থলে do justice হবে। D গোসল করা অর্থে took a bath এর পরিবর্তে have a bath হয়।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (নাগলিঙ্গন) -১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0728-169",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কেনটি শুদ্ধ বাক্য?",
+   "options": [
+    "Sohel is taller than I.",
+    "Sohel is taller then me.",
+    "I did not think it was her.",
+    "She is out of her danger."
+   ],
+   "answer": "Sohel is taller than I.",
+   "explanation": "B তুলনা বুঝাতে then এর স্থলে than হবে। C be verb (was) এর পর her এর স্থলে she হবে। D বিপদ/ শঙ্কামুক্ত অর্থে out of danger ব্যবহৃত হয়। তাই her বাদ যাবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (ক্যামেলিয়া)-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0729-170",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which is the incorrect sentence?",
+   "options": [
+    "The colour of her eyes is blue.",
+    "The players in the field are strong.",
+    "Fifty miles is a long way.",
+    "He ran fast lest he miss the train."
+   ],
+   "answer": "He ran fast lest he miss the train.",
+   "explanation": "D lest + subject + should/might+ base form হয় বিধায় ---lest he should miss--- হবে।",
+   "source": "সরকারী মাধ্যমিক সহকারী শিক্ষক-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0729-172",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "Honey is too sweet.",
+    "I saw him long before.",
+    "He took offence at my work.",
+    "Asif only is reliable."
+   ],
+   "answer": "He took offence at my work.",
+   "explanation": "A sweet (adjective) কে জোড় প্রদান করতে too এর স্থলে very হবে। B past indefinite tense এ before এর স্থলে ago হবে। D Only যাকে নির্দেশ করে তার পূর্বেই বসে তাই only Asif হবে;",
+   "source": "প্রাথমিক বিদ্যালয় প্রধান শিক্ষক (শাপলা)-০৯, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (রাজশাহী বিভাগ)-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0729-173",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "We packed our luggages.",
+    "Listen to my advice.",
+    "Honey is too sweet.",
+    "Your informations are false."
+   ],
+   "answer": "Listen to my advice.",
+   "explanation": "luggage , information এরা uncountable noun যার plural হয় না বিধায় a, d ভুল। এবং b সঠিক। sweet (adjective) কে জোড় প্রদান করতে too এর স্থলে very হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (রাজশাহী বিভাগ)-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0729-174",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "Among my friends he is eldest.",
+    "He is comparatively better today.",
+    "He is better than all the boys.",
+    "He is the best boy in the class."
+   ],
+   "answer": "He is the best boy in the class.",
+   "explanation": "A পারিবারিক সম্পর্কে র বাইরে কারো সাথে বয়সে বড় বুঝাতে oldest হবে। B comparatively better একসাথে বসে না তাই যেকোন একটা হবে। C better than এর স্থলে the best of থাকলে সঠিক হতো;",
+   "source": "প্রাথমিক সহকারী শিক্ষক ( IDA/ADB Project- ০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0729-175",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "The news is true.",
+    "He gave me an advice.",
+    "The committee have issued its report.",
+    "Ten kilometers are a long walk."
+   ],
+   "answer": "The news is true.",
+   "explanation": "B a piece of advice হবে। C committee (singular) তাই have এর স্থলে has হবে। D এককযুক্ত শব্দ distance থেকে এসেছে Ten kilometers বিধায় একে singular ধরে are এর স্থলে is হবে।",
+   "source": "প্রাথমিক সহকারী শিক্ষক (করতোয়া)-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0729-176",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "There is no place in the bench.",
+    "I got two bread.",
+    "It is a nice poem.",
+    "I went to my house."
+   ],
+   "answer": "It is a nice poem.",
+   "explanation": "A জায়গা না থাকা অর্থে no place এর স্থলে no room হবে। B two loaves of bread হবে। D বাড়ীতে যাওয়া অর্থে I went home হবে, preposition (to) দরকার নেই।",
+   "source": "রেজিস্টার্ড বেসরকারী প্রাথমিক সহকারী শিক্ষক (ি শউলী) -১১, প্রতিরক্ষা মন্ত্রণালয়ের উপ -সহকারী পরিচালক-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0729-177",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "He said me a fool. Which one is correct?",
+   "options": [
+    "He said me fool.",
+    "He called me fool.",
+    "He called me a fool.",
+    "He said me a foolish."
+   ],
+   "answer": "He called me a fool.",
+   "explanation": "কাউকে বোকা/চোর/কাপুরুষ/বাচাল ইত্যাদি নামে ডাকা বুঝাতে বাক্যের গঠন: Subject + called + object + a/an + fool/thief/coward/talkative ইত্যাদি। তাই সঠিক উত্তর- c;",
+   "source": "ইঃবিঃ ( গ) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0730-178",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which is a correct sentence?",
+   "options": [
+    "I was bounded hand and feet.",
+    "No one can do this work.",
+    "He is ill of fever.",
+    "She is addicting to drinking."
+   ],
+   "answer": "No one can do this work.",
+   "explanation": "A bind এর past participle হিসেবে bound হবে। D কোন কিছুতে আসক্ত বুঝাতে addicted হবে।",
+   "source": "তথ্য মন্ত্রনালয়ের সহকারী তথ্য অফিসার -১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0730-181",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "He went there walking on foot.",
+    "He went there on foot.",
+    "He went there by walking.",
+    "He went there on footing."
+   ],
+   "answer": "He went there on foot.",
+   "explanation": "পায়ে হেঁটে কোথায় যাওয়া অর্থে go on foot হয় বিধায় b সঠিক আর সবগুলো ভুল;",
+   "source": "সার্কেল অ্যাডজুটেন্ট-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0730-182",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the wrong sentence.",
+   "options": [
+    "We write in ink.",
+    "Neither of us was present.",
+    "Hot and cold are opposites.",
+    "I went to my home."
+   ],
+   "answer": "I went to my home.",
+   "explanation": "অপশন d) wrong কারণ বাড়ী যাওয়া অর্থে went home হবে। মাঝে preposition দরকার নেই।",
+   "source": "রাঃবিঃ (E) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0730-183",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Identify the correct sentence:",
+   "options": [
+    "He go boarding and lodging.",
+    "He got board and lodging. ( লজিং)",
+    "He boarded and lodging.",
+    "He was board and lodged."
+   ],
+   "answer": "He got board and lodging. ( লজিং)",
+   "explanation": "খাদ্য ও বাসস্থান বোঝাতে phrase হিসেবে board and lodging ব্যবহৃত হয়। বাক্যের অর্থ: তার খাবার এবং বাসস্থানের ব্যবস্থা হয়েছে।",
+   "source": "খুঃবিঃ ( বিজ্ঞান, প্রকৌশল ও প্রযুক্তিবিদ্যা স্কুল) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0730-184",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Identify the correct sentence.",
+   "options": [
+    "Last night I went to bed lately. ( দেরীতে অর্থে lately এর পরিবর্তে late হবে)",
+    "The book deals in common errors.( কোন বিষয়ে সমাধান করা অর্থে deal with হবে; deal in- ব্যবসা করা)",
+    "She is one of the best student in the class. (one of + plural noun হয় বিধায় students হবে)",
+    "The murderer was caught and hanged. ( খুনিকে ধরা হলো এবং ফঁাসি দেয়া হলো)"
+   ],
+   "answer": "The murderer was caught and hanged. ( খুনিকে ধরা হলো এবং ফঁাসি দেয়া হলো)",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (E) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0731-187",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which sentence is correct?",
+   "options": [
+    "I do not know to swim.",
+    "He told me a fool.",
+    "A drowning man catches at a straw.",
+    "He said a lie."
+   ],
+   "answer": "A drowning man catches at a straw.",
+   "explanation": "A to swim- এর স্থলে how to swim হবে। B কাউকে কোন নামে ডাকা বুঝাতে told এর স্থলে called হবে। D মিথ্যা বলা অর্থে tell a lie হয় বিধায় said a lie এর স্থানে told a lie হবে।",
+   "source": "অর্থ মন্ত্রণালয় অধিন জাতীয় সঞ্চয় পরিদপ্তর সহকারী পরিচারক-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0731-188",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোনটি শুদ্ধ বাক্য?",
+   "options": [
+    "He succeeded to win the prize.",
+    "He cannot pronounce the word.",
+    "See the word in the dictionary.",
+    "We got up in dawn."
+   ],
+   "answer": "He cannot pronounce the word.",
+   "explanation": "A succeeded এরপর in winning হবে। C শব্দ খেঁাজা অর্থে See এর স্থানে Look up হবে। D dawn ( ঊষা/ভোর) হচ্ছে একটা ছোট সময় তাই এর সামনে at হবে। আরো কিছু MCQ নিজে নিজে বুঝে পড়ার চেষ্টা করুন-",
+   "source": "প্রাথমিক প্রধান শিক্ষক (গোলাপ) -০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0731-189",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which sentence is correct?",
+   "options": [
+    "He is as good as mine.",
+    "He is as good as me.",
+    "He is as good as myself.",
+    "He is as good as I."
+   ],
+   "answer": "He is as good as I.",
+   "explanation": "",
+   "source": "বাংলাদেশ জুডিশিয়ার সার্ভিস কমিশন গৃহীত বিজেএস প্রাথমিক পরীক্ষা-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0731-190",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Which is the correct sentence?",
+   "options": [
+    "Rahim is as tall as I.",
+    "Rahim is as tall as mine.",
+    "Rahim is as tall me.",
+    "Rahim is tall as me."
+   ],
+   "answer": "Rahim is as tall as I.",
+   "explanation": "",
+   "source": "হাঃমোঃদাঃবিঃপ্রঃবিঃ (বি) ১৫-১৬, প্রাথমিক বিদ্যালয় প্রধান শিক্ষক-৯৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0731-191",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "কোনটি শুদ্ধ বাক্য?",
+   "options": [
+    "Sagor is taller than I.",
+    "We write with ink.",
+    "Sagor is taller than me.",
+    "I did not thinly it was her."
+   ],
+   "answer": "Sagor is taller than I.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় প্রধান শিক্ষক (ক্যামেলিয়া)-১২, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (ইছামতি)-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0731-194",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct sentence .",
+   "options": [
+    "I have many works to do.",
+    "I have many work to do.",
+    "I have a lot of work to do.",
+    "I have great deal works to do."
+   ],
+   "answer": "I have a lot of work to do.",
+   "explanation": "",
+   "source": "বাংলাদেশ সরকারি কর্ম কমিশন এর সহকারী পরিচালক-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0731-195",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "The good is of inferior quality.",
+    "The goods is of inferior quality.",
+    "The goods are of inferior quality.",
+    "The goods are of inferior qualities."
+   ],
+   "answer": "The goods are of inferior quality.",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় প্রধান শিক্ষক-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch50-0731-197",
+   "subject": "English Language & Literature",
+   "topic": "Corrections",
+   "question": "Choose the correct sentence:",
+   "options": [
+    "One’s fingerprints are different from those of any other person.",
+    "One’s fingerprints are different from any other person.",
+    "One’s fingerprints differ from another person.",
+    "One’s fingerprints are different any other person."
+   ],
+   "answer": "One’s fingerprints are different from those of any other person.",
+   "explanation": "",
+   "source": "প্রবাসী কল্যাণ ও ˆবদেশিক কর্মসংস্থান মন্ত্রণালয়ের অধীন জনশক্তি কমংসংস্থান ও প্রশিক্ষণ বু ্যরোর উপ - পরিচালক-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২৩",
+   "confidence": "high"
+  }
+ ]
+}

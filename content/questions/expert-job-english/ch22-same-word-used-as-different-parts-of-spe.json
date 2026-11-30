@@ -1,0 +1,623 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch22",
+ "questions": [
+  {
+   "id": "expert-ch22-0384-01",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "The sun went down. The underlined word is used here as a/an: -",
+   "options": [
+    "preposition",
+    "adverb",
+    "noun",
+    "conjunction"
+   ],
+   "answer": "adverb",
+   "explanation": "Down / Like শব্দগুলো জোর প্রদান করতে বাক্যের শুরুতে বা শেষে থাকলে / Main verb কে modify করলে তা adverb হবে। Above থেকে ১টি প্রশ্ন",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৬",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch22-0384-02",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "‘Our blessings come from above. - এখান থেকে বিস্তারিত আলোচনা শুরু All/ Better Noun All/better শব্দগুলো Possessive (my, his, her etc.) যেমন: He lost his all in speculation. Give place to your betters. (তোমার চেয়ে যারা ভালো তাদের জন্য জায়গা ছেড়ে দাও) Pronoun All শব্দগুলো verb/of এর পূর্বে থাকলে Verb Better শব্দটি preposition এর পর বসে কাজ করা বুঝালে তা Try to better your result.” ( তোমার রেজাল্ট ভাল করার চেষ্টা কর Adjective All/better শব্দগুলো noun এর পূর্বে থাকলে I know you have a better plan আমার জানি তোমার একটি ভাল পরিকল্পনা আছে Adverb All/better শব্দগুলো adjective এর পূর্বে থাকলে/ হবে। যেমন: He was all alone when I saw him. I know him better. িভ ও িড - দেখতে েদখে QR ত Analysis এবং Suggestion েকা Topic গুলো বেশি পড়তে হবে- েড Down, Need, Near, Above, Better, Wrong Round, All, Only, Right, Need, Above, ক করু ি All, Right, Above, Down, Better ন All BCS প্রশ্নসমূহ -",
+   "options": [
+    "preposition",
+    "adverb",
+    "noun",
+    "adjective"
+   ],
+   "answer": "noun",
+   "explanation": "Preposition এর পর একটি মাত্র শব্দ থাকলে তা noun হয় বিধায় উত্তর উত্তর- C; Near/Need থেকে ১টি প্রশ্ন",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৬",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-ch22-0384-03",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "The day of my sister’s marriage ceremony is drawing near. Here near is-",
+   "options": [
+    "adjective",
+    "adverb",
+    "noun",
+    "pronoun"
+   ],
+   "answer": "adverb",
+   "explanation": "near শব্দটি Main verb কে modify করেছে বিধায় এটি adverb । - এর পরে বসলে Noun হয়। (সে তার ভাবনায় সবকিছু হারাল) Pronoun হয়। যেমন: All are present here. verb হয়। ) adjective হয়। যেমন: All men are mortal Main verb কে modify করলে তা adverb Remind: Parts of Speech অধ্যায়গুলোর Basic",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0385-01",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "The underline word is- “He was all alone when I saw him.” (যখন আমি তাকে দেখলাম তখন সে সম্পূর্ণ একাকী ছিল)",
+   "options": [
+    "Noun",
+    "adjective",
+    "preposition",
+    "adverb"
+   ],
+   "answer": "adverb",
+   "explanation": "all শব্দটি alone এর পূর্বে বসে alone (Adverb) কে modify করেছে বিধায় এটি নিজেও Adverb ।",
+   "source": "রাঃবিঃ মার্কেটিং ০৫- ০৬, শাঃবিঃপ্রঃবিঃ ( B ) ০০-০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0385-02",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "‘I know him better.’ Here the word better is -",
+   "options": [
+    "Adjective",
+    "adverb",
+    "verb",
+    "Noun"
+   ],
+   "answer": "adverb",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (E) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0385-03",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "I think your is a better plan.",
+   "options": [
+    "adverb",
+    "verb",
+    "noun",
+    "adjective"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "শাঃবিঃপ্রঃবিঃ (B) ০০-০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0385-04",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "“Try to better your lot.” Here “better” is-",
+   "options": [
+    "Adjective",
+    "Adverb",
+    "Noun",
+    "Verb"
+   ],
+   "answer": "Verb",
+   "explanation": "",
+   "source": "শাঃবিঃপ্রঃবিঃ A, ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0385-05",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "All spoke in his favor. (সবাই তার অনুক‚লে বলল)",
+   "options": [
+    "noun",
+    "pronoun",
+    "adverb",
+    "conjunction"
+   ],
+   "answer": "pronoun",
+   "explanation": "",
+   "source": "মেডিকেল ১৭-১৮, কুঃবিঃ ( B ) ১২-১৩, রাঃবিঃ মার্কেটিং ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0385-06",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "All men are mortal . (সব মানুষই মরণশীল)",
+   "options": [
+    "adjective",
+    "adverb",
+    "pronoun",
+    "noun"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "রাঃবিঃ মার্কেটিং ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0385-08",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "Give place to your betters. (তোমার চেয়ে যারা ভালো তাদের জন্য জায়গা ছেড়ে দাও)",
+   "options": [
+    "noun",
+    "adjective",
+    "adverb",
+    "pronoun"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "রাঃবিঃ (Marketing) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0385-10",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "The sun went down. The underlined word is used here as a/an: -",
+   "options": [
+    "preposition",
+    "adverb",
+    "noun",
+    "conjunction"
+   ],
+   "answer": "adverb",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৭",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch22-0386-12",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "Do not talk like that. The Underlined word in the sentence is--",
+   "options": [
+    "preposition",
+    "adjective",
+    "adverb",
+    "noun"
+   ],
+   "answer": "preposition",
+   "explanation": "",
+   "source": "ইঃ বিঃ ( B ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0386-16",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "‘Our blessings come from above.",
+   "options": [
+    "preposition",
+    "adverb",
+    "noun",
+    "adjective"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৮",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-ch22-0386-17",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "Please look above. here ‘above’ is ---.",
+   "options": [
+    "adjective",
+    "adverb",
+    "noun",
+    "conjunction"
+   ],
+   "answer": "adverb",
+   "explanation": "",
+   "source": "১১তম শিক্ষক নিবন্ধন-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0386-14",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "“She came down the hill” here “down” is - (সে পাহাড় থেকে নিচে নেমে গেল)",
+   "options": [
+    "Noun",
+    "Preposition",
+    "Adjective",
+    "Adverb"
+   ],
+   "answer": "Preposition",
+   "explanation": "",
+   "source": "যঃবিঃপ্রঃবিঃ A, ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0386-15",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "Which of the following sentence is having the word “like” as adjective?",
+   "options": [
+    "We shall not see his like again.",
+    "Children like sweets.",
+    "They are men of like build and stature.",
+    "Don not talk like that."
+   ],
+   "answer": "They are men of like build and stature.",
+   "explanation": "অপশন- a তে his এর পর আছে তাই noun, b তে subject এর পরে বসেছে তাই verb, C তে noun এর আগে বসেছে তাই Adjective, D তে that(pronoun) কে সংযোগ করেছে তাই এটি adverb Above Be Verb এর পরে বসলে adverb; above preposition, adj. [ উদাহরণ নিচের MCQ লক্ষণীয় ]",
+   "source": "Medical- ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0386-18",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "The moral law is above the civil law. ( নৈতিক আইন রাষ্ট্রীয় আইনের উর্ধ্বে)",
+   "options": [
+    "noun",
+    "preposition",
+    "adjective",
+    "adverb"
+   ],
+   "answer": "preposition",
+   "explanation": "",
+   "source": "রাঃবিঃ ( মার্কেটিং) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0386-19",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "Analyze the above sentences. The underlined-",
+   "options": [
+    "preposition",
+    "adjective",
+    "pronoun",
+    "noun"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "রাঃবিঃ (F) ১৩-১৪, জাঃবিঃ (A) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0387-21",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "There is a big pond near the school. ( স্কুলের পার্শ্বে বড় পুকুর আছে )",
+   "options": [
+    "Noun",
+    "Pronoun",
+    "Adjective",
+    "Preposition"
+   ],
+   "answer": "Preposition",
+   "explanation": "",
+   "source": "হাঃদাঃবিঃপ্রঃবিঃ (C) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0387-25",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "“The earth moves round the sun.” (পৃথিবী সূর্যের চারিদিকে প্রদক্ষিণ করে)",
+   "options": [
+    "Noun",
+    "Verb",
+    "Adjective",
+    "Preposition"
+   ],
+   "answer": "Preposition",
+   "explanation": "",
+   "source": "খুঃবিঃ ET ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0387-22",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "Which of the following sentence is having the word “near” as adverb?",
+   "options": [
+    "The times near.",
+    "He is near relation.",
+    "Draw near and listen.",
+    "The school is near the post office."
+   ],
+   "answer": "Draw near and listen.",
+   "explanation": "",
+   "source": "Dental- ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0387-23",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "The day of my sister’s marriage ceremony is drawing near. Here near is-",
+   "options": [
+    "adjective",
+    "adverb",
+    "noun",
+    "pronoun"
+   ],
+   "answer": "adverb",
+   "explanation": "",
+   "source": "২৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৯",
+   "confidence": "high",
+   "bcs": 25
+  },
+  {
+   "id": "expert-ch22-0387-24",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "The correct parts of speech of the underlined word. My needs are few.",
+   "options": [
+    "Verb",
+    "adverb",
+    "noun",
+    "pronoun"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0387-26",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "“Right the wrong. Here ‘right’ is a/an: ( ভুলটি সঠিক কর )",
+   "options": [
+    "noun",
+    "adjective",
+    "verb",
+    "adverb"
+   ],
+   "answer": "verb",
+   "explanation": "",
+   "source": "রাঃবিঃ ( K) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0388-27",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "The underlined word is- “Please take what I have, only let me go.”",
+   "options": [
+    "Adjective",
+    "adverb",
+    "conjunction",
+    "preposition"
+   ],
+   "answer": "conjunction",
+   "explanation": "আমার যা আছে তাই নেও তারপর আমাকে যেতে দাও। এখানে “ তারপর ” অর্থে only একটি conjunction.",
+   "source": "রাঃবিঃ (ভুগোল) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0388-28",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "She did it right. ( সে এটা ঠিকভাবে করলো)",
+   "options": [
+    "Preposition",
+    "adverb",
+    "noun",
+    "adjective"
+   ],
+   "answer": "adverb",
+   "explanation": "",
+   "source": "বঃবিঃ ( ঘ) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0388-30",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "Do not go in the wrong path. ( ভুল পথে যেও না )",
+   "options": [
+    "verb",
+    "noun",
+    "adverb",
+    "adjective"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "রাঃবিঃ সমাজবিজ্ঞান ০৯-১০, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ( G ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0388-31",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "Where the word “Wrong” is used as adverb?",
+   "options": [
+    "He led me wrong.",
+    "He followed the wrong path.",
+    "I did not wrong.",
+    "You have wronged him."
+   ],
+   "answer": "He led me wrong.",
+   "explanation": "",
+   "source": "হাঃমোঃদাঃবিঃপ্রঃবিঃ B, ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0388-32",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "He has done no wrong. ( সে কোন ভুল করে নাই )",
+   "options": [
+    "adverb",
+    "adjective",
+    "noun",
+    "pronoun"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "স্বাস্থ্য সহকারী-১০, কুঃবিঃ ( B ) ১২-১৩, জাঃকঃকাঃনঃইঃবিঃ (ব্যবসায় শিক্ষা) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0388-33",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "“Still waters run deep.” The underlined word is-",
+   "options": [
+    "noun",
+    "adjective",
+    "verb",
+    "adverb"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "রাঃবিঃ A (even), ভাষা (বাং/ইং)১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0388-34",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "The man is honest. Here “The” is used as-",
+   "options": [
+    "noun",
+    "adjective",
+    "adverb",
+    "none"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "ইঃবিঃ (C) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0389-35",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "The underline word is- “Sit down and rest for a while. / I walked for a while”",
+   "options": [
+    "Adverb",
+    "adjective",
+    "preposition",
+    "noun"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "রাঃবিঃ ( D ) ১২-১৩, প্রাথমিক সহকারী শিক্ষক ১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0389-36",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "Which of the following sentence uses “What” as an interrogative adjective?",
+   "options": [
+    "What! You don’t mean to say so.",
+    "Give me what you can.",
+    "What book do you want?",
+    "What do you want?"
+   ],
+   "answer": "What book do you want?",
+   "explanation": "",
+   "source": "Medical- ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0389-37",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "There is more talked yet to be told. The underlined word in is-",
+   "options": [
+    "a noun",
+    "a pronoun",
+    "an adverb",
+    "an adjective"
+   ],
+   "answer": "an adverb",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0389-38",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "Which underlined word is a preposition? -",
+   "options": [
+    "You are but a child.",
+    "None but the brave deserves the fair.",
+    "He is poor but honest.",
+    "But me to buts."
+   ],
+   "answer": "None but the brave deserves the fair.",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (সুপারভাইজার)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch22-0389-39",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "Yet there is time to mend the thing. Here ‘yet’ is -",
+   "options": [
+    "Preposition",
+    "Adverb",
+    "Adjective",
+    "Interjection"
+   ],
+   "answer": "Adverb",
+   "explanation": "",
+   "source": "জাঃবিঃ (C৮) ১৩-১৪ , যঃবিঃপ্রঃবিঃ (D) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮১",
+   "confidence": "high"
+  }
+ ]
+}

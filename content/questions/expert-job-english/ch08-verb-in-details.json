@@ -1,0 +1,4874 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch08",
+ "questions": [
+  {
+   "id": "expert-ch08-0112-01",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which can be used as a verb ?",
+   "options": [
+    "Mister",
+    "Mistress",
+    "Master",
+    "Mastery"
+   ],
+   "answer": "Master",
+   "explanation": "এখানে master শব্দের অর্থ প্রভু/ প্রধান/ গুরু/ শিক্ষক ইত্যাদি হলে এটি noun । আর আয়ত্ব করা বা দখলে আনা অর্থে এটি verb । Causative verb থেকে ২টি প্রশ্ন-",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-ch08-0112-02",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The speaker failed to make the audience --- to him patiently.",
+   "options": [
+    "to listen",
+    "listen",
+    "listened",
+    "listening"
+   ],
+   "answer": "listen",
+   "explanation": "এখানে make এর পর ব্যক্তিবাচক object থাকলে তারপর verb এর base form হয় বিধায় উত্তর b;",
+   "source": "১৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch08-0112-03",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I couldn’t mend the computer myself, so I --- at a shop.",
+   "options": [
+    "had it mended",
+    "had it mend",
+    "did it mend",
+    "had mended"
+   ],
+   "answer": "had it mended",
+   "explanation": "",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-ch08-0112-04",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I am looking for someone who --- play the piano.",
+   "options": [
+    "can be able to",
+    "is able",
+    "be able to",
+    "can"
+   ],
+   "answer": "can",
+   "explanation": "আমি এমন একজনকে খঁুজছি যে পিয়ানো বাজাতে পারে।",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch08-0112-05",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Tourists/Travelers --- their reservations well in advance if they want to fly to Cox’s Bazar.",
+   "options": [
+    "better to had get",
+    "had better to get",
+    "had better got",
+    "had better get"
+   ],
+   "answer": "had better get",
+   "explanation": "had better এর পর Verb এর base form বসে তাই সঠিক উত্তর d- Gerund identify থেকে ১টি প্রশ্ন",
+   "source": "১৮, ৩২, ৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch08-0112-06",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Reading is an excellent habit. Here, the underlined word is a-",
+   "options": [
+    "Verbal noun",
+    "Participle",
+    "Verb",
+    "Gerund"
+   ],
+   "answer": "Gerund",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৪",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch08-0113-08",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "‘Huffing and puffing, we arrived at the classroom door with only seven seconds to spare’. In this sentence the verb ‘arrived’ is-",
+   "options": [
+    "intransitive",
+    "transitive",
+    "causative",
+    "defective"
+   ],
+   "answer": "intransitive",
+   "explanation": "",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-ch08-0113-09",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "'I will not let you go’. In this sentence 'go' is a/an-",
+   "options": [
+    "infinitive",
+    "gerund",
+    "participle",
+    "verbal noun"
+   ],
+   "answer": "infinitive",
+   "explanation": "Let এর পর Object + infinitive বসে। কিন্তু এক্ষেত্রে to উহ্য থাকে। উপরের বাক্যে মুলত t to go আছে।",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-ch08-0113-10",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The warning of the authority falls of deaf ears. Here “warning” is-",
+   "options": [
+    "adjective",
+    "verb",
+    "noun",
+    "adverb"
+   ],
+   "answer": "noun",
+   "explanation": "এখানে warning শব্দটি preposition ও Article এর মাঝে বসেছে noun এর কাজ করেছে। এখান থেকে বিস্তারিত আলোচনা",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-ch08-0113-01",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "একটি Sentence এর প্রয়োজনীয় অংশ হচ্ছে -",
+   "options": [
+    "Noun",
+    "Pronoun",
+    "Verb",
+    "Adjective"
+   ],
+   "answer": "Verb",
+   "explanation": "",
+   "source": "সমাজসেবা অধিদপ্তরের ফিল্ড সুপারভাইজার ১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0113-02",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The essential part of a sentence is ------.",
+   "options": [
+    "Noun",
+    "Verb",
+    "Hard words",
+    "feeling"
+   ],
+   "answer": "Verb",
+   "explanation": "",
+   "source": "রাঃবিঃ (I- চারুকলা ) ১৫-১৬ , শাঃবিঃপ্রঃবিঃ ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0113-03",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which one of the following is correct?",
+   "options": [
+    "Every English sentence must have a verb. ( প্রত্যেকটি ইংরেজি বাক্যে অবশ্যই একটি ক্রিয়া থাকে )",
+    "Every English sentence should have a verb.",
+    "Every English sentence has a verb.",
+    "Every sentence has a verb."
+   ],
+   "answer": "Every English sentence must have a verb. ( প্রত্যেকটি ইংরেজি বাক্যে অবশ্যই একটি ক্রিয়া থাকে )",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0113-11",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Look at the flying bird. The word ‘flying’ in the sentence is a ---.",
+   "options": [
+    "gerund",
+    "verbal noun",
+    "gerundial infinitive",
+    "participle"
+   ],
+   "answer": "participle",
+   "explanation": "",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-ch08-0113-12",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "There was a small reception following the weeding.",
+   "options": [
+    "Adjective",
+    "Adverb",
+    "Preposition",
+    "Noun"
+   ],
+   "answer": "Preposition",
+   "explanation": "",
+   "source": "৩৯ তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0113-13",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "‘A lost opportunity never returns.’ Here ‘lost’ is a-",
+   "options": [
+    "gerund",
+    "verbal noun",
+    "gerundial infinitive",
+    "participle"
+   ],
+   "answer": "participle",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-ch08-0113-14",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "A retired officer lives next door. Here the underlined word is-",
+   "options": [
+    "Gerund",
+    "Adverb",
+    "Preposition",
+    "Participle"
+   ],
+   "answer": "Participle",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস প্রিলি",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0113-04",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "What part of speech is the word ি “Regarding”? ক",
+   "options": [
+    "Adverb",
+    "preposition ক",
+    "Verb",
+    "Noun ন"
+   ],
+   "answer": "preposition ক",
+   "explanation": "regard- শব্দটি verb যার অর্থ বিবেচনা করা; regarding- শব্দটি preposition যার অর্থ বিষয়ে/ সমন্ধে/ about ।",
+   "source": "প্রতিরক্ষা মন্ত্রণালয়ের সিভিলিয়ান স্টাফ অফিসার-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0113-05",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I know nothing regarding this matter. Here ‘regarding’ is a-",
+   "options": [
+    "Gerund",
+    "Preposition",
+    "Apposition",
+    "Conjunction"
+   ],
+   "answer": "Preposition",
+   "explanation": "আমি এই বিষয়ে কিছুই জানিনা। regarding- শব্দটি preposition যার অর্থ বিষয়ে/ সমন্ধে/ about ।",
+   "source": "রাঃবিঃ (G) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0114-06",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Arizona --- a very dry climate.",
+   "options": [
+    "has",
+    "being",
+    "having",
+    "with"
+   ],
+   "answer": "has",
+   "explanation": "",
+   "source": "সম্ভাব্য প্রশ্ন - BARRON’S TOEFL , Problem-১, Part-A, Page-৭৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0114-07",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "What part of speech is ‘befool’? ( কাউকে বোকা বানানো )",
+   "options": [
+    "verb",
+    "adverb",
+    "adjective",
+    "pronoun"
+   ],
+   "answer": "verb",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণালয়ের অধীন চলচ্চিত্র ও প্রকাশনা অধিদপ্তরের ক্যামেরাম্যান-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0114-08",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "What is verb of the word ‘Shortly’?",
+   "options": [
+    "short",
+    "shorter",
+    "shorten",
+    "shortens"
+   ],
+   "answer": "shorten",
+   "explanation": "",
+   "source": "বিমান বাংলাদেশ Air. সহ. ব্যব . (TG). ০৯ জানু. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0114-09",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which one of the following pairs is not correct- ‘Adjective, Verb’?",
+   "options": [
+    "False, Falsify",
+    "Weak, Weakly",
+    "Sure, Ensure",
+    "Able, Enable"
+   ],
+   "answer": "Weak, Weakly",
+   "explanation": "",
+   "source": "Medical: ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0114-10",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Verb of the word ‘false’ is-",
+   "options": [
+    "falsify",
+    "falsely",
+    "falsity",
+    "falsehood"
+   ],
+   "answer": "falsify",
+   "explanation": "বাক্যে Subject (Arizona) আছে কিন্তু verb দেয়া নেই তাই উত্তরটি has হবে। Verb হিসেবে সরাসরি ing ও infinitive form ব্যবহৃত হয় না। িভ ও Prefix দ্বারা verb চেনা যায়, ১০টি উদাহরণ লিখুন। িড word এর শেষে en, ও েদ এর প্রথমে en, be, em , de , re, im খেত verb । QR interchange of parts of speech অধ্যায়ে েক দেখে চিনে নিতে পারেন এরা verb । ােড Realize- বুঝতে পার ক ি Renew- রিনিউ-নতুন করা ক Reopen ( রি-ওপেন) - বন্ধ থেকে পুনরায় খোলা ন Shorten-( সংক্ষিপ্ত করা ) Strengthen- শক্তিশালী করা Sympathize- সহানুভূতিসম্পন্ন হওয়া Threaten- হুমকি দেওয়া Womanize - মহিল স্বভাব ˆতরী করা Presume- অনুমান করা/সত্য বলে ধরা",
+   "source": "কারিগরি শিক্ষা অধি. (বিভিন্ন পদ) ২০ আগস্ট ২১, ঘঝও (বিভিন্ন পদ) ১১ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0114-11",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Verb form of the word ‘woman’ (Hints: ize যোগ হবে )",
+   "options": [
+    "womanly",
+    "womanish",
+    "womanify",
+    "womanize"
+   ],
+   "answer": "womanize",
+   "explanation": "",
+   "source": "রাঃবিঃ (E) ১৮-১৯, ( B- অবানিজ্য) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0114-12",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which of the following word is not a verb?",
+   "options": [
+    "threaten",
+    "worsen",
+    "bounden",
+    "flatten"
+   ],
+   "answer": "bounden",
+   "explanation": "bounden অর্থ বিবেক দ্বারা বাধ্য যা adj. [It is our bounden duty to help the poor]",
+   "source": "বহিরাগমন ও পাসপোর্ট অধিদপ্তরের সহকারী পরিচালক-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0114-13",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The verb form of ‘money’ is -------?",
+   "options": [
+    "monetise",
+    "Monetary",
+    "demonetisation",
+    "fiscal"
+   ],
+   "answer": "monetise",
+   "explanation": "",
+   "source": "জীবন বীমা (অফিস সহকারী) ৩ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0114-14",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The word ‘Plunge’ is a/an ( নিমজ্জিত হওয়া/ডুব দেওয়া )",
+   "options": [
+    "pronoun",
+    "adjective",
+    "verb",
+    "adverb"
+   ],
+   "answer": "verb",
+   "explanation": "",
+   "source": "বাংলাদেশ ˆতল, গ্যাস ও খনিজ সম্পদ করপোরেশন (পেট্রোবাংলা)’র হিসাব সহকারী- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0115-15",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which one is the verb?",
+   "options": [
+    "Openly",
+    "Reopen",
+    "Openness",
+    "Closely"
+   ],
+   "answer": "Reopen",
+   "explanation": "Openly(adv.)- খোলাখুলিভাবে; Reopen (ver b )- বন্ধ থেকে পুনরায় খোলা; Openness(noun)- সততা; Closely(adv.)- বন্ধরূপে;",
+   "source": "সড়ক ও সেতু পরিবহন মন্ত্রাণা. উপ-সহ. প্রকৌশলী (যান্ত্রিক)-১৯ , বেসাম. বিমান কতৃর্. (Inspector) ১০ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0115-16",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Change the word “Little” into verb-",
+   "options": [
+    "belittle",
+    "enlittle",
+    "enlitten",
+    "littled"
+   ],
+   "answer": "belittle",
+   "explanation": "",
+   "source": "১৪ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0115-20",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which one of the following words is a verb?",
+   "options": [
+    "bell",
+    "race",
+    "reading",
+    "purification"
+   ],
+   "answer": "race",
+   "explanation": "race (V) - গতির প্রতিযোগিতা করা; [ bell- ঘন্টা, reading- পড়া, purification - পরিশুদ্ধকরণ এগুলো noun] নোট: race শব্দটি দৌড় প্রতিযোগিতা অর্থে noun হতে পারে।",
+   "source": "নোঃবিঃপ্রঃবিঃ ( D ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0115-21",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The word-category of ‘Foment’ is-",
+   "options": [
+    "adjective",
+    "verb",
+    "noun",
+    "adverb"
+   ],
+   "answer": "verb",
+   "explanation": "Foment- ফোমেন্ট- ব্যাথা উপশম করতে সেক দেওয়া",
+   "source": "ঢাবি ১৮- ১৯; ‘খ’ ইউনিট",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0115-22",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which of the following is a verb?",
+   "options": [
+    "misleading",
+    "retch ( বিরক্তি দেখানো)",
+    "jab ( ধাক্কা মারা )",
+    "dealer"
+   ],
+   "answer": "retch ( বিরক্তি দেখানো)",
+   "explanation": "",
+   "source": "Medical ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0115-23",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The word ‘mar’ is- ( ক্ষতি সাধন করা/ নষ্ট করা )",
+   "options": [
+    "an adjective",
+    "a noun",
+    "a verb",
+    "an adverb"
+   ],
+   "answer": "a verb",
+   "explanation": "",
+   "source": "৭ম বিজেএস (সহকারী জজ)-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0115-17",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which of the following is a verb?",
+   "options": [
+    "Joyously",
+    "Glorify- মহিমান্বিত করা",
+    "Horrible",
+    "Idiocy"
+   ],
+   "answer": "Glorify- মহিমান্বিত করা",
+   "explanation": "",
+   "source": "সেকেন্ডারি এডুকেশন সেক্টর ডেভেলপমেন্ট প্রোগ্রাম থানা মাধ্যমিক শিক্ষা কর্মকতার্-১৫, Medical ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0115-18",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which of the following is a verb?",
+   "options": [
+    "mansion",
+    "bastion",
+    "man",
+    "attention"
+   ],
+   "answer": "man",
+   "explanation": "",
+   "source": "NSI ( ওয়াচার কনস্টে. ) ১৭ Sep. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0115-19",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which one of the following words is a verb?",
+   "options": [
+    "Penance",
+    "Penetrate- সহজ করা",
+    "Pensive",
+    "Pendant"
+   ],
+   "answer": "Penetrate- সহজ করা",
+   "explanation": "",
+   "source": "কারা তত্ত্বাবধায়ক-১৩, PSC এর সহকারী সচিব-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0115-25",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "কোন শব্দটি verb?",
+   "options": [
+    "Cloth",
+    "Blood",
+    "feed- খাওয়ানো",
+    "food"
+   ],
+   "answer": "feed- খাওয়ানো",
+   "explanation": "",
+   "source": "পরিবার পরিকল্পনা অধিদপ্তর-১৪, প্রাথমিক বিদ্যালয় সহকারী শিক্ষক-০৩, ইউনিয়ন সমাজকমীর্-১৬, পরিসংখ্যান বু্যরো. (চেইনম্যান) ১৬ অক্টো. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0115-26",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which word is not noun?",
+   "options": [
+    "articulation",
+    "simulation",
+    "defame",
+    "indemnity"
+   ],
+   "answer": "defame",
+   "explanation": "",
+   "source": "গণপূর্ত অধিদপ্তরের উপসহকারী প্রকৌশলী (সিভিল)-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0115-27",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I shall call you on Friday. Here “call” is widely used as-",
+   "options": [
+    "Verb",
+    "Adverb",
+    "Adjective",
+    "Auxiliary verb"
+   ],
+   "answer": "Verb",
+   "explanation": "",
+   "source": "অর্থ মন্ত্রণাঃ অধীন প্রশাসনিক কর্মকতার্- ০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0115-28",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The word “respond” is- ( প্রতি উত্তর করা )",
+   "options": [
+    "an adjective",
+    "a verb",
+    "a noun",
+    "an adverb"
+   ],
+   "answer": "a verb",
+   "explanation": "",
+   "source": "জাতীয় রাজস্ব বোর্ডের সহকারী কর্মকতার্-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0115-29",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which word is not used as a verb?",
+   "options": [
+    "Lose",
+    "Rise",
+    "Loose",
+    "Flood"
+   ],
+   "answer": "Flood",
+   "explanation": "Lose- হারানো; Rise- ওঠা; Loose- আলগা করা; এগুলো verb আর Flood(n)- বন্যা এটি Noun ;",
+   "source": "ঢাঃবিঃ (ঘ- ইউনিট) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0116-30",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The word “worry” is- ( চিন্তা করা/ উদ্বিগ্ন হওয়া )",
+   "options": [
+    "noun",
+    "verb",
+    "adverb",
+    "adjective"
+   ],
+   "answer": "verb",
+   "explanation": "",
+   "source": "বেঃরোঃবিঃ (বিবিএ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0116-32",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which can be used as a verb ?",
+   "options": [
+    "Mister",
+    "Mistress",
+    "Master",
+    "Mastery"
+   ],
+   "answer": "Master",
+   "explanation": "",
+   "source": "৩৫তম বিসিএস, নোঃবিঃপ্রঃবিঃ (D ) ১৫-১৬, বাংলাদেশ পল্লী বিদু্যৎ বোডের্র সহকারী জেনা. ম্যানে. (প্রশাসন/এইচআর) -২০১৭, জীবন বীমা (অফিস সহ. ও কম্পি. মুদ্রাক্ষরিক) ৪ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0116-33",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "He fathered the plan. Here ‘father’ is -",
+   "options": [
+    "a noun",
+    "an adjective",
+    "a verb",
+    "an adverb"
+   ],
+   "answer": "a verb",
+   "explanation": "Father শব্দটা verb এবং noun উভয় অর্থেই ব্যবহৃত হতে পারে। প্রদত্ত বাক্যে father verb হিসেবে ব্যবহৃত হয়েছে। সুতরাং verb হিসেবে father- এর অর্থ কোন ধারনা বা পরিকল্পনা উদ্ভাবক হওয়া।",
+   "source": "১৫ তম প্রভাষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (কলেজ/ সম পর্যায়) -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0116-36",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which word can be used as both verb and noun?",
+   "options": [
+    "waste",
+    "ear",
+    "pretend",
+    "famous"
+   ],
+   "answer": "waste",
+   "explanation": "",
+   "source": "সহ. উপজেলা/থানা শিক্ষা কর্মকতার্ ( ATEO)- ১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0116-37",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "‘Water’ is an example of-",
+   "options": [
+    "adverb",
+    "preposition",
+    "verb",
+    "conjunction"
+   ],
+   "answer": "verb",
+   "explanation": "Water শব্দটি Noun এবং Verb দুই অর্থে ব্যবহৃত হতে পারে। Verb হিসেবে Water অর্থ পানি দেওয়া আর Noun হিসেবে Water অর্থ পানি।",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রণা. উপ-সহকারী প্রকৌশলী (সিভিল) ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0116-38",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "What is the verb form of ‘father’?",
+   "options": [
+    "fathern",
+    "father",
+    "fathering",
+    "fatherity"
+   ],
+   "answer": "father",
+   "explanation": "",
+   "source": "স্থানীয় সরকার, পল্লি উন্নয়ন ও সমবায় মন্ত্রণা. সহ. প্রকৌশলী (সিভিল)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0116-39",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which word is both a noun and a verb?",
+   "options": [
+    "believe",
+    "water",
+    "advise",
+    "maker"
+   ],
+   "answer": "water",
+   "explanation": "",
+   "source": "(কলেজ/সমপর্যায়) নিবন্ধন ও প্রত্যয়ন পরীক্ষা-১১, রাঃবিঃ (D ) অবাণিজ্য ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0118-44",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "We should obey the laws. Here “obey” is",
+   "options": [
+    "principal",
+    "finite",
+    "non-finite",
+    "auxiliary"
+   ],
+   "answer": "non-finite",
+   "explanation": "প্রশ্নটি Modern Grammar অনুসারে উত্তর c । কারণ modal verb + Bare infinitive হয় যা মূলত non- finite verb ; বি. দ্র . : অপশনে non-finite না থাকলে Traditional grammar অনুসারে উত্তর হিসেবে Principle verb উত্তর করা যাবে;",
+   "source": "রাঃবিঃ ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0119-47",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Mother loves me. Here “loves” is-",
+   "options": [
+    "Transitive verb",
+    "Intransitive verb",
+    "Simple verb",
+    "Auxiliary verb"
+   ],
+   "answer": "Transitive verb",
+   "explanation": "",
+   "source": "প্রাথমিক সহকারী শিক্ষক -০৭, ১৩, প্রাথমিক প্রধান শিক্ষক (ক্যামেলিয়া)-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0119-48",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The boy reads a book. Here “read” is-",
+   "options": [
+    "Principal verb",
+    "Auxiliary verb",
+    "Transitive verb",
+    "Intransitive verb"
+   ],
+   "answer": "Transitive verb",
+   "explanation": "বাক্যের অর্থ সম্পন্ন করতে যে verb এর",
+   "source": "বাংলাদেশ ট্যারিফ কমিশনে গবেষণা কর্মকর্তা ১৮, পি.এস.সি. -০৪, কারিগরি শিক্ষা অধি. (বিভিন্ন পদ) ২০ আগস্ট ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0119-49",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "He was born in 1980. Here was born is-",
+   "options": [
+    "transitive",
+    "intransitive",
+    "linking",
+    "non-finite"
+   ],
+   "answer": "transitive",
+   "explanation": "এখানে by someone(object) উহ্য আছে। বিধায় এটি একটি transitive verb; Object (কর্ম) এবং",
+   "source": "রাঃবিঃ (A ১ ) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0120-50",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Identify the underlined items. “What did you tell her?”",
+   "options": [
+    "predicate",
+    "question",
+    "indirect object",
+    "direct object"
+   ],
+   "answer": "direct object",
+   "explanation": "যেহেতু what দ্বারা প্রশ্ন করলে বস্তুবাচক object পাওয়া যায়, তাই এটি direct object ।",
+   "source": "কুঃবিঃ ( B) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0120-51",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "She presented me a book. The underlined word acts as-",
+   "options": [
+    "direct object",
+    "indirect object",
+    "noun complement",
+    "none"
+   ],
+   "answer": "direct object",
+   "explanation": "",
+   "source": "ইঃবিঃ ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0121-55",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I presented her a flower.",
+    "I presented a flower for her.",
+    "She was presented a flower by me.",
+    "I presented her with a flower."
+   ],
+   "answer": "I presented her with a flower.",
+   "explanation": "এই প্রশ্নটি ব্যতিক্রম এখানে Present এর সাথে Object + with বসাতে হবে।",
+   "source": "রাঃবিঃ ( English) ০৯-১০ , রাঃবিঃ (E) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0121-57",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "He became a politician. Here ‘politician’ is-",
+   "options": [
+    "object",
+    "subject",
+    "adverb",
+    "complement"
+   ],
+   "answer": "complement",
+   "explanation": "verb- এর অর্থ সম্পূর্ণ করতে verb- এর পর যে word ব্যবহৃত হয় তা complement । প্রশ্নোক্ত বাক্যে became – এর complement হলো a politician ।",
+   "source": "স্বাস্থ্য প্রকৌশল অধিদপ্তরের সহকারী প্রকৌশলী (পুর) -১৭, হুবহু কমন প্রশ্ন: শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের শ্রম পরিদর্শক (সেফটি); মেকানিক্যালর টেকনোলজি- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0121-56",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Mrs. Lubna has returned -----.",
+   "options": [
+    "the wallet to its original owner",
+    "to its original owner the wallet",
+    "the wallet to its originally owner",
+    "to original owner the wallet"
+   ],
+   "answer": "the wallet to its original owner",
+   "explanation": "what দিয়ে প্রশ্ন অর্থাৎ কি ফেরত দিয়াছে- উত্তর “the wallet” (money bag) যা Direct object. আবার “its owner” হলো Indirect object. তাই Rule-2 : অনুযায়ী সঠিক উত্তর “A” । িভ িড অর্থপূরণকারী noun ও ও েদ 2 প্রকার যথা; খেত adjective/noun যদি ঐ verb এর subject কে নির্দেশ QR বলে। subject এর অভিন্ন সত্ত্বা/ একই, যেমন: She েক কে নির্দেশ করে বিধায় এখানে beautiful একটি ােড - He is a fool. -Honey tastes sweet. ি এর অভিন্ন সত্ত্বা/একই, যদি ঐ object যেমন: কে নির্দেশ করে, তবে উক্ত I called him a fool. ক ক object complement. We made him captain. ন",
+   "source": "রাঃবিঃ Finance & Banking , ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0121-59",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I found him guilty. Here ‘guilty’ is-",
+   "options": [
+    "an object",
+    "a complement",
+    "a subject",
+    "a predicate"
+   ],
+   "answer": "a complement",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণালয়ের সহকারী প্রোগ্রামার-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0122-64",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "‘My mother makes me take the medicine.’ Here makes is- (মা আমাকে ঔষুধ খাওয়ায়)",
+   "options": [
+    "Auxiliary",
+    "Week",
+    "Strong",
+    "Causative"
+   ],
+   "answer": "Causative",
+   "explanation": "",
+   "source": "শাবিপ্রবি (C) ০৮-০৯ , রাঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0122-65",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "He raised his hand. Here ‘raised’ is a --- verb.",
+   "options": [
+    "copulative",
+    "cognate",
+    "factitive",
+    "causative"
+   ],
+   "answer": "causative",
+   "explanation": "",
+   "source": "৭ম শিক্ষক নিবন্ধন-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0122-63",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "What is the appropriate translation of “ আমি তোমাকে খাওয়াই”?",
+   "options": [
+    "I have eat you.",
+    "I eat you.",
+    "I feed you.",
+    "I fed you."
+   ],
+   "answer": "I feed you.",
+   "explanation": "",
+   "source": "১২ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়) ২০১৫, থানা শিক্ষা অফিসার-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0122-66",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Dip, Feed, Fell, Raise, Set: all these words are:",
+   "options": [
+    "Transitive verb",
+    "Intransitive verb",
+    "Causative verb",
+    "Factitive verb"
+   ],
+   "answer": "Causative verb",
+   "explanation": "",
+   "source": "জাঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0122-67",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which one of is a causative verb?",
+   "options": [
+    "help",
+    "do",
+    "cause",
+    "happen"
+   ],
+   "answer": "cause",
+   "explanation": "Cause অর্থ কাউকে কারণ দেখানো, বিধায় এটি causative verb; আর অন্য verb গুলো Common verb;",
+   "source": "শাঃবিঃপ্রঃবিঃ (এ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0123-68",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The examiner made us --- our identification in order to be admitted to the test center.",
+   "options": [
+    "showing",
+    "show",
+    "showed",
+    "to show"
+   ],
+   "answer": "show",
+   "explanation": "made নামক causative verb এর পর ব্যক্তিবাচক কর্ম us থাকার কারণে এরপর verb এর base form হবে। তাই সঠিক উত্তর- b ।",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0123-69",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Our boss makes us --- very hard. (শিক্ষা প্রকৌ. অধি. (অফিস সহা.))",
+   "options": [
+    "working",
+    "worked",
+    "work",
+    "to work"
+   ],
+   "answer": "work",
+   "explanation": "",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0123-70",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The mother made her baby --- the medicine. ( মা তার শিশুটিকে ঔষধ নেওয়ালো/খাওয়ালো )",
+   "options": [
+    "to take",
+    "take",
+    "taking",
+    "for taking"
+   ],
+   "answer": "take",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ০৩-০৪ , খুঃবিঃ (A) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0123-72",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "My greatest effort and enthusiasm to reach my goal in life helped me --- my job.",
+   "options": [
+    "to get",
+    "getting",
+    "got",
+    "get"
+   ],
+   "answer": "to get",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ( B) সেট- এ/বি/সি , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0123-73",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Do not let those children-- a lot of candy .",
+   "options": [
+    "eat",
+    "to eat",
+    "eating",
+    "being eaten"
+   ],
+   "answer": "eat",
+   "explanation": "",
+   "source": "ডাক, টেলিযোগাযোগ ও তথ্যপ্রযুক্তি মন্ত্রণালয়ের সহকারী প্রোগ্রামার-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0123-74",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Let him --- what he likes. ( সে করি পছন্দ করে, ক ক A করতে দাও choose )",
+   "options": [
+    "ন",
+    "choice",
+    "to",
+    "choose"
+   ],
+   "answer": "ন",
+   "explanation": "",
+   "source": "কুঃবিঃ B chose ( B) ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0123-75",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The speaker failed to make the audience --- to him patiently.",
+   "options": [
+    "to listen",
+    "listen",
+    "listened",
+    "listening"
+   ],
+   "answer": "listen",
+   "explanation": "",
+   "source": "১৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৫",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch08-0123-76",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "He made me --- the car.",
+   "options": [
+    "to drive",
+    "driven",
+    "drove",
+    "drive"
+   ],
+   "answer": "drive",
+   "explanation": "Make somebody + verb- এর base form হয় বিধায় উত্তর- d;",
+   "source": "এই নিয়মে হুবহু কমন: ১৫ তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুলপর্যায়-২) ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0123-78",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The teacher made the children --- the book.",
+   "options": [
+    "reading",
+    "to read",
+    "read",
+    "reads"
+   ],
+   "answer": "read",
+   "explanation": "make somebody + verb - এর base form হয় বিধায় উত্তর- C;",
+   "source": "রেলওয়ে সহকারী কমান্ডেন্ট, ১৫তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল/সমপর্যায়-২) ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0123-79",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "A lot of money in the pocket makes one - -- happy.",
+   "options": [
+    "feeling",
+    "to feel",
+    "feels",
+    "feel"
+   ],
+   "answer": "feel",
+   "explanation": "",
+   "source": "সাইফার অফিসার প্রতিরক্ষা মন্ত্রণালয়-৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0124-80",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Sabbir helps Shikha --- the note . ( সাব্বির শিখার সাহায্যে নোটটি তৈরি করল )",
+   "options": [
+    "to prepare",
+    "preparing",
+    "prepared",
+    "none"
+   ],
+   "answer": "to prepare",
+   "explanation": "",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0124-81",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "We helped him --- the work.",
+   "options": [
+    "to finish",
+    "finishing",
+    "in finishing",
+    "finish"
+   ],
+   "answer": "finish",
+   "explanation": "",
+   "source": "১৩তম প্রভাষক নিবন্ধন-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0124-82",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Psychologists believe that incentives---to increase our productivity. (BARRON’S TOEFL, P-92)",
+   "options": [
+    "make us want",
+    "make us to want",
+    "making us want",
+    "makes us wanting"
+   ],
+   "answer": "make us want",
+   "explanation": "make এর পর object (us) + V 1 লাগবে- তাই উত্তর- a",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ C- ১১- ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0124-84",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The teacher --- everyone go home an hour early on the last Monday.",
+   "options": [
+    "permit",
+    "allowed",
+    "let",
+    "get"
+   ],
+   "answer": "let",
+   "explanation": "",
+   "source": "খুঃবিঃ ( স.বি. ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0124-85",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The invigilator made us --- our identity card at the center.",
+   "options": [
+    "to show",
+    "showing",
+    "show",
+    "showed"
+   ],
+   "answer": "show",
+   "explanation": "",
+   "source": "বাংলাদেশ ব্যাংক সহকারী পরিচালক প্রাথমিক সহকারী শিক্ষক ১৮ (স্থগিত ১৮) ১৫ জেলা",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0124-86",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Choose the wrong option. The national basketball association will not let any athlete",
+   "options": [
+    "to continue",
+    "playing in the league unless he submits",
+    "voluntarily to treatment for",
+    "drug addiction."
+   ],
+   "answer": "to continue",
+   "explanation": "let এর পরে object+ verb এর base form বসে বিধায় to continue এর স্থলে continue হবে।",
+   "source": "সম্ভাব্য প্রশ্ন - BARRON’S TOEFL, P-৯৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0124-87",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Sadia made me --- my gloves before using the fork in the dining table. ( খাবার টেবিলে চামজ নেওয়ার পূর্বে সাদিয়া আমার দ্বারা তার হাতের দস্তানা খুলিয়ে নিল )",
+   "options": [
+    "taking off",
+    "taken",
+    "take off",
+    "let off"
+   ],
+   "answer": "take off",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (D) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0125-93",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I couldn’t mend the computer myself, so I --- at a shop.",
+   "options": [
+    "had it mended",
+    "had it mend",
+    "did it mend",
+    "had mended"
+   ],
+   "answer": "had it mended",
+   "explanation": "",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৭",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-ch08-0125-94",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The deadline was nearby, So Mrs. Jamila had her students --- their essays.",
+   "options": [
+    "completing",
+    "to complete",
+    "complete",
+    "completed"
+   ],
+   "answer": "complete",
+   "explanation": "",
+   "source": "গ্যাস ফিল্ড বাখরাবাদ (সহ. ব্যাব.) ১৬ অক্টো. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0125-95",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Pick out the sentence with causative verb.",
+   "options": [
+    "She is eating rice .",
+    "The letter is being written.",
+    "I shall get the work done by him.",
+    "Honey tastes sweet."
+   ],
+   "answer": "I shall get the work done by him.",
+   "explanation": "",
+   "source": "সহকারী আবহাওয়াবিদ-০৭, নোঃবিঃপ্রঃবিঃ ( D) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0125-96",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "My mother had me --- milk every day.",
+   "options": [
+    "to drink",
+    "drinking",
+    "drink",
+    "drank"
+   ],
+   "answer": "drink",
+   "explanation": "",
+   "source": "প্রতিরক্ষা মন্ত্রণালয়ের সাইফার অফিসার -৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0125-97",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "My parents got me --- inside. ( আমার বাবা-মা আমাকে ভিতরে রাখল)",
+   "options": [
+    "stay",
+    "stayed",
+    "to stay",
+    "staying"
+   ],
+   "answer": "to stay",
+   "explanation": "",
+   "source": "মাদকদ্রব্য নিয়ন্ত্রণ অধি. উপ-পরিদর্শক-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0125-98",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "“আমি কাজটি করিয়েছি” - কোন অনুবাদটি সঠিক?",
+   "options": [
+    "I did the work.",
+    "I have done the work.",
+    "I got the work done.",
+    "I finished the work."
+   ],
+   "answer": "I got the work done.",
+   "explanation": "",
+   "source": "রাঃ বিঃ (E) বিজোড় ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0125-99",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Point out the correct one.",
+   "options": [
+    "He got the work done.",
+    "He got work to be done.",
+    "He got the work being done.",
+    "He got the work by done."
+   ],
+   "answer": "He got the work done.",
+   "explanation": "",
+   "source": "পল্লী বিদু্যৎতায়ন বোর্ড সহ: সচিব/সহ: পরিচালক (প্রশাসন)-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0125-100",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "It costs about sixty/fifty dollars to have a tooth ---. (একটি দাঁত ফিলিং করতে ৬০/৫০ ডলার লাগে) Help: have + বস্তু + V3 বসে তাই উত্তর- c ।",
+   "options": [
+    "filling",
+    "to fill",
+    "filled",
+    "fill"
+   ],
+   "answer": "filled",
+   "explanation": "",
+   "source": "রাঃবিঃ (Law) ০৭-০৮, ১৫-১৬, ঢাঃবিঃ ( C ) ১১-১২, ( D) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0125-102",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I must --- you to clean this floor now.",
+   "options": [
+    "make",
+    "get",
+    "have",
+    "made"
+   ],
+   "answer": "get",
+   "explanation": "",
+   "source": "নোঃবিঃপ্রঃবিঃ ( B) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0125-103",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "‘He had his hair ---.’ We should use . (সে তার চুল কাটিয়ে নিলো)",
+   "options": [
+    "to cut",
+    "cutting",
+    "cut",
+    "to be cut"
+   ],
+   "answer": "cut",
+   "explanation": "Had+ something+ verb এর past participle হলো সঠিক sequence ।",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ( F) ১৪-১৫, জাঃবিঃ (H) ১৭-১৮, বিভিন্ন মন্ত্রণালয়ের উপ-সহকারী প্রকৌশলী (সিভিল) -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0125-104",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Shakib had Maruf --- the car.",
+   "options": [
+    "wash",
+    "to wash",
+    "washed",
+    "would wash"
+   ],
+   "answer": "wash",
+   "explanation": "",
+   "source": "চঃবিঃ ১৮-১৯ ইউনিট ‘ডি’ (সকাল)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0126-105",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Complete the sentence. Where -----? ( তুমি কোথায় তোমার চুল কাটিয়েছ? )",
+   "options": [
+    "did you cut your hair",
+    "have you cut your hair",
+    "did you have cut your hair",
+    "did you have your hair cut"
+   ],
+   "answer": "did you have your hair cut",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( D ) ০১-০২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0126-106",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Masuma got her transcripts (send to the university.",
+   "options": [
+    "has been sent",
+    "had sent",
+    "sending",
+    "sent"
+   ],
+   "answer": "sent",
+   "explanation": "",
+   "source": "খুঃবিঃ ( সামাজিক বিজ্ঞান স্কুল) ১০-১১, হুবহু কমন প্রশ্ন: বিভিন্ন মন্ত্রণালয়ের/ বিভাগের প্রশাসনিক কর্মকর্তা- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0126-107",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I got my car/house ---. ( আমি আমার গাড়ী/বাড়ীটি মেরামত করালাম)",
+   "options": [
+    "have repaired",
+    "repairing",
+    "repaired",
+    "to be repaired"
+   ],
+   "answer": "repaired",
+   "explanation": "",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ (মানবিক) ১২-১৩, ( C) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0126-108",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I got my leg --- in an accident. ( আমি একটি দুর্ঘটনায় আমার পা ভেঙ্গে ফেলেছিলাম)",
+   "options": [
+    "break",
+    "broke",
+    "broken",
+    "has broken"
+   ],
+   "answer": "broken",
+   "explanation": "Sub + get + my leg ( আমার পা যা দ্বারা বস্তুকে বুঝায় ) + V 3",
+   "source": "জাঃবিঃ (E৩) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0126-109",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "She got her hand (cut). ( সে তার হাত কেটে ফেললো)",
+   "options": [
+    "cuts",
+    "cutting",
+    "cut",
+    "was cut"
+   ],
+   "answer": "cut",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0126-111",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Like humans, zoo animals must have a dentist --- their teeth . (BARRON’S TOEFL, P-95)",
+   "options": [
+    "fill",
+    "filled",
+    "filling",
+    "to be filled"
+   ],
+   "answer": "fill",
+   "explanation": "",
+   "source": "এই বই থেকেই কমন: জাঃকঃকাঃনঃইঃবিঃ ( C)-(Set-১/২), ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0126-112",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "General Grant had General Lee --- him at Appomattox to sing the official surrender of the Confederate forces .",
+   "options": [
+    "to meet",
+    "met",
+    "meet",
+    "meeting"
+   ],
+   "answer": "meet",
+   "explanation": "এই বাক্যে had + ব্যক্তি ( General Lee ) + meet (V 1 )",
+   "source": "সম্ভাব্য প্রশ্ন- BARRON’S TOEFL, Model-১, Sec.-২, Q-৫, P-৩৪২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0126-113",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Mary had John --- the car. ( ম্যারি জনকে দিয়ে গাড়ী ধুয়ে নিল)",
+   "options": [
+    "would wash",
+    "wash",
+    "washed",
+    "to be washed"
+   ],
+   "answer": "wash",
+   "explanation": "",
+   "source": "চঃবিঃ (E) ০৬-০৭, ( B) ০৯-১০, (D) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0126-114",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Her half-brother had her --- the important assignment.",
+   "options": [
+    "to do",
+    "do",
+    "to be done",
+    "did"
+   ],
+   "answer": "do",
+   "explanation": "",
+   "source": "চঃবিঃ (F) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0127-117",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which sentence of the following is an example of cognate object?",
+   "options": [
+    "He called me a fool.",
+    "He teaches us English.",
+    "I know him to be a coward.",
+    "Rani sang a song."
+   ],
+   "answer": "Rani sang a song.",
+   "explanation": "অপশশন বাক্যেই verb(sang) ও object (song) দেখতে একই বিধায় এটিই cognate object বাক্য।",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0127-118",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I slept a sound sleep and felt better. The underlined word is",
+   "options": [
+    "inchoative verb",
+    "verbs of perception",
+    "cognate verb",
+    "reflexive verb"
+   ],
+   "answer": "cognate verb",
+   "explanation": "",
+   "source": "ইঃবিঃ (G) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0127-119",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "He ran a race. Here “ran” is a --- verb. ( সে একটি দৌড় দৌড়ালো )",
+   "options": [
+    "Causative",
+    "Copulative",
+    "Cognate",
+    "Factitive"
+   ],
+   "answer": "Cognate",
+   "explanation": "",
+   "source": "শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0127-121",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "She takes after her mother.",
+   "options": [
+    "verbal",
+    "idiom",
+    "phrasal",
+    "verb"
+   ],
+   "answer": "idiom",
+   "explanation": "",
+   "source": "গণপূর্ত অধিদপ্তরের উপসহকারী প্রকৌশলী (সিভিল)-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0127-123",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The door opened automatically. The verb is here-",
+   "options": [
+    "neither transitive nor intransitive",
+    "transitive",
+    "intransitive",
+    "linking"
+   ],
+   "answer": "intransitive",
+   "explanation": "",
+   "source": "প্রাক প্রাথমিক সহকারি শিক্ষক ডেলটা ১৪, পরিবেশ অধিদপ্তরের সহ. পরিচালক (কারীগরি)-১১, জাঃকঃকাঃনঃইঃবিঃ (ক) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0127-124",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "He sleeps. Here “Sleeps” is-?",
+   "options": [
+    "a pronoun",
+    "a noun",
+    "a verb",
+    "a adjective"
+   ],
+   "answer": "a verb",
+   "explanation": "",
+   "source": "স্বাস্থ্য অধিদপ্তরের স্বাস্থ্যসহকারী-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0128-125",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The Underlined Words are- Mother laughs. (প্রাথমিক সহকারী শিক্ষক (ডালিয়া)-১২) River flows. ( নদী বহে)",
+   "options": [
+    "Intransitive",
+    "Auxiliary verb",
+    "Transitive verb",
+    "Causative verb"
+   ],
+   "answer": "Intransitive",
+   "explanation": "",
+   "source": "রাঃবিঃ গণযোগাযোগ- ০৫-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0128-126",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Identify the sentence where the verb is used intransitively.",
+   "options": [
+    "He spoke the truth.",
+    "I feel a severe pain in my head.",
+    "Ring the bell.",
+    "The ship sank rapidly."
+   ],
+   "answer": "The ship sank rapidly.",
+   "explanation": "",
+   "source": "খুঃবিঃ (L) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0128-130",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The Underlined Words are- He became a politician. (রাঃবিঃ ( A , জোড়) ১৬-১৭) He is called a genius. (পাঃবিঃপ্রঃবিঃ (C- কমার্স) ১৬-১৭ ) Honey tastes sweet.",
+   "options": [
+    "linking",
+    "intransitive",
+    "non-finite",
+    "none"
+   ],
+   "answer": "linking",
+   "explanation": "",
+   "source": "ইঃবিঃ (আই ন) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0128-128",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "‘ She milks the cow.’ The intransitive use of this sentence-",
+   "options": [
+    "The cow milking her.",
+    "The cow is milked her.",
+    "The cow is milking.",
+    "The cow is being milked her."
+   ],
+   "answer": "The cow is milking.",
+   "explanation": "",
+   "source": "ইঃবিঃ (H) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0128-129",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which one is intransitive verb?",
+   "options": [
+    "raise",
+    "lay",
+    "set",
+    "rise"
+   ],
+   "answer": "rise",
+   "explanation": "raise অর্থ কোন কিছু উঠানো; lay অর্থ কোন কিছু রাখা; set- অর্থ কোন কিছু স্থাপন করা; সুতরাং সবগুলো verb কোন object গ্রহণ করে বিধায় এরা transitive verb; অন্যদিকে- rise- অর্থ কোন স্থান হতে উঠা/উদিত হওয়া; যা কোন object গ্রহণ করে না; https://www.youtube.com/c/ExpertEnglishA স ম্র্পকে লিখুন। যুক্ত হতে ক্লিক করুন ও িড এবং Complement এর মাঝে বসে েদ বলে। Linking verbs : be verb খেত , stay , sound , seem, look, QR He became a politician. েক গুলোকে state of perceiving বলা যায়। ােড গুলো স্বাভাবিক অর্থের বিকৃত হয়ে “ হওয়া ” অর্থ ি linking verb কুকুরটি পাগল হয়ে গেছে বলা যাবে ] ) [ এরূপ verb ক ক ন",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (সুপারভাইজার)-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0128-132",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The correct sentence for structure ‘S+ LV +Adjective complement’?",
+   "options": [
+    "Bannya has fallen ill.",
+    "Bannya has turned to be a fallen woman.",
+    "Bannya has fallen an ill girl.",
+    "Bannya has been falling ill."
+   ],
+   "answer": "Bannya has fallen ill.",
+   "explanation": "",
+   "source": "ইঃবিঃ ( B) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0128-133",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The boy/ He went mad.",
+   "options": [
+    "transitive",
+    "intransitive",
+    "linking",
+    "stative"
+   ],
+   "answer": "linking",
+   "explanation": "",
+   "source": "ইঃবিঃ ( B) ১৩-১৪, এই নিয়মে হুবহু কমন প্রশ্ন: রাঃবিঃ ( A) ১৯-২০ , Group - ১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0129-134",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The dog went mad. Here “went” what kind of verb-",
+   "options": [
+    "Transitive",
+    "Causative",
+    "Copulative",
+    "Factitive"
+   ],
+   "answer": "Copulative",
+   "explanation": "",
+   "source": "১৪তম প্রভাষক নিবন্ধন ১৭, স্বাস্থ্য অধিদপ্তরের স্বাস্থ্য সহকারি ১০, খুঃপ্রঃপ্রঃবিঃ ০৬-০৭, ঢাঃবিঃ ( C) ৯৮-৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0129-135",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The number of auxiliary verbs in English.",
+   "options": [
+    "Eleven",
+    "Twelve",
+    "Thirteen",
+    "Fifteen"
+   ],
+   "answer": "Twelve",
+   "explanation": "বাক্যের বাংলা- কুকুরটি পাগল হয়ে গেল। অর্থাৎ বাক্যে dog এবং mad এই দুটি শব্দের মধ্যে সম্পর্ক স্থাপন করেছে went verb টি। তাই এই বাক্যে went টিকে linking/ Copulative verb বলা যায়। Auxiliary Verb নিয়ে বিস্তারিত িভ (সাহায্যকারী ক্রিয়া)- ও িড মোট কয়টি এবং ইহা কত প্রকার? া জ এবং রুপগত] পার্থক্য করুন। খেত েদ গঠনে যে verb , main verb কে QR Auxiliary verb , ought to) মোট ১২টি- এদেরকে আবার দুটি (do , be , ােড েক এবং Modal Auxiliary verb ক ি ক Modal Auxiliary verb এর পার্থক্য- ন Modal Auxiliary verb Modal Auxiliary verb মোট ৯টি: Can , shall , will , may , must , need , dare, used to , ought to; তবে এগুলো থেকে অন্যান্য , Modal হতে পারে - could, should, would, ] might, would have, could have, might have, must have, had better, etc. ## need, dear, used to ব্যতীত অন্যান্য main Modal Auxiliary Verb গুলো কখনোই I main verb হিসেবে একা বসতে পারে না তাই এরা সর্বদা main verb এর পূর্বে বসে। He can go. , en , ## Modal Auxiliary Verb গুলোর s , ing , , ed , en , form হয় না। ( may থেকে mays/ maying/ mayed হয় না)",
+   "source": "মাধ্যঃ ও উচ্চ মাধ্যঃ শিক্ষা অধি. প্রদর্শক-০৪, ইঃ বিঃ ( B) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0129-136",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which one is used both as auxiliary and principal verb?",
+   "options": [
+    "can",
+    "would",
+    "might",
+    "am"
+   ],
+   "answer": "am",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্ন. ব্যাংক(ক্যাশিয়ার)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0130-137",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "কোনটি Auxiliary এবং Principle উভয় রূপে ব্যবহৃত হয় না?",
+   "options": [
+    "Have",
+    "Am",
+    "Shall",
+    "Are"
+   ],
+   "answer": "Shall",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক-৯৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0130-138",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which of the following is NOT a type of incomplete verb?",
+   "options": [
+    "auxiliary verb",
+    "intransitive verb",
+    "semi-auxiliary verb",
+    "being verb"
+   ],
+   "answer": "intransitive verb",
+   "explanation": "intransitive verb একা সম্পূর্ণরূপে অর্থ প্রকাশ করতে পারে তাই এদেরকে complete verb বলে। অন্যান্য অপশনের verb গুলো main verb ছাড়া",
+   "source": "ইঃবিঃ ( C ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0130-139",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Am, is, are, was, were, has, shall & will কোন প্রকার verb?",
+   "options": [
+    "Principle",
+    "Auxiliary",
+    "Quasi passive",
+    "Transitive"
+   ],
+   "answer": "Auxiliary",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক-৯৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0130-140",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "ইংরেজি ভাষায় primary auxiliaries কয়টি?",
+   "options": [
+    "১০ টি",
+    "১৪ টি",
+    "১২ টি",
+    "১১ টি"
+   ],
+   "answer": "১৪ টি",
+   "explanation": "১৪ টি p. aux. (do , does , did, am , is , are , was , were , be , being , been, Have , has , ha d) main verb এর present form ব্যবহৃত হয়। আছে, যেমন: used to, have to, am to, is to, are to, িড িভ ও যেমন: গুলো নিজেই need, dare, used to main verb আবার নিজেই ইত্যাদি। খেত েদ Modal সমূহ আলোচনা করা হলো। QR এর সাধা রণ ব্যবহার : ােড েক 1 ----. যেমন: We shall go there. ি He should read the letter. ক should/ Ought to + V 1 -ব্যবহার করা হয়; ক ন ” এরূপ বুঝাতে- ১ম should না থাকলে might ব্যবহার অন্যথায় ” । যেমন: Walk fast lest you should - - Should/Ought to এর ব্যবহার : ব্যবহৃত হয়; should have+ V 3 ---- বসে; তোমার কলেজে যাওয়া উচিত ছিল : (কিন্তু যাওনি) should not have + V 3 ---- বসে; তার কলেজে যাওয়া উচিত ছিলনা। : (কিন্তু গিয়েছে) , ও ভার্সিটি MCQ সমূহ",
+   "source": "হাঃদাঃবিঃপ্রঃবিঃ ( B) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0131-141",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I don’t think I --- be able to go.",
+   "options": [
+    "shall",
+    "should",
+    "can",
+    "could"
+   ],
+   "answer": "shall",
+   "explanation": "",
+   "source": "গণমাধ্যম ইনস্টিটিউটের সহকারী পরিচালক (গণযোগাযোগ প্রশিক্ষণ)-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0131-142",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "You --- look after your old and sick parents. বাক্যের বাংলা: তোমাদের বৃদ্ধ ও অসুস্থ পিতামাতার দেখাশোনা করা উচিত।",
+   "options": [
+    "can",
+    "ought to",
+    "might",
+    "may"
+   ],
+   "answer": "ought to",
+   "explanation": "",
+   "source": "জনতা ব্যাংক লিঃ ও রূঃ ব্যাংক লিঃ অফিসার (সাধারণ) ১৮-১৯ , সেট- বি",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0131-143",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Everyone should --- the truth.",
+   "options": [
+    "spoken",
+    "to speak",
+    "speak",
+    "speaking"
+   ],
+   "answer": "speak",
+   "explanation": "",
+   "source": "বাংলাদেশ কোস্ট গার্ড ও কৃষি প্রশিক্ষণ একাডেমীর নার্স এবং ফায়ার সার্ভিস অ্যান্ড সিভিল ডিফেন্স-এর ফোরম্যান ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0131-144",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The old man walks slowly lest ---.",
+   "options": [
+    "he falls",
+    "he may fall",
+    "he should fall",
+    "he fell down"
+   ],
+   "answer": "he should fall",
+   "explanation": "দুর্ঘটনা বা বিপরীত কিছু ঘটতে পারে এরকম কিছুর আশংকার জন্য কিছু করা এমনটি প্রকাশ করতে lest ব্যবহৃত হয়।",
+   "source": "১১ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল/সমপর্যায়-২)-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0131-145",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "“He/Ahraj ran fast lest he --- miss the train/class.” (যদি ট্রেন ধরতে না পারে এই ভয়ে সে দ্র্রুত দৌঁড়ালো)",
+   "options": [
+    "can",
+    "could",
+    "should",
+    "would"
+   ],
+   "answer": "should",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৩",
+   "confidence": "high",
+   "bcs": 26
+  },
+  {
+   "id": "expert-ch08-0131-146",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Walk fast lest you (miss) the train.",
+   "options": [
+    "would miss",
+    "missed",
+    "should miss",
+    "will miss"
+   ],
+   "answer": "should miss",
+   "explanation": "",
+   "source": "১২তম শিক্ষক নিবন্ধন (স্কুল/সমপর্যায়-২) -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0131-147",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "You --- ask a woman her age. It’s not polite.",
+   "options": [
+    "should not",
+    "would not",
+    "need not",
+    "dare not"
+   ],
+   "answer": "should not",
+   "explanation": "",
+   "source": "সহকারী সচিব (আইন, ড্রফটিং) -০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0131-148",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "We hurried --- we should miss the train.",
+   "options": [
+    "or",
+    "otherwise",
+    "lest",
+    "than"
+   ],
+   "answer": "lest",
+   "explanation": "",
+   "source": "ডাক, টেলিযো. ও তথ্যপ্রযুক্তি মন্ত্রণা. সহকারী প্রোগ্রামার -১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0131-149",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "We --- always be open to new ideas.",
+   "options": [
+    "are",
+    "could",
+    "should",
+    "wouldn’t"
+   ],
+   "answer": "should",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণা. /বিভাগ/ অধি. ব্যক্তিগত কর্মকর্তা (সাধারণ) ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0131-150",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Try hard lest you --- fail.",
+   "options": [
+    "will",
+    "must",
+    "should",
+    "can"
+   ],
+   "answer": "should",
+   "explanation": "",
+   "source": "সহকারী পরিচালক (মাদক) ও কারা তত্ত্বাবধায়ক-০৬, রিসার্চ অফিসার- ০৬, বিভিন্ন মন্ত্রণালয়ের সহকারী মেইনটেন্যান্স অফিসার-১৭, মিডওয়াইফাই, খুঃবিঃ ০৭-০৮, জাঃকঃকাঃনঃইঃবিঃ ( A ) ১৪-১৫, ( C ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0131-151",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I told him everything lest he ---. ( আমি তাকে সব বললাম যাতে সে আমাকে ভুল না বুঝে/ পিছে ভয় হয় সে আমাকে ভুল বুঝে কিনা)",
+   "options": [
+    "misunderstood me",
+    "should misunderstand me",
+    "should not misunderstand me",
+    "misunderstand me"
+   ],
+   "answer": "should misunderstand me",
+   "explanation": "",
+   "source": "৬ষ্ঠ প্রভাষক নিবন্ধন-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0131-153",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "You --- to me. Now I’ll never believe you again.",
+   "options": [
+    "wouldn’t have lied",
+    "can’t have lied",
+    "shouldn’t have lied",
+    "should have told"
+   ],
+   "answer": "shouldn’t have lied",
+   "explanation": "",
+   "source": "চঃবিঃ ( D ) ০৭-০৮, ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0132-154",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Take the umbrella lest it --- rain.",
+   "options": [
+    "may",
+    "could",
+    "should",
+    "must"
+   ],
+   "answer": "should",
+   "explanation": "",
+   "source": "খুঃবিঃ (বিজ্ঞন, প্রকৌশল ও প্রযুক্তিবিদ্যা স্কুল) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0132-155",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Children --- to respect their parents.",
+   "options": [
+    "should",
+    "need",
+    "must",
+    "ought"
+   ],
+   "answer": "ought",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণা. /বিভাগ/ অধি. ব্যক্তিগত কর্মকর্তা (সাধারণ)-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0132-156",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "That dress doesn't suit you; you — buy another. ( ঐ পোশাকটি তোমাকে মানায় না, তোমার অন্য একটি কেনা উচিত)",
+   "options": [
+    "will",
+    "would",
+    "should",
+    "could"
+   ],
+   "answer": "should",
+   "explanation": "",
+   "source": "সমাজকল্যাণ মন্ত্রণালয়ের অধীন সমাজসেবা অধীদপ্তরের উপজেলা সমাজসেবা অফিসার-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0132-159",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I am looking for someone who --- play the piano.",
+   "options": [
+    "can be able to",
+    "is able",
+    "be able to",
+    "can"
+   ],
+   "answer": "can",
+   "explanation": "",
+   "source": "২৪তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৪",
+   "confidence": "high",
+   "bcs": 24
+  },
+  {
+   "id": "expert-ch08-0132-160",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "--- a person be everywhere? ( একজন ব্যক্তি কি সবখানে থাকতে পারে?)",
+   "options": [
+    "will",
+    "do",
+    "can",
+    "shall"
+   ],
+   "answer": "can",
+   "explanation": "",
+   "source": "রাঃবিঃ ( সমাজ বিজ্ঞান) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0132-157",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Walk carefully lest ---.",
+   "options": [
+    "you will fall",
+    "you should stumble",
+    "you would have fallen",
+    "you might lose the way."
+   ],
+   "answer": "you should stumble",
+   "explanation": "বাক্যের প্রথম অংশে lest ব্যবহৃত হলে, পরবতীর্ অংশে subject- এর পর should + V1 ব্যবহৃত হয়। বাক্যের বাংলা: সতর্কভাবে হঁাটো নইলে হোঁচট খেয়ে পড়বে। দেখেন ছবিতে একজন হেঁাচট খেয়ে পড়ছে।",
+   "source": "১৩ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়)-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0132-158",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Amzad received a warning for speeding. He --- so fast.",
+   "options": [
+    "should have driven",
+    "shouldn’t have driven",
+    "could have driven",
+    "couldn’t have driven"
+   ],
+   "answer": "shouldn’t have driven",
+   "explanation": "",
+   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক কোষাধাক্ষ) -১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0132-161",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "We worked hard so that we --- succeed. ( সে কঠোর পরিশ্রম করলো যাতে সফল হতে পারে )",
+   "options": [
+    "can",
+    "could",
+    "may",
+    "should"
+   ],
+   "answer": "could",
+   "explanation": "",
+   "source": "১১তম প্রভাষক নিব্ধন-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0133-163",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "It never ---- my mind that she might lose.",
+   "options": [
+    "cross",
+    "crossing",
+    "come",
+    "crossed"
+   ],
+   "answer": "crossed",
+   "explanation": "",
+   "source": "চঃবিঃ ( F ১ ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0133-164",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "She --- your letter maybe that’s why she hasn’t replied.",
+   "options": [
+    "should have got",
+    "should get",
+    "might not have got",
+    "might not get"
+   ],
+   "answer": "might not have got",
+   "explanation": "",
+   "source": "চঃবিঃ ( D) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0133-165",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "He has bought a ticket. He --- come today.",
+   "options": [
+    "may",
+    "mind",
+    "could",
+    "has to"
+   ],
+   "answer": "may",
+   "explanation": "",
+   "source": "খুঃবিঃ ( জীববিজ্ঞান স্কুল) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0133-169",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I would --- to chase these boys away from my kitchen garden.",
+   "options": [
+    "have",
+    "run",
+    "sell",
+    "like"
+   ],
+   "answer": "run",
+   "explanation": "",
+   "source": "ভূ-তাত্ত্বিক জরিপ অধিদপ্তরের সহকারী পরিচালক (সহ-ভূতত্ত্ববিদ)- ০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0133-166",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The sky is cloudy, it might rain. Here might is in the-",
+   "options": [
+    "Present tense",
+    "Past tense",
+    "Present perfect",
+    "Future tense"
+   ],
+   "answer": "Future tense",
+   "explanation": "",
+   "source": "শাঃবিঃপ্রঃবিঃ ( B/B ১ ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0133-168",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "You shouldn’t leave small object lying around. Such object --- be swallowed by children.",
+   "options": [
+    "may",
+    "must",
+    "need",
+    "mustn’t"
+   ],
+   "answer": "may",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (E) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0134-171",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "--- you do a favour , please. ( দয়া করে আপনি একটা উপকার করবেন কি?)",
+   "options": [
+    "Are",
+    "Was",
+    "Would",
+    "Were"
+   ],
+   "answer": "Would",
+   "explanation": "",
+   "source": "চঃবিঃ (G) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0134-172",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Would you please don’t worry.",
+    "Would you please not worry.",
+    "Please don’t to worry.",
+    "Would you please not to worry."
+   ],
+   "answer": "Would you please not worry.",
+   "explanation": "",
+   "source": "প্রতিরক্ষা মন্ত্রণালয়ের অধীনে সাইফার অফিসার নিয়োগ- ৯৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0134-175",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "You think she is married? She --- be, she hasn’t got a ring on her finger.",
+   "options": [
+    "can",
+    "can’t",
+    "must",
+    "mustn’t"
+   ],
+   "answer": "mustn’t",
+   "explanation": "",
+   "source": "ঢাঃ বিঃ ( B) ০১-০২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0134-173",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Birds will --- in the morning. ( সকালবেলা পাখিরা কিচিরমিচির করবে)",
+   "options": [
+    "chirp",
+    "have chirped",
+    "chirping",
+    "be chirping"
+   ],
+   "answer": "chirp",
+   "explanation": "",
+   "source": "স্বরাষ্ট্র মন্ত্রণালয়ের অধীন পাসপোর্ট ও ইমেগ্রেশন অধিদপ্তরের সহকারী পরিচালক-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0134-174",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "They thought that the plan would ---.",
+   "options": [
+    "succeeded",
+    "be succeeded",
+    "succeed",
+    "success"
+   ],
+   "answer": "be succeeded",
+   "explanation": "",
+   "source": "সহকারী পল্লী উন্নয়ন কর্মকতার্-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0134-178",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "You --- go to that room, it’s forbidden! বাক্যের শূন্যস্থানে কোনটি উপযুক্ত হবে?",
+   "options": [
+    "don’t have to",
+    "mustn’t",
+    "shouldn ’ t",
+    "don’t know how to"
+   ],
+   "answer": "mustn’t",
+   "explanation": "",
+   "source": "গণমাধ্যম ইনস্টিটিউটের সহকারী পরিচালক (টিভি প্রশিক্ষণ) ও উপ-সহপ্রকৌশলী (টিভি)-০৩, বাংলাদেশ মেরিন একারডমী",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0134-179",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Good friends --- listen to each other.",
+   "options": [
+    "never",
+    "ever",
+    "might",
+    "must"
+   ],
+   "answer": "must",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণা. /বিভাগ/ অধি. ব্যক্তিগত কর্মকর্তা (সাধারণ)-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0135-181",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "You --- drink this. It is poison.",
+   "options": [
+    "need not",
+    "are not to",
+    "have not",
+    "must not"
+   ],
+   "answer": "must not",
+   "explanation": "",
+   "source": "সরকারী সচিব (ড্রাফটিং, আইন মন্ত্রাণালয়) -০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0135-182",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "There are no lights on and no one answers the doors bell. They --- be at home. (বাক্যের শূন্যস্থানে কোনটি উপযুক্ত হবে?)",
+   "options": [
+    "mustn’t",
+    "can’t",
+    "will not",
+    "shouldn’t"
+   ],
+   "answer": "mustn’t",
+   "explanation": "",
+   "source": "গণমাধ্যম ইনস্টিটিউটের সহকারী পরিচালক (টিভি প্রশিক্ষণ) ও উপ-সহপ্রকৌ. (টিভি)-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0135-188",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "If you don’t want to miss the bus, you --- finish your tea soon.",
+   "options": [
+    "would rather",
+    "had better",
+    "will",
+    "could"
+   ],
+   "answer": "had better",
+   "explanation": "",
+   "source": "চঃবিঃ (C ৩ ) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0135-184",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I have lost my purse. I --- it somewhere . (চঃবিঃ (C1) ১৫-১৬ , চঃবিঃ ( B) ০৮-০৯ )",
+   "options": [
+    "must be dropping",
+    "must have dropped",
+    "must be droop",
+    "must droop"
+   ],
+   "answer": "must have dropped",
+   "explanation": "",
+   "source": "খুঃবিঃ ( মানবিক স্কুল) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0135-186",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "They laughed a lot last night. The film -- - very funny.",
+   "options": [
+    "should have been",
+    "must have been",
+    "should be",
+    "was to be"
+   ],
+   "answer": "must have been",
+   "explanation": "",
+   "source": "বাংলাদেশ ব্যাংক (অফিসার) -১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0135-189",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "We --- hire a rickshaw. It’s already too ক late.",
+   "options": [
+    "had to",
+    "would rather",
+    "had better",
+    "had though"
+   ],
+   "answer": "had better",
+   "explanation": "",
+   "source": "রাঃবিঃ (বি) (Business & IB A) ন অবাণিজ্য- Set-১-৩, ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0136-191",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "You had better leave the place. This sentence suggests --- .",
+   "options": [
+    "a request",
+    "an order",
+    "a command",
+    "an advice"
+   ],
+   "answer": "an advice",
+   "explanation": "",
+   "source": "তথ্য মন্ত্রণা. অধীন বিটিবি-এর সহকারী প্রকৌশলী (সিভিল) -২০১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0136-193",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The boy from the village said, ‘I --- starve than bag.’ (গ্রাম থেকে আসা ছেলেটি বললো, আমার বরং ভিক্ষার চেয়ে অনাহারে থাকা ভালো)",
+   "options": [
+    "rather",
+    "would rather",
+    "would better",
+    "better"
+   ],
+   "answer": "would rather",
+   "explanation": "",
+   "source": "১৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৮",
+   "confidence": "high",
+   "bcs": 13
+  },
+  {
+   "id": "expert-ch08-0136-196",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "There is plenty of time. You --- hurry. ( অনেক সময় আছে, তাড়াতাড়ি করতে হবে না )",
+   "options": [
+    "don’t",
+    "have",
+    "to",
+    "non"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "জাঃবিঃ (খ) ১১- A mustn’t B may not ১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0136-197",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I --- to hospital last Sunday.",
+   "options": [
+    "have to go",
+    "had go",
+    "had to go",
+    "have gone"
+   ],
+   "answer": "had to go",
+   "explanation": "অতীতের কোনো কাজ করা কাধ্যতা বোঝাতে had to ব্যবহৃত হয় had to go যোগে বাক্যটির বাংলা: গত রবিবার আমাকে হাসপাতালে যেতে হয়েছিল।",
+   "source": "প্রাথমিক ও গণশিক্ষা মন্ত্রণালয়ের পিটিআই ইনস্ট্রাক্টর- ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0136-195",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which would you --- have, Ice or coffee? ন",
+   "options": [
+    "rather",
+    "prefer",
+    "could",
+    "better"
+   ],
+   "answer": "rather",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( A) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0136-198",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "You --- reach exam centre early. ( নির্ধারিত সময়ের পূর্বে পরিক্ষা কেন্দ্রে পে ঁৗছাতে হবে)",
+   "options": [
+    "must",
+    "have to",
+    "should",
+    "would"
+   ],
+   "answer": "have to",
+   "explanation": "বাধ্যবাধকতা বুঝাতে have to সঠিক। তবে অপশনে এটা না থাকলে অবশ্যই অর্থে must এবং উচিত অর্থে- should এগুলোও উত্তর হতে পারে। কিন্তু would হবে না কারণ এটা অতীত বুঝায়। https://www.facebook.com/expertalim",
+   "source": "রাঃবিঃ ( নৃবিজ্ঞান) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0137-199",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "All citizens --- their taxes. ( সকল নাগরিককে তাদের কর পরিশোধ করতে হবে)",
+   "options": [
+    "should be paid",
+    "must be paid",
+    "would be paid",
+    "have to pay"
+   ],
+   "answer": "have to pay",
+   "explanation": "",
+   "source": "রাঃবিঃ ( D) ১০-১১, (G) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0137-201",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Jenny --- Leave the hospital only six hours after the baby was born.",
+   "options": [
+    "was able to",
+    "might",
+    "can",
+    "is able to"
+   ],
+   "answer": "was able to",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( D) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0137-203",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Look at those black clouds. It --- rain.",
+   "options": [
+    "will",
+    "is going to",
+    "would",
+    "needs"
+   ],
+   "answer": "is going to",
+   "explanation": "",
+   "source": "উপজেলা পোস্টমাস্টার -১৬, বেঃরোঃবিঃ ( E ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0137-200",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Yesterday we had --- twenty minutes for a bus.",
+   "options": [
+    "wait",
+    "to wait",
+    "to waiting",
+    "to waited িভ"
+   ],
+   "answer": "to wait",
+   "explanation": "",
+   "source": "জঃবিঃ ( B) ০৯-১০, জাঃকঃকাঃনঃইঃবিঃ ( B) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0137-204",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The train --- arrive at 11.30 but it was an hour late.",
+   "options": [
+    "supposed to",
+    "is supposed to",
+    "was supposed to",
+    "none"
+   ],
+   "answer": "was supposed to",
+   "explanation": "",
+   "source": "জঃবিঃ ( C ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0138-205",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which are semi-modals?",
+   "options": [
+    "can, could",
+    "need, dare",
+    "will, would",
+    "must, should"
+   ],
+   "answer": "need, dare",
+   "explanation": "",
+   "source": "পিএসসি কতৃর্ক ১২ টি পদের নিয়োগ পরীক্ষা-১৫, ইঃবিঃ ( B) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0138-206",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The grass is very long. It needs ---. (ঘাস অনেক বড়। ছঁাটাই করা দরকার)",
+   "options": [
+    "cut",
+    "cutting",
+    "to cut",
+    "to be needs"
+   ],
+   "answer": "cutting",
+   "explanation": "",
+   "source": "ইঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0138-210",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Karim need not think of a job. Here ‘need’ is a verb.",
+   "options": [
+    "principal",
+    "finite",
+    "full",
+    "modal"
+   ],
+   "answer": "modal",
+   "explanation": "",
+   "source": "মাধ্যমিক সহকারী শিক্ষক-০১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0138-207",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Your jacket is dirty. It --- cleaning.",
+   "options": [
+    "will need",
+    "needs",
+    "is needed",
+    "has needed"
+   ],
+   "answer": "needs",
+   "explanation": "",
+   "source": "সহকারী সচিব, ড্রাফটিং (আইন মন্ত্রণালয়)-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0138-208",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "A lot --- to the house before we can move in.",
+   "options": [
+    "needs be doing",
+    "needs done",
+    "needs doing",
+    "needs to do"
+   ],
+   "answer": "needs doing",
+   "explanation": "",
+   "source": "চঃবিঃ ( D ) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0138-211",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "He --- not wait for us. ( আমাদের জন্য তার অপেক্ষা করার দরকার নেই) ( মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তরের প্রদর্শক-০৩ ) -She (to need) not wait for us. ( আমার জন্য তার অপেক্ষা করার দরকার নেই)",
+   "options": [
+    "need",
+    "is need",
+    "needed",
+    "was needing"
+   ],
+   "answer": "need",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0139-218",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I’m used --- in crowded places. ( আমি জনাকীর্ণ স্থানে পড়াশুনা করতে অভ্যস্ত)",
+   "options": [
+    "to study",
+    "to studying",
+    "studying",
+    "the study"
+   ],
+   "answer": "to studying",
+   "explanation": "",
+   "source": "চঃবিঃ (D৩) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0139-216",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "How --- you break the rule? ( কোন সাহসে তুমি নিয়ম ভঙ্গ করো)",
+   "options": [
+    "dares",
+    "dared",
+    "daring",
+    "dare"
+   ],
+   "answer": "dare",
+   "explanation": "এখানে use to মূলত used to কারণ did সামনে নেওয়ার কারণে use to হয়েছে।",
+   "source": "চঃবিঃ (E) ০৩-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0139-221",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "My father --- live in Gazipur. ( আমার পিতা গাজীপুর বাস করতেন)",
+   "options": [
+    "use to",
+    "was use to",
+    "used to",
+    "was used to"
+   ],
+   "answer": "used to",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( A) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0140-224",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Iron --- for weapons and tools in the Bronze Age following the Stone Age.",
+   "options": [
+    "is generally used",
+    "generally used",
+    "was generally used",
+    "used generally"
+   ],
+   "answer": "was generally used",
+   "explanation": "অতীতের কথা ( the Bronze Age ) ইঙ্গিত করা আছে বিধায় was generally used হবে। উদ্দেশ্য/ অভ্যাস বোঝালে used এর পর to বসে; তবে এই বাক্যে ‘ জন্য ’ বোঝাচ্ছে বিধায় শূন্যস্থানের পর for দেয়াই আছে। Source: BARRON’S TOEFL, P-255 এতক্ষণ আমরা Auxiliary verb ও Main verb verb এর দুটি প্রকারভেদ মাত্র। এবার আমরা একটি বাক্যের বিভিন্ন অবস্থান থেকে কিভাবে পাব তা নিয়ে কয়েকটি নিয়ম শিখব।",
+   "source": "ঢাঃবিঃ ( B) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0140-225",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Choose the correct sentence:",
+   "options": [
+    "He is used to work hard.",
+    "He is used to working hard.",
+    "He used to working hard.",
+    "He has used to working hard."
+   ],
+   "answer": "He is used to working hard.",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( B) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0140-226",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I --- to ride bicycle everyday. (সে প্রতিদিন সাইকেল চালাতো)",
+   "options": [
+    "was used",
+    "used",
+    "was using",
+    "Use"
+   ],
+   "answer": "used",
+   "explanation": "",
+   "source": "নোঃবিঃপ্রঃবিঃ ( C) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0140-227",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "We --- football everyday when we were young.",
+   "options": [
+    "use to play",
+    "were used to play",
+    "used to play",
+    "were playing"
+   ],
+   "answer": "used to play",
+   "explanation": "",
+   "source": "চঃবিঃ (G) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0141-229",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I water the plants/garden . ( আমি চারা গাছে পানি দেন)",
+   "options": [
+    "noun",
+    "verb",
+    "adjective",
+    "adverb"
+   ],
+   "answer": "verb",
+   "explanation": "",
+   "source": "খাদ্য পরিদর্শক-৯৬, রাঃবিঃ ( D ) ১০-১১, ০৯- ১০, খুঃবিঃ ০৯-১০, জাঃকঃকাঃনঃইঃবিঃ (ব্যবসায় শিক্ষা) ১২-১৩, হাঃবিঃপ্রঃবিঃ ( A ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0141-230",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "\"I while away my pastime with novels\". here 'while' is a/an:",
+   "options": [
+    "adverb",
+    "verb",
+    "conjunction",
+    "adjective"
+   ],
+   "answer": "verb",
+   "explanation": "",
+   "source": "NSI (Junior Field off.) ২৪ Sep. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0141-231",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The girl waters the plants. Here the word ‘water’ is-",
+   "options": [
+    "noun",
+    "verb",
+    "adjective",
+    "adverb"
+   ],
+   "answer": "verb",
+   "explanation": "Water শব্দটি Noun এবং Verb দুই অর্থে ব্যবহৃত হতে পারে। Verb হিসেবে Water অর্থ পানি দেওয়া আর Noun হিসেবে Water অর্থ পানি। এই বাক্যে verb হিসেবে বসেছে। কারণ subject এর পর বসে ক্রিয়ার কাজ করছে।",
+   "source": "১৫ তম শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুলপর্যায়-২) -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0141-233",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Karim headed the ball. ( করিম বলটি মাথা দিয়ে মারলো )",
+   "options": [
+    "a verb",
+    "a pronoun",
+    "a conjunction",
+    "None"
+   ],
+   "answer": "a verb",
+   "explanation": "",
+   "source": "স্বাস্থ্য সহকারী-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0141-234",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "‘The post must be manned immediately.’ Here the underlined word is ---",
+   "options": [
+    "a noun",
+    "a verb",
+    "an adverb",
+    "an adjective"
+   ],
+   "answer": "a verb",
+   "explanation": "",
+   "source": "খুঃবিঃ বি ইউনিট, সেট-বি, ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0141-235",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Muslims fast during Ramadan. ( রমজানে মুসলমানেরা রোজা রাখে) here ‘fast’ is-",
+   "options": [
+    "adjective",
+    "adverb",
+    "verb",
+    "determiner"
+   ],
+   "answer": "verb",
+   "explanation": "",
+   "source": "সহকারী রাজস্ব কর্মকর্তা (মুক্তিযোদ্ধা ও ক্ষুদ্র নৃগোষ্টী)-১৫, হুবহু কমন প্রশ্ন: পররাষ্ট মন্ত্রণালয়ে সুপারিনটেনডেন্ট-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0141-236",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "He penned ( লিখেছিল ) a good story last year. Here “penned” is used as - (শাবিপ্রবি ০৫-০৬) I cannot right the wrong. ( আমি ভুলকে সঠিক করতে পারি না )",
+   "options": [
+    "Verb",
+    "adjective",
+    "preposition",
+    "noun"
+   ],
+   "answer": "Verb",
+   "explanation": "",
+   "source": "স্বাস্থ্য ও পরিবার কল্যাণ মন্তণালয়ের স্বাস্া্থ্য প্রকৌশল অধিদপ্তরের এস্টিমেটর (পুর)- ১৯, হাঃদাঃবিঃপ্রঃবিঃ ( C ) ১২-১৩, (E) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0142-239",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Water the garden. ( বাগানে পানি দাও) the underlined word is- (কুঃবিঃ ( C ) ১৩-১৪) Right the wrong, Here ‘right’ is a/an-",
+   "options": [
+    "noun",
+    "adjective",
+    "verb",
+    "adverb"
+   ],
+   "answer": "verb",
+   "explanation": "প্রদত্ত বাক্যটি imperative; আর imperative বাক্য verb দ্বারা শুরু হয় । Right/ Water শব্দদুটি বাক্যে verb হিসেবে ব্যবহৃত হয়েছে। হয়। infinitive হিসেবে verb বলা যায়। [হাঃদাঃবিঃপ্রঃবিঃ (A)13-14] A a noun B an adverb C an adjective D a verb Ans:d",
+   "source": "শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের শ্রম পরিদর্শক (সেফটি); মেকানিক্যালর টেকনোলজি - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0142-242",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Can you smell gas? ( তুমি কি গ্যাসের গন্ধ নিতে পারো ) The underlined word is -",
+   "options": [
+    "noun",
+    "adjective",
+    "verb",
+    "adverb"
+   ],
+   "answer": "verb",
+   "explanation": "",
+   "source": "জঃবিঃ ( D) ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0143-243",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "A simple infinitive does the work of a/ an",
+   "options": [
+    "Adjective",
+    "Adverb",
+    "Noun",
+    "Verb"
+   ],
+   "answer": "Noun",
+   "explanation": "",
+   "source": "ইঃবিঃ ( C ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0143-244",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "We want to take legal action against the hoodlum. Here ‘to’ is a/an -",
+   "options": [
+    "adverb",
+    "infinitive maker",
+    "preposition",
+    "conjunction"
+   ],
+   "answer": "infinitive maker",
+   "explanation": "",
+   "source": "১২তম সহকারী জজ -১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0143-245",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "'I will not let you go’. In this sentence 'go' is a/an-",
+   "options": [
+    "infinitive",
+    "gerund",
+    "participle",
+    "verbal noun"
+   ],
+   "answer": "infinitive",
+   "explanation": "Let এর পর Object + infinitive বসে। কিন্তু এক্ষেত্রে to উহ্য থাকে। উপরের বাক্যে মুলত t to go আছে। Verb word আছে যাদের পর infinitive বসতে পারে। গুন্ডা ). গল্পের নাম: বাংলাদেশের বিজ্ঞানী: Need অনুযায়ী খাদ্য Manage করতে Fail হবে। বা Want থেকে Refuse হবে। তখন Wait না করে করবে। সেই অনুযায়ী জাতিসংঘের কাছে খাদ্যের জন্য Strive Consent বা Agree হবে না। তবে কেউ কেউ Expect , ডোনান্ড ট্রাম্পের Intend & Tend তুলবে। তবে আমার Appear এবং Dread হয় , এটা শর প্রতি মানুষের Like এবং Love নষ্ট হতে আকারে অর্থ দিবে - অর্থাৎ সব শব্দগুলোই verb; [গল্পটি নিজে MCQ সমাধানের সময় মাঝে মাঝে গল্পটির কোথায় HALF গ্লাস WATER- PAN ( পান) করলো- এখানে- I= Intend ( পরিকল্পনা করা ) ; S= Seem ( মনে করা ); Strive ); A= Arrange( ব্যবস্থা করা ); Agree( রাজি হওয়া ), Ask ); like( পছন্দ করা ); love( ভালবাসা ); F= Fail ( ব্যর্থ প্রস্তুতি নেওয়া); Pretend( ভান করা /মিথ্যা বলা ); Demand ( চাহিদা করা ); Decide ( সিদ্ধান্ত নেওয়া ); dread ); W= Wait( অপেক্ষা করা ); Wish ( ইচ্ছা করা ) ; Want E= Expect( প্রত্যাশা করা ) ; R= Refuse( প্রত্যাখান হওয়া); -BCS , ব্যাংক , PSC",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৫",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-ch08-0144-246",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The oncologist studied the results of the biopsy and decided --- additional tests.",
+   "options": [
+    "should order",
+    "to order",
+    "he should ordering",
+    "ordering"
+   ],
+   "answer": "to order",
+   "explanation": "",
+   "source": "Sonali Bank Ltd. Officer (Cash) ২০১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0144-250",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "A “Gerund” does the work of-",
+   "options": [
+    "a verb and a noun",
+    "a verb and an adjective",
+    "a verb and an adverb",
+    "a verb and conjunction"
+   ],
+   "answer": "a verb and a noun",
+   "explanation": "",
+   "source": "বশেমুরবিপ্রবি ( E ) ১৪-১৫, জাঃকঃকাঃনঃইঃবিঃ (ঘ) ১৫-১৬, রাঃবিঃ (লোকপ্রশাসন ০৭-০৮, ঢঃবিঃ ( C) ০০-০১, মাধ্য. ও উচ্চ মাধ্য. শিক্ষা অধি. (প্রদর্শক) ২৭ আগস্ট ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0144-252",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "A gerund performs the functions of a/an- (বেঃরোঃবিঃ (E) ১৬-১৭ ) “Gerund” is similar to -",
+   "options": [
+    "noun",
+    "adjective",
+    "verb",
+    "adverb"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "Bangladesh commerce Bank- ০০, খুঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0144-248",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "He advised me --- smoking.",
+   "options": [
+    "to give up",
+    "giving up",
+    "in giving up",
+    "from giving up"
+   ],
+   "answer": "to give up",
+   "explanation": "",
+   "source": "বেসাম. বিমান. কতৃর্. (নিরা. অপা.)- ০১ অক্টো. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0144-255",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Making a good result in the exam needs a lot of hard work. Here ‘making’ is a -",
+   "options": [
+    "present participle",
+    "pronoun",
+    "adjective",
+    "gerund"
+   ],
+   "answer": "gerund",
+   "explanation": "",
+   "source": "১২তম সহকারী জজ-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0144-256",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I walk because walking is a good exercise.",
+   "options": [
+    "verb-adjective",
+    "verb-verb",
+    "verb-gerund",
+    "verb-adverb"
+   ],
+   "answer": "verb-gerund",
+   "explanation": "",
+   "source": "মাঃভাঃবিঃপ্রঃবিঃ ( D ) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0145-257",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Do you enjoy teaching? The underlined word is a-",
+   "options": [
+    "a noun",
+    "a participle",
+    "a gerund",
+    "an adjective"
+   ],
+   "answer": "a gerund",
+   "explanation": "",
+   "source": "গণপূূর্ত অধিদপ্তরের উপসহকারী প্রকৌশলি সিভিল-১৭, পররাষ্ট্র মন্ত্রণালয়ের ব্যক্তিগত কর্মকর্তা-০৬, যঃবিঃপ্রঃবিঃ ( D ) ০৫-০৬, রাঃবিঃ ০৯-১০, ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0145-258",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "He avoided making the same mistakes again. The underlined word is a/an- ( সে বারবার একই ভুল করা পরিহার করলো )",
+   "options": [
+    "auxiliary",
+    "object",
+    "participle",
+    "gerund"
+   ],
+   "answer": "gerund",
+   "explanation": "",
+   "source": "বাংলাদেশ টেলিভিশন অডিয়েন্স রিসার্চ অফিসার -০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0145-259",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "“Walking is a good exercise” Here “walking” is a/an-",
+   "options": [
+    "noun",
+    "gerund",
+    "verb",
+    "adverb"
+   ],
+   "answer": "gerund",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণালয়/বিভাগ/ অধিদপ্তরের প্রশাসনিক কর্মকর্তা (মুক্তিযোদ্ধা)-১৮, মেডিকেল ভর্তি পরীক্ষা ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0145-263",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Seeing is believing. Here “believing” is – ( দেখা হচ্ছে বিশ্বাস )",
+   "options": [
+    "object of preposition",
+    "object of transitive",
+    "complement of verb",
+    "object of subject"
+   ],
+   "answer": "complement of verb",
+   "explanation": "এ বাক্যে seeing শব্দটি subject আকারে বসেছে বিধায় এটি Gerund; অন্যদিকে believing word টি is be verb কে নির্দেশ করছে বিধায় এটি continuous tense এর verb নয় বরং verb এর complement. এই নিয়মটি Advanced Learner- চেনার উপায় ও অবস্থান-৫: adjective + (verb+ ing) + noun বুঝিয়ে বরং ঐ noun এর জন্যে বুঝালে তা gerund হয়। ( আমার পড়ার জন্য রুম ) এখানে reading হচ্ছে Gerund সতর্ক থাকবেন: বাজারের অনেক বই এরূপ গঠনে reading",
+   "source": "মাধ্যমিক সহ: শিক্ষক -০৮, শ্রম পরিদপ্তরের মেডিকেল অফিসার-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0145-260",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Swimming is a good exercise’. Here ‘swimming’ is a/an---",
+   "options": [
+    "Verb",
+    "Noun",
+    "Gerund",
+    "Adverb"
+   ],
+   "answer": "Gerund",
+   "explanation": "",
+   "source": "ইঃবিঃ ( B) সেট- বি ১৯-২০, ঢাঃবিঃ অধিভুক্ত সরকারী ৭ কলেজ বিজ্ঞান ইউনিট ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0145-261",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which is the correct use of gerund?",
+   "options": [
+    "I saw the girl dancing. (dancing = Adj)",
+    "I am dancing on the floor. (dancing = Adj)",
+    "The girl came here dancing. (dancing = Adj/Adv)",
+    "Dancing is a good exercise."
+   ],
+   "answer": "Dancing is a good exercise.",
+   "explanation": "",
+   "source": "কারি. ও মাদ্রাসা শিক্ষা মন্ত্র. (অফিস সহ. কাম কম্পি.) ১১ জুন ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0145-264",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Seeing is --- . ( দেখলেই বিশ্বাস হয়)",
+   "options": [
+    "to believe",
+    "believed",
+    "believing",
+    "how believe"
+   ],
+   "answer": "believing",
+   "explanation": "",
+   "source": "SESIP সহকারী থানা মাধ্যমিক শিক্ষা কর্মকতার্-১৫, ঢাঃবিঃ ( A) ১১-১২",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0145-265",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "He is fond of riding. ( সে অশ্বারোহণে আসক্ত ) Here gerund is used as-",
+   "options": [
+    "The subject of verb",
+    "The object of verb",
+    "complement of verb",
+    "The object of preposition"
+   ],
+   "answer": "The object of preposition",
+   "explanation": "",
+   "source": "রাঃবিঃ (মার্কেটিং) ০২-০৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0146-266",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "This is a walking street. The underlined word is a/an-",
+   "options": [
+    "gerund",
+    "participle",
+    "infinitive",
+    "verbal noun"
+   ],
+   "answer": "gerund",
+   "explanation": "",
+   "source": "নোঃবিঃপ্রঃবিঃ ( C) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0146-267",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which of the underlined ones is a gerund?",
+   "options": [
+    "I know the dancing girl.",
+    "This is my reading room.",
+    "Bring me the floating paper.",
+    "I saw him reading."
+   ],
+   "answer": "This is my reading room.",
+   "explanation": "",
+   "source": "নোঃবিঃপ্রঃবিঃ ( C ) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0146-268",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "‘Life is a walking shadow’. Here ‘walking’ is-",
+   "options": [
+    "noun",
+    "adjective",
+    "verb",
+    "adverb"
+   ],
+   "answer": "noun",
+   "explanation": "",
+   "source": "এই নিয়মে হুবহু কমন: পাঃবিঃপ্রঃবিঃ ( B) ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0146-270",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I joined a riding school. Here “riding” is a -",
+   "options": [
+    "gerund",
+    "participle",
+    "verbal noun",
+    "infinitive"
+   ],
+   "answer": "gerund",
+   "explanation": "আমি একটি অশ্বারোহন প্রশিক্ষণ স্কুলে ভর্তি হলাম। a riding school = a school for riding",
+   "source": "খুঃবিঃ ( সমাজবিজ্ঞান স্কুল) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0147-272",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which sentence contains a gerund?",
+   "options": [
+    "The man is running.",
+    "He enjoys running. (সে গতি/চলমানতা পছন্দ করে)",
+    "He was hit by a running bus.",
+    "He went away running."
+   ],
+   "answer": "He enjoys running. (সে গতি/চলমানতা পছন্দ করে)",
+   "explanation": "enjoy এর পর running হলো gerund আর অন্যান্য অপশনে running গুলো present participle",
+   "source": "পাঃবিঃপ্রঃবিঃ ( A) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0147-273",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "My uncle considered --- his business , when it was running really low.",
+   "options": [
+    "sell",
+    "selling",
+    "to sell",
+    "to be selling"
+   ],
+   "answer": "selling",
+   "explanation": "",
+   "source": "বাখরাবাদ গ্যাস ডিসট্রিবিউশন কোম্পানি লি. (সহকারী ম্যানেজার, জেনারেল) -১৭, বাংলাদেশ টু্যরিজম বোর্ড (হিসাবরক্ষক)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0147-275",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The submarine dipped to avoid --- by the enemy plane.",
+   "options": [
+    "being seen",
+    "seeing",
+    "see",
+    "seen"
+   ],
+   "answer": "seeing",
+   "explanation": "",
+   "source": "জঃ বিঃ ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0147-276",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "When you are in Rajshahi take time to stop --- the Varendra Museum. ( বরেন্দ্র জাদুঘর )",
+   "options": [
+    "having seen",
+    "seeing",
+    "and see",
+    "for seeing"
+   ],
+   "answer": "seeing",
+   "explanation": "",
+   "source": "রাঃবিঃ (D-even/ অ-বাণিজ্য ), ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0147-277",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I regret --- Marzina about the wedding.",
+   "options": [
+    "of telling",
+    "to tell",
+    "telling",
+    "to telling"
+   ],
+   "answer": "telling",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( C) ০৫-০৬, ইঃবিঃ (BBA ১৩-১৪, রাঃবিঃ (D বাণিজ্য) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0147-278",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "We have postponed --- anyone the news until after Eid .",
+   "options": [
+    "telling",
+    "to tell",
+    "to be telling",
+    "will tell"
+   ],
+   "answer": "telling",
+   "explanation": "",
+   "source": "PSC এর সহকারী পরিচালক ০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0147-279",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I can remember --- voices in the middle of the night.",
+   "options": [
+    "was hearing",
+    "heard",
+    "to hear",
+    "hearing"
+   ],
+   "answer": "hearing",
+   "explanation": "",
+   "source": "চঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0147-280",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I’m sure I locked the door. I clearly remember --- it.",
+   "options": [
+    "to have locked",
+    "to lock",
+    "locking",
+    "none"
+   ],
+   "answer": "locking",
+   "explanation": "",
+   "source": "জাঃবিঃ ( B) ১১-১২, রাঃবিঃ (G) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0147-282",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I enjoy --- out for fieldwork. ( আমি মাঠ গবেষণায় বাইরে যেতে আনন্দ পাই।",
+   "options": [
+    "go",
+    "went",
+    "going",
+    "much"
+   ],
+   "answer": "going",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0147-283",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "He had to stop ----- . (তাকে ধূমপান বন্ধ করতে হয়েছিল)",
+   "options": [
+    "smoke",
+    "smoking",
+    "taking smoke",
+    "smokes"
+   ],
+   "answer": "smoking",
+   "explanation": "",
+   "source": "N.U. (Arts) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0147-285",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The reading of history is interesting. ােড েক ( ইতিহাসের পড়া আনন্দদায়ক ) ি",
+   "options": [
+    "verbal noun",
+    "gerund ক",
+    "present participle",
+    "simple verb ক"
+   ],
+   "answer": "verbal noun",
+   "explanation": "",
+   "source": "খুঃবিঃ (জীব বিজ্ঞান স্কুল) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0148-288",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "A participle is a word which is partly a noun and partly an adverb.",
+    "A participle is a word which is partly a pronoun and partly a noun.",
+    "A participle is a word which is partly a verb and partly an adjective.",
+    "A participle is a word which is partly a verb and partly an adverb."
+   ],
+   "answer": "A participle is a word which is partly a verb and partly an adjective.",
+   "explanation": "",
+   "source": "গৃহায়ক ও গণপূর্ত মন্ত্রণা. অধীন নগর উন্নয়ন অধিদপ্তরের সহকারী প্রকৌশলী-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0148-290",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Look at the flying bird. The word ‘flying’ in the sentence is a ---.",
+   "options": [
+    "gerund",
+    "verbal noun",
+    "gerundial infinitive",
+    "participle"
+   ],
+   "answer": "participle",
+   "explanation": "",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪০",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-ch08-0148-291",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The girl dancing is my daughter. The underlined word is a-",
+   "options": [
+    "Gerund",
+    "Participle",
+    "Preposition",
+    "Infinitive"
+   ],
+   "answer": "Participle",
+   "explanation": "",
+   "source": "নোঃবিঃপ্রঃবিঃ (C) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0148-292",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Present participle of the word. ‘pertain’ is-",
+   "options": [
+    "is pertaining",
+    "pertains",
+    "pertaining",
+    "pertained"
+   ],
+   "answer": "pertaining",
+   "explanation": "",
+   "source": "রাঃবিঃ ( K) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0149-293",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "A rolling stone gathers no moss. What \"rolling\" is?",
+   "options": [
+    "Gerund",
+    "Verbal noun",
+    "Participle",
+    "Adjective"
+   ],
+   "answer": "Adjective",
+   "explanation": "",
+   "source": "১১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪১",
+   "confidence": "high",
+   "bcs": 11
+  },
+  {
+   "id": "expert-ch08-0149-06",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "determiner এর পর verb+ ing তারপর noun থাকলে সেখানে verb+ ing = Pr. P. যেমন: One going man was noticed by me. এবং adjective identification করার নিয়মগুলো পড়ে কিনা তার প্রমাণ করতে adjective এর সজ্ঞা কাজে প্রকাশ করবে। , ও ভার্সিটি MCQ সমূহ",
+   "options": [
+    "Noun and verb",
+    "Noun and adjective",
+    "Verb and adjective",
+    "Verb and conjunction"
+   ],
+   "answer": "Verb and adjective",
+   "explanation": "",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0149-295",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The nightingale is singing bird. Here ‘singing’ is a/an-",
+   "options": [
+    "verbal noun",
+    "gerund",
+    "participle",
+    "adverb"
+   ],
+   "answer": "participle",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ১৮-১৯ ( B) (মানবিক), হুবহু কমন প্রশ্ন: শিক্ষা মন্ত্রণালয়ের শিক্ষা প্রকৌশল অধিদপ্তদরের সহকারী প্রকৌশলী (পুর) - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0150-296",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The old man was tired of walking. Here 'walking' is a/an-",
+   "options": [
+    "present participle",
+    "adjective",
+    "common noun",
+    "gerund"
+   ],
+   "answer": "gerund",
+   "explanation": "",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪২",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-ch08-0150-297",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Don’t disturb a sleeping baby. Here ‘Sleeping’ is a:",
+   "options": [
+    "gerund",
+    "verbal adjective",
+    "verbal noun",
+    "prefect participle"
+   ],
+   "answer": "verbal adjective",
+   "explanation": "",
+   "source": "রাঃবিঃ ( A ১ ) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0150-298",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Present participle performs the work of -",
+   "options": [
+    "noun &adjective",
+    "verb & adjective",
+    "verb & adverb",
+    "verb & noun"
+   ],
+   "answer": "verb & adjective",
+   "explanation": "",
+   "source": "পরিবারকল্যাণ পরিদর্শিকা প্রশিক্ষণাথীর্-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0150-302",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Do not get into the running train. The underlined word is :",
+   "options": [
+    "Adjective",
+    "verb",
+    "Adverb",
+    "conjunction"
+   ],
+   "answer": "Adjective",
+   "explanation": "",
+   "source": "রাঃ বিঃ ( D) অবাণিজ্য ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0150-301",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The rain came pouring down in torrents.",
+   "options": [
+    "present participle",
+    "perfect participle",
+    "past participle",
+    "None"
+   ],
+   "answer": "present participle",
+   "explanation": "",
+   "source": "রাঃবিঃ (আইন ) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0150-303",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "A (roll) stone gathers no moss.",
+   "options": [
+    "rolled",
+    "roll",
+    "rolling",
+    "rall"
+   ],
+   "answer": "rolling",
+   "explanation": "",
+   "source": "কন্ট্রোলার জেনারেল ডিফেন্সে ফাইন্যান্স-এর কার্যালয়ের অধীন অডিটর-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0151-304",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Education is enlightening. ( শিক্ষাই আলো ) Here “enlightening” is:",
+   "options": [
+    "A gerund",
+    "A participle",
+    "An infinitive",
+    "A finite verb"
+   ],
+   "answer": "A participle",
+   "explanation": "Verb + ing যদি noun এর মতো কাজ করে তাকে Gerund বলে। এখানে enlightening শব্দটি noun এর পজিশনে বসেছে।",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৩",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-ch08-0151-305",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Opening the file, the detective took out a newspaper cutting. Here ‘opening’ is a/an",
+   "options": [
+    "Gerund",
+    "Noun",
+    "Present participle",
+    "Adjective"
+   ],
+   "answer": "Present participle",
+   "explanation": "",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0151-306",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Going there he found his friend absent. Here ‘going’ is -",
+   "options": [
+    "gerund",
+    "present participle",
+    "noun",
+    "past participle"
+   ],
+   "answer": "present participle",
+   "explanation": "",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রণালয়ের উপ-সহকারী প্রকৌশলী (সিভিল) ২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0151-311",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "There was a small reception following the weeding.",
+   "options": [
+    "Adjective",
+    "Adverb",
+    "Preposition",
+    "Noun"
+   ],
+   "answer": "Preposition",
+   "explanation": "",
+   "source": "৩৯ তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0151-312",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "What part of speech is the word “Regarding”?",
+   "options": [
+    "Adverb",
+    "preposition",
+    "Verb",
+    "Noun"
+   ],
+   "answer": "preposition",
+   "explanation": "",
+   "source": "প্রতিরক্ষা মন্ত্রণালয়ের সিভিলিয়ান স্টাফ অফিসার-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0151-307",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The astounded man stared at his winning lottery ticket. Here ‘winning’ is -",
+   "options": [
+    "verb",
+    "gerund",
+    "participle",
+    "infinitive"
+   ],
+   "answer": "participle",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃ বিঃপ্রঃবিঃ (G) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0151-308",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I found the boy reading a book. Here “reading” is-",
+   "options": [
+    "present participle",
+    "noun",
+    "gerund",
+    "verb"
+   ],
+   "answer": "present participle",
+   "explanation": "See, hear, found, like ইত্যাদির পর Object + present participle বসে।",
+   "source": "বাংলাদেশ রেলওরয়র উপ-সহ. প্রকৌশলী মেকাি নক্যাল)-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0151-313",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I know nothing regarding this matter. Here ‘regarding’ is a-",
+   "options": [
+    "Gerund",
+    "Preposition",
+    "Apposition",
+    "Conjunction"
+   ],
+   "answer": "Preposition",
+   "explanation": "আমি এই বিষয়ে কিছুই জানিনা। regarding- শব্দটি preposition যার অর্থ বিষয়ে/ সমন্ধে/ about । এবং Past participle এর পার্থক্য করুন। রূপ বুঝাতে/ কাজটি কোন কর্তার verb টির Past Participle হয়। Adjective কিন্তু এদের মধ্যে অনেক Present Participle এবং Past Participle Present Participle ( Pr. P. )",
+   "source": "রাঃবিঃ (G) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0152-314",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "‘A lost opportunity never returns.’ Here ‘lost’ is a-",
+   "options": [
+    "gerund",
+    "verbal noun",
+    "gerundial infinitive",
+    "participle"
+   ],
+   "answer": "participle",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৪",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-ch08-0152-315",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "A retired officer lives next door. Here the underlined word is-",
+   "options": [
+    "Gerund",
+    "adverb",
+    "preposition",
+    "participle"
+   ],
+   "answer": "participle",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস প্রিলি",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0152-05",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "কোন noun এর পর - কৃত বুঝাতে- P. P. হয়; যেমন: Smoke created by factory- ফ্যাক্টরি দ্বারা তৈরিকৃত ধেঁায়া; a book published in march- মার্চে প্রকাশিত একটি বই- ও passive voice সর্ম্পকে বিস্তারিত বুঝেন।",
+   "options": [
+    "verb",
+    "adverb",
+    "conjunction",
+    "adjective"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0153-319",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The movie is a --- one to watch in the cinema hall.",
+   "options": [
+    "bored",
+    "bore",
+    "boring",
+    "none"
+   ],
+   "answer": "boring",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (E) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0153-320",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Shakespeare’s plays are as alive and --- today as these were in his lifetime. -/Hamlet, written in early 17 th century, is as alive and --- today as it was nearly 400 years ago.",
+   "options": [
+    "appealed",
+    "the",
+    "appeal",
+    "of"
+   ],
+   "answer": "appealed",
+   "explanation": "শেক্সপিয়ারের নাটকগুলো আজও মানুষের কাছে জীবন্ত তাই চলমান অর্থে present participle(appealing) উত্তর। গোপন সুত্র -2: (Passive Subject): কোনো বাক্যে কোনো Past participle হয়। যেমন: I am quite satisfied/ satisfying with his progress. আমি যা নিজে কাউকে খুশি করেনি বরং অন্য কিছু দ্বারা সন্তষ্ট হয়েছে, তাই এটি হবে। গঠন: Subject + main verb + past participle",
+   "source": "জনশক্তি কর্মসংস্থান ও প্রশিক্ষণ বু্যরোর উপ- A appealing B appeal পরিচালক -০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0153-324",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "He is quite --- with my progress. ( তিনি আমার অগ্রগতিতে সম্পূর্ণরূপে স ন্তুষ্ট )",
+   "options": [
+    "satisfy",
+    "satisfied",
+    "satisfaction",
+    "satisfactory"
+   ],
+   "answer": "satisfied",
+   "explanation": "",
+   "source": "চঃবিঃ ( D ) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0153-326",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "She always makes fun. She is never ---- with anyone.",
+   "options": [
+    "depressing",
+    "depressed",
+    "depressingly",
+    "depression"
+   ],
+   "answer": "depressed",
+   "explanation": "",
+   "source": "বঃবিঃ ( D) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0153-321",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The Canterbury tales, written in about 1386, is as alive and --- as it was nearly 600 years ago.",
+   "options": [
+    "appealed",
+    "appeal",
+    "appealing",
+    "the appeal of"
+   ],
+   "answer": "appealing",
+   "explanation": "",
+   "source": "পাঃবিঃপ্রঃবিঃ ( C) ১৫-১৬ , জঃবিঃ (I) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0153-322",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The TV program was so ---- that I fell asleep.",
+   "options": [
+    "bore",
+    "boring",
+    "bored",
+    "very bored"
+   ],
+   "answer": "boring",
+   "explanation": "",
+   "source": "চঃবিঃ (ডি) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0153-327",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "She seemed --- and ill at ease, and bent her head.",
+   "options": [
+    "embarrass",
+    "embarrassing",
+    "embarrassed",
+    "had been embarrassed"
+   ],
+   "answer": "embarrassed",
+   "explanation": "",
+   "source": "জঃবিঃ ( B) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0153-328",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The movie was ---- (bore) as soon he became ----- (bore).",
+   "options": [
+    "boring, boring",
+    "bored, boring",
+    "bored, bored",
+    "boring, bored"
+   ],
+   "answer": "boring, bored",
+   "explanation": "",
+   "source": "যঃবিঃপ্রঃবিঃ (F) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0153-329",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Please remain --- for a few minutes. ( দয়া করে কয়েক মিনিট বসে থাকুন",
+   "options": [
+    "staying",
+    "seated",
+    "seat",
+    "seating"
+   ],
+   "answer": "seated",
+   "explanation": "",
+   "source": "মাঃভাঃবিঃপ্রঃবিঃ ( A) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0154-330",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The tall gentleman --- by the door is the bank manager.",
+   "options": [
+    "who standing",
+    "is standing",
+    "Stands",
+    "standing"
+   ],
+   "answer": "standing",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( C) ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0154-331",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "There is man ---- next door to me. ( আমার বাসার পাশে বাস করা লোকটি )",
+   "options": [
+    "living",
+    "who live",
+    "who lived",
+    "is living"
+   ],
+   "answer": "living",
+   "explanation": "c সঠিক হত যদি বাক্যটি There was man দ্বারা থাকতো।",
+   "source": "চঃবিঃ (E) ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0154-332",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Which one of the following is a correct sentence?",
+   "options": [
+    "The old man is there happy sitting.",
+    "The old man happy there is sitting.",
+    "The old man there sitting is happy.",
+    "The old man sitting there is happy."
+   ],
+   "answer": "The old man sitting there is happy.",
+   "explanation": "",
+   "source": "উপজেলা/ থানা শিক্ষা অফিসার-০৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0154-336",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The man --- in the accident was taken to hospital. (জাঃকঃকাঃনঃইঃবিঃ (ক) ১৫-১৬ , পররাষ্ট্র মন্ত্রণালয়ে প্রশাসনিক কর্মকতার্-০১ ) - The passenger --- in the accident is now in hospital.",
+   "options": [
+    "injured",
+    "had injured",
+    "being injured",
+    "who injured"
+   ],
+   "answer": "injured",
+   "explanation": "দুর্ঘটনায় আহত লোকটিকে হাসপাতালে নেওয়া হলো। এখানে লোকটি নিজে নিজে আহত হয়নি তাই উত্তর- a;",
+   "source": "খুঃবিঃ ( A ) ০৮- ০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0154-334",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "People ---- in villages do not get many urban facilities.",
+   "options": [
+    "live",
+    "are living",
+    "living",
+    "to live"
+   ],
+   "answer": "living",
+   "explanation": "",
+   "source": "খুঃবিঃ ( A) ০৯-১০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0154-338",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Natural resources provide the raw materials --- to produce finished goods.",
+   "options": [
+    "needed",
+    "are needed",
+    "which need",
+    "needing"
+   ],
+   "answer": "needed",
+   "explanation": "",
+   "source": "জাঃবিঃ (A ৭ ) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0155-339",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Muslin was a fabric --- by the famed weavers of Bangladesh.",
+   "options": [
+    "woven",
+    "weave",
+    "wove",
+    "had woved"
+   ],
+   "answer": "woven",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( B) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0155-341",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Write an essay on the (give) topic. The right form of verb is-",
+   "options": [
+    "gave",
+    "give",
+    "giving",
+    "given"
+   ],
+   "answer": "given",
+   "explanation": "দেখুন topic নিজেই নিজেকে give করতে পারে না। অন্যের দ্বারা প্রদত্ত হয়। তাই (given) উত্তর। গোপন সুত্র -6: (Comma দ্বারা বিভক্ত Simple Sentence verb এর উপর নির্ভর করে, comma- র পরবতীর্ main verb প্রত্যয়যোগে অর্থ দিতে non finite verb টি present participle দিতে non finite verb টি Past Participle হয়। উদাহরণ হিসেবে নিচের",
+   "source": "ইঃবিঃ ( D ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0155-343",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "----- thrice, he did not want to try again.",
+   "options": [
+    "Failed",
+    "Failing",
+    "After failing",
+    "Have failed"
+   ],
+   "answer": "Failing",
+   "explanation": "",
+   "source": "যোগাযোগ মন্ত্রণালয়ের অধীন প্রশাসনিক কর্মকতার্-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0155-345",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "--- eggs were served to the players.",
+   "options": [
+    "Boiled",
+    "Boil",
+    "To boil",
+    "Boiling"
+   ],
+   "answer": "Boiled",
+   "explanation": "",
+   "source": "সংস্কৃতি বিষয়ক মন্ত্রণা উপ-সহকারী প্রকৌশলী (সিভিল)-১৯, বাংলাদেশ কোস্ট গার্ড ও কৃষি প্রশিক্ষণ একাডেমীর নার্স এবং ফায়ার সার্ভিস অ্যান্ড সিভিল ডিফেন্স-এর ফোরম্যান-১৯, সিনি. স্টাফ নার্স-১৬, আমদানি রপ্তানী অধি. নিবার্হী অফি.-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0155-340",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The bridge --- recently for the railroad has been found faulty.",
+   "options": [
+    "was constructed",
+    "constructed",
+    "has been constructed",
+    "has constructed"
+   ],
+   "answer": "constructed",
+   "explanation": "",
+   "source": "বঃবিঃ ( A ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0155-342",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "He passed a (write) order . ( সে একটি লি খিত আদেশ পাশ করলো )",
+   "options": [
+    "to write",
+    "wrote",
+    "writing",
+    "written"
+   ],
+   "answer": "written",
+   "explanation": "দেখুন order(noun) নিজেই নিজেকে লিখতে পারে না। তাই Past Participle(written) উত্তর। এ Phrase অংশ ): যদি Phrase অংশের non- finite অংশ অর্থ দেয়। বাক্যে বাংলায় “ ক্রিয়া + ইয়া/এ ” হয়। আর বাংলায় “ ক্রিয়া + ইত ” প্রত্যয়যোগে অর্থ MCQ ও অর্থগুলো দেখুনÑ",
+   "source": "ইঃবিঃ ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0155-344",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "--- the letter tonight, Rahim will post it tomorrow.",
+   "options": [
+    "Finishing",
+    "Finished",
+    "To finish",
+    "Finish"
+   ],
+   "answer": "Finishing",
+   "explanation": "আজ রাতে চিঠি লিখা শেষ ক রে /ক রিয়া, রহিম কাল পোস্ট করবে। [১ম অংশের উপর নির্ভর করে অর্থ দিচ্ছে] যেমন: ) । Boiling rice spreads an ) । সুতরাং অর্থের ভিন্নতায় উত্তর বাছাই করতে হবে। আর কোন কাজ চলমান এরূপ বুঝাতে Pre. Participle হয়;",
+   "source": "প্রাথমিক ও গণশিক্ষা মন্ত্রণালয়ের প্রাথমিক শিক্ষা অধিদপ্তর, পিটিআই ইন্সট্রাক্টর (সাধার( B )-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0155-346",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The license of ---- drivers should be banned.",
+   "options": [
+    "drinking",
+    "drank",
+    "drunk",
+    "drunked"
+   ],
+   "answer": "drunk",
+   "explanation": "মদ্য পান করেছে এমন চালকের লাইসেন্স নিষিদ্ধ করা উচিত। Advanced Learning: কখনো কখনো Present Participle came dancing. এখানে dancing শব্দটি একদিকে modify করেছে তাই এটি একটি Adverb । এরূপ I went running. ================ উপরে আলোচিত সকল নিয়মগুলো একটি অন্যটির সাথে জড়িত। তাই চাইলে একই প্রশ্ন, অনেক নিয়মেই ব্যাখ্যা করে উত্তর করা যাবে। ================",
+   "source": "বন ও পরিবেশ মন্ত্রণালয়ের রিসার্চ অফিসার-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0156-347",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "After --- suspended for misbehavior, the student requested reconsideration. ( ছাত্রটি দূর্বযবহারের জন্য সাময়িকভাবে বরখাস্ত হয়ে, পূনর্বিবেচনার জন্য অনুরোধ করলো )",
+   "options": [
+    "having been",
+    "having",
+    "have",
+    "was"
+   ],
+   "answer": "having been",
+   "explanation": "ছাত্র নিজে নিজে বরখাস্ত হয় নাই বরং তাকে বরখাস্ত করা হয়েছে। তাই passive আকারে having been + suspended(v 3 ) হয়েছে।",
+   "source": "Sonali Bank Ltd. Officer (Cash) ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0156-348",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "They are said --- a dynamic new play.",
+   "options": [
+    "to have wrote",
+    "to have written",
+    "to have writing",
+    "have written"
+   ],
+   "answer": "to have written",
+   "explanation": "",
+   "source": "ডাক, টেলিযোগাযোগ ও তথ্যপ্রযুক্তি মন্ত্রণালয়ের সহকারী প্রোগ্রামার-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0156-350",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "There were --- reactions after the Bill was passed.",
+   "options": [
+    "a mix",
+    "mix",
+    "mixed",
+    "missed"
+   ],
+   "answer": "mixed",
+   "explanation": "বিলটি পাশ হওয়ার পর মিশ্র পতিক্রিয়া হয়েছিলো এরূপ মিশ্র এর অর্থ হিসেবে mixed উত্তর হয়েছে।",
+   "source": "ঢাঃবিঃ ( D ) ০৪-০৫ , রাঃবিঃ ( D ) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0156-351",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "An inflation rate is only 4 percent --- a big difference to export.",
+   "options": [
+    "make",
+    "making",
+    "are making",
+    "makes"
+   ],
+   "answer": "making",
+   "explanation": "মাত্র ৪% মুদ্রাস্ফীতি ই রপ্তানি ক্ষেত্রে বড় পার্থক্য করছে। এ বাক্যে only 4 percent হলো subject আর is Aux. verb তাই is এর সাথে মিল রেখে making হয়েছে। “is” subject এর আগে বসে বাক্যের অর্থগত জোড় প্রদান করা হয়েছে।",
+   "source": "জাঃকঃকাঃনঃইঃবিঃ ( ঘ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0156-352",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The Harvest moon is the full moon nearest the equinox --- a period of several days when the moon rises after sunset:",
+   "options": [
+    "It brings",
+    "bringing",
+    "for bringing",
+    "brings"
+   ],
+   "answer": "bringing",
+   "explanation": "",
+   "source": "শাহজালাল ইসলামী ব্যাংক (TSO) -১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0157-353",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The Principal had his teachers --- their lessons in advance.",
+   "options": [
+    "planned",
+    "being planned",
+    "plan",
+    "was planning"
+   ],
+   "answer": "plan",
+   "explanation": "",
+   "source": "চঃবিঃ (C ৩ ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0157-355",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "A rolling stone gathers no moss. here ‘rolling’ is used as a/an:",
+   "options": [
+    "noun",
+    "adjective",
+    "adverb",
+    "gerund"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "রাঃবিঃ ( A ১ ) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0157-356",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Mary had John ---- the car. ( মেরী জনকে দ্বারা গাড়ীটি ধোওয়ালো )",
+   "options": [
+    "wash",
+    "would wash",
+    "washed",
+    "to be washed"
+   ],
+   "answer": "wash",
+   "explanation": "",
+   "source": "চঃবিঃ ( C ) ০৬-০৭, ( B) ০৯-১০, ( D ) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0157-357",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "My mother had me --- milk every day.",
+   "options": [
+    "to drink",
+    "drinking",
+    "drink",
+    "drank"
+   ],
+   "answer": "drink",
+   "explanation": "",
+   "source": "সাইফার অফিসার নিয়োগ পরীক্ষা-৯৯ (প্রতিরক্ষা মন্ত্রণালয়)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0157-358",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "How did you make the machine -----? ( মেশিন দিয়ে তুমি কিভাবে কাজ করাবে )",
+   "options": [
+    "for working",
+    "to work",
+    "work",
+    "worked"
+   ],
+   "answer": "work",
+   "explanation": "",
+   "source": "পররাষ্ট্র মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0157-359",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The speaker failed to make the audience --- to him patiently.",
+   "options": [
+    "to listen",
+    "listen",
+    "listened",
+    "listening"
+   ],
+   "answer": "listen",
+   "explanation": "",
+   "source": "১৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৯",
+   "confidence": "high",
+   "bcs": 15
+  },
+  {
+   "id": "expert-ch08-0157-360",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Put the correct form of verb given in bracket. He got his work (to do) on payment.",
+   "options": [
+    "He got his work done on payment.",
+    "He got his work doing on payment.",
+    "He got his work to do on payment.",
+    "none"
+   ],
+   "answer": "He got his work done on payment.",
+   "explanation": "",
+   "source": "ইঃবিঃ ( C ) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0157-361",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "My friend --- yesterday. ( আমার বন্ধু গতকাল তার গাড়ীটি মেরামত করল )",
+   "options": [
+    "got his car repaired",
+    "gets his car repaired",
+    "got his car repair ( মেরামত করা )",
+    "have got his car repaired"
+   ],
+   "answer": "got his car repaired",
+   "explanation": "",
+   "source": "রেলওয়ে সহকারী কমান্ডেন্ট-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch08-0157-362",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The film is really ----------. (ছায়াছবিটি সত্যিই বিরক্তি কর)",
+   "options": [
+    "bore",
+    "boring",
+    "bored",
+    "very bored"
+   ],
+   "answer": "boring",
+   "explanation": "",
+   "source": "বঃবিঃ ( A ) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৪৯",
+   "confidence": "high"
+  }
+ ]
+}

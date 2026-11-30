@@ -1,0 +1,691 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch28",
+ "questions": [
+  {
+   "id": "expert-ch28-0439-01",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "He worked with all sincerity. The underlined phrase is-",
+   "options": [
+    "a noun phrase",
+    "an adjective phrase",
+    "an infinitive phrase",
+    "an adverbial phrase"
+   ],
+   "answer": "an adverbial phrase",
+   "explanation": "",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩১",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-ch28-0439-02",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "To win a prize is my ambition.’ The underlined part is a/an-",
+   "options": [
+    "adjective phrase noun phrase",
+    "noun phrase",
+    "adverb phrase",
+    "conjunctional phrase"
+   ],
+   "answer": "noun phrase",
+   "explanation": "verb এর পূর্বে ব্যবহৃত infinitive phrase কে noun phrase বলা যায়। https://www.facebook.com/expertalim/ মূল আলোচনা দেখুন পরবতীর্ পেজে- এবং Suggestion Topic গুলো বেশি পড়তে হবে- BCS প্রশ্নসমূহ-",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩১",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-ch28-0439-03",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "We were waiting for the bus. The underline part is-",
+   "options": [
+    "a noun phrase",
+    "an infinitive phrase",
+    "a prepositional phrase",
+    "a verb phrase"
+   ],
+   "answer": "a noun phrase",
+   "explanation": "উপরের বাক্যে for the bus মূলত Adverbial Phrase । কিন্তু অপশনে Adverbial Phrase নেই তাই এটিকে Prepositional Phrase বলা যাবে। কারণ Verb এর পরে যেসব Adverbial Phrase, preposition দিয়ে শুরু কিন্তু noun দিয়ে শেষ হয় সেগুলোকে Prepositional Phrase বলা যায়। যেমন: Zarif put the doraemon dills in his toy box. “Please try to think out of the box” We were waiting for the bus. এই বাক্যগুলোতে underlined করা অংশগুলো মূলত Adverbial phrase তবে এদেরকে Prepositional Phrase- ও বলা যাবে। বিশেষ দ্রষ্টব্য: Preposition দিয়ে শুরু আর Preposition দিয়ে শেষ এমন Phrase কেও Prepositional Phrase বলে। যেমন: in front of = সম্মুখে, on account of = জন্যে, ইত্যাদি।",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩১",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch28-0440-01",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "What is the true about a phrase?",
+   "options": [
+    "it expresses a single idea",
+    "it forms a complete sentence",
+    "it is incompatible with a clause",
+    "it is synonymous with a clause"
+   ],
+   "answer": "it expresses a single idea",
+   "explanation": "",
+   "source": "ইঃবিঃ (C) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0440-02",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "A group of words that not make a complete and does not contain a finite verb is-",
+   "options": [
+    "sentence",
+    "phrase",
+    "idiom",
+    "clause"
+   ],
+   "answer": "phrase",
+   "explanation": "",
+   "source": "SAU (B) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0440-03",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "After death the doctor, is",
+   "options": [
+    "a proverb",
+    "a phrase",
+    "an idiom",
+    "a simile"
+   ],
+   "answer": "a phrase",
+   "explanation": "After death the doctor হচ্ছে একটি phrase । কারণ phrase হচ্ছে কোনো finite verb ছাড়া a group of words যা কোনো sentence এর অংশ।",
+   "source": "শিক্ষা, ডাক, স্বাস্থ্য ও অর্থ মন্ত্রণালয়ের প্রশাসনিক ও ব্যক্তিগত কর্মকর্তা ২০১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0440-04",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "‘One fine morning’ is -",
+   "options": [
+    "an idiom",
+    "a phrase",
+    "a clause",
+    "a sentence"
+   ],
+   "answer": "a phrase",
+   "explanation": "",
+   "source": "ইঃবিঃ ( খ) ০৫-০৬, জাঃকঃকাঃনঃইঃবিঃ ( ঘ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0441-06",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "What kind of phrase “A charming girl” is a - একটি সুন্দর/মায়াবিনী বালিকা",
+   "options": [
+    "adverbial phrase",
+    "adjective phrase",
+    "prepositional phrase",
+    "noun phrase"
+   ],
+   "answer": "noun phrase",
+   "explanation": "",
+   "source": "NU (Business) ১০-১১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0441-07",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "What kind of phrase- “Kith and kin” ( আত্নীয়স্বজন)",
+   "options": [
+    "adverbial phrase",
+    "adjective phrase",
+    "prepositional phrase",
+    "noun phrase"
+   ],
+   "answer": "noun phrase",
+   "explanation": "Kith and kin” ( আত্নীয়স্বজন) যা noun এর ন্যায় কাজ করে বিধায় এটি noun phrase; িভ ত্র Infinitive Phrase, ও িড Phrase সর্বমোট ১০ েদখে এর নামেই Phrase এর নামকরণ করা QR ত বিশেষ কথা: Phrase বাক্যের মাঝে, বা ক্যের ােড েক শুরুতে, বাক্যের শেষে, noun/ verb এর আগে ও ি পরে, Preposition এর আগে ও পরে, এরূপ বিভিন্ন ক অবস্থানে বিভিন্ন হতে পারে। parts of speech এর মত ব্যবহার করু ন Noun phrase চেনার ৩টি উপায় লিখুন। Noun এর মতই কাজ করে এবং যেসব জায়গায় parts বসে। অন্যভাবে বলা যায়- যে শব্দগুচ্ছে noun এর প্রাধান্য Noun Phrase এর central Part হলো noun । Complement হিসাবে একগুচ্ছ শব্দ থাকলে তা Noun হয়। যেমন: Bipul is a man of letters. পর একগুচ্ছ শব্দ থাকলে তা Noun phrase । noun phrase হবে।",
+   "source": "চঃবিঃ ০৬-০৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0441-08",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "The cat on the mat is fat. The underlined is-",
+   "options": [
+    "Noun phrase",
+    "Verbal phrase",
+    "Adjective phrase",
+    "Prepositional phrase"
+   ],
+   "answer": "Noun phrase",
+   "explanation": "",
+   "source": "বেসাম. বিমান. কতৃর্. (বিভিন্ন পদ) ২৪ সেপ্টে. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0441-09",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "The underlined phrase is- The man wants something to eat. ( রাঃ বিঃ (A- জোড়) ১৫-১৬) I like singing in the bath.",
+   "options": [
+    "Prepositional Phrase",
+    "adverbial phrase",
+    "adjective",
+    "noun phrase"
+   ],
+   "answer": "noun phrase",
+   "explanation": "বাক্যের main verb “want” এর পর “something to eat” একটি phrase যা object এর অবস্থানে আছে বিধায় এটি noun phrase ।",
+   "source": "যঃবিঃপ্রঃবিঃ (D) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0442-10",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "The central part of a noun phrase is mainly a---.",
+   "options": [
+    "Pronoun",
+    "Adjective",
+    "Noun",
+    "Adverb"
+   ],
+   "answer": "Noun",
+   "explanation": "",
+   "source": "প্রতিরক্ষা মন্ত্রণালয়ের সিভিলিয়ান স্টাফ অফিসার-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0442-12",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "He is an eyesore to me. ( সে আমার চক্ষুশূল) এই ব্যাক্যে an eyesore শব্দটি কোন phrase?",
+   "options": [
+    "prepositional phrase",
+    "adjective phrase",
+    "adverbial phrase",
+    "noun phrase"
+   ],
+   "answer": "noun phrase",
+   "explanation": "",
+   "source": "থানা শিক্ষা অফিসার-৯৯, BDS ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0442-13",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "Sheikh Hasina, the prime minister of Bangladesh, is considered one of the most powerful women in the world. The underlined part is-",
+   "options": [
+    "a noun phrase",
+    "an adjective phrase",
+    "an adverbial phrase",
+    "an infinitive phrase"
+   ],
+   "answer": "a noun phrase",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবি: (জি) সেট-সি , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0442-15",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "To ride well requires practice . ( ভাল চালাতে অভ্যাসের প্রয়োজন)",
+   "options": [
+    "adjective phrase",
+    "adverbial phrase",
+    "noun phrase",
+    "conj. phrase"
+   ],
+   "answer": "noun phrase",
+   "explanation": "এরা মূলত Infinite phrase তবে বাক্যে subject হিসাবে/ অবস্থানগত কারণে noun phrase বলা হয়। তাই option গুলোতে noun phrase না থাকলে infinitive phrase উত্তর করা যাবে। [বি.দ্র. সময় লাগলেও বুঝে বুঝে পড়–ন] িভ phrase এর অন্তর্গত? ও িড বাক্যে noun/subject/object এর কাজ করলে তাকে েদখে adverbial phrase লক্ষ্য রাখবেন: বলে। যেমন: to+ verb--- We eat to live. যুক্ত কোন QR ত কে নির্দেশ করেছে বিধায় এটি noun/subject/object হতে পারে। এর কাজ adverbial phrase] করলে ক ােড ি েক করু noun phrase ও বলা যায়। ন",
+   "source": "রাঃবিঃ ০৯-১০ , জঃবিঃ (A) ১১-১২, রাঃবিঃ ( D -বাণিজ্য) ১৬-১৭, জাঃকঃকাঃনঃইঃবিঃ ( D ) ১৮-১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0442-17",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "Qualifying in the admission test is not easy. The underlined phrase means-",
+   "options": [
+    "Gerund phrase",
+    "Verbal phrase",
+    "Adjective phrase",
+    "Conj. phrase"
+   ],
+   "answer": "Gerund phrase",
+   "explanation": "",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0443-19",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "A woman with a veil ( ঘোমটা ) over her body approached the doctor. The underlined phrase is-",
+   "options": [
+    "A Verbal phrase",
+    "An Adverbial phrase",
+    "An Adjective phrase",
+    "Prepositional phrase"
+   ],
+   "answer": "An Adjective phrase",
+   "explanation": "",
+   "source": "ঢাঃবিঃ ( C ) ০০-০১, রাঃবিঃ ( A ৫ ) ১২-১৩, কুঃবিঃ ( B ) ১৩-১৪, হুবহু কমন প্রশ্ন: FBSTA-২০১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0443-20",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "Hasan is a man of letters . ( হাসান একজন জ্ঞানী লোক )",
+   "options": [
+    "adjective phrase",
+    "adverbial phrase",
+    "verbal phrase",
+    "prepositional phrase"
+   ],
+   "answer": "adjective phrase",
+   "explanation": "যেহেতু বাক্যে glad (adj.) এর পরে বসে “ to know your success ” phrase টি glad কে modify/ বিশেষায়িত করেছে বিধায় এটি post modifier of an adjective । এটি মূলত adverbial phrase । িভ adjective এর কাজ ও িড বসে, সেসব জায়গায় Adj. েদখে এর প্রাধান্য/ফোকাসটাই বেশি থাকে QR ত phrase যখন উক্ত noun কে qualify করে , অর্থাৎ Noun ােড েক বলে। ি কঠিন সমস্যায় পতিত লোকটি আমার কাছে এসেছিল) ক যুক্ত Phrase উক্ত adjective noun কে নির্দেশ করলে সেটি phrase । participle/ করু ন উক্ত noun কে qualify করে , অর্থাৎ Noun এর দোষ, গুণ, বলে। যেমন: There is no hard & fast rule in film টি rule(noun) এর অবস্থা বোঝাচ্ছে। Adjective phrase হবে। ব্যাখ্যা: বাক্যে of letters ( জ্ঞানী ) দ্বারা a man (noun) কে qualify করেছে বিধায় এটি adj. phrase",
+   "source": "স্বরাষ্ট্র মন্ত্রণা. অধিনে পাসপোর্ট ও ইমিগ্রেশন অধি. সহকারী পরিচালক-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0443-21",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "‘The book on the table in mine. Here ‘on the table’ functions like-",
+   "options": [
+    "a noun clause phrase",
+    "an adjective phrase",
+    "an adverbial phrase",
+    "a prepositional phrase"
+   ],
+   "answer": "an adjective phrase",
+   "explanation": "",
+   "source": "খুঃবিঃ (A) ০৭-০৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0444-23",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "Everything that he did was open and above board. The phrase is-",
+   "options": [
+    "prepositional phrase",
+    "noun phrase",
+    "adverbial phrase",
+    "adjective phrase"
+   ],
+   "answer": "adjective phrase",
+   "explanation": "be verb ( was ) এর পর and দ্বারা দুটি Adjective যুক্ত করা আছে। তাই open একটি adjective word আর above board একটি Adjective phrase;",
+   "source": "ইঃবিঃ ( B ) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0444-27",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "The Underlined Parts are- The people in the room stood up to greet him. The cargo on the ship was unloaded. The girl with long hair is my cousin.",
+   "options": [
+    "prepositional phrase",
+    "noun phrase",
+    "adverbial phrase",
+    "adjective phrase"
+   ],
+   "answer": "adjective phrase",
+   "explanation": "",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0444-28",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "The Underlined Parts are- The book borrowed from the library is lost. ( গ্রন্থাগার থেকে ধার নেওয়া বইটি হারিয়ে গেছে ) The girl in green is my cousin.",
+   "options": [
+    "prepositional phrase",
+    "noun phrase",
+    "adverbial phrase",
+    "adjective phrase"
+   ],
+   "answer": "adjective phrase",
+   "explanation": "",
+   "source": "",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0445-29",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "Loudly knocking at the door, he demanded admission . (থানা শিক্ষা অফিসার-৯৯)",
+   "options": [
+    "conjunctional phrase",
+    "interjectional phrase",
+    "adverbial phrase",
+    "participle phrase"
+   ],
+   "answer": "participle phrase",
+   "explanation": "( উচ্চস্বরে, দরজায় ঠক্ ঠক্ করা লোকটি প্রবেশাধিকার চেয়েছিল) এখানে লোকটি = সে। দেখুন - বাক্যে knocking at the door দ্বারা he এর অবস্থা প্রকাশ করছে বিধায় এটি adjective/participle phrase;",
+   "source": "পাঃবিঃপ্রঃবিঃ (C) ১৭-১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0445-31",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "“We look for the brilliant students” What kind of phrase is “look for” ( খেঁাজা )",
+   "options": [
+    "adjective phrase",
+    "verbal phrase",
+    "adverbial phrase",
+    "noun phrase"
+   ],
+   "answer": "verbal phrase",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৮-০৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0445-30",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "I have a boat made of wood. The underlined phrase is ---",
+   "options": [
+    "an adverbial phrase",
+    "perfect participle phrase",
+    "present participle phrase",
+    "past participle phrase"
+   ],
+   "answer": "past participle phrase",
+   "explanation": "",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী র্শিক্ষক (২য় ধাপ) -১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0445-32",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "Do on your shirt. It is an/a --- phrase. ( তোমার শার্ট পরিধান করো )",
+   "options": [
+    "noun",
+    "prepositional",
+    "adverbial",
+    "verbal"
+   ],
+   "answer": "verbal",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (F -অবাণিজ্য) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0446-33",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "He worked with all sincerity. The underlined phrase is-",
+   "options": [
+    "a noun phrase",
+    "an adjective phrase",
+    "an infinitive phrase",
+    "an adverbial phrase"
+   ],
+   "answer": "an adverbial phrase",
+   "explanation": "",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৮",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-ch28-0446-35",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "They rested at sunset. Here “at sunset” They love each other heart and soul. They arrived home safe and sound. He is out and out a gentleman. ( সে পুরোপুরি একজন ভদ্রলোক )",
+   "options": [
+    "noun phrase",
+    "adverbial phrase",
+    "prepositional phrase",
+    "adjective phrase"
+   ],
+   "answer": "adverbial phrase",
+   "explanation": "",
+   "source": "ইঃবিঃ (G-Law) ০৪-০৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0446-36",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "Our class begins in November/ in January . (কখন?) ( আমাদের ক্লাস শুরু হয় নভেম্বরে / জানুয়ারীতে ) (জঃবিঃ (D) ১১-১২, জঃবিঃ (D) ১১-১২ ) He lives in the suburb ( সাবার্ব ) of Dhaka. ( সে ঢাকার উপশহরে বাস করে)",
+   "options": [
+    "adjective phrase",
+    "relative phrase",
+    "adverbial phrase",
+    "subordinating phrase"
+   ],
+   "answer": "adverbial phrase",
+   "explanation": "",
+   "source": "বিভিন্ন মন্ত্রণালয়ের ব্যক্তিগত কর্মকতার্-১৮, জঃবিঃ ( D) ১০-১১ , রাঃবিঃ (B) ১০-১১, ইঃবিঃ (G) ১৬-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0446-37",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "He is in the room. (where) ( সে ঘরের মধ্যে ) (রাঃবিঃ (B-Law) ১২-১৩, ইঃবিঃ ( G ) ১৬-১৭) The elm tree has been standing in front of our house for 30 year.",
+   "options": [
+    "Prepositional clause",
+    "adverbial adjunct/phrase ( elm( এ্যল্ম্-দেবদারু বৃক্ষ ))",
+    "Adjective complement",
+    "object complement"
+   ],
+   "answer": "adverbial adjunct/phrase ( elm( এ্যল্ম্-দেবদারু বৃক্ষ ))",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0446-38",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "Last week he received the amount . (কখন?) ( সে গতসপ্তাহে টাকা নিয়েছিল ) (রাঃবিঃ (B-Law) ১২-১৩) We must buy the tickets next week.",
+   "options": [
+    "object",
+    "noun",
+    "adverbial",
+    "complement"
+   ],
+   "answer": "adverbial",
+   "explanation": "",
+   "source": "আইন, বিচার ও সংসদ মন্ত্রণালয়ের সাব-রেজিস্ট্রার-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0447-39",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "The underlined words make -- He waited in front of the house . (রাঃবিঃ ( A 1 ) ১৭ -১৮) He was absent on account of his illness. (ইঃবিঃ ১০-১১) He stood in front of me . ( সে আমার সামনে দঁাড়াল )",
+   "options": [
+    "conjunctional phrase",
+    "adjective phrase",
+    "adverbial phrase",
+    "prepositional phrase"
+   ],
+   "answer": "prepositional phrase",
+   "explanation": "",
+   "source": "রাঃবিঃ ০৯-১০, স্বরাষ্ট্র মন্ত্রণালয়ের সহকারী পরিচালক (মাদক) ও কারা তত্ত্বাবধায়ক-০৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0447-40",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "The underlined parts are- The college stands by the side of the river. (ইঃবিঃ (H) ১৭-১৮) The beggar in front of the gate looked very hungry.",
+   "options": [
+    "prepositional phrase",
+    "adverbial phrase",
+    "adjective phrase",
+    "verbal phrase"
+   ],
+   "answer": "prepositional phrase",
+   "explanation": "",
+   "source": "রাঃবিঃ (a) ১৯-২০ , Group - ১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0447-41",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "The underlined parts are- I supported him for the sake of friendship ( বন্ধুত্বের জন্য আমি তাকে সমর্থন করলাম ) (ইঃবিঃ ১০-১১) Novera Ahmed went to London in order to study Sculpture.",
+   "options": [
+    "conjunctional phrase",
+    "adjective phrase",
+    "adverbial phrase",
+    "prepositional phrase"
+   ],
+   "answer": "prepositional phrase",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (জি) সেট-সি , ১৯-২০",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0447-42",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "Which of the following sentences has prepositional phrase?",
+   "options": [
+    "To walk in the morning is a good exercise. ( সকালে হঁাটা স্বাস্থ্যের জন্য ভালো)",
+    "Lenin was a leader second to none. ( লেলিন নেতৃত্বে অদ্বিতীয় ছিলেন)",
+    "Mother asked Runa to iron the dried clothes. ( মা রুনাকে শুখানো কাপড়গুলো ইস্ত্রি করতে বললেন )",
+    "He worked in the teeth of all dangers. ( সে সকল বিপদ মোকাবেলা করে কাজ করলো)"
+   ],
+   "answer": "He worked in the teeth of all dangers. ( সে সকল বিপদ মোকাবেলা করে কাজ করলো)",
+   "explanation": "",
+   "source": "রাঃবিঃ (BSC) ১৩-১৪",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0448-43",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "We were waiting for the bus. The underline part is-",
+   "options": [
+    "a noun phrase",
+    "an infinitive phrase",
+    "a prepositional phrase",
+    "a verb phrase"
+   ],
+   "answer": "a prepositional phrase",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৪০",
+   "confidence": "high",
+   "bcs": 28
+  },
+  {
+   "id": "expert-ch28-0448-47",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "Identify the underlined phrase; I drank water as much as I could. (ইঃবিঃ ১০-১১) Fahim as well as his friends has decided to leave London.",
+   "options": [
+    "conjunction phrase",
+    "adjective phrase",
+    "prepositional phrase",
+    "adverbial phrase"
+   ],
+   "answer": "conjunction phrase",
+   "explanation": "",
+   "source": "কারা তত্ত্বাবধায়ক (স্বরাষ্ট্র মন্ত্রণালয়-১০)",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0448-44",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "Apu is the boy by the biggest bike. Identify prepositional phrase:",
+   "options": [
+    "the",
+    "boy",
+    "apu",
+    "is"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "রাঃবিঃ (D- বানিজ্য) ১২-১৩",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0448-46",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "The underlined part is “Please try to think out of the box” - (কুঃবিঃ (B) ১৯-২০) We played against a strong team. What kind of phrase?",
+   "options": [
+    "Prepositional phrase",
+    "Adjective phrase",
+    "Verb phrase",
+    "Conjunctional phrase"
+   ],
+   "answer": "Prepositional phrase",
+   "explanation": "",
+   "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (F) ১৪-১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-ch28-0448-48",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "The officer was injured , or rather ruined altogether , by the failure of the bank. ‘or rather’ in the sentence is---",
+   "options": [
+    "conjunction phrase",
+    "adjective phrase",
+    "prepositional phrase",
+    "adverbial phrase"
+   ],
+   "answer": "conjunction phrase",
+   "explanation": "",
+   "source": "ইঃবিঃ (B) ১৫-১৬",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৪০",
+   "confidence": "high"
+  }
+ ]
+}
