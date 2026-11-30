@@ -2,6 +2,12 @@ package com.maruf.bcsprostuti.plan
 
 import androidx.room.withTransaction
 import com.maruf.bcsprostuti.content.ConfigRepository
+import com.maruf.bcsprostuti.content.RoutinePlan
+import com.maruf.bcsprostuti.content.RoutineRepository
+import com.maruf.bcsprostuti.data.TrackState
+import com.maruf.bcsprostuti.mistakes.Srs
+import com.maruf.bcsprostuti.settings.Knobs
+import java.time.Instant
 import com.maruf.bcsprostuti.core.DayClock
 import com.maruf.bcsprostuti.data.AppDatabase
 import com.maruf.bcsprostuti.data.DayPlan
@@ -22,6 +28,7 @@ class PlanRepository(
     private val configRepo: ConfigRepository,
     private val settings: SettingsRepository,
     private val clock: DayClock,
+    private val routines: RoutineRepository,
 ) {
     private val mutex = Mutex()
     private val tasks get() = db.tasks()
@@ -66,7 +73,6 @@ class PlanRepository(
         val knobs = settings.current()
         val cfg = configRepo.config.value
         val c = db.content()
-        val openKeys = tasks.openParents().map { it.trackKey }.toSet()
         val tracks = db.tracks().all().associateBy { it.trackKey }
 
         val vocab = c.vocabIndex()
@@ -85,12 +91,31 @@ class PlanRepository(
         val chapters = c.bookChapters().groupBy { it.subjectId }
             .mapValues { (_, list) -> list.map { ChapterRef(it.id, it.title, it.pageStart, it.pageEnd) } }
 
+        val routine = activeRoutine(knobs, today, tracks)
+        val mode = routine?.let { "routine:${it.doc.id}@${knobs.routineStart}" } ?: MODE_ROTATION
+        val prevMode = kv.get(KEY_MODE)?.value ?: MODE_ROTATION
+        var trackMap = tracks
+        if (prevMode != mode) {
+            // Leaving a mode: retire its open tasks so they don't haunt the বকেয়া list forever.
+            tasks.archiveOpen(if (prevMode == MODE_ROTATION) TaskType.ROTATION_TYPES else TaskType.ROUTINE_TYPES)
+            if (routine != null) {
+                // (Re)starting a routine: every slot begins at Day 1.
+                val reset = RoutinePlan.SLOTS.map { TrackState(Tracks.routine(it)) }
+                db.tracks().upsertAll(reset)
+                trackMap = tracks + reset.associateBy { it.trackKey }
+            }
+            kv.put(KvEntry(KEY_MODE, mode))
+        }
+        val openNow = tasks.openParents().map { it.trackKey }.toSet()
+        val now = Instant.ofEpochMilli(clock.millis())
+        val due = db.mistakes().all().count { it.options.isNotEmpty() && Srs.isDue(it, now) }
+
         val out = PlanEngine.plan(
             PlanInput(
-                today = today, knobs = knobs, config = cfg, openTrackKeys = openKeys, tracks = tracks,
+                today = today, knobs = knobs, config = cfg, openTrackKeys = openNow, tracks = trackMap,
                 vocabRealIds = real, vocabSampleIds = sample, vocabWords = vocab.associate { it.id to it.word },
                 vocabReviewOrder = reviewOrder, memoItems = memo, chapters = chapters,
-                catchUp = false,
+                catchUp = false, routine = routine, dueMistakes = due,
             ),
         )
         insertPlanned(today, out.tasks, startOrder = 0)
@@ -127,6 +152,32 @@ class PlanRepository(
                 ),
             )
         }
+    }
+
+    /** The routine to follow today, or null (no routine set, not started yet, unknown id, or every slot finished). */
+    private suspend fun activeRoutine(k: Knobs, today: Long, tracks: Map<String, TrackState>): RoutinePlan? {
+        val start = k.routineStartDay() ?: return null
+        if (today < start) return null
+        val plan = routines.get(k.routineId) ?: return null
+        val mode = "routine:${plan.doc.id}@${k.routineStart}"
+        if (kv.get(KEY_ROUTINE_DONE)?.value == mode) return null
+        val fresh = (kv.get(KEY_MODE)?.value ?: MODE_ROTATION) != mode
+        if (!fresh && RoutinePlan.SLOTS.all { (tracks[Tracks.routine(it)]?.cursor ?: 0) >= plan.size }) {
+            kv.put(KvEntry(KEY_ROUTINE_DONE, mode)) // finished: back to the rotation, never auto-restart
+            return null
+        }
+        return plan
+    }
+
+    /** "সপ্তাহ ৩ · Day ৫" style position of the main slot, for the আজ header. */
+    suspend fun routinePosition(): Pair<RoutinePlan, Int>? {
+        val k = settings.current()
+        val mode = kv.get(KEY_MODE)?.value ?: return null
+        if (!mode.startsWith("routine:")) return null
+        val plan = routines.get(k.routineId) ?: return null
+        val open = tasks.openForTrack(Tracks.routine(RoutinePlan.SLOT_MAIN))
+        val idx = open?.cursorValue ?: (db.tracks().get(Tracks.routine(RoutinePlan.SLOT_MAIN))?.cursor ?: 0)
+        return plan to idx.coerceIn(0, plan.size - 1)
     }
 
     // ---------------- Ticking ----------------
@@ -260,6 +311,9 @@ class PlanRepository(
 
     companion object {
         const val KEY_LAST_PLANNED = "plan.lastPlannedDay"
+        const val KEY_MODE = "plan.mode"
+        const val KEY_ROUTINE_DONE = "plan.routineFinished"
+        const val MODE_ROTATION = "rotation"
         const val KEY_CLOSEOUT_DAY = "plan.closeOutDay"
         const val KEY_LOAD_DISMISSED_UNTIL = "plan.loadSuggestionDismissedUntil"
 

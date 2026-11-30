@@ -1,21 +1,142 @@
 package com.maruf.bcsprostuti.exam
 
-import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.Button
+import androidx.compose.material3.FilledTonalButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import com.maruf.bcsprostuti.ui.components.EmptyState
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.viewModelScope
+import com.maruf.bcsprostuti.AppContainer
+import com.maruf.bcsprostuti.core.Bn
+import com.maruf.bcsprostuti.data.ExamAttempt
+import com.maruf.bcsprostuti.data.TaskEntity
+import com.maruf.bcsprostuti.plan.Tracks
+import com.maruf.bcsprostuti.ui.components.LineChart
 import com.maruf.bcsprostuti.ui.components.ScreenHeader
+import com.maruf.bcsprostuti.ui.components.StitchCard
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.stateIn
+import java.time.DayOfWeek
+import java.time.Instant
+import java.time.LocalDate
+import java.time.temporal.TemporalAdjusters
 
-/** Phase 3: topic exams, grammar tests from previous BCS questions, period exams, chapter exams, history. */
+data class ExamUi(
+    val openWeekly: TaskEntity?,
+    val nextWeekly: LocalDate,
+    val counts: List<Pair<String, Int>>,
+    val attempts: List<ExamAttempt>,
+)
+
+class ExamViewModel(private val c: AppContainer) : ViewModel() {
+    val ui: StateFlow<ExamUi?> = combine(
+        c.db.content().observeQuestionCounts(),
+        c.db.exams().observeFinished(),
+        c.settings.knobs,
+        c.db.dayPlans().observeAll(),
+    ) { counts, attempts, k, _ ->
+        val today = LocalDate.ofEpochDay(c.plan.today())
+        val examDay = DayOfWeek.of(k.weeklyExamDay)
+        ExamUi(
+            openWeekly = c.db.tasks().openForTrack(Tracks.WEEKLY_EXAM),
+            nextWeekly = today.with(TemporalAdjusters.nextOrSame(examDay)),
+            counts = c.config.config.value.subjects.map { s -> s.name to (counts.firstOrNull { it.key == s.name }?.n ?: 0) },
+            attempts = attempts,
+        )
+    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+}
+
 @Composable
-fun ExamScreen() {
-    Column(Modifier.fillMaxSize()) {
-        ScreenHeader("পরীক্ষা")
-        EmptyState(
-            "পরীক্ষা ফেজ ৩-এ আসছে",
-            "এখন মুখস্থ টাস্কের ভেতরে \"নিজেকে যাচাই: উত্তর লুকান\" দিয়ে অনুশীলন করুন। " +
-                "প্রশ্নব্যাংক যোগ হলে এখানে টপিক, গ্রামার, সাহিত্য ও অধ্যায়ের পরীক্ষা আর ফলাফলের ইতিহাস থাকবে।",
+fun ExamScreen(vm: ExamViewModel, onStartQuiz: (mode: String, taskId: Long, subject: String?) -> Unit) {
+    val state by vm.ui.collectAsStateWithLifecycle()
+    val ui = state ?: return
+    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 32.dp)) {
+        item { ScreenHeader("পরীক্ষা", "প্রতি শুক্রবার রাতে সাপ্তাহিক পরীক্ষা") }
+        item {
+            StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                Text("সাপ্তাহিক পরীক্ষা", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+                if (ui.openWeekly != null) {
+                    Text("এই সপ্তাহে যা পড়েছেন তা থেকে প্রশ্ন · প্রতি ভুলে −০.৫", style = MaterialTheme.typography.bodyMedium)
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
+                        Button(onClick = { onStartQuiz(QuizMode.WEEKLY, ui.openWeekly.id, null) }) { Text("এখন পরীক্ষা দিন") }
+                    }
+                } else {
+                    Text("পরের পরীক্ষা: ${Bn.dateWithDay(ui.nextWeekly)}", style = MaterialTheme.typography.bodyMedium)
+                    Text(
+                        "শুক্রবার আজকের তালিকায় 'সাপ্তাহিক পরীক্ষা' টাস্ক আসবে।",
+                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+        }
+        if (ui.attempts.isNotEmpty()) {
+            item {
+                StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                    Text("স্কোরের রেখা", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
+                    val pts = ui.attempts.takeLast(20)
+                    LineChart(
+                        values = pts.map { if (it.total == 0) 0f else (it.score.toFloat() / it.total * 100f).coerceAtLeast(0f) },
+                        labels = pts.map { Bn.dateShort(Instant.ofEpochMilli(it.startedAt).atZone(java.time.ZoneId.systemDefault()).toLocalDate()) },
+                        modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
+                    )
+                }
+            }
+        }
+        item {
+            Text("প্রশ্নব্যাংক থেকে অনুশীলন", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(start = 24.dp, top = 16.dp, bottom = 4.dp))
+        }
+        items(ui.counts) { (name, n) ->
+            Row(
+                Modifier.fillMaxWidth().heightIn(min = 52.dp).padding(horizontal = 24.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Text(name, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+                Text("${Bn.num(n)}টি", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Spacer(Modifier.size(8.dp))
+                FilledTonalButton(onClick = { onStartQuiz(QuizMode.PRACTICE, 0, name) }, enabled = n > 0) { Text("অনুশীলন") }
+            }
+        }
+        if (ui.attempts.isNotEmpty()) {
+            item { Text("আগের পরীক্ষাগুলো", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(start = 24.dp, top = 16.dp, bottom = 4.dp)) }
+            items(ui.attempts.reversed().take(30), key = { it.id }) { a ->
+                Row(Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 6.dp)) {
+                    Column2(a)
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun Column2(a: ExamAttempt) {
+    androidx.compose.foundation.layout.Column(Modifier.fillMaxWidth()) {
+        Text(
+            "${QuizMode.label(a.kind)} · ${Bn.date(Instant.ofEpochMilli(a.startedAt).atZone(java.time.ZoneId.systemDefault()).toLocalDate())}",
+            style = MaterialTheme.typography.titleSmall,
+        )
+        val net = if (a.score == a.score.toLong().toDouble()) a.score.toLong().toString() else "%.1f".format(java.util.Locale.ROOT, a.score)
+        Text(
+            "${Bn.digits(net)}/${Bn.num(a.total)} · সঠিক ${Bn.num(a.correct)} · ভুল ${Bn.num(a.wrong)} · বাদ ${Bn.num(a.skipped)}",
+            style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
     }
 }

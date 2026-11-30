@@ -48,7 +48,12 @@ import com.maruf.bcsprostuti.AppContainer
 import com.maruf.bcsprostuti.BuildConfig
 import com.maruf.bcsprostuti.core.Bn
 import com.maruf.bcsprostuti.exam.ExamScreen
+import com.maruf.bcsprostuti.exam.ExamViewModel
+import com.maruf.bcsprostuti.exam.QuizMode
+import com.maruf.bcsprostuti.exam.QuizScreen
+import com.maruf.bcsprostuti.exam.QuizViewModel
 import com.maruf.bcsprostuti.mistakes.MistakeScreen
+import com.maruf.bcsprostuti.mistakes.MistakeViewModel
 import com.maruf.bcsprostuti.settings.SettingsScreen
 import com.maruf.bcsprostuti.settings.SettingsViewModel
 import com.maruf.bcsprostuti.settings.SetupChecklist
@@ -135,10 +140,32 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
             composable("task/{id}", arguments = listOf(navArgument("id") { type = NavType.LongType })) { e ->
                 val id = e.arguments?.getLong("id") ?: 0L
                 val vm: TaskDetailViewModel = viewModel(factory = viewModelFactory { initializer { TaskDetailViewModel(c, id) } })
-                TaskDetailScreen(vm, onBack = { nav.popBackStack() })
+                TaskDetailScreen(vm, onBack = { nav.popBackStack() }, onStartQuiz = { mode, taskId -> nav.navigate("quiz/$mode?taskId=$taskId") })
             }
-            composable("exams") { ExamScreen() }
-            composable("mistakes") { MistakeScreen() }
+            composable("exams") {
+                val vm: ExamViewModel = viewModel(factory = viewModelFactory { initializer { ExamViewModel(c) } })
+                ExamScreen(vm, onStartQuiz = { mode, taskId, subject ->
+                    nav.navigate("quiz/$mode?taskId=$taskId&subject=${android.net.Uri.encode(subject ?: "")}")
+                })
+            }
+            composable("mistakes") {
+                val vm: MistakeViewModel = viewModel(factory = viewModelFactory { initializer { MistakeViewModel(c) } })
+                MistakeScreen(vm, onStartReview = { taskId -> nav.navigate("quiz/${QuizMode.REVIEW}?taskId=$taskId") })
+            }
+            composable(
+                "quiz/{mode}?taskId={taskId}&subject={subject}",
+                arguments = listOf(
+                    navArgument("mode") { type = NavType.StringType },
+                    navArgument("taskId") { type = NavType.LongType; defaultValue = 0L },
+                    navArgument("subject") { type = NavType.StringType; defaultValue = "" },
+                ),
+            ) { e ->
+                val mode = e.arguments?.getString("mode") ?: QuizMode.PRACTICE
+                val taskId = e.arguments?.getLong("taskId") ?: 0L
+                val subject = e.arguments?.getString("subject")?.takeIf { it.isNotBlank() }
+                val vm: QuizViewModel = viewModel(factory = viewModelFactory { initializer { QuizViewModel(c, mode, taskId, subject) } })
+                QuizScreen(vm, onBack = { nav.popBackStack() })
+            }
             composable("progress") {
                 val vm: ProgressViewModel = viewModel(factory = viewModelFactory { initializer { ProgressViewModel(c) } })
                 ProgressScreen(vm)

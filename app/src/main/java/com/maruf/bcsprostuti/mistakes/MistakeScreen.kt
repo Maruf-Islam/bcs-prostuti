@@ -1,21 +1,206 @@
 package com.maruf.bcsprostuti.mistakes
 
+import android.net.Uri
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.Button
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.viewModelScope
+import com.maruf.bcsprostuti.AppContainer
+import com.maruf.bcsprostuti.core.Bn
+import com.maruf.bcsprostuti.data.MistakeItem
+import com.maruf.bcsprostuti.plan.Tracks
+import com.maruf.bcsprostuti.tasks.StatusPill
 import com.maruf.bcsprostuti.ui.components.EmptyState
 import com.maruf.bcsprostuti.ui.components.ScreenHeader
+import com.maruf.bcsprostuti.ui.components.StitchCard
+import com.maruf.bcsprostuti.ui.theme.BcsTheme
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
+import java.time.Instant
 
-/** Phase 4: mistake bank (web-artifact compatible import/export, SRS [1,1,3,7,21]) + 24 hourly MCQs. */
-@Composable
-fun MistakeScreen() {
-    Column(Modifier.fillMaxSize()) {
-        ScreenHeader("ভুল প্রশ্ন ব্যাংক")
-        EmptyState(
-            "ভুল প্রশ্ন ব্যাংক ফেজ ৪-এ আসছে",
-            "আপনার ওয়েব ভুল প্রশ্ন ব্যাংকের JSON এখানে ইমপোর্ট হবে (নতুন / রিভিশন চলছে / আয়ত্তে), " +
-                "আর দিনে ২৪টি MCQ নোটিফিকেশন আগের ভুলগুলো বেশি করে ফিরিয়ে আনবে।",
+data class MistakeUi(
+    val all: List<MistakeItem>,
+    val shown: List<MistakeItem>,
+    val subjects: List<Pair<String, Int>>,
+    val filter: String?,
+    val due: Int,
+    val mastered: Int,
+    val fresh: Int,
+    val reviewTaskId: Long,
+)
+
+/** Export file: same shape as the web mistake bank's export, so the two stay interchangeable. */
+@Serializable
+data class MistakeExport(val app: String = "bcs-prostuti", val version: Int = 1, val exportedAt: String, val questions: List<MistakeExportItem>)
+
+@Serializable
+data class MistakeExportItem(
+    val question: String, val options: List<String>, val answer: String, val myAnswer: String, val explanation: String,
+    val subject: String, val topic: String, val source: String, val answerSource: String, val addedAt: String,
+    val streak: Int, val reviews: Int, val wrongCount: Int, val lastReviewed: String?,
+)
+
+class MistakeViewModel(private val c: AppContainer) : ViewModel() {
+    private val filter = MutableStateFlow<String?>(null)
+    val message = MutableStateFlow<String?>(null)
+
+    val ui: StateFlow<MistakeUi?> = combine(c.db.mistakes().observeAll(), filter, c.db.dayPlans().observeAll()) { all, f, _ ->
+        val now = Instant.ofEpochMilli(c.clock.millis())
+        val sorted = all.sortedWith(compareByDescending<MistakeItem> { Srs.isDue(it, now) }.thenByDescending { it.wrongCount }.thenByDescending { it.addedAt })
+        MistakeUi(
+            all = sorted,
+            shown = if (f == null) sorted else sorted.filter { it.subject == f },
+            subjects = sorted.groupingBy { it.subject }.eachCount().toList().sortedByDescending { it.second },
+            filter = f,
+            due = all.count { it.options.size >= 2 && Srs.isDue(it, now) },
+            mastered = all.count { Srs.status(it) == Srs.STATUS_MASTERED },
+            fresh = all.count { Srs.status(it) == Srs.STATUS_NEW },
+            reviewTaskId = c.db.tasks().openForTrack(Tracks.REVIEW)?.id ?: 0L,
         )
+    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+
+    fun setFilter(s: String?) { filter.value = s }
+
+    fun import(uri: Uri) {
+        viewModelScope.launch(Dispatchers.IO) {
+            message.value = runCatching {
+                val text = c.app.contentResolver.openInputStream(uri)!!.bufferedReader().use { it.readText() }
+                val r = c.importer.importText("mistakes.json", text)
+                "ইমপোর্ট: ${r.summary}" + if (r.problems.isNotEmpty()) " · সমস্যা ${Bn.num(r.problems.size)}টি" else ""
+            }.getOrElse { "ইমপোর্ট ব্যর্থ: ${it.message}" }
+        }
+    }
+
+    fun export(uri: Uri) {
+        viewModelScope.launch(Dispatchers.IO) {
+            message.value = runCatching {
+                val items = c.db.mistakes().all().map {
+                    MistakeExportItem(it.question, it.options, it.answer, it.myAnswer, it.explanation, it.subject, it.topic, it.source,
+                        it.answerSource, it.addedAt, it.streak, it.reviews, it.wrongCount, it.lastReviewed)
+                }
+                val json = Json { prettyPrint = true; encodeDefaults = true }
+                val text = json.encodeToString(MistakeExport.serializer(), MistakeExport(exportedAt = Instant.now().toString(), questions = items))
+                c.app.contentResolver.openOutputStream(uri, "wt")!!.bufferedWriter().use { it.write(text) }
+                "এক্সপোর্ট হয়েছে: ${Bn.num(items.size)}টি প্রশ্ন"
+            }.getOrElse { "এক্সপোর্ট ব্যর্থ: ${it.message}" }
+        }
     }
 }
+
+@Composable
+fun MistakeScreen(vm: MistakeViewModel, onStartReview: (taskId: Long) -> Unit) {
+    val state by vm.ui.collectAsStateWithLifecycle()
+    val msg by vm.message.collectAsStateWithLifecycle()
+    val snackbar = remember { SnackbarHostState() }
+    LaunchedEffect(msg) { msg?.let { snackbar.showSnackbar(it); vm.message.value = null } }
+    val importer = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { it?.let(vm::import) }
+    val exporter = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { it?.let(vm::export) }
+    var expanded by remember { mutableStateOf<String?>(null) }
+    val ui = state ?: return
+
+    Box(Modifier.fillMaxSize()) {
+        LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 40.dp)) {
+            item { ScreenHeader("ভুল প্রশ্ন ব্যাংক", "${Bn.num(ui.all.size)}টি প্রশ্ন") }
+            item {
+                StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                    Text(
+                        "আজ রিভিশন: ${Bn.num(ui.due)} · নতুন ${Bn.num(ui.fresh)} · আয়ত্তে ${Bn.num(ui.mastered)}",
+                        style = MaterialTheme.typography.titleMedium,
+                    )
+                    Text(
+                        "ঠিক হলে পরের রিভিশন পিছিয়ে যায় (১, ১, ৩, ৭, ২১ দিন); টানা ৩ বার ঠিক হলে 'আয়ত্তে'।",
+                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Button(onClick = { onStartReview(ui.reviewTaskId) }, enabled = ui.due > 0) { Text("রিভিশন শুরু") }
+                        OutlinedButton(onClick = { importer.launch(arrayOf("application/json", "*/*")) }) { Text("ইমপোর্ট") }
+                        OutlinedButton(onClick = { exporter.launch("mistakes-${java.time.LocalDate.now()}.json") }) { Text("এক্সপোর্ট") }
+                    }
+                }
+            }
+            if (ui.all.isEmpty()) item { EmptyState("কোনো ভুল প্রশ্ন নেই", "ওয়েব ভুল প্রশ্ন ব্যাংকের JSON ইমপোর্ট করুন, বা পরীক্ষায় ভুল করলে এখানে জমা হবে।") }
+            item {
+                LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    item { FilterChip(selected = ui.filter == null, onClick = { vm.setFilter(null) }, label = { Text("সব (${Bn.num(ui.all.size)})") }) }
+                    items(ui.subjects) { (s, n) ->
+                        FilterChip(selected = ui.filter == s, onClick = { vm.setFilter(s) }, label = { Text("$s (${Bn.num(n)})") })
+                    }
+                }
+            }
+            items(ui.shown, key = { it.id }) { m -> MistakeRow(m, expanded == m.id) { expanded = if (expanded == m.id) null else m.id } }
+        }
+        SnackbarHost(snackbar, Modifier.align(Alignment.BottomCenter))
+    }
+}
+
+@Composable
+private fun MistakeRow(m: MistakeItem, open: Boolean, onClick: () -> Unit) {
+    val colors = BcsTheme.colors
+    val status = Srs.status(m)
+    val statusColor = when (status) {
+        Srs.STATUS_MASTERED -> colors.success
+        Srs.STATUS_NEW -> MaterialTheme.colorScheme.primary
+        else -> colors.orange
+    }
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .clickable(onClick = onClick)
+            .padding(horizontal = 20.dp, vertical = 10.dp),
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            StatusPill(status, statusColor)
+            Text("  ${m.topic}", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary, modifier = Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis)
+            if (m.wrongCount > 1) Text("ভুল ×${Bn.num(m.wrongCount)}", style = MaterialTheme.typography.labelMedium, color = colors.red)
+        }
+        Text(m.question, style = MaterialTheme.typography.bodyLarge, maxLines = if (open) Int.MAX_VALUE else 2, overflow = TextOverflow.Ellipsis)
+        if (open) {
+            m.options.forEachIndexed { i, o ->
+                val c = when (o) { m.answer -> colors.success; m.myAnswer -> colors.red; else -> MaterialTheme.colorScheme.onSurface }
+                Text("${Srs.LETTERS.getOrElse(i) { "${i + 1}" }}. $o" + if (o == m.answer) "  ✓" else if (o == m.myAnswer) "  (আপনার উত্তর)" else "",
+                    style = MaterialTheme.typography.bodyMedium, color = c)
+            }
+            if (m.options.isEmpty()) Text("উত্তর: ${m.answer}", style = MaterialTheme.typography.bodyMedium, color = colors.success)
+            if (m.explanation.isNotBlank()) Text(m.explanation, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 4.dp))
+            Text(listOf(m.source, m.answerSource).filter { it.isNotBlank() }.joinToString(" · "), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+}
+

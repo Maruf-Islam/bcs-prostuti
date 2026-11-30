@@ -4,6 +4,8 @@ import android.app.Application
 import com.maruf.bcsprostuti.backup.BackupManager
 import com.maruf.bcsprostuti.content.ConfigRepository
 import com.maruf.bcsprostuti.content.ContentImporter
+import com.maruf.bcsprostuti.content.RoutineRepository
+import com.maruf.bcsprostuti.exam.ExamRepository
 import com.maruf.bcsprostuti.core.DayClock
 import com.maruf.bcsprostuti.data.AppDatabase
 import com.maruf.bcsprostuti.notify.AlarmKind
@@ -25,8 +27,10 @@ class AppContainer(val app: Application) {
     val config = ConfigRepository(app, db.kv())
     val settings = SettingsRepository(db.kv(), config, scope)
     val clock = DayClock(zone = { settings.knobs.value.zone() })
-    val importer = ContentImporter(app, db, config)
-    val plan = PlanRepository(db, config, settings, clock)
+    val routines = RoutineRepository(db.kv())
+    val importer = ContentImporter(app, db, config, routines)
+    val plan = PlanRepository(db, config, settings, clock, routines)
+    val exams = ExamRepository(db, config, settings, clock, plan, routines)
     val notifier = Notifier(app)
     val alarms = AlarmScheduler(app)
     val reminders = Reminders(db, plan, config, settings, notifier)

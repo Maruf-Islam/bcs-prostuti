@@ -59,6 +59,8 @@ data class TodayUi(
     val loadSuggestion: LoadSuggestion?,
     val closeOut: CloseOutUi?,
     val redDays: Int,
+    /** "Batch Precision · সপ্তাহ ৩ · Day ৫ — বাংলা ব্যাকরণ" while a routine is active. */
+    val routineLabel: String? = null,
 ) {
     val complete: Boolean get() = if (mandatoryTotal > 0) mandatoryDone >= mandatoryTotal else total > 0 && done >= total
     val isEmpty: Boolean get() = total == 0
@@ -149,6 +151,10 @@ class TodayViewModel(private val c: AppContainer) : ViewModel() {
             loadSuggestion = c.plan.loadSuggestion(records, day),
             closeOut = closeOut,
             redDays = k.overdueRedDays,
+            routineLabel = c.plan.routinePosition()?.let { (plan, idx) ->
+                val (w, d) = plan.days[idx]
+                "সপ্তাহ ${com.maruf.bcsprostuti.core.Bn.num(w.week)} · Day ${com.maruf.bcsprostuti.core.Bn.num(d.day)} — ${w.title}"
+            },
         )
     }
 

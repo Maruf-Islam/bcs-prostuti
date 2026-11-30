@@ -195,6 +195,47 @@ def check_content(f, d, cfg, seen):
     return counts
 
 
+def check_routine(f, d, cfg):
+    if not d.get("id") or not d.get("name"):
+        err(f, "routine: id/name নেই")
+    n = 0
+    for w in d.get("weeks", []):
+        for sid in w.get("subjects", []):
+            if sid not in cfg["subject_ids"]:
+                err(f, f"সপ্তাহ {w.get('week')}: অজানা subject '{sid}'")
+        for day in w.get("days", []):
+            n += 1
+            if day.get("absDay") != n:
+                err(f, f"সপ্তাহ {w.get('week')} Day {day.get('day')}: absDay {day.get('absDay')} (হওয়া উচিত {n})")
+            if not (day.get("main") or {}).get("text"):
+                err(f, f"সপ্তাহ {w.get('week')} Day {day.get('day')}: main ফাঁকা")
+            v = day.get("vocab") or {}
+            if v.get("words") and len(v["words"]) != 5:
+                warn(f, f"সপ্তাহ {w.get('week')} Day {day.get('day')}: {len(v['words'])}টি শব্দ")
+    return {"routineDays": n}
+
+
+def check_mistakes(f, items, cfg):
+    keys = {}
+    for i, m in enumerate(items):
+        w = f"mistake #{i + 1}"
+        if not m.get("question") or not m.get("answer"):
+            err(f, f"{w}: question/answer ফাঁকা")
+        if m.get("subject") not in cfg["subject_names"]:
+            err(f, f"{w}: subject হুবহু নাম হতে হবে (পেয়েছি '{m.get('subject')}')")
+        opts = m.get("options", [])
+        if opts and m.get("answer") not in opts:
+            err(f, f"{w}: answer অপশনের সাথে মেলে না")
+        if opts and m.get("myAnswer") and m["myAnswer"] not in opts:
+            warn(f, f"{w}: myAnswer অপশনের সাথে মেলে না")
+        k = "".join(ch for ch in unicodedata.normalize("NFC", m.get("question", "")).lower() if ch.isalnum() or unicodedata.category(ch).startswith("M"))
+        keys.setdefault(k, []).append(i + 1)
+    for k, idx in keys.items():
+        if len(idx) > 1:
+            warn(f, f"একই প্রশ্ন একাধিকবার: #{', #'.join(map(str, idx))} (ইমপোর্টে মিলিয়ে নেওয়া হবে)")
+    return {"mistakes": len(items)}
+
+
 def check_vocab_csv(f, text):
     rows = list(csv.reader(io.StringIO(text.lstrip("﻿"))))
     if not rows:
@@ -251,7 +292,16 @@ def main():
                     print(f"NFC ঠিক করা হলো: {rel}")
                     d = fixed
             text_checks(rel, d)
-            c = check_content(rel, d, cfg, seen) or {}
+            schema = str(d.get("schema", "")) if isinstance(d, dict) else ""
+            mist = d if isinstance(d, list) else next((d[k] for k in ("questions", "mistakes", "items")
+                                                         if isinstance(d, dict) and isinstance(d.get(k), list) and d[k]
+                                                         and isinstance(d[k][0], dict) and "myAnswer" in d[k][0]), None)
+            if schema.startswith("bcs-routine"):
+                c = check_routine(rel, d, cfg)
+            elif mist is not None:
+                c = check_mistakes(rel, mist, cfg)
+            else:
+                c = check_content(rel, d, cfg, seen) or {}
         for k, v in c.items():
             total[k] = total.get(k, 0) + v
         if not quiet:

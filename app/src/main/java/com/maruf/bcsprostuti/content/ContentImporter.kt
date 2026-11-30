@@ -16,6 +16,7 @@ class ContentImporter(
     private val context: Context,
     private val db: AppDatabase,
     private val configRepo: ConfigRepository,
+    private val routines: RoutineRepository,
 ) {
     data class Report(
         val files: Int = 0,
@@ -23,17 +24,21 @@ class ContentImporter(
         val memo: Int = 0,
         val vocab: Int = 0,
         val questions: Int = 0,
+        val mistakes: Int = 0,
+        val routine: Boolean = false,
         val config: Boolean = false,
         val problems: List<String> = emptyList(),
     ) {
         operator fun plus(o: Report) = Report(
             files + o.files, chapters + o.chapters, memo + o.memo, vocab + o.vocab, questions + o.questions,
-            config || o.config, problems + o.problems,
+            mistakes + o.mistakes, routine || o.routine, config || o.config, problems + o.problems,
         )
 
         val summary: String
             get() = buildList {
                 if (config) add("কনফিগ")
+                if (routine) add("রুটিন")
+                if (mistakes > 0) add("ভুল প্রশ্ন $mistakes")
                 if (chapters > 0) add("অধ্যায় $chapters")
                 if (memo > 0) add("মুখস্থ আইটেম $memo")
                 if (vocab > 0) add("শব্দ $vocab")
@@ -75,6 +80,19 @@ class ContentImporter(
                 Report(files = 1, config = true)
             }
             is ParsedFile.Unsupported -> Report(files = 1, problems = listOf("$fileName: ${parsed.reason}"))
+            is ParsedFile.Routine -> {
+                db.kv().put(KvEntry(ROUTINE_PREFIX + parsed.doc.id, parsed.text))
+                routines.invalidate()
+                Report(files = 1, routine = true)
+            }
+            is ParsedFile.Mistakes -> {
+                db.withTransaction {
+                    val dao = db.mistakes()
+                    val existing = dao.byNormKeys(parsed.items.map { it.normKey }).associateBy { it.normKey }
+                    dao.upsertAll(parsed.items.map { com.maruf.bcsprostuti.mistakes.Srs.merge(existing[it.normKey], it) })
+                }
+                Report(files = 1, mistakes = parsed.items.size, problems = parsed.problems.map { "$fileName: $it" })
+            }
             is ParsedFile.Content -> {
                 db.withTransaction {
                     val c = db.content()
@@ -111,5 +129,6 @@ class ContentImporter(
 
     companion object {
         const val KEY_BUNDLED = "content.bundledStamp"
+        const val ROUTINE_PREFIX = "routine."
     }
 }

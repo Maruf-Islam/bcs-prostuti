@@ -53,7 +53,7 @@ import com.maruf.bcsprostuti.ui.theme.BcsTheme
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun TaskDetailScreen(vm: TaskDetailViewModel, onBack: () -> Unit) {
+fun TaskDetailScreen(vm: TaskDetailViewModel, onBack: () -> Unit, onStartQuiz: (mode: String, taskId: Long) -> Unit = { _, _ -> }) {
     val task by vm.task.collectAsStateWithLifecycle()
     val kids by vm.children.collectAsStateWithLifecycle()
     val content by vm.content.collectAsStateWithLifecycle()
@@ -74,7 +74,23 @@ fun TaskDetailScreen(vm: TaskDetailViewModel, onBack: () -> Unit) {
         if (t == null) return@Column
         LazyColumn(contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 40.dp)) {
             item { StatusCard(t, today, vm) }
-            item {
+            (content as? TaskContent.Quiz)?.let { qc ->
+                item {
+                    StitchCard(Modifier.padding(vertical = 8.dp)) {
+                        Text(
+                            if (qc.mode == com.maruf.bcsprostuti.exam.QuizMode.WEEKLY) "এই সপ্তাহে যা পড়েছেন তা থেকে প্রশ্ন। প্রতি ভুলে −০.৫, উত্তর না দিলে কাটবে না। শেষে ভুলগুলো ভুল প্রশ্ন ব্যাংকে যাবে।"
+                            else "আজ যেসব ভুল প্রশ্ন রিভিশনের সময় হয়েছে। প্রতিটির পর সঠিক উত্তর ও ব্যাখ্যা দেখাবে।",
+                            style = MaterialTheme.typography.bodyMedium,
+                        )
+                        Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.End) {
+                            androidx.compose.material3.Button(onClick = { onStartQuiz(qc.mode, t.id) }, enabled = t.status != TaskStatus.DONE) {
+                                Text(if (qc.mode == com.maruf.bcsprostuti.exam.QuizMode.WEEKLY) "পরীক্ষা শুরু করুন" else "রিভিশন শুরু করুন")
+                            }
+                        }
+                    }
+                }
+            }
+            if (content !is TaskContent.Quiz) item {
                 StepsCard(
                     task = t,
                     kids = kids,
@@ -146,6 +162,7 @@ fun TaskDetailScreen(vm: TaskDetailViewModel, onBack: () -> Unit) {
                     }
                     c.chapter?.takeIf { it.notes.isNotBlank() }?.let { notes(listOf(it)) }
                 }
+                is TaskContent.Routine -> item { RoutineCard(c) }
                 else -> {}
             }
         }
@@ -175,6 +192,40 @@ private fun androidx.compose.foundation.lazy.LazyListScope.notes(list: List<Chap
             ch.sourceBook?.let { Text(it, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
             Spacer(Modifier.size(6.dp))
             MarkdownText(ch.notes)
+        }
+    }
+}
+
+@Composable
+private fun RoutineCard(c: TaskContent.Routine) {
+    val d = c.day
+    StitchCard(Modifier.padding(vertical = 8.dp)) {
+        Text(c.name, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary)
+        Text("সপ্তাহ ${Bn.num(c.week.week)} — ${c.week.title}", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
+        Text("Day ${Bn.num(d.day)} (মোট Day ${Bn.num(d.absDay)}/১১২)", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        d.live?.let { Text("$it — রেকর্ডিং থাকলে দেখে নিন", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.secondary, modifier = Modifier.padding(top = 4.dp)) }
+        if (c.slot == "vocab" && d.vocab != null && d.vocab.words.isNotEmpty()) {
+            Spacer(Modifier.size(8.dp))
+            d.vocab.words.forEachIndexed { i, w -> Text("${Bn.num(i + 1)}. $w", style = MaterialTheme.typography.titleMedium) }
+            Text("অর্থ, সমার্থক ও বিপরীত শব্দ: VocabVision পৃ. ${d.vocab.pages}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+        HorizontalDivider(Modifier.padding(vertical = 10.dp), color = MaterialTheme.colorScheme.outlineVariant)
+        Text("এই দিনের পুরো রুটিন", style = MaterialTheme.typography.titleSmall)
+        listOf(
+            Triple("মূল পড়া", "main", d.main?.let { it.text to it.pages }),
+            Triple("গণিত / মানসিক", "math", d.math?.let { it.text to it.pages }),
+            Triple("বাংলা বিরচন", "bangla", d.bangla?.let { it.text to it.pages }),
+            Triple("English Vocab", "vocab", d.vocab?.let { (if (it.words.isNotEmpty()) it.words.joinToString(", ") else it.text) to it.pages }),
+            Triple("Extra", "extra", d.extra?.let { it.text to it.pages }),
+        ).forEach { (label, slot, v) ->
+            if (v == null) return@forEach
+            val (text, pages) = v
+            Text(
+                "$label — $text" + if (pages.isNotBlank()) " (পৃ. $pages)" else "",
+                style = if (slot == c.slot) MaterialTheme.typography.titleSmall else MaterialTheme.typography.bodySmall,
+                color = if (slot == c.slot) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(top = 3.dp),
+            )
         }
     }
 }
@@ -220,6 +271,9 @@ private fun typeLabel(t: TaskEntity) = when (t.type) {
     TaskType.GRAMMAR -> "ইংরেজি গ্রামার"
     TaskType.LITERATURE -> "সাহিত্য"
     TaskType.CHAPTER -> "অধ্যায়"
+    TaskType.ROUTINE -> "রুটিন"
+    TaskType.EXAM -> "সাপ্তাহিক পরীক্ষা"
+    TaskType.REVIEW -> "ভুল প্রশ্ন রিভিশন"
     else -> "কাজ"
 }
 

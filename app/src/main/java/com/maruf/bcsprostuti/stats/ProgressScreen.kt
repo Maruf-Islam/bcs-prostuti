@@ -62,6 +62,10 @@ data class ProgressUi(
     val streak: Int,
     val best: Int,
     val subjects: List<SubjectProgress>,
+    val daily: List<Float?>,
+    val dailyLabels: List<String>,
+    /** (days done in the main slot, total days) while a routine is active. */
+    val routine: Triple<String, Int, Int>? = null,
 )
 
 class ProgressViewModel(c: AppContainer) : ViewModel() {
@@ -84,7 +88,14 @@ class ProgressViewModel(c: AppContainer) : ViewModel() {
                 SubjectProgress(s.name, s.marks, (trackMap[Tracks.subject(id)]?.cursor ?: 0), chapterCount[id] ?: 0)
             }
         }
+        val window = 30
+        val from = maxOf(first, today - window + 1)
+        val days = (from..today).toList()
+        val daily = days.map { d -> records[d]?.takeIf { it.total > 0 }?.percent?.toFloat() }
+        val labels = days.map { Bn.dateShort(LocalDate.ofEpochDay(it)) }
+        val routine = c.plan.routinePosition()?.let { (plan, idx) -> Triple(plan.doc.name, idx, plan.size) }
         ProgressUi(
+            daily = daily, dailyLabels = labels, routine = routine,
             today = today, firstDay = first, records = records,
             week = Stats.consistency(records, today, first, 7),
             month = Stats.consistency(records, today, first, 30),
@@ -118,6 +129,24 @@ fun ProgressScreen(vm: ProgressViewModel) {
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
+            }
+        }
+        item {
+            StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                Text("অগ্রগতির রেখা", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+                Text("প্রতিদিন কত % কাজ শেষ হয়েছে (শেষ ৩০ দিন)", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                com.maruf.bcsprostuti.ui.components.LineChart(
+                    values = ui.daily,
+                    labels = ui.dailyLabels,
+                    average = com.maruf.bcsprostuti.ui.components.movingAverage(ui.daily, 7),
+                    legend = "দৈনিক %" to "৭ দিনের গড়",
+                    modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
+                )
+                ui.routine?.let { (name, done, total) ->
+                    Spacer(Modifier.height(12.dp))
+                    Text("$name: Day ${Bn.num(done + 1)}/${Bn.num(total)}", style = MaterialTheme.typography.titleSmall)
+                    LinearProgressIndicator(progress = { done.toFloat() / total }, modifier = Modifier.fillMaxWidth().padding(top = 4.dp))
+                }
             }
         }
         item { CalendarCard(ui) }

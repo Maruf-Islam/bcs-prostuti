@@ -1,0 +1,3531 @@
+{
+ "schema": "bcs-routine/1",
+ "id": "batch-precision-v4",
+ "name": "Batch Precision রুটিন — সংস্করণ ৪",
+ "source": "BCS Daily · Batch Precision · ৫১তম বিসিএস প্রিলিমিনারি · ৪ মাসের দিনভিত্তিক রুটিন, সংস্করণ ৪ (২৪ আগস্ট ২০২৬)",
+ "books": {
+  "main": "Prelims Blueprint",
+  "vocab": "VocabVision"
+ },
+ "weeks": [
+  {
+   "week": 1,
+   "title": "সাধারণ বিজ্ঞান",
+   "subjects": [
+    "science"
+   ],
+   "days": [
+    {
+     "day": 1,
+     "absDay": 1,
+     "live": "লাইভ ক্লাস ১ — সাধারণ বিজ্ঞান ০১",
+     "main": {
+      "text": "পদার্থবিজ্ঞান: প্রশ্ন বিশ্লেষণ, পদার্থের অবস্থা ও পরমাণুর গঠন, বল-গতি-নিউটনের সূত্র, কাজ-ক্ষমতা-শক্তি, তাপ",
+      "pages": "৪১৩–৪২১"
+     },
+     "math": {
+      "text": "গণিত: বাস্তব সংখ্যা ও এর ধর্ম [High]",
+      "pages": "৫০৬–৫০৭"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ১ থেকে ১৭ (১৭টি)",
+      "pages": "১৫৮"
+     },
+     "vocab": {
+      "text": "Block ১ · Day ১ — #১–#৫",
+      "words": [
+       "ABASE",
+       "ABATE",
+       "ABDICATE",
+       "ABERRANT",
+       "ABEYANCE"
+      ],
+      "pages": "১৩–১৫"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #১–১১",
+      "pages": "২৩৮"
+     }
+    },
+    {
+     "day": 2,
+     "absDay": 2,
+     "main": {
+      "text": "পদার্থবিজ্ঞান: শব্দ ও তরঙ্গ, আলো, তড়িৎ ও চৌম্বকত্ব, আধুনিক পদার্থবিজ্ঞান, পরিমাপক যন্ত্র + Self Test",
+      "pages": "৪২২–৪৩০"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: সংখ্যা ও অক্ষর সিরিজ [High]",
+      "pages": "৫৬৬–৫৬৮"
+     },
+     "bangla": {
+      "text": "সমার্থক শব্দ — ১ থেকে ১১ (১১টি)",
+      "pages": "১৫৬"
+     },
+     "vocab": {
+      "text": "Block ১ · Day ২ — #৬–#১০",
+      "words": [
+       "ABHOR",
+       "ABJECT",
+       "ABJURE",
+       "ABNEGATE",
+       "ABOMINATE"
+      ],
+      "pages": "১৬–১৮"
+     },
+     "extra": {
+      "text": "Prepositions #১–৫",
+      "pages": "২২৯"
+     }
+    },
+    {
+     "day": 3,
+     "absDay": 3,
+     "main": {
+      "text": "রসায়ন: প্রশ্ন বিশ্লেষণ, মৌল ও যৌগ, এসিড-ক্ষার-লবণ ও pH, জারণ-বিজারণ, ধাতু ও সংকর ধাতু, খনিজ ও শিলা",
+      "pages": "৪৩১–৪৩৫"
+     },
+     "math": {
+      "text": "গণিত: বাস্তব সংখ্যা ও এর ধর্ম [High]",
+      "pages": "৫০৬–৫০৭"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ১৮ থেকে ৩৪ (১৭টি)",
+      "pages": "১৫৮"
+     },
+     "vocab": {
+      "text": "Block ১ · Day ৩ — #১১–#১৫",
+      "words": [
+       "ABRIDGE",
+       "ABROGATE",
+       "ABSCOND",
+       "ABSTAIN",
+       "ABSTEMIOUS"
+      ],
+      "pages": "১৮–২০"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #১২–২২",
+      "pages": "২৩৮"
+     }
+    },
+    {
+     "day": 4,
+     "absDay": 4,
+     "live": "লাইভ ক্লাস ২ — সাধারণ বিজ্ঞান ০২",
+     "main": {
+      "text": "রসায়ন: কার্বনের বহুমুখিতা, পর্যায় সারণি ও বন্ধন, রাসায়নিক বিক্রিয়া, মোলের ধারণা + Self Test",
+      "pages": "৪৩৬–৪৩৯"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: সংখ্যা ও অক্ষর সিরিজ [High]",
+      "pages": "৫৬৬–৫৬৮"
+     },
+     "bangla": {
+      "text": "বানান শুদ্ধি — ১ থেকে ১১ (১১টি)",
+      "pages": "১৫২"
+     },
+     "vocab": {
+      "text": "Block ১ · Day ৪ — #১৬–#২০",
+      "words": [
+       "ABSTRUSE",
+       "ABYSMAL",
+       "ACCOLADE",
+       "ACCRETION",
+       "ACCRUE"
+      ],
+      "pages": "২১–২৩"
+     },
+     "extra": {
+      "text": "Phrasal Verbs #১–৫",
+      "pages": "২১৯"
+     }
+    },
+    {
+     "day": 5,
+     "absDay": 5,
+     "main": {
+      "text": "পদার্থবিজ্ঞান ও রসায়ন — দুই অধ্যায়ের প্রশ্ন বিশ্লেষণ অংশ আবার দেখুন",
+      "pages": "৪১৩, ৪৩১"
+     },
+     "math": {
+      "text": "গণিত: মৌলিক সংখ্যা ও বিভাজ্যতার নিয়ম [High]",
+      "pages": "৫০৭–৫০৮"
+     },
+     "bangla": {
+      "text": "পারিভাষিক শব্দ — ১ থেকে ১৫ (১৫টি)",
+      "pages": "১৬৫"
+     },
+     "vocab": {
+      "text": "Block ১ · Day ৫ — #২১–#২৫",
+      "words": [
+       "ACERBIC",
+       "ACQUAINTANCE",
+       "ACQUIESCE",
+       "ACRIMONY",
+       "ACUMEN"
+      ],
+      "pages": "২৪–২৬"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #২৩–৩৩",
+      "pages": "২৩৮–২৩৯"
+     }
+    },
+    {
+     "day": 6,
+     "absDay": 6,
+     "main": {
+      "text": "এই সপ্তাহের সংযোজন ও সংশোধন নোট — বইয়ে সবুজ ও লাল কলমে তুলুন (অথবা আলাদা খাতায় লিখে চ্যাপ্টারের শেষে রাখুন) + এই সপ্তাহের 'সংক্ষিপ্ত রেফারেন্স টেবিল' মুখস্থ করুন",
+      "pages": "৪৩০, ৪৩৯, ৪৫১, ৪৫৯"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: ঘড়ির কাঁটা ও কোণ [High]",
+      "pages": "৫৬৮–৫৭০"
+     },
+     "bangla": {
+      "text": "বাগধারা ও প্রবাদ — ১ থেকে ১১ (১১টি)",
+      "pages": "১৫৪"
+     },
+     "vocab": {
+      "text": "Block ১ · Day ৬ — #২৬–#৩০",
+      "words": [
+       "ADAMANT",
+       "ADDLE",
+       "ADHERE",
+       "ADIEU",
+       "ADMONITION"
+      ],
+      "pages": "২৬–২৮"
+     },
+     "extra": {
+      "text": "Titles & Epithets #১–৩",
+      "pages": "১৯২"
+     }
+    },
+    {
+     "day": 7,
+     "absDay": 7,
+     "selfTest": true,
+     "main": {
+      "text": "Self Test দিন + রিভিশন",
+      "pages": "৪২৮, ৪৩৭, ৪৪৯, ৪৫৭"
+     },
+     "math": {
+      "text": "গণিত: মৌলিক সংখ্যা ও বিভাজ্যতার নিয়ম [High]",
+      "pages": "৫০৭–৫০৮"
+     },
+     "bangla": {
+      "text": "রিভিশন — এই সপ্তাহের সব আইটেম",
+      "pages": ""
+     },
+     "vocab": {
+      "text": "রিভিশন ডে — Block ১ এর সব শব্দ ঝালাই (#১–#৩০)",
+      "words": [],
+      "pages": ""
+     }
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "title": "তথ্য ও যোগাযোগ প্রযুক্তি (ICT) — পর্ব ১",
+   "subjects": [
+    "ict"
+   ],
+   "days": [
+    {
+     "day": 1,
+     "absDay": 8,
+     "live": "লাইভ ক্লাস ৩ — ICT ০১",
+     "main": {
+      "text": "বিষয়ের গুরুত্ব ও নম্বর বণ্টন, প্রশ্ন বিশ্লেষণ; মেমোরি ও স্টোরেজ: মেমোরি হায়ারার্কি, প্রাইমারি বনাম সেকেন্ডারি, ভার্চুয়াল মেমোরি, SRAM বনাম DRAM",
+      "pages": "৪৬৩–৪৬৭"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: ঘড়ির কাঁটা ও কোণ [High]",
+      "pages": "৫৬৮–৫৭০"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ৩৫ থেকে ৫১ (১৭টি)",
+      "pages": "১৫৮"
+     },
+     "vocab": {
+      "text": "Block ২ · Day ১ — #৩১–#৩৫",
+      "words": [
+       "ADULTERATE",
+       "ADVERSITY",
+       "ADVOCATE",
+       "AESTHETIC",
+       "AFFABLE"
+      ],
+      "pages": "৩১–৩৩"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #৩৪–৪৪",
+      "pages": "২৩৯"
+     }
+    },
+    {
+     "day": 2,
+     "absDay": 9,
+     "main": {
+      "text": "CPU ও প্রসেসর: ক্লক স্পিড, বুট প্রক্রিয়া (POST → Bootloader → Kernel), GPU ও ALU; কম্পিউটারের ইতিহাস, প্রজন্ম ও শ্রেণিবিভাগ",
+      "pages": "৪৬৮–৪৭০"
+     },
+     "math": {
+      "text": "গণিত: ল.সা.গু ও গ.সা.গু [High]",
+      "pages": "৫০৮–৫০৯"
+     },
+     "bangla": {
+      "text": "সমার্থক শব্দ — ১২ থেকে ২২ (১১টি)",
+      "pages": "১৫৬"
+     },
+     "vocab": {
+      "text": "Block ২ · Day ২ — #৩৬–#৪০",
+      "words": [
+       "AFFINITY",
+       "AGGRANDIZE",
+       "AGGREGATE",
+       "ALACRITY",
+       "ALLAY"
+      ],
+      "pages": "৩৪–৩৬"
+     },
+     "extra": {
+      "text": "Prepositions #৬–১০",
+      "pages": "২২৯"
+     }
+    },
+    {
+     "day": 3,
+     "absDay": 10,
+     "main": {
+      "text": "ইনপুট-আউটপুট ডিভাইস ও পেরিফেরাল; সংযোগ ইন্টারফেস ও ওয়্যারলেস স্ট্যান্ডার্ড (SCSI, RFID, Bluetooth/Wi-Fi/WiMax) + অধ্যায় ১-এর Self-Test",
+      "pages": "৪৭০–৪৭৩"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: দিন-বার নির্ণয় [High]",
+      "pages": "৫৭০–৫৭৩"
+     },
+     "bangla": {
+      "text": "বাক্য সংকোচন — ১ থেকে ১১ (১১টি)",
+      "pages": "১৪৮"
+     },
+     "vocab": {
+      "text": "Block ২ · Day ৩ — #৪১–#৪৫",
+      "words": [
+       "ALLEGE",
+       "ALLEVIATE",
+       "ALOOF",
+       "ALTITUDE",
+       "ALTRUISM"
+      ],
+      "pages": "৩৬–৩৯"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #৪৫–৫৫",
+      "pages": "২৩৯"
+     }
+    },
+    {
+     "day": 4,
+     "absDay": 11,
+     "live": "লাইভ ক্লাস ৪ — ICT ০২",
+     "main": {
+      "text": "সংখ্যা পদ্ধতি ও রূপান্তর (বাইনারি-অক্টাল-হেক্সা), বাইনারি কমপ্লিমেন্ট, মেমোরি অ্যাড্রেসিং, কোডিং স্কিম (BCD, ASCII, Unicode), লজিক গেট ও বুলিয়ান অ্যালজেব্রা, অ্যাডার, এনকোডার-ডিকোডার, ফ্লিপ-ফ্লপ + Self-Test",
+      "pages": "৪৭৩–৪৭৭"
+     },
+     "math": {
+      "text": "গণিত: ল.সা.গু ও গ.সা.গু [High]",
+      "pages": "৫০৮–৫০৯"
+     },
+     "bangla": {
+      "text": "শব্দজোড় — ১ থেকে ১৩ (১৩টি)",
+      "pages": "১৬৪"
+     },
+     "vocab": {
+      "text": "Block ২ · Day ৪ — #৪৬–#৫০",
+      "words": [
+       "AMALGAMATE",
+       "AMBIGUOUS",
+       "AMBIVALENT",
+       "AMELIORATE",
+       "AMENABLE"
+      ],
+      "pages": "৩৯–৪১"
+     },
+     "extra": {
+      "text": "Phrasal Verbs #৬–১০",
+      "pages": "২১৯"
+     }
+    },
+    {
+     "day": 5,
+     "absDay": 12,
+     "main": {
+      "text": "নেটওয়ার্ক শ্রেণিবিভাগ ও ডিভাইস, ট্রান্সমিশন মোড, টপোলজি, প্রোটোকল (OSI ও TCP/IP, HTTP/HTTPS, DNS, FTP, SMTP), ই-কমার্স ও সোশ্যাল নেটওয়ার্কিং, VPN, নেটওয়ার্ক নিরাপত্তা, বাংলাদেশের প্রথম কৃত্রিম উপগ্রহ + Self-Test",
+      "pages": "৪৭৮–৪৮৫"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: দিন-বার নির্ণয় [High]",
+      "pages": "৫৭০–৫৭৩"
+     },
+     "bangla": {
+      "text": "পারিভাষিক শব্দ — ১৬ থেকে ৩০ (১৫টি)",
+      "pages": "১৬৫"
+     },
+     "vocab": {
+      "text": "Block ২ · Day ৫ — #৫১–#৫৫",
+      "words": [
+       "AMICABLE",
+       "AMORPHOUS",
+       "ANACHRONISM",
+       "ANALOGOUS",
+       "ANARCHY"
+      ],
+      "pages": "৪২–৪৪"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #৫৬–৬৬",
+      "pages": "২৩৯–২৪০"
+     }
+    },
+    {
+     "day": 6,
+     "absDay": 13,
+     "main": {
+      "text": "এই সপ্তাহের সংযোজন ও সংশোধন নোট — বইয়ে সবুজ ও লাল কলমে তুলুন (অথবা আলাদা খাতায় লিখে চ্যাপ্টারের শেষে রাখুন) + এই সপ্তাহের 'সংক্ষিপ্ত রেফারেন্স টেবিল' মুখস্থ করুন",
+      "pages": "৪৬৫, ৪৭৩, ৪৭৮"
+     },
+     "math": {
+      "text": "গণিত: শতকরা (Percentage) [High]",
+      "pages": "৫০৯–৫১২"
+     },
+     "bangla": {
+      "text": "বাগধারা ও প্রবাদ — ১২ থেকে ২২ (১১টি)",
+      "pages": "১৫৪"
+     },
+     "vocab": {
+      "text": "Block ২ · Day ৬ — #৫৬–#৬০",
+      "words": [
+       "ANIMOSITY",
+       "ANOMALY",
+       "ANTAGONISM",
+       "ANTIPATHY",
+       "APATHY"
+      ],
+      "pages": "৪৫–৪৭"
+     },
+     "extra": {
+      "text": "Titles & Epithets #৪–৬",
+      "pages": "১৯২"
+     }
+    },
+    {
+     "day": 7,
+     "absDay": 14,
+     "selfTest": true,
+     "main": {
+      "text": "Self Test দিন (অধ্যায় ১–৩) + সাপ্তাহিক অনলাইন পরীক্ষা",
+      "pages": "৪৭২, ৪৭৭, ৪৮৪"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: দশমিক ও সাংখ্যিক গণনা [Medium]",
+      "pages": "৫৭৩–৫৭৪"
+     },
+     "bangla": {
+      "text": "রিভিশন + সেতুবন্ধ: বিপরীতার্থক ২৯–৩৪, সমার্থক ৯–১১, বানান ৭–১১, পারিভাষিক ১০–১৫, বাগধারা ৯–১১",
+      "pages": "১৫২–১৬৫"
+     },
+     "vocab": {
+      "text": "রিভিশন ডে — Block ২ এর সব শব্দ ঝালাই (#৩১–#৬০)",
+      "words": [],
+      "pages": ""
+     },
+     "extra": {
+      "text": "সেতুবন্ধ: Idioms 8.2 #৩১–৩৩",
+      "pages": "২৩৮–২৩৯"
+     }
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "title": "সাধারণ বিজ্ঞান — পর্ব ২",
+   "subjects": [
+    "science"
+   ],
+   "days": [
+    {
+     "day": 1,
+     "absDay": 15,
+     "live": "লাইভ ক্লাস ৫ — সাধারণ বিজ্ঞান ০৩",
+     "main": {
+      "text": "জীববিজ্ঞান: প্রশ্ন বিশ্লেষণ, কোষ ও টিস্যু, কোষ বিভাজন, ভাইরাস-ব্যাকটেরিয়া ও ভ্যাকসিন, রক্ত ও রক্তগ্রুপ",
+      "pages": "৪৪০–৪৪৪"
+     },
+     "math": {
+      "text": "গণিত: শতকরা (Percentage) [High]",
+      "pages": "৫০৯–৫১২"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ৫২ থেকে ৬৮ (১৭টি)",
+      "pages": "১৫৮–১৫৯"
+     },
+     "vocab": {
+      "text": "Block ৩ · Day ১ — #৬১–#৬৫",
+      "words": [
+       "APPEASE",
+       "APPEND",
+       "APPREHENSIVE",
+       "APPROBATE",
+       "ARBITRARY"
+      ],
+      "pages": "৫০–৫২"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #৬৭–৭৭",
+      "pages": "২৪০"
+     }
+    },
+    {
+     "day": 2,
+     "absDay": 16,
+     "main": {
+      "text": "জীববিজ্ঞান: খাদ্য-পুষ্টি-ভিটামিন, জিনতত্ত্ব ও ডিএনএ, উদ্ভিদবিজ্ঞান, প্রাণিজগতের শ্রেণিবিন্যাস, মানবদেহের তন্ত্র",
+      "pages": "৪৪৫–৪৪৯"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: দশমিক ও সাংখ্যিক গণনা [Medium]",
+      "pages": "৫৭৩–৫৭৪"
+     },
+     "bangla": {
+      "text": "সমার্থক শব্দ — ২৩ থেকে ৩৩ (১১টি)",
+      "pages": "১৫৬"
+     },
+     "vocab": {
+      "text": "Block ৩ · Day ২ — #৬৬–#৭০",
+      "words": [
+       "ARDUOUS",
+       "ARROGANT",
+       "ARTICULATE",
+       "ASCETIC",
+       "ASCRIBE"
+      ],
+      "pages": "৫২–৫৫"
+     },
+     "extra": {
+      "text": "Prepositions #১১–১৫",
+      "pages": "২২৯"
+     }
+    },
+    {
+     "day": 3,
+     "absDay": 17,
+     "main": {
+      "text": "জীববিজ্ঞান: রোগ ও প্রতিকার, বিবর্তন, শ্বসন + Self Test ও Answer Key",
+      "pages": "৪৫০–৪৫২"
+     },
+     "math": {
+      "text": "গণিত: লাভ-ক্ষতি ও সরল-যৌগিক মুনাফা [High]",
+      "pages": "৫১২–৫১৮"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ৬৯ থেকে ৮৫ (১৭টি)",
+      "pages": "১৫৯"
+     },
+     "vocab": {
+      "text": "Block ৩ · Day ৩ — #৭১–#৭৫",
+      "words": [
+       "ASSIMILATE",
+       "ASSUAGE",
+       "ASTUTE",
+       "ATROPHY",
+       "AUDACIOUS"
+      ],
+      "pages": "৫৫–৫৮"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #৭৮–৮৮",
+      "pages": "২৪০–২৪১"
+     }
+    },
+    {
+     "day": 4,
+     "absDay": 18,
+     "live": "লাইভ ক্লাস ৬ — সাধারণ বিজ্ঞান ০৪",
+     "main": {
+      "text": "আধুনিক ও প্রায়োগিক বিজ্ঞান: বায়ুমণ্ডলের স্তর, ওজোন স্তর ও চুক্তি, গ্রিনহাউস গ্যাস, জোয়ার-ভাটা, মহাকাশ বিজ্ঞান",
+      "pages": "৪৫৩–৪৫৭"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: ক্যালেন্ডার পুনরাবৃত্তি [Low]",
+      "pages": "৫৭৪"
+     },
+     "bangla": {
+      "text": "বানান শুদ্ধি — ১২ থেকে ২২ (১১টি)",
+      "pages": "১৫২"
+     },
+     "vocab": {
+      "text": "Block ৩ · Day ৪ — #৭৬–#৮০",
+      "words": [
+       "AUGMENT",
+       "AUSPICIOUS",
+       "AUSTERE",
+       "AUTONOMOUS",
+       "AVARICE"
+      ],
+      "pages": "৫৮–৬০"
+     },
+     "extra": {
+      "text": "Phrasal Verbs #১১–১৫",
+      "pages": "২১৯"
+     }
+    },
+    {
+     "day": 5,
+     "absDay": 19,
+     "main": {
+      "text": "আধুনিক ও প্রায়োগিক বিজ্ঞান: কালচার পরিভাষা, আধুনিক ব্যাটারি, বিরল মৃত্তিকা মৌল, COP, বর্ণান্ধতা + Self Test",
+      "pages": "৪৫৮–৪৬২"
+     },
+     "math": {
+      "text": "গণিত: লাভ-ক্ষতি ও সরল-যৌগিক মুনাফা [High]",
+      "pages": "৫১২–৫১৮"
+     },
+     "bangla": {
+      "text": "পারিভাষিক শব্দ — ৩১ থেকে ৪৫ (১৫টি)",
+      "pages": "১৬৫"
+     },
+     "vocab": {
+      "text": "Block ৩ · Day ৫ — #৮১–#৮৫",
+      "words": [
+       "AVER",
+       "AVERSE",
+       "AVID",
+       "BANAL",
+       "BANKRUPT"
+      ],
+      "pages": "৬১–৬৩"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #৮৯–৯৯",
+      "pages": "২৪১"
+     }
+    },
+    {
+     "day": 6,
+     "absDay": 20,
+     "main": {
+      "text": "এই সপ্তাহের সংযোজন ও সংশোধন নোট — বইয়ে সবুজ ও লাল কলমে তুলুন (অথবা আলাদা খাতায় লিখে চ্যাপ্টারের শেষে রাখুন) + এই সপ্তাহের 'সংক্ষিপ্ত রেফারেন্স টেবিল' মুখস্থ করুন",
+      "pages": "৪৩৯, ৪৫১, ৪৫৯"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: ক্যালেন্ডার পুনরাবৃত্তি [Low]",
+      "pages": "৫৭৪"
+     },
+     "bangla": {
+      "text": "বাক্য সংকোচন — ১২ থেকে ২২ (১১টি)",
+      "pages": "১৪৮"
+     },
+     "vocab": {
+      "text": "Block ৩ · Day ৬ — #৮৬–#৯০",
+      "words": [
+       "BELEAGUER",
+       "BELIE",
+       "BELITTLE",
+       "BELLIGERENT",
+       "BENEVOLENT"
+      ],
+      "pages": "৬৪–৬৬"
+     },
+     "extra": {
+      "text": "Titles & Epithets #৭–৯",
+      "pages": "১৯২"
+     }
+    },
+    {
+     "day": 7,
+     "absDay": 21,
+     "selfTest": true,
+     "main": {
+      "text": "উভয় অধ্যায়ের Self Test দিন + সারসংক্ষেপ রেফারেন্স টেবিল রিভিশন",
+      "pages": "৪৩৭, ৪৪৯, ৪৫৭"
+     },
+     "math": {
+      "text": "গণিত: অনুপাত ও সমানুপাত [Medium]",
+      "pages": "৫১৮–৫২১"
+     },
+     "bangla": {
+      "text": "রিভিশন — এই সপ্তাহের সব আইটেম",
+      "pages": ""
+     },
+     "vocab": {
+      "text": "রিভিশন ডে — Block ৩ এর সব শব্দ ঝালাই (#৬১–#৯০)",
+      "words": [],
+      "pages": ""
+     }
+    }
+   ]
+  },
+  {
+   "week": 4,
+   "title": "বাংলা ভাষা ও সাহিত্য — প্রাচীন ও মধ্যযুগ",
+   "subjects": [
+    "bangla"
+   ],
+   "days": [
+    {
+     "day": 1,
+     "absDay": 22,
+     "live": "লাইভ ক্লাস ৭ — বাংলা সাহিত্য ০১",
+     "main": {
+      "text": "বাংলা ভাষা, বাংলা লিপি — [High] Sub Topic দিয়ে শুরু করুন",
+      "pages": "২৫–২৬"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: বয়স সংক্রান্ত সমস্যা [Medium]",
+      "pages": "৫৭৪–৫৭৫"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ৮৬ থেকে ১০২ (১৭টি)",
+      "pages": "১৫৯"
+     },
+     "vocab": {
+      "text": "Block ৪ · Day ১ — #৯১–#৯৫",
+      "words": [
+       "BENIGN",
+       "BESMIRCH",
+       "BLITHE",
+       "BOISTEROUS",
+       "BOLSTER"
+      ],
+      "pages": "৬৯–৭১"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #১০০–১১০",
+      "pages": "২৪১"
+     }
+    },
+    {
+     "day": 2,
+     "absDay": 23,
+     "main": {
+      "text": "বাংলা সাহিত্য: চর্যাপদ যুগ ও অন্ধকার যুগ (শূন্যপুরাণ, চম্পূকাব্য, সেক শুভোদয়া) — সবচেয়ে বেশি প্রশ্ন আসা অংশ",
+      "pages": "২৬–২৮"
+     },
+     "math": {
+      "text": "গণিত: অনুপাত ও সমানুপাত [Medium]",
+      "pages": "৫১৮–৫২১"
+     },
+     "bangla": {
+      "text": "সমার্থক শব্দ — ৩৪ থেকে ৪৪ (১১টি)",
+      "pages": "১৫৬"
+     },
+     "vocab": {
+      "text": "Block ৪ · Day ২ — #৯৬–#১০০",
+      "words": [
+       "BOMBASTIC",
+       "BOON",
+       "BRAZEN",
+       "BREVITY",
+       "BUCOLIC"
+      ],
+      "pages": "৭১–৭৪"
+     },
+     "extra": {
+      "text": "Prepositions #১৬–২০",
+      "pages": "২২৯"
+     }
+    },
+    {
+     "day": 3,
+     "absDay": 24,
+     "main": {
+      "text": "মধ্যযুগ: মঙ্গলকাব্য, বৈষ্ণব পদাবলী, রোমান্টিক প্রণয়োপাখ্যান, অনুবাদ সাহিত্য",
+      "pages": "২৯–৩৫"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: বয়স ও বানর-কূপ সমস্যা [Medium]",
+      "pages": "৫৭৪–৫৭৫"
+     },
+     "bangla": {
+      "text": "শব্দজোড় — ১৪ থেকে ২৬ (১৩টি)",
+      "pages": "১৬৪"
+     },
+     "vocab": {
+      "text": "Block ৪ · Day ৩ — #১০১–#১০৫",
+      "words": [
+       "BUREAUCRACY",
+       "BURGEON",
+       "BURNISH",
+       "BUTTRESS",
+       "CACOPHONY"
+      ],
+      "pages": "৭৪–৭৭"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #১১১–১২১",
+      "pages": "২৪১–২৪২"
+     }
+    },
+    {
+     "day": 4,
+     "absDay": 25,
+     "live": "লাইভ ক্লাস ৮ — বাংলা সাহিত্য ০২",
+     "main": {
+      "text": "নাথ সাহিত্য, শাক্তপদ, জীবনী/চরিত সাহিত্য, লোকসাহিত্য, মর্সিয়া সাহিত্য, যুগসন্ধির কাল, কবিগান, বাংলা ছাপাখানা, পত্রিকা ও সাময়িকী",
+      "pages": "৩৫–৪০"
+     },
+     "math": {
+      "text": "গণিত: চৌবাচ্চা-নল (কাজ-সময়) [Medium]",
+      "pages": "৫২১–৫২২"
+     },
+     "bangla": {
+      "text": "বাক্য সংকোচন — ২৩ থেকে ৩৩ (১১টি)",
+      "pages": "১৪৮–১৪৯"
+     },
+     "vocab": {
+      "text": "Block ৪ · Day ৪ — #১০৬–#১১০",
+      "words": [
+       "CADGE",
+       "CAJOLE",
+       "CALAMITY",
+       "CALLOUS",
+       "CANDID"
+      ],
+      "pages": "৭৭–৮০"
+     },
+     "extra": {
+      "text": "Phrasal Verbs #১৬–২০",
+      "pages": "২১৯"
+     }
+    },
+    {
+     "day": 5,
+     "absDay": 26,
+     "main": {
+      "text": "ভাষা-সাহিত্যের উৎপত্তি তত্ত্ব (শহীদুল্লাহ/সুনীতিকুমার), চর্যাপদের পদকর্তা তালিকা ও ডিজঅ্যাম্বিগুয়েশন নোটগুলো রিভাইস করুন",
+      "pages": "২৩–২৮"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: দিক নির্ণয় [High]",
+      "pages": "৫৭৮–৫৮১"
+     },
+     "bangla": {
+      "text": "পারিভাষিক শব্দ — ৪৬ থেকে ৬০ (১৫টি)",
+      "pages": "১৬৫–১৬৬"
+     },
+     "vocab": {
+      "text": "Block ৪ · Day ৫ — #১১১–#১১৫",
+      "words": [
+       "CAPRICIOUS",
+       "CASTIGATE",
+       "CATALYST",
+       "CAUSTIC",
+       "CELEBRATED"
+      ],
+      "pages": "৮০–৮৩"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #১২২–১৩২",
+      "pages": "২৪২"
+     }
+    },
+    {
+     "day": 6,
+     "absDay": 27,
+     "main": {
+      "text": "এই সপ্তাহের সংযোজন ও সংশোধন নোট — বইয়ে সবুজ ও লাল কলমে তুলুন (অথবা আলাদা খাতায় লিখে চ্যাপ্টারের শেষে রাখুন) + এই সপ্তাহের 'সংক্ষিপ্ত রেফারেন্স টেবিল' মুখস্থ করুন",
+      "pages": "৩৮–৪০"
+     },
+     "math": {
+      "text": "গণিত: চৌবাচ্চা-নল (কাজ-সময়) [Medium]",
+      "pages": "৫২১–৫২২"
+     },
+     "bangla": {
+      "text": "বাগধারা ও প্রবাদ — ২৩ থেকে ৩৩ (১১টি)",
+      "pages": "১৫৪"
+     },
+     "vocab": {
+      "text": "Block ৪ · Day ৬ — #১১৬–#১২০",
+      "words": [
+       "CENSURE",
+       "CHARLATAN",
+       "CHICANERY",
+       "CIRCUITOUS",
+       "CIRCUMSPECT"
+      ],
+      "pages": "৮৩–৮৬"
+     },
+     "extra": {
+      "text": "Titles & Epithets #১০–১২",
+      "pages": "১৯২"
+     }
+    },
+    {
+     "day": 7,
+     "absDay": 28,
+     "selfTest": true,
+     "main": {
+      "text": "Self Test দিন + ভুল হওয়া প্রশ্নগুলো রিভিশন করুন",
+      "pages": "৪১"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: দিক নির্ণয় [High]",
+      "pages": "৫৭৮–৫৮১"
+     },
+     "bangla": {
+      "text": "রিভিশন — এই সপ্তাহের সব আইটেম",
+      "pages": ""
+     },
+     "vocab": {
+      "text": "রিভিশন ডে — Block ৪ এর সব শব্দ ঝালাই (#৯১–#১২০)",
+      "words": [],
+      "pages": ""
+     }
+    }
+   ]
+  },
+  {
+   "week": 5,
+   "title": "বাংলা ভাষা ও সাহিত্য — আধুনিক যুগ",
+   "subjects": [
+    "bangla"
+   ],
+   "days": [
+    {
+     "day": 1,
+     "absDay": 29,
+     "live": "লাইভ ক্লাস ৯ — বাংলা সাহিত্য ০৩",
+     "main": {
+      "text": "রবীন্দ্রনাথ ঠাকুর, কাজী নজরুল ইসলাম ([High] — সর্বোচ্চ গুরুত্ব)",
+      "pages": "৪৫–৫৭"
+     },
+     "math": {
+      "text": "গণিত: ঐকিক নিয়ম ও গড় (Average) [High]",
+      "pages": "৫২২–৫২৩"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ১০৩ থেকে ১১৯ (১৭টি)",
+      "pages": "১৫৯–১৬০"
+     },
+     "vocab": {
+      "text": "Block ৫ · Day ১ — #১২১–#১২৫",
+      "words": [
+       "CIRCUMVENT",
+       "CLANDESTINE",
+       "COALESCE",
+       "COERCE",
+       "COGENT"
+      ],
+      "pages": "৮৯–৯১"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #১৩৩–১৪৩",
+      "pages": "২৪২"
+     }
+    },
+    {
+     "day": 2,
+     "absDay": 30,
+     "main": {
+      "text": "মাইকেল মধুসূদন দত্ত, বঙ্কিমচন্দ্র চট্টোপাধ্যায় ([High])",
+      "pages": "৫৯–৬৩"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: আয়না ও পানিতে প্রতিবিম্ব [High]",
+      "pages": "৫৮১–৫৮৩"
+     },
+     "bangla": {
+      "text": "সমার্থক শব্দ — ৪৫ থেকে ৫৫ (১১টি)",
+      "pages": "১৫৬"
+     },
+     "vocab": {
+      "text": "Block ৫ · Day ২ — #১২৬–#১৩০",
+      "words": [
+       "COLLOQUIAL",
+       "COMPLACENT",
+       "CONCATENATE",
+       "CONCILIATORY",
+       "CONCISE"
+      ],
+      "pages": "৯২–৯৪"
+     },
+     "extra": {
+      "text": "Prepositions #২১–২৫",
+      "pages": "২২৯"
+     }
+    },
+    {
+     "day": 3,
+     "absDay": 31,
+     "main": {
+      "text": "জসীম উদ্দীন, বেগম রোকেয়া, শরৎচন্দ্র চট্টোপাধ্যায়",
+      "pages": "৫৭–৭১"
+     },
+     "math": {
+      "text": "গণিত: ট্রেন সংক্রান্ত সমস্যা ও নৌকা-স্রোত [Medium]",
+      "pages": "৫২৩"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ১২০ থেকে ১৩৬ (১৭টি)",
+      "pages": "১৬০"
+     },
+     "vocab": {
+      "text": "Block ৫ · Day ৩ — #১৩১–#১৩৫",
+      "words": [
+       "CONCOMITANT",
+       "CONDESCEND",
+       "CONDONE",
+       "CONFOUND",
+       "CONGENIAL"
+      ],
+      "pages": "৯৪–৯৭"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #১৪৪–১৫৪",
+      "pages": "২৪২–২৪৩"
+     }
+    },
+    {
+     "day": 4,
+     "absDay": 32,
+     "live": "লাইভ ক্লাস ১০ — বাংলা সাহিত্য ০৪",
+     "main": {
+      "text": "[Medium] তালিকার বাকি সাহিত্যিকরা (ফররুখ আহমদ, মীর মশাররফ হোসেন, শামসুর রাহমান ইত্যাদি)",
+      "pages": "৬৩–৯৭"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: আয়না ও পানিতে প্রতিবিম্ব [High]",
+      "pages": "৫৮১–৫৮৩"
+     },
+     "bangla": {
+      "text": "বানান শুদ্ধি — ২৩ থেকে ৩৩ (১১টি)",
+      "pages": "১৫২"
+     },
+     "vocab": {
+      "text": "Block ৫ · Day ৪ — #১৩৬–#১৪০",
+      "words": [
+       "CONJECTURE",
+       "CONNOISSEUR",
+       "CONSENSUS",
+       "CONSPICUOUS",
+       "CONSTRUE"
+      ],
+      "pages": "৯৭–৯৯"
+     },
+     "extra": {
+      "text": "Phrasal Verbs #২১–২৫",
+      "pages": "২১৯"
+     }
+    },
+    {
+     "day": 5,
+     "absDay": 33,
+     "main": {
+      "text": "[Low] তালিকার লেখক-কবিরা (অন্নদাশঙ্কর, তারাশঙ্কর, সেলিনা হোসেন প্রমুখ) দ্রুত পড়ুন",
+      "pages": "৯৭–১১৬"
+     },
+     "math": {
+      "text": "গণিত: বীজগাণিতিক সূত্রাবলি [High]",
+      "pages": "৫২৭–৫২৮"
+     },
+     "bangla": {
+      "text": "পারিভাষিক শব্দ — ৬১ থেকে ৭৫ (১৫টি)",
+      "pages": "১৬৬"
+     },
+     "vocab": {
+      "text": "Block ৫ · Day ৫ — #১৪১–#১৪৫",
+      "words": [
+       "CONTEMPORARY",
+       "CONTENTIOUS",
+       "CONTRITE",
+       "CONTROVERSY",
+       "CONVENTIONAL"
+      ],
+      "pages": "১০০–১০২"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #১৫৫–১৬৫",
+      "pages": "২৪৩"
+     }
+    },
+    {
+     "day": 6,
+     "absDay": 34,
+     "main": {
+      "text": "এই সপ্তাহের সংযোজন ও সংশোধন নোট — বইয়ে সবুজ ও লাল কলমে তুলুন (অথবা আলাদা খাতায় লিখে চ্যাপ্টারের শেষে রাখুন) + এই সপ্তাহের 'সংক্ষিপ্ত রেফারেন্স টেবিল' মুখস্থ করুন",
+      "pages": "৪২–৪৪"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: চিত্রে আকৃতি গণনা [Medium]",
+      "pages": "৫৮৩–৫৮৫"
+     },
+     "bangla": {
+      "text": "বাগধারা ও প্রবাদ — ৩৪ থেকে ৪৪ (১১টি)",
+      "pages": "১৫৪–১৫৫"
+     },
+     "vocab": {
+      "text": "Block ৫ · Day ৬ — #১৪৬–#১৫০",
+      "words": [
+       "CONVOLUTED",
+       "CORROBORATE",
+       "COUNTERPART",
+       "COURTEOUS",
+       "COVERT"
+      ],
+      "pages": "১০৩–১০৫"
+     },
+     "extra": {
+      "text": "Titles & Epithets #১৩–১৫",
+      "pages": "১৯৩"
+     }
+    },
+    {
+     "day": 7,
+     "absDay": 35,
+     "selfTest": true,
+     "main": {
+      "text": "Self Test দিন (উভয় অধ্যায় মিলিয়ে) + Consolidated Reference Table দিয়ে সম্পূর্ণ বিষয় রিভাইস করুন",
+      "pages": "১১৭"
+     },
+     "math": {
+      "text": "গণিত: বীজগাণিতিক সূত্রাবলি ও ফাংশন (Function) [Medium]",
+      "pages": "৫২৪, ৫২৭–৫২৮"
+     },
+     "bangla": {
+      "text": "রিভিশন — এই সপ্তাহের সব আইটেম",
+      "pages": ""
+     },
+     "vocab": {
+      "text": "রিভিশন ডে — Block ৫ এর সব শব্দ ঝালাই (#১২১–#১৫০)",
+      "words": [],
+      "pages": ""
+     }
+    }
+   ]
+  },
+  {
+   "week": 6,
+   "title": "বাংলা ব্যাকরণ",
+   "subjects": [
+    "bangla"
+   ],
+   "days": [
+    {
+     "day": 1,
+     "absDay": 36,
+     "live": "লাইভ ক্লাস ১১ — বাংলা ব্যাকরণ ০১",
+     "main": {
+      "text": "বাংলা ব্যাকরণ: প্রশ্ন বিশ্লেষণ ও প্রস্তুতির কৌশল, ভাষা ও ব্যাকরণ পরিচিতি, বাংলা ভাষার উদ্ভব ও ভাষা পরিবার + ধ্বনিতত্ত্ব ও বর্ণ, সন্ধি",
+      "pages": "১২১–১২৫, ১২৬–১৩১"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: চিত্রে আকৃতি গণনা [Medium]",
+      "pages": "৫৮৩–৫৮৫"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ১৩৭ থেকে ১৫৩ (১৭টি)",
+      "pages": "১৬০"
+     },
+     "vocab": {
+      "text": "Block ৬ · Day ১ — #১৫১–#১৫৫",
+      "words": [
+       "CRASS",
+       "CRAVEN",
+       "CREDULOUS",
+       "CREPUSCULAR",
+       "CRYPTIC"
+      ],
+      "pages": "১০৮–১১০"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #১৬৬–১৭৬",
+      "pages": "২৪৩–২৪৪"
+     }
+    },
+    {
+     "day": 2,
+     "absDay": 37,
+     "main": {
+      "text": "বাংলা ভাষায় শব্দের উৎস, শব্দ (গঠন ও অর্থ), সমাস",
+      "pages": "১৩১–১৩৭"
+     },
+     "math": {
+      "text": "গণিত: বহুপদী উৎপাদক [Medium]",
+      "pages": "৫২৮–৫২৯"
+     },
+     "bangla": {
+      "text": "সমার্থক শব্দ — ৫৬ থেকে ৬৬ (১১টি)",
+      "pages": "১৫৬–১৫৭"
+     },
+     "vocab": {
+      "text": "Block ৬ · Day ২ — #১৫৬–#১৬০",
+      "words": [
+       "CULMINATE",
+       "CUMBERSOME",
+       "CURSORY",
+       "DAUNT",
+       "DEARTH"
+      ],
+      "pages": "১১১–১১৩"
+     },
+     "extra": {
+      "text": "Prepositions #২৬–৩০",
+      "pages": "২২৯"
+     }
+    },
+    {
+     "day": 3,
+     "absDay": 38,
+     "main": {
+      "text": "উপসর্গ, প্রকৃতি ও প্রত্যয়, পদ প্রকরণ",
+      "pages": "১৩৮–১৪৩"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: যান্ত্রিক দক্ষতা [Medium]",
+      "pages": "৫৮৫–৫৮৮"
+     },
+     "bangla": {
+      "text": "বাক্য সংকোচন — ৩৪ থেকে ৪৪ (১১টি)",
+      "pages": "১৪৯"
+     },
+     "vocab": {
+      "text": "Block ৬ · Day ৩ — #১৬১–#১৬৫",
+      "words": [
+       "DEBACLE",
+       "DEBASE",
+       "DEBILITATE",
+       "DEBONAIR",
+       "DEBUNK"
+      ],
+      "pages": "১১৪–১১৬"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #১৭৭–১৮৭",
+      "pages": "২৪৪"
+     }
+    },
+    {
+     "day": 4,
+     "absDay": 39,
+     "live": "লাইভ ক্লাস ১২ — বাংলা ব্যাকরণ ০২",
+     "main": {
+      "text": "কারক, বিভক্তি, ক্রিয়ার কাল ও ভাব, বাচ্য পরিবর্তন",
+      "pages": "১৪৪–১৪৮"
+     },
+     "math": {
+      "text": "গণিত: বহুপদী উৎপাদক [Medium]",
+      "pages": "৫২৮–৫২৯"
+     },
+     "bangla": {
+      "text": "শব্দজোড় — ২৭ থেকে ৩৯ (১৩টি)",
+      "pages": "১৬৪"
+     },
+     "vocab": {
+      "text": "Block ৬ · Day ৪ — #১৬৬–#১৭০",
+      "words": [
+       "DECORUM",
+       "DECRY",
+       "DEFAMATORY",
+       "DEFERENCE",
+       "DEFORMATION"
+      ],
+      "pages": "১১৬–১১৮"
+     },
+     "extra": {
+      "text": "Phrasal Verbs #২৬–৩০",
+      "pages": "২১৯"
+     }
+    },
+    {
+     "day": 5,
+     "absDay": 40,
+     "main": {
+      "text": "বাক্য সংকোচন (এককশব্দে প্রকাশের নিয়ম), বানানের গুরুত্বপূর্ণ নিয়ম, বাক্যশুদ্ধির মূলনীতি",
+      "pages": "১৪৮–১৫৪"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: যান্ত্রিক দক্ষতা [Medium]",
+      "pages": "৫৮৫–৫৮৮"
+     },
+     "bangla": {
+      "text": "পারিভাষিক শব্দ — ৭৬ থেকে ৯০ (১৫টি)",
+      "pages": "১৬৬"
+     },
+     "vocab": {
+      "text": "Block ৬ · Day ৫ — #১৭১–#১৭৫",
+      "words": [
+       "DEFT",
+       "DEGRADE",
+       "DELETERIOUS",
+       "DELINEATE",
+       "DELINQUENT"
+      ],
+      "pages": "১১৯–১২১"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #১৮৮–১৯৮",
+      "pages": "২৪৪"
+     }
+    },
+    {
+     "day": 6,
+     "absDay": 41,
+     "main": {
+      "text": "এই সপ্তাহের সংযোজন ও সংশোধন নোট — বইয়ে সবুজ ও লাল কলমে তুলুন (অথবা আলাদা খাতায় লিখে চ্যাপ্টারের শেষে রাখুন) + এই সপ্তাহের 'সংক্ষিপ্ত রেফারেন্স টেবিল' মুখস্থ করুন",
+      "pages": "১৬৯–১৭২"
+     },
+     "math": {
+      "text": "গণিত: সরল ও দ্বিঘাত সমীকরণ [High]",
+      "pages": "৫২৯–৫৩০"
+     },
+     "bangla": {
+      "text": "বাগধারা ও প্রবাদ — ৪৫ থেকে ৫৫ (১১টি)",
+      "pages": "১৫৫"
+     },
+     "vocab": {
+      "text": "Block ৬ · Day ৬ — #১৭৬–#১৮০",
+      "words": [
+       "DEMAGOGUE",
+       "DEMUR",
+       "DEMURE",
+       "DENIGRATE",
+       "DEPLETE"
+      ],
+      "pages": "১২২–১২৪"
+     },
+     "extra": {
+      "text": "Titles & Epithets #১৬–১৮",
+      "pages": "১৯৩"
+     }
+    },
+    {
+     "day": 7,
+     "absDay": 42,
+     "selfTest": true,
+     "main": {
+      "text": "Self Test দিন + Consolidated Reference Table রিভিশন করুন",
+      "pages": "১২৪, ১৩৭, ১৬৯"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: চিত্রে লুকানো আকৃতি [Low]",
+      "pages": "৫৮৮–৫৮৯"
+     },
+     "bangla": {
+      "text": "রিভিশন — এই সপ্তাহের সব আইটেম",
+      "pages": ""
+     },
+     "vocab": {
+      "text": "রিভিশন ডে — Block ৬ এর সব শব্দ ঝালাই (#১৫১–#১৮০)",
+      "words": [],
+      "pages": ""
+     }
+    }
+   ]
+  },
+  {
+   "week": 7,
+   "title": "বাংলাদেশ বিষয়াবলি — সূচনা",
+   "subjects": [
+    "bangladesh"
+   ],
+   "days": [
+    {
+     "day": 1,
+     "absDay": 43,
+     "live": "লাইভ ক্লাস ১৩ — বাংলাদেশ বিষয়াবলি ০১",
+     "main": {
+      "text": "বাংলাদেশ বিষয়াবলি: সিলেবাস ও মানবণ্টন, অধ্যায়ভিত্তিক পড়ার কৌশল ও ট্রেন্ড অ্যানালাইসিস + জাতীয় বিষয়াবলি (১ম অংশ): নামকরণ, প্রাচীন জনপদ-রাজবংশ, মধ্যযুগ-মুঘল- ব্রিটিশ শাসন, বঙ্গভঙ্গ, ভারত বিভাগ",
+      "pages": "৩০১–৩০২, ৩০৩–৩০৯"
+     },
+     "math": {
+      "text": "গণিত: সরল ও দ্বিঘাত সমীকরণ [High]",
+      "pages": "৫২৯–৫৩০"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ১৫৪ থেকে ১৭০ (১৭টি)",
+      "pages": "১৬০"
+     },
+     "vocab": {
+      "text": "Block ৭ · Day ১ — #১৮১–#১৮৫",
+      "words": [
+       "DEPLORE",
+       "DEPOSITION",
+       "DEPRAVED",
+       "DERIDE",
+       "DESICCATE"
+      ],
+      "pages": "১৩১–১৩৩"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #১৯৯–২০৯",
+      "pages": "২৪৪–২৪৫"
+     }
+    },
+    {
+     "day": 2,
+     "absDay": 44,
+     "main": {
+      "text": "জাতীয় বিষয়াবলি (২য় অংশ) [High]: ভাষা আন্দোলন, ছয় দফা, মুক্তিযুদ্ধ, অস্থায়ী সরকার, বিজয় ও আত্মসমর্পণ",
+      "pages": "৩১০–৩১৯"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: চিত্রে লুকানো আকৃতি [Low]",
+      "pages": "৫৮৮–৫৮৯"
+     },
+     "bangla": {
+      "text": "সমার্থক শব্দ — ৬৭ থেকে ৭৭ (১১টি)",
+      "pages": "১৫৭"
+     },
+     "vocab": {
+      "text": "Block ৭ · Day ২ — #১৮৬–#১৯০",
+      "words": [
+       "DESPONDENT",
+       "DESTITUTE",
+       "DESULTORY",
+       "DETER",
+       "DETRIMENTAL"
+      ],
+      "pages": "১৩৩–১৩৬"
+     },
+     "extra": {
+      "text": "Prepositions #৩১–৩৫",
+      "pages": "২২৯–২৩০"
+     }
+    },
+    {
+     "day": 3,
+     "absDay": 45,
+     "main": {
+      "text": "কৃষিজ সম্পদ ও জনসংখ্যা-আদমশুমারি- নৃগোষ্ঠী (একসাথে, দুটোই তুলনামূলক ছোট অধ্যায়)",
+      "pages": "৩২০–৩৩১"
+     },
+     "math": {
+      "text": "গণিত: অসমতা (Inequality) [Medium]",
+      "pages": "৫৩০–৫৩১"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ১৭১ থেকে ১৮৭ (১৭টি)",
+      "pages": "১৬০–১৬১"
+     },
+     "vocab": {
+      "text": "Block ৭ · Day ৩ — #১৯১–#১৯৫",
+      "words": [
+       "DEVIATE",
+       "DEVOUT",
+       "DEXTEROUS",
+       "DIATRIBE",
+       "DICHOTOMY"
+      ],
+      "pages": "১৩৬–১৩৯"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #২১০–২২০",
+      "pages": "২৪৫"
+     }
+    },
+    {
+     "day": 4,
+     "absDay": 46,
+     "live": "লাইভ ক্লাস ১৪ — বাংলাদেশ বিষয়াবলি ০২",
+     "main": {
+      "text": "বাংলাদেশের অর্থনীতি",
+      "pages": "৩৩২–৩৩৬"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: অ-মৌখিক চিত্র ধারা [Low]",
+      "pages": "৫৮৯–৫৯০"
+     },
+     "bangla": {
+      "text": "বানান শুদ্ধি — ৩৪ থেকে ৪৪ (১১টি)",
+      "pages": "১৫২–১৫৩"
+     },
+     "vocab": {
+      "text": "Block ৭ · Day ৪ — #১৯৬–#২০০",
+      "words": [
+       "DIDACTIC",
+       "DIFFIDENT",
+       "DIGRESS",
+       "DILATE",
+       "DILATORY"
+      ],
+      "pages": "১৩৯–১৪১"
+     },
+     "extra": {
+      "text": "Phrasal Verbs #৩১–৩৫",
+      "pages": "২১৯–২২০"
+     }
+    },
+    {
+     "day": 5,
+     "absDay": 47,
+     "main": {
+      "text": "প্রথম চার অধ্যায় রিভিউ + সংশ্লিষ্ট রেফারেন্স টেবিল",
+      "pages": "৩০৩–৩৩৬"
+     },
+     "math": {
+      "text": "গণিত: অসমতা (Inequality) [Medium]",
+      "pages": "৫৩০–৫৩১"
+     },
+     "bangla": {
+      "text": "পারিভাষিক শব্দ — ৯১ থেকে ১০৫ (১৫টি)",
+      "pages": "১৬৬"
+     },
+     "vocab": {
+      "text": "Block ৭ · Day ৫ — #২০১–#২০৫",
+      "words": [
+       "DILIGENT",
+       "DIMINUTIVE",
+       "DIRGE",
+       "DISCERN",
+       "DISCORDANT"
+      ],
+      "pages": "১৪২–১৪৪"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #২২১–২৩১",
+      "pages": "২৪৫"
+     }
+    },
+    {
+     "day": 6,
+     "absDay": 48,
+     "main": {
+      "text": "এই সপ্তাহের সংযোজন ও সংশোধন নোট — বইয়ে সবুজ ও লাল কলমে তুলুন (অথবা আলাদা খাতায় লিখে চ্যাপ্টারের শেষে রাখুন) + এই সপ্তাহের 'সংক্ষিপ্ত রেফারেন্স টেবিল' মুখস্থ করুন",
+      "pages": "৩২০, ৩২৭, ৩৩২"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: অ-মৌখিক চিত্র ধারা [Low]",
+      "pages": "৫৮৯–৫৯০"
+     },
+     "bangla": {
+      "text": "বাক্য সংকোচন — ৪৫ থেকে ৫৫ (১১টি)",
+      "pages": "১৪৯"
+     },
+     "vocab": {
+      "text": "Block ৭ · Day ৬ — #২০৬–#২১০",
+      "words": [
+       "DISDAIN",
+       "DISPARAGE",
+       "DISPARATE",
+       "DISPASSIONATE",
+       "DISSEMINATE"
+      ],
+      "pages": "১৪৫–১৪৭"
+     },
+     "extra": {
+      "text": "Titles & Epithets #১৯–২১",
+      "pages": "১৯৩"
+     }
+    },
+    {
+     "day": 7,
+     "absDay": 49,
+     "selfTest": true,
+     "main": {
+      "text": "আংশিক Self Test (অধ্যায় ১-৪ পর্যন্ত) + ভুল প্রশ্ন রিভিশন",
+      "pages": "৩০৯, ৩২৬, ৩৩১, ৩৩৬"
+     },
+     "math": {
+      "text": "গণিত: সরল সহসমীকরণ [Medium]",
+      "pages": "৫৩১–৫৩২"
+     },
+     "bangla": {
+      "text": "রিভিশন — এই সপ্তাহের সব আইটেম",
+      "pages": ""
+     },
+     "vocab": {
+      "text": "রিভিশন ডে — Block ৭ এর সব শব্দ ঝালাই (#১৮১–#২১০)",
+      "words": [],
+      "pages": ""
+     }
+    }
+   ]
+  },
+  {
+   "week": 8,
+   "title": "বাংলাদেশ বিষয়াবলি — সমাপ্তি",
+   "subjects": [
+    "bangladesh"
+   ],
+   "days": [
+    {
+     "day": 1,
+     "absDay": 50,
+     "live": "লাইভ ক্লাস ১৫ — বাংলাদেশ বিষয়াবলি ০৩",
+     "main": {
+      "text": "বাংলাদেশের শিল্প ও বাণিজ্য",
+      "pages": "৩৩৭–৩৪১"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: কাগজ ভাঁজ ও ছিদ্র [Low]",
+      "pages": "৫৯০"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ১৮৮ থেকে ২০৪ (১৭টি)",
+      "pages": "১৬১"
+     },
+     "vocab": {
+      "text": "Block ৮ · Day ১ — #২১১–#২১৫",
+      "words": [
+       "DISSONANCE",
+       "DISTEND",
+       "DIVERGE",
+       "DIVULGE",
+       "DOCILE"
+      ],
+      "pages": "১৫০–১৫২"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #২৩২–২৪২",
+      "pages": "২৪৬"
+     }
+    },
+    {
+     "day": 2,
+     "absDay": 51,
+     "main": {
+      "text": "বাংলাদেশের সংবিধান ([High] — সবচেয়ে বেশি প্রশ্ন)",
+      "pages": "৩৪২–৩৪৮"
+     },
+     "math": {
+      "text": "গণিত: সরল সহসমীকরণ [Medium]",
+      "pages": "৫৩১–৫৩২"
+     },
+     "bangla": {
+      "text": "সমার্থক শব্দ — ৭৮ থেকে ৮৮ (১১টি)",
+      "pages": "১৫৭"
+     },
+     "vocab": {
+      "text": "Block ৮ · Day ২ — #২১৬–#২২০",
+      "words": [
+       "DOCTRINAIRE",
+       "DOGMATIC",
+       "DORMANT",
+       "DUBIOUS",
+       "DUPLICITY"
+      ],
+      "pages": "১৫৩–১৫৫"
+     },
+     "extra": {
+      "text": "Prepositions #৩৬–৪০",
+      "pages": "২৩০"
+     }
+    },
+    {
+     "day": 3,
+     "absDay": 52,
+     "main": {
+      "text": "বাংলাদেশের রাজনৈতিক ব্যবস্থা",
+      "pages": "৩৪৯–৩৫২"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: কাগজ ভাঁজ ও ছিদ্র [Low]",
+      "pages": "৫৯০"
+     },
+     "bangla": {
+      "text": "শব্দজোড় — ৪০ থেকে ৫২ (১৩টি)",
+      "pages": "১৬৪–১৬৫"
+     },
+     "vocab": {
+      "text": "Block ৮ · Day ৩ — #২২১–#২২৫",
+      "words": [
+       "EBULLIENT",
+       "ECCENTRIC",
+       "ECLECTIC",
+       "EFFICACY",
+       "EFFRONTERY"
+      ],
+      "pages": "১৫৬–১৫৮"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #২৪৩–২৫৩",
+      "pages": "২৪৬"
+     }
+    },
+    {
+     "day": 4,
+     "absDay": 53,
+     "live": "লাইভ ক্লাস ১৬ — বাংলাদেশ বিষয়াবলি ০৪",
+     "main": {
+      "text": "বাংলাদেশের সরকার ব্যবস্থা",
+      "pages": "৩৫৩–৩৫৭"
+     },
+     "math": {
+      "text": "গণিত: রেখা ও কোণ [Medium]",
+      "pages": "৫৩৫"
+     },
+     "bangla": {
+      "text": "বাক্য সংকোচন — ৫৬ থেকে ৬৬ (১১টি)",
+      "pages": "১৪৯–১৫০"
+     },
+     "vocab": {
+      "text": "Block ৮ · Day ৪ — #২২৬–#২৩০",
+      "words": [
+       "EGREGIOUS",
+       "ELOQUENT",
+       "EMBELLISH",
+       "EMINENT",
+       "EMPIRICAL"
+      ],
+      "pages": "১৫৯–১৬১"
+     },
+     "extra": {
+      "text": "Phrasal Verbs #৩৬–৪০",
+      "pages": "২২০"
+     }
+    },
+    {
+     "day": 5,
+     "absDay": 54,
+     "main": {
+      "text": "জাতীয় অর্জন, বিশিষ্ট ব্যক্তিত্ব, প্রতিষ্ঠান, পুরস্কার, খেলাধুলা ও গণমাধ্যম",
+      "pages": "৩৫৮–৩৬১"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: রক্তের সম্পর্ক নির্ণয় [High]",
+      "pages": "৫৯৪–৫৯৫"
+     },
+     "bangla": {
+      "text": "পারিভাষিক শব্দ — ১০৬ থেকে ১২০ (১৫টি)",
+      "pages": "১৬৬–১৬৭"
+     },
+     "vocab": {
+      "text": "Block ৮ · Day ৫ — #২৩১–#২৩৫",
+      "words": [
+       "ENERVATE",
+       "ENGENDER",
+       "ENIGMA",
+       "ENMITY",
+       "ENTERPRISE"
+      ],
+      "pages": "১৬১–১৬৪"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #২৫৪–২৬৪",
+      "pages": "২৪৬–২৪৭"
+     }
+    },
+    {
+     "day": 6,
+     "absDay": 55,
+     "main": {
+      "text": "এই সপ্তাহের সংযোজন ও সংশোধন নোট — বইয়ে সবুজ ও লাল কলমে তুলুন (অথবা আলাদা খাতায় লিখে চ্যাপ্টারের শেষে রাখুন) + এই সপ্তাহের 'সংক্ষিপ্ত রেফারেন্স টেবিল' মুখস্থ করুন",
+      "pages": "৩৬২–৩৬৮"
+     },
+     "math": {
+      "text": "গণিত: রেখা ও কোণ [Medium]",
+      "pages": "৫৩৫"
+     },
+     "bangla": {
+      "text": "বাগধারা ও প্রবাদ — ৫৬ থেকে ৬৬ (১১টি)",
+      "pages": "১৫৫"
+     },
+     "vocab": {
+      "text": "Block ৮ · Day ৬ — #২৩৬–#২৪০",
+      "words": [
+       "ENTICE",
+       "EPHEMERAL",
+       "EQUANIMITY",
+       "EQUIVOCAL",
+       "ERRATIC"
+      ],
+      "pages": "১৬৪–১৬৬"
+     },
+     "extra": {
+      "text": "Titles & Epithets #২২–২৪",
+      "pages": "১৯৩"
+     }
+    },
+    {
+     "day": 7,
+     "absDay": 56,
+     "selfTest": true,
+     "main": {
+      "text": "সম্পূর্ণ Self Test + সব রেফারেন্স টেবিল (ক–ঝ) একবার দেখুন + সম্পূর্ণ বিষয় রিভিশন",
+      "pages": "৩৪১, ৩৪৮, ৩৫২, ৩৫৭, ৩৬১"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: রক্তের সম্পর্ক নির্ণয় [High]",
+      "pages": "৫৯৪–৫৯৫"
+     },
+     "bangla": {
+      "text": "রিভিশন — এই সপ্তাহের সব আইটেম",
+      "pages": ""
+     },
+     "vocab": {
+      "text": "রিভিশন ডে — Block ৮ এর সব শব্দ ঝালাই (#২১১–#২৪০)",
+      "words": [],
+      "pages": ""
+     }
+    }
+   ]
+  },
+  {
+   "week": 9,
+   "title": "English Literature",
+   "subjects": [
+    "english"
+   ],
+   "days": [
+    {
+     "day": 1,
+     "absDay": 57,
+     "live": "লাইভ ক্লাস ১৭ — English Literature ০১",
+     "main": {
+      "text": "English Literature: Question Analysis ও Repeat Cluster Alert + The Old English Period, The Middle English Period",
+      "pages": "১৭৩, ১৭৪–১৭৫"
+     },
+     "math": {
+      "text": "গণিত: ত্রিভুজ সংক্রান্ত উপপাদ্য [High]",
+      "pages": "৫৩৫–৫৩৮"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ২০৫ থেকে ২২১ (১৭টি)",
+      "pages": "১৬১"
+     },
+     "vocab": {
+      "text": "Block ৯ · Day ১ — #২৪১–#২৪৫",
+      "words": [
+       "ERUDITE",
+       "ESOTERIC",
+       "EULOGISTIC",
+       "EUPHEMISM",
+       "EUPHONIOUS"
+      ],
+      "pages": "১৬৯–১৭১"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #২৬৫–২৭৫",
+      "pages": "২৪৭"
+     }
+    },
+    {
+     "day": 2,
+     "absDay": 58,
+     "main": {
+      "text": "The Renaissance (Shakespeare-সহ) — [High] priority",
+      "pages": "১৭৫–১৮২"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: কোডিং- ডিকোডিং [High]",
+      "pages": "৫৯৫–৫৯৬"
+     },
+     "bangla": {
+      "text": "সমার্থক শব্দ — ৮৯ থেকে ৯৯ (১১টি)",
+      "pages": "১৫৭"
+     },
+     "vocab": {
+      "text": "Block ৯ · Day ২ — #২৪৬–#২৫০",
+      "words": [
+       "EXACERBATE",
+       "EXACTING",
+       "EXASPERATE",
+       "EXECRABLE",
+       "EXEMPLARY"
+      ],
+      "pages": "১৭২–১৭৪"
+     },
+     "extra": {
+      "text": "Prepositions #৪১–৪৫",
+      "pages": "২৩০"
+     }
+    },
+    {
+     "day": 3,
+     "absDay": 59,
+     "main": {
+      "text": "The Neo-Classical Period, The Romantic Period",
+      "pages": "১৮২–১৮৮"
+     },
+     "math": {
+      "text": "গণিত: ত্রিভুজ সংক্রান্ত উপপাদ্য [High]",
+      "pages": "৫৩৫–৫৩৮"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ২২২ থেকে ২৩৮ (১৭টি)",
+      "pages": "১৬১–১৬২"
+     },
+     "vocab": {
+      "text": "Block ৯ · Day ৩ — #২৫১–#২৫৫",
+      "words": [
+       "EXONERATE",
+       "EXORBITANT",
+       "EXPEDITE",
+       "EXPLICIT",
+       "EXTANT"
+      ],
+      "pages": "১৭৫–১৭৭"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #২৭৬–২৮৬",
+      "pages": "২৪৭"
+     }
+    },
+    {
+     "day": 4,
+     "absDay": 60,
+     "live": "লাইভ ক্লাস ১৮ — English Literature ০২",
+     "main": {
+      "text": "The Victorian Period",
+      "pages": "১৮৮–১৯০"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: কোডিং- ডিকোডিং [High]",
+      "pages": "৫৯৫–৫৯৬"
+     },
+     "bangla": {
+      "text": "বানান শুদ্ধি — ৪৫ থেকে ৫৫ (১১টি)",
+      "pages": "১৫৩"
+     },
+     "vocab": {
+      "text": "Block ৯ · Day ৪ — #২৫৬–#২৬০",
+      "words": [
+       "EXTRANEOUS",
+       "EXTRAVAGANT",
+       "FABRICATE",
+       "FACADE",
+       "FACETIOUS"
+      ],
+      "pages": "১৭৭–১৮০"
+     },
+     "extra": {
+      "text": "Phrasal Verbs #৪১–৪৫",
+      "pages": "২২০"
+     }
+    },
+    {
+     "day": 5,
+     "absDay": 61,
+     "main": {
+      "text": "The Modern & Post-Modern Periods + Master Reference (Titles & Epithets)",
+      "pages": "১৯০–২০২"
+     },
+     "math": {
+      "text": "গণিত: চতুর্ভুজ সংক্রান্ত উপপাদ্য [Medium]",
+      "pages": "৫৩৮–৫৩৯"
+     },
+     "bangla": {
+      "text": "পারিভাষিক শব্দ — ১২১ থেকে ১৩৫ (১৫টি)",
+      "pages": "১৬৭"
+     },
+     "vocab": {
+      "text": "Block ৯ · Day ৫ — #২৬১–#২৬৫",
+      "words": [
+       "FACSIMILE",
+       "FALLACY",
+       "FALLOW",
+       "FASTIDIOUS",
+       "FATHOM"
+      ],
+      "pages": "১৮০–১৮৩"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #২৮৭–২৯৭",
+      "pages": "২৪৭–২৪৮"
+     }
+    },
+    {
+     "day": 6,
+     "absDay": 62,
+     "main": {
+      "text": "এই সপ্তাহের সংযোজন ও সংশোধন নোট — বইয়ে সবুজ ও লাল কলমে তুলুন (অথবা আলাদা খাতায় লিখে চ্যাপ্টারের শেষে রাখুন) + এই সপ্তাহের 'সংক্ষিপ্ত রেফারেন্স টেবিল' মুখস্থ করুন",
+      "pages": "১৯২–২০২"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: সাদৃশ্য নির্ণয় [Medium]",
+      "pages": "৫৯৬–৫৯৭"
+     },
+     "bangla": {
+      "text": "বাগধারা ও প্রবাদ — ৬৭ থেকে ৭৭ (১১টি)",
+      "pages": "১৫৫"
+     },
+     "vocab": {
+      "text": "Block ৯ · Day ৬ — #২৬৬–#২৭০",
+      "words": [
+       "FERAL",
+       "FERMENT",
+       "FERVENT",
+       "FICKLE",
+       "FLAGRANT"
+      ],
+      "pages": "১৮৩–১৮৬"
+     },
+     "extra": {
+      "text": "Titles & Epithets #২৫–২৭",
+      "pages": "১৯৪"
+     }
+    },
+    {
+     "day": 7,
+     "absDay": 63,
+     "selfTest": true,
+     "main": {
+      "text": "Self Test দিন",
+      "pages": "১৭৩–২০২"
+     },
+     "math": {
+      "text": "গণিত: চতুর্ভুজ ও বহুভুজ (Polygon) [Medium]",
+      "pages": "৫৩৮–৫৩৯"
+     },
+     "bangla": {
+      "text": "রিভিশন — এই সপ্তাহের সব আইটেম",
+      "pages": ""
+     },
+     "vocab": {
+      "text": "রিভিশন ডে — Block ৯ এর সব শব্দ ঝালাই (#২৪১–#২৭০)",
+      "words": [],
+      "pages": ""
+     }
+    }
+   ]
+  },
+  {
+   "week": 10,
+   "title": "English Grammar",
+   "subjects": [
+    "english"
+   ],
+   "days": [
+    {
+     "day": 1,
+     "absDay": 64,
+     "live": "লাইভ ক্লাস ১৯ — English Grammar ০১",
+     "main": {
+      "text": "English Grammar: Strategy, Syllabus Map ও PYQ Analysis + Chapter 2 — Noun",
+      "pages": "২০৩–২০৬, ২০৭–২১২"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: সাদৃশ্য নির্ণয় [Medium]",
+      "pages": "৫৯৬–৫৯৭"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ২৩৯ থেকে ২৫৫ (১৭টি)",
+      "pages": "১৬২"
+     },
+     "vocab": {
+      "text": "Block ১০ · Day ১ — #২৭১–#২৭৫",
+      "words": [
+       "FLEDGLING",
+       "FLORID",
+       "FORSAKE",
+       "FORTUITOUS",
+       "FRANCHISE"
+      ],
+      "pages": "১৮৯–১৯১"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #২৯৮–৩০৮",
+      "pages": "২৪৮"
+     }
+    },
+    {
+     "day": 2,
+     "absDay": 65,
+     "main": {
+      "text": "Chapter 3 — Pronoun, Chapter 4 — Verb ও Tense",
+      "pages": "২১৩–২২১"
+     },
+     "math": {
+      "text": "গণিত: ক্ষেত্রফল-শতকরা পরিবর্তন [Low]",
+      "pages": "৫৩৯–৫৪০"
+     },
+     "bangla": {
+      "text": "সমার্থক শব্দ — ১০০ থেকে ১১০ (১১টি)",
+      "pages": "১৫৭"
+     },
+     "vocab": {
+      "text": "Block ১০ · Day ২ — #২৭৬–#২৮০",
+      "words": [
+       "FRIGHT",
+       "FRIVOLOUS",
+       "FRUGAL",
+       "FUSION",
+       "FUTILE"
+      ],
+      "pages": "১৯১–১৯৩"
+     },
+     "extra": {
+      "text": "Prepositions #৪৬–৫০",
+      "pages": "২৩০"
+     }
+    },
+    {
+     "day": 3,
+     "absDay": 66,
+     "main": {
+      "text": "Chapter 5 — Adjective & Adverb, Chapter 6 — Preposition",
+      "pages": "২২২–২৩১"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: অবস্থান ও ক্রম নির্ণয় [Medium]",
+      "pages": "৫৯৭–৫৯৮"
+     },
+     "bangla": {
+      "text": "বাক্য সংকোচন — ৬৭ থেকে ৭৭ (১১টি)",
+      "pages": "১৫০"
+     },
+     "vocab": {
+      "text": "Block ১০ · Day ৩ — #২৮১–#২৮৫",
+      "words": [
+       "GARRULOUS",
+       "GENUFLECT",
+       "GERMANE",
+       "GIST",
+       "GLUTTONY"
+      ],
+      "pages": "১৯৪–১৯৬"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #৩০৯–৩১৯",
+      "pages": "২৪৮–২৪৯"
+     }
+    },
+    {
+     "day": 4,
+     "absDay": 67,
+     "live": "লাইভ ক্লাস ২০ — English Grammar ০২",
+     "main": {
+      "text": "Chapter 7 — Conjunction, Chapter 8 — Idioms & Phrases (8.1 PYQ তালিকা)",
+      "pages": "২৩২–২৩৮"
+     },
+     "math": {
+      "text": "গণিত: ক্ষেত্রফল-শতকরা পরিবর্তন [Low]",
+      "pages": "৫৩৯–৫৪০"
+     },
+     "bangla": {
+      "text": "শব্দজোড় — ৫৩ থেকে ৬৫ (১৩টি)",
+      "pages": "১৬৫"
+     },
+     "vocab": {
+      "text": "Block ১০ · Day ৪ — #২৮৬–#২৯০",
+      "words": [
+       "GRANDIOSE",
+       "GREGARIOUS",
+       "GULLIBLE",
+       "HACKNEYED",
+       "HAMPER"
+      ],
+      "pages": "১৯৭–১৯৯"
+     },
+     "extra": {
+      "text": "Phrasal Verbs #৪৬–৫০",
+      "pages": "২২০"
+     }
+    },
+    {
+     "day": 5,
+     "absDay": 68,
+     "main": {
+      "text": "Chapter 8 — Idioms & Phrases (8.2 রেফারেন্স তালিকা) + Self Test",
+      "pages": "২৩৯–২৫০"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: অবস্থান ও ক্রম নির্ণয় [Medium]",
+      "pages": "৫৯৭–৫৯৮"
+     },
+     "bangla": {
+      "text": "পারিভাষিক শব্দ — ১৩৬ থেকে ১৫০ (১৫টি)",
+      "pages": "১৬৭"
+     },
+     "vocab": {
+      "text": "Block ১০ · Day ৫ — #২৯১–#২৯৫",
+      "words": [
+       "HAPHAZARD",
+       "HARBINGER",
+       "HAUGHTY",
+       "HEDONISM",
+       "HERETIC"
+      ],
+      "pages": "২০০–২০২"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #৩২০–৩৩০",
+      "pages": "২৪৯"
+     }
+    },
+    {
+     "day": 6,
+     "absDay": 69,
+     "main": {
+      "text": "এই সপ্তাহের সংযোজন ও সংশোধন নোট — বইয়ে সবুজ ও লাল কলমে তুলুন (অথবা আলাদা খাতায় লিখে চ্যাপ্টারের শেষে রাখুন) + এই সপ্তাহের 'সংক্ষিপ্ত রেফারেন্স টেবিল' মুখস্থ করুন",
+      "pages": "২৭০–২৭১"
+     },
+     "math": {
+      "text": "গণিত: বৃত্ত সংক্রান্ত ক্ষেত্রফল [Medium]",
+      "pages": "৫৪০–৫৪৪"
+     },
+     "bangla": {
+      "text": "বাগধারা ও প্রবাদ — ৭৮ থেকে ৮৮ (১১টি)",
+      "pages": "১৫৫–১৫৬"
+     },
+     "vocab": {
+      "text": "Block ১০ · Day ৬ — #২৯৬–#৩০০",
+      "words": [
+       "HIBERNATE",
+       "HINDRANCE",
+       "HOMOGENEOUS",
+       "HYPERBOLE",
+       "HYPOCRISY"
+      ],
+      "pages": "২০৩–২০৫"
+     },
+     "extra": {
+      "text": "Titles & Epithets #২৮–৩০",
+      "pages": "১৯৪"
+     }
+    },
+    {
+     "day": 7,
+     "absDay": 70,
+     "selfTest": true,
+     "main": {
+      "text": "Self Test দিন (Answer Key দেখে যাচাই করুন) + সম্পূর্ণ বিষয় রিভিশন",
+      "pages": "২০৬, ২১২, ২১৫, ২২১, ২২৪"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: বানান (Spelling) [Medium]",
+      "pages": "৫৯৮–৫৯৯"
+     },
+     "bangla": {
+      "text": "রিভিশন — এই সপ্তাহের সব আইটেম",
+      "pages": ""
+     },
+     "vocab": {
+      "text": "রিভিশন ডে — Block ১০ এর সব শব্দ ঝালাই (#২৭১–#৩০০)",
+      "words": [],
+      "pages": ""
+     }
+    }
+   ]
+  },
+  {
+   "week": 11,
+   "title": "আন্তর্জাতিক বিষয়াবলি",
+   "subjects": [
+    "international"
+   ],
+   "days": [
+    {
+     "day": 1,
+     "absDay": 71,
+     "live": "লাইভ ক্লাস ২১ — আন্তর্জাতিক বিষয়াবলি ০১",
+     "main": {
+      "text": "অধ্যায় ১: বৈশ্বিক ইতিহাস, আঞ্চলিক ব্যবস্থা (SAARC, ASEAN) ও ভূ-রাজনীতি",
+      "pages": "৩৬৯–৩৮২"
+     },
+     "math": {
+      "text": "গণিত: বৃত্ত সংক্রান্ত ক্ষেত্রফল [Medium]",
+      "pages": "৫৪০–৫৪৪"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ২৫৬ থেকে ২৭২ (১৭টি)",
+      "pages": "১৬২"
+     },
+     "vocab": {
+      "text": "Block ১১ · Day ১ — #৩০১–#৩০৫",
+      "words": [
+       "ICONOCLAST",
+       "IDIOSYNCRASY",
+       "IGNOMINIOUS",
+       "IMMINENT",
+       "IMPARTIAL"
+      ],
+      "pages": "২০৮–২১০"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #৩৩১–৩৪১",
+      "pages": "২৪৯"
+     }
+    },
+    {
+     "day": 2,
+     "absDay": 72,
+     "main": {
+      "text": "অধ্যায় ২: আন্তর্জাতিক নিরাপত্তা, পরমাণু চুক্তি ও ক্ষমতার সম্পর্ক তত্ত্ব",
+      "pages": "৩৮৩–৩৯০"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: বানান (Spelling) [Medium]",
+      "pages": "৫৯৮–৫৯৯"
+     },
+     "bangla": {
+      "text": "সমার্থক শব্দ — ১১১ থেকে ১২১ (১১টি)",
+      "pages": "১৫৭–১৫৮"
+     },
+     "vocab": {
+      "text": "Block ১১ · Day ২ — #৩০৬–#৩১০",
+      "words": [
+       "IMPECCABLE",
+       "IMPEDIMENT",
+       "IMPERTINENT",
+       "IMPERVIOUS",
+       "IMPETUOUS"
+      ],
+      "pages": "২১১–২১৩"
+     },
+     "extra": {
+      "text": "Prepositions #৫১–৫৫",
+      "pages": "২৩০"
+     }
+    },
+    {
+     "day": 3,
+     "absDay": 73,
+     "main": {
+      "text": "অধ্যায় ৩: সাম্প্রতিক ঘটনাবলি (ইরান- ইসরায়েল সংঘাত, কূটনৈতিক পরিবর্তন)",
+      "pages": "৩৯১–৩৯৭"
+     },
+     "math": {
+      "text": "গণিত: চিত্র দেখে ত্রিভুজ/চতুর্ভুজ গণনা [Low]",
+      "pages": "৫৪৪–৫৪৫"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ২৭৩ থেকে ২৮৯ (১৭টি)",
+      "pages": "১৬২"
+     },
+     "vocab": {
+      "text": "Block ১১ · Day ৩ — #৩১১–#৩১৫",
+      "words": [
+       "IMPLACABLE",
+       "IMPLICATE",
+       "IMPLICIT",
+       "IMPUDENT",
+       "INADVERTENT"
+      ],
+      "pages": "২১৩–২১৬"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #৩৪২–৩৫২",
+      "pages": "২৪৯–২৫০"
+     }
+    },
+    {
+     "day": 4,
+     "absDay": 74,
+     "live": "লাইভ ক্লাস ২২ — আন্তর্জাতিক বিষয়াবলি ০২",
+     "main": {
+      "text": "অধ্যায় ৪: আন্তর্জাতিক পরিবেশ ইস্যু, COP সম্মেলন ও পরিবেশ চুক্তি",
+      "pages": "৩৯৮–৪০৩"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: এলোমেলো অক্ষর থেকে শব্দ [Low]",
+      "pages": "৫৯৯–৬০০"
+     },
+     "bangla": {
+      "text": "বানান শুদ্ধি — ৫৬ থেকে ৬৬ (১১টি)",
+      "pages": "১৫৩"
+     },
+     "vocab": {
+      "text": "Block ১১ · Day ৪ — #৩১৬–#৩২০",
+      "words": [
+       "INCESSANT",
+       "INCLEMENT",
+       "INCONGRUOUS",
+       "INCONSEQUENTIAL",
+       "INCORRIGIBLE"
+      ],
+      "pages": "২১৬–২১৮"
+     },
+     "extra": {
+      "text": "Phrasal Verbs #৫১–৫৫",
+      "pages": "২২০"
+     }
+    },
+    {
+     "day": 5,
+     "absDay": 75,
+     "main": {
+      "text": "অধ্যায় ৫: আন্তর্জাতিক সংগঠন ও বৈশ্বিক অর্থনৈতিক প্রতিষ্ঠান (IMF, WB, WTO, NAM, OIC)",
+      "pages": "৪০৪–৪১১"
+     },
+     "math": {
+      "text": "গণিত: চিত্র দেখে ত্রিভুজ/চতুর্ভুজ গণনা [Low]",
+      "pages": "৫৪৪–৫৪৫"
+     },
+     "bangla": {
+      "text": "পারিভাষিক শব্দ — ১৫১ থেকে ১৬৫ (১৫টি)",
+      "pages": "১৬৭"
+     },
+     "vocab": {
+      "text": "Block ১১ · Day ৫ — #৩২১–#৩২৫",
+      "words": [
+       "INDIGENOUS",
+       "INDIGENT",
+       "INDOLENT",
+       "INEFFABLE",
+       "INERT"
+      ],
+      "pages": "২১৯–২২১"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #৩৫৩–৩৬৩",
+      "pages": "২৫০"
+     }
+    },
+    {
+     "day": 6,
+     "absDay": 76,
+     "main": {
+      "text": "এই সপ্তাহের সংযোজন ও সংশোধন নোট — বইয়ে সবুজ ও লাল কলমে তুলুন (অথবা আলাদা খাতায় লিখে চ্যাপ্টারের শেষে রাখুন) + এই সপ্তাহের 'সংক্ষিপ্ত রেফারেন্স টেবিল' মুখস্থ করুন",
+      "pages": "৪১২"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: এলোমেলো অক্ষর থেকে শব্দ [Low]",
+      "pages": "৫৯৯–৬০০"
+     },
+     "bangla": {
+      "text": "বাক্য সংকোচন — ৭৮ থেকে ৮৮ (১১টি)",
+      "pages": "১৫০"
+     },
+     "vocab": {
+      "text": "Block ১১ · Day ৬ — #৩২৬–#৩৩০",
+      "words": [
+       "INEXORABLE",
+       "INFAMOUS",
+       "INGENIOUS",
+       "INGENUOUS",
+       "INHERENT"
+      ],
+      "pages": "২২২–২২৪"
+     },
+     "extra": {
+      "text": "Titles & Epithets #৩১–৩৩",
+      "pages": "১৯৪"
+     }
+    },
+    {
+     "day": 7,
+     "absDay": 77,
+     "selfTest": true,
+     "main": {
+      "text": "অধ্যায় ১-২ এর Self Test দিন + রিভিশন",
+      "pages": "৩৮২, ৩৯০"
+     },
+     "math": {
+      "text": "গণিত: ঘনবস্তুর ক্ষেত্রফল ও আয়তন [Medium]",
+      "pages": "৫৪৫"
+     },
+     "bangla": {
+      "text": "রিভিশন — এই সপ্তাহের সব আইটেম",
+      "pages": ""
+     },
+     "vocab": {
+      "text": "রিভিশন ডে — Block ১১ এর সব শব্দ ঝালাই (#৩০১–#৩৩০)",
+      "words": [],
+      "pages": ""
+     }
+    }
+   ]
+  },
+  {
+   "week": 12,
+   "title": "গাণিতিক যুক্তি ও আন্তর্জাতিক বিষয়াবলি",
+   "subjects": [
+    "math",
+    "international"
+   ],
+   "days": [
+    {
+     "day": 1,
+     "absDay": 78,
+     "live": "লাইভ ক্লাস ২৩ — গাণিতিক যুক্তি ০১",
+     "main": {
+      "text": "গণিত: প্রশ্ন বিশ্লেষণ + গাণিতিক যুক্তি: সংখ্যা, ল.সা.গু ও গ.সা.গু, শতকরা, লাভ-ক্ষতি ও সরল-যৌগিক মুনাফা",
+      "pages": "৫০৫, ৫০৬–৫১৭"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: বিবৃতি ও সিদ্ধান্ত [Medium]",
+      "pages": "৬০০–৬০২"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ২৯০ থেকে ৩০৬ (১৭টি)",
+      "pages": "১৬২–১৬৩"
+     },
+     "vocab": {
+      "text": "Block ১২ · Day ১ — #৩৩১–#৩৩৫",
+      "words": [
+       "INHIBIT",
+       "INIMICAL",
+       "INITIATIVE",
+       "INNOCUOUS",
+       "INNUENDO"
+      ],
+      "pages": "২৩০–২৩২"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #৩৬৪–৩৭৪",
+      "pages": "২৫০"
+     }
+    },
+    {
+     "day": 2,
+     "absDay": 79,
+     "main": {
+      "text": "গাণিতিক যুক্তি: অনুপাত-সমানুপাত, ঐকিক নিয়ম, চৌবাচ্চা ও নল, ট্রেন, নৌকা-স্রোত, গড়, বয়স",
+      "pages": "৫১৮–৫২৪"
+     },
+     "math": {
+      "text": "গণিত: ঘনবস্তুর ক্ষেত্রফল ও আয়তন [Medium]",
+      "pages": "৫৪৫"
+     },
+     "bangla": {
+      "text": "সমার্থক শব্দ — ১২২ থেকে ১৩২ (১১টি)",
+      "pages": "১৫৮"
+     },
+     "vocab": {
+      "text": "Block ১২ · Day ২ — #৩৩৬–#৩৪০",
+      "words": [
+       "INSIDIOUS",
+       "INSINCERE",
+       "INSOUCIANCE",
+       "INSUBORDINATE",
+       "INSULAR"
+      ],
+      "pages": "২৩৩–২৩৫"
+     },
+     "extra": {
+      "text": "Prepositions #৫৬–৬০",
+      "pages": "২৩০"
+     }
+    },
+    {
+     "day": 3,
+     "absDay": 80,
+     "main": {
+      "text": "গাণিতিক যুক্তি: বীজগাণিতিক সূত্রাবলি, উৎপাদক, সমীকরণ ও অসমতা, সূচক ও লগারিদম, ধারা",
+      "pages": "৫২৭–৫৩৪, ৫৪৮–৫৫৩"
+     },
+     "math": {
+      "text": "মানসিক দক্ষতা: বিবৃতি ও সিদ্ধান্ত [Medium]",
+      "pages": "৬০০–৬০২"
+     },
+     "bangla": {
+      "text": "শব্দজোড় — ৬৬ থেকে ৭৮ (১৩টি)",
+      "pages": "১৬৫"
+     },
+     "vocab": {
+      "text": "Block ১২ · Day ৩ — #৩৪১–#৩৪৫",
+      "words": [
+       "INTRACTABLE",
+       "INTRANSIGENT",
+       "INTREPID",
+       "INVETERATE",
+       "IRASCIBLE"
+      ],
+      "pages": "২৩৬–২৩৮"
+     },
+     "extra": {
+      "text": "Idioms 8.2 #৩৭৫–৩৭৫",
+      "pages": "২৫০"
+     }
+    },
+    {
+     "day": 4,
+     "absDay": 81,
+     "live": "লাইভ ক্লাস ২৪ — গাণিতিক যুক্তি ০২",
+     "main": {
+      "text": "গাণিতিক যুক্তি: রেখা-কোণ-ত্রিভুজ-চতুর্ভুজ-বৃত্ত, ঘনবস্তু, সেট, বিন্যাস-সমাবেশ, পরিসংখ্যান ও সম্ভাব্যতা",
+      "pages": "৫৩৫–৫৪৭, ৫৫৪–৫৬৩"
+     },
+     "math": {
+      "text": "গণিত: সূচক (Exponent) [Medium]",
+      "pages": "৫৪৮–৫৪৯"
+     },
+     "bangla": {
+      "text": "বাক্য সংকোচন — ৮৯ থেকে ৯৯ (১১টি)",
+      "pages": "১৫০–১৫১"
+     },
+     "vocab": {
+      "text": "Block ১২ · Day ৪ — #৩৪৬–#৩৫০",
+      "words": [
+       "JUBILANT",
+       "JUXTAPOSE",
+       "LACONIC",
+       "LAMENT",
+       "LANGUISH"
+      ],
+      "pages": "২৩৯–২৪১"
+     },
+     "extra": {
+      "text": "Phrasal Verbs #৫৬–৬০",
+      "pages": "২২০"
+     }
+    },
+    {
+     "day": 5,
+     "absDay": 82,
+     "main": {
+      "text": "আন্তর্জাতিক বিষয়াবলি: অধ্যায় ১–৫ রিভিশন, সাম্প্রতিক ঘটনাবলি ও সব সংগঠনের প্রতিষ্ঠাসাল-সদস্যসংখ্যা",
+      "pages": "৩৬৯–৪১২"
+     },
+     "math": {
+      "text": "রিভিশন/অনুশীলন",
+      "pages": ""
+     },
+     "bangla": {
+      "text": "পারিভাষিক শব্দ — ১৬৬ থেকে ১৮০ (১৫টি)",
+      "pages": "১৬৭–১৬৮"
+     },
+     "vocab": {
+      "text": "Block ১২ · Day ৫ — #৩৫১–#৩৫৫",
+      "words": [
+       "LATENT",
+       "LAUDABLE",
+       "LETHARGIC",
+       "LITHE",
+       "LOQUACIOUS"
+      ],
+      "pages": "২৪২–২৪৪"
+     },
+     "extra": {
+      "text": "Idioms 8.2 Reerence — রিভিশন",
+      "pages": ""
+     }
+    },
+    {
+     "day": 6,
+     "absDay": 83,
+     "main": {
+      "text": "এই সপ্তাহের সংযোজন ও সংশোধন নোট — বইয়ে সবুজ ও লাল কলমে তুলুন (অথবা আলাদা খাতায় লিখে চ্যাপ্টারের শেষে রাখুন) + এই সপ্তাহের 'সংক্ষিপ্ত রেফারেন্স টেবিল' মুখস্থ করুন",
+      "pages": "৫২৪, ৫৬৩, ৪১২"
+     },
+     "math": {
+      "text": "গণিত: সূচক (Exponent) [Medium]",
+      "pages": "৫৪৮–৫৪৯"
+     },
+     "bangla": {
+      "text": "বাগধারা ও প্রবাদ — ৮৯ থেকে ৯৯ (১১টি)",
+      "pages": "১৫৬"
+     },
+     "vocab": {
+      "text": "Block ১২ · Day ৬ — #৩৫৬–#৩৬০",
+      "words": [
+       "LOUCHE",
+       "LUCID",
+       "LUCRATIVE",
+       "LUDICROUS",
+       "LUMINOUS"
+      ],
+      "pages": "২৪৪–২৪৬"
+     },
+     "extra": {
+      "text": "Titles & Epithets #৩৪–৩৫",
+      "pages": "১৯৪"
+     }
+    },
+    {
+     "day": 7,
+     "absDay": 84,
+     "selfTest": true,
+     "main": {
+      "text": "উভয় বিষয়ের Self Test দিন + সাপ্তাহিক অনলাইন পরীক্ষা",
+      "pages": "৫২৫, ৫৬৩, ৩৯৭, ৪০৩, ৪১১"
+     },
+     "math": {
+      "text": "রিভিশন/অনুশীলন",
+      "pages": ""
+     },
+     "bangla": {
+      "text": "রিভিশন — এই সপ্তাহের সব আইটেম",
+      "pages": ""
+     },
+     "vocab": {
+      "text": "রিভিশন ডে — Block ১২ এর সব শব্দ ঝালাই (#৩৩১–#৩৬০)",
+      "words": [],
+      "pages": ""
+     }
+    }
+   ]
+  },
+  {
+   "week": 13,
+   "title": "English Grammar — Part 2",
+   "subjects": [
+    "english"
+   ],
+   "days": [
+    {
+     "day": 1,
+     "absDay": 85,
+     "live": "লাইভ ক্লাস ২৫ — English Grammar ০৩",
+     "main": {
+      "text": "Chapter 9 — Clauses & Phrases: Clause বনাম Phrase, Noun/Adjective/Adverbial Clause",
+      "pages": "২৫১–২৫৪"
+     },
+     "math": {
+      "text": "গণিত: লগারিদম [Medium]",
+      "pages": "৫৪৯–৫৫০"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ৩০৭ থেকে ৩২৩ (১৭টি)",
+      "pages": "১৬৩"
+     },
+     "vocab": {
+      "text": "Block ১৩ · Day ১ — #৩৬১–#৩৬৫",
+      "words": [
+       "LUSCIOUS",
+       "MAGNANIMOUS",
+       "MALEVOLENT",
+       "MAVERICK",
+       "MELANCHOLY"
+      ],
+      "pages": "২৪৯–২৫২"
+     },
+     "extra": {
+      "text": "Idioms 8.1 #১–৯",
+      "pages": "২৩৫"
+     }
+    },
+    {
+     "day": 2,
+     "absDay": 86,
+     "main": {
+      "text": "Chapter 10 — Corrections: Subject-Verb Agreement Master Checklist",
+      "pages": "২৫৫–২৫৭"
+     },
+     "math": {
+      "text": "রিভিশন/অনুশীলন",
+      "pages": ""
+     },
+     "bangla": {
+      "text": "সমার্থক শব্দ — ১৩৩ থেকে ১৪৩ (১১টি)",
+      "pages": "১৫৮"
+     },
+     "vocab": {
+      "text": "Block ১৩ · Day ২ — #৩৬৬–#৩৭০",
+      "words": [
+       "MENDACITY",
+       "METAMORPHOSIS",
+       "METICULOUS",
+       "MITIGATE",
+       "MOMENTOUS"
+      ],
+      "pages": "২৫২–২৫৫"
+     },
+     "extra": {
+      "text": "Prepositions #৬১–৬৫",
+      "pages": "২৩০"
+     }
+    },
+    {
+     "day": 3,
+     "absDay": 87,
+     "main": {
+      "text": "Chapter 11 — Transformation & Voice: Sentence Types, Active-Passive",
+      "pages": "২৫৮–২৬২"
+     },
+     "math": {
+      "text": "গণিত: লগারিদম [Medium]",
+      "pages": "৫৪৯–৫৫০"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ৩২৪ থেকে ৩৪০ (১৭টি)",
+      "pages": "১৬৩"
+     },
+     "vocab": {
+      "text": "Block ১৩ · Day ৩ — #৩৭১–#৩৭৫",
+      "words": [
+       "MUNDANE",
+       "MUNIFICENT",
+       "MYOPIC",
+       "MYRIAD",
+       "NASCENT"
+      ],
+      "pages": "২৫৫–২৫৮"
+     },
+     "extra": {
+      "text": "Idioms 8.1 #১০–১৮",
+      "pages": "২৩৫"
+     }
+    },
+    {
+     "day": 4,
+     "absDay": 88,
+     "live": "লাইভ ক্লাস ২৬ — English Grammar ০৪",
+     "main": {
+      "text": "Chapter 12 — Degree ও তুলনামূলক রূপান্তর",
+      "pages": "২৬৩–২৬৫"
+     },
+     "math": {
+      "text": "রিভিশন/অনুশীলন",
+      "pages": ""
+     },
+     "bangla": {
+      "text": "বানান শুদ্ধি — ৬৭ থেকে ৭৭ (১১টি)",
+      "pages": "১৫৩"
+     },
+     "vocab": {
+      "text": "Block ১৩ · Day ৪ — #৩৭৬–#৩৮০",
+      "words": [
+       "NEBULOUS",
+       "NEFARIOUS",
+       "NIMBLE",
+       "NOSTALGIA",
+       "NOVICE"
+      ],
+      "pages": "২৫৮–২৬০"
+     },
+     "extra": {
+      "text": "Phrasal Verbs #৬১–৬৫",
+      "pages": "২২০"
+     }
+    },
+    {
+     "day": 5,
+     "absDay": 89,
+     "main": {
+      "text": "Chapter 13 — Vocabulary, Word Formation + Chapter 14 রেফারেন্স ও Master Trap List",
+      "pages": "২৬৬–২৭১"
+     },
+     "math": {
+      "text": "গণিত: সমান্তর অনুক্রম ও ধারা (AP) [High]",
+      "pages": "৫৫০–৫৫১"
+     },
+     "bangla": {
+      "text": "পারিভাষিক শব্দ — ১৮১ থেকে ১৯৫ (১৫টি)",
+      "pages": "১৬৮"
+     },
+     "vocab": {
+      "text": "Block ১৩ · Day ৫ — #৩৮১–#৩৮৫",
+      "words": [
+       "OBDURATE",
+       "OBLIVIOUS",
+       "OBSEQUIOUS",
+       "OBSTINATE",
+       "OBTUSE"
+      ],
+      "pages": "২৬১–২৬৩"
+     },
+     "extra": {
+      "text": "Idioms 8.1 #১৯–২৭",
+      "pages": "২৩৫–২৩৬"
+     }
+    },
+    {
+     "day": 6,
+     "absDay": 90,
+     "main": {
+      "text": "এই সপ্তাহের সংযোজন ও সংশোধন নোট — বইয়ে সবুজ ও লাল কলমে তুলুন (অথবা আলাদা খাতায় লিখে চ্যাপ্টারের শেষে রাখুন) + এই সপ্তাহের 'সংক্ষিপ্ত রেফারেন্স টেবিল' মুখস্থ করুন",
+      "pages": "২৭০–২৭১"
+     },
+     "math": {
+      "text": "রিভিশন/অনুশীলন",
+      "pages": ""
+     },
+     "bangla": {
+      "text": "বাগধারা ও প্রবাদ — ১০০ থেকে ১১০ (১১টি)",
+      "pages": "১৫৬"
+     },
+     "vocab": {
+      "text": "Block ১৩ · Day ৬ — #৩৮৬–#৩৯০",
+      "words": [
+       "OBVERSE",
+       "OFFICIOUS",
+       "OMINOUS",
+       "OMNIVOROUS",
+       "OPAQUE"
+      ],
+      "pages": "২৬৪–২৬৬"
+     },
+     "extra": {
+      "text": "Titles & Epithets — রিভিশন",
+      "pages": ""
+     }
+    },
+    {
+     "day": 7,
+     "absDay": 91,
+     "selfTest": true,
+     "main": {
+      "text": "Self Test দিন + সংক্ষিপ্ত রেফারেন্স টেবিল রিভিশন",
+      "pages": "২৩৩, ২৫৩, ২৫৬, ২৬২, ২৬৫, ২৬৮"
+     },
+     "math": {
+      "text": "গণিত: সমান্তর অনুক্রম ও ধারা (AP) [High]",
+      "pages": "৫৫০–৫৫১"
+     },
+     "bangla": {
+      "text": "রিভিশন — এই সপ্তাহের সব আইটেম",
+      "pages": ""
+     },
+     "vocab": {
+      "text": "রিভিশন ডে — Block ১৩ এর সব শব্দ ঝালাই (#৩৬১–#৩৯০)",
+      "words": [],
+      "pages": ""
+     }
+    }
+   ]
+  },
+  {
+   "week": 14,
+   "title": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "subjects": [
+    "geography"
+   ],
+   "days": [
+    {
+     "day": 1,
+     "absDay": 92,
+     "live": "লাইভ ক্লাস ২৭ — ভূগোল ও দুর্যোগ ০১",
+     "main": {
+      "text": "বাংলাদেশের ভৌগোলিক অবস্থান, সীমানা ও মহাকাশ পরিচিতি",
+      "pages": "৬০৭–৬১৯"
+     },
+     "math": {
+      "text": "রিভিশন/অনুশীলন",
+      "pages": ""
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ৩৪১ থেকে ৩৫৭ (১৭টি)",
+      "pages": "১৬৩–১৬৪"
+     },
+     "vocab": {
+      "text": "Block ১৪ · Day ১ — #৩৯১–#৩৯৫",
+      "words": [
+       "OSTENTATIOUS",
+       "OUTLANDISH",
+       "OVERT",
+       "PANACEA",
+       "PANACHE"
+      ],
+      "pages": "২৬৯–২৭১"
+     },
+     "extra": {
+      "text": "Idioms 8.1 #২৮–৩৬",
+      "pages": "২৩৬"
+     }
+    },
+    {
+     "day": 2,
+     "absDay": 93,
+     "main": {
+      "text": "অঞ্চলভিত্তিক ভৌত পরিবেশ: শিলা, ভূমিরূপ ও প্রাকৃতিক গঠন",
+      "pages": "৬২০–৬২৮"
+     },
+     "math": {
+      "text": "গণিত: গুণোত্তর অনুক্রম ও ধারা (GP) [Medium]",
+      "pages": "৫৫১–৫৫২"
+     },
+     "bangla": {
+      "text": "সমার্থক শব্দ — ১৪৪ থেকে ১৫৪ (১১টি)",
+      "pages": "১৫৮"
+     },
+     "vocab": {
+      "text": "Block ১৪ · Day ২ — #৩৯৬–#৪০০",
+      "words": [
+       "PANEGYRIC",
+       "PANORAMIC",
+       "PARADIGM",
+       "PARAGON",
+       "PARALLELISM"
+      ],
+      "pages": "২৭১–২৭৪"
+     },
+     "extra": {
+      "text": "Prepositions #৬৬–৬৬",
+      "pages": "২৩০"
+     }
+    },
+    {
+     "day": 3,
+     "absDay": 94,
+     "main": {
+      "text": "বাংলাদেশের পরিবেশ, প্রকৃতি ও সম্পদ",
+      "pages": "৬২৯–৬৩৫"
+     },
+     "math": {
+      "text": "রিভিশন/অনুশীলন",
+      "pages": ""
+     },
+     "bangla": {
+      "text": "বাক্য সংকোচন — ১০০ থেকে ১১০ (১১টি)",
+      "pages": "১৫১"
+     },
+     "vocab": {
+      "text": "Block ১৪ · Day ৩ — #৪০১–#৪০৫",
+      "words": [
+       "PARAMOUNT",
+       "PARSIMONIOUS",
+       "PAUCITY",
+       "PEDANTIC",
+       "PERCIPIENCE"
+      ],
+      "pages": "২৭৪–২৭৭"
+     },
+     "extra": {
+      "text": "Idioms 8.1 #৩৭–৪৫",
+      "pages": "২৩৬"
+     }
+    },
+    {
+     "day": 4,
+     "absDay": 95,
+     "live": "লাইভ ক্লাস ২৮ — ভূগোল ও দুর্যোগ ০২",
+     "main": {
+      "text": "আবহাওয়া, জলবায়ু ও বৈশ্বিক পরিবেশ পরিবর্তন",
+      "pages": "৬৩৬–৬৪১"
+     },
+     "math": {
+      "text": "গণিত: গুণোত্তর অনুক্রম ও ধারা (GP) [Medium]",
+      "pages": "৫৫১–৫৫২"
+     },
+     "bangla": {
+      "text": "শব্দজোড় — ৭৯ থেকে ৯১ (১৩টি)",
+      "pages": "১৬৫"
+     },
+     "vocab": {
+      "text": "Block ১৪ · Day ৪ — #৪০৬–#৪১০",
+      "words": [
+       "PERFUNCTORY",
+       "PERNICIOUS",
+       "PERPLEX",
+       "PERSONA",
+       "PERTINENT"
+      ],
+      "pages": "২৭৭–২৮০"
+     },
+     "extra": {
+      "text": "Phrasal Verbs #৬৬–৬৭",
+      "pages": "২২০"
+     }
+    },
+    {
+     "day": 5,
+     "absDay": 96,
+     "main": {
+      "text": "প্রাকৃতিক দুর্যোগ ও দুর্যোগ ব্যবস্থাপনা",
+      "pages": "৬৪২–৬৪৯"
+     },
+     "math": {
+      "text": "রিভিশন/অনুশীলন",
+      "pages": ""
+     },
+     "bangla": {
+      "text": "পারিভাষিক শব্দ — ১৯৬ থেকে ২১০ (১৫টি)",
+      "pages": "১৬৮"
+     },
+     "vocab": {
+      "text": "Block ১৪ · Day ৫ — #৪১১–#৪১৫",
+      "words": [
+       "PERVASIVE",
+       "PETRIFY",
+       "PIQUE",
+       "PLACATE",
+       "PLAGIARISM"
+      ],
+      "pages": "২৮০–২৮২"
+     },
+     "extra": {
+      "text": "Idioms 8.1 #৪৬–৫৪",
+      "pages": "২৩৬–২৩৭"
+     }
+    },
+    {
+     "day": 6,
+     "absDay": 97,
+     "main": {
+      "text": "এই সপ্তাহের সংযোজন ও সংশোধন নোট — বইয়ে সবুজ ও লাল কলমে তুলুন (অথবা আলাদা খাতায় লিখে চ্যাপ্টারের শেষে রাখুন) + এই সপ্তাহের 'সংক্ষিপ্ত রেফারেন্স টেবিল' মুখস্থ করুন",
+      "pages": "৬১৮, ৬২৭, ৬৩৪, ৬৪১"
+     },
+     "math": {
+      "text": "গণিত: সেট তত্ত্ব [Medium]",
+      "pages": "৫৫৪–৫৫৬"
+     },
+     "bangla": {
+      "text": "বাগধারা ও প্রবাদ — ১১১ থেকে ১২১ (১১টি)",
+      "pages": "১৫৬"
+     },
+     "vocab": {
+      "text": "Block ১৪ · Day ৬ — #৪১৬–#৪২০",
+      "words": [
+       "PLAUSIBLE",
+       "PLETHORA",
+       "POIGNANT",
+       "POLEMICAL",
+       "PRAGMATIC"
+      ],
+      "pages": "২৮৩–২৮৫"
+     },
+     "extra": {
+      "text": "Titles & Epithets — রিভিশন",
+      "pages": ""
+     }
+    },
+    {
+     "day": 7,
+     "absDay": 98,
+     "selfTest": true,
+     "main": {
+      "text": "Self Test দিন + রিভিশন",
+      "pages": "৬১৯, ৬২৮, ৬৩৫"
+     },
+     "math": {
+      "text": "রিভিশন/অনুশীলন",
+      "pages": ""
+     },
+     "bangla": {
+      "text": "রিভিশন — এই সপ্তাহের সব আইটেম",
+      "pages": ""
+     },
+     "vocab": {
+      "text": "রিভিশন ডে — Block ১৪ এর সব শব্দ ঝালাই (#৩৯১–#৪২০)",
+      "words": [],
+      "pages": ""
+     }
+    }
+   ]
+  },
+  {
+   "week": 15,
+   "title": "ICT — পর্ব ২ ও নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "subjects": [
+    "ict",
+    "ethics"
+   ],
+   "days": [
+    {
+     "day": 1,
+     "absDay": 99,
+     "live": "লাইভ ক্লাস ২৯ — ICT ও নৈতিকতা ০১",
+     "main": {
+      "text": "ICT: অপারেটিং সিস্টেম, প্রোগ্রামিং ভাষা ও অনুবাদক প্রোগ্রাম, অ্যালগরিদম দক্ষতা, ভাইরাস ও ম্যালওয়্যার, ফাইল কম্প্রেশন ও ব্যাকআপ + Self-Test",
+      "pages": "৪৮৬–৪৯০"
+     },
+     "math": {
+      "text": "গণিত: সেট তত্ত্ব [Medium]",
+      "pages": "৫৫৪–৫৫৬"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ৩৫৮ থেকে ৩৭৪ (১৭টি)",
+      "pages": "১৬৪"
+     },
+     "vocab": {
+      "text": "Block ১৫ · Day ১ — #৪২১–#৪২৫",
+      "words": [
+       "PREAMBLE",
+       "PRECARIOUS",
+       "PRECEDENT",
+       "PRECIPITATE",
+       "PRECOCIOUS"
+      ],
+      "pages": "২৮৮–২৯০"
+     },
+     "extra": {
+      "text": "Idioms 8.1 #৫৫–৬৩",
+      "pages": "২৩৭"
+     }
+    },
+    {
+     "day": 2,
+     "absDay": 100,
+     "main": {
+      "text": "ICT: ক্লাউড কম্পিউটিং, IoT ও AI-এর ব্যবহারিক প্রয়োগ, ব্লকচেইন, টেক-জায়ান্ট প্রতিষ্ঠান, বিশ্বগ্রাম, ন্যানোপ্রযুক্তি ও মহাকাশ প্রযুক্তি + Self-Test",
+      "pages": "৪৯১–৪৯৬"
+     },
+     "math": {
+      "text": "রিভিশন/অনুশীলন",
+      "pages": ""
+     },
+     "bangla": {
+      "text": "সমার্থক শব্দ — ১৫৫ থেকে ১৬৫ (১১টি)",
+      "pages": "১৫৮"
+     },
+     "vocab": {
+      "text": "Block ১৫ · Day ২ — #৪২৬–#৪৩০",
+      "words": [
+       "PRESUMPTUOUS",
+       "PRISTINE",
+       "PROCLIVITY",
+       "PROGNOSTICATION",
+       "PROLIFERATION"
+      ],
+      "pages": "২৯১–২৯৩"
+     },
+     "extra": {
+      "text": "Prepositions — রিভিশন",
+      "pages": ""
+     }
+    },
+    {
+     "day": 3,
+     "absDay": 101,
+     "main": {
+      "text": "ICT: ডেটাবেজের মৌলিক ধারণা, SQL, ডেটাবেজ ম্যানেজমেন্ট সফটওয়্যার, SQL বনাম NoSQL + Self-Test; গুরুত্বপূর্ণ Abbreviations, মূল সংখ্যা ও সাল, তুলনামূলক পার্থক্য",
+      "pages": "৪৯৭–৫০৪"
+     },
+     "math": {
+      "text": "গণিত: বিন্যাস ও সমাবেশ [High]",
+      "pages": "৫৫৬–৫৬০"
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ৩৭৫ থেকে ৩৯১ (১৭টি)",
+      "pages": "১৬৪"
+     },
+     "vocab": {
+      "text": "Block ১৫ · Day ৩ — #৪৩১–#৪৩৫",
+      "words": [
+       "PROLIFIC",
+       "PROMULGATE",
+       "PROPENSITY",
+       "PROSAIC",
+       "PROTOCOL"
+      ],
+      "pages": "২৯৩–২৯৬"
+     },
+     "extra": {
+      "text": "Idioms 8.1 #৬৪–৭২",
+      "pages": "২৩৭"
+     }
+    },
+    {
+     "day": 4,
+     "absDay": 102,
+     "live": "লাইভ ক্লাস ৩০ — ICT ও নৈতিকতা ০২",
+     "main": {
+      "text": "নৈতিকতা: সুশাসনের ধারণা ও সংজ্ঞা, মূল্যবোধ ও নৈতিকতার ধারণা; রাষ্ট্র ও গণতন্ত্র, সংবিধানের গুরুত্বপূর্ণ অনুচ্ছেদ ও তফসিল, মৌলিক অধিকার, মানবাধিকার, নাগরিকের কর্তব্য ও দুর্নীতি প্রতিরোধ",
+      "pages": "৬৫০–৬৬২"
+     },
+     "math": {
+      "text": "রিভিশন/অনুশীলন",
+      "pages": ""
+     },
+     "bangla": {
+      "text": "বানান শুদ্ধি — ৭৮ থেকে ৮১ (৪টি)",
+      "pages": "১৫৩"
+     },
+     "vocab": {
+      "text": "Block ১৫ · Day ৪ — #৪৩৬–#৪৪০",
+      "words": [
+       "PROVISO",
+       "PROVOCATIVE",
+       "PRUDENT",
+       "PUNCTILIOUS",
+       "QUERULOUS"
+      ],
+      "pages": "২৯৬–২৯৮"
+     },
+     "extra": {
+      "text": "Phrasal Verbs — রিভিশন",
+      "pages": ""
+     }
+    },
+    {
+     "day": 5,
+     "absDay": 103,
+     "main": {
+      "text": "নৈতিকতা: জাতীয় শুদ্ধাচার কৌশল, মূল্যবোধের পরিবর্তনশীলতা ও আপেক্ষিকতা, সামাজিক অবক্ষয়, দুর্নীতি দমন কমিশন, কান্টের কর্তব্যতত্ত্ব, নৈতিক আচরণবিধি, ই-গভর্ন্যান্স",
+      "pages": "৬৬৩–৬৭২"
+     },
+     "math": {
+      "text": "গণিত: বিন্যাস ও সমাবেশ [High]",
+      "pages": "৫৫৬–৫৬০"
+     },
+     "bangla": {
+      "text": "পারিভাষিক শব্দ — ২১১ থেকে ২২৫ (১৫টি)",
+      "pages": "১৬৮"
+     },
+     "vocab": {
+      "text": "Block ১৫ · Day ৫ — #৪৪১–#৪৪৫",
+      "words": [
+       "QUIXOTIC",
+       "QUOTIDIAN",
+       "RANCOR",
+       "RECALCITRANT",
+       "RECLUSIVE"
+      ],
+      "pages": "২৯৯–৩০১"
+     },
+     "extra": {
+      "text": "Idioms 8.1 #৭৩–৮১",
+      "pages": "২৩৭–২৩৮"
+     }
+    },
+    {
+     "day": 6,
+     "absDay": 104,
+     "main": {
+      "text": "এই সপ্তাহের সংযোজন ও সংশোধন নোট — বইয়ে সবুজ ও লাল কলমে তুলুন (অথবা আলাদা খাতায় লিখে চ্যাপ্টারের শেষে রাখুন) + এই সপ্তাহের 'সংক্ষিপ্ত রেফারেন্স টেবিল' মুখস্থ করুন",
+      "pages": "৫০১–৫০৪, ৬৫৪, ৬৬০, ৬৬৫, ৬৬৯"
+     },
+     "math": {
+      "text": "রিভিশন/অনুশীলন",
+      "pages": ""
+     },
+     "bangla": {
+      "text": "বাক্য সংকোচন — ১১১ থেকে ১২১ (১১টি)",
+      "pages": "১৫১"
+     },
+     "vocab": {
+      "text": "Block ১৫ · Day ৬ — #৪৪৬–#৪৫০",
+      "words": [
+       "RECOLLECT",
+       "RECONCILE",
+       "RECTIFY",
+       "RELINQUISH",
+       "REPINE"
+      ],
+      "pages": "৩০২–৩০৪"
+     },
+     "extra": {
+      "text": "Titles & Epithets — 21 BCS Daly | Batch Precson — ৪   (  ৪ · ২৪ আ ২০২৬)",
+      "pages": ""
+     }
+    },
+    {
+     "day": 7,
+     "absDay": 105,
+     "selfTest": true,
+     "main": {
+      "text": "Self Test দিন (ICT পর্ব ২ ও নৈতিকতা — দুই বিষয় মিলিয়ে) + সাপ্তাহিক অনলাইন পরীক্ষা",
+      "pages": "৪৮৯, ৪৯৫, ৫০০, ৬৫৫, ৬৬১, ৬৬৫, ৬৭০"
+     },
+     "math": {
+      "text": "গণিত: পরিসংখ্যান [Low]",
+      "pages": "৫৬০–৫৬১"
+     },
+     "bangla": {
+      "text": "রিভিশন — এই সপ্তাহের সব আইটেম",
+      "pages": ""
+     },
+     "vocab": {
+      "text": "রিভিশন ডে — Block ১৫ এর সব শব্দ ঝালাই (#৪২১–#৪৫০)",
+      "words": [],
+      "pages": ""
+     }
+    }
+   ]
+  },
+  {
+   "week": 16,
+   "title": "সম্পূর্ণ রিভিশন ও মডেল টেস্ট",
+   "subjects": [
+    "bangla",
+    "english",
+    "bangladesh",
+    "international",
+    "math",
+    "science",
+    "ict",
+    "mental",
+    "ethics",
+    "geography"
+   ],
+   "days": [
+    {
+     "day": 1,
+     "absDay": 106,
+     "live": "লাইভ ক্লাস ৩১ — সম্পূর্ণ রিভিশন ০১",
+     "main": {
+      "text": "বাংলা ভাষা ও সাহিত্য + বাংলা ব্যাকরণ — সব Self Test আবার দিন ও ভুলগুলো চিহ্নিত করুন (৩০ নম্বর)",
+      "pages": "২৩–১৭২"
+     },
+     "math": {
+      "text": "রিভিশন/অনুশীলন",
+      "pages": ""
+     },
+     "bangla": {
+      "text": "বিপরীতার্থক শব্দ — ৩৯২ থেকে ৪০৮ (১৭টি)",
+      "pages": "১৬৪"
+     },
+     "vocab": {
+      "text": "Block ১৬ · Day ১ — #৪৫১–#৪৫৫",
+      "words": [
+       "REPUDIATE",
+       "REPULSION",
+       "RESILIENT",
+       "RETICENT",
+       "RHETORIC"
+      ],
+      "pages": "৩০৭–৩০৯"
+     },
+     "extra": {
+      "text": "Idioms 8.1 #৮২–৯০",
+      "pages": "২৩৮"
+     }
+    },
+    {
+     "day": 2,
+     "absDay": 107,
+     "main": {
+      "text": "English Literature + English Grammar — সব Self Test আবার দিন (৩০ নম্বর)",
+      "pages": "১৭৩–৩০০"
+     },
+     "math": {
+      "text": "গণিত: পরিসংখ্যান [Low]",
+      "pages": "৫৬০–৫৬১"
+     },
+     "bangla": {
+      "text": "সমার্থক শব্দ — ১৬৬ থেকে ১৭০ (৫টি)",
+      "pages": "১৫৮"
+     },
+     "vocab": {
+      "text": "Block ১৬ · Day ২ — #৪৫৬–#৪৬০",
+      "words": [
+       "RIGOROUS",
+       "SAGACIOUS",
+       "SALIENT",
+       "SANCTION",
+       "SARDONIC"
+      ],
+      "pages": "৩১০–৩১৩"
+     },
+     "extra": {
+      "text": "Prepositions — রিভিশন",
+      "pages": ""
+     }
+    },
+    {
+     "day": 3,
+     "absDay": 108,
+     "main": {
+      "text": "বাংলাদেশ বিষয়াবলি — সম্পূর্ণ রিভিশন ও সংক্ষিপ্ত রেফারেন্স টেবিল (২৫ নম্বর)",
+      "pages": "৩০১–৩৬৮"
+     },
+     "math": {
+      "text": "রিভিশন/অনুশীলন",
+      "pages": ""
+     },
+     "bangla": {
+      "text": "শব্দজোড় — ৯২ থেকে ১০০ (৯টি)",
+      "pages": "১৬৫"
+     },
+     "vocab": {
+      "text": "Block ১৬ · Day ৩ — #৪৬১–#৪৬৫",
+      "words": [
+       "SAVORY",
+       "SCARCITY",
+       "SCRUTINIZE",
+       "SEDENTARY",
+       "SEDITION"
+      ],
+      "pages": "৩১৩–৩১৫"
+     },
+     "extra": {
+      "text": "Idioms 8.1 #৯১–৯৯",
+      "pages": "২৩৮"
+     }
+    },
+    {
+     "day": 4,
+     "absDay": 109,
+     "live": "লাইভ ক্লাস ৩২ — সম্পূর্ণ রিভিশন ০২",
+     "main": {
+      "text": "আন্তর্জাতিক বিষয়াবলি — সম্পূর্ণ রিভিশন ও সাম্প্রতিক ঘটনাবলি হালনাগাদ (২৫ নম্বর)",
+      "pages": "৩৬৯–৪১২"
+     },
+     "math": {
+      "text": "গণিত: সম্ভাব্যতা (Probability) [High]",
+      "pages": "৫৬১–৫৬৩"
+     },
+     "bangla": {
+      "text": "বাক্য সংকোচন — ১২২ থেকে ১২৮ (৭টি)",
+      "pages": "১৫১"
+     },
+     "vocab": {
+      "text": "Block ১৬ · Day ৪ — #৪৬৬–#৪৭০",
+      "words": [
+       "SEGREGATE",
+       "SHABBY",
+       "SLOTHFUL",
+       "SOOTHING",
+       "SPECTACULAR"
+      ],
+      "pages": "৩১৬–৩১৮"
+     },
+     "extra": {
+      "text": "Phrasal Verbs — রিভিশন",
+      "pages": ""
+     }
+    },
+    {
+     "day": 5,
+     "absDay": 110,
+     "main": {
+      "text": "গাণিতিক যুক্তি (২০) + সাধারণ বিজ্ঞান (১৫) — সব Self Test ও সূত্র একসাথে ঝালাই",
+      "pages": "৫০৫–৫৬৪, ৪১৩–৪৬২"
+     },
+     "math": {
+      "text": "রিভিশন/অনুশীলন",
+      "pages": ""
+     },
+     "bangla": {
+      "text": "পারিভাষিক শব্দ — ২২৬ থেকে ২৩২ (৭টি)",
+      "pages": "১৬৮"
+     },
+     "vocab": {
+      "text": "Block ১৬ · Day ৫ — #৪৭১–#৪৭৫",
+      "words": [
+       "SPORADIC",
+       "SQUANDER",
+       "STENTORIAN",
+       "STINGY",
+       "STRINGENT"
+      ],
+      "pages": "৩১৮–৩২০"
+     },
+     "extra": {
+      "text": "Idioms 8.1 #১০০–১০৪",
+      "pages": "২৩৮"
+     }
+    },
+    {
+     "day": 6,
+     "absDay": 111,
+     "main": {
+      "text": "ICT (১৫) + মানসিক দক্ষতা (১৫) + নৈতিকতা (১৫) + ভূগোল (১০) — Self Test ও সব সংক্ষিপ্ত রেফারেন্স টেবিল",
+      "pages": "৪৬৩–৫০৪, ৫৬৫–৬০৬, ৬৫০–৬৭২, ৬০৭–৬৪৯"
+     },
+     "math": {
+      "text": "গণিত: সম্ভাব্যতা (Probability) [High]",
+      "pages": "৫৬১–৫৬৩"
+     },
+     "bangla": {
+      "text": "বাগধারা ও প্রবাদ — ১২২ থেকে ১২২ (১টি)",
+      "pages": "১৫৬"
+     },
+     "vocab": {
+      "text": "Block ১৬ · Day ৬ — #৪৭৬–#৪৮০",
+      "words": [
+       "SUBSERVIENT",
+       "SUPERFLUOUS",
+       "SUPINE",
+       "SYCOPHANCY",
+       "TANTAMOUNT"
+      ],
+      "pages": "৩২১–৩২৩"
+     },
+     "extra": {
+      "text": "Titles & Epithets — রিভিশন",
+      "pages": ""
+     }
+    },
+    {
+     "day": 7,
+     "absDay": 112,
+     "selfTest": true,
+     "main": {
+      "text": "সম্পূর্ণ মডেল টেস্ট দিন (২০০ নম্বর, সময় ধরে) + ভুল হওয়া প্রশ্নগুলো চিহ্নিত করে শেষ মুহূর্তের তালিকা তৈরি করুন",
+      "pages": ""
+     },
+     "math": {
+      "text": "রিভিশন/অনুশীলন",
+      "pages": ""
+     },
+     "bangla": {
+      "text": "রিভিশন — এই সপ্তাহের সব আইটেম",
+      "pages": ""
+     },
+     "vocab": {
+      "text": "রিভিশন ডে — Block ১৬ এর সব শব্দ ঝালাই (#৪৫১–#৪৮০)",
+      "words": [],
+      "pages": ""
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -67,6 +67,7 @@ fun SettingsScreen(vm: SettingsViewModel, onShowWhatsNew: () -> Unit) {
 
     var timeEdit by remember { mutableStateOf<Pair<String, LocalTime>?>(null) }
     var dateEdit by remember { mutableStateOf(false) }
+    var routineDateEdit by remember { mutableStateOf(false) }
     var confirmRestore by remember { mutableStateOf<android.net.Uri?>(null) }
 
     val importLauncher = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { it?.let(vm::importFile) }
@@ -87,6 +88,22 @@ fun SettingsScreen(vm: SettingsViewModel, onShowWhatsNew: () -> Unit) {
                     "পরীক্ষার তারিখ",
                     k.exam()?.let { Bn.date(it) } ?: "ঠিক করা হয়নি",
                 ) { dateEdit = true }
+            }
+
+            Section("রুটিন") {
+                SwitchRow("Batch Precision রুটিন (১৬ সপ্তাহ, ১১২ দিন)", k.routineId.isNotBlank()) { v ->
+                    vm.update { it.copy(routineId = if (v) "batch-precision-v4" else "", routineStart = it.routineStart ?: LocalDate.now().plusDays(1).toString()) }
+                }
+                if (k.routineId.isNotBlank()) {
+                    Row2("Day ১ শুরুর তারিখ", k.routineStartDay()?.let { Bn.date(LocalDate.ofEpochDay(it)) } ?: "ঠিক করা হয়নি") { routineDateEdit = true }
+                }
+                Text(
+                    "রুটিন চালু থাকলে প্রতিদিনের তালিকা রুটিন থেকে আসে; প্রতিটি অংশ টিক দিলে তবেই পরের দিনেরটা আসে। রুটিন বন্ধ করলে সাধারণ ঘূর্ণন (মুখস্থ টপিক, গ্রামার, অধ্যায়) চলবে।",
+                    style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                SwitchRow("সাপ্তাহিক পরীক্ষা (শুক্রবার)", k.weeklyExam) { v -> vm.update { it.copy(weeklyExam = v) } }
+                if (k.weeklyExam) Stepper("সাপ্তাহিক পরীক্ষায় প্রশ্ন", k.weeklyExamQuestions, 10..100) { v -> vm.update { it.copy(weeklyExamQuestions = v) } }
+                Stepper("প্রতিদিন ভুল প্রশ্ন রিভিশন (সর্বোচ্চ)", k.mistakeReviewPerDay, 0..50) { v -> vm.update { it.copy(mistakeReviewPerDay = v) } }
             }
 
             Section("নোটিফিকেশন") {
@@ -213,6 +230,30 @@ fun SettingsScreen(vm: SettingsViewModel, onShowWhatsNew: () -> Unit) {
             },
             dismissButton = { TextButton(onClick = { dateEdit = false }) { Text("বাতিল") } },
         ) { DatePicker(state) }
+    }
+
+    if (routineDateEdit) {
+        val initial = k.routineStartDay()?.let { LocalDate.ofEpochDay(it) }?.atStartOfDay(ZoneOffset.UTC)?.toInstant()?.toEpochMilli()
+        val state = rememberDatePickerState(initialSelectedDateMillis = initial)
+        DatePickerDialog(
+            onDismissRequest = { routineDateEdit = false },
+            confirmButton = {
+                TextButton(onClick = {
+                    val d = state.selectedDateMillis?.let { Instant.ofEpochMilli(it).atZone(ZoneOffset.UTC).toLocalDate() }
+                    if (d != null) vm.update { it.copy(routineStart = d.toString()) }
+                    routineDateEdit = false
+                }) { Text("রুটিন এই তারিখ থেকে") }
+            },
+            dismissButton = { TextButton(onClick = { routineDateEdit = false }) { Text("বাতিল") } },
+        ) {
+            Column {
+                Text(
+                    "তারিখ বদলালে রুটিন আবার Day ১ থেকে শুরু হবে (আজকের টিক দেওয়া কাজ থাকবে)।",
+                    style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(horizontal = 24.dp, vertical = 8.dp),
+                )
+                DatePicker(state)
+            }
+        }
     }
 
     confirmRestore?.let { uri ->

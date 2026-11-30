@@ -66,7 +66,26 @@ backups/              phone backups (gitignored)
 Book/source folders in the repo root (`Bangla/`, `English/`, …, `Question Bank/`, `Topic of each chapters.pdf`) are
 **local only** (gitignored, possibly copyrighted).
 
-## How a day is built (Section 3 of the spec)
+## Routine mode (active since v1.1) — `content/routine/batch-precision-v4.json`
+Maruf follows the **Batch Precision রুটিন, সংস্করণ ৪** (BCS Daily, 51st BCS prelims): 16 weeks × 7 days, restarted as a
+second round with **Day 1 = 2026-12-01** (`settings.routineId` / `settings.routineStart`). While a routine is active the
+rotation below (A–F) is OFF; each day has five slots, each its own track `r:<slot>`:
+`main` (Prelims Blueprint pages), `math` (গণিত / মানসিক), `bangla` (বাংলা বিরচন), `vocab` (VocabVision, 5 words),
+`extra` (optional). A slot's cursor moves to the next routine day only when ticked (one open task per track, like
+everything else), so a lagging slot doesn't block the others. Empty slots (no Extra on Day 7) are stepped over.
+Changing `routineStart` (Settings → রুটিন) restarts at Day 1; switching modes archives the old mode's open tasks
+(`TaskStatus.ARCHIVED`). After Day 112 of every slot the planner falls back to the rotation (`plan.routineFinished`).
+- Source: `Batch Precision রুটিন — সংস্করণ ৪ - BCS_Daily_Routine_v4.pdf` (local only). Its Bangla text layer is broken
+  (browser-printed), so `scripts/routine/trans.py` holds the Bangla text read from page images and
+  `scripts/routine/gen.py` merges it with page numbers / vocab / Extra from the text layer → regenerate with
+  `python3 scripts/routine/gen.py`.
+- Pages 24–49 of that PDF are the *Prelims Blueprint* index (chapter → page) — use them for toc.json files later.
+- **Weekly exam**: every `weeklyExamDay` (5 = Friday) a mandatory `EXAM` task (track `exam:weekly`); it opens the quiz
+  built from the last 7 days' subjects (routine week subjects / rotation chapters): ~70% question bank + ~30% mistake
+  bank, −0.5 per wrong answer, results in `exam_attempt`, wrong answers go to the mistake bank.
+- **Mistake review**: when items are due, an optional `REVIEW` task "ভুল প্রশ্ন রিভিশন: Nটি" (cap `mistakeReviewPerDay`).
+
+## How a day is built in rotation mode (Section 3 of the spec)
 `PlanEngine.plan(PlanInput) -> PlanOutput` is pure; `PlanRepository.ensureToday()` runs it once per day (idempotent).
 - **Tracks**: each task occupies a track: `vocab`, `memo:<topicId>`, `grammar`, `lit:bn`/`lit:en`, `subject:<id>`.
   **A track with an open task gets no new task** — the unticked one is carried over as বকেয়া. So days never pile up,
@@ -127,6 +146,10 @@ Defaults = `config.json → settings`; the user's in-app changes are stored as *
 | overdueRedDays | 3 | red + persistent notification |
 | weakScoreThreshold | 0.6 | Phase 3 rotation bonus |
 | theme | system | system/light/dark |
+| routineId | batch-precision-v4 | "" = rotation mode |
+| routineStart | 2026-12-01 | routine Day 1 (changing it restarts the routine) |
+| weeklyExam / weeklyExamDay / weeklyExamQuestions | true / 5 (Fri) / 25 | Friday exam |
+| mistakeReviewPerDay | 20 | daily review cap |
 | features | {mock, flashcards, currentAffairs, studyTimer, weeklyReport, restDay, writtenNotebook: false} | flags |
 
 ## Database (Room, `bcs.db`, version 1) — exact schemas
@@ -185,6 +208,14 @@ Every content JSON is an envelope: `{"schema":"bcs-content/1","pack":"<name>", <
 - `config.json` (`bcs-config/1`): raise `"version"` when changing it. Subject ids: bangla, english, bangladesh,
   international, geography, science, ict, math, mental, ethics.
 - Backup file (`bcs-backup/1`): all tables as arrays (see `BackupManager.BackupFile`).
+- Routine (`bcs-routine/1`): `{id, name, source, books, weeks:[{week, title, subjects:[subjectId], days:[{day, absDay,
+  live?, selfTest?, main:{text,pages}, math:{text,pages}, bangla:{text,pages}, vocab:{text,words[],pages}, extra?:{text,pages}}]}]}`.
+  Stored in `kv["routine.<id>"]` on import.
+- Mistake bank: `content/mistakes/*.json` = the web app's export as-is (`{app, version, exportedAt, questions:[…]}`, no
+  ids needed). Import merges by `Srs.normKey(question)` (max wrongCount, latest review wins — idempotent) and skips
+  placeholders whose source starts with "নমুনা প্রশ্ন". The app's export (ভুল প্রশ্ন → এক্সপোর্ট) has the same shape.
+- `config.json → examBodies`: `{id, name, match[]}`; a question's `source` is matched (first hit wins — keep
+  "model" first) to group by where it appeared (বিসিএস, পেট্রোবাংলা, বিসিআইসি, সাব-রেজিস্ট্রার, ব্যাংক …).
 - Web mistake-bank export (Phase 4): array of `{id, subject, topic, question, options[], answer, myAnswer, explanation,
   source, answerSource, addedAt, streak, reviews, wrongCount, lastReviewed}`; SRS intervals `[1,1,3,7,21]` days by
   streak, mastered at streak ≥ 3, statuses নতুন / রিভিশন চলছে / আয়ত্তে, option letters ক খ গ ঘ.
@@ -192,6 +223,20 @@ Every content JSON is an envelope: `{"schema":"bcs-content/1","pack":"<name>", <
 How content reaches the phone: (1) everything in `content/` is bundled into the APK (`bundleContent` Gradle task) and
 imported once after every install/update; (2) `scripts/push-content.sh` + Settings → কনটেন্ট → ফাইল থেকে ইমপোর্ট;
 (Phase 2: SAF folder import + "Claude দিয়ে যোগ করুন" paste screen).
+
+## Question bank ingestion (in progress — user uploads resources one by one)
+Goal: every MCQ from Maruf's books into `content/questions/<book-slug>/<chapter>.json` with the **subject + topic** it
+belongs to and the **exam it appeared in** in `source` (e.g. "পেট্রোবাংলা সহকারী ব্যবস্থাপক ২০১৮", "৪৪তম বিসিএস"),
+`bcs` = BCS number when it's a BCS question, `answerSource` = "<book>, পৃ. N", `explanation` from the book if given.
+Resources (local, gitignored):
+- `Bangla/Ovizatri ATM Ek Tana Mukhosto - exambd.net - (2).pdf` — 182 pp, scanned (needs OCR), clean typeset, exam
+  tags in [brackets], answer column on the right (A–D / ক–ঘ), plus "University MCQ Solution" sections.
+- `Bangla/শীকর বাংলা প্রশ্নপাঠ.pdf` — 420 pp, phone-camera scans (CamScanner), skewed; "উত্তর: ক", "ব্যাখ্যা:".
+- `Bangla/148-Question-from-LalNil-Dipaboli.pdf` — 5 pp Word export, one-line Q→A (not MCQ), text layer garbled.
+- `English/Expert- Job English (E-Book).pdf` — 1129 pp, text layer OK but Bangla is **Bijoy/SutonnyMJ ANSI**
+  (e.g. `Kztwet` = কু.বি., `Xvtwet` = ঢা.বি.); two columns; "Ans:a"; many university-admission questions.
+Tools: `scripts/ocr.sh "<pdf>" <first> <last>` → `content/_work/ocr/<slug>/p-NNN.txt` (+png for checking).
+Log every chunk in `content/INGEST_LOG.md` with RESUME HERE markers.
 
 ## Content ingestion rules (Phase 2 — accuracy is critical)
 1. **Never ingest a whole book at once.** First build `content/<subject-id>/toc.json` (chapters with page ranges, no notes)
@@ -219,6 +264,8 @@ clock going backwards), StatsTest, ContentTest (CSV, NFC, bad questions, bundled
 marks, bundled content valid, settings merge/diff), MigrationGuardTest. Add tests with every feature.
 
 ## Phase status
-- [x] Phase 1 — core routine (this version)
+- [x] Phase 1 — core routine (v1.0)
+- [x] v1.1 — Batch Precision routine mode, Friday weekly exam, mistake bank (import/review/export, SRS), quiz engine,
+  progress curve, 51st BCS marks (30/30/25/25/20/15/15/15/15/10) — parts of phases 3, 4, 5 pulled forward
 - [ ] 2 content pipeline · [ ] 3 exams · [ ] 4 hourly MCQs + mistake bank · [ ] 5 widget + polish
 - [ ] 6 exam strategy · [ ] 7 memory aids · [ ] 8 current affairs · [ ] 9 habit + focus

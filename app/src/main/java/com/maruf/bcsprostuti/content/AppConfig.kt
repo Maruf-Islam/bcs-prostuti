@@ -25,8 +25,14 @@ data class AppConfig(
     val literature: LiteratureDef = LiteratureDef(),
     val features: List<FeatureDef> = emptyList(),
     val texts: Map<String, String> = emptyMap(),
+    /** Exam bodies for grouping questions by where they appeared ("পেট্রোবাংলা", "বিসিআইসি" …), matched in `source`. */
+    val examBodies: List<ExamBody> = emptyList(),
 ) {
     fun subject(id: String): SubjectDef? = subjects.firstOrNull { it.id == id }
+    fun subjectByName(name: String): SubjectDef? = subjects.firstOrNull { it.name == name }
+
+    /** Which exam body a question's `source` belongs to (first match wins), or null. */
+    fun examBodyOf(source: String): ExamBody? = examBodies.firstOrNull { b -> b.match.any { source.contains(it, ignoreCase = true) } }
     fun memoTopic(id: String): TopicDef? = memoTopics.firstOrNull { it.id == id }
     fun grammarTopic(id: String): TopicDef? = grammarTopics.firstOrNull { it.id == id }
     fun period(side: String, id: String): TopicDef? =
@@ -83,6 +89,9 @@ data class LiteratureDef(
     val bangla: List<TopicDef> = emptyList(),
     val english: List<TopicDef> = emptyList(),
 )
+
+@Serializable
+data class ExamBody(val id: String, val name: String, val match: List<String> = emptyList())
 
 @Serializable
 data class FeatureDef(

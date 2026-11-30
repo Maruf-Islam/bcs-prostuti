@@ -63,7 +63,8 @@ class ContentTest {
     fun recognisesConfigAndMistakeFormats() {
         assertTrue(ContentParser.parse("config.json", """{"schema":"bcs-config/1"}""") is ParsedFile.Config)
         val mistakes = """[{"id":"a","subject":"s","question":"q","answer":"x","myAnswer":"y","wrongCount":1}]"""
-        assertTrue(ContentParser.parse("m.json", mistakes) is ParsedFile.Unsupported)
+        assertTrue(ContentParser.parse("m.json", mistakes) is ParsedFile.Mistakes)
+        assertTrue(ContentParser.parse("r.json", """{"schema":"bcs-routine/1","id":"x","name":"y","weeks":[]}""") is ParsedFile.Routine)
         assertTrue(ContentParser.parse("bad.json", "{oops") is ParsedFile.Unsupported)
     }
 
@@ -95,9 +96,15 @@ class ContentTest {
         val topics = cfg.memoTopics.map { it.id }.toSet()
         File(root, "content").walkTopDown().filter { it.isFile && (it.extension == "json" || it.extension == "csv") && it.name != "config.json" }
             .forEach { f ->
-                val r = ContentParser.parse(f.name, f.readText()) as ParsedFile.Content
-                assertTrue("${f.name}: ${r.problems}", r.problems.isEmpty())
-                assertTrue("${f.name}: unknown memo topic", r.memo.all { it.topicId in topics })
+                when (val r = ContentParser.parse(f.name, f.readText())) {
+                    is ParsedFile.Content -> {
+                        assertTrue("${f.name}: ${r.problems}", r.problems.isEmpty())
+                        assertTrue("${f.name}: unknown memo topic", r.memo.all { it.topicId in topics })
+                    }
+                    is ParsedFile.Routine -> assertTrue(r.doc.weeks.isNotEmpty())
+                    is ParsedFile.Mistakes -> assertTrue("${f.name}: ${r.problems}", r.problems.isEmpty())
+                    else -> throw AssertionError("${f.name}: $r")
+                }
             }
     }
 

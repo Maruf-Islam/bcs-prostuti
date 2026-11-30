@@ -44,6 +44,14 @@ interface ContentDao {
 
     @Query("SELECT * FROM vocab_word WHERE id IN (:ids)") suspend fun vocabWords(ids: List<String>): List<VocabWord>
 
+    @Query("SELECT * FROM question WHERE subject IN (:subjects) AND options != '[]'")
+    suspend fun mcqForSubjects(subjects: List<String>): List<Question>
+
+    @Query("SELECT * FROM question WHERE options != '[]'") suspend fun allMcq(): List<Question>
+
+    @Query("SELECT subject AS `key`, COUNT(*) AS n FROM question GROUP BY subject")
+    fun observeQuestionCounts(): Flow<List<CountRow>>
+
     @Query(
         """
         SELECT 'chapter' AS `key`, COUNT(*) AS n FROM chapter
@@ -91,6 +99,16 @@ interface TaskDao {
 
     @Query("SELECT * FROM task WHERE parentId IS NULL AND status = 'OPEN'")
     suspend fun openParents(): List<TaskEntity>
+
+    /** Retire open tasks of a planner mode that is no longer active (they disappear from the list). */
+    @Query("UPDATE task SET status = 'ARCHIVED' WHERE status = 'OPEN' AND type IN (:types)")
+    suspend fun archiveOpen(types: List<String>)
+
+    @Query("SELECT * FROM task WHERE parentId IS NULL AND type = :type AND createdDay BETWEEN :from AND :to")
+    suspend fun parentsOfTypeBetween(type: String, from: Long, to: Long): List<TaskEntity>
+
+    @Query("SELECT * FROM task WHERE parentId IS NULL AND status = 'OPEN' AND trackKey = :trackKey LIMIT 1")
+    suspend fun openForTrack(trackKey: String): TaskEntity?
 
     /** Parents on [day]'s list plus all their sub-tasks. */
     @Query("SELECT * FROM task WHERE ($DAY_PARENTS) OR parentId IN (SELECT id FROM task WHERE $DAY_PARENTS)")
@@ -156,6 +174,7 @@ interface VocabProgressDao {
 @Dao
 interface ExamDao {
     @Insert suspend fun insert(attempt: ExamAttempt): Long
+    @Query("SELECT * FROM exam_attempt WHERE finishedAt IS NOT NULL ORDER BY startedAt") fun observeFinished(): Flow<List<ExamAttempt>>
     @Insert(onConflict = OnConflictStrategy.REPLACE) suspend fun insertAll(items: List<ExamAttempt>)
     @Query("SELECT * FROM exam_attempt ORDER BY startedAt DESC") suspend fun all(): List<ExamAttempt>
     @Query("DELETE FROM exam_attempt") suspend fun clear()
@@ -164,6 +183,11 @@ interface ExamDao {
 @Dao
 interface MistakeDao {
     @Upsert suspend fun upsertAll(items: List<MistakeItem>)
+    @Upsert suspend fun upsert(item: MistakeItem)
     @Query("SELECT * FROM mistake") suspend fun all(): List<MistakeItem>
+    @Query("SELECT * FROM mistake ORDER BY addedAt DESC") fun observeAll(): Flow<List<MistakeItem>>
+    @Query("SELECT * FROM mistake WHERE id = :id") suspend fun get(id: String): MistakeItem?
+    @Query("SELECT * FROM mistake WHERE normKey IN (:keys)") suspend fun byNormKeys(keys: List<String>): List<MistakeItem>
+    @Query("DELETE FROM mistake WHERE id = :id") suspend fun delete(id: String)
     @Query("DELETE FROM mistake") suspend fun clear()
 }

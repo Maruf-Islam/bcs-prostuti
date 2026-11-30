@@ -1,10 +1,12 @@
 package com.maruf.bcsprostuti.plan
 
 import com.maruf.bcsprostuti.content.AppConfig
+import com.maruf.bcsprostuti.content.RoutinePlan
 import com.maruf.bcsprostuti.content.TopicDef
 import com.maruf.bcsprostuti.core.Bn
 import com.maruf.bcsprostuti.data.TrackState
 import com.maruf.bcsprostuti.settings.Knobs
+import java.time.LocalDate
 
 object TaskType {
     const val VOCAB = "VOCAB"
@@ -13,9 +15,17 @@ object TaskType {
     const val LITERATURE = "LITERATURE"
     const val CHAPTER = "CHAPTER"
     const val SUB = "SUB"
+    /** One slot of a day-by-day routine (main / math / bangla / vocab / extra). */
+    const val ROUTINE = "ROUTINE"
+    /** Friday weekly exam (opens the quiz). */
+    const val EXAM = "EXAM"
+    /** Daily mistake-bank review (opens the quiz). */
+    const val REVIEW = "REVIEW"
 
     /** Types whose track cursor advances only when the task is ticked. */
-    val CURSOR_ON_TICK = setOf(GRAMMAR, LITERATURE, CHAPTER)
+    val CURSOR_ON_TICK = setOf(GRAMMAR, LITERATURE, CHAPTER, ROUTINE)
+    val ROTATION_TYPES = listOf(VOCAB, MEMO, GRAMMAR, LITERATURE, CHAPTER)
+    val ROUTINE_TYPES = listOf(ROUTINE)
 }
 
 object Tracks {
@@ -24,6 +34,9 @@ object Tracks {
     const val LIT_BN = "lit:bn"
     const val LIT_EN = "lit:en"
     const val FLEX_ROTATION = "flex-rotation"
+    const val WEEKLY_EXAM = "exam:weekly"
+    const val REVIEW = "mistake:review"
+    fun routine(slot: String) = "r:$slot"
     fun memo(topicId: String) = "memo:$topicId"
     fun subject(subjectId: String) = "subject:$subjectId"
 }
@@ -54,6 +67,10 @@ data class PlanInput(
     /** topicId -> recent exam accuracy 0..1 (Phase 3). */
     val topicScores: Map<String, Double> = emptyMap(),
     val catchUp: Boolean = false,
+    /** Non-null = routine mode: the day is built from this plan instead of the rotation (Section 3). */
+    val routine: RoutinePlan? = null,
+    /** Mistake-bank items due for review today. */
+    val dueMistakes: Int = 0,
 )
 
 data class PlannedSub(val title: String, val ref: String = "")
@@ -89,6 +106,24 @@ object PlanEngine {
         fun open(key: String) = key in input.openTrackKeys
         val out = mutableListOf<PlannedTask>()
 
+        // ---- Routine mode: one task per slot, each slot its own track (cursor moves on tick) ----
+        input.routine?.let { plan ->
+            for (slot in RoutinePlan.SLOTS) {
+                val key = Tracks.routine(slot)
+                if (open(key)) continue
+                val st = state(key)
+                if (st.cursor >= plan.size) continue
+                if (plan.slotText(st.cursor, slot) == null) {
+                    // Nothing in this slot today (e.g. no Extra on Day 7): step over it so the slots stay aligned.
+                    updates[key] = st.copy(cursor = st.cursor + 1, lastAssignedDay = input.today)
+                    continue
+                }
+                out += routineTask(plan, st.cursor, slot, k)
+                updates[key] = st.copy(lastAssignedDay = input.today)
+            }
+        }
+
+        if (input.routine == null) {
         // ---- A. Vocabulary (mandatory) ----
         if (!open(Tracks.VOCAB) && k.vocabPerDay > 0) {
             val useSample = input.vocabRealIds.isEmpty()
@@ -269,8 +304,65 @@ object PlanEngine {
                 }
             }
         }
+        } // end rotation mode
+
+        // ---- Weekly exam (Friday night by default): what was read this week ----
+        if (k.weeklyExam && LocalDate.ofEpochDay(input.today).dayOfWeek.value == k.weeklyExamDay && !open(Tracks.WEEKLY_EXAM)) {
+            out += PlannedTask(
+                type = TaskType.EXAM, trackKey = Tracks.WEEKLY_EXAM, ref = input.today.toString(), items = emptyList(),
+                title = "সাপ্তাহিক পরীক্ষা",
+                subtitle = "এই সপ্তাহে যা পড়েছেন — ${Bn.count(k.weeklyExamQuestions)} প্রশ্ন, প্রতি ভুলে −০.৫",
+                mandatory = true, cursorValue = null,
+            )
+        }
+
+        // ---- Mistake bank: review what is due ----
+        if (input.dueMistakes > 0 && k.mistakeReviewPerDay > 0 && !open(Tracks.REVIEW)) {
+            val n = minOf(input.dueMistakes, k.mistakeReviewPerDay)
+            out += PlannedTask(
+                type = TaskType.REVIEW, trackKey = Tracks.REVIEW, ref = "", items = emptyList(),
+                title = "ভুল প্রশ্ন রিভিশন: ${Bn.count(n)}",
+                subtitle = "আগের ভুলগুলো আবার — ঠিক হলে পরের রিভিশন পিছিয়ে যায়",
+                mandatory = false, cursorValue = null,
+            )
+        }
 
         return PlanOutput(out, updates.values.toList())
+    }
+
+    private fun routineTask(plan: RoutinePlan, idx: Int, slot: String, k: Knobs): PlannedTask {
+        val (w, d) = plan.days[idx]
+        val where = "সপ্তাহ ${Bn.num(w.week)} · Day ${Bn.num(d.day)}"
+        fun pg(book: String, p: String) = if (p.isBlank()) "" else " · $book পৃ. $p"
+        val key = Tracks.routine(slot)
+        val ref = "$slot:${d.absDay}"
+        return when (slot) {
+            RoutinePlan.SLOT_MAIN -> {
+                val item = d.main!!
+                PlannedTask(
+                    TaskType.ROUTINE, key, ref, emptyList(), item.text, "$where — ${w.title}" + pg("Blueprint", item.pages),
+                    mandatory = true, cursorValue = idx,
+                    subtasks = RoutinePlan.pageRange(item.pages)?.let { splitPages(it, k.splitPagesOver, k.chunkPages) }.orEmpty(),
+                )
+            }
+            RoutinePlan.SLOT_MATH -> PlannedTask(
+                TaskType.ROUTINE, key, ref, emptyList(), d.math!!.text, where + pg("Blueprint", d.math.pages), mandatory = true, cursorValue = idx,
+            )
+            RoutinePlan.SLOT_BANGLA -> PlannedTask(
+                TaskType.ROUTINE, key, ref, emptyList(), "বাংলা বিরচন: ${d.bangla!!.text}", where + pg("Blueprint", d.bangla.pages),
+                mandatory = true, cursorValue = idx,
+            )
+            RoutinePlan.SLOT_VOCAB -> {
+                val v = d.vocab!!
+                val title = if (v.words.isNotEmpty()) "English Vocab: ${v.words.joinToString(", ")}" else "English Vocab: ${v.text}"
+                val sub = (if (v.words.isNotEmpty()) v.text else where) + pg("VocabVision", v.pages)
+                PlannedTask(TaskType.ROUTINE, key, ref, v.words, title, sub, mandatory = true, cursorValue = idx)
+            }
+            else -> PlannedTask(
+                TaskType.ROUTINE, key, ref, emptyList(), "Extra: ${d.extra!!.text}", where + pg("Blueprint", d.extra.pages),
+                mandatory = false, cursorValue = idx,
+            )
+        }
     }
 
     /**

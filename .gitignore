@@ -57,3 +57,6 @@ captures/
 # adb Wi-Fi address and rollback worktrees
 /scripts/.adb-wifi
 /.rollback/
+
+# Raw mistake-bank exports dropped in the repo root (the imported copy lives in content/mistakes/)
+/wrongmcq*.json

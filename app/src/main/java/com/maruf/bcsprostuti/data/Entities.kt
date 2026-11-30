@@ -118,6 +118,8 @@ data class DayPlan(
 object TaskStatus {
     const val OPEN = "OPEN"
     const val DONE = "DONE"
+    /** Retired when the planner mode changed (e.g. rotation → routine); hidden everywhere. */
+    const val ARCHIVED = "ARCHIVED"
 }
 
 @Serializable

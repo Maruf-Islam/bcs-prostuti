@@ -1,0 +1,111 @@
+package com.maruf.bcsprostuti.exam
+
+import androidx.room.withTransaction
+import com.maruf.bcsprostuti.content.ConfigRepository
+import com.maruf.bcsprostuti.content.RoutineRepository
+import com.maruf.bcsprostuti.core.Bn
+import com.maruf.bcsprostuti.core.DayClock
+import com.maruf.bcsprostuti.data.AppDatabase
+import com.maruf.bcsprostuti.data.ExamAttempt
+import com.maruf.bcsprostuti.data.MistakeItem
+import com.maruf.bcsprostuti.mistakes.Srs
+import com.maruf.bcsprostuti.plan.PlanRepository
+import com.maruf.bcsprostuti.plan.TaskType
+import com.maruf.bcsprostuti.settings.SettingsRepository
+import kotlinx.serialization.builtins.ListSerializer
+import kotlinx.serialization.json.Json
+import java.time.Instant
+import java.time.LocalDate
+import kotlin.random.Random
+
+/** Builds quizzes (weekly exam, mistake review, practice) and records their results. */
+class ExamRepository(
+    private val db: AppDatabase,
+    private val configRepo: ConfigRepository,
+    private val settings: SettingsRepository,
+    private val clock: DayClock,
+    private val plan: PlanRepository,
+    private val routines: RoutineRepository,
+) {
+    /** Subject names read in the last 7 days (routine main slot, or rotation chapter/memo/grammar/literature). */
+    suspend fun weeklySubjects(today: Long): Set<String> {
+        val cfg = configRepo.config.value
+        val ids = mutableSetOf<String>()
+        val k = settings.current()
+        routines.get(k.routineId)?.let { routine ->
+            db.tasks().parentsOfTypeBetween(TaskType.ROUTINE, today - 6, today).forEach { t ->
+                val abs = t.ref.substringAfter(':').toIntOrNull() ?: return@forEach
+                routine.days.getOrNull(abs - 1)?.first?.subjects?.let(ids::addAll)
+            }
+        }
+        db.tasks().parentsOfTypeBetween(TaskType.CHAPTER, today - 6, today).forEach { ids += it.trackKey.removePrefix("subject:") }
+        if (db.tasks().parentsOfTypeBetween(TaskType.GRAMMAR, today - 6, today).isNotEmpty()) ids += "english"
+        db.tasks().parentsOfTypeBetween(TaskType.LITERATURE, today - 6, today).forEach { ids += if (it.trackKey.endsWith("bn")) "bangla" else "english" }
+        db.tasks().parentsOfTypeBetween(TaskType.MEMO, today - 6, today).forEach { t -> cfg.memoTopic(t.ref)?.subject?.let(ids::add) }
+        val names = ids.mapNotNull { cfg.subject(it)?.name }.toSet()
+        return names.ifEmpty { cfg.subjects.map { it.name }.toSet() }
+    }
+
+    suspend fun build(mode: String, subject: String?): List<QuizQuestion> {
+        val k = settings.current()
+        val rnd = Random(clock.millis())
+        val now = Instant.ofEpochMilli(clock.millis())
+        return when (mode) {
+            QuizMode.WEEKLY -> {
+                val subjects = weeklySubjects(plan.today())
+                QuizBuilder.weekly(db.content().allMcq(), db.mistakes().all(), subjects, k.weeklyExamQuestions, rnd)
+            }
+            QuizMode.REVIEW -> QuizBuilder.review(db.mistakes().all().filter { Srs.isDue(it, now) }, k.mistakeReviewPerDay.coerceAtLeast(5), rnd)
+            else -> {
+                val bank = if (subject.isNullOrBlank()) db.content().allMcq() else db.content().mcqForSubjects(listOf(subject))
+                QuizBuilder.practice(bank, 20, rnd)
+            }
+        }
+    }
+
+    /**
+     * Records the attempt, updates the mistake bank (wrong → added / wrongCount+1; mistake answered right →
+     * streak+1), and ticks the task that opened the quiz.
+     */
+    suspend fun finish(mode: String, taskId: Long?, questions: List<QuizQuestion>, chosen: Map<String, String?>, startedAt: Long): Score {
+        val score = QuizBuilder.score(questions, chosen)
+        val now = Instant.ofEpochMilli(clock.millis())
+        val label = QuizMode.label(mode) + " · " + Bn.date(LocalDate.ofEpochDay(plan.today()))
+        db.withTransaction {
+            val dao = db.mistakes()
+            val byKey = dao.byNormKeys(questions.map { Srs.normKey(it.question) }).associateBy { it.normKey }
+            for (q in questions) {
+                val c = chosen[q.key] ?: continue
+                val right = c == q.answer
+                val key = Srs.normKey(q.question)
+                val existing = q.mistakeId?.let { dao.get(it) } ?: byKey[key]
+                when {
+                    existing != null -> dao.upsert(Srs.onAnswer(existing, right, now, c))
+                    !right -> dao.upsert(
+                        MistakeItem(
+                            id = Srs.idFor(key), subject = q.subject, topic = q.topic, question = q.question,
+                            options = q.options, answer = q.answer, myAnswer = c, explanation = q.explanation,
+                            source = if (q.source.isBlank()) label else "$label (${q.source})",
+                            answerSource = q.answerSource, addedAt = now.toString(), streak = 0, reviews = 0,
+                            wrongCount = 1, lastReviewed = now.toString(), normKey = key,
+                        ),
+                    )
+                }
+            }
+            val log = questions.map { q -> QuizAnswerLog(q.key, chosen[q.key], chosen[q.key] == q.answer) }
+            db.exams().insert(
+                ExamAttempt(
+                    kind = mode, refId = plan.today().toString(), topic = QuizMode.label(mode), startedAt = startedAt,
+                    finishedAt = clock.millis(), total = score.total, correct = score.correct, wrong = score.wrong,
+                    skipped = score.skipped, score = score.net,
+                    answersJson = Json.encodeToString(ListSerializer(QuizAnswerLog.serializer()), log),
+                ),
+            )
+        }
+        if (taskId != null && taskId > 0) plan.setDone(taskId, true)
+        return score
+    }
+
+    /** Mark the task done without a quiz (e.g. no questions yet, or an exam taken on paper). */
+    suspend fun completeWithoutQuiz(taskId: Long) = plan.setDone(taskId, true)
+}

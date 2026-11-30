@@ -32,7 +32,7 @@ class PlanEngineTest {
 
     /** In-memory stand-in for PlanRepository: same open-track and cursor-on-tick rules. */
     private inner class Sim(
-        val knobs: Knobs = Knobs(),
+        val knobs: Knobs = Knobs(weeklyExam = false),
         val vocab: List<String> = (1..20).map { "w$it" },
         val memo: Map<String, MemoPool> = (1..13).associate { "m$it" to MemoPool((1..10).map { i -> "m$it-$i" }, emptyList()) },
         val chapters: Map<String, List<ChapterRef>> = emptyMap(),
@@ -150,7 +150,7 @@ class PlanEngineTest {
 
     @Test
     fun subjectsPerDayRotates() {
-        val sim = Sim(knobs = Knobs(subjectsPerDay = 3))
+        val sim = Sim(knobs = Knobs(subjectsPerDay = 3, weeklyExam = false))
         val days = (0L until 3).map { d ->
             sim.day(d).filter { it.type == TaskType.CHAPTER && it.trackKey != Tracks.subject("bangladesh") }
                 .map { it.trackKey.removePrefix("subject:") }.also { sim.tick() }
@@ -162,7 +162,7 @@ class PlanEngineTest {
 
     @Test
     fun openFlexibleTasksCountTowardDailyLimit() {
-        val sim = Sim(knobs = Knobs(subjectsPerDay = 3))
+        val sim = Sim(knobs = Knobs(subjectsPerDay = 3, weeklyExam = false))
         sim.day(0)
         sim.tick { it.trackKey == Tracks.subject("a") }
         val newFlex = sim.day(1).filter { it.type == TaskType.CHAPTER && it.trackKey != Tracks.subject("bangladesh") }

@@ -2,7 +2,9 @@ package com.maruf.bcsprostuti.content
 
 import com.maruf.bcsprostuti.data.Chapter
 import com.maruf.bcsprostuti.data.MemoItem
+import com.maruf.bcsprostuti.data.MistakeItem
 import com.maruf.bcsprostuti.data.Question
+import com.maruf.bcsprostuti.mistakes.Srs
 import com.maruf.bcsprostuti.data.VocabWord
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
@@ -80,6 +82,26 @@ data class QuestionJson(
     val confidence: String = "high",
 )
 
+/** One entry of the web mistake bank export (same field names). */
+@Serializable
+data class MistakeJson(
+    val id: String? = null,
+    val subject: String = "",
+    val topic: String = "",
+    val question: String = "",
+    val options: List<String> = emptyList(),
+    val answer: String = "",
+    val myAnswer: String = "",
+    val explanation: String = "",
+    val source: String = "",
+    val answerSource: String = "",
+    val addedAt: String = "",
+    val streak: Int = 0,
+    val reviews: Int = 0,
+    val wrongCount: Int = 1,
+    val lastReviewed: String? = null,
+)
+
 sealed interface ParsedFile {
     data class Content(
         val chapters: List<Chapter> = emptyList(),
@@ -90,6 +112,8 @@ sealed interface ParsedFile {
     ) : ParsedFile
 
     data class Config(val text: String) : ParsedFile
+    data class Routine(val text: String, val doc: RoutineDoc) : ParsedFile
+    data class Mistakes(val items: List<MistakeItem>, val skipped: Int = 0, val problems: List<String> = emptyList()) : ParsedFile
     data class Unsupported(val reason: String) : ParsedFile
 }
 
@@ -123,8 +147,7 @@ object ContentParser {
             val first = root.firstOrNull() as? JsonObject
             return when {
                 first == null -> ParsedFile.Content()
-                "myAnswer" in first || "wrongCount" in first ->
-                    ParsedFile.Unsupported("ভুল প্রশ্ন ব্যাংকের ইমপোর্ট ফেজ ৪-এ আসবে")
+                "myAnswer" in first || "wrongCount" in first -> mistakes(root)
                 "word" in first -> vocabFromJson(listIdFor(fileName), root.map { json.decodeFromJsonElement(VocabJson.serializer(), it) })
                 else -> ParsedFile.Unsupported("অজানা ফরম্যাট (array)")
             }
@@ -134,10 +157,44 @@ object ContentParser {
         return when {
             schema.startsWith("bcs-config") -> ParsedFile.Config(text)
             schema.startsWith("bcs-content") -> parseContent(listIdFor(fileName), json.decodeFromJsonElement(ContentJson.serializer(), obj), subjectIdByName)
+            schema.startsWith("bcs-routine") -> runCatching { ParsedFile.Routine(text, RoutineDoc.parse(text)) }
+                .getOrElse { ParsedFile.Unsupported("রুটিন ফাইল পড়া যায়নি: ${it.message?.take(120)}") }
             schema.startsWith("bcs-backup") -> ParsedFile.Unsupported("এটি ব্যাকআপ ফাইল — সেটিংস → রিস্টোর ব্যবহার করুন")
-            "mistakes" in obj || "items" in obj -> ParsedFile.Unsupported("ভুল প্রশ্ন ব্যাংকের ইমপোর্ট ফেজ ৪-এ আসবে")
+            listOf("questions", "mistakes", "items").any { k -> isMistakeArray(obj[k]) } ->
+                mistakes(listOf("questions", "mistakes", "items").firstNotNullOf { k -> obj[k]?.takeIf(::isMistakeArray) } as JsonArray)
             else -> ParsedFile.Unsupported("\"schema\" ফিল্ড নেই বা অজানা: '$schema'")
         }
+    }
+
+    private fun isMistakeArray(e: JsonElement?): Boolean =
+        ((e as? JsonArray)?.firstOrNull() as? JsonObject)?.let { "myAnswer" in it || "wrongCount" in it } == true
+
+    /**
+     * Web mistake-bank export. Duplicates (same normalised question) are merged: max wrongCount,
+     * latest review wins. Placeholder items whose source starts with "নমুনা প্রশ্ন" are skipped.
+     */
+    fun mistakes(arr: JsonArray): ParsedFile.Mistakes {
+        val problems = mutableListOf<String>()
+        var skipped = 0
+        val byKey = LinkedHashMap<String, MistakeItem>()
+        arr.forEachIndexed { i, el ->
+            val m = runCatching { json.decodeFromJsonElement(MistakeJson.serializer(), el) }.getOrNull()
+            if (m == null || nfc(m.question).isEmpty() || nfc(m.answer).isEmpty()) { problems += "mistake #${i + 1}: question/answer ফাঁকা"; return@forEachIndexed }
+            if (nfc(m.source).startsWith("নমুনা প্রশ্ন")) { skipped++; return@forEachIndexed }
+            val key = Srs.normKey(m.question)
+            val options = m.options.map(::nfc)
+            val answer = nfc(m.answer)
+            if (options.isNotEmpty() && answer !in options) problems += "mistake #${i + 1}: answer অপশনের সাথে মেলে না"
+            val item = MistakeItem(
+                id = nfcOrNull(m.id) ?: Srs.idFor(key), subject = nfc(m.subject), topic = nfc(m.topic), question = nfc(m.question),
+                options = options, answer = answer, myAnswer = nfc(m.myAnswer), explanation = nfc(m.explanation),
+                source = nfc(m.source), answerSource = nfc(m.answerSource), addedAt = m.addedAt.trim(),
+                streak = m.streak.coerceAtLeast(0), reviews = m.reviews.coerceAtLeast(0), wrongCount = m.wrongCount.coerceAtLeast(1),
+                lastReviewed = m.lastReviewed?.takeIf { it.isNotBlank() }, normKey = key,
+            )
+            byKey[key] = Srs.merge(byKey[key], item)
+        }
+        return ParsedFile.Mistakes(byKey.values.toList(), skipped, problems)
     }
 
     private fun parseContent(listId: String, c: ContentJson, subjectIdByName: Map<String, String>): ParsedFile.Content {

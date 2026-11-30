@@ -38,8 +38,18 @@ data class Knobs(
     val weakScoreThreshold: Double = 0.6,
     /** "system" | "light" | "dark" */
     val theme: String = "system",
+    /** Active day-by-day routine (content/routine/<id>.json); "" = generic rotation (Section 3). */
+    val routineId: String = "",
+    /** "YYYY-MM-DD": the routine's Day 1. */
+    val routineStart: String? = null,
+    val weeklyExam: Boolean = true,
+    /** ISO day of week (1 = Monday … 5 = Friday … 7 = Sunday). */
+    val weeklyExamDay: Int = 5,
+    val weeklyExamQuestions: Int = 25,
+    val mistakeReviewPerDay: Int = 20,
     val features: Map<String, Boolean> = emptyMap(),
 ) {
+    fun routineStartDay(): Long? = routineStart?.let { runCatching { LocalDate.parse(it).toEpochDay() }.getOrNull() }
     fun zone(): ZoneId = runCatching { ZoneId.of(timezone) }.getOrDefault(ZoneId.of("Asia/Dhaka"))
     fun exam(): LocalDate? = examDate?.let { runCatching { LocalDate.parse(it) }.getOrNull() }
     fun feature(id: String): Boolean = features[id] == true
@@ -60,6 +70,9 @@ data class Knobs(
         backlogThreshold = backlogThreshold.coerceIn(3, 50),
         loadBalanceDays = loadBalanceDays.coerceIn(2, 14),
         overdueRedDays = overdueRedDays.coerceIn(2, 14),
+        weeklyExamDay = weeklyExamDay.coerceIn(1, 7),
+        weeklyExamQuestions = weeklyExamQuestions.coerceIn(5, 100),
+        mistakeReviewPerDay = mistakeReviewPerDay.coerceIn(0, 100),
     )
 
     companion object {

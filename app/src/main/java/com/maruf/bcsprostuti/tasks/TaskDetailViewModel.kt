@@ -3,6 +3,8 @@ package com.maruf.bcsprostuti.tasks
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.maruf.bcsprostuti.AppContainer
+import com.maruf.bcsprostuti.content.RoutineDay
+import com.maruf.bcsprostuti.content.RoutineWeek
 import com.maruf.bcsprostuti.content.SubjectDef
 import com.maruf.bcsprostuti.content.TopicDef
 import com.maruf.bcsprostuti.data.Chapter
@@ -22,6 +24,8 @@ sealed interface TaskContent {
     data class Memo(val topic: TopicDef?, val items: List<MemoItem>, val notes: List<Chapter>) : TaskContent
     data class Topic(val kind: String, val topic: TopicDef?, val notes: List<Chapter>) : TaskContent
     data class BookChapter(val subject: SubjectDef?, val chapter: Chapter?) : TaskContent
+    data class Routine(val name: String, val week: RoutineWeek, val day: RoutineDay, val slot: String) : TaskContent
+    data class Quiz(val mode: String) : TaskContent
     data object None : TaskContent
 }
 
@@ -66,6 +70,15 @@ class TaskDetailViewModel(private val c: AppContainer, private val taskId: Long)
                 cfg.subject(t.trackKey.removePrefix("subject:")),
                 t.ref.takeIf { it.isNotBlank() }?.let { db.chapter(it) },
             )
+            TaskType.ROUTINE -> {
+                val plan = c.routines.get(c.settings.current().routineId)
+                val slot = t.ref.substringBefore(':')
+                val abs = t.ref.substringAfter(':').toIntOrNull()
+                val wd = abs?.let { plan?.days?.getOrNull(it - 1) }
+                if (plan != null && wd != null) TaskContent.Routine(plan.doc.name, wd.first, wd.second, slot) else TaskContent.None
+            }
+            TaskType.EXAM -> TaskContent.Quiz(com.maruf.bcsprostuti.exam.QuizMode.WEEKLY)
+            TaskType.REVIEW -> TaskContent.Quiz(com.maruf.bcsprostuti.exam.QuizMode.REVIEW)
             else -> TaskContent.None
         }
     }

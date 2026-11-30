@@ -77,6 +77,16 @@ fun TodayScreen(
                 trailing = { ui.examDaysLeft?.let { ExamCountdown(it) } },
             )
         }
+        ui.routineLabel?.let { label ->
+            item {
+                Text(
+                    label,
+                    style = MaterialTheme.typography.titleSmall,
+                    color = MaterialTheme.colorScheme.secondary,
+                    modifier = Modifier.padding(start = 66.dp, end = 16.dp, bottom = 4.dp),
+                )
+            }
+        }
         item { SummaryCard(ui) }
         item { setupCard() }
         if (ui.catchUpActive) item { InfoBanner("আজ ক্যাচ-আপ দিন: নতুন ঐচ্ছিক কাজ বন্ধ। বকেয়া শেষ করুন।") }
