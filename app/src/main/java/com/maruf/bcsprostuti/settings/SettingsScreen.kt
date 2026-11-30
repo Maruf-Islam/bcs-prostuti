@@ -92,14 +92,9 @@ fun SettingsScreen(vm: SettingsViewModel, onShowWhatsNew: () -> Unit) {
             }
 
             Section("রুটিন") {
-                SwitchRow("Batch Precision রুটিন (১৬ সপ্তাহ, ১১২ দিন)", k.routineId.isNotBlank()) { v ->
-                    vm.update { it.copy(routineId = if (v) "batch-precision-v4" else "", routineStart = it.routineStart ?: LocalDate.now().plusDays(1).toString()) }
-                }
-                if (k.routineId.isNotBlank()) {
-                    Row2("Day ১ শুরুর তারিখ", k.routineStartDay()?.let { Bn.date(LocalDate.ofEpochDay(it)) } ?: "এখনো শুরু হয়নি") { routineDateEdit = true }
-                }
+                Row2("Day ১", k.routineStartDay()?.let { Bn.date(LocalDate.ofEpochDay(it)) } ?: "এখনো শুরু হয়নি (আজ ট্যাব থেকে শুরু করুন)") { }
                 Text(
-                    "রুটিন চালু থাকলে প্রতিদিনের তালিকা রুটিন থেকে আসে; প্রতিটি অংশ টিক দিলে তবেই পরের দিনেরটা আসে। রুটিন বন্ধ করলে সাধারণ ঘূর্ণন (মুখস্থ টপিক, গ্রামার, অধ্যায়) চলবে।",
+                    "একবার শুরু করলে রুটিন চলতেই থাকে; প্রতিটি অংশ টিক দিলে তবেই পরের দিনেরটা আসে, শেষ দিনের পর আবার Day ১ থেকে।",
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
                 SwitchRow("সাপ্তাহিক পরীক্ষা (শুক্রবার)", k.weeklyExam) { v -> vm.update { it.copy(weeklyExam = v) } }

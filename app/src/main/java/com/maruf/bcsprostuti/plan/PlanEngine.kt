@@ -114,8 +114,8 @@ object PlanEngine {
                 val key = Tracks.routine(slot)
                 if (open(key)) continue
                 val st = state(key)
-                if (st.cursor >= plan.size) continue
-                if (plan.slotText(st.cursor, slot) == null) {
+                if (plan.size == 0) continue
+                if (plan.slotText(st.cursor % plan.size, slot) == null) {
                     // Nothing in this slot today (e.g. no Extra on Day 7): step over it so the slots stay aligned.
                     updates[key] = st.copy(cursor = st.cursor + 1, lastAssignedDay = input.today)
                     continue
@@ -332,9 +332,12 @@ object PlanEngine {
         return PlanOutput(out, updates.values.toList())
     }
 
-    private fun routineTask(plan: RoutinePlan, idx: Int, slot: String, k: Knobs): PlannedTask {
+    private fun routineTask(plan: RoutinePlan, cursor: Int, slot: String, k: Knobs): PlannedTask {
+        // The routine never ends: after the last day it starts again from Day 1 (রাউন্ড ২, ৩ …).
+        val idx = cursor % plan.size
+        val round = cursor / plan.size + 1
         val (w, d) = plan.days[idx]
-        val where = "সপ্তাহ ${Bn.num(w.week)} · Day ${Bn.num(d.day)}"
+        val where = "সপ্তাহ ${Bn.num(w.week)} · Day ${Bn.num(d.day)}" + if (round > 1) " · রাউন্ড ${Bn.num(round)}" else ""
         fun pg(book: String, p: String) = if (p.isBlank()) "" else " · $book পৃ. $p"
         val key = Tracks.routine(slot)
         val ref = "$slot:${d.absDay}"
@@ -343,26 +346,26 @@ object PlanEngine {
                 val item = d.main!!
                 PlannedTask(
                     TaskType.ROUTINE, key, ref, emptyList(), item.text, "$where — ${w.title}" + pg("Blueprint", item.pages),
-                    mandatory = true, cursorValue = idx,
+                    mandatory = true, cursorValue = cursor,
                     subtasks = RoutinePlan.pageRange(item.pages)?.let { splitPages(it, k.splitPagesOver, k.chunkPages) }.orEmpty(),
                 )
             }
             RoutinePlan.SLOT_MATH -> PlannedTask(
-                TaskType.ROUTINE, key, ref, emptyList(), d.math!!.text, where + pg("Blueprint", d.math.pages), mandatory = true, cursorValue = idx,
+                TaskType.ROUTINE, key, ref, emptyList(), d.math!!.text, where + pg("Blueprint", d.math.pages), mandatory = true, cursorValue = cursor,
             )
             RoutinePlan.SLOT_BANGLA -> PlannedTask(
                 TaskType.ROUTINE, key, ref, emptyList(), "বাংলা বিরচন: ${d.bangla!!.text}", where + pg("Blueprint", d.bangla.pages),
-                mandatory = true, cursorValue = idx,
+                mandatory = true, cursorValue = cursor,
             )
             RoutinePlan.SLOT_VOCAB -> {
                 val v = d.vocab!!
                 val title = if (v.words.isNotEmpty()) "English Vocab: ${v.words.joinToString(", ")}" else "English Vocab: ${v.text}"
                 val sub = (if (v.words.isNotEmpty()) v.text else where) + pg("VocabVision", v.pages)
-                PlannedTask(TaskType.ROUTINE, key, ref, v.words, title, sub, mandatory = true, cursorValue = idx)
+                PlannedTask(TaskType.ROUTINE, key, ref, v.words, title, sub, mandatory = true, cursorValue = cursor)
             }
             else -> PlannedTask(
                 TaskType.ROUTINE, key, ref, emptyList(), "Extra: ${d.extra!!.text}", where + pg("Blueprint", d.extra.pages),
-                mandatory = false, cursorValue = idx,
+                mandatory = false, cursorValue = cursor,
             )
         }
     }

@@ -144,8 +144,8 @@ fun ProgressScreen(vm: ProgressViewModel) {
                 )
                 ui.routine?.let { (name, done, total) ->
                     Spacer(Modifier.height(12.dp))
-                    Text("$name: Day ${Bn.num(done + 1)}/${Bn.num(total)}", style = MaterialTheme.typography.titleSmall)
-                    LinearProgressIndicator(progress = { done.toFloat() / total }, modifier = Modifier.fillMaxWidth().padding(top = 4.dp))
+                    Text("রুটিন: রাউন্ড ${Bn.num(done / total + 1)} · Day ${Bn.num(done % total + 1)}", style = MaterialTheme.typography.titleSmall)
+                    LinearProgressIndicator(progress = { (done % total).toFloat() / total }, modifier = Modifier.fillMaxWidth().padding(top = 4.dp))
                 }
             }
         }

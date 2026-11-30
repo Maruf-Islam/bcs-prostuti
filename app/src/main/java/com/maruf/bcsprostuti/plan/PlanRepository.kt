@@ -161,13 +161,7 @@ class PlanRepository(
         if (today < start) return null
         val plan = routines.get(k.routineId) ?: return null
         val mode = "routine:${plan.doc.id}@${k.routineStart}"
-        if (kv.get(KEY_ROUTINE_DONE)?.value == mode) return null
-        val fresh = (kv.get(KEY_MODE)?.value ?: MODE_ROTATION) != mode
-        if (!fresh && RoutinePlan.SLOTS.all { (tracks[Tracks.routine(it)]?.cursor ?: 0) >= plan.size }) {
-            kv.put(KvEntry(KEY_ROUTINE_DONE, mode)) // finished: back to the rotation, never auto-restart
-            return null
-        }
-        return plan
+        return plan // never "finishes": after the last day the slots wrap to Day 1
     }
 
     /** "সপ্তাহ ৩ · Day ৫" style position of the main slot, for the আজ header. */
@@ -178,7 +172,7 @@ class PlanRepository(
         val plan = routines.get(k.routineId) ?: return null
         val open = tasks.openForTrack(Tracks.routine(RoutinePlan.SLOT_MAIN))
         val idx = open?.cursorValue ?: (db.tracks().get(Tracks.routine(RoutinePlan.SLOT_MAIN))?.cursor ?: 0)
-        return plan to idx.coerceIn(0, plan.size - 1)
+        return plan to idx
     }
 
     /** True while a routine is chosen but its Day 1 hasn't been set / reached ("রুটিন শুরু করুন" card). */

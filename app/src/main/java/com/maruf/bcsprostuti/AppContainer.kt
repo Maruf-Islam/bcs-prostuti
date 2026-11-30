@@ -37,6 +37,9 @@ class AppContainer(val app: Application) {
     val reminders = Reminders(db, plan, config, settings, notifier)
     val backup = BackupManager(app, db)
 
+    /** Hand-off from the custom-exam builder screen to the quiz screen. */
+    @Volatile var pendingCustomExam: com.maruf.bcsprostuti.exam.CustomExamSpec? = null
+
     private val startupLock = Mutex()
     @Volatile private var started = false
 

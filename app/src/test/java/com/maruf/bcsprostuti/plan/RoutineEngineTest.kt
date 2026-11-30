@@ -107,11 +107,12 @@ class RoutineEngineTest {
     }
 
     @Test
-    fun routineFinishesAfter112Days() {
+    fun routineContinuesAfterLastDay() {
         val sim = Sim(knobs = Knobs(weeklyExam = false))
         for (i in 0L until 112) { sim.day(start + i); sim.tick() }
-        assertTrue(sim.day(start + 112).none { it.type == TaskType.ROUTINE })
-        assertTrue(RoutinePlan.SLOTS.all { (sim.tracks[Tracks.routine(it)]?.cursor ?: 0) >= 112 })
+        val next = sim.day(start + 112)
+        assertEquals("main:1", next.first { it.trackKey == Tracks.routine("main") }.ref)
+        assertTrue(next.first { it.trackKey == Tracks.routine("main") }.subtitle.contains("রাউন্ড ২"))
     }
 
     @Test

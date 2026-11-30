@@ -68,6 +68,22 @@ class ExamRepository(
         }
     }
 
+    /** "নিজের পছন্দের পরীক্ষা": random questions from the chosen exam/subjects/topics, split by subject marks. */
+    suspend fun buildCustom(spec: CustomExamSpec): List<QuizQuestion> {
+        val cfg = configRepo.config.value
+        val rnd = Random(clock.millis())
+        val metas = db.content().questionMeta().filter { m ->
+            m.confidence == "high" && com.maruf.bcsprostuti.bank.ExamFilter.matches(m, spec.exam, cfg) &&
+                spec.subjects[m.subject]?.let { topics -> topics.isEmpty() || m.topic in topics } == true
+        }
+        val bySubject = metas.groupBy { it.subject }
+        val marks = spec.subjects.keys.associateWith { s -> cfg.subjectByName(s)?.marks ?: 1 }
+        val plan = QuizBuilder.allocate(spec.count, marks, bySubject.mapValues { it.value.size })
+        val ids = plan.flatMap { (s, k) -> bySubject.getValue(s).shuffled(rnd).take(k).map { it.id } }
+        val qs = ids.chunked(500).flatMap { db.content().questionsByIds(it) }.filter { it.options.size >= 2 }
+        return qs.shuffled(rnd).map { QuizBuilder.shuffleOptions(QuizBuilder.fromQuestion(it), rnd) }
+    }
+
     /**
      * Records the attempt, updates the mistake bank (wrong → added / wrongCount+1; mistake answered right →
      * streak+1), and ticks the task that opened the quiz.

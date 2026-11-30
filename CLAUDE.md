@@ -67,14 +67,18 @@ Book/source folders in the repo root (`Bangla/`, `English/`, …, `Question Bank
 **local only** (gitignored, possibly copyrighted).
 
 ## Routine mode (active since v1.1) — `content/routine/batch-precision-v4.json`
-Maruf follows the **Batch Precision রুটিন, সংস্করণ ৪** (BCS Daily, 51st BCS prelims): 16 weeks × 7 days, restarted as a
-second round with **Day 1 = 2026-12-01** (`settings.routineId` / `settings.routineStart`). While a routine is active the
-rotation below (A–F) is OFF; each day has five slots, each its own track `r:<slot>`:
+The **Batch Precision রুটিন, সংস্করণ ৪** (BCS Daily, 51st BCS prelims, 16 weeks × 7 days) is the default routine
+(`settings.routineId`). `config.json → routineStart` is **null**: nobody starts automatically — the "প্রতিদিনের রুটিন"
+card on আজ ("আজ থেকে শুরু" / "কাল থেকে") sets Day 1 for *this install* (stored as a settings override), so every
+friend's install starts at its own Day 1. **Once started it cannot be stopped or re-dated in the UI** (user rule);
+only Settings → "অগ্রগতি রিসেট" (confirm dialog) clears progress and shows the start card again. Until then the
+planner is in *waiting* mode (only review / weekly-exam tasks). While a routine is active the rotation (A–F) is OFF;
+each day has five slots, each its own track `r:<slot>`:
 `main` (Prelims Blueprint pages), `math` (গণিত / মানসিক), `bangla` (বাংলা বিরচন), `vocab` (VocabVision, 5 words),
 `extra` (optional). A slot's cursor moves to the next routine day only when ticked (one open task per track, like
 everything else), so a lagging slot doesn't block the others. Empty slots (no Extra on Day 7) are stepped over.
-Changing `routineStart` (Settings → রুটিন) restarts at Day 1; switching modes archives the old mode's open tasks
-(`TaskStatus.ARCHIVED`). After Day 112 of every slot the planner falls back to the rotation (`plan.routineFinished`).
+Switching modes archives the old mode's open tasks (`TaskStatus.ARCHIVED`). **The routine never ends**: the cursor
+is absolute, day = `cursor % 112`, and from round 2 the subtitle says "রাউন্ড N" (don't call it a 112-day plan in UI).
 - Source: `Batch Precision রুটিন — সংস্করণ ৪ - BCS_Daily_Routine_v4.pdf` (local only). Its Bangla text layer is broken
   (browser-printed), so `scripts/routine/trans.py` holds the Bangla text read from page images and
   `scripts/routine/gen.py` merges it with page numbers / vocab / Extra from the text layer → regenerate with
@@ -84,6 +88,13 @@ Changing `routineStart` (Settings → রুটিন) restarts at Day 1; switch
   built from the last 7 days' subjects (routine week subjects / rotation chapters): ~70% question bank + ~30% mistake
   bank, −0.5 per wrong answer, results in `exam_attempt`, wrong answers go to the mistake bank.
 - **Mistake review**: when items are due, an optional `REVIEW` task "ভুল প্রশ্ন রিভিশন: Nটি" (cap `mistakeReviewPerDay`).
+- **ভুল প্রশ্ন tab**: subjects sorted by mistake count (bar + due today) → topics → questions; tells where to focus.
+- **Custom exam** (পরীক্ষা → নিজের পছন্দের পরীক্ষা, `exam/CustomExamScreen.kt`, mode `custom`): exam source
+  (বিসিএস / পেট্রোবাংলা / বিসিআইসি / সব), typed question count, subjects + optional topics. `QuizBuilder.allocate`
+  splits the count by each subject's BCS marks (largest remainder; a subject short of questions gives its share to
+  the others); random high-confidence questions; exam-style, −0.5 per wrong.
+- **Question bank** (পরীক্ষা → প্রশ্নব্যাংক, `bank/QuestionBank.kt`): exam body → subject → topic → questions.
+- **Quotes** (`quotes/`): kv `quotes`; a random one on the start splash.
 
 ## How a day is built in rotation mode (Section 3 of the spec)
 `PlanEngine.plan(PlanInput) -> PlanOutput` is pure; `PlanRepository.ensureToday()` runs it once per day (idempotent).
@@ -237,6 +248,10 @@ Resources (local, gitignored):
   (e.g. `Kztwet` = কু.বি., `Xvtwet` = ঢা.বি.); two columns; "Ans:a"; many university-admission questions.
 Tools: `scripts/ocr.sh "<pdf>" <first> <last>` → `content/_work/ocr/<slug>/p-NNN.txt` (+png for checking).
 Log every chunk in `content/INGEST_LOG.md` with RESUME HERE markers.
+- `Question Bank/` (scans, exam-wise full papers with answers): `BCS QB P1` (50th BCS …), `41-48 BCS` (starts with 48th
+  বিশেষ), `40-10 BCS` (Professor's Job Solution), `BCIC QB`, Petrobangla (Eminent job solution, 2-page spreads).
+  Each question → its subject (exact name) + topic; `source` = exam name ("৫০তম বিসিএস", "পেট্রোবাংলা … ২০২৩"), `bcs` = number.
+  **Special BCS exams: only general-subject questions; skip the special/professional-topic ones (user rule).**
 
 ## Content ingestion rules (Phase 2 — accuracy is critical)
 1. **Never ingest a whole book at once.** First build `content/<subject-id>/toc.json` (chapters with page ranges, no notes)

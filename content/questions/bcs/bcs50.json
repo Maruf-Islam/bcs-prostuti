@@ -1,0 +1,3552 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "bcs50",
+ "questions": [
+  {
+   "id": "bcs50-001",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "সংখ্যা পদ্ধতি",
+   "question": "0 × 1234 সংখ্যার বাইনারিরূপ কোনটি?",
+   "options": [
+    "001010011100",
+    "0010010010100",
+    "1110101111001011",
+    "0001001000110100"
+   ],
+   "answer": "0001001000110100",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ১২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-002",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "মূল্যবোধ ও সুশাসনের উপস্থিতি জাতীয় উন্নয়নে কোন দিকটিকে বেশি টেকসই করে তোলে?",
+   "options": [
+    "স্বল্পমেয়াদি প্রবৃদ্ধি",
+    "অবকাঠামো নির্মাণ",
+    "মানব সম্পদ উন্নয়ন",
+    "আমলাতান্ত্রিক নিয়ন্ত্রণ"
+   ],
+   "answer": "মানব সম্পদ উন্নয়ন",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-003",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "দুর্বল শাসন ব্যবস্থায় উন্নয়ন প্রকল্প ব্যর্থ হয় কারণ-",
+   "options": [
+    "সম্পদের অভাব",
+    "নাগরিকের বিরোধিতা",
+    "সিদ্ধান্ত গ্রহণে স্বচ্ছতা সততার অভাব",
+    "প্রযুক্তির অভাব"
+   ],
+   "answer": "সিদ্ধান্ত গ্রহণে স্বচ্ছতা সততার অভাব",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-004",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Which novel chronicles intense, destructive love fueling multigenerational cruelty & obsession?",
+   "options": [
+    "Jane Eyre",
+    "Emma",
+    "Wuthering Heights",
+    "Persuasion"
+   ],
+   "answer": "Wuthering Heights",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-005",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশের অর্থনৈতিক নীতি ও উন্নয়ন পরিকল্পনা অনুমোদনের সর্বোচ্চ কতৃপক্ষ কোনটি?",
+   "options": [
+    "পরিকল্পনা কমিশন",
+    "অর্থ মন্ত্রনালয়",
+    "পরিকল্পনা মন্ত্রনালয়",
+    "জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটি"
+   ],
+   "answer": "জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটি",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-006",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সেট",
+   "question": "A = {x : x স্বাভাবিক সংখ্যা এবং x <= 5 হলে}, P(A) এর উপাদান সংখ্যা হবে:",
+   "options": [
+    "64",
+    "32",
+    "16",
+    "8"
+   ],
+   "answer": "32",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৬৭২ এর ৩০ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-007",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "ভূমিরূপ ও পর্বত",
+   "question": "ভঙ্গিল পর্বত, আগ্নেয় পর্বত ও স্তূপ পর্বতের উদাহরণ যথাক্রমে-",
+   "options": [
+    "রকি, ভিসুভিয়াস, ব্ল্যাক ফরেস্ট",
+    "হিমালয়, আল্পস, রকি",
+    "হিমালয়, রকি, বিন্দা",
+    "আল্পস, হেনরী, ফুজিয়ামা"
+   ],
+   "answer": "রকি, ভিসুভিয়াস, ব্ল্যাক ফরেস্ট",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত ভূগোল ও পরিবেশ, পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-008",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "Transmission Control Protocol (TCP) OSI রেফারেন্স মডেলের কোন লেয়ারের প্রটোকল?",
+   "options": [
+    "অ্যাপ্লিকেশন লেয়ার",
+    "নেটওয়ার্ক লেয়ার",
+    "ট্রান্সপোর্ট লেয়ার",
+    "ডেটালিঙ্ক লেয়ার"
+   ],
+   "answer": "ট্রান্সপোর্ট লেয়ার",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-009",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "ঘড়ি",
+   "question": "ঘড়ির ঘণ্টার কাঁটা ও মিনিটের কাঁটা একদিনে কতবার মিলিত হয়?",
+   "options": [
+    "১২",
+    "১৮",
+    "২২",
+    "২৪"
+   ],
+   "answer": "২২",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৭৮৬ এর প্রাথমিক আলোচনা",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-010",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "পারমাণবিক চুল্লিতে 'মডারেটরের' প্রাথমিক কাজ হলো:",
+   "options": [
+    "অতিরিক্ত নিউট্রন শোষণ এবং চেইন বিক্রিয়া নিয়ন্ত্রণ",
+    "চুল্লির কেন্দ্রে উৎপন্ন তাপ স্থানান্তর করে শীতল করা",
+    "দ্রুতগতি সম্পন্ন নিউট্রনগুলোকে ধীরগতি করে ফিশনের সম্ভাবনা বাড়ানো",
+    "ক্ষতিকারক গামা বিকিরণ থেকে সুরক্ষা প্রদান"
+   ],
+   "answer": "দ্রুতগতি সম্পন্ন নিউট্রনগুলোকে ধীরগতি করে ফিশনের সম্ভাবনা বাড়ানো",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-011",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "In which of these of this poems did Matthew Arnold express a pessimistic worldview, reflecting on a world full of conflicts and lacking in joy, evincing an implicit criticism of Victorian era's aggressive spirit?",
+   "options": [
+    "Scholar Gipsy",
+    "Dover Beach",
+    "Rugby Chapel",
+    "Immortality"
+   ],
+   "answer": "Dover Beach",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-012",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "দশমিক ভগ্নাংশ",
+   "question": "০.৫ × ০.০৫ × ০.০০৫ = ?",
+   "options": [
+    "০.১২৫",
+    "০.০১২৫",
+    "০.০০১২৫",
+    "০.০০০১২৫"
+   ],
+   "answer": "০.০০০১২৫",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ১১১ এর ৭৭ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-013",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "পারস্য উপসাগর থেকে জ্বালানী তেলের প্রবাহ রক্ষায় মার্কিন যুক্তরাষ্ট্র তাদের ' ... ডকট্রিন' অনুসরণ করে?",
+   "options": [
+    "মনরো",
+    "ট্রুম্যান",
+    "বুশ",
+    "কার্টার"
+   ],
+   "answer": "কার্টার",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-014",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "In William Shakespeare's play As You Like It, the Seven Ages of Man speech was delivered by-",
+   "options": [
+    "Oliver",
+    "Orlando",
+    "Jaques",
+    "Rosalind"
+   ],
+   "answer": "Jaques",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-015",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "জসীমউদ্দীনের 'কবর' কবিতাটি কোন পত্রিকায় প্রথম প্রকাশিত হয়?",
+   "options": [
+    "তত্ত্ববোধিনী",
+    "ধূমকেতু",
+    "কালি ও কলম",
+    "কল্লোল"
+   ],
+   "answer": "কল্লোল",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ২৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-016",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পরিবেশ ও জলবায়ু কূটনীতি",
+   "question": "জলবায়ু কূটনীতিতে 'Common but Differentiated Responsibilities (CBDR)' নীতি প্রথম কোথায় স্বীকৃতি হয়েছিল?",
+   "options": [
+    "রিও ঘোষণা",
+    "কিয়োটো প্রটোকল",
+    "প্যারিস চুক্তি",
+    "স্টকহোম ঘোষণা"
+   ],
+   "answer": "রিও ঘোষণা",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-017",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "বাংলাদেশে স্থানীয় সরকার ব্যবস্থা দুর্বল হওয়ার পেছনে সবচেয়ে বড় প্রাতিষ্ঠানিক দ্বন্দ্ব কোনটি?",
+   "options": [
+    "উপজেলা ও ইউনিয়ন পরিষদের মধ্যে দ্বৈত প্রশাসনিক কর্তৃত্ব",
+    "সংবিধানে আর্থিক ক্ষমতার বিকেন্দ্রীকরণের বিধান থাকা সত্ত্বেও বাস্তবে তা কেন্দ্রীয় সরকারের হাতে অতিকেন্দ্রীভূত",
+    "পৌরসভা পর্যায়ে সরকারি বেসরকারি অংশীদারিত্বের অভাব",
+    "দাতা সংস্থাগুলোর মধ্যে সমন্বয়হীনতা"
+   ],
+   "answer": "সংবিধানে আর্থিক ক্ষমতার বিকেন্দ্রীকরণের বিধান থাকা সত্ত্বেও বাস্তবে তা কেন্দ্রীয় সরকারের হাতে অতিকেন্দ্রীভূত",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-018",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ধারা",
+   "question": "-1 + 1/2 - 1/4 + 1/8 - 1/16 + ... অসীম ধারাটির যোগফল হবে:",
+   "options": [
+    "-2/3",
+    "-3/2",
+    "2/3",
+    "3/2"
+   ],
+   "answer": "-2/3",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৬৬০ এর ১১৩ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-019",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "Habeas Corpus writ দায়ের করা হয় সংবিধানের ... অনুচ্ছেদ লংঘনের কারণে।",
+   "options": [
+    "৩১",
+    "৩২",
+    "৩৪",
+    "৩৩"
+   ],
+   "answer": "৩৩",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৩৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-020",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "কোন প্রাক্তন রাষ্ট্রপ্রধান প্রথম 'ইন্দো-প্যাসিফিক' (Indo-Pacific) শব্দটি জনপ্রিয় করেন?",
+   "options": [
+    "ডোনাল্ড ট্রাম্প",
+    "শিনজো অ্যাবে",
+    "বারাক ওবামা",
+    "জর্জ ডব্লিউ বুশ"
+   ],
+   "answer": "শিনজো অ্যাবে",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-021",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "গণতন্ত্র ও সুশাসন",
+   "question": "গণতান্ত্রিক ব্যবস্থার ফলপ্রসূতার জন্য অগ্রাধিকার পাবে ...।",
+   "options": [
+    "আইনসমূহ",
+    "টাকা",
+    "গুণগত শিক্ষা",
+    "অবকাঠামোগত সুবিধাসমূহ"
+   ],
+   "answer": "গুণগত শিক্ষা",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-022",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "'The villagers believed that he was an honest leader.' Passive form of this sentence is:",
+   "options": [
+    "He was believed to be an honest leader.",
+    "He was believed to have been an honest leader.",
+    "He has been believed to be an honest leader.",
+    "He was believed he was an honest leader."
+   ],
+   "answer": "He was believed to be an honest leader.",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-023",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "কারক",
+   "question": "কোন বাক্যে সমধাতুজ কর্ম রয়েছে?",
+   "options": [
+    "সে বই পড়ছে।",
+    "সে গভীর চিন্তায় মগ্ন।",
+    "আজ এমন ঘুম ঘুমিয়েছি!",
+    "সে খেলা করছে।"
+   ],
+   "answer": "আজ এমন ঘুম ঘুমিয়েছি!",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৬৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-024",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "বাংলাদেশের পদ্মা ও যমুনা নদীর শাখা নদীগুলো কোনগুলো?",
+   "options": [
+    "গড়াই ও মধুমতি",
+    "মহানন্দা ও বংশী",
+    "মহানন্দা ও আত্রাই",
+    "গড়াই ও ধলেশ্বরী"
+   ],
+   "answer": "গড়াই ও ধলেশ্বরী",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ১৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-025",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পরিবেশ ও জলবায়ু কূটনীতি",
+   "question": "' ... কনভেনশন' বিপজ্জনক বর্জ্যের আন্তঃসীমান্ত পরিবহন নিয়ন্ত্রণ করে।",
+   "options": [
+    "স্টকহোম",
+    "রোটারডাম",
+    "বাসেল",
+    "মিনামাটা"
+   ],
+   "answer": "বাসেল",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-026",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "কম্পিউটার নিরাপত্তা",
+   "question": "কম্পিউটার সায়েন্সে Trojan Horse একটি-",
+   "options": [
+    "ছবি এডিট করার সফটওয়্যার",
+    "অপারেটিং সিস্টেম",
+    "প্রোগ্রামিং ল্যাঙ্গুয়েজ",
+    "ম্যালওয়্যার"
+   ],
+   "answer": "ম্যালওয়্যার",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-027",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Identify the incorrect spelling:",
+   "options": [
+    "diletante",
+    "homonym",
+    "cromulent",
+    "accubation"
+   ],
+   "answer": "diletante",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-028",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "সাম্প্রতিক বিষয়াবলি",
+   "question": "মিয়ানমারে পরিচালিত স্ক্যাম সেন্টারগুলো মোকাবিলায় সম্প্রতি কোন দেশ 'স্ক্যাম সেন্টার স্ট্রাইক ফোর্স' চালু করেছে?",
+   "options": [
+    "রাশিয়া",
+    "চীন",
+    "মার্কিন যুক্তরাষ্ট্র",
+    "থাইল্যান্ড"
+   ],
+   "answer": "মার্কিন যুক্তরাষ্ট্র",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-029",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "মূল্যবোধ",
+   "question": "কোনটি মূল্যবোধের সারসত্তাকে প্রতিফলিত করে?",
+   "options": [
+    "কর্তৃপক্ষ কর্তৃক আরোপিত নিয়ম",
+    "নৈতিক নির্দেশ ছাড়া প্রথা ও ঐতিহ্য",
+    "নৈতিক আচরণ নির্দেশ বিশ্বাস ও নীতি",
+    "সামাজিক শৃংখলার আইনি বাধ্যবাধকতা"
+   ],
+   "answer": "নৈতিক আচরণ নির্দেশ বিশ্বাস ও নীতি",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-030",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "বাংলাদেশের উচ্চফলনশীল (উফশী) জাতের ধান ও গমের নাম যথাক্রমে-",
+   "options": [
+    "হরিধান, রূপালী",
+    "ইরাটম, বর্ণালী",
+    "ব্রি-শাইল, বলাকা",
+    "হীরা, উত্তরণ"
+   ],
+   "answer": "ব্রি-শাইল, বলাকা",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-031",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary / Synonym & Antonym",
+   "question": "What is the antonym of 'percipience'?",
+   "options": [
+    "shrewdness",
+    "dullness",
+    "discerning",
+    "astuteness"
+   ],
+   "answer": "dullness",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-032",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অনুপাত ও সমানুপাত",
+   "question": "যদি a/b = b/c = 2/3 হয়, তবে a : c এর মান কত হবে?",
+   "options": [
+    "2 : 3",
+    "3 : 4",
+    "4 : 9",
+    "9 : 4"
+   ],
+   "answer": "4 : 9",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৩১৩ এর ৫৩ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-033",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "প্রেষণা ও আচরণ",
+   "question": "কোনটি মানুষকে লক্ষ্যবস্তুর দিকে পরিচালিত করে?",
+   "options": [
+    "প্রয়োজন",
+    "প্রেষণা",
+    "ইচ্ছা",
+    "শারিরীক শক্তি"
+   ],
+   "answer": "প্রেষণা",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-034",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "আধুনিক প্রযুক্তি ও চিকিৎসা",
+   "question": "MRI কোন নীতিতে কাজ করে?",
+   "options": [
+    "শরীরের ত্রি-মাত্রিক চিত্র তৈরি করতে এক্স-রে ব্যবহার করে",
+    "তেজস্ক্রিয় ট্রেসার দ্বারা নির্গত গামা-রে সনাক্তের মাধ্যমে",
+    "শক্তিশালী চুম্বক এবং রেডিও তরঙ্গ ব্যবহার করে ইমেজ তৈরির মাধ্যমে",
+    "উচ্চ ফ্রিকোয়েন্সি শব্দ তরঙ্গ ব্যবহার করে ইমেজ তৈরির মাধ্যমে"
+   ],
+   "answer": "শক্তিশালী চুম্বক এবং রেডিও তরঙ্গ ব্যবহার করে ইমেজ তৈরির মাধ্যমে",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-035",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: প্রাচীন যুগ (চর্যাপদ)",
+   "question": "'কাআ তরুবর পঞ্চ বি ডাল'- পদটির রচয়িতা কে?",
+   "options": [
+    "লুইপা",
+    "ভুসুকুপা",
+    "শবরপা",
+    "কাহ্নপা"
+   ],
+   "answer": "লুইপা",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-036",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "বিশ্বব্যাংক বর্ণিত সুশাসন সূচকে কোনো দেশের সূচক ০.০০ হলে, সে দেশের সু-শাসনের অবস্থা কি বলে পরিগনিত হবে?",
+   "options": [
+    "নিচু মানের",
+    "উচু মানের",
+    "মাঝারি মানের",
+    "কোনোটিই নয়"
+   ],
+   "answer": "নিচু মানের",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-037",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "'ই' এর মাত্রার উপরের অংশের নাম কী?",
+   "options": [
+    "চৈতন",
+    "আঁকড়ি",
+    "পাগড়ি",
+    "জোড় আঁকড়ি"
+   ],
+   "answer": "চৈতন",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-038",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "কোন দুটি দেশ সম্প্রতি ন্যাটোতে (NATO) যোগদান করেছে, যা ইউরোপের নিরাপত্তা পরিস্থিতিকে নতুন রূপ প্রদান করেছে?",
+   "options": [
+    "অস্ট্রেলিয়া এবং সুইজারল্যান্ড",
+    "ইউক্রেন এবং জর্জিয়া",
+    "সুইডেন এবং ফিনল্যান্ড",
+    "মলদোভা এবং বেলারুশ"
+   ],
+   "answer": "সুইডেন এবং ফিনল্যান্ড",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ১৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-039",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "'...' ব্রিকস (BRICS) কর্তৃক অবকাঠামো এবং টেকসই উন্নয়ন প্রকল্পের অর্থায়নের লক্ষ্যে প্রতিষ্ঠিত হয়।",
+   "options": [
+    "NDB",
+    "ADB",
+    "AIIB",
+    "IMF"
+   ],
+   "answer": "NDB",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-040",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "Identify the sentence where 'up' functions as a noun-",
+   "options": [
+    "He turned the volume up.",
+    "Business confidence is on the up.",
+    "We live just up the road.",
+    "Our system should be up by afternoon."
+   ],
+   "answer": "Business confidence is on the up.",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-041",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ল.সা.গু ও গ.সা.গু",
+   "question": "2/5, 3/5 ও 6/15 ভগ্নাংশগুলোর লঘিষ্ঠ সাধারণ গুণিতক (ল.সা.গু) হবে:",
+   "options": [
+    "7/5",
+    "6/5",
+    "1/15",
+    "6/15"
+   ],
+   "answer": "6/5",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৯২ এর ১০৪ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-042",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary / Synonym & Antonym",
+   "question": "A synonym of the word 'crepuscular' is-",
+   "options": [
+    "nocturnal",
+    "diurnal",
+    "cathemeral",
+    "twilit"
+   ],
+   "answer": "twilit",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-043",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "বিজ্ঞানী ও আবিষ্কার",
+   "question": "কোন বাঙালি বিজ্ঞানী কৃষ্ণগহ্বর নিয়ে গবেষনা করেছেন?",
+   "options": [
+    "ড. কুদরত-ই-খুদা",
+    "কাজী মোতাহার হোসেন",
+    "জামাল নজরুল ইসলাম",
+    "অতীশ দীপংকর"
+   ],
+   "answer": "জামাল নজরুল ইসলাম",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-044",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ধারা",
+   "question": "3 + 3/2 + 3/4 + ..... 3/64 ধারাটিতে মোট কতটি পদ আছে?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": "7",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৬৫৭ এর ১০৭ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-045",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Which of these works contains a defence of the right of freedom of speech and expression?",
+   "options": [
+    "Holy Living and Holy Dying",
+    "Areopagitica",
+    "Religio Medici",
+    "A Free Man's Worship"
+   ],
+   "answer": "Areopagitica",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-046",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "শক্তি ও পরিবেশ",
+   "question": "'গ্রে-হাইড্রোজেন' এর তুলনায় 'গ্রীন-হাইড্রোজেনের' সুবিধা হল-",
+   "options": [
+    "এটি উৎপাদন করা সস্তা",
+    "এতে কার্বন নিঃসরণ প্রায় শূন্য হয়",
+    "এটি সংরক্ষণ এবং পরিবহন করা সহজ",
+    "প্রতি একক আয়তনে এর শক্তি ঘনত্ব বেশি"
+   ],
+   "answer": "এতে কার্বন নিঃসরণ প্রায় শূন্য হয়",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-047",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "মূল্যবোধ",
+   "question": "সাধারণ দৃষ্টিতে কোনটি মূল্যবোধ সম্পন্ন শাসন ব্যবস্থার বৈশিষ্ট্য?",
+   "options": [
+    "আইনের নির্বাচনী প্রয়োগ",
+    "নাগরিকের অংশগ্রহণ",
+    "কর্তৃত্ববাদ",
+    "গোপনীয়তা"
+   ],
+   "answer": "নাগরিকের অংশগ্রহণ",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-048",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পরিবেশ ও জলবায়ু কূটনীতি",
+   "question": "কোন জলবায়ু চুক্তির অধীনে 'সবুজ জলবায়ু তহবিল' বা Green Climate Fund প্রতিষ্ঠা করা হয়েছিল?",
+   "options": [
+    "ক্যানকুন চুক্তি",
+    "প্যারিস চুক্তি",
+    "কিয়োটো প্রটোকল",
+    "কোপেনহেগেন চুক্তি"
+   ],
+   "answer": "ক্যানকুন চুক্তি",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-049",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "কোন এলাকাটি বাংলাদেশের মুক্তিযুদ্ধকালীন জনযুদ্ধে ক্যাপ্টেন (অবঃ) আব্দুল হালিম চৌধুরীর দ্বারা গঠিত আঞ্চলিক বাহিনীর আওতাধীন এলাকা ছিল না?",
+   "options": [
+    "ধামরাই",
+    "কেরানীগঞ্জ",
+    "কালিয়াকৈর",
+    "সাভার"
+   ],
+   "answer": "কালিয়াকৈর",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-050",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশের উন্নয়ন ধারার সবচেয়ে বড় কাঠামোগত বৈপরীত্য কোনটি?",
+   "options": [
+    "জনসংখ্যা বৃদ্ধির স্থবিরতা সত্ত্বেও জিডিপির দ্রুত প্রবৃদ্ধি",
+    "শক্তিশালী সামষ্টিক অর্থনৈতিক সূচকের পাশাপাশি দুর্বল প্রাতিষ্ঠানিক শাসনব্যবস্থা",
+    "রেমিট্যান্স বৃদ্ধি কিন্তু শ্রম অভিবাসন হ্রাস",
+    "রপ্তানি বৃদ্ধি কিন্তু শিল্পায়ন কমে যাওয়া"
+   ],
+   "answer": "শক্তিশালী সামষ্টিক অর্থনৈতিক সূচকের পাশাপাশি দুর্বল প্রাতিষ্ঠানিক শাসনব্যবস্থা",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-051",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পার্বত্য চট্টগ্রাম ও নৃগোষ্ঠী",
+   "question": "বাংলাদেশ সরকার এবং পিসিজেএসএস (PCJSS) এর মধ্যে পার্বত্য চট্টগ্রাম শান্তিচুক্তি কবে স্বাক্ষরিত হয়েছিল?",
+   "options": [
+    "০৪ ডিসেম্বর ১৯৯৫",
+    "০৬ নভেম্বর ১৯৯৮",
+    "০২ ডিসেম্বর ১৯৯৭",
+    "০৭ ডিসেম্বর ১৯৯৮"
+   ],
+   "answer": "০২ ডিসেম্বর ১৯৯৭",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-052",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "আধুনিক প্রযুক্তি",
+   "question": "ক্লাউড কম্পিউটিং কোন পরিষেবা প্রদান করে?",
+   "options": [
+    "শুধুমাত্র লোকাল স্টোরেজ",
+    "ভার্চুয়াল কম্পিউটিং রিসোর্সেস",
+    "শুধুমাত্র ভার্চুয়াল স্টোরেজ",
+    "উপরের সবগুলো"
+   ],
+   "answer": "ভার্চুয়াল কম্পিউটিং রিসোর্সেস",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-053",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "'এপিকালচার' কোন বিষয় নিয়ে আলোচনা করে?",
+   "options": [
+    "গুটিপোকা এবং রেশম",
+    "মৌমাছি এবং মধু",
+    "মৎস চাষ",
+    "তামাক চাষ"
+   ],
+   "answer": "মৌমাছি এবং মধু",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ১৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-054",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "স্বচ্ছতা কেন সু-শাসন সম্পর্কে নাগরিকের ধারনাকে উন্নত ও স্বচ্ছ করে?",
+   "options": [
+    "এটি প্রশাসনিক চাপ বাড়ায়",
+    "এটি রাজনৈতিক প্রতিযোগিতা কমায়",
+    "এটি জনগণের নজরদারি ও সচেতন মূল্যায়নের জন্য সুযোগ দেয়",
+    "উপরের সবগুলো"
+   ],
+   "answer": "এটি জনগণের নজরদারি ও সচেতন মূল্যায়নের জন্য সুযোগ দেয়",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-055",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান",
+   "question": "আন্তর্জাতিক অর্থয়নের ভিত্তি স্থাপনে ব্রেটন উডস্ (Bretton Woods) সম্মেলন কোথায় অনুষ্ঠিত হয়েছিল?",
+   "options": [
+    "নেদারল্যান্ডস",
+    "নিউ ইয়র্ক",
+    "নিউ হ্যাম্পশায়ার",
+    "নিউ জার্সি"
+   ],
+   "answer": "নিউ হ্যাম্পশায়ার",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-056",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "কোনটি সুশাসনের অনুপস্থিতিতে সমাজ যে 'hidden cost' বহন করে তার উৎকৃষ্ট উদাহরণ?",
+   "options": [
+    "কর আদায়ের হার বৃদ্ধি",
+    "মেধা পাচার",
+    "অবকাঠামো সম্প্রসারন",
+    "রপ্তানি আয় বৃদ্ধি"
+   ],
+   "answer": "মেধা পাচার",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-057",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "কোনটি মাইক্রোওয়েভ ওভেনের কার্যনীতিকে সর্বোত্তমভাবে বর্ণনা করতে পারে?",
+   "options": [
+    "উচ্চ তাপ বিকিরণ এবং খাদ্য কণাগুলিতে পরিবহন",
+    "খাদ্য কণাগুলিতে ইনফ্রারেড বিকিরণ এবং শোষণ",
+    "পানির অণুগুলির ইন্ডাকশন হিটিং",
+    "ঘূর্ণনের কারণে ডাই-ইলেক্ট্রিক হিটিং"
+   ],
+   "answer": "উচ্চ তাপ বিকিরণ এবং খাদ্য কণাগুলিতে পরিবহন",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-058",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সন্ধি",
+   "question": "'পরমেশ' শব্দটির সঠিক সন্ধি বিচ্ছেদ কোনটি?",
+   "options": [
+    "পরম+এশ",
+    "পরম+ঈশ",
+    "পরম+ইশ",
+    "পরম+ইস"
+   ],
+   "answer": "পরম+ঈশ",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৪১২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-059",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "The lines 'A Book of Verses underneath the Bough, / A Jug of Wine, a Loaf of Bread- and Thou/Beside me singing in the Wilderness ...' are taken from a famous translation work by -",
+   "options": [
+    "Scott Fitzgerald",
+    "Edward Fitzgerald",
+    "William Fitzgerald",
+    "Gerald Fitzgerald"
+   ],
+   "answer": "Edward Fitzgerald",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-060",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "যদি x + 1/x = 0 হয়, তবে √x + 1/√x এর মান কত?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "√2"
+   ],
+   "answer": "√2",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৫০৮ এর ৮২ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-061",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বহুপদী ও উৎপাদক",
+   "question": "x⁴ - 2x + 1 কে x - 3 দিয়ে ভাগ করলে ভাগশেষ কত হবে?",
+   "options": [
+    "2",
+    "81",
+    "0",
+    "76"
+   ],
+   "answer": "76",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৬৬৭ এর ৮৪ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-062",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: লোকসাহিত্য",
+   "question": "মৈমনসিংহ গীতিকা কতটি ভাষায় অনূদিত হয়েছে?",
+   "options": [
+    "২৩টি",
+    "২০টি",
+    "২২টি",
+    "২৫টি"
+   ],
+   "answer": "২৩টি",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-063",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "দিন, মাস ও ক্যালেন্ডার",
+   "question": "এখন জানুয়ারী মাস হলে এখন থেকে ১০০ মাস পর কোন মাস হবে?",
+   "options": [
+    "মে",
+    "মার্চ",
+    "এপ্রিল",
+    "ফেব্রুয়ারি"
+   ],
+   "answer": "মে",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৮৮৯ এর ৩৮ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-064",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "কাগজের প্রধান রাসায়নিক উপাদান কোনটি?",
+   "options": [
+    "লিগনিন",
+    "রেজিন",
+    "হেমি সেলুলোজ",
+    "সেলুলোজ"
+   ],
+   "answer": "সেলুলোজ",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ১৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-065",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সাম্প্রতিক বাংলাদেশ",
+   "question": "সংস্কার কমিশন নতুন সংস্কার প্রস্তাবে বাংলাদেশ সরকারের উচ্চ কক্ষে ... টি আসন প্রস্তাব করে।",
+   "options": [
+    "২৫",
+    "৫০",
+    "৭৫",
+    "১০০"
+   ],
+   "answer": "১০০",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "ক্রিম; জানুয়ারি-২০২৬, পৃ. ২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-066",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "একটি কঠিন ঘনক অর্ধেক পানির উপরে ও অর্ধেক পানির নিচে ভাসছে। আপনি যদি ঘনকটি পানির মধ্যে ২ সে.মি গভীরে ঠেলে দেন এবং তারপর সেটিকে ছেড়ে দেন, তাহলে কি ঘটবে?",
+   "options": [
+    "ঘনকটি পানির ২ সে.মি. গভীরে থাকবে",
+    "ঘনকটি সম্পূর্ণভাবে ডুবে যাবে",
+    "ঘনকটি আবার অর্ধেক ডুবে থাকা ও অর্ধেক ভেসে থাকা অবস্থায় ফিরে আসবে",
+    "ঘনকটি প্রথমে যতটুকু ভেসে ছিল তার চেয়ে উপরে উঠবে"
+   ],
+   "answer": "ঘনকটি আবার অর্ধেক ডুবে থাকা ও অর্ধেক ভেসে থাকা অবস্থায় ফিরে আসবে",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-067",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "কোন গুচ্ছের সবগুলো বানানই শুদ্ধ?",
+   "options": [
+    "সারথী, নিরীহ, নীরোগ",
+    "প্রমান, অঙ্গন, দর্পণ",
+    "অনাথা, সুকণ্ঠী, অনুস্টেয়",
+    "একত্রিত, স্থায়িত্ব, অর্ধাঙ্গিনী"
+   ],
+   "answer": "একত্রিত, স্থায়িত্ব, অর্ধাঙ্গিনী",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৪০০, ৫৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-068",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ (পুঁথি সাহিত্য)",
+   "question": "পুঁথি সাহিত্যে প্রাচীনতম লেখক কে?",
+   "options": [
+    "ভারতচন্দ্র রায়গুণাকর",
+    "কাজী দৌলত",
+    "আবদুল হাকিম",
+    "ফকির গরীবুল্লাহ"
+   ],
+   "answer": "ফকির গরীবুল্লাহ",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-069",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "দ্বিঘাত সমীকরণ ও রাশি",
+   "question": "2x² + 3x + 1 এর ক্ষুদ্রতম মান হবে",
+   "options": [
+    "-3/4",
+    "-1/8",
+    "1/8",
+    "3/4"
+   ],
+   "answer": "-1/8",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-070",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'Let me not to the marriage of true minds/Admit impediments: love is not love/Which alters when it alternation finds'. Lines taken from a sonnet by-",
+   "options": [
+    "Spencer",
+    "Petrarch",
+    "Shakespeare",
+    "Donne"
+   ],
+   "answer": "Shakespeare",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-071",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "মহাকাশ ও প্রযুক্তি",
+   "question": "জেমস ওয়েব স্পেস টেলিস্কোপ (JWST) মূলতঃ তড়িৎ-চুম্বকীয় বর্ণালীর কোন অংশে মহাবিশ্ব পর্যবেক্ষণ করার জন্য ডিজাইন করা হয়েছে?",
+   "options": [
+    "অবলোহিত অঞ্চল",
+    "দৃশ্যমান এবং নিকট-অবলোহিত অঞ্চল",
+    "অতিবেগুনী এবং দৃশ্যমান অঞ্চল",
+    "এক্স-রে এবং গামা-রে অঞ্চল"
+   ],
+   "answer": "অবলোহিত অঞ্চল",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-072",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "মূল্যবোধ",
+   "question": "মূল্যবোধ এবং শাসনের মধ্যে সম্পর্ক হলো-",
+   "options": [
+    "নৈতিক নীতি, নিয়ম ও রাজনৈতিক নির্দেশ মানা",
+    "নৈতিক নীতি, স্বচ্ছতা ও সামাজিক দায়বদ্ধতা",
+    "স্তরবিন্যাস, স্বচ্ছতা ও ঐতিহ্য",
+    "নৈতিকতা ছাড়া প্রশাসনিক দক্ষতা"
+   ],
+   "answer": "নৈতিক নীতি, স্বচ্ছতা ও সামাজিক দায়বদ্ধতা",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-073",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "অবস্থান ও ক্রম নির্ণয়",
+   "question": "লামিয়া একটি শ্রেণির সামনে থেকে নবম এবং পিছন থেকে ৩৬তম হলে শ্রেণিতে শিক্ষার্থী কতজন?",
+   "options": [
+    "৪৪",
+    "৪৫",
+    "৪৬",
+    "৪৮"
+   ],
+   "answer": "৪৪",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৮৮৭ এর ২৩ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-074",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "কোনটি সঠিক বানান?",
+   "options": [
+    "Gazete",
+    "Gazzete",
+    "Gaggete",
+    "Gazette"
+   ],
+   "answer": "Gazette",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৭৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-075",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "ভূ-রাজনীতি",
+   "question": "কোন ভূ-রাজনৈতিক তত্ত্ব বিশ্ব আধিপত্যের চাবিকাঠি হিসাবে ইউরেশিয়ার নিয়ন্ত্রণকে সমর্থন করে?",
+   "options": [
+    "হার্টল্যান্ড তত্ত্ব",
+    "ডমিনো তত্ত্ব",
+    "রিমল্যান্ড তত্ত্ব",
+    "কন্টেইনমেন্ট তত্ত্ব"
+   ],
+   "answer": "হার্টল্যান্ড তত্ত্ব",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-076",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "কোন ফসলটি রপ্তানি বহুমুখীকরণে সম্ভাবনাময়?",
+   "options": [
+    "আউশ ধান",
+    "তেলবীজ",
+    "পাট",
+    "আলু"
+   ],
+   "answer": "পাট",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-077",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশে রপ্তানি আয়ে প্রধান উৎস কোনটি?",
+   "options": [
+    "জনশক্তি রপ্তানি",
+    "তৈরি পোশাক রপ্তানি",
+    "জাতিসংঘ শান্তি মিশনে শান্তিরক্ষী প্রেরণ",
+    "চামড়া জাতীয় পণ্য রপ্তানী"
+   ],
+   "answer": "তৈরি পোশাক রপ্তানি",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৩০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-078",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "স্থানাঙ্ক জ্যামিতি",
+   "question": "K এর কোন মানের জন্য 5x + 4y - 1 = 0 এবং 2x + Ky - 7 = 0 সরলরেখা দুটি সমান্তরাল?",
+   "options": [
+    "5/8",
+    "8/5",
+    "5/2",
+    "-8/5"
+   ],
+   "answer": "8/5",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৮৫৭ এর ১৪ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-079",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "ভূ-রাজনীতি",
+   "question": "উত্তর কোরিয়া ও দক্ষিণ কোরিয়ার মধ্যকার বিভক্তকারী রেখা হলো ... উত্তর অক্ষাংশ।",
+   "options": [
+    "৩৮°",
+    "৩৪°",
+    "৪৯°",
+    "২৩.৫০°"
+   ],
+   "answer": "৩৮°",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-081",
+   "subject": "English Language & Literature",
+   "topic": "Structural Sentences (Simple-Complex-Compound)",
+   "question": "Identify the compound sentence:",
+   "options": [
+    "Either you do it or you will be fined",
+    "Unless you do it, you will be fined",
+    "Do it or I shall fine you",
+    "You have to do it, otherwise I will fine you"
+   ],
+   "answer": "Either you do it or you will be fined",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-082",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "১৩৫০ বঙ্গাব্দের দুর্ভিক্ষ নিয়ে রচিত উপন্যাস কোনটি?",
+   "options": [
+    "ইছামতি",
+    "অশনি সংকেত",
+    "আরণ্যক",
+    "বিষাদসিন্ধু"
+   ],
+   "answer": "অশনি সংকেত",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ২০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-083",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "কোন টিস্যু পেশীকে হাড়ের সাথে সংযুক্ত রাখে?",
+   "options": [
+    "তরুণাস্থি",
+    "লিগামেন্ট",
+    "টেন্ডন",
+    "অ্যারিওলার টিস্যু"
+   ],
+   "answer": "টেন্ডন",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-084",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সম্ভাব্যতা",
+   "question": "৪০ থেকে ৫০ এর মধ্যে একটি সংখ্যা দৈবভাবে নেয়া হলে এটি মৌলিক (Prime) হওয়ার সম্ভাবনা কত?",
+   "options": [
+    "3/11",
+    "1/2",
+    "5/11",
+    "4/11"
+   ],
+   "answer": "3/11",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৭১৫ এর ৪২ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-085",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাক্য",
+   "question": "'মা তাঁর সন্তানদের ভালোবাসেন'- এটি কোন ধরনের বাক্য?",
+   "options": [
+    "ইচ্ছাসূচক",
+    "অনুজ্ঞাসূচক",
+    "প্রশ্নবোধক",
+    "অস্তিবাচক"
+   ],
+   "answer": "অস্তিবাচক",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৬৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-086",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "মার্কিন যুক্তরাষ্ট্র কত সালে রাশিয়ার কাছ থেকে আলাস্কা ক্রয় করেছিল?",
+   "options": [
+    "১৮৪৬",
+    "১৮৬৭",
+    "১৮৯৮",
+    "১৯০৫"
+   ],
+   "answer": "১৮৬৭",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ১২২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-087",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "কোনটি ব্রিকস (BRICS) এর প্রধান লক্ষ্য?",
+   "options": [
+    "ন্যাটোর সম্প্রসারণে সহায়তা প্রদান",
+    "বিশ্ব আর্থিক প্রতিষ্ঠানগুলোর সংস্কার পূর্বক উদীয়মান অর্থনৈতিক দেশগুলোর স্বার্থরক্ষা",
+    "ইউরোপের জন্য একক মুদ্রা প্রতিষ্ঠা করা",
+    "জি-৭ এর সদস্য সংখ্যা বৃদ্ধি"
+   ],
+   "answer": "বিশ্ব আর্থিক প্রতিষ্ঠানগুলোর সংস্কার পূর্বক উদীয়মান অর্থনৈতিক দেশগুলোর স্বার্থরক্ষা",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-088",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "প্রোগ্রামিং ও অ্যালগরিদম",
+   "question": "আপনার পারসোনাল কম্পিউটারে (পিসি) কোন একটি প্রোগ্রাম এর কর্মদক্ষতা (performance) বৃদ্ধির জন্য কোন কাজটি করা সর্বোত্তম হবে বলে আপনি মনে করেন?",
+   "options": [
+    "প্রোগ্রামটির জন্য এমন একটা এলগরিদম তৈরি করা যা asymptotically faster",
+    "পিসির Configurtion উন্নত করা",
+    "খুব দ্রুত গতির I/O devices লাগানো",
+    "খ ও গ উভয়েই"
+   ],
+   "answer": "প্রোগ্রামটির জন্য এমন একটা এলগরিদম তৈরি করা যা asymptotically faster",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-089",
+   "subject": "English Language & Literature",
+   "topic": "Substitution / Single Words",
+   "question": "A very large building in which aircraft are housed is called a/an-",
+   "options": [
+    "terminal",
+    "aerodrome",
+    "hanger",
+    "hangar"
+   ],
+   "answer": "hangar",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৮২২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-090",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "একজন টাইপ-১ ডায়াবেটিক রোগীর ক্ষেত্রে কোন বক্তব্যটি সঠিক?",
+   "options": [
+    "নির্দিষ্ট কোষের ইনসুলিন প্রতিরোধিতা",
+    "বিটা কোষগুলির অটো-ইমিউন ধ্বংসের কারণে অগ্ন্যাশয় অপর্যাপ্ত ইনসুলিন তৈরি করে",
+    "অগ্ন্যাশয়ের আলফা কোষ দ্বারা গ্লুকাগনের অতিরিক্ত উৎপাদন",
+    "প্রো-ইনসুলিন থেকে ইনসুলিনে রূপান্তরে ত্রুটি"
+   ],
+   "answer": "বিটা কোষগুলির অটো-ইমিউন ধ্বংসের কারণে অগ্ন্যাশয় অপর্যাপ্ত ইনসুলিন তৈরি করে",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-091",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "চীনের উদ্যোগে চালু করা 'বেল্ট অ্যান্ড রোড ইনেশিয়েটিভ' (BRI) এর প্রাথমিক লক্ষ্য কী?",
+   "options": [
+    "একটি নতুন আন্তর্জাতিক মুদ্রা প্রতিষ্ঠা করা",
+    "নৌ ঘাটির মাধ্যমে বিশ্বব্যাপী অর্থনৈতিক সম্প্রসারণ",
+    "বিশ্বব্যাপী অর্থনৈতিক উন্নয়নে অর্থায়ন",
+    "বাণিজ্য এবং অবকাঠামোর একটি বিশ্বব্যাপী নেটওয়ার্ক তৈরি করা"
+   ],
+   "answer": "বাণিজ্য এবং অবকাঠামোর একটি বিশ্বব্যাপী নেটওয়ার্ক তৈরি করা",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৩১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-092",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইন্টারনেট ও ই-কমার্স",
+   "question": "কোনটি ই-কমার্সের প্লাটফর্ম হিসাবে কাজ করতে পারে?",
+   "options": [
+    "Facebook",
+    "Amazon",
+    "YouTube",
+    "All of the above"
+   ],
+   "answer": "All of the above",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-093",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "মূল্যবোধ",
+   "question": "সাংস্কৃতিক মূল্যবোধগুলো বেশি উদ্ভূত হয় 'সামাজিক ...' থেকে।",
+   "options": [
+    "আচরণ",
+    "বৈষম্য",
+    "প্রথা",
+    "নীতি"
+   ],
+   "answer": "প্রথা",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-094",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমাস",
+   "question": "'বেতার, বিপত্নীক'- শব্দ দুটি কোন সমাসের উদাহরণ?",
+   "options": [
+    "নঞ তৎপুরুষ, বহুব্রীহি",
+    "কর্মধারয়, বহুব্রীহি",
+    "অব্যয়ীভাব, তৎপুরুষ",
+    "তৃতীয়া তৎপুরুষ, দ্বিগু সমাস"
+   ],
+   "answer": "নঞ তৎপুরুষ, বহুব্রীহি",
+   "explanation": "বইয়ের ব্যাখ্যা: 'বেতার' নঞ বহুব্রীহি সমাস। কোনো অপশনেই সঠিক উত্তর নেই। তবে, উত্তর হিসেবে 'ক' নেয়া যায়।",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৪৮৬, ৪৮৭",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs50-095",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "দিন, মাস ও ক্যালেন্ডার",
+   "question": "জারিনের জন্ম ২৯ ফেব্রুয়ারি। তার জন্মগ্রহণের সাল কোনটি হতে পারে?",
+   "options": [
+    "২০০২",
+    "২০০৪",
+    "২০০৬",
+    "২০১০"
+   ],
+   "answer": "২০০৪",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-096",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'ঢাকা মুসলিম সাহিত্য সমাজ' কত সালে প্রতিষ্ঠিত হয়?",
+   "options": [
+    "১৯২০ সালে",
+    "১৯২৬ সালে",
+    "১৯২৫ সালে",
+    "১৯৩০ সালে"
+   ],
+   "answer": "১৯২৬ সালে",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-097",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "বায়ুমণ্ডল",
+   "question": "বায়ুমন্ডল ও মহাশূন্যের মধ্যবর্তী রেখাটির নাম কী?",
+   "options": [
+    "বিষুবরেখা",
+    "ট্রপোপজ",
+    "কারমান লাইন",
+    "কলোরাডো লাইন"
+   ],
+   "answer": "কারমান লাইন",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-098",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "দুর্যোগ ব্যবস্থাপনার প্রথম ধাপ কোনটি?",
+   "options": [
+    "উদ্ধার",
+    "পুনর্বাসন",
+    "পুনর্গঠন",
+    "প্রস্তুতি"
+   ],
+   "answer": "প্রস্তুতি",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত ভূগোল ও পরিবেশ, পৃ. ২৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-099",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "এককথায় প্রকাশ",
+   "question": "'আকাশ ও পৃথিবীর অন্তরাল'- এক কথায় প্রকাশ করলে সঠিক উত্তর কী হবে?",
+   "options": [
+    "স্ফুলিঙ্গ",
+    "রোদসী",
+    "পীতাভ",
+    "আরক্ত"
+   ],
+   "answer": "রোদসী",
+   "explanation": "বইয়ের ব্যাখ্যা: সঠিক উত্তর ক্রন্দসী। তবে উত্তর হিসেবে 'খ' অপশন নেয়া যায়।",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৭১৫",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs50-100",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "পর্বত ও শৃঙ্গ",
+   "question": "এভারেস্ট শৃঙ্গের তিব্বতী ও চীনা নাম কী কী?",
+   "options": [
+    "দালাইলামা এবং চিংলু",
+    "চোমোলাংমা এবং কোমোলাংমা",
+    "কোমোলাংমা এবং চিংলু",
+    "চোমোলাংমা এবং এলবার্গ"
+   ],
+   "answer": "চোমোলাংমা এবং কোমোলাংমা",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত ভূগোল ও পরিবেশ, পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-101",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমাস",
+   "question": "'রাজপথ' শব্দের ব্যাসবাক্য কোনটি?",
+   "options": [
+    "রাজা ও পথ",
+    "রাজার পথ",
+    "বিশাল পথ",
+    "পথের রাজা"
+   ],
+   "answer": "পথের রাজা",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৪৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-102",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "বায়ুপ্রবাহ ও জলবায়ু",
+   "question": "প্রত্যয়ন বায়ু উত্তর গোলার্ধে ... দিক থেকে ... দিকে প্রবাহিত হয়?",
+   "options": [
+    "পূর্ব, পশ্চিম",
+    "দক্ষিণ-পশ্চিম, উত্তরপূর্ব",
+    "উত্তর, দক্ষিণ",
+    "উত্তর, পশ্চিম"
+   ],
+   "answer": "দক্ষিণ-পশ্চিম, উত্তরপূর্ব",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত ভূগোল ও পরিবেশ, পৃ. ২১১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-103",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "OCR ... থেকে ... এ রূপান্তরের জন্য ব্যবহার করা হয়।",
+   "options": [
+    "অডিও হতে টেক্সট",
+    "ইমেজ হতে টেক্সট",
+    "ভিডিও হতে টেক্সট",
+    "বাইনারি হতে ডেসিমেল"
+   ],
+   "answer": "ইমেজ হতে টেক্সট",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ৫৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-104",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "ঘূর্ণিঝড় 'সিডর' ও 'আইলা' বাংলাদেশে আঘাত হানে ... এবং ... সালে।",
+   "options": [
+    "২০০৭, ২০০৮",
+    "২০০৮, ২০০৯",
+    "২০০৭, ২০০৯",
+    "২০০৭, ২০০৬"
+   ],
+   "answer": "২০০৭, ২০০৯",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত ভূগোল ও পরিবেশ, পৃ. ২৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-105",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "পরিসংখ্যান",
+   "question": "2, 3, 4 এবং 7 সংখ্যাগুলির গড় বিচ্যুতি কত?",
+   "options": [
+    "0",
+    "2/3",
+    "3/2",
+    "4"
+   ],
+   "answer": "3/2",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৪৭৫ এর ২৪৩ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-106",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "একটি NPN ট্রানজিস্টরে, প্রধান চার্জ বাহক হলো-",
+   "options": [
+    "হোল",
+    "ইলেকট্রন",
+    "প্রোটন",
+    "আয়ন"
+   ],
+   "answer": "ইলেকট্রন",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-107",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "সুশাসন কোন বিষয়টির প্রতিশ্রুতি দেয়?",
+   "options": [
+    "শুধুমাত্র কঠোর আইনর প্রয়োগের",
+    "রাজনৈতিক প্রাধান্য ও প্রশাসনিক নিয়ন্ত্রনের",
+    "সংস্কার ছাড়া ঐতিহ্য সংরক্ষণের",
+    "স্বচ্ছতা, জবাবদিহিতা ও নৈতিক নেতৃত্বের"
+   ],
+   "answer": "স্বচ্ছতা, জবাবদিহিতা ও নৈতিক নেতৃত্বের",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-108",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অসমতা",
+   "question": "|3x-1| < 2 এর সমাধান সেট হবে:",
+   "options": [
+    "(-1/3, 0)",
+    "(-1/3, ∞)",
+    "(-1/3, 1)",
+    "(∞, 1/3)"
+   ],
+   "answer": "(-1/3, 1)",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৬০২ এর ১৮ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-109",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সুদকষা",
+   "question": "মুনাফার হার কত হলে কিছু পরিমাণ টাকা চক্রবৃদ্ধি হারে 10 বছরে দ্বিগুণ হবে:",
+   "options": [
+    "5.17%",
+    "6.17%",
+    "7.17%",
+    "8.17%"
+   ],
+   "answer": "7.17%",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৩০২ এর ২৭৪ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-110",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান",
+   "question": "আফ্রিকান উন্নয়ন ব্যাংকের সদর দপ্তর ... অবস্থিত।",
+   "options": [
+    "নাইরোবি",
+    "আবিদজান",
+    "আদ্দিস আবাবা",
+    "লাগোস"
+   ],
+   "answer": "আবিদজান",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-111",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "কোন বানানটি শুদ্ধ?",
+   "options": [
+    "নিশিথিনি",
+    "কথোপকথন",
+    "পিপিলিকা",
+    "সমিচিন"
+   ],
+   "answer": "কথোপকথন",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৪০২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-112",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "আধুনিক প্রযুক্তি",
+   "question": "মোবাইল ফোন অপারেটররা কোন অ্যালগরিদম ব্যবহার করে লোকেশন ট্র্যাক করে?",
+   "options": [
+    "Shortest Path",
+    "Triangulation",
+    "Nearest-neighbour",
+    "Encryption"
+   ],
+   "answer": "Triangulation",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-113",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ (পুঁথি সাহিত্য)",
+   "question": "বাংলা পুঁথি সাহিত্যের উদাহরণ কোনটি?",
+   "options": [
+    "নূরনামা",
+    "আমীর হামজা",
+    "গুপি চন্দ্রের সন্ন্যাস",
+    "মহুয়া"
+   ],
+   "answer": "আমীর হামজা",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-114",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "In Gulliver's Travels, which of these traits Swift does not show in his depiction of the land of the Lilliput?",
+   "options": [
+    "pride",
+    "lies",
+    "peace & wisdom",
+    "silly rules"
+   ],
+   "answer": "peace & wisdom",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-115",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বিপরীতার্থক শব্দ",
+   "question": "'প্রাচ্য' শব্দের বিপরীত শব্দ কোনটি?",
+   "options": [
+    "প্রতীচ্য",
+    "প্রাচ্যহীন",
+    "অপ্রাচ্য",
+    "নবীন"
+   ],
+   "answer": "প্রতীচ্য",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৫৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-116",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "'You will need a variety of skills, including leadership, endurance etc.' In this sentence the word 'including' is a-",
+   "options": [
+    "conjunction",
+    "gerund",
+    "participle",
+    "preposition"
+   ],
+   "answer": "preposition",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-117",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "হার্ডওয়্যার ও ডিসপ্লে",
+   "question": "'Pixel' দ্বারা কী বুঝায়?",
+   "options": [
+    "Pixie land",
+    "Person length",
+    "Pixure length",
+    "Picture element"
+   ],
+   "answer": "Picture element",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-118",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "বাংলাদেশের সংবিধানের রক্ষাকর্তা কে?",
+   "options": [
+    "প্রধান বিচারপতি",
+    "প্রধানমন্ত্রী",
+    "সেনাবাহিনী প্রধান",
+    "রাষ্ট্রপতি"
+   ],
+   "answer": "প্রধান বিচারপতি",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৩৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-119",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ত্রিভুজ ও কোণ",
+   "question": "একটি ত্রিভুজের তিনটি কোণের পরিমাণ x, x/2 ও 3x/2 ক্ষুদ্রতম কোণের মান রেডিয়ানে কত হবে?",
+   "options": [
+    "π/6",
+    "π/3",
+    "π/2",
+    "2π/3"
+   ],
+   "answer": "π/6",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৭৫৪ এর ১৫২ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-120",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "দিক নির্ণয়",
+   "question": "এহসান টেবিলের উপর চায়ের কাপের হ্যান্ডেলটি পূর্বদিকে করে রাখল। সে ঘড়ির কাঁটা যেদিকে ঘোরে সেদিকে চায়ের কাপটি ১৮০° ঘোরালো। এখন চায়ের কাপের হ্যান্ডলটি থাকবে:",
+   "options": [
+    "পশ্চিম দিকে",
+    "দক্ষিণ দিকে",
+    "উত্তর দিকে",
+    "পূর্ব দিকে"
+   ],
+   "answer": "পশ্চিম দিকে",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-121",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "মূল্যবোধ",
+   "question": "শাসন ব্যবস্থায় মূল্যবোধ প্রাতিষ্ঠানিক করার সবচেয়ে কার্যকর কৌশল কোনটি?",
+   "options": [
+    "ঘন ঘন আইনের সংস্কার",
+    "নিয়মিত বেতন বৃদ্ধি",
+    "নৈতিক শিক্ষা ও প্রাতিষ্ঠানিক শিক্ষার সমন্বয়",
+    "আমলাতান্ত্রিক নিয়ন্ত্রণ বৃদ্ধি"
+   ],
+   "answer": "নৈতিক শিক্ষা ও প্রাতিষ্ঠানিক শিক্ষার সমন্বয়",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-122",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "HTTPS কোন বৈশিষ্ট্য HTTP এর সাথে যোগ করে?",
+   "options": [
+    "Security",
+    "Standardization",
+    "Software",
+    "Sense"
+   ],
+   "answer": "Security",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-123",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভাষা আন্দোলন",
+   "question": "বাংলাদেশের বাইরে প্রথম শহীদ মিনার স্থাপিত হয়-",
+   "options": [
+    "যুক্তরাজ্যে",
+    "যুক্তরাষ্ট্রে",
+    "ভারতে",
+    "পাকিস্তানে"
+   ],
+   "answer": "যুক্তরাজ্যে",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-124",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রাচীন জনপদ",
+   "question": "প্রাচীন 'হরিকেল' জনপদটি কোন কোন বিভাগ সমন্বয়ে গঠিত?",
+   "options": [
+    "রাজশাহী ও রংপুর",
+    "চট্টগ্রাম ও সিলেট",
+    "রাজশাহী ও খুলনা",
+    "খুলনা ও ঢাকা"
+   ],
+   "answer": "চট্টগ্রাম ও সিলেট",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ১৪, ১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-125",
+   "subject": "English Language & Literature",
+   "topic": "Gender (Noun & Pronoun)",
+   "question": "What gender is the word 'monarch'?",
+   "options": [
+    "masculine",
+    "feminine",
+    "neuter",
+    "common"
+   ],
+   "answer": "common",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-126",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "দুর্নীতি প্রতিরোধ",
+   "question": "কোন বিষয়টি মুদ্রাপাচারের অন্তর্ভুক্ত নয়?",
+   "options": [
+    "রপ্তানী পণ্যের অবমূল্যায়ন",
+    "আমদানী পণ্যের অধিক মূল্য নির্ধারণ",
+    "আয়কর ফাঁকি দেয়া",
+    "অবৈধ চ্যানেলে বিদেশে টাকা পাঠানো"
+   ],
+   "answer": "রপ্তানী পণ্যের অবমূল্যায়ন",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-127",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'Poetry is the spontaneous overflow of powerful feeling: it takes its origin from emotion recollected in tranquility' is a statement ascribed to-",
+   "options": [
+    "Coleridge",
+    "William Wordsworth",
+    "TS Eliot",
+    "IA Richards"
+   ],
+   "answer": "William Wordsworth",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-128",
+   "subject": "English Language & Literature",
+   "topic": "Verb (in details)",
+   "question": "Which functions both as a transitive and an intransitive verb?",
+   "options": [
+    "sleep",
+    "arrive",
+    "break",
+    "die"
+   ],
+   "answer": "break",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-129",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের অর্থ",
+   "question": "'ফিকা কমলা রং'- এখানে 'ফিকা' অর্থ কী?",
+   "options": [
+    "অনুজ্জ্বল",
+    "উজ্জ্বল",
+    "তীব্র",
+    "ঝাঁঝালো"
+   ],
+   "answer": "অনুজ্জ্বল",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৪৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-130",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "'কোভিড-১৯ এর জন্য তৈরি টিকা কীভাবে কাজ করে?",
+   "options": [
+    "রোগ প্রতিরোধ ক্ষমতা উদ্দীপিত করার জন্য দুর্বল ভাইরাসের একটি রূপ প্রবর্তন করে",
+    "পরিশোধিত ভাইরাল প্রোটিনের সাবইউনিট প্রবিষ্ট করানোর মাধ্যমে",
+    "হোস্ট কোষে জেনেটিক উপাদান বহন করার জন্য একটি ভাইরাস ঘটিত বাহক ব্যবহার করে",
+    "mRNA সরবরাহ করে যা হোস্ট কোষগুলোকে একটি ভাইরাল প্রোটিন তৈরির নির্দেশ দেয়"
+   ],
+   "answer": "mRNA সরবরাহ করে যা হোস্ট কোষগুলোকে একটি ভাইরাল প্রোটিন তৈরির নির্দেশ দেয়",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-131",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "বাংলাদেশের দীর্ঘতম নদী কোনটি?",
+   "options": [
+    "পদ্মা",
+    "মেঘনা",
+    "যমুনা",
+    "ব্রহ্মপুত্র"
+   ],
+   "answer": "পদ্মা",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ১৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-132",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ক্ষেত্রফল",
+   "question": "সমান দৈর্ঘ্যের দুইটি দড়ির একটি দিয়ে আয়তক্ষেত্রাকার বেষ্টনী তৈরি করা হয় এবং অপরটি দিয়ে বর্গক্ষেত্রাকার বেষ্টনী তৈরি করা হয়। কোন তথ্যটি সত্য?",
+   "options": [
+    "আয়তক্ষেত্রের ক্ষেত্রফল বর্গক্ষেত্রের চেয়ে বেশি",
+    "বর্গক্ষেত্রের ক্ষেত্রফল আয়তক্ষেত্রের চেয়ে বেশি",
+    "উভয়ের ক্ষেত্রফল সমান",
+    "কোনটির ক্ষেত্রফল বেশি বা উভয়ের ক্ষেত্রফল সমান কিনা তা বর্ণিত তথ্য থেকে নির্ণয় করা সম্ভব নয়"
+   ],
+   "answer": "বর্গক্ষেত্রের ক্ষেত্রফল আয়তক্ষেত্রের চেয়ে বেশি",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-133",
+   "subject": "English Language & Literature",
+   "topic": "Narration / Speech",
+   "question": "'Helena said I took the laptop home with me.' Its indirect form is-",
+   "options": [
+    "Helena said that she took the laptop home her.",
+    "Helena said that she had taken the laptop home with her.",
+    "Helena confirmed that she has taken the laptop home with her.",
+    "Helena told that she had the laptop taken home with her."
+   ],
+   "answer": "Helena said that she had taken the laptop home with her.",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-134",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: লোকসাহিত্য",
+   "question": "কোনটি বাউল গানের বৈশিষ্ট্য?",
+   "options": [
+    "বীরত্বগাথা ও ভক্তিমূলক",
+    "মানবিক আবেগ ও দৈনন্দিন জীবন",
+    "আধ্যাত্মিক প্রেম ও অন্তর্গত অনুসন্ধান",
+    "পল্লী জীবনের সুখ দুঃখ"
+   ],
+   "answer": "আধ্যাত্মিক প্রেম ও অন্তর্গত অনুসন্ধান",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ১৩১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-135",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "সংখ্যা পদ্ধতি",
+   "question": "একটা 4-bit বাইনারি সিস্টেমে শূন্য এর 2's complement ডেসিম্যাল মান কত হবে?",
+   "options": [
+    "১৬",
+    "০",
+    "১৫",
+    "কোনটিই নয়"
+   ],
+   "answer": "০",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ১২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-136",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "২০৩০ সালের মধ্যে টেকসই উন্নয়ন লক্ষ্যমাত্রা অর্জনে ইফাদ (IFAD), SDG এর কোন দুটি লক্ষ্যমাত্রা নিয়ে কাজ করে?",
+   "options": [
+    "৭ ও ৯",
+    "১১ ও ১৩",
+    "৩ ও ৬",
+    "১ ও ২"
+   ],
+   "answer": "১ ও ২",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-137",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "মুক্তিযুদ্ধকে উপজীব্য করে 'যাত্রা' উপন্যাসটি লিখেছেন-",
+   "options": [
+    "শওকত ওসমান",
+    "শহিদুল জহির",
+    "শওকত আলী",
+    "সেলিনা হোসেন"
+   ],
+   "answer": "শওকত আলী",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ২৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-138",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "একটি আয়না থেকে একটি বস্তু আয়নার পৃষ্ঠ থেকে পৃষ্ঠের লম্ব বরাবর সেকেন্ডে ১০ সে.মি. বেগে চলতে শুরু করল। ৪ সেকেন্ড পর বস্তুটি ও তার প্রতিবিম্বের মধ্যে দূরত্ব কত হবে?",
+   "options": [
+    "৪০ সে.মি.",
+    "১৬০ সে.মি.",
+    "৮০ সে.মি.",
+    "০ সে.মি."
+   ],
+   "answer": "৮০ সে.মি.",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-139",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "The killing of albatross in The Rime of the Ancient Mariner was indicative of -",
+   "options": [
+    "a trigger-happy Mariner",
+    "the essential irrationality of man",
+    "a superstitious Mariner",
+    "the Mariner as a skillful fowler"
+   ],
+   "answer": "the essential irrationality of man",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-140",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান",
+   "question": "মাল্টিল্যাটারাল ইনভেস্টমেন্ট গ্যারান্টি এজেন্সি (MIGA) কোন সংস্থার অংশ?",
+   "options": [
+    "বিশ্বব্যাংক গ্রুপ",
+    "আন্তর্জাতিক মুদ্রা তহবিল",
+    "জাতিসংঘ উন্নয়ন কর্মসূচি",
+    "এশীয় অবকাঠামো বিনিয়োগ ব্যাংক (AIIB)"
+   ],
+   "answer": "বিশ্বব্যাংক গ্রুপ",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-141",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: ছদ্মনাম ও উপাধি",
+   "question": "কোন কবি 'মজলুম আদিব' ছদ্মনামে কবিতা লিখতেন?",
+   "options": [
+    "আল মাহমুদ",
+    "হেলাল হাফিজ",
+    "নির্মলেন্দু গুণ",
+    "শামসুর রাহমান"
+   ],
+   "answer": "শামসুর রাহমান",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ২৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-142",
+   "subject": "English Language & Literature",
+   "topic": "Letter, Paragraph, Report Writing and Email",
+   "question": "An element required in a paragraph for smooth flow of ideas is called a -",
+   "options": [
+    "transition sentence",
+    "topic sentence",
+    "supporting sentence",
+    "concluding sentence"
+   ],
+   "answer": "transition sentence",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-143",
+   "subject": "English Language & Literature",
+   "topic": "Clause (Kinds & Identifications)",
+   "question": "The book that she recommended turned out to be very helpful. Here the underlined clause is a- [দাগ দেওয়া: that she recommended]",
+   "options": [
+    "relative clause",
+    "noun clause",
+    "adverbial clause",
+    "independent clause"
+   ],
+   "answer": "relative clause",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-144",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "কোনটির দেহে নিউক্লিয়াস ও সাইটোপ্লাজম নেই?",
+   "options": [
+    "শৈবাল",
+    "ছত্রাক",
+    "ভাইরাস",
+    "ব্যাকটেরিয়া"
+   ],
+   "answer": "ভাইরাস",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ২১২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-145",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "কম্পিউটার নিরাপত্তা",
+   "question": "আন্তর্জাতিক নিরাপত্তা আলোচনায় নিচের কোন সাইবার হুমকিটি ক্রমবর্ধমানভাবে তাৎপর্যপূর্ণ হয়ে উঠেছে?",
+   "options": [
+    "ফিশিং (Phishing)",
+    "স্প্যাম ইমেইল (Spam e-mail)",
+    "র‍্যানসমওয়্যার অ্যাটাক (Ransomware Attack)",
+    "পরিচয় চুরি (Identity Theft)"
+   ],
+   "answer": "র‍্যানসমওয়্যার অ্যাটাক (Ransomware Attack)",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-146",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "স্থানীয় সরকার ও প্রশাসন",
+   "question": "বাংলাদেশের সর্বশেষ সিটি কর্পোরেশন কোনটি?",
+   "options": [
+    "ঢাকা উত্তর",
+    "কুমিল্লা",
+    "ময়মনসিংহ",
+    "রংপুর"
+   ],
+   "answer": "ময়মনসিংহ",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৪১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-147",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পদ প্রকরণ",
+   "question": "'বিষণ্ণ' শব্দটির সঠিক বিশেষ্য রূপ কোনটি?",
+   "options": [
+    "বিষাদ",
+    "বিষণ্ণ",
+    "বিষাক্ত",
+    "বিষয়"
+   ],
+   "answer": "বিষাদ",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-148",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অসমতা",
+   "question": "যদি 0 < x < 1হয়, তবে নিচের কোনটি সবচেয়ে বড় হবে?",
+   "options": [
+    "x",
+    "2x",
+    "x²",
+    "x + 1"
+   ],
+   "answer": "x + 1",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৬০৯ এর ৬৭ নম্বর",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-149",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "অবস্থান ও যুক্তি",
+   "question": "একটি বাক্সের মধ্যে একটি পেন্সিল আছে। বাক্সটি একটি তাকের উপরে অবস্থান করছে। তাকটি জানালার নিচে অবস্থান করছে। তাহলে নিচের বাক্যটি উপরের বর্ণনার জন্য প্রযোজ্য হবে?",
+   "options": [
+    "পেন্সিলটি জানালার নিচে আছে",
+    "পেন্সিলটি জানালার উপরে আছে",
+    "পেন্সিলটি জানালার মধ্যে অবস্থান করছে",
+    "বাক্সটি পেন্সিরের নিচে অবস্থান করছে"
+   ],
+   "answer": "পেন্সিলটি জানালার নিচে আছে",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-150",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ডিজিটাল লজিক",
+   "question": "কোনটি কম্বিনেশনাল লজিক সার্কিট নয়?",
+   "options": [
+    "রেজিস্টার",
+    "ডিকোডার",
+    "মাল্টিপ্লেক্সার",
+    "NAND গেট"
+   ],
+   "answer": "রেজিস্টার",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ১১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-151",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "শ্রমনির্ভর অর্থনীতি থেকে উৎপাদন ভিত্তিক অর্থনীতিতে রূপান্তরের পথে বাংলাদেশের সবচেয়ে বড় বাধা কোনটি?",
+   "options": [
+    "শিল্পাঞ্চলের অভাব",
+    "রাজনৈতিক অস্থিরতা",
+    "দক্ষ মানবসম্পদের ঘাটতি এবং শিক্ষার সঙ্গে কর্মক্ষেত্রের অসামঞ্জস্য",
+    "ক্ষুদ্রঋণের স্বল্পতা"
+   ],
+   "answer": "দক্ষ মানবসম্পদের ঘাটতি এবং শিক্ষার সঙ্গে কর্মক্ষেত্রের অসামঞ্জস্য",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-152",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ত্রিভুজ ও কোণ",
+   "question": "একটি সমবাহু ত্রিভুজের বাহুর দৈর্ঘ্য 8 মিটার হলে এর ক্ষেত্রফল হবে:",
+   "options": [
+    "8√3",
+    "8√5",
+    "16√3",
+    "16√5"
+   ],
+   "answer": "16√3",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৭৯০ এর ১৮ নম্বর",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-153",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশের মধ্যম আয়ের ফাঁদে (Middle-Income Trap) পড়ার ঝুঁকি মূলত কোন কাঠামোগত প্রতিবন্ধকতার সঙ্গে যুক্ত?",
+   "options": [
+    "কৃষি রপ্তানি হ্রাস",
+    "নগর জনসংখ্যার উচ্চ ঘনত্ব",
+    "প্রবাসী আয়ের ওপর নির্ভরতা বৃদ্ধি",
+    "পুঁজি বৃদ্ধি সত্ত্বেও মোট উৎপাদনশীলতার (Total Factor Productivity) বৃদ্ধি ধীর গতির হওয়া"
+   ],
+   "answer": "পুঁজি বৃদ্ধি সত্ত্বেও মোট উৎপাদনশীলতার (Total Factor Productivity) বৃদ্ধি ধীর গতির হওয়া",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-154",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "The saying 'Every cloud has its silver lining' means:",
+   "options": [
+    "bad weather is often replaced by good weather",
+    "clouds often have shining sorroundings",
+    "every difficult situation has a more hopeful aspect though not apparent at the beginning",
+    "clouds and sunshine go hand in hand"
+   ],
+   "answer": "every difficult situation has a more hopeful aspect though not apparent at the beginning",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-155",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "হার্ডওয়্যার ও ডিসপ্লে",
+   "question": "GHz কিসের একক?",
+   "options": [
+    "মেমরির আকার",
+    "প্রসেসরের গতি",
+    "তথ্য স্থানান্তরের গতি",
+    "তথ্য উৎপাদনের পরিমাণ"
+   ],
+   "answer": "প্রসেসরের গতি",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-156",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "কোনটি জাতিসংঘের প্রতিষ্ঠান নয়?",
+   "options": [
+    "ইউনিসেফ",
+    "ইউনেস্কো",
+    "ডব্লিউটিও",
+    "আইএলও"
+   ],
+   "answer": "ডব্লিউটিও",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ২৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-157",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: সাময়িকপত্র",
+   "question": "কিশোর পত্রিকা 'বালক' প্রতিষ্ঠা কার অমর কীর্তি?",
+   "options": [
+    "স্বর্ণকুমারী দেবী",
+    "সেলিনা হোসেন",
+    "আল মাহমুদ",
+    "কাদম্বরী দেবী"
+   ],
+   "answer": "স্বর্ণকুমারী দেবী",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ১৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-158",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Which play is filled with nonsensical conversations, meaningless dialogues and characters who often become forgetful?",
+   "options": [
+    "Pygmalion",
+    "The Skin Game",
+    "Waiting for Godot",
+    "Candida"
+   ],
+   "answer": "Waiting for Godot",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-159",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "বাংলাদেশ.... সাল থেকে গ্রীষ্মকালীন অলিম্পিকে অংশগ্রহণ করে আসছে।",
+   "options": [
+    "১৯৮৫",
+    "১৯৮৪",
+    "১৯৮৬",
+    "১৯৮৩"
+   ],
+   "answer": "১৯৮৪",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৪৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-160",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "দ্বিঘাত সমীকরণ ও রাশি",
+   "question": "x² - (p + q)x + pq = 0 এর সমাধান সেট হবে:",
+   "options": [
+    "{p, q}",
+    "{p, - q}",
+    "{-p, q}",
+    "{-p, -q}"
+   ],
+   "answer": "{p, q}",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৬৭৪ এর ৫২ নম্বর",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-161",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "টেকসই উন্নয়নের জন্য সু-শাসন অপরিহার্য কারণ এটি-",
+   "options": [
+    "দ্রুত শিল্পায়ন নিশ্চিত করে",
+    "অর্থনৈতিক প্রবৃদ্ধি ও সামাজিক ন্যায়ের ভারসাম্য রক্ষা করে",
+    "জনসংখ্যা হ্রাস করে",
+    "রাজনৈতিক দ্বন্দ্ব দূর করে"
+   ],
+   "answer": "অর্থনৈতিক প্রবৃদ্ধি ও সামাজিক ন্যায়ের ভারসাম্য রক্ষা করে",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-162",
+   "subject": "English Language & Literature",
+   "topic": "Conjunctions",
+   "question": "Which one is a coordinating conjunction?",
+   "options": [
+    "since",
+    "lest",
+    "as",
+    "so"
+   ],
+   "answer": "so",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Competitive English; ৩য় সংস্করণ, পৃ. ১১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-163",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Themes like racial prejudice, oppressive power dynamics, unbridgeable gulf between Eastern & Western cultures, etc. are best exemplified in-",
+   "options": [
+    "Shadow of the Moon by MM Kaye",
+    "Bhowani Junction by John Masters",
+    "Kim by Rudyard Kipiling",
+    "A Passage to India by EM Forster"
+   ],
+   "answer": "A Passage to India by EM Forster",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-164",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বিচার বিভাগ",
+   "question": "কোন আদালতের সিদ্ধান্তের বিরুদ্ধে আপীল করা যায় না?",
+   "options": [
+    "অর্থ ঋণ আদালত",
+    "আন্তর্জাতিক অপরাধ ট্রাইবুনাল",
+    "সামরিক আদালত",
+    "সুপ্রীম কোর্টের হাইকোর্ট ডিভিশন"
+   ],
+   "answer": "সামরিক আদালত",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-165",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "তারাশঙ্কর বন্দ্যোপাধ্যায়ের 'কবি' গ্রন্থটিতে কোন বিষয়টি প্রাধান্য পেয়েছে?",
+   "options": [
+    "অসম ভালোবাসা",
+    "আদিবাসীদের জীবন চিত্র",
+    "ডোম সম্প্রদায়ের জীবন কাহিনী",
+    "পঞ্চাশের মন্বন্তর"
+   ],
+   "answer": "ডোম সম্প্রদায়ের জীবন কাহিনী",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ২১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-166",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "ডলারের বিপরীতে টাকার অবমূল্যায়নের অন্যতম প্রভাব কি?",
+   "options": [
+    "বিদেশে বিনিয়োগে উৎসাহ প্রদান",
+    "তারল্য সংকট কাটিয়ে ওঠা",
+    "খেলাপী ঋণের পরিমাণ কমিয়ে আনা",
+    "রপ্তানী বাড়ানো"
+   ],
+   "answer": "রপ্তানী বাড়ানো",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-167",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "আধুনিক বাংলা নাটক মূলত কয়টি পর্বে বিভক্ত?",
+   "options": [
+    "৬টি",
+    "৪টি",
+    "৫টি",
+    "৭টি"
+   ],
+   "answer": "৫টি",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-168",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "কোনটি সুশাসনের আদর্শকে সবচেয়ে ভালোভাবে প্রকাশ করে?",
+   "options": [
+    "এটি শুধুমাত্র পরিমাপযোগ্য ফলাফলের উপর নির্ভরশীল",
+    "এটি মূল্যবোধ-নিরপেক্ষ",
+    "এটি নৈতিক মানদন্ড ও জনস্বার্থ দ্বারা পরিচালিত",
+    "এটি কেবল অর্থনৈতিক প্রবৃদ্ধিকে অগ্রাধিকার দেয়"
+   ],
+   "answer": "এটি নৈতিক মানদন্ড ও জনস্বার্থ দ্বারা পরিচালিত",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-169",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "পরমাণু চুল্লীতে সচরাচর কোন জ্বালানি ব্যবহার করা হয়?",
+   "options": [
+    "ইউরেনিয়াম-২৩৫",
+    "ইউরেনিয়াম-২৩৮",
+    "থোরিয়াম-১৩২",
+    "প্লুটোনিয়াম-২৪০"
+   ],
+   "answer": "ইউরেনিয়াম-২৩৫",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-170",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের উৎস",
+   "question": "'ময়দান, মুনাফা, বই' শব্দ তিনটি কোন ভাষা থেকে আগত?",
+   "options": [
+    "উর্দু",
+    "ফারসি",
+    "আরবি",
+    "পর্তুগীজ"
+   ],
+   "answer": "আরবি",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৫৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-171",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "ভাইরাস সম্পর্কে কোন বিবৃতিটি সঠিক?",
+   "options": [
+    "এদের যেকোনো সিনথেটিক নিউট্রিয়েন্ট মিডিয়ামে কালচার করা যায়",
+    "এদের জেনেটিক উপাদান হিসেবে ডিএনএ এবং আরএনএ থাকে",
+    "এরা এক ধরণের অন্তঃকোষীয় পরজীবী",
+    "ভাইরাস হল অণুবীক্ষণিক জীবন্ত প্রাণী"
+   ],
+   "answer": "এরা এক ধরণের অন্তঃকোষীয় পরজীবী",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ২০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-172",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "কোনটি UNESCO 'Intangible Cultural Heritage' এর অন্তর্ভুক্ত?",
+   "options": [
+    "একুশে ফেব্রুয়ারি",
+    "পহেলা বৈশাখ",
+    "বাউল গান",
+    "জামদানি বয়ন শিল্প"
+   ],
+   "answer": "বাউল গান",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৪৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-173",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "বস্তুর ওজন পৃথিবীর কোন স্থানে সবচেয়ে বেশি?",
+   "options": [
+    "মেরু অঞ্চল",
+    "নিরক্ষীয় অঞ্চল",
+    "একটি পাহাড়ের চূড়ায়",
+    "পৃথিবীর কেন্দ্রে"
+   ],
+   "answer": "মেরু অঞ্চল",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-174",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বিন্যাস ও সমাবেশ",
+   "question": "ABSCISSA শব্দটির বর্ণগুলিকে নিয়ে কত প্রকারে বিন্যাস করা যায়?",
+   "options": [
+    "10080",
+    "6720",
+    "3360",
+    "3359"
+   ],
+   "answer": "3360",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৭০১ এর ১২৭ নম্বর",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-175",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান",
+   "question": "'বিশ্ব বাণিজ্য সংস্থা' (WTO) প্রতিষ্ঠিত হয়েছিল... চুক্তির মাধ্যমে।",
+   "options": [
+    "ব্রেটন উডস",
+    "লিসবন",
+    "জেনেভা",
+    "মারাকেশ"
+   ],
+   "answer": "মারাকেশ",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৩০২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-176",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "ধ্বনি পরিবর্তন",
+   "question": "একটি স্বরধ্বনির প্রভাবে শব্দে অপর স্বরের পরিবর্তন ঘটলে তাকে বলে-",
+   "options": [
+    "অভিশ্রুতি",
+    "অপিনিহিতি",
+    "সমীভবন",
+    "স্বরসঙ্গতি"
+   ],
+   "answer": "স্বরসঙ্গতি",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৩৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-177",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "সাম্প্রতিক বিষয়াবলি",
+   "question": "অপারেশন '....' লোহিত সাগরে হুথি (Houthi) হামলার জবাবে মার্কিন নেতৃত্বাধীন সামুদ্রিক নিরাপত্তা উদ্যোগ।",
+   "options": [
+    "ডেজার্ট স্টর্ম",
+    "এন্ডিউরিং ফ্রিডম",
+    "ব্লু হেলমেট",
+    "প্রসপারিটি গার্ডিয়ান"
+   ],
+   "answer": "প্রসপারিটি গার্ডিয়ান",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-178",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: কাজী নজরুল ইসলাম",
+   "question": "কোনটি কাজী নজরুল ইসলামের প্রবন্ধ গ্রন্থ?",
+   "options": [
+    "মৃত্যুক্ষুধা",
+    "সিন্ধু হিন্দোল",
+    "যুগবাণী",
+    "অগ্নিবীণা"
+   ],
+   "answer": "যুগবাণী",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ২২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-179",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ডেটাবেজ",
+   "question": "ডেটাবেস হল-",
+   "options": [
+    "তথ্য রাখার হার্ডওয়্যারসমূহ",
+    "তথ্য রাখার প্রোগ্রামসমূহ",
+    "তথ্যসমূহের সুসংগঠিত রূপ",
+    "তথ্য স্থানান্তরের জন্য ইন্টারনেট পরিষেবা"
+   ],
+   "answer": "তথ্যসমূহের সুসংগঠিত রূপ",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-180",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "আধুনিক প্রযুক্তি",
+   "question": "স্মার্টফোনে GPS ব্যবহারের জন্য কোনটি প্রয়োজন?",
+   "options": [
+    "DHCP",
+    "Accelerometer",
+    "Gyroscope",
+    "Satellite Signal"
+   ],
+   "answer": "Satellite Signal",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ১৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-181",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "Candidates are required to get ... the centre before 09:00 AM.",
+   "options": [
+    "at",
+    "to",
+    "in",
+    "into"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-182",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "যোগাযোগ ও অবকাঠামো",
+   "question": "'...' জেলায় রেল যোগাযোগ নেই।",
+   "options": [
+    "জামালপুর",
+    "পটুয়াখালী",
+    "নাটোর",
+    "নেত্রকোণা"
+   ],
+   "answer": "পটুয়াখালী",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৩৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-183",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "বাংলাদেশের সংবিধান কার্যকর হয়-",
+   "options": [
+    "১৬ ডিসেম্বর, ১৯৭১",
+    "১৬ ডিসেম্বর, ১৯৭২",
+    "২৬ মার্চ, ১৯৭২",
+    "২৬ মার্চ, ১৯৭৩"
+   ],
+   "answer": "১৬ ডিসেম্বর, ১৯৭২",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৮ম সংস্করণ, পৃ. ৩৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-184",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নাগরিক অধিকার",
+   "question": "সংবাদপত্রের স্বাধীনতা কোন ধরনের অধিকার?",
+   "options": [
+    "ব্যক্তিগত",
+    "সামাজিক",
+    "রাষ্ট্রীয়",
+    "নীতিগত"
+   ],
+   "answer": "সামাজিক",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-185",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "লিথিয়াম-আয়ন ব্যাটারির সম্পর্কে কোন বিবৃতিটি মিথ্যা?",
+   "options": [
+    "Ni-Cd ব্যাটারির তুলনায় এদের শক্তির ঘনত্ব বেশি",
+    "এতে লিথিয়াম কোবাল্ট অক্সাইড ক্যাথোড ব্যবহার করা হয়",
+    "'মেমরি এফেক্ট' এর কারণে এদের পর্যায়ক্রমিক সম্পূর্ণ ডিসচার্জের প্রয়োজন হয়",
+    "এখানে অতিরিক্ত চার্জিং-এর ফলে আগুন লাগতে পারে"
+   ],
+   "answer": "'মেমরি এফেক্ট' এর কারণে এদের পর্যায়ক্রমিক সম্পূর্ণ ডিসচার্জের প্রয়োজন হয়",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-186",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "'To have a shot' means:",
+   "options": [
+    "to open fire",
+    "to take a photograph",
+    "to make a try",
+    "to test a gun"
+   ],
+   "answer": "to make a try",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-187",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "দ্বিপদী উপপাদ্য",
+   "question": "(x² - 2 + 1/x²)⁷ এর বিস্তৃতিতে মধ্যপদ কততম পদটি?",
+   "options": [
+    "পঞ্চম",
+    "সপ্তম",
+    "অষ্টম",
+    "নবম"
+   ],
+   "answer": "অষ্টম",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-188",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সেট",
+   "question": "সেট {2, 3, 4} এর প্রকৃত উপসেট কয়টি:",
+   "options": [
+    "3",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": "7",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত Basic Math, 3rd Edition, পৃ. ৬৭২ এর ৩০ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-189",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Which of these is not characteristic of English Romantic Poetry?",
+   "options": [
+    "Ordinary life",
+    "Everybody language",
+    "Expression of feelings rather than action or plot",
+    "Inane and gaudy phraseology"
+   ],
+   "answer": "Inane and gaudy phraseology",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-190",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "মূল্যবোধ",
+   "question": "জীবনের তিনটি শ্রেষ্ঠ মূল্যবোধ কী কী?",
+   "options": [
+    "সম্পদ ক্ষমতা ও সদগুণ",
+    "সত্য, আনন্দ ও সদগুণ",
+    "সত্য, সুন্দর ও সদগুণ",
+    "আনন্দ, বিবেক ও সাহস"
+   ],
+   "answer": "সত্য, সুন্দর ও সদগুণ",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-191",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "যদি একটি গাড়ীর গতি দ্বিগুণ করা হয়, তবে গাড়ীটির গতি শক্তি পূর্বের গতিশক্তির কতগুণ হবে?",
+   "options": [
+    "০.৫",
+    "২",
+    "০.২৫",
+    "৪"
+   ],
+   "answer": "৪",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-192",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমার্থক শব্দ",
+   "question": "'স্বর্গ' শব্দের সঠিক সমার্থক শব্দজোড়া কোনটি?",
+   "options": [
+    "হরিদশ্ব, বিবদান",
+    "ক্ষিতি, উর্বী",
+    "দিনমণি, দিন নাথ",
+    "ত্রিদিব, সুরপুর"
+   ],
+   "answer": "ত্রিদিব, সুরপুর",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৫৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-193",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান",
+   "question": "বিশ্ব অর্থনীতিতে 'পেপার গোল্ড' (Paper gold) বলতে কী বোঝায়?",
+   "options": [
+    "বিশ্বব্যাংকের সুবিধালাভ",
+    "বিশেষ উত্তোলন অধিকার (SDR)",
+    "স্বর্ণের মানসম্পন্ন ভিত্তিতে মুদ্রা",
+    "ঘাটতি অর্থায়ন"
+   ],
+   "answer": "বিশেষ উত্তোলন অধিকার (SDR)",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-194",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "সাম্প্রতিক বিষয়াবলি",
+   "question": "২০২৩ সালের এপ্রিল থেকে কোন বিদ্রোহী আধাসামরিক গোষ্ঠী সুদানের সশস্ত্র বাহিনীর বিরুদ্ধে গৃহযুদ্ধে লিপ্ত?",
+   "options": [
+    "আল শাবাব",
+    "জান জাউইদ",
+    "ফ্রি সুদান মুভমেন্ট",
+    "র‍্যাপিড সাপোর্ট ফোর্স (RSF)"
+   ],
+   "answer": "র‍্যাপিড সাপোর্ট ফোর্স (RSF)",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-195",
+   "subject": "English Language & Literature",
+   "topic": "Non-finite Verb",
+   "question": "'It is no good falling in love at first sight'. Here the word \"falling\" is a/an-",
+   "options": [
+    "participle",
+    "infinitive",
+    "gerund",
+    "verbal noun"
+   ],
+   "answer": "gerund",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-196",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "মার্কিন যুক্তরাষ্ট্রের নেতৃত্বাধীন 'অ্যাকাস' (AUKUS) চুক্তির প্রাথমিক লক্ষ্য কী?",
+   "options": [
+    "অর্থনৈতিক সহযোগিতা",
+    "সামরিক সহযোগিতা",
+    "পরিবেশ সুরক্ষা",
+    "মহাকাশ গবেষণা সহযোগিতা"
+   ],
+   "answer": "পরিবেশ সুরক্ষা",
+   "explanation": "বইয়ের উত্তর-কী 'গ'; তবে AUKUS মূলত সামরিক/নিরাপত্তা চুক্তি (খ) — যাচাই করুন (REVIEW.md)।",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "৫০তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs50-197",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমার্থক শব্দ",
+   "question": "কোনটি 'ভাত' এর প্রতিশব্দ?",
+   "options": [
+    "অলিপিক",
+    "প্রভঞ্জন",
+    "মহি",
+    "তণ্ডুল"
+   ],
+   "answer": "তণ্ডুল",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৫৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs50-198",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাক্যশুদ্ধি",
+   "question": "কোন বাক্যটি প্রয়োগগত দিক থেকে শুদ্ধ?",
+   "options": [
+    "মাছ আকাশে উড়ে।",
+    "তাঁর খুব আনন্দ পেল।",
+    "আবশ্যক ব্যয়ে কার্পণ্য অনুচিত।",
+    "সকল ছাত্রগণ পাঠে মনোযোগী।"
+   ],
+   "answer": "আবশ্যক ব্যয়ে কার্পণ্য অনুচিত।",
+   "explanation": "",
+   "source": "৫০তম বিসিএস",
+   "bcs": 50,
+   "answerSource": "অগ্রদূত বাংলা; ১৬তম সংস্করণ, পৃ. ৪০৯",
+   "confidence": "high"
+  }
+ ]
+}

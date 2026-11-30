@@ -34,18 +34,50 @@ object QuizMode {
     const val WEEKLY = "weekly"
     const val REVIEW = "review"
     const val PRACTICE = "practice"
+    const val CUSTOM = "custom"
 
     fun label(mode: String) = when (mode) {
         WEEKLY -> "সাপ্তাহিক পরীক্ষা"
+        CUSTOM -> "নিজের পছন্দের পরীক্ষা"
         REVIEW -> "ভুল প্রশ্ন রিভিশন"
         else -> "অনুশীলন"
     }
 
     /** Exam-style (answers hidden until submit) vs. practice-style (feedback after each answer). */
-    fun examStyle(mode: String) = mode == WEEKLY
+    fun examStyle(mode: String) = mode == WEEKLY || mode == CUSTOM
 }
 
+/** What the user picked in "নিজের পছন্দের পরীক্ষা": exam source, size, and subject -> topics (empty = all topics). */
+data class CustomExamSpec(val exam: String, val count: Int, val subjects: Map<String, Set<String>>)
+
 object QuizBuilder {
+    /**
+     * Split [n] questions across subjects in proportion to their marks (BCS weighting), largest remainder first.
+     * A subject with fewer questions than its share gets what it has; the rest is shared among the others.
+     */
+    fun allocate(n: Int, marks: Map<String, Int>, available: Map<String, Int>): Map<String, Int> {
+        val out = marks.keys.associateWith { 0 }.toMutableMap()
+        var remaining = n.coerceAtMost(available.values.sum())
+        var open = marks.keys.filter { (available[it] ?: 0) > 0 }
+        while (remaining > 0 && open.isNotEmpty()) {
+            val total = open.sumOf { marks[it]?.coerceAtLeast(1) ?: 1 }.toDouble()
+            val exact = open.associateWith { remaining * (marks[it]?.coerceAtLeast(1) ?: 1) / total }
+            val share = exact.mapValues { it.value.toInt() }.toMutableMap()
+            var left = remaining - share.values.sum()
+            for (s in open.sortedByDescending { exact.getValue(it) - share.getValue(it) }) { if (left == 0) break; share[s] = share.getValue(s) + 1; left-- }
+            var given = 0
+            for (s in open) {
+                val room = (available[s] ?: 0) - out.getValue(s)
+                val g = minOf(share.getValue(s), room)
+                out[s] = out.getValue(s) + g; given += g
+            }
+            remaining -= given
+            open = open.filter { (available[it] ?: 0) > out.getValue(it) }
+            if (given == 0) break
+        }
+        return out.filterValues { it > 0 }
+    }
+
     fun fromQuestion(q: Question) = QuizQuestion(
         "q:${q.id}", q.subject, q.topic, q.question, q.options, q.answer, q.explanation, q.source, q.answerSource,
     )

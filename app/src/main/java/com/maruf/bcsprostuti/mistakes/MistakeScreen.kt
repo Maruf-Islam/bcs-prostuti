@@ -133,6 +133,9 @@ fun MistakeScreen(vm: MistakeViewModel, onStartReview: (taskId: Long) -> Unit) {
     val importer = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { it?.let(vm::import) }
     val exporter = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { it?.let(vm::export) }
     var expanded by remember { mutableStateOf<String?>(null) }
+    var subject by remember { mutableStateOf<String?>(null) }
+    var topic by remember { mutableStateOf<String?>(null) }
+    androidx.activity.compose.BackHandler(enabled = subject != null) { if (topic != null) topic = null else subject = null }
     val ui = state ?: return
 
     Box(Modifier.fillMaxSize()) {
@@ -156,17 +159,62 @@ fun MistakeScreen(vm: MistakeViewModel, onStartReview: (taskId: Long) -> Unit) {
                 }
             }
             if (ui.all.isEmpty()) item { EmptyState("কোনো ভুল প্রশ্ন নেই", "ওয়েব ভুল প্রশ্ন ব্যাংকের JSON ইমপোর্ট করুন, বা পরীক্ষায় ভুল করলে এখানে জমা হবে।") }
-            item {
-                LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    item { FilterChip(selected = ui.filter == null, onClick = { vm.setFilter(null) }, label = { Text("সব (${Bn.num(ui.all.size)})") }) }
-                    items(ui.subjects) { (s, n) ->
-                        FilterChip(selected = ui.filter == s, onClick = { vm.setFilter(s) }, label = { Text("$s (${Bn.num(n)})") })
+            val now = java.time.Instant.ofEpochMilli(System.currentTimeMillis())
+            when {
+                subject == null -> {
+                    item { SectionTitle("কোন বিষয়ে বেশি ভুল — এখানে বেশি মনোযোগ দিন") }
+                    val bySubject = ui.all.groupBy { it.subject }.toList().sortedByDescending { it.second.size }
+                    val max = bySubject.maxOfOrNull { it.second.size } ?: 1
+                    items(bySubject, key = { "s-" + it.first }) { (name, list) ->
+                        GroupRow(name, list.size, max, list.count { it.options.size >= 2 && Srs.isDue(it, now) }) { subject = name }
                     }
                 }
+                topic == null -> {
+                    item { BackRow(subject!!) { subject = null } }
+                    val inSubject = ui.all.filter { it.subject == subject }
+                    val byTopic = inSubject.groupBy { it.topic.ifBlank { "অন্যান্য" } }.toList().sortedByDescending { it.second.size }
+                    val max = byTopic.maxOfOrNull { it.second.size } ?: 1
+                    items(byTopic, key = { "t-" + it.first }) { (name, list) ->
+                        GroupRow(name, list.size, max, list.count { it.options.size >= 2 && Srs.isDue(it, now) }) { topic = name }
+                    }
+                }
+                else -> {
+                    item { BackRow("$subject › $topic") { topic = null } }
+                    val shown = ui.all.filter { it.subject == subject && it.topic.ifBlank { "অন্যান্য" } == topic }
+                    items(shown, key = { it.id }) { m -> MistakeRow(m, expanded == m.id) { expanded = if (expanded == m.id) null else m.id } }
+                }
             }
-            items(ui.shown, key = { it.id }) { m -> MistakeRow(m, expanded == m.id) { expanded = if (expanded == m.id) null else m.id } }
         }
         SnackbarHost(snackbar, Modifier.align(Alignment.BottomCenter))
+    }
+}
+
+@Composable
+private fun SectionTitle(text: String) {
+    Text(text, style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 4.dp))
+}
+
+@Composable
+private fun BackRow(title: String, onBack: () -> Unit) {
+    Row(Modifier.fillMaxWidth().clickable(onClick = onBack).padding(horizontal = 20.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
+        Text("‹  ", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+        Text(title, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
+    }
+}
+
+/** One subject/topic with its mistake count, a bar relative to the worst one, and how many are due today. */
+@Composable
+private fun GroupRow(name: String, count: Int, max: Int, due: Int, onClick: () -> Unit) {
+    Column(Modifier.fillMaxWidth().clickable(onClick = onClick).padding(horizontal = 20.dp, vertical = 10.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(name, style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
+            Text("${Bn.num(count)}টি ভুল", style = MaterialTheme.typography.labelLarge, color = BcsTheme.colors.red)
+        }
+        androidx.compose.material3.LinearProgressIndicator(
+            progress = { count.toFloat() / max }, color = BcsTheme.colors.red,
+            modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp),
+        )
+        if (due > 0) Text("আজ রিভিশন বাকি ${Bn.num(due)}টি", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
     }
 }
 

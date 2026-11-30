@@ -155,8 +155,8 @@ class TodayViewModel(private val c: AppContainer) : ViewModel() {
             redDays = k.overdueRedDays,
             routineWaiting = c.plan.routineWaiting(),
             routineLabel = c.plan.routinePosition()?.let { (plan, idx) ->
-                val (w, d) = plan.days[idx]
-                "সপ্তাহ ${com.maruf.bcsprostuti.core.Bn.num(w.week)} · Day ${com.maruf.bcsprostuti.core.Bn.num(d.day)} — ${w.title}"
+                val (w, d) = plan.days[idx % plan.size]
+                (if (idx >= plan.size) "রাউন্ড ${com.maruf.bcsprostuti.core.Bn.num(idx / plan.size + 1)} · " else "") + "সপ্তাহ ${com.maruf.bcsprostuti.core.Bn.num(w.week)} · Day ${com.maruf.bcsprostuti.core.Bn.num(d.day)} — ${w.title}"
             },
         )
     }

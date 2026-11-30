@@ -40,4 +40,15 @@ class QuizTest {
         assertEquals(5.0, s.net, 0.001)
         assertEquals(50, s.percent)
     }
+
+    @Test
+    fun allocationFollowsMarksAndRedistributesShortfall() {
+        // 50 questions, বাংলা 30 : English 30 -> 25 / 25
+        assertEquals(mapOf("bn" to 25, "en" to 25), QuizBuilder.allocate(50, mapOf("bn" to 30, "en" to 30), mapOf("bn" to 100, "en" to 100)))
+        // 200 over the full BCS marks keeps the paper's proportions
+        val marks = mapOf("a" to 30, "b" to 30, "c" to 25, "d" to 25, "e" to 20, "f" to 15, "g" to 15, "h" to 15, "i" to 15, "j" to 10)
+        assertEquals(marks, QuizBuilder.allocate(200, marks, marks.mapValues { 999 }))
+        // a subject with only 5 questions gives its unused share to the other one
+        assertEquals(mapOf("bn" to 5, "en" to 45), QuizBuilder.allocate(50, mapOf("bn" to 30, "en" to 30), mapOf("bn" to 5, "en" to 100)))
+    }
 }

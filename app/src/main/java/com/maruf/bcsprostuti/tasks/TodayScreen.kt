@@ -296,9 +296,9 @@ private fun StartRoutineCard(onToday: () -> Unit, onTomorrow: () -> Unit) {
         modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
         container = MaterialTheme.colorScheme.primaryContainer,
     ) {
-        Text("Batch Precision রুটিন — ১১২ দিন", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.onPrimaryContainer)
+        Text("প্রতিদিনের রুটিন", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.onPrimaryContainer)
         Text(
-            "যেদিন শুরু করবেন সেদিনই Day ১। প্রতিদিন মূল পড়া, গণিত/মানসিক, বাংলা বিরচন, ৫টি শব্দ আর Extra; শুক্রবার রাতে সাপ্তাহিক পরীক্ষা।",
+            "যেদিন শুরু করবেন সেদিনই Day ১, তারপর থেকে রুটিন চলতেই থাকবে। প্রতিদিন মূল পড়া, গণিত/মানসিক, বাংলা বিরচন, ৫টি শব্দ আর Extra; শুক্রবার রাতে সাপ্তাহিক পরীক্ষা।",
             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onPrimaryContainer,
         )
         Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.End) {

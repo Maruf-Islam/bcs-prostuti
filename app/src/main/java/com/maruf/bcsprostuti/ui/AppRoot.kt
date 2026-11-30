@@ -160,7 +160,13 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
                     },
                     onOpenBank = { exam -> nav.navigate("bank/$exam") },
                     onOpenQuotes = { nav.navigate("quotes") },
+                    onCustomExam = { nav.navigate("custom-exam") },
                 )
+            }
+            composable("custom-exam") {
+                val vm: com.maruf.bcsprostuti.exam.CustomExamViewModel =
+                    viewModel(factory = viewModelFactory { initializer { com.maruf.bcsprostuti.exam.CustomExamViewModel(c) } })
+                com.maruf.bcsprostuti.exam.CustomExamScreen(vm, onBack = { nav.popBackStack() }, onStart = { nav.navigate("quiz/${QuizMode.CUSTOM}") })
             }
             composable("quotes") {
                 val vm: com.maruf.bcsprostuti.quotes.QuotesViewModel =

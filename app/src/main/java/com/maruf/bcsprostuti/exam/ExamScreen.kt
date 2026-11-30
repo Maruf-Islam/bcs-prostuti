@@ -82,11 +82,23 @@ fun ExamScreen(
     onStartQuiz: (mode: String, taskId: Long, subject: String?) -> Unit,
     onOpenBank: (exam: String) -> Unit = {},
     onOpenQuotes: () -> Unit = {},
+    onCustomExam: () -> Unit = {},
 ) {
     val state by vm.ui.collectAsStateWithLifecycle()
     val ui = state ?: return
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 32.dp)) {
         item { ScreenHeader("পরীক্ষা", "প্রশ্নব্যাংক, সাপ্তাহিক পরীক্ষা ও উক্তি") }
+        item {
+            StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    androidx.compose.foundation.layout.Column(Modifier.weight(1f)) {
+                        Text("নিজের পছন্দের পরীক্ষা", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+                        Text("প্রশ্ন সংখ্যা, বিষয় ও টপিক বেছে নিন", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                    Button(onClick = onCustomExam) { Text("শুরু") }
+                }
+            }
+        }
         item {
             StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                 Text("প্রশ্নব্যাংক", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)

@@ -202,7 +202,7 @@ private fun RoutineCard(c: TaskContent.Routine) {
     StitchCard(Modifier.padding(vertical = 8.dp)) {
         Text(c.name, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary)
         Text("সপ্তাহ ${Bn.num(c.week.week)} — ${c.week.title}", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
-        Text("Day ${Bn.num(d.day)} (মোট Day ${Bn.num(d.absDay)}/১১২)", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Text("Day ${Bn.num(d.day)}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         d.live?.let { Text("$it — রেকর্ডিং থাকলে দেখে নিন", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.secondary, modifier = Modifier.padding(top = 4.dp)) }
         if (c.slot == "vocab" && d.vocab != null && d.vocab.words.isNotEmpty()) {
             Spacer(Modifier.size(8.dp))

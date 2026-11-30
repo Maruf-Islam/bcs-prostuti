@@ -139,9 +139,15 @@ val HindSiliguri = FontFamily(
     Font(R.font.hind_siliguri_bold, FontWeight.Bold),
 )
 
-private fun heading(size: Int, line: Int) = TextStyle(fontFamily = TiroBangla, fontSize = size.sp, lineHeight = line.sp)
+// includeFontPadding + untrimmed line height: Hind Siliguri's ১ and conjuncts reach above the ascent and were clipped.
+private val Untrimmed = androidx.compose.ui.text.style.LineHeightStyle(
+    androidx.compose.ui.text.style.LineHeightStyle.Alignment.Center, androidx.compose.ui.text.style.LineHeightStyle.Trim.None,
+)
+private val Padded = androidx.compose.ui.text.PlatformTextStyle(includeFontPadding = true)
+private fun heading(size: Int, line: Int) =
+    TextStyle(fontFamily = TiroBangla, fontSize = size.sp, lineHeight = (line + 4).sp, platformStyle = Padded, lineHeightStyle = Untrimmed)
 private fun body(size: Int, line: Int, weight: FontWeight = FontWeight.Normal) =
-    TextStyle(fontFamily = HindSiliguri, fontSize = size.sp, lineHeight = line.sp, fontWeight = weight)
+    TextStyle(fontFamily = HindSiliguri, fontSize = size.sp, lineHeight = (line + 3).sp, fontWeight = weight, platformStyle = Padded, lineHeightStyle = Untrimmed)
 
 val BcsTypography = Typography(
     displayLarge = heading(48, 60),

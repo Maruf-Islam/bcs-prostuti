@@ -82,7 +82,8 @@ class QuizViewModel(
 
     init {
         viewModelScope.launch(Dispatchers.IO) {
-            val qs = c.exams.build(mode, subject, topic, exam)
+            val qs = if (mode == QuizMode.CUSTOM) c.pendingCustomExam?.let { c.exams.buildCustom(it) }.orEmpty()
+            else c.exams.build(mode, subject, topic, exam)
             _ui.value = QuizUi(loading = false, questions = qs, startedAt = c.clock.millis())
         }
     }
