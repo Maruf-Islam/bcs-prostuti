@@ -60,3 +60,5 @@ captures/
 
 # Raw mistake-bank exports dropped in the repo root (the imported copy lives in content/mistakes/)
 /wrongmcq*.json
+__pycache__/
+*.pyc

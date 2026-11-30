@@ -296,7 +296,9 @@ def main():
             mist = d if isinstance(d, list) else next((d[k] for k in ("questions", "mistakes", "items")
                                                          if isinstance(d, dict) and isinstance(d.get(k), list) and d[k]
                                                          and isinstance(d[k][0], dict) and "myAnswer" in d[k][0]), None)
-            if schema.startswith("bcs-routine"):
+            if schema.startswith("bcs-toc"):
+                c = {"tocChapters": len(d.get("chapters", []))}
+            elif schema.startswith("bcs-routine"):
                 c = check_routine(rel, d, cfg)
             elif mist is not None:
                 c = check_mistakes(rel, mist, cfg)

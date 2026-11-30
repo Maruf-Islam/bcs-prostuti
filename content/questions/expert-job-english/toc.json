@@ -1,0 +1,712 @@
+{
+ "schema": "bcs-toc/1",
+ "book": "Expert- Job English",
+ "author": "মো. আব্দুল আলীম",
+ "file": "English/Expert- Job English (E-Book).pdf",
+ "subject": "English Language & Literature",
+ "pdfPageOffset": 8,
+ "encoding": "Bijoy/SutonnyMJ (convert with scripts/ingest/bijoy.py)",
+ "note": "লেখকের নির্দেশনা (পৃ. V): বিসিএস পরীক্ষার্থীরা ১, ২, ৯, ১৩, ১৬, ২১, ২৫, ২৬, ২৭, ৩৩, ৩৭, ৪৩, ৪৪, ৪৫, ৪৭, ৪৮, ৫১, ৫২, ৫৪–৫৭, ৬৬–৬৮, ৭০ বাদ দিয়ে বাকি অধ্যায় পড়বেন (bcsSkip=true)।",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Letter & Word",
+   "printedStart": 6,
+   "printedEnd": 6,
+   "pdfStart": 14,
+   "pdfEnd": 14,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 2,
+   "title": "Parts of Speech",
+   "printedStart": 7,
+   "printedEnd": 7,
+   "pdfStart": 15,
+   "pdfEnd": 15,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 3,
+   "title": "Noun",
+   "printedStart": 8,
+   "printedEnd": 35,
+   "pdfStart": 16,
+   "pdfEnd": 43,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 4,
+   "title": "Determiners & their usages with Nouns",
+   "printedStart": 36,
+   "printedEnd": 48,
+   "pdfStart": 44,
+   "pdfEnd": 56,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 5,
+   "title": "Pronoun",
+   "printedStart": 49,
+   "printedEnd": 73,
+   "pdfStart": 57,
+   "pdfEnd": 81,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 6,
+   "title": "Number (Noun & Pronoun)",
+   "printedStart": 74,
+   "printedEnd": 92,
+   "pdfStart": 82,
+   "pdfEnd": 100,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 7,
+   "title": "Gender (Noun & Pronoun)",
+   "printedStart": 93,
+   "printedEnd": 103,
+   "pdfStart": 101,
+   "pdfEnd": 111,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 8,
+   "title": "Verb (in details)",
+   "printedStart": 104,
+   "printedEnd": 149,
+   "pdfStart": 112,
+   "pdfEnd": 157,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 9,
+   "title": "Basic Sentence Structure",
+   "printedStart": 150,
+   "printedEnd": 151,
+   "pdfStart": 158,
+   "pdfEnd": 159,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 10,
+   "title": "Strong and Weak Verbs / Conjugation of Verbs",
+   "printedStart": 152,
+   "printedEnd": 157,
+   "pdfStart": 160,
+   "pdfEnd": 165,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 11,
+   "title": "Group Verbs / Phrasal Verb",
+   "printedStart": 158,
+   "printedEnd": 189,
+   "pdfStart": 166,
+   "pdfEnd": 197,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 12,
+   "title": "Adjective",
+   "printedStart": 190,
+   "printedEnd": 201,
+   "pdfStart": 198,
+   "pdfEnd": 209,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 13,
+   "title": "Foreign Adjective",
+   "printedStart": 202,
+   "printedEnd": 204,
+   "pdfStart": 210,
+   "pdfEnd": 212,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 14,
+   "title": "Adverb",
+   "printedStart": 205,
+   "printedEnd": 217,
+   "pdfStart": 213,
+   "pdfEnd": 225,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 15,
+   "title": "Inversion of Verb & Adverb",
+   "printedStart": 218,
+   "printedEnd": 223,
+   "pdfStart": 226,
+   "pdfEnd": 231,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 16,
+   "title": "Articles (Definite & Indefinite)",
+   "printedStart": 224,
+   "printedEnd": 241,
+   "pdfStart": 232,
+   "pdfEnd": 249,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 17,
+   "title": "Degree (Comparison of adjective & adverb)",
+   "printedStart": 242,
+   "printedEnd": 261,
+   "pdfStart": 250,
+   "pdfEnd": 269,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 18,
+   "title": "Preposition",
+   "printedStart": 262,
+   "printedEnd": 284,
+   "pdfStart": 270,
+   "pdfEnd": 292,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 19,
+   "title": "Appropriate Prepositions",
+   "printedStart": 285,
+   "printedEnd": 353,
+   "pdfStart": 293,
+   "pdfEnd": 361,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 20,
+   "title": "Conjunctions",
+   "printedStart": 354,
+   "printedEnd": 374,
+   "pdfStart": 362,
+   "pdfEnd": 382,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 21,
+   "title": "Interjections",
+   "printedStart": 375,
+   "printedEnd": 375,
+   "pdfStart": 383,
+   "pdfEnd": 383,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 22,
+   "title": "Same Word Used as Different Parts of Speech",
+   "printedStart": 376,
+   "printedEnd": 381,
+   "pdfStart": 384,
+   "pdfEnd": 389,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 23,
+   "title": "Morpheme (Suffix-Prefix-Root, Derivatives)",
+   "printedStart": 382,
+   "printedEnd": 389,
+   "pdfStart": 390,
+   "pdfEnd": 397,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 24,
+   "title": "Interchange of Parts of Speech",
+   "printedStart": 390,
+   "printedEnd": 413,
+   "pdfStart": 398,
+   "pdfEnd": 421,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 25,
+   "title": "Functional Sentences",
+   "printedStart": 414,
+   "printedEnd": 419,
+   "pdfStart": 422,
+   "pdfEnd": 427,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 26,
+   "title": "Interchange of Functional Sentences",
+   "printedStart": 420,
+   "printedEnd": 424,
+   "pdfStart": 428,
+   "pdfEnd": 432,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 27,
+   "title": "Transformation of Affirmative to Negative Sentence",
+   "printedStart": 425,
+   "printedEnd": 430,
+   "pdfStart": 433,
+   "pdfEnd": 438,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 28,
+   "title": "Phrases (Kinds & Identifications)",
+   "printedStart": 431,
+   "printedEnd": 440,
+   "pdfStart": 439,
+   "pdfEnd": 448,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 29,
+   "title": "Clause (Kinds & Identifications)",
+   "printedStart": 441,
+   "printedEnd": 449,
+   "pdfStart": 449,
+   "pdfEnd": 457,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 30,
+   "title": "Embedded Questions",
+   "printedStart": 450,
+   "printedEnd": 454,
+   "pdfStart": 458,
+   "pdfEnd": 462,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 31,
+   "title": "WH Question",
+   "printedStart": 455,
+   "printedEnd": 457,
+   "pdfStart": 463,
+   "pdfEnd": 465,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 32,
+   "title": "Tag Questions",
+   "printedStart": 458,
+   "printedEnd": 465,
+   "pdfStart": 466,
+   "pdfEnd": 473,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 33,
+   "title": "Structural Sentences (Simple-Complex-Compound)",
+   "printedStart": 466,
+   "printedEnd": 482,
+   "pdfStart": 474,
+   "pdfEnd": 490,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 34,
+   "title": "Tense (Identification & Usage)",
+   "printedStart": 483,
+   "printedEnd": 498,
+   "pdfStart": 491,
+   "pdfEnd": 506,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 35,
+   "title": "Tense with Conjunctions",
+   "printedStart": 499,
+   "printedEnd": 509,
+   "pdfStart": 507,
+   "pdfEnd": 517,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 36,
+   "title": "Sequence of Tense",
+   "printedStart": 510,
+   "printedEnd": 515,
+   "pdfStart": 518,
+   "pdfEnd": 523,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 37,
+   "title": "Affirmative & Negative Agreement",
+   "printedStart": 516,
+   "printedEnd": 519,
+   "pdfStart": 524,
+   "pdfEnd": 527,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 38,
+   "title": "Conditional Sentence",
+   "printedStart": 520,
+   "printedEnd": 536,
+   "pdfStart": 528,
+   "pdfEnd": 544,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 39,
+   "title": "Right Form of Verbs",
+   "printedStart": 537,
+   "printedEnd": 557,
+   "pdfStart": 545,
+   "pdfEnd": 565,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 40,
+   "title": "Subject-Verb Agreement",
+   "printedStart": 558,
+   "printedEnd": 582,
+   "pdfStart": 566,
+   "pdfEnd": 590,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 41,
+   "title": "Voice Change",
+   "printedStart": 583,
+   "printedEnd": 620,
+   "pdfStart": 591,
+   "pdfEnd": 628,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 42,
+   "title": "Narration / Speech",
+   "printedStart": 621,
+   "printedEnd": 651,
+   "pdfStart": 629,
+   "pdfEnd": 659,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 43,
+   "title": "Transformations",
+   "printedStart": 652,
+   "printedEnd": 652,
+   "pdfStart": 660,
+   "pdfEnd": 660,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 44,
+   "title": "Dangling Modifier",
+   "printedStart": 652,
+   "printedEnd": 654,
+   "pdfStart": 660,
+   "pdfEnd": 662,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 45,
+   "title": "Use of Subjunctive Words / Subjunctive Mood",
+   "printedStart": 655,
+   "printedEnd": 659,
+   "pdfStart": 663,
+   "pdfEnd": 667,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 46,
+   "title": "Pin-Point Error",
+   "printedStart": 660,
+   "printedEnd": 678,
+   "pdfStart": 668,
+   "pdfEnd": 686,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 47,
+   "title": "Missing Word Finding in a Sentence",
+   "printedStart": 679,
+   "printedEnd": 679,
+   "pdfStart": 687,
+   "pdfEnd": 687,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 48,
+   "title": "Wrong / Incorrect Word Finding in a Sentence",
+   "printedStart": 680,
+   "printedEnd": 680,
+   "pdfStart": 688,
+   "pdfEnd": 688,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 49,
+   "title": "Common Mistakes / Pair of Words / Confusing Words",
+   "printedStart": 681,
+   "printedEnd": 697,
+   "pdfStart": 689,
+   "pdfEnd": 705,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 50,
+   "title": "Corrections / Sentence Corrections",
+   "printedStart": 698,
+   "printedEnd": 723,
+   "pdfStart": 706,
+   "pdfEnd": 731,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 51,
+   "title": "Sentence Completion / Fill in the blank",
+   "printedStart": 724,
+   "printedEnd": 736,
+   "pdfStart": 732,
+   "pdfEnd": 744,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 52,
+   "title": "Replacement of underlined Word / Phrase",
+   "printedStart": 737,
+   "printedEnd": 739,
+   "pdfStart": 745,
+   "pdfEnd": 747,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 53,
+   "title": "Vocabulary / Synonym & Antonym",
+   "printedStart": 740,
+   "printedEnd": 842,
+   "pdfStart": 748,
+   "pdfEnd": 850,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 54,
+   "title": "Odd / Dissimilar Word Finding",
+   "printedStart": 843,
+   "printedEnd": 844,
+   "pdfStart": 851,
+   "pdfEnd": 852,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 55,
+   "title": "Pair Option Based Word Meaning",
+   "printedStart": 845,
+   "printedEnd": 845,
+   "pdfStart": 853,
+   "pdfEnd": 853,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 56,
+   "title": "Terminology Based Word Meaning",
+   "printedStart": 846,
+   "printedEnd": 846,
+   "pdfStart": 854,
+   "pdfEnd": 854,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 57,
+   "title": "Sentence Based Word Meaning",
+   "printedStart": 847,
+   "printedEnd": 851,
+   "pdfStart": 855,
+   "pdfEnd": 859,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 58,
+   "title": "Idioms & Phrases",
+   "printedStart": 852,
+   "printedEnd": 928,
+   "pdfStart": 860,
+   "pdfEnd": 936,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 59,
+   "title": "Foreign Phrases",
+   "printedStart": 929,
+   "printedEnd": 934,
+   "pdfStart": 937,
+   "pdfEnd": 942,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 60,
+   "title": "Correct Spelling",
+   "printedStart": 935,
+   "printedEnd": 981,
+   "pdfStart": 943,
+   "pdfEnd": 989,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 61,
+   "title": "Substitution / Single Words",
+   "printedStart": 982,
+   "printedEnd": 1026,
+   "pdfStart": 990,
+   "pdfEnd": 1034,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 62,
+   "title": "Proverbs",
+   "printedStart": 1027,
+   "printedEnd": 1042,
+   "pdfStart": 1035,
+   "pdfEnd": 1050,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 63,
+   "title": "Translations",
+   "printedStart": 1043,
+   "printedEnd": 1075,
+   "pdfStart": 1051,
+   "pdfEnd": 1083,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 64,
+   "title": "Analogy",
+   "printedStart": 1076,
+   "printedEnd": 1093,
+   "pdfStart": 1084,
+   "pdfEnd": 1101,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 65,
+   "title": "Letter, Paragraph, Report Writing and Email",
+   "printedStart": 1094,
+   "printedEnd": 1095,
+   "pdfStart": 1102,
+   "pdfEnd": 1103,
+   "bcsSkip": false,
+   "status": "pending"
+  },
+  {
+   "n": 66,
+   "title": "Abbreviation and Elaboration",
+   "printedStart": 1096,
+   "printedEnd": 1098,
+   "pdfStart": 1104,
+   "pdfEnd": 1106,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 67,
+   "title": "Punctuation",
+   "printedStart": 1099,
+   "printedEnd": 1099,
+   "pdfStart": 1107,
+   "pdfEnd": 1107,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 68,
+   "title": "Redundancy",
+   "printedStart": 1100,
+   "printedEnd": 1102,
+   "pdfStart": 1108,
+   "pdfEnd": 1110,
+   "bcsSkip": true,
+   "status": "pending"
+  },
+  {
+   "n": 69,
+   "title": "35th to Last BCS Preliminary Question Solution",
+   "printedStart": 1103,
+   "printedEnd": 1119,
+   "pdfStart": 1111,
+   "pdfEnd": 1127,
+   "bcsSkip": false,
+   "status": "done"
+  },
+  {
+   "n": 70,
+   "title": "English Literature",
+   "printedStart": 1120,
+   "printedEnd": 1121,
+   "pdfStart": 1128,
+   "pdfEnd": 1129,
+   "bcsSkip": true,
+   "status": "pending"
+  }
+ ]
+}

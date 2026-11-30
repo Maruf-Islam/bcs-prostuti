@@ -1,0 +1,2904 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "expert-job-english-ch69",
+ "questions": [
+  {
+   "id": "expert-bcs-1111-01",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Cricket enjoys a huge --- in Bangladesh.",
+   "options": [
+    "follow on",
+    "follow",
+    "fall out",
+    "following"
+   ],
+   "answer": "following",
+   "explanation": "“enjoy” verb টির পরের verb এর সাথে ing যুক্ত হয়। তাই উত্তর d ।",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৩",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1111-02",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "What would be the right synonym for “initiative”?",
+   "options": [
+    "apathy",
+    "enterprise",
+    "indolence",
+    "activity"
+   ],
+   "answer": "enterprise",
+   "explanation": "apathy- অনীহা/অলসতা, indolence- অলসতা, activity- সক্রিয়তা, initiative/enterprise- দায়িত্ববোধ।",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৩",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1111-03",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "Which of the following words can be used as a verb?",
+   "options": [
+    "Mister",
+    "Mistress",
+    "Master",
+    "Mastery"
+   ],
+   "answer": "Master",
+   "explanation": "Mister ( n ) - জনাব/শ্রী; Mistress ( n ) - বেগম/শ্রীমতি; master ( n ) - প্রভু/ master ( v ) - আয়ত্ত করা; mastery ( n ) - ওস্তাদি।",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৩",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1111-04",
+   "subject": "English Language & Literature",
+   "topic": "Voice",
+   "question": "The correct passive form of “You must shut these doors” is-",
+   "options": [
+    "These must be shut doors.",
+    "Shut the doors you must.",
+    "Shut must be these doors.",
+    "These doors must be shut."
+   ],
+   "answer": "These doors must be shut.",
+   "explanation": "“must” verb টি modal auxiliary আর modal auxiliary verb এর passive করার নিয়ম modal + be + v.p.p তাই সঠিক উত্তর d ।",
+   "source": "৩৫তম বিসিএস",
+   "bcs": 35,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1111-05",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "Which word is the determiner in the sentence “Will it take much time?”",
+   "options": [
+    "will",
+    "much",
+    "take",
+    "time"
+   ],
+   "answer": "much",
+   "explanation": "will , take শব্দ দুুটি verb, time শব্দটি noun, much শব্দটি determiner তাই সঠিক উত্তর b ।",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৩",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1111-06",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "“He was a rather disagreeable man.” Here the underline word is a/an- [দাগ দেওয়া: disagreeable]",
+   "options": [
+    "Noun",
+    "Adverb",
+    "Adjective",
+    "Preposition"
+   ],
+   "answer": "Adjective",
+   "explanation": "disagreeable শব্দটি Adjective যার অর্থর্ হল অসম্মতি। তাই সঠিক উত্তর c ।",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৩",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1111-07",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "This could have worked if I --- been more far-sighted.",
+   "options": [
+    "had",
+    "might",
+    "have",
+    "would"
+   ],
+   "answer": "had",
+   "explanation": "বাক্যটি 3 rd conditional এর নিয়মে হয়েছে। অথার্ৎ if clause এর verb past perfect হলে অপর clause এর verb হবে would / could / might + have + v.p.p . -----; তাই সঠিক উত্তর a ।",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৩",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1111-08",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "In the 18 th century the Mughal Empire begin to ----.",
+   "options": [
+    "discriminate",
+    "differentiate",
+    "disintegrate",
+    "dislocate"
+   ],
+   "answer": "disintegrate",
+   "explanation": "discriminate, differentiate, dislocate- অর্থ পার্থক্য করা। আর disintegrate অর্থ খÐ খÐ করা বা হওয়া। বাংলা: ১৮ শতকে মুঘল সাম্রাজ্য খÐ খÐ হয়ে ভাঙ্গতে শুরু করেছিলো। তাই অর্থগতভাবে সঠিক উত্তর c ।",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৩",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1111-09",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Being fat does not necessarily kill you but it --- the risk that you will suffer from nasty diseases . ( মোটা হওয়াটা তোমাকে হত্যা করে না কিন্তু এটা ঝঁুকি বৃদ্ধি করে যে তুমি মারাত্বক রোগে ভুগতে পার )",
+   "options": [
+    "increases",
+    "encourages",
+    "emphasizes",
+    "involves"
+   ],
+   "answer": "increases",
+   "explanation": "",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৩",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1111-10",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Societies living in the periphery are always ignored. Underlined word means- [দাগ দেওয়া: periphery]",
+   "options": [
+    "offshore areas",
+    "remote places",
+    "marginal areas",
+    "backward regions"
+   ],
+   "answer": "marginal areas",
+   "explanation": "periphery- শব্দের অর্থ চৌহদ্দি/সীমান্তবতীর্/প্রান্তিক/মধ্যবতীর্ জায়গা। তাই সঠিক উত্তর c",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৩",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1112-11",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "The noise level in Dhaka city has increased exponentially. Here the underlined word means- [দাগ দেওয়া: exponentially]",
+   "options": [
+    "amazingly",
+    "steadily",
+    "shockingly",
+    "rapidly"
+   ],
+   "answer": "rapidly",
+   "explanation": "exponentially- অর্থ rapidly বা দ্র্রুতভাবে। তাই উত্তর d ।",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৪",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1112-12",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "“It is time to review the protocol on testing nuclear weapons”. Here the underlined word means- [দাগ দেওয়া: protocol]",
+   "options": [
+    "Record of rules",
+    "Procedures",
+    "Problems",
+    "Summary of rules"
+   ],
+   "answer": "Record of rules",
+   "explanation": "“protocol” অর্থ a set of rules ।",
+   "source": "৩৫তম বিসিএস",
+   "bcs": 35,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1112-13",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Let us begin by look in at the minutes of the meeting. Here the underlined word means - ( চলো সভার কাগজপত্র/ রেকর্ডগুলো পর্যবেÿণ শুরু করি ) [দাগ দেওয়া: minutes]",
+   "options": [
+    "time record",
+    "written record",
+    "time frame",
+    "written analysis"
+   ],
+   "answer": "written record",
+   "explanation": "minutes শব্দের অর্থ meeting summary/ মিটিং এর লিখিত রেকর্ড; তাই উত্তর হবে b ।",
+   "source": "৩৫তম বিসিএস",
+   "bcs": 35,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1112-14",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Women are too often --- by family commitments.",
+   "options": [
+    "confused",
+    "contaminated",
+    "controlled",
+    "constrained"
+   ],
+   "answer": "constrained",
+   "explanation": "",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৪",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1112-15",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "The idiom “A stitch in time saves nine” -refers the importance of -----.",
+   "options": [
+    "saving lives",
+    "saving time",
+    "timely action",
+    "time tailoring"
+   ],
+   "answer": "timely action",
+   "explanation": "“A stitch in time saves nine” প্রবাদটি অর্থ- সময়ের এক ফোঁড় অসময়ের দশ ফোঁড়। অথার্ৎ সময়মত কাজ করার গুরুত্বকে বুঝায়। তাই সঠিক উত্তর c ।",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৪",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1112-16",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Which is the correct sentence?",
+   "options": [
+    "He insisted on seeing her.",
+    "He insisted for seeing her.",
+    "He insisted in seeing her.",
+    "He insisted to be seeing her."
+   ],
+   "answer": "He insisted on seeing her.",
+   "explanation": "“insist” verb টির পরে সর্বদা “on” Preposition বসে। insist on- অর্থ জিদ করা। তাই সঠিক উত্তর a",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৪",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1112-17",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "The phrase “nouveau riche” means-",
+   "options": [
+    "Riche rich",
+    "New high class",
+    "Well off",
+    "New rich"
+   ],
+   "answer": "New rich",
+   "explanation": "nouveau riche- অর্থ আঙ্গুল ফুলে কলাগাছ। অর্থাৎ নতুন ধনী বা হঠাৎ বড়লোক। তাই সঠিক উত্তর d ।",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৪",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1112-18",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "What would be the best antonym of “hibernate”?",
+   "options": [
+    "dormancy",
+    "sluggishness",
+    "liveliness",
+    "democracy"
+   ],
+   "answer": "liveliness",
+   "explanation": "hibernate- অর্থ সুপ্ত বা ঘুমন্ত অবস্থা; liveliness- অর্থ সতেজ বা চাঙ্গা। তাই সঠিক উত্তর c ।",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৪",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1112-19",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "I am in the process of collecting material for my story. The underlined word is a/an - [দাগ দেওয়া: material]",
+   "options": [
+    "Verb",
+    "Adverb",
+    "Adjective",
+    "Noun"
+   ],
+   "answer": "Noun",
+   "explanation": "gerund এবং preposition এর মাঝে noun বসে; তাই এখানে material- শব্দটি noun যার অর্থ উপাদান।",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৪",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1112-20",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "Depression is often hereditary. The underlined word is a/an- [দাগ দেওয়া: hereditary]",
+   "options": [
+    "Adverb",
+    "Noun",
+    "Adjective",
+    "Verb"
+   ],
+   "answer": "Adjective",
+   "explanation": "be verb + Adv .+ Adj. হয়; বিধায় hereditary- শব্দটি Adj. যার অর্থ genetic/ বংশগত; তাই উঃ c ।",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৪",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1112-21",
+   "subject": "English Language & Literature",
+   "topic": "Analogy",
+   "question": "Choose the pair of a relationship similar to that of “Harm: Damage”",
+   "options": [
+    "Sweet: Sour",
+    "Stout: Weak",
+    "Hook: Crook",
+    "Injure: Incapacitate"
+   ],
+   "answer": "Injure: Incapacitate",
+   "explanation": "Harm- ÿতি/আঘাত থেকে damage- লোকসান হয়; Injure- আকস্মিক দুঘটনা থেকে Incapacitate- অসমর্থ হয়। ===০০===",
+   "source": "৩৫তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৪",
+   "confidence": "high",
+   "bcs": 35
+  },
+  {
+   "id": "expert-bcs-1113-01",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Which one a correct sentence?",
+   "options": [
+    "Paper is made from wood.",
+    "Paper is made of wood.",
+    "Paper is made by wood.",
+    "Paper is made on wood."
+   ],
+   "answer": "Paper is made from wood.",
+   "explanation": "উৎপাদিত বস্তু/বিষয়/ subject টি মূল উপাদান হতে রূপ পরিবর্তন হয়ে গেলে make from, যেমন, Paper is made from wood. ( কাঠ থেকে পেপার তৈরী হয়-এখানে কাঠ এবং পেপার এর রূপ ভিন্ন তাই make from)",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৫",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-bcs-1113-02",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Professor Razzak was a scholar ---refute. (Fill in the gap)",
+   "options": [
+    "in",
+    "of",
+    "after",
+    "by"
+   ],
+   "answer": "of",
+   "explanation": "প্রশ্নে ভুল আছে কারণ refute(v) এর স্থলে repute(n) হবে। repute অর্থ কোন বিষয়ে খ্যাতি থাকা তাই বাক্যে repute থাকলে উত্তর হতো- of । প্রশ্নে এরুপ ভুল থাকলে উত্তর না করাই উত্তম।",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৫",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-bcs-1113-03",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "“To do away with” means---",
+   "options": [
+    "to repeat",
+    "to start",
+    "to get rid of",
+    "to drive off"
+   ],
+   "answer": "to get rid of",
+   "explanation": "To do away with অর্থ মুক্ত হওয়া।",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৫",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-bcs-1113-04",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "John smith is good ----- Mathematics.",
+   "options": [
+    "at",
+    "in",
+    "of",
+    "after"
+   ],
+   "answer": "at",
+   "explanation": "কোন বিষয়ে দÿ বোঝাতে উক্ত Subject এর পূর্বে good at বসে।",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৫",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-bcs-1113-05",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "In English grammar, ---- deals with formation of sentences.",
+   "options": [
+    "Morphology",
+    "Etymology",
+    "Syntax",
+    "Semantics"
+   ],
+   "answer": "Syntax",
+   "explanation": "Morphology- অঙ্গসংস্থানবিদ্যা; Etymology- শব্দতত্ত্ব; Syntax- বাক্যতত্ত্ব; Semantics- অর্থতত্ত্ব;",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৫",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-bcs-1113-06",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "He insisted ----- there. (Fill in the gap)",
+   "options": [
+    "on my going",
+    "is to go",
+    "over going",
+    "to go"
+   ],
+   "answer": "on my going",
+   "explanation": "insist এর পরবতীর্তে on preposition বসে বিধায় সঠিক উত্তর- a ।",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৫",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-bcs-1113-07",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "The idiom “A stitch in time saves nine”– refers to the importance of-",
+   "options": [
+    "Saving lives",
+    "timely action",
+    "Saving time",
+    "time tailoring"
+   ],
+   "answer": "timely action",
+   "explanation": "A stitch in time saves nine - সময়ের এক ফোড় আর অসময়ের এক ফোড়- বাক্যটির অর্থ timely action",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৫",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-bcs-1113-08",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Credit T.K . 5000 ----- my account.",
+   "options": [
+    "in",
+    "with",
+    "against",
+    "to"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৫",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-bcs-1113-09",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Teacher said, “The earth ---- round the sun.”",
+   "options": [
+    "moves",
+    "moved",
+    "has moved",
+    "will be moving"
+   ],
+   "answer": "moves",
+   "explanation": "পৃথিবী সূর্যের চারিদিকে ঘুড়ছে। এরূপ চিরন্তন সত্য বাক্য present indefinite tense হয় বিধায় a উত্তর।",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৫",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-bcs-1113-10",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "What word be the right antonym for “initiative”?",
+   "options": [
+    "apathy",
+    "indolence",
+    "enterprise",
+    "activity"
+   ],
+   "answer": "indolence",
+   "explanation": "initiative - উদ্যোমি; apathy- উদাসীন; indolence- অলস; enterprise- প্রতিষ্ঠান; activity- A B C D কাজ;",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৫",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-bcs-1114-01",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "A chart was appended to the report. Here “appended” means-",
+   "options": [
+    "changed",
+    "removed",
+    "joined",
+    "shortened"
+   ],
+   "answer": "joined",
+   "explanation": "changed- পরিবর্তিত; removed- দুরীভূত; joined/ appended - সংযুক্ত; shortened- সংিÿপ্ত; বাক্যের বাংলা: রিপোর্টের সাথে একটি চার্ট সংযুক্ত করা হয়েছিল।",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৬",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-bcs-1114-02",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Choose the correct sentence:",
+   "options": [
+    "All of it depend on you.",
+    "All of it are depending on you.",
+    "All of it depends on you.",
+    "All of it are depended on you."
+   ],
+   "answer": "All of it depends on you.",
+   "explanation": "All- pronoun দ্বারা singular কিছুকে বুঝালে তা 3 rd person singular number হয়। তাই present indefinite tense অনুসারে verb এর সাথে s/es হয় ; এখানে, All of it = Singular",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৬",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-bcs-1114-11",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Identify the correct sentence?",
+   "options": [
+    "Yesterday, he has gone home.",
+    "Yesterday, he did gone home.",
+    "Yesterday, he had gone home.",
+    "Yesterday, he went home."
+   ],
+   "answer": "Yesterday, he went home.",
+   "explanation": "কোন বাক্যে yesterday থাকলে বাক্যটি past indefinite tense হয় বিধায় সঠিক উত্তর- d ।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1114-12",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "This could have worked if I ------ been more cautious.",
+   "options": [
+    "had",
+    "have",
+    "might",
+    "would"
+   ],
+   "answer": "had",
+   "explanation": "3 rd conditional এর নিয়মানুসারে- Subject+ could have+ V +if + Subject+ had+ V হয়। 3 3",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৬",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-bcs-1114-13",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "I have been living in Dhaka --- 2000.",
+   "options": [
+    "since",
+    "from",
+    "after",
+    "till"
+   ],
+   "answer": "since",
+   "explanation": "present perfect continuous tense এ নির্দিষ্ট সময়( 2000 ) এর পূর্বে since বসে বিধায় উত্তর- a ।",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৬",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-bcs-1114-14",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "Give the antonym of the world “transitory”",
+   "options": [
+    "temporary",
+    "permanent",
+    "transparent",
+    "short-lived"
+   ],
+   "answer": "permanent",
+   "explanation": "transitory/short-lived/temporary- ÿণস্থায়ী; b) permanent- স্থায়ী; c) transparent- স্বচ্ছ।",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৬",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-bcs-1114-15",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Slow and steady ----- the race. (Fill in the gap)",
+   "options": [
+    "win",
+    "wins",
+    "has won",
+    "won"
+   ],
+   "answer": "wins",
+   "explanation": "কোন একক phrase( Slow and steady ) বাক্যের Subject হলে সেটি 3 rd person singular বিধায় verb এর সাথে s/es যুক্ত হয় তাই সঠিক উত্তর- b । (অন্যভাবে বলা যায় এটি একটি প্রবাদ বাক্য)",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৬",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-bcs-1114-16",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "“Venerate” Means—",
+   "options": [
+    "defame",
+    "abuse",
+    "respect",
+    "accuse"
+   ],
+   "answer": "respect",
+   "explanation": "Venerate- গভীর শ্রদ্ধা; a) defame- অখ্যাতি; b) abuse- অপব্যবহার; c) respect- শ্রদ্ধা; d) accuse- অভিযুক্ত করা।",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৬",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-bcs-1114-17",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Verb of “Number” is",
+   "options": [
+    "number",
+    "enumerate",
+    "numbering",
+    "numerical"
+   ],
+   "answer": "enumerate",
+   "explanation": "number(n)- সংখ্যা; এবং enumerate(v)- সংখ্যা গণনা করা; numerical(adj.)- সংখ্যাগত;",
+   "source": "৩৬তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৬",
+   "confidence": "high",
+   "bcs": 36
+  },
+  {
+   "id": "expert-bcs-1115-03",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "The complex form of “A rolling stone gathers no moss”",
+   "options": [
+    "A stone that rolls gathers no moss.",
+    "Though a stone rolls, it gathers no moss.",
+    "A stone what rolls gathers no moss.",
+    "since a stone is rolling, it gathers no moss."
+   ],
+   "answer": "A stone that rolls gathers no moss.",
+   "explanation": "Participle যুক্ত Simple বাক্যকে Complex বাক্যে রূপান্তরের নিয়ম- Simple গঠন : Participle যুক্ত Subject+ Verb+ ---- Complex গঠন : Subject+ that/ WH word+ Verb+ --- Verb+---",
+   "source": "৩৭তম বিসিএস",
+   "bcs": 37,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1115-04",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Which of the following words is in singular from?",
+   "options": [
+    "formulae",
+    "agenda",
+    "oases",
+    "radius"
+   ],
+   "answer": "radius",
+   "explanation": "শব্দের শেষে “us” থাকলে singular; আর “i” থাকলে plural; যেমন: Radius-Radii; Focus-Foci;",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৭",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-bcs-1115-05",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "The mother sat vigilantly beside the sick baby . Here “vigilantly” is-",
+   "options": [
+    "a noun",
+    "an adverb",
+    "an adjective",
+    "none of the three"
+   ],
+   "answer": "an adverb",
+   "explanation": "মা অতন্দ্রি/সজাগ অবস্থায় শিশুটির পাশে বসে ছিল। বাক্যের মূল verb কে how দ্বারা প্রশ্ন করে Adverb পাওয়া যায়। অর্থাৎ ( how sat/ কিভাবে বসেছিল? উত্তর: vigilantly )",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৭",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-bcs-1115-06",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "The new offer of job was alluring. Here “alluring” means-",
+   "options": [
+    "unexpected",
+    "tempting",
+    "disappointing",
+    "ordinary"
+   ],
+   "answer": "tempting",
+   "explanation": "নতুন চাকরির প্রস্তাবটি প্রলুব্ধকর; alluring / tempting- প্রলুব্ধকর; unexpected- অপ্রত্যাশিত; disappointing- হতাশামূলক; ordinary- সাধারণ;",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৭",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-bcs-1115-08",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Fraility thy name is women. Here “Fraility” is:",
+   "options": [
+    "A noun",
+    "An adjective",
+    "An adverb",
+    "A verb rule- 2 ] থেকে"
+   ],
+   "answer": "A noun",
+   "explanation": "প্রশ্নে Fraility বানান ভুল আছে- সঠিক বানান হবে- Frailty- ভঙ্গুরতা/নশ্বরতা;",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৭",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-bcs-1115-09",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Education is enlightening. Here “enlightening” is:",
+   "options": [
+    "A gerund",
+    "A participle",
+    "An infinitive",
+    "A finite verb"
+   ],
+   "answer": "A participle",
+   "explanation": "be verb (am, is, are, was, were) এর পর V+ing থাকলে তা Adjective এর কাজ করে বিধায় তাকে participle/present participle বলে। বাক্যের বাংলা: শিÿাই আলো।",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৭",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-bcs-1115-10",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "The family does not feel --- going outing this season.",
+   "options": [
+    "in",
+    "on",
+    "like",
+    "of"
+   ],
+   "answer": "like",
+   "explanation": "feel like - কোন কিছু করার ইচ্ছা পোষণ করা; (পরিবারটি এই season এ বাইরে যাওয়ার ইচ্ছা পোষণ করছে না)",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৭",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-bcs-1115-11",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "I couldn’t mend the computer myself, so I-- at a shop.",
+   "options": [
+    "had it mended",
+    "had it mend",
+    "did it mend",
+    "had mended"
+   ],
+   "answer": "had it mended",
+   "explanation": "কম্পিউটারটি নিজে সংশোধন করতে পারত না তাই অন্যের দ্বারা কোন কাজ করানোর অর্থে causative verb এর নিয়মানুসারে have/had+ বস্তু + V3 হয়। তাই সঠিক উত্তর- a",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৭",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-bcs-1115-12",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "I saw --- one-eyed man when I was walking on the road .",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "no article is needed"
+   ],
+   "answer": "a",
+   "explanation": "Article এর নিয়মানুসারে one এর পূর্বে an না বসে a বসে।",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৭",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-bcs-1116-01",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "I still have --- money in my pocket.",
+   "options": [
+    "a few",
+    "quite a few",
+    "many",
+    "a little"
+   ],
+   "answer": "a little",
+   "explanation": "বাক্যে still- ( এখনও) শব্দটি থাকায় হা-বোধক অর্থে uncountable noun এর পূর্বে a little বসবে। বাক্যের অর্থ: আমার পকেটে এখনও অল্পকিছু টাকা আছে।",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৮",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1116-13",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Complete the following sentence- It’s raining cats and dogs, so------",
+   "options": [
+    "watch out for falling animals.",
+    "make sure you take an umbrella.",
+    "keep your pets inside.",
+    "keep the windows open."
+   ],
+   "answer": "make sure you take an umbrella.",
+   "explanation": "মুষলধারে বৃষ্টি হচ্ছে তাই তোমার ছাতা নেওয়া নিশ্চিত কর। এরূপ অর্থে সঠিক উত্তর- b",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৮",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-bcs-1116-14",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "The phrase “Achilles’ heel” means:",
+   "options": [
+    "strong point",
+    "A weak point",
+    "A permanent solution",
+    "A serious idea"
+   ],
+   "answer": "A weak point",
+   "explanation": "Achilles’ heel/ A weak point- কোন দূর্বল দিক/অবস্থা;",
+   "source": "৩৭তম বিসিএস",
+   "bcs": 37,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1116-15",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "This is the book I lost. Here “I lost” is-",
+   "options": [
+    "A noun clause.",
+    "An adverbial clause.",
+    "An adjective clause.",
+    "None of the three."
+   ],
+   "answer": "An adjective clause.",
+   "explanation": "পূর্বপদকে ইঙ্গিত করে কোন clause কথা বললে তা Adjective clause । এই বাক্যে I lost নামক clause টি পূর্বপদ the book কে ইঙ্গিত করে বিধায় (ইহা আমার হারিয়ে যাওয়া বই) সঠিক উত্তর- c",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৮",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-bcs-1116-17",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "Select the opposite in meaning to : DELETERIOUS.",
+   "options": [
+    "toxic",
+    "spurious",
+    "harmless",
+    "lethal"
+   ],
+   "answer": "harmless",
+   "explanation": "Deleterious / toxic/ lethal- মারাত্বক/ ÿতিকর; harmless- ÿতিহীন; spurious- মিথ্যা/ কৃত্রিম;",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৮",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-bcs-1116-18",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "He worked with all sincerity. The underlined phrase is- [দাগ দেওয়া: with all sincerity]",
+   "options": [
+    "A noun phrase.",
+    "An adjective phrase.",
+    "An infinitive phrase.",
+    "An adverbial phrase."
+   ],
+   "answer": "An adverbial phrase.",
+   "explanation": "Main verb এর পর একগুচ্ছ শব্দ/ phrase সাধারণত adverb এর কাজ করে বিধায় একে adverbial phrase বলে।",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৮",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-bcs-1116-19",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "The word “omnivorous” means:",
+   "options": [
+    "eating all types of food",
+    "eating only fruits",
+    "eating only meat",
+    "eating grass and plants only"
+   ],
+   "answer": "eating all types of food",
+   "explanation": "omnivorous- অর্থ সর্বভূক; অর্থাৎ সে প্রাণী সব ধরণের খাবার খায়। তাই সঠিক উত্তর- a",
+   "source": "৩৭তম বিসিএস",
+   "bcs": 37,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1116-20",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "The nearest in meaning to “proviso”:",
+   "options": [
+    "sanction",
+    "substitute",
+    "stipulation",
+    "directive"
+   ],
+   "answer": "stipulation",
+   "explanation": "proviso / stipulation- বন্দোবস্ত/চুক্তি/শর্ত/বিধি; sanction- অনুমতি; substitute- বিকল্প/প্রতিস্থাপিত করা; directive- নির্দেশনা/ পরিচালনামূলক;",
+   "source": "৩৭তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৮",
+   "confidence": "high",
+   "bcs": 37
+  },
+  {
+   "id": "expert-bcs-1117-02",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Which one of the following is a distributive pronoun?",
+   "options": [
+    "Such",
+    "either",
+    "that",
+    "any"
+   ],
+   "answer": "either",
+   "explanation": "দুই ততোধিক ব্যক্তি বা বস্তুর মধ্যে প্রত্যেককে পৃথক করে বোঝাতে যে pronoun ব্যবহৃত হয় তা Distributive pronoun । Either, each, neither হলো distributive pronoun এর উদাহরণ। অন্যদিকে that, such হলো Demonstrative pronoun, আর any হলো Indefinite pronoun ।",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৯",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1117-03",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Tourists/ Travelers --- their reservations well in advance if they want to fly to Cox’s Bazar.",
+   "options": [
+    "better to had get",
+    "had better to get",
+    "had better got",
+    "had better get"
+   ],
+   "answer": "had better get",
+   "explanation": "had better এর পর Verb এর base form বসে তাই সঠিক উত্তর d-",
+   "source": "১৮, ৩২, ৩৮তম বিসিএস",
+   "bcs": 38,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1117-04",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "Reading is an excellent habit. Here, the underlined word is a- [দাগ দেওয়া: Reading]",
+   "options": [
+    "verbal noun",
+    "Participle",
+    "Verb",
+    "Gerund নোট: verb এর সাথে ing যুক্ত হয়ে যদি তা বাক্যে noun হিসেবে কাজ করে তখন তাকে Gerund বলে।  option এ gerund না থাকলে verbal noun উত্তর করা যাবে।"
+   ],
+   "answer": "Gerund নোট: verb এর সাথে ing যুক্ত হয়ে যদি তা বাক্যে noun হিসেবে কাজ করে তখন তাকে Gerund বলে।  option এ gerund না থাকলে verbal noun উত্তর করা যাবে।",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৯",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1117-05",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Which word is closest in meaning to ‘Franchise’?",
+   "options": [
+    "Utility",
+    "frankness",
+    "privilege",
+    "superficial"
+   ],
+   "answer": "privilege",
+   "explanation": "Franchise (কোন দেশ কতৃর্ক প্রদত্ত অধিকার; জনাধিকার)- এর সমার্থক শব্দ privilege (অসামান্য অধিকার; প্রাধিকার।",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৯",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1117-06",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "The warning of the authority falls of deaf ears. Here “warning” is",
+   "options": [
+    "adjective",
+    "verb",
+    "noun",
+    "adverb"
+   ],
+   "answer": "noun",
+   "explanation": "এখানে warning শব্দটি preposition ও Article এর মাঝে বসেছে noun এর কাজ করেছে।",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৯",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1117-07",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "The sun went down. The underlined word is used here as a/an: [দাগ দেওয়া: down]",
+   "options": [
+    "an adverb",
+    "conjunction",
+    "preposition",
+    "adjective"
+   ],
+   "answer": "an adverb",
+   "explanation": "underlined word (down) বাক্যে adverb হিসেবে ব্যবহৃত হয়েছে, কেননা down শব্দটি verb কে modify করেছে।",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৯",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1117-08",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "What is the plural form of the word ‘louse’?",
+   "options": [
+    "louses",
+    "lice",
+    "lices",
+    "licess"
+   ],
+   "answer": "lice",
+   "explanation": "কতকগুলো noun (mouse, goose, louse) এর মধ্যবতীর্ vowel পরিবর্তন করে plural করা হয়। সুতরাং Louse (উকুন) এর হলো lice ।",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৯",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1117-09",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Eight/Nine men were concerned --- the plot.",
+   "options": [
+    "at",
+    "with",
+    "in",
+    "for"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৯",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1117-10",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "He warned me --- the danger. (সে বিপদটির ব্যাপারে আমাকে সর্তক করল) (মানসিক দÿতা)",
+   "options": [
+    "about",
+    "on",
+    "of",
+    "for"
+   ],
+   "answer": "of",
+   "explanation": "এখানে, কাউকে সতর্ক করা অর্থে warned এর সাথে Of বসে। তাই উত্তর c.",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৯",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1117-11",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Choose the correct sentence:",
+   "options": [
+    "He refrained to take any drastic action.",
+    "He refrained on taking any drastic action.",
+    "He refrained in taking any drastic action.",
+    "He refrained from taking any drastic action."
+   ],
+   "answer": "He refrained from taking any drastic action.",
+   "explanation": "refrain from doing something অর্থ নিজেকে কোন কিছু থেকে বিরত রাখা। Expert- Job English, Page no. ~ 1109 ~ 01740-073569",
+   "source": "৩৮তম বিসিএস",
+   "bcs": 38,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1118-12",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "‘Strike while the iron is hot’ is an example of-",
+   "options": [
+    "Noun clause",
+    "Adjective clause",
+    "Adverbial clause",
+    "Subordinate clause"
+   ],
+   "answer": "Adverbial clause",
+   "explanation": "এখানে strike ( আঘাত করা ) হচ্ছে main verb; তাই main verb কে when দ্বারা প্রশ্ন করে- (কখন আঘাত করতে হয়) উত্তর পাওয়া যায়- “while the iron is hot” তাই এটি Adverbial clause; আÿরিক অর্থ: লোহা যখন গরম হয় তখন আঘাত কর; প্রবাদ অর্থ: ঝোঁপ বুঝে কোপ মারা; অর্থাৎ সময়মত কাজ করা;",
+   "source": "৩৮তম বিসিএস",
+   "bcs": 38,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1118-13",
+   "subject": "English Language & Literature",
+   "topic": "Voice",
+   "question": "Identify the right passive voice of ‘It is impossible to do this’",
+   "options": [
+    "Doing this is impossible.",
+    "This is impossible to be done.",
+    "This is must be done.",
+    "This can’t be done."
+   ],
+   "answer": "This is impossible to be done.",
+   "explanation": "It is + adjective + infinitive + noun/pronoun যুক্ত বাক্যকে passive voice করার structure: Noun/ Pronoun + be verb + adjective + to be + verb এর p.p. । সুতরাং সঠিক হলো This is impossible to be done. ।",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১০",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1118-14",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Select the right compound structure of the sentence:",
+   "options": [
+    "He is poor and honest.",
+    "As he is poor, he is honest.",
+    "He is poor but honest.",
+    "Since he is poor, he is honest."
+   ],
+   "answer": "He is poor but honest.",
+   "explanation": "অপশন a ভুল কারণ poor এবং honest শব্দ দুটির সাথে বিপরীত সম্পর্ক । তাই and না বসে but বসবে। সুতরাং উত্তর- c; অপশন b এবং d হলো complex sentence ।",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১০",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1118-15",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "Choose the meaning of the idiom- ‘Take the bull by the horns’",
+   "options": [
+    "To challenge the enemy with courage",
+    "Force the enemy to submit",
+    "out of one’s wit",
+    "Surrender before the enemy"
+   ],
+   "answer": "To challenge the enemy with courage",
+   "explanation": "‘Take the bull by the horns.’ টির বাংলা অর্থ সাহসের সাথে শত্র্রু মোকাবিলা করা বা বিপতের মোকাবিলা করা অর্থাৎ To challenge the enemy with courage ।",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১০",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1118-16",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "‘Once in a blue moon’ means-",
+   "options": [
+    "always",
+    "very rarely",
+    "nearly",
+    "hourly"
+   ],
+   "answer": "very rarely",
+   "explanation": "Once in a blue moon’ অর্থ কদাচিৎ বা প্রায় কখনো না অর্থে very rarely. তাই উত্তর b.",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১০",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1118-17",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "‘A retired officer lives next door.’ Here the underlined word (retired) is used as a/an—",
+   "options": [
+    "Gerund",
+    "adverb",
+    "preposition",
+    "Participle"
+   ],
+   "answer": "Participle",
+   "explanation": "verb এর past participle form (retire+d) যদি বাক্যে adjective এর কাজ সম্পন্ন করে তাকে Participle বলে।",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১০",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1118-18",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "Which one is the correct antonym of ‘Frugal’?",
+   "options": [
+    "Extraordinary",
+    "spendthrift",
+    "economical",
+    "authentic"
+   ],
+   "answer": "spendthrift",
+   "explanation": "Frugal (মিত্যব্যয়ী, হিসাবি) এর সঠিক antonym হলো spendthrift (অমিতব্যয়ী, অপব্যয়ী)।",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১০",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1118-19",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "A speech of too many word is called —",
+   "options": [
+    "A big speech",
+    "Maiden speech",
+    "An unimportant speech",
+    "A verbose speech"
+   ],
+   "answer": "A verbose speech",
+   "explanation": "শব্দবহুল speech কে A verbose speech বলে। Expert- Job English, Page no. ~ 1110 ~ 01740-073569",
+   "source": "৩৮তম বিসিএস",
+   "bcs": 38,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১০",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1119-01",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "‘Hand out’ এর শুদ্ধ বাংলা পরিভাষা হচ্ছে:",
+   "options": [
+    "হস্তপত্র",
+    "জ্ঞাপনপত্র",
+    "তথ্যপত্র",
+    "প্রচারপত্র"
+   ],
+   "answer": "জ্ঞাপনপত্র",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১১",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-bcs-1119-02",
+   "subject": "English Language & Literature",
+   "topic": "Voice",
+   "question": "The passive of- “Do you know them?”",
+   "options": [
+    "Are they known by you?",
+    "Would they be known by you?",
+    "Are they known with you?",
+    "Are they known to you?"
+   ],
+   "answer": "Are they known to you?",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১১",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-bcs-1119-03",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Cricket is kind of play. It is also a kind of -------.",
+   "options": [
+    "insect",
+    "food",
+    "bird",
+    "flower"
+   ],
+   "answer": "insect",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১১",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-bcs-1119-04",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Hospitals --- the sick.",
+   "options": [
+    "operate",
+    "treat",
+    "admit",
+    "nurse"
+   ],
+   "answer": "treat",
+   "explanation": "“Treat” অর্থ ওষুধ ও অস্ত্রোপচারের মাধ্যমে চিকিৎসা প্রদান। হাসপাতালগুলো যেহেতু ওষুধ ও অস্ত্রোপাচারের মাধ্যমে চিকিৎসা প্রদান করে, সেহেতু শূন্যস্থানে treat verb টি বসে। অন্যদিকে operate (পরিচালনা করা), nurse (সেবা করা), ও admit (স্বীকার করা, ভর্তি করা) এগুলো যথাযথ অর্থ দিতে পারে না।",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১১",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-bcs-1119-20",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Which one of the following words is in singular form?",
+   "options": [
+    "agenda",
+    "oases",
+    "radius",
+    "formulae"
+   ],
+   "answer": "radius",
+   "explanation": "agenda, oases, formulae শব্দ গুলো Plural form.",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১১",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1119-21",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "‘Mutton’ is a/an—",
+   "options": [
+    "Common Noun",
+    "Abstract Noun",
+    "Material Noun",
+    "Proper Noun"
+   ],
+   "answer": "Material Noun",
+   "explanation": "‘Mutton’ (ভেড়ার মাংস) হলো Material Noun, কেননা ‘Mutton’ শব্দটি পদার্থ বিষয়ক।",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১১",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1119-22",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "The word “Panegyric” means",
+   "options": [
+    "Criticism",
+    "elaborate praise",
+    "curse",
+    "high sound"
+   ],
+   "answer": "elaborate praise",
+   "explanation": "Panegyric- (স্তুতি, প্রশস্তিগাথা) এর অর্থ elaborate praise- উচ্চ প্রশংসা",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১১",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1119-23",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Select the correctly spelt word:",
+   "options": [
+    "heterogeneous",
+    "hetarogenous",
+    "hetrogenous",
+    "hetroganous"
+   ],
+   "answer": "heterogeneous",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১১",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1119-24",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "‘Among’ is a preposition that is used when — people are involved.",
+   "options": [
+    "two",
+    "more than two",
+    "two or more than two",
+    "four only"
+   ],
+   "answer": "more than two",
+   "explanation": "Among preposition ব্যবহৃত হয় যখন কোনো কিছুতে দু’য়ের অধিক ব্যক্তি, প্রাণী বা বস্তু জড়িত থাকে।",
+   "source": "৩৮তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১১",
+   "confidence": "high",
+   "bcs": 38
+  },
+  {
+   "id": "expert-bcs-1119-25",
+   "subject": "English Language & Literature",
+   "topic": "Narration",
+   "question": "Which one in the correct indirect narration? ‘ Why have you beaten my dog’? he said to me.",
+   "options": [
+    "He demanded me why had I beaten his dog.",
+    "He asked me why I have had beaten his dog.",
+    "He enquired me why I have had beaten his dog.",
+    "He demanded of me why I had beaten his dog."
+   ],
+   "answer": "He demanded of me why I had beaten his dog.",
+   "explanation": "",
+   "source": "৩৮তম বিসিএস",
+   "bcs": 38,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১১",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1120-05",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "A person who believes that laws and governments are not necessary is known as- ( যে ব্যক্তি আইন ও সরকারের প্রয়োজন নেই বলে বিশ্বাস করে সে একজন নৈরাজ্যবাদী হিসেবে পরিচিত )",
+   "options": [
+    "a militant",
+    "an anarchist",
+    "a terrorist",
+    "an extremist"
+   ],
+   "answer": "an anarchist",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১২",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-bcs-1120-06",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "When we want to mean a government by the richest class we use the term---",
+   "options": [
+    "Oligarchy",
+    "plutocracy",
+    "autocracy",
+    "Aristocracy"
+   ],
+   "answer": "plutocracy",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১২",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-bcs-1120-07",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "The word ‘culinary’ is related to- ( রদ্ধনসম্পকীর্য় )",
+   "options": [
+    "printing",
+    "cooking",
+    "dress",
+    "musical instruments"
+   ],
+   "answer": "cooking",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১২",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-bcs-1120-08",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "He went to --- hospital because he had --- heart attack.",
+   "options": [
+    "no article, an",
+    "a, an",
+    "the, no article",
+    "no article, a"
+   ],
+   "answer": "no article, a",
+   "explanation": "সাধারণত school, college, hospital, mosque, ইত্যাদি স্থানগুলোতে মূল উদ্দেশ্যে গেলে এসব স্থানের পূর্বে article বসে না। রোগের নামের পূর্বে indefinite article হিসেবে a বসবে।",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১২",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-bcs-1120-09",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "There was a small reception following the weeding. [দাগ দেওয়া: following]",
+   "options": [
+    "Adjective",
+    "Adverb",
+    "Preposition",
+    "Noun"
+   ],
+   "answer": "Preposition",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১২",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-bcs-1120-10",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "He walks as if he --- lame.",
+   "options": [
+    "was",
+    "were",
+    "had been",
+    "is"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১২",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-bcs-1120-11",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Which of the following words has been formed with a prefix?",
+   "options": [
+    "amoral",
+    "authentic",
+    "amnesia",
+    "aspersions"
+   ],
+   "answer": "amoral",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১২",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-bcs-1120-12",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "The warning of the authority falls on deaf ears. Here warning -",
+   "options": [
+    "adjective",
+    "noun",
+    "adverb",
+    "verb"
+   ],
+   "answer": "noun",
+   "explanation": "Preposition এর আগে/পরে একটিমাত্র word সর্বদাই Noun হয়। যেমন: It needs to be done with care. এখানে care শব্দটি একটি noun শব্দ।",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১২",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-bcs-1120-13",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "What is the plural number of ‘ovum’?",
+   "options": [
+    "ovams",
+    "ovumes",
+    "ovums",
+    "ova"
+   ],
+   "answer": "ova",
+   "explanation": "Ovum ( ডিম্বানু ) এর Plural হলো Ova; [ Tips : শব্দের শেষে –um থাকলে - a হয়]",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১২",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-bcs-1120-14",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "‘There was a small reception following the wedding’. The word ‘following’ in the sentence above is a/an",
+   "options": [
+    "preposition",
+    "adjective",
+    "adverb",
+    "noun"
+   ],
+   "answer": "preposition",
+   "explanation": "এইবাক্যে following দ্বারা Article +noun/gerund কে যুক্ত করা হয়েছে তাই এটা preposition .",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১২",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-bcs-1120-15",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "The word ‘Culinary- কিউলিনারি ’ is related to --",
+   "options": [
+    "printing",
+    "cooking",
+    "dress",
+    "musical instruments Note: Culinary (adj.) শব্দটি রান্নাঘর বা রান্না সম্বন্ধীয়; অর্থাৎ Culinary is related to cooking."
+   ],
+   "answer": "cooking",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১২",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-bcs-1120-16",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "The word ‘florid’ indicates-",
+   "options": [
+    "flour",
+    "foliage",
+    "floor",
+    "flower Note: florid- পুষ্পল, রক্তিমাভ; (এটি Flower সম্বন্ধীয় বিষয়কে নির্দেশ করে); আর a) flour- ময়দা, গমচূর্ণ বিশেষ; b) foliage- কোন গাছের পত্রসমষ্টি; c) floor- মেঝে, গৃহতল; বিসিএস পরীÿায় সাহিত্য অংশে ১০০% কমন Expert- English Literature পেতে পড়–ন-"
+   ],
+   "answer": "flower Note: florid- পুষ্পল, রক্তিমাভ; (এটি Flower সম্বন্ধীয় বিষয়কে নির্দেশ করে); আর a) flour- ময়দা, গমচূর্ণ বিশেষ; b) foliage- কোন গাছের পত্রসমষ্টি; c) floor- মেঝে, গৃহতল; বিসিএস পরীÿায় সাহিত্য অংশে ১০০% কমন Expert- English Literature পেতে পড়–ন-",
+   "explanation": "",
+   "source": "৩৯তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১২",
+   "confidence": "high",
+   "bcs": 39
+  },
+  {
+   "id": "expert-bcs-1121-01",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "Identify the determiner: ‘I have no news for you?",
+   "options": [
+    "have",
+    "news",
+    "no",
+    "for"
+   ],
+   "answer": "no",
+   "explanation": "উপরের বাক্যে News(noun) শব্দটিকে no দ্বারা modify করা হয়েছে। তাই এটি Determiner;",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৩",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-bcs-1121-02",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "‘A lost opportunity never returns.’ Here ‘lost’ is a-",
+   "options": [
+    "gerund",
+    "verbal noun",
+    "gerundial infinitive",
+    "participle"
+   ],
+   "answer": "participle",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1121-03",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Fill in the blank: As he was talking, he suddenly broke ---, saying ‘That’s a lie!’ ( যখন সে কথা বলছিলো সে হঠাৎ বলে উঠল ইহা মিথ্যা )",
+   "options": [
+    "off",
+    "in",
+    "down",
+    "into"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৩",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-bcs-1121-04",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "“Please write to me at the above address.” Here “above” is-",
+   "options": [
+    "noun",
+    "adverb",
+    "preposition",
+    "adjective"
+   ],
+   "answer": "adjective",
+   "explanation": "এখানে article(the) এবং noun(address) এর মাঝের above শব্দটি adjective এর ন্যায় বসেছে।",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৩",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-bcs-1121-05",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "In which sentence is the word “Past” used as a preposition.",
+   "options": [
+    "Writing letters is a think of the past.",
+    "I look back on the past without regret.",
+    "I called out to him as he ran past.",
+    "Tanina was a wonderful singer, but she’s past her prime."
+   ],
+   "answer": "Tanina was a wonderful singer, but she’s past her prime.",
+   "explanation": "১ম ও ২য় বাক্যে article (the) এর পর past শব্দটি noun । আর ৩য় বাক্যে main verb এর পর past শব্দটি adverb; এবং শেষ বাক্যটিতে “her prime” এই phrase টিকে যোগ করায় past শব্দটি preposition ।",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৩",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-bcs-1121-06",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "The word “sibling” means- 40 th BCS Preliminary (Special) [ ]",
+   "options": [
+    "a brother",
+    "a sister",
+    "a brother or sister",
+    "an infant"
+   ],
+   "answer": "a brother or sister",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৩",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-bcs-1121-07",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Which one of the following word is masculine?",
+   "options": [
+    "Mare ( ঘোটকী )",
+    "Lad (কিশোর/ বালক)",
+    "Pillow ( বালিশ )",
+    "Pony ( ছোট ঘোড়া ) Hints: Mare-Feminine G. ; Lad- Masculine G. ; Pillow- Neuter G.; Pony- Common G. ♣ Teacher ( Common G. ), Book (Neuter G.), Boy (Masculine G.), Madam (Feminine G.)"
+   ],
+   "answer": "Lad (কিশোর/ বালক)",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৩",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-bcs-1121-08",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Fill in the blank: You may go for a walk if you feel --- it.",
+   "options": [
+    "about",
+    "on",
+    "like",
+    "for"
+   ],
+   "answer": "like",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৩",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-bcs-1121-09",
+   "subject": "English Language & Literature",
+   "topic": "Voice",
+   "question": "Who is calling me? The best passive form is-",
+   "options": [
+    "By whom am I being called?",
+    "By whom am I called?",
+    "By whom I was called?",
+    "By whom I am called?"
+   ],
+   "answer": "By whom am I being called?",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৩",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-bcs-1121-10",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "The saying ‘enough is enough’ is used when you want ---.",
+   "options": [
+    "something to continue",
+    "something to stop",
+    "something to continue until it’s enough",
+    "to tell instructions are clear"
+   ],
+   "answer": "something to stop",
+   "explanation": "enough is enough এর অর্থ ইহাই যথেষ্ট অর্থাৎ পর্যাপ্ত হয়েছে এখন বন্ধ করতে হবে এরূপ -",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৩",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-bcs-1122-01",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "\"Give somebody a piece of your mind' means to-",
+   "options": [
+    "tell someone that you are very angry with them.",
+    "say exactly what you feel or think.",
+    "return or to help somebody return to a normal situation",
+    "give somebody mental peace."
+   ],
+   "answer": "tell someone that you are very angry with them.",
+   "explanation": "\"Give somebody a piece of your mind' এর অর্থ- কারো কাছে নিজের রাগের কথা প্রকাশ করা।",
+   "source": "৪১তম বিসিএস",
+   "bcs": 41,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1122-02",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "To win a prize is my ambition.’ The underlined part of the sentence is a/an- [দাগ দেওয়া: To win a prize]",
+   "options": [
+    "adjective phrase noun phrase",
+    "noun phrase",
+    "adverb phrase",
+    "conjunctional phrase"
+   ],
+   "answer": "noun phrase",
+   "explanation": "Subject এর অবস্থানে infinitive phrase কে noun phrase বলা যায়।",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৪",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-bcs-1122-03",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "Choose the word opposite in meaning to ‘terse':",
+   "options": [
+    "concise",
+    "detailed",
+    "expressive",
+    "descriptive"
+   ],
+   "answer": "descriptive",
+   "explanation": "‘terse'- অর্থ;- সংিÿপ্ত; descriptive- বর্ণনামূলক; detailed- পুঙ্খানুপুঙ্খ; expressive- স্পষ্টপূর্ণ ;",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৪",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-bcs-1122-04",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "What is the noun form of the word 'know?",
+   "options": [
+    "knowing",
+    "knowledge",
+    "knowledgeable",
+    "known"
+   ],
+   "answer": "knowledge",
+   "explanation": "",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৪",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-bcs-1122-05",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "'I shall help you provided you obey me.' Here the underlined word is a/an- [দাগ দেওয়া: provided]",
+   "options": [
+    "adverb",
+    "adjective",
+    "conjunction",
+    "verb"
+   ],
+   "answer": "conjunction",
+   "explanation": "যদি অর্থে provided শব্দটি একটি conjunction.",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৪",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-bcs-1122-06",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Identify the correct spelling:",
+   "options": [
+    "questionaire",
+    "questionoir",
+    "questionnaire.",
+    "questionair মনে রাখার কৌশল: question- nai-re; কোশ্চেন- নাই রে।"
+   ],
+   "answer": "questionnaire.",
+   "explanation": "",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৪",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-bcs-1122-07",
+   "subject": "English Language & Literature",
+   "topic": "Voice",
+   "question": "Find out the correct passive form of the sentence 'Who taught you French?",
+   "options": [
+    "By whom you were taught French?",
+    "By whom French was taught you?",
+    "French was taught you by whom?",
+    "By whom were you taught French?"
+   ],
+   "answer": "By whom were you taught French?",
+   "explanation": "Who যুক্ত বাক্যটি By whom দ্বারা passive হয়। active বাক্যে taught থেকে passive বাক্যে was/ (v2) were + sub + taught ….(?) চিহ্ন বসে। তাই উত্তর d. (v3)",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৪",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-bcs-1122-11",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Identify the word which is spelt incorrectly.",
+   "options": [
+    "consciencious",
+    "perseverance",
+    "convalescence",
+    "maintenance"
+   ],
+   "answer": "consciencious",
+   "explanation": "consciencious; Conscientious- বিবেকবান; আর perseverance- অধ্যাবসায়ী; convalescence- রোগমুক্তির পর স্বাস্থের ক্রমোন্নতি; maintenance- রÿণাবেÿণ;",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৪",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-bcs-1122-12",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Someone who is capricious is ---",
+   "options": [
+    "easily irritated",
+    "wise and willing to cooperate",
+    "exceedingly conceited and arrogant",
+    "know for sudden changes in attitude or behaviour Exam: যে ব্যক্তি changes সে পরিচিত তার আচরণ এবং দৃষ্টিভঙ্গি হঠাৎ পরিবর্তনের জন্য অর্থাৎ শূন্যস্থানের জন্য যথাযথ option হলো know for sudden changes in attitude or behaviour."
+   ],
+   "answer": "know for sudden changes in attitude or behaviour Exam: যে ব্যক্তি changes সে পরিচিত তার আচরণ এবং দৃষ্টিভঙ্গি হঠাৎ পরিবর্তনের জন্য অর্থাৎ শূন্যস্থানের জন্য যথাযথ option হলো know for sudden changes in attitude or behaviour.",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৪",
+   "confidence": "high",
+   "bcs": 40
+  },
+  {
+   "id": "expert-bcs-1123-08",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Select the correct comparative form of the sentence- \"",
+   "options": [
+    "string of pearls was not so bright as her teeth. Her teeth was more brighter than a string of pearls. A",
+    "Her teeth were brighter than a string of pearls.",
+    "A string of pearls was brighter than her teeth.",
+    "A string of pearls were very bright than her teeth."
+   ],
+   "answer": "Her teeth were brighter than a string of pearls.",
+   "explanation": "positive বাক্যে, so --- as থাকলে comparative degree তে as এর পরে sub+ verb+ comparative word + than + বাক্যের ১ম subj. বসে।",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৫",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-bcs-1123-09",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Identify the word that can be used as both singular and plural:",
+   "options": [
+    "wood",
+    "issue",
+    "fish",
+    "light"
+   ],
+   "answer": "fish",
+   "explanation": "Deer, peer, dozen, fish ইত্যাদির singular এবং plural একই রুপ।",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৫",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-bcs-1123-10",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "The old man was tired of walking. Here 'walking' is a/an-",
+   "options": [
+    "present participle",
+    "adjective",
+    "common noun",
+    "gerund"
+   ],
+   "answer": "gerund",
+   "explanation": "preposition এর পর ( verb + ing) যুক্ত শব্দটি gerund হয়।",
+   "source": "৪১তম বিসিএস",
+   "bcs": 41,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1123-11",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Which one is a correct sentence?",
+   "options": [
+    "The doctor found my pulse.",
+    "The doctor took my pulse.",
+    "The doctor examined my pulse.",
+    "The doctor saw my pulse."
+   ],
+   "answer": "The doctor took my pulse.",
+   "explanation": "doctor নারীর pulse দেখা অর্থে took verb ব্যবহার করা হয়।",
+   "source": "৪১তম বিসিএস",
+   "bcs": 41,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1123-12",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "‘Huffing and puffing, we arrived at the classroom door with only seven seconds to spare’. In this sentence the verb ‘arrived’ is-",
+   "options": [
+    "intransitive",
+    "transitive",
+    "causative",
+    "defective"
+   ],
+   "answer": "intransitive",
+   "explanation": "এখানে arrived শব্দটির পরে কোনো object উল্লেখ্য নেই, বিধায় এটি একটি intransitive verb.",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৫",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-bcs-1123-13",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "'I will not let you go’. In this sentence 'go' is a/an-",
+   "options": [
+    "infinitive",
+    "gerund",
+    "participle",
+    "verbal noun"
+   ],
+   "answer": "infinitive",
+   "explanation": "let+ object +to+ বসে। যেখানে to উহ্য থাকে। v1",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৫",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-bcs-1123-14",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "When Ushashi entered --- the room everybody stopped talking.",
+   "options": [
+    "into",
+    "in",
+    "to",
+    "no preposition required"
+   ],
+   "answer": "no preposition required",
+   "explanation": "স্ব-শরীরে রুমে প্রবেশ করা অর্থে entered এর সাথে preposition বসে না।",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৫",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-bcs-1123-15",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Which 'but' is a preposition?",
+   "options": [
+    "It is but right to admit our faults.",
+    "What can we do but sit and wait?",
+    "We tried hard, but did not succeed.",
+    "There is no one but likes him."
+   ],
+   "answer": "What can we do but sit and wait?",
+   "explanation": "১ম বাক্যে but একটি Adverb কারণ এটি পরের right (Adj) কে মডিফাই করেছে। ২য় বাক্যে ছাড়া অর্থে but একটি Preposition । এবং শেষ দুটি বাক্যে but হলো Conjunction ।",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৫",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-bcs-1123-16",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "One whose attitude is ‘eat, drink and be merry’ is-",
+   "options": [
+    "materialistic",
+    "epicurean",
+    "cynic",
+    "stoic"
+   ],
+   "answer": "epicurean",
+   "explanation": "যার উদ্দেশ্য শুধু খাওয়া, পান করা এবং আনন্দ উপভোগ করা তাকে ভোগবাদী বা epicurean বলা হয়।",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৫",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-bcs-1123-17",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "‘Call me if you have any problems regarding your work’. Here ‘regarding’ is a/an-",
+   "options": [
+    "gerund",
+    "apposition",
+    "preposition",
+    "conjunction"
+   ],
+   "answer": "preposition",
+   "explanation": "regarding’ শব্দটি দ্বারা পরবতীর্ শব্দের সাথে সর্ম্পক স্থাপন করা হয়েছে, বিধায় এটি একটি preposition.",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৫",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-bcs-1124-01",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Which word is correct?",
+   "options": [
+    "Furnitures",
+    "Informations",
+    "Scenaries",
+    "proceeds"
+   ],
+   "answer": "proceeds",
+   "explanation": "Proceeds ( noun )- অর্থ আয় বা লাভ বা ফলাফল। অন্য অপশনগুলো ভুল কারণ এগুলোর সাথে s যুক্ত যাবে না। নিয়ম: uncountable noun এর Plural করা যায় না।",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৬",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-bcs-1124-02",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Would you please find out Bangladesh -- the map?",
+   "options": [
+    "in",
+    "on",
+    "over",
+    "at"
+   ],
+   "answer": "on",
+   "explanation": "",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৬",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-bcs-1124-03",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "Identify the determiner in the sentence \"Bring me that book\"",
+   "options": [
+    "Bring",
+    "me",
+    "that",
+    "book"
+   ],
+   "answer": "that",
+   "explanation": "that দ্বারা book ( Noun ) শব্দটিকে নির্দেশ করেছে। তাই এটি একটি Determiner ;",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৬",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-bcs-1124-04",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "What is the function of a topic sentence?",
+   "options": [
+    "To introduce the topic",
+    "To analyses the topic",
+    "To present the main idea",
+    "To expand the idea"
+   ],
+   "answer": "To present the main idea",
+   "explanation": "",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৬",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-bcs-1124-05",
+   "subject": "English Language & Literature",
+   "topic": "Narration",
+   "question": "What is the indirect form of: He said, \"You had better see a doctor.”",
+   "options": [
+    "He advised him to see a doctor.",
+    "He advised that he should see a doctor.",
+    "He suggested that he seen a doctor.",
+    "He proposed to see a doctor."
+   ],
+   "answer": "He advised him to see a doctor.",
+   "explanation": "Affirmative ও Negative উভয় প্রকার Assertive বাক্যে You + had better/ should যুক্ত থাকলে তা দ্বারা উচিত/দরকার এরূপ অর্থ দিলে imperative বাক্যের নিয়মেই পরিবর্তন করা হয়। অর্থাৎ linker হিসেবে to/ not to বসে।  বিশেষ সতর্কতা: Tense ও person পরিবর্তন হয় না বরং you subject উঠে যায়।  RV অংশে say/said থেকে warned, advised হতে পারে। যেমন: He said to me, “You had better do the work” = He advised me to do the work.",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৬",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-bcs-1124-06",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Identity the word that remains the same in plural form. nd",
+   "options": [
+    "deer",
+    "horse",
+    "elephant",
+    "tiger"
+   ],
+   "answer": "deer",
+   "explanation": "Deer, peer, dozen, fish ইত্যাদির singular এবং plural একই রুপ।",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৬",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-bcs-1124-18",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "‘Come on, it’s time to go home’ Here ‘home’ is a/an-",
+   "options": [
+    "noun",
+    "verb",
+    "adjective",
+    "adverb"
+   ],
+   "answer": "adverb",
+   "explanation": "go verb কে where দ্বারা প্রশ্ন করে যে উত্তর পাওয়া সেটি adverb . বিধায় এটি একটি adverb.",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৬",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-bcs-1124-19",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Which one of the following is a common gender?",
+   "options": [
+    "king",
+    "sovereign",
+    "emperor",
+    "queen"
+   ],
+   "answer": "sovereign",
+   "explanation": "king( রাজা ) = Masculine; sovereign ( শাসক ) = Common; emperor ( সম্রাট ) = Masculine; queen ( রাণী ) = Feminine;",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৬",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-bcs-1124-20",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "‘Who’s that?’ In this sentence ‘that’ is a/an-",
+   "options": [
+    "pronoun",
+    "conjunction",
+    "adjective",
+    "adverb"
+   ],
+   "answer": "pronoun",
+   "explanation": "this, that, those এগুলো সাধারনত pronoun.",
+   "source": "৪১তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৬",
+   "confidence": "high",
+   "bcs": 41
+  },
+  {
+   "id": "expert-bcs-1125-07",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Liza had given me two -----.",
+   "options": [
+    "pair of jean",
+    "pairs of jean",
+    "pair of jeans",
+    "pairs of jeans"
+   ],
+   "answer": "pair of jeans",
+   "explanation": "Pair এর সাথে s যুক্ত হয় না কিন্তু jeans এর সাথে s বসে।",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৭",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-bcs-1125-08",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Complete the sentence. If I were you, I -- take the money.",
+   "options": [
+    "shall",
+    "will",
+    "would",
+    "may"
+   ],
+   "answer": "would",
+   "explanation": "2 nd Conditional Sentence এর নিয়মানুসারে কমার পরের অংশে subject + would/could/might বসে।",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৭",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-bcs-1125-09",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Fill in gap with correct form of verb: The police --- informed yesterday.",
+   "options": [
+    "is",
+    "are",
+    "was",
+    "were"
+   ],
+   "answer": "were",
+   "explanation": "Police শব্দটিকে plural বিবেচনা করা হয়। আবার বাক্যে yesterday আছে বিধায় উত্তর- d;",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৭",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-bcs-1125-10",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "\"Giving someone the cold shoulder\" means-",
+   "options": [
+    "To torture somebody",
+    "To harm somebody",
+    "To Appreciate somebody",
+    "To ignore somebody"
+   ],
+   "answer": "To ignore somebody",
+   "explanation": "cold shoulder অর্থ: কাউকে উপেÿা/অপছন্দ করা/ ignore / treat (sb) in an unfriendly way",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৭",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-bcs-1125-11",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Hasan has read most of the --- of Shakespeare.",
+   "options": [
+    "poem",
+    "play",
+    "drama",
+    "works"
+   ],
+   "answer": "works",
+   "explanation": "লেখকের সাহিত্যকর্ম বুঝাতে works বসে তাই উত্তর- d",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৭",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-bcs-1125-12",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Go and catch the falling star. Here the \"falling\" is-",
+   "options": [
+    "An adverb",
+    "A preposition",
+    "An adjective",
+    "A verb"
+   ],
+   "answer": "An adjective",
+   "explanation": "Article এবং noun এর মাঝে adjective বসে। সুতারাং falling এখানে Adj. হিসেবে কাজ করেছে।",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৭",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-bcs-1125-13",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Identify the correctly spelled one.",
+   "options": [
+    "Caesarin",
+    "Caesarean",
+    "Ciserian",
+    "Scissorian The word \"flying\" in the sentence \"Look at the flying bird\" is-"
+   ],
+   "answer": "Caesarean",
+   "explanation": "",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৭",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-bcs-1125-14",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "The word \"flying\" in the sentence \"Look at the flying bird\" is-",
+   "options": [
+    "gerund",
+    "participle",
+    "verbal noun",
+    "gerundial infinitive"
+   ],
+   "answer": "participle",
+   "explanation": "Article এবং noun এর মাঝে adjective বসে। সুতারাং flying এখানে Adj. হিসেবে কাজ করেছে। আর verb+ ing যুক্ত শব্দ adjective এর কাজ করলে তা participle/ present Participle",
+   "source": "৪২তম বিসিএস",
+   "bcs": 42,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1125-15",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "‘To doctor an animal’ means-",
+   "options": [
+    "To treat it",
+    "To sterilize it",
+    "to poison it",
+    "To cure it"
+   ],
+   "answer": "To sterilize it",
+   "explanation": "To doctor an animal- রোগাগ্রস্থকে সেবা দেওয়া/ To sterilize it",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৭",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-bcs-1125-16",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "What is the meaning of \"musk\"?",
+   "options": [
+    "A form of drama",
+    "face cover",
+    "a substance used in making perfume",
+    "a disguise"
+   ],
+   "answer": "a substance used in making perfume",
+   "explanation": "musk = সুগন্ধি ˆতরীতে ব্যবহৃত পদার্থ বিসিএস পরীÿায় সাহিত্য অংশে ১০০% কমন পেতে পড়–ন- Expert- English Literature Go- Index",
+   "source": "৪২তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৭",
+   "confidence": "high",
+   "bcs": 42
+  },
+  {
+   "id": "expert-bcs-1126-01",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "The herd of cattle is passing. Here ‘herd’ is a/an-",
+   "options": [
+    "adverb",
+    "adjective",
+    "collective",
+    "Abstract"
+   ],
+   "answer": "collective",
+   "explanation": "যে সকল Noun দ্বারা সমজাতীয় ব্যক্তি, বস্তু বা প্রাণীর সমষ্টিকে বোঝায় তাদেরকে collective noun বলে। Herd অর্থ- (পাল, যুথ) শব্দটি সমষ্টিবাচক noun নির্দেশ করায় এটি collective noun. কমনের প্রমাণ: Expert Job English- 2021 Edition; Page-32, MCQ-8",
+   "source": "৪৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৮",
+   "confidence": "high",
+   "bcs": 43
+  },
+  {
+   "id": "expert-bcs-1126-02",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Words inscribed on a tomb is an-",
+   "options": [
+    "epitome",
+    "epithet",
+    "episode",
+    "epitaph"
+   ],
+   "answer": "epitaph",
+   "explanation": "সমাধির গায়ে খোদায় করে লেখা মৃতব্যক্তি সম্পর্কিত স্মৃতিমূলক কথাকে বলা হয় epitaph ( সমাধিলিপি); epitome ( সংিÿপ্তসার); epithet ( উপাধি); episode ( উপাখ্যান); কমনের প্রমাণ: Expert Job English- 2021 Edition; Page-1031, MCQ-21",
+   "source": "৪৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৮",
+   "confidence": "high",
+   "bcs": 43
+  },
+  {
+   "id": "expert-bcs-1126-03",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "What is the adjective form of the word ‘people’?",
+   "options": [
+    "populous",
+    "popular",
+    "popularity",
+    "popularize কমনের প্রমাণ: Expert Job English- 2021 Edition; Page-415, MCQ-157"
+   ],
+   "answer": "populous",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৮",
+   "confidence": "high",
+   "bcs": 43
+  },
+  {
+   "id": "expert-bcs-1126-04",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Fill in the blank: ‘She went to new market ---.’",
+   "options": [
+    "on foot",
+    "on feet",
+    "by foot",
+    "by walking"
+   ],
+   "answer": "on foot",
+   "explanation": "পায়ে হেঁটে গমন করা, অর্থে- on foot; phrase টি ব্যবহৃত হয়। বাক্যের বাংলা: সে পায়ে হেঁটে নিউমার্কেটে গিয়েছিলো। কমনের প্রমাণ: Expert Job English- 2021 Edition; Page-353, MCQ-752/753, on এর ব্যবহার থেকে কমন।",
+   "source": "৪৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৮",
+   "confidence": "high",
+   "bcs": 43
+  },
+  {
+   "id": "expert-bcs-1126-05",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "What is the noun form of the word 'laugh'?",
+   "options": [
+    "laughing",
+    "laughable",
+    "laughter",
+    "laughingly"
+   ],
+   "answer": "laughter",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৮",
+   "confidence": "high",
+   "bcs": 43
+  },
+  {
+   "id": "expert-bcs-1126-06",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "The phrase ‘sine die’ means-",
+   "options": [
+    "half-heartedly",
+    "doubtfully",
+    "fixed",
+    "uncertain"
+   ],
+   "answer": "uncertain",
+   "explanation": "sine die ( অনির্দিষ্টকালের জন্য) Latin phrase- টির অর্থ- Uncertain ( অনিশ্চিত) । Half- heartedly- আগ্রহীনভাবে, doubtfully ( সন্দেহের চোখে); fixed- নির্ধারিত। কমনের প্রমাণ: Expert Job English- 2021 Edition; Page-962, MCQ-486",
+   "source": "৪৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৮",
+   "confidence": "high",
+   "bcs": 43
+  },
+  {
+   "id": "expert-bcs-1126-07",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "The correct synonym for the word ‘Magnanimous’",
+   "options": [
+    "unkind",
+    "generous",
+    "revengeful",
+    "friendly"
+   ],
+   "answer": "generous",
+   "explanation": "Magnanimous ( উদার/মহানুভব); এর synonym হলো generous- (উদার); unkind- ( নির্দয়); revengeful- ( প্রতিশোধ পরায়ন); friendly- ( বন্ধুসুলভ)। কমনের প্রমাণ: Expert Job English- 2021 Edition; Page-840, MCQ-511",
+   "source": "৪৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৮",
+   "confidence": "high",
+   "bcs": 43
+  },
+  {
+   "id": "expert-bcs-1126-08",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "The antonym for the word ‘Deformation’? ( বিভক্ত )",
+   "options": [
+    "distortion",
+    "contortion",
+    "wholeness( সমগ্রতা )",
+    "disfigurement"
+   ],
+   "answer": "wholeness( সমগ্রতা )",
+   "explanation": "‘Deformation’- এর অর্থ (বিকৃতিকরণ); এর antonym:- wholeness ( সমগ্রতা );",
+   "source": "৪৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৮",
+   "confidence": "high",
+   "bcs": 43
+  },
+  {
+   "id": "expert-bcs-1127-09",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verb",
+   "question": "Choose the right form of verb: It is high time we (act) on the matter.",
+   "options": [
+    "are acting",
+    "acted",
+    "have acted",
+    "could act"
+   ],
+   "answer": "acted",
+   "explanation": "It is time/ It is high time- যুক্ত sentence এর গঠন; It is high time + Sub + verb এর past form + বাকী অংশ। সুতারাং act এর past form, acted বসবে। কমনের প্রমাণ: Expert Job English- 2021 Edition; Page-571, Table Rules থেকে কমন।",
+   "source": "৪৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৯",
+   "confidence": "high",
+   "bcs": 43
+  },
+  {
+   "id": "expert-bcs-1127-10",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Change the voice ‘Nobody trusts a traitor.’",
+   "options": [
+    "A traitor is trusted.",
+    "A traitor should not be trusted.",
+    "Everybody hates a traitor.",
+    "A traitor is not trusted by anybody."
+   ],
+   "answer": "A traitor is not trusted by anybody.",
+   "explanation": "Nobody- যুক্ত pre. Ind. Tense থাকা অবস্থায় active voice থেকে passive voice করার সময়, object কে Subj.+ am/is/are+ not + verb এর past participle form + by + anybody, সুতারাং বাক্যটির passive form হলো A traitor is not trusted by anybody. কমনের প্রমাণ: Expert Job English-2021 Edition, Page-608, Table Rules থেকে কমন।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "expert-bcs-1127-11",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Identify the correct sentence:",
+   "options": [
+    "The girl burst out tears.",
+    "The girl burst into tears.",
+    "The girl burst with tears.",
+    "The girl bursted out tears."
+   ],
+   "answer": "The girl burst into tears.",
+   "explanation": "burst into tears- idiom টির অর্থ হলো ; কান্নায় ভেঙ্গে পড়া; The girl burst into tears- এই বাক্যের বাংলা অর্থ: মেয়েটি কান্নায় ভেঙ্গে পড়ল। কমনের প্রমাণ: Expert Job English- 2021 Edition; Page-160, Table Serial-136",
+   "source": "৪৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৯",
+   "confidence": "high",
+   "bcs": 43
+  },
+  {
+   "id": "expert-bcs-1127-12",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "The phrase ‘dog days’ means-",
+   "options": [
+    "hot weather",
+    "Cold shower",
+    "rain-soaked streets",
+    "ice storm"
+   ],
+   "answer": "hot weather",
+   "explanation": "dog days- ( গরমের দিন) idiom টির অর্থ হলো - hot weather যার অর্থ: (গরম আবহাওয়া)। কমনের প্রমাণ: Expert Job English- 21 Edition; Page-924, MCQ-22",
+   "source": "৪৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৯",
+   "confidence": "high",
+   "bcs": 43
+  },
+  {
+   "id": "expert-bcs-1127-13",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Which gender is the word ‘orphan’?",
+   "options": [
+    "neuter",
+    "feminine",
+    "common",
+    "masculine"
+   ],
+   "answer": "common",
+   "explanation": "যে Noun দ্বারা পুরুষবাচক এবং স্ত্রীবাচক উভয়ই বোঝায় তাকে common gender বলে। Orphan শব্দটি দ্বারা অনাথ/অনাথা উভয়কেই বোঝায়। তাই orphan শব্দটি common gender. কমনের প্রমাণ: Expert Job English- 2021 Edition; Page-91, Table এর ৩ নং সংজ্ঞা থেকে কমন।",
+   "source": "৪৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৯",
+   "confidence": "high",
+   "bcs": 43
+  },
+  {
+   "id": "expert-bcs-1127-14",
+   "subject": "English Language & Literature",
+   "topic": "Parts of Speech",
+   "question": "‘He contemplated marrying his cousin.’ Here ‘marrying’ is a/an-",
+   "options": [
+    "present participle",
+    "gerund",
+    "verb",
+    "infinitive"
+   ],
+   "answer": "gerund",
+   "explanation": "verb এর সাথে ing যুক্ত হয়ে যে word একই সাথে verb এবং noun এর কাজ কেও তাকে gerund বলে। marrying শব্দটি প্রদত্ত বাক্যের verb ‘Contemplate’ এর object রুপে অবস্থান করেছে বলে এটি gerund হিসেবে গণ্য হবে। কেননা object এবং subject স্থানীয় শব্দটি noun হয়ে থাকে। কমনের প্রমাণ: Expert Job English- 2021 Edition; Page-134, Table Rules এর চেনার উপায় ও অবস্থান-২ থেকে কমন।",
+   "source": "৪৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৯",
+   "confidence": "high",
+   "bcs": 43
+  },
+  {
+   "id": "expert-bcs-1127-15",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Identify the word which is spelt incorrectly:",
+   "options": [
+    "fluctuation",
+    "remission",
+    "ocassion",
+    "decision কমনের প্রমাণ: Expert Job English- 2021 Edition; Page-1014, Table Serial-539."
+   ],
+   "answer": "ocassion",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৯",
+   "confidence": "high",
+   "bcs": 43
+  },
+  {
+   "id": "expert-bcs-1127-16",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "The word ‘to genuflect’ means-( হাটু বাকানো )",
+   "options": [
+    "to be genuine",
+    "to reflect",
+    "to bend the knee",
+    "to be flexible"
+   ],
+   "answer": "to bend the knee",
+   "explanation": "‘to genuflect’ নতজানু হওয়া অর্থে to bend the knee হয়। Expert- Job English, Page no. ~ 1119 ~ 01740-073569",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১১৯",
+   "confidence": "high"
+  }
+ ]
+}

@@ -159,6 +159,7 @@ object ContentParser {
             schema.startsWith("bcs-content") -> parseContent(listIdFor(fileName), json.decodeFromJsonElement(ContentJson.serializer(), obj), subjectIdByName)
             schema.startsWith("bcs-routine") -> runCatching { ParsedFile.Routine(text, RoutineDoc.parse(text)) }
                 .getOrElse { ParsedFile.Unsupported("রুটিন ফাইল পড়া যায়নি: ${it.message?.take(120)}") }
+            schema.startsWith("bcs-toc") -> ParsedFile.Content() // a book's table of contents: ingestion bookkeeping only
             schema.startsWith("bcs-backup") -> ParsedFile.Unsupported("এটি ব্যাকআপ ফাইল — সেটিংস → রিস্টোর ব্যবহার করুন")
             listOf("questions", "mistakes", "items").any { k -> isMistakeArray(obj[k]) } ->
                 mistakes(listOf("questions", "mistakes", "items").firstNotNullOf { k -> obj[k]?.takeIf(::isMistakeArray) } as JsonArray)
