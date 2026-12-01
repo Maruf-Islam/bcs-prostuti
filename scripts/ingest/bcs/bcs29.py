@@ -41,4 +41,25 @@ Q += [
  (26, E, "Idioms & Phrases", "They travelled to Savar —", ["on foot", "by walking", "on their feet", "by foot"], "ক", ""),
  (27, E, "Narration", "He said that he — be unable come.", ["will", "shall", "should", "would"], "ঘ", ""),
 ]
-# RESUME: Q28 onward — next page to read: 177
+LOW[42] = (B, "প্রতিষ্ঠান ও সংস্থা", "বাংলাদেশে কয়টি সরকারি বিশ্ববিদ্যালয় রয়েছে?", ["১৪টি", "২৪টি", "৩৪টি", "৫০টি"], "খ", "",
+           "বইয়ের উত্তর 'Note': বর্তমানে একাডেমিক কার্যক্রম চলছে এমন সরকারি বিশ্ববিদ্যালয় ৪৫টি — প্রশ্নটি সময়নির্ভর; পরীক্ষার সময় (২০০৯) প্রচলিত উত্তর ২৪ টি (খ) বসানো হয়েছে। অপশন ক ও গ জলছাপে আংশিক ঢাকা। যাচাই করুন।")
+LOW[44] = (B, "স্থানীয় সরকার ও প্রশাসন", "বাংলাদেশের ক্ষুদ্রতম ইউনিয়ন পরিষদ কোনটি?", ["সেন্টমার্টিন", "সাতগ্রাম", "মুজিবনগর", "চৌদ্দগ্রাম"], "ক", "",
+           "বইয়ের উত্তর 'ক', কিন্তু বইয়ের ব্যাখ্যাতেই বলা: আদমশুমারি ২০১১ অনুযায়ী ক্ষুদ্রতম ইউনিয়ন ভোলার দৌলতখানের হাজীপুর — অপশনে নেই। যাচাই করুন।")
+Q += [
+ (28, E, "Subject-Verb Agreement", "Neither Rini nor Simi — qualified for the job.", ["are", "is", "were", "had"], "খ", ""),
+ (29, E, "Narration", "He said that he — the previous day.", ["has come", "had come", "came", "arrived"], "খ", ""),
+ (30, E, "Verb", "He watched the boat — down the river.", ["to float", "floating", "was floating", "had floated"], "খ", ""),
+ (31, MN, "অ্যানালজি", "'Sky' is to 'bird' as 'water' is to—", ["feather", "fish", "boat", "lotus"], "খ", ""),
+ (32, MN, "অ্যানালজি", "'Good' is to 'bad' as 'white' is to—", ["dark", "black", "grey", "ebony"], "খ", ""),
+ (33, MN, "অ্যানালজি", "'Botany' is to 'plants' as 'Zoology' is to—", ["flowers", "trees", "dear", "animals"], "ঘ", ""),
+ (34, E, "Idioms & Phrases", "The bad news struck him like a bolt from the—", ["sky", "heavens", "firmament", "blue"], "ঘ", ""),
+ (35, E, "Vocabulary", "When one is 'pragmatic' he is being —", ["wasteful", "productive", "practical", "fussy"], "গ", ""),
+ (36, E, EL, "\"Into the — of death rode the six hundred\".", ["city", "tunnel", "road", "valley"], "ঘ", "", "Tennyson, 'The Charge of the Light Brigade'।"),
+ (37, E, EL, "\"To be or not to be, that is the —.\"", ["meaning", "question", "answer", "issue"], "খ", ""),
+ (38, E, EL, "\"I have a — that one day this nation will live out the true meaning of its creed that all men are created equal.\"", ["desire", "hope", "dream", "wish"], "গ", "", "Martin Luther King (২৮ আগস্ট ১৯৬৩)।"),
+ (39, E, EL, "Who wrote the two famous novels, 'David Copperfield' and 'The Tale of two Cities'?", ["Thomas Hardy", "Jane Austen", "George Eliot", "Charles Dickens"], "ঘ", ""),
+ (40, E, EL, "Who wrote the plays, 'The Tempest' and 'The Mid Summer Night's Dream'?", ["Ben Johnson", "Christopher Marlowe", "John Dryden", "William Shakespeare"], "ঘ", ""),
+ (41, B, "প্রতিষ্ঠান ও সংস্থা", "ঢাকা বিশ্ববিদ্যালয় কত সালে প্রতিষ্ঠিত হয়েছে?", ["১৯১১ সালে", "১৯২১ সালে", "১৯৩১ সালে", "১৯৪১ সালে"], "খ", ""),
+ (43, B, "ব্রিটিশ আমল ও স্বাধীনতা আন্দোলন", "বঙ্গভঙ্গের সময় ভারতের গভর্নর জেনারেল কে ছিলেন?", ["লর্ড কার্জন", "লর্ড ওয়েলেসলি", "লর্ড ডালহৌসি", "লর্ড মাউন্টব্যাটেন"], "ক", ""),
+]
+# RESUME: Q45 onward — next page to read: 179
