@@ -1,0 +1,3606 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "bcs26",
+ "questions": [
+  {
+   "id": "bcs26-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "Ballad কি?",
+   "options": [
+    "লোকগীতি",
+    "লোকগাথা",
+    "গীতিকা",
+    "গাথা"
+   ],
+   "answer": "গীতিকা",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "'শাহনামা' মৌলিক গ্রন্থটি কার?",
+   "options": [
+    "মালিক জয়সী",
+    "ফেরদৌসী",
+    "সৈয়দ হামজা",
+    "কাজী দৌলত উজির বাহরাম খাঁ"
+   ],
+   "answer": "ফেরদৌসী",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "ড. মুহম্মদ শহীদুল্লাহর বাংলা সাহিত্যের ইতিহাস গ্রন্থের নাম—",
+   "options": [
+    "বঙ্গভাষা ও সাহিত্য",
+    "বাংলা সাহিত্যের কথা",
+    "বাঙ্গালা সাহিত্যের ইতিহাস",
+    "বাংলা সাহিত্যের ইতিবৃত্ত"
+   ],
+   "answer": "বাংলা সাহিত্যের কথা",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের উৎস",
+   "question": "'চৌ-হদ্দি' শব্দটি কোন কোন ভাষার শব্দ মিলে হয়েছে?",
+   "options": [
+    "বাংলা + ফারসি",
+    "সংস্কৃত + ফারসি",
+    "ফারসি + আরবি",
+    "সংস্কৃত + আরবি"
+   ],
+   "answer": "ফারসি + আরবি",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "'রূপ লাগি আঁখি ঝুরে গুণে মন ভোর' কার রচনা?",
+   "options": [
+    "চণ্ডিদাস",
+    "জ্ঞানদাস",
+    "বিদ্যাপতি",
+    "লোচনদাস"
+   ],
+   "answer": "জ্ঞানদাস",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'সাজাহান' নাটকের প্রথম রচয়িতা কে?",
+   "options": [
+    "ক্ষীরোদপ্রসাদ বিদ্যাবিনোদ",
+    "তুলসী লাহিড়ি",
+    "দ্বিজেন্দ্রলাল রায়",
+    "বলাইচাঁদ মুখোপাধ্যায়"
+   ],
+   "answer": "দ্বিজেন্দ্রলাল রায়",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'নেমেসিস' নাটকে নূরুল মোমেন কোন বিষয়কে তুলে ধরেছেন?",
+   "options": [
+    "দ্বিতীয় বিশ্বযুদ্ধ",
+    "উনপঞ্চাশের মন্বন্তর",
+    "বায়ান্নর ভাষা আন্দোলন",
+    "একাত্তরের মুক্তিযুদ্ধ"
+   ],
+   "answer": "উনপঞ্চাশের মন্বন্তর",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "ভারতচন্দ্র রায়গুণাকর কোন রাজসভার কবি?",
+   "options": [
+    "আরাকান রাজসভা",
+    "কৃষ্ণনগর রাজসভা",
+    "রাজা গণেশের রাজসভা",
+    "লক্ষ্মণ সেনের রাজসভা"
+   ],
+   "answer": "কৃষ্ণনগর রাজসভা",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "ধাতু",
+   "question": "'যা কিছু হারায় গিন্নী বলেন, কেষ্টা বেটাই চোর' — এখানে 'হারায়' কোন ধাতু?",
+   "options": [
+    "প্রযোজ্য ধাতু",
+    "ভাববাচ্যের ধাতু",
+    "সংযোগমূলক ধাতু",
+    "নাম ধাতু"
+   ],
+   "answer": "প্রযোজ্য ধাতু",
+   "explanation": "বইয়ের উত্তর-কী ফাঁকা; ব্যাখ্যায় বলা 'সঠিক হবে প্রযোজক ধাতু' — অপশন ক-তে 'প্রযোজ্য' ছাপা। অপশন সংশোধন করুন।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs26-010",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: লোকসাহিত্য",
+   "question": "'মহুয়া' পালাটির রচয়িতা—",
+   "options": [
+    "দ্বিজ কানাই",
+    "মনসুর বয়াতী",
+    "নয়নচাঁদ ঘোষ",
+    "দ্বিজ ঈশান"
+   ],
+   "answer": "দ্বিজ কানাই",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-011",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "ফোর্ট উইলিয়াম কলেজে বাংলা বিভাগ খোলা হয়—",
+   "options": [
+    "১৮০০ সালে",
+    "১৮০১ সালে",
+    "১৮০২ সালে",
+    "১৮০৪ সালে"
+   ],
+   "answer": "১৮০১ সালে",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-012",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "কে সর্বপ্রথম বাংলা টাইপ সহযোগে বাংলা ব্যাকরণ মুদ্রণ করেন?",
+   "options": [
+    "স্যার উইলিয়াম জোনস্‌",
+    "স্যার উইলিয়াম ক্যারী",
+    "রাজীব লোচন মুখোপাধ্যায়",
+    "ব্রাসি হ্যালহেড"
+   ],
+   "answer": "ব্রাসি হ্যালহেড",
+   "explanation": "'A Grammar of the Bengal Language' (১৭৭৮)।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-013",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: সাময়িকপত্র",
+   "question": "'তত্ত্ববোধিনী' পত্রিকার সম্পাদক ছিলেন—",
+   "options": [
+    "ঈশ্বরচন্দ্র গুপ্ত",
+    "অক্ষয়কুমার দত্ত",
+    "প্যারিচাঁদ মিত্র",
+    "বঙ্কিমচন্দ্র চট্টোপাধ্যায়"
+   ],
+   "answer": "অক্ষয়কুমার দত্ত",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-014",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "কোনটি দীনবন্ধু মিত্রের রচনা?",
+   "options": [
+    "কমলে কামিনী",
+    "চক্ষুদান",
+    "বিধবা বিবাহ",
+    "ভদ্রার্জুন"
+   ],
+   "answer": "কমলে কামিনী",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-015",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "কোন গ্রন্থটি মহাকাব্য?",
+   "options": [
+    "অবকাশ রঞ্জিনী",
+    "বৃত্রসংহার",
+    "বিরহ বিলাপ",
+    "বীরাঙ্গনা কাব্য"
+   ],
+   "answer": "বৃত্রসংহার",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-016",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'বত্রিশ সিংহাসন' কার রচনা?",
+   "options": [
+    "মৃত্যুঞ্জয় বিদ্যালঙ্কার",
+    "রামরাম বসু",
+    "বিদ্যাসাগর",
+    "রাজীব লোচন মুখোপাধ্যায়"
+   ],
+   "answer": "মৃত্যুঞ্জয় বিদ্যালঙ্কার",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-017",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'ঠকচাচা' চরিত্রটি কোন উপন্যাসে?",
+   "options": [
+    "হুতোম প্যাঁচার নক্সা",
+    "আলালের ঘরের দুলাল",
+    "সধবার একাদশী",
+    "বুড়ো শালিকের ঘাড়ে রোঁ"
+   ],
+   "answer": "আলালের ঘরের দুলাল",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-018",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'উদাসীন পথিকের মনের কথা' কোন জাতীয় রচনা?",
+   "options": [
+    "নাটক",
+    "কাব্য",
+    "আত্মজৈবনিক উপন্যাস",
+    "গীতি কবিতার সংকলন"
+   ],
+   "answer": "আত্মজৈবনিক উপন্যাস",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-019",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'তাজকেরাতুল আওলিয়া' অবলম্বনে 'তাপসমালা' কে রচনা করেন?",
+   "options": [
+    "মুন্সী আব্দুল লতিফ",
+    "কাজী আকরাম হোসেন",
+    "গিরিশচন্দ্র সেন",
+    "শেখ আব্দুল জব্বার"
+   ],
+   "answer": "গিরিশচন্দ্র সেন",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-020",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "কোন নাটকটি সেলিম আল দীনের?",
+   "options": [
+    "মুনতাসীর ফ্যান্টাসী",
+    "পায়ের আওয়াজ পাওয়া যায়",
+    "কবর",
+    "বহুব্রীহি"
+   ],
+   "answer": "মুনতাসীর ফ্যান্টাসী",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-021",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "আন্তর্জাতিক মাতৃভাষা দিবস কোন সালে স্বীকৃত হয়?",
+   "options": [
+    "১৯৯৮",
+    "১৯৯৯",
+    "২০০০",
+    "২০০১"
+   ],
+   "answer": "১৯৯৯",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-022",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "বাংলা একাডেমি কোন সালে প্রতিষ্ঠিত হয়?",
+   "options": [
+    "১৯৫৪ সালে",
+    "১৯৫৫ সালে",
+    "১৯৫৬ সালে",
+    "১৯৫৭ সালে"
+   ],
+   "answer": "১৯৫৫ সালে",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-023",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: কাজী নজরুল ইসলাম",
+   "question": "'দারিদ্র্য' কবিতাটি নজরুল ইসলামের কোন কাব্যের অন্তর্ভুক্ত?",
+   "options": [
+    "সাম্যবাদী",
+    "বিষের বাঁশী",
+    "সিন্ধু হিন্দোল",
+    "নতুন চাঁদ"
+   ],
+   "answer": "সিন্ধু হিন্দোল",
+   "explanation": "বইয়ের উত্তর-কী 'ক' (সাম্যবাদী), কিন্তু বইয়ের ব্যাখ্যাতেই 'সিন্ধু-হিন্দোল' (১৯২৭) — সুপরিচিত তথ্য অনুযায়ী 'গ' বসানো হয়েছে। যাচাই করুন।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs26-024",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের উৎস",
+   "question": "কোন শব্দটি ফারসি?",
+   "options": [
+    "মুসাফির",
+    "তকদির",
+    "পেরেশান",
+    "মজলুম"
+   ],
+   "answer": "পেরেশান",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-025",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "উপসর্গ",
+   "question": "উপসর্গ কোনটি?",
+   "options": [
+    "অতি",
+    "থেকে",
+    "চেয়ে",
+    "দ্বারা"
+   ],
+   "answer": "অতি",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-026",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের উৎস",
+   "question": "দাপ্তরিক কোন শব্দটি ইংরেজি ভাষা থেকে আগত?",
+   "options": [
+    "আইন",
+    "দাখিল",
+    "এজেন্ট",
+    "মুচলেকা"
+   ],
+   "answer": "এজেন্ট",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-027",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'নেমেসিস' কোন জাতীয় রচনা?",
+   "options": [
+    "কাব্য",
+    "নাটক",
+    "উপন্যাস",
+    "গীতি কবিতা"
+   ],
+   "answer": "নাটক",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-028",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: রবীন্দ্রনাথ ঠাকুর",
+   "question": "'তোমার সৃষ্টির পথ রেখেছ আকীর্ণ করি'— রবীন্দ্রনাথের কোন কাব্যের কবিতা?",
+   "options": [
+    "পূরবী",
+    "শেষলেখা",
+    "আকাশ প্রদীপ",
+    "সেঁজুতি"
+   ],
+   "answer": "শেষলেখা",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-029",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'জয়গুন' কোন উপন্যাসের চরিত্র?",
+   "options": [
+    "জননী",
+    "সূর্য-দীঘল বাড়ী",
+    "সারেং বৌ",
+    "হাজার বছর ধরে"
+   ],
+   "answer": "সূর্য-দীঘল বাড়ী",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-030",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমাস",
+   "question": "'নবান্ন' শব্দটি কোন প্রক্রিয়ায় গঠিত?",
+   "options": [
+    "সমাস",
+    "সন্ধি",
+    "প্রত্যয়",
+    "উপসর্গ"
+   ],
+   "answer": "সমাস",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-031",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের অর্থ",
+   "question": "কোনটির অর্থ পক্ক অর্থে প্রকাশ পায়?",
+   "options": [
+    "পাকা বাড়ি",
+    "পাকা রং",
+    "পাকা কাজ",
+    "পাকা আম"
+   ],
+   "answer": "পাকা আম",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-032",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'পাখি সব করে রব রাতি পোহাইল'— পঙ্‌ক্তির রচয়িতা কে?",
+   "options": [
+    "মদনমোহন তর্কালংকার",
+    "রামনারায়ণ তর্করত্ন",
+    "বিহারীলাল চক্রবর্তী",
+    "কৃষ্ণচন্দ্র মজুমদার"
+   ],
+   "answer": "মদনমোহন তর্কালংকার",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-033",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: ছদ্মনাম ও উপাধি",
+   "question": "'বনফুল' কার ছদ্মনাম?",
+   "options": [
+    "প্রমথ চৌধুরী",
+    "বলাইচাঁদ মুখোপাধ্যায়",
+    "যতীন্দ্রমোহন বাগচী",
+    "মোহিতলাল মজুমদার"
+   ],
+   "answer": "বলাইচাঁদ মুখোপাধ্যায়",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-034",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: কাজী নজরুল ইসলাম",
+   "question": "কাজী নজরুল ইসলামের উপন্যাস কোনটি?",
+   "options": [
+    "মৃত্যুক্ষুধা",
+    "আলেয়া",
+    "ঝিলিমিলি",
+    "মধুমালা"
+   ],
+   "answer": "মৃত্যুক্ষুধা",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-035",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাক্য",
+   "question": "'যে-ই তার দর্শন পেলাম, সে-ই আমরা প্রস্থান করলাম।' — এটি কোন জাতীয় বাক্য?",
+   "options": [
+    "সরল বাক্য",
+    "যৌগিক বাক্য",
+    "মৌলিক বাক্য",
+    "মিশ্র বাক্য"
+   ],
+   "answer": "মিশ্র বাক্য",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-036",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমাস",
+   "question": "'লাঠালাঠি' — এটি কোন সমাস?",
+   "options": [
+    "প্রাদি সমাস",
+    "ব্যতিহার বহুব্রীহি সমাস",
+    "তৎপুরুষ সমাস",
+    "কর্মধারয় সমাস"
+   ],
+   "answer": "ব্যতিহার বহুব্রীহি সমাস",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-037",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: রবীন্দ্রনাথ ঠাকুর",
+   "question": "'ভানুসিংহ ঠাকুরের পদাবলী'— এর রচয়িতা কে?",
+   "options": [
+    "ভানু বন্দ্যোপাধ্যায়",
+    "চণ্ডীদাস",
+    "রবীন্দ্রনাথ ঠাকুর",
+    "ভারতচন্দ্র চট্টোপাধ্যায়"
+   ],
+   "answer": "রবীন্দ্রনাথ ঠাকুর",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-038",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "উপসর্গ",
+   "question": "প্র, পরা, অপ—",
+   "options": [
+    "বাংলা উপসর্গ",
+    "সংস্কৃত উপসর্গ",
+    "বিদেশী উপসর্গ",
+    "উপসর্গ স্থানীয় অব্যয়"
+   ],
+   "answer": "সংস্কৃত উপসর্গ",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-039",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বচন",
+   "question": "টা, টি, খানা ইত্যাদি—",
+   "options": [
+    "পদাশ্রিত নির্দেশক",
+    "প্রকৃতি",
+    "বিভক্তি",
+    "উপসর্গ"
+   ],
+   "answer": "পদাশ্রিত নির্দেশক",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-040",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: কাজী নজরুল ইসলাম",
+   "question": "কাজী নজরুল ইসলাম কোন কবিতা রচনার জন্য কারাবরণ করেন?",
+   "options": [
+    "বিদ্রোহী",
+    "প্রলয়োল্লাস",
+    "আনন্দময়ীর আগমনে",
+    "নারী"
+   ],
+   "answer": "আনন্দময়ীর আগমনে",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-041",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "Everybody have gone there.",
+    "Everybody are gone there.",
+    "Everybody has gone there.",
+    "Everybody has went there."
+   ],
+   "answer": "Everybody has gone there.",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-042",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "The train is running in time.",
+    "The train is running on time.",
+    "The train is running with time.",
+    "The train is running to time."
+   ],
+   "answer": "The train is running on time.",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-043",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Choose the correct preposition. My brother has no interest — music.",
+   "options": [
+    "for",
+    "in",
+    "with",
+    "at"
+   ],
+   "answer": "in",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-044",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verb",
+   "question": "Fill in the blank with right option. I am looking forward — you.",
+   "options": [
+    "to seeing",
+    "seeing",
+    "to see",
+    "to have seen"
+   ],
+   "answer": "to seeing",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-045",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Choose the correct form (passive) of— 'Who will do the work?'",
+   "options": [
+    "Who will be done the work?",
+    "Who will done the work?",
+    "By whom will the work be done?",
+    "Whom will the work be done?"
+   ],
+   "answer": "By whom will the work be done?",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-046",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Choose the correct sentence.",
+   "options": [
+    "I have looked for a good doctor before I met you.",
+    "I had looked for a good doctor before I met you.",
+    "I looked for a good doctor before I had met you.",
+    "I am looking for a good doctor before meeting you."
+   ],
+   "answer": "I had looked for a good doctor before I met you.",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-047",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Fill in the blank with correct preposition. He is devoid — commonsense.",
+   "options": [
+    "of",
+    "from",
+    "introduction",
+    "at"
+   ],
+   "answer": "of",
+   "explanation": "অপশন গ বইয়ে 'introduction' ছাপা।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-048",
+   "subject": "English Language & Literature",
+   "topic": "Conjunctions",
+   "question": "Select the right word. He ran fast lest he — miss the train.",
+   "options": [
+    "can",
+    "should",
+    "could",
+    "has"
+   ],
+   "answer": "should",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-049",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "The Arabian Nights — still a great favourite.",
+   "options": [
+    "has",
+    "are",
+    "is",
+    "were"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-050",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Choose the correct preposition. The police is looking — the case.",
+   "options": [
+    "after",
+    "on",
+    "up",
+    "into"
+   ],
+   "answer": "into",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-051",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Choose the correct spelling.",
+   "options": [
+    "ascertain",
+    "assertain",
+    "asertain",
+    "asartain"
+   ],
+   "answer": "ascertain",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-052",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Select the correct sentence.",
+   "options": [
+    "The man was tall who stole my bag.",
+    "The man stole my bag who was tall.",
+    "The man who stole my bag was tall.",
+    "The man was tall who is stealing tall my bag."
+   ],
+   "answer": "The man who stole my bag was tall.",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-053",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Complete the sentence with the correct verb from : 'Neela — her hand when she was cooking dinner.",
+   "options": [
+    "is burning",
+    "burnt",
+    "will burn",
+    "was burning"
+   ],
+   "answer": "burnt",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-054",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Choose the correct preposition. The tree has been blown— by the storm.",
+   "options": [
+    "away",
+    "up",
+    "off",
+    "out"
+   ],
+   "answer": "away",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-055",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Identify the correct passive form of 'He is going to open a shop.'",
+   "options": [
+    "He is being gone to open a shop",
+    "A shop is being gone opened by him",
+    "A shop will be opened by him",
+    "A shop is going to be opened by him"
+   ],
+   "answer": "A shop is going to be opened by him",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-056",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Identify the correct synonym for the word 'Magnanimous.'",
+   "options": [
+    "generous",
+    "unkind",
+    "revengeful",
+    "friendly"
+   ],
+   "answer": "generous",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-057",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Fill in the blank with the correct phrase : — your shoes before entering the mosque.",
+   "options": [
+    "put out",
+    "put off",
+    "put away",
+    "put on"
+   ],
+   "answer": "put off",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-058",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Fill in the blank with the correct phrase : He — arrested if he had tried to leave the country.",
+   "options": [
+    "would",
+    "could be",
+    "would have been",
+    "must be"
+   ],
+   "answer": "would have been",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-059",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Choose the right word to fill the blank : Two of the children have to sleep in one bed, but the other three have — ones.",
+   "options": [
+    "different",
+    "separate",
+    "complete",
+    "lonely"
+   ],
+   "answer": "separate",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-060",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Choose the right word to fill the blank : The Democratic party's candidate —defeat in the small hours of the morning.",
+   "options": [
+    "consented",
+    "agreed",
+    "accepted",
+    "granted"
+   ],
+   "answer": "accepted",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-061",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "The proper function of the press is surely to ... the man in the street with facts.",
+   "options": [
+    "equip",
+    "deliver",
+    "proffer",
+    "provide"
+   ],
+   "answer": "provide",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-062",
+   "subject": "English Language & Literature",
+   "topic": "Adverb",
+   "question": "Choose the right word to fill the blank : Since his retirement, Mr. Chowdhury, who was a teacher, — has written four novels.",
+   "options": [
+    "usually",
+    "presently",
+    "already",
+    "formerly"
+   ],
+   "answer": "formerly",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-063",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Choose the right word to fill the blank : I should appreciate it if you could complete this work — Thursday.",
+   "options": [
+    "till",
+    "untill",
+    "upto",
+    "by"
+   ],
+   "answer": "by",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-064",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Choose the right word to fill the blank : It will be your task to make sure the — of traffic is maintained without interruption.",
+   "options": [
+    "circulation",
+    "flow",
+    "current",
+    "procession"
+   ],
+   "answer": "flow",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-065",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "'Paediatric' relates to the treatment of :",
+   "options": [
+    "Adults",
+    "Children",
+    "Women",
+    "Old people"
+   ],
+   "answer": "Children",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-066",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "The word 'ecological' is related to —:",
+   "options": [
+    "Demography",
+    "Pollution",
+    "Atmosphere",
+    "Environment"
+   ],
+   "answer": "Environment",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-067",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "The correct spelling is —:",
+   "options": [
+    "Humorious",
+    "Humorous",
+    "Humourius",
+    "Humurious"
+   ],
+   "answer": "Humorous",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-068",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "A 'pilgrim' is a person who undertakes a journey to a—",
+   "options": [
+    "Mosque",
+    "A new country",
+    "Holy place",
+    "Bazar"
+   ],
+   "answer": "Holy place",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-069",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who writes about his own life writes —",
+   "options": [
+    "A biography",
+    "A diary",
+    "A chronicle",
+    "An autobiography"
+   ],
+   "answer": "An autobiography",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-070",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "What is the meaning of 'White Elephant'?",
+   "options": [
+    "An elephant of white colour",
+    "A hoarder",
+    "A black marketer",
+    "A very costly or troublesome possession"
+   ],
+   "answer": "A very costly or troublesome possession",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-071",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "If we want concrete proof, we are looking for—.",
+   "options": [
+    "Building material",
+    "Something to cover a path",
+    "Clear evidence",
+    "A cement Mixer"
+   ],
+   "answer": "Clear evidence",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-072",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The lights have been blown — by the strong wind.",
+   "options": [
+    "Out",
+    "Away",
+    "Up",
+    "Off"
+   ],
+   "answer": "Out",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-073",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "As the sun—, I decided to go out.",
+   "options": [
+    "Has shone",
+    "Shine",
+    "Shines",
+    "Was shining"
+   ],
+   "answer": "Was shining",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-074",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "Maiden speech means —.",
+   "options": [
+    "Late speech",
+    "Early speech",
+    "Final speech",
+    "First speech"
+   ],
+   "answer": "First speech",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-075",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "'Out and out' means—.",
+   "options": [
+    "Not at all",
+    "Brave",
+    "Thoroughly",
+    "Whole heatedly"
+   ],
+   "answer": "Thoroughly",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-076",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "He divided the money — the two children.",
+   "options": [
+    "Over",
+    "In between",
+    "Among",
+    "Between"
+   ],
+   "answer": "Between",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-077",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "No one can — that he is clever.",
+   "options": [
+    "Deny",
+    "Defy",
+    "Denounce",
+    "Discard"
+   ],
+   "answer": "Deny",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-078",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Do not make a noise while your father —?",
+   "options": [
+    "Is sleeping",
+    "Has slept",
+    "Asleep",
+    "Is being asleep"
+   ],
+   "answer": "Is sleeping",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-079",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "He gave up — football when he got married.",
+   "options": [
+    "Of playing",
+    "To play",
+    "Playing",
+    "Play"
+   ],
+   "answer": "Playing",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-080",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "He has been ill — Friday last.",
+   "options": [
+    "From",
+    "On",
+    "In",
+    "Since"
+   ],
+   "answer": "Since",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-081",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মধ্যযুগের বাংলা",
+   "question": "ঢাকায় বাংলার রাজধানী স্থাপনের সময় মোগল সুবেদার কে ছিলেন?",
+   "options": [
+    "ইসলাম খান",
+    "ইব্রাহীম খান",
+    "শায়েস্তা খান",
+    "মীর জুমলা"
+   ],
+   "answer": "ইসলাম খান",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-082",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "শিক্ষা বিভাগের ট্রেনিংয়ের শীর্ষ প্রতিষ্ঠান কোনটি?",
+   "options": [
+    "বিয়াম",
+    "নায়েম",
+    "টিটিসি",
+    "ইউজিসি"
+   ],
+   "answer": "নায়েম",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-083",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "'সাবাশ বাংলাদেশ' ভাস্কর্যটির শিল্পী কে?",
+   "options": [
+    "হামিদুজ্জামান",
+    "নিতুন কুণ্ডু",
+    "মৃণাল হক",
+    "শামিম শিকদার"
+   ],
+   "answer": "নিতুন কুণ্ডু",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-084",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "'সূর্য দীঘল বাড়ি' চলচ্চিত্রের পরিচালক কে?",
+   "options": [
+    "শেখ নিয়ামত শাকের",
+    "জহির রায়হান",
+    "সুভাষ দত্ত",
+    "খান আতা"
+   ],
+   "answer": "শেখ নিয়ামত শাকের",
+   "explanation": "শেখ নিয়ামত আলী ও মসিহউদ্দিন শাকের।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-085",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "স্টক শেয়ারে প্রবর্তিত নতুন পদ্ধতি কোনটি?",
+   "options": [
+    "ডিভিডেন্ড",
+    "ডিভ্যালু",
+    "ডিম্যাট",
+    "ডিসকাউন্ট"
+   ],
+   "answer": "ডিম্যাট",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-086",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "বাংলাদেশে চিনি শিল্পের ট্রেনিং ইনস্টিটিউট কোথায় অবস্থিত?",
+   "options": [
+    "দিনাজপুর",
+    "রংপুর",
+    "ঈশ্বরদী",
+    "যশোর"
+   ],
+   "answer": "ঈশ্বরদী",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-087",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক দিবস",
+   "question": "মানবাধিকার দিবস পালিত হয় কবে?",
+   "options": [
+    "২৬ জুন",
+    "১ আগস্ট",
+    "১ মে",
+    "১০ ডিসেম্বর"
+   ],
+   "answer": "১০ ডিসেম্বর",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-088",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "শহীদ চান্দু স্টেডিয়াম কোন শহরে অবস্থিত?",
+   "options": [
+    "রাজশাহী",
+    "বগুড়া",
+    "কুমিল্লা",
+    "চট্টগ্রাম"
+   ],
+   "answer": "বগুড়া",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-089",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "বাংলা একাডেমির প্রথম মহাপরিচালক কে ছিলেন?",
+   "options": [
+    "প্রফেসর আব্দুল হাই",
+    "ড. মুহম্মদ শহীদুল্লাহ",
+    "কাজী মোতাহার হোসেন",
+    "ড. এনামুল হক"
+   ],
+   "answer": "ড. এনামুল হক",
+   "explanation": "বইয়ের উত্তর 'Note': প্রথম মহাপরিচালক অধ্যাপক মযহারুল ইসলাম (১৯৭২) — অপশনে নেই; ড. মুহম্মদ এনামুল হক ছিলেন প্রথম পরিচালক (১৯৫৬)। 'ঘ' বসানো হয়েছে। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs26-090",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "বাংলাদেশের সর্ববৃহৎ ঈদের জামাত সাধারণত কোথায় হয়ে থাকে?",
+   "options": [
+    "বায়তুল মোকাররম – ঢাকা",
+    "শাহ মখদুম মসজিদ – রাজশাহী",
+    "জাতীয় ঈদগাহ – ঢাকা",
+    "শোলাকিয়া – কিশোরগঞ্জ"
+   ],
+   "answer": "শোলাকিয়া – কিশোরগঞ্জ",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-091",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশের GDP তে কৃষিখাতের অবদান কত?",
+   "options": [
+    "৭০ শতাংশ",
+    "৭৩ শতাংশ",
+    "৭৫ শতাংশ",
+    "৭৭ শতাংশ"
+   ],
+   "answer": "৭০ শতাংশ",
+   "explanation": "বইয়ের উত্তর 'Note': অর্থনৈতিক সমীক্ষা ২০১৮ অনুযায়ী জিডিপিতে কৃষির অবদান ১৪.২৩% — অপশনে নেই। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs26-092",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "দক্ষিণ তালপট্টি দ্বীপ কোন নদীর মোহনায় অবস্থিত?",
+   "options": [
+    "রূপসা",
+    "বালেশ্বর",
+    "হাড়িয়াভাঙ্গা",
+    "ভৈরব"
+   ],
+   "answer": "হাড়িয়াভাঙ্গা",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-093",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "বাংলাদেশে মোট আবাদযোগ্য জমির পরিমাণ কত?",
+   "options": [
+    "২ কোটি ৪০ লক্ষ একর",
+    "২ কোটি ৫০ লক্ষ একর",
+    "২ কোটি ২৫ লক্ষ একর",
+    "২ কোটি একর"
+   ],
+   "answer": "২ কোটি একর",
+   "explanation": "বইয়ের উত্তর 'Note': বিবিএস ২০১৭ অনুযায়ী আবাদি জমি প্রায় ২,১১,৯৫,১৪২ একর — কোনো অপশনের সাথে হুবহু মেলে না। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs26-094",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মধ্যযুগের বাংলা",
+   "question": "বাংলার নববর্ষ পহেলা বৈশাখ চালু করেছিলেন —",
+   "options": [
+    "ফখরুদ্দিন মোবারক শাহ",
+    "ইলিয়াস শাহ",
+    "সম্রাট আকবর",
+    "সম্রাট বাবর"
+   ],
+   "answer": "সম্রাট আকবর",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-095",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "'কান্তজীউ মন্দির' কোন জেলায় অবস্থিত?",
+   "options": [
+    "জয়পুরহাট",
+    "কুমিল্লা",
+    "রাঙামাটি",
+    "দিনাজপুর"
+   ],
+   "answer": "দিনাজপুর",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-096",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "যোগাযোগ ও অবকাঠামো",
+   "question": "মহাখালী ফ্লাইওভারে কয়টি স্প্যান আছে?",
+   "options": [
+    "১৭টি",
+    "১৮টি",
+    "১৯টি",
+    "২১টি"
+   ],
+   "answer": "১৯টি",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-097",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "চলতি আর্থিক বাজেটে কৃষিতে ভর্তুকি কত টাকা ধরা হয়েছে?",
+   "options": [
+    "৩০০ কোটি টাকা",
+    "৪০০ কোটি টাকা",
+    "৫০০ কোটি টাকা",
+    "৬০০ কোটি টাকা"
+   ],
+   "answer": "৩০০ কোটি টাকা",
+   "explanation": "বইয়ের উত্তর 'Note' (২০১৮-১৯ অর্থবছরে কৃষি ভর্তুকি ৯০০০ কোটি টাকা)। প্রশ্নটি সময়নির্ভর; পরীক্ষার সময়ের (২০০৪-০৫) সঠিক উত্তর বই দেয়নি। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs26-098",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সীমানা ও ভৌগোলিক অবস্থান",
+   "question": "বাংলাদেশের সীমান্তবর্তী কোন জেলার সাথে ভারতের কোনো সংযোগ নেই?",
+   "options": [
+    "বান্দরবান",
+    "চাঁপাইনবাবগঞ্জ",
+    "পঞ্চগড়",
+    "দিনাজপুর"
+   ],
+   "answer": "বান্দরবান",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-099",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "বাংলাদেশের একমাত্র মৎস্য গবেষণা ইনস্টিটিউট কোথায় অবস্থিত?",
+   "options": [
+    "রাজশাহী",
+    "ঢাকা",
+    "চট্টগ্রাম",
+    "চাঁদপুর"
+   ],
+   "answer": "চাঁদপুর",
+   "explanation": "বইয়ের উত্তর 'Note': মৎস্য গবেষণা ইনস্টিটিউট ময়মনসিংহে (১৯৮৪) — অপশনে নেই; চাঁদপুরে এর একটি নদী কেন্দ্র আছে। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs26-100",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "বাংলাদেশের একমাত্র পাহাড়ি দ্বীপ কোনটি?",
+   "options": [
+    "সেন্টমার্টিন",
+    "মহেশখালী",
+    "ছেড়া দ্বীপ",
+    "নিঝুম দ্বীপ"
+   ],
+   "answer": "মহেশখালী",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-101",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "যোগাযোগ ও অবকাঠামো",
+   "question": "বাংলাদেশে সর্বপ্রথম ডিজিটাল টেলিফোন ব্যবস্থা কবে চালু হয়?",
+   "options": [
+    "৪ জানুয়ারি ১৯৯০",
+    "৩ ফেব্রুয়ারি ১৯৯০",
+    "৩ মার্চ ১৯৯০",
+    "৪ জানুয়ারি ১৯৯১"
+   ],
+   "answer": "৪ জানুয়ারি ১৯৯০",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-102",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "সংবিধানের কোন অনুচ্ছেদ অনুযায়ী বাংলাদেশের নাগরিকগণ বাংলাদেশী বলে পরিচিত হবেন?",
+   "options": [
+    "৬ (১)",
+    "৬ (২)",
+    "৭",
+    "৮"
+   ],
+   "answer": "৬ (২)",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-103",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন",
+   "question": "বাংলাদেশ OIC-এর সদস্য হয় কোন সনে?",
+   "options": [
+    "১৯৭৩",
+    "১৯৭৪",
+    "১৯৭৫",
+    "১৯৭৬"
+   ],
+   "answer": "১৯৭৪",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-104",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "স্থানীয় সরকার ও প্রশাসন",
+   "question": "কতজন ব্যক্তি নিয়ে গ্রাম সরকার গঠিত?",
+   "options": [
+    "৯ জন",
+    "১১ জন",
+    "১৩ জন",
+    "১৫ জন"
+   ],
+   "answer": "১৫ জন",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-105",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "মুক্তিযুদ্ধবিষয়ক মন্ত্রণালয় কোন সনে গঠিত হয়?",
+   "options": [
+    "১৯৯২ সনে",
+    "২০০০ সনে",
+    "২০০১ সনে",
+    "২০০২ সনে"
+   ],
+   "answer": "২০০১ সনে",
+   "explanation": "২৩ অক্টোবর ২০০১ (বইয়ের উত্তর-কী অস্পষ্ট; ব্যাখ্যা অনুযায়ী)।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-106",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সীমানা ও ভৌগোলিক অবস্থান",
+   "question": "ভারতের সাথে বাংলাদেশের সীমান্ত জেলা কয়টি?",
+   "options": [
+    "২৮",
+    "৩০",
+    "৩১",
+    "৩৫"
+   ],
+   "answer": "৩০",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-107",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন",
+   "question": "বাংলাদেশ কোন সনে বিশ্ব বাণিজ্য সংস্থার সদস্য হয়?",
+   "options": [
+    "১৯৯১",
+    "১৯৯৪",
+    "১৯৯২",
+    "১৯৯৫"
+   ],
+   "answer": "১৯৯৫",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-108",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশের প্রথম বেসরকারি ব্যাংক কোনটি?",
+   "options": [
+    "ন্যাশনাল ব্যাংক",
+    "আরব-বাংলাদেশ ব্যাংক",
+    "আইএফআইসি ব্যাংক",
+    "দি সিটি ব্যাংক"
+   ],
+   "answer": "আরব-বাংলাদেশ ব্যাংক",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-109",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "SPARRSO কোন মন্ত্রণালয়ের অধীন?",
+   "options": [
+    "শিল্প মন্ত্রণালয়",
+    "শিক্ষা মন্ত্রণালয়",
+    "পরিবেশ মন্ত্রণালয়",
+    "প্রতিরক্ষা মন্ত্রণালয়"
+   ],
+   "answer": "প্রতিরক্ষা মন্ত্রণালয়",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-110",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "বাংলাদেশে রঙিন টিভি সম্প্রচার কোন সনে শুরু হয়?",
+   "options": [
+    "১৯৭৯",
+    "১৯৮০",
+    "১৯৮১",
+    "১৯৮২"
+   ],
+   "answer": "১৯৮০",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-111",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "বাংলাদেশের বৃহত্তম সেচ প্রকল্প কোনটি?",
+   "options": [
+    "গঙ্গা-কপোতাক্ষ প্রকল্প",
+    "তিস্তা সেচ প্রকল্প",
+    "কাপ্তাই সেচ প্রকল্প",
+    "ফেনী সেচ প্রকল্প"
+   ],
+   "answer": "তিস্তা সেচ প্রকল্প",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-112",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "'মনপুরা-৭০' কি?",
+   "options": [
+    "একটি উপজেলা",
+    "একটি নদীবন্দর",
+    "একটি উপন্যাস",
+    "একটি চিত্রশিল্প"
+   ],
+   "answer": "একটি চিত্রশিল্প",
+   "explanation": "জয়নুল আবেদিন।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-113",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "আইন ও প্রশাসন",
+   "question": "কোন আইন সংস্কার করে 'র‍্যাব' (Rapid Action Battalion) গঠন করা হয়?",
+   "options": [
+    "ডিএমপি অ্যাক্ট ১৯৭৬",
+    "ডিবি পুলিশ অ্যাক্ট ১৯৮৩",
+    "র‍্যাপিড একশন ব্যাটালিয়ন অ্যাক্ট ২০০৩",
+    "আর্মড পুলিশ ব্যাটালিয়ন অ্যাক্ট ১৯৭৯"
+   ],
+   "answer": "আর্মড পুলিশ ব্যাটালিয়ন অ্যাক্ট ১৯৭৯",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-114",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশের কোন প্রতিষ্ঠান মাইক্রোক্রেডিট সম্মেলনের অন্যতম উদ্যোক্তা?",
+   "options": [
+    "চার্টার্ড ব্যাংক",
+    "ন্যাশনাল ব্যাংক",
+    "গ্রামীণ ব্যাংক",
+    "এবি ব্যাংক"
+   ],
+   "answer": "গ্রামীণ ব্যাংক",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-115",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "'ইরাটম' কি?",
+   "options": [
+    "উন্নত জাতের ধান",
+    "উন্নত জাতের ইক্ষু",
+    "উন্নত জাতের পাট",
+    "উন্নত জাতের চা"
+   ],
+   "answer": "উন্নত জাতের ধান",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-116",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "গ্রিন হাউজ ইফেক্টের জন্য বাংলাদেশে কোন ধরনের ক্ষতি হতে পারে?",
+   "options": [
+    "নিম্নভূমি নিমজ্জিত হবে",
+    "ক্রমশ উত্তাপ বেড়ে যাবে",
+    "বৃষ্টিপাত কমে যাবে",
+    "বৃষ্টিপাতের পরিমাণ বাড়বে"
+   ],
+   "answer": "নিম্নভূমি নিমজ্জিত হবে",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-117",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "রাজনীতি ও শাসনব্যবস্থা",
+   "question": "বেসরকারি বিল কাকে বলে?",
+   "options": [
+    "স্পিকার যে বিলকে বেসরকারি বলে ঘোষণা দেন",
+    "সংসদ সদস্যদের উত্থাপিত বিল",
+    "বিরোধী দলের সদস্যদের উত্থাপিত বিল",
+    "রাষ্ট্রপতি কর্তৃক ঘোষিত বিল"
+   ],
+   "answer": "সংসদ সদস্যদের উত্থাপিত বিল",
+   "explanation": "মন্ত্রী নন এমন সংসদ সদস্যের উত্থাপিত বিল।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-118",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "বাংলাদেশে কৃষিক্ষেত্রে 'বলাকা' ও 'দোয়েল' নাম দুটি কিসের?",
+   "options": [
+    "দুটি কৃষি যন্ত্রপাতির নাম",
+    "দুটি কৃষি সংস্থার নাম",
+    "উন্নতজাতের গম শস্য",
+    "কৃষি খামারের নাম"
+   ],
+   "answer": "উন্নতজাতের গম শস্য",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-119",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "প্রথম আইসিসি ট্রফিতে বাংলাদেশ দলের অধিনায়ক কে ছিলেন?",
+   "options": [
+    "গাজী আশরাফ হোসেন লীপু",
+    "আকরাম খান",
+    "আমিনুল ইসলাম বুলবুল",
+    "শফিকুল হক হীরা"
+   ],
+   "answer": "গাজী আশরাফ হোসেন লীপু",
+   "explanation": "বইয়ের উত্তর 'Note': ১৯৭৯ সালের প্রথম আইসিসি ট্রফিতে অধিনায়ক ছিলেন রকিবুল হাসান — অপশনে নেই। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs26-120",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "বাংলাদেশের কোথায় সুরমা ও কুশিয়ারা নদী মিলিত হয়ে মেঘনা নাম ধারণ করেছে?",
+   "options": [
+    "ভৈরব",
+    "চাঁদপুর",
+    "দেওয়ানগঞ্জ",
+    "আজমিরীগঞ্জ"
+   ],
+   "answer": "ভৈরব",
+   "explanation": "বইয়ের ব্যাখ্যা: আজমিরীগঞ্জে মিলে কালনি নাম, ভৈরববাজারের কাছে মেঘনা নাম।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-121",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "নাসাউ কোন দেশটির রাজধানী?",
+   "options": [
+    "নিকোবর দ্বীপপুঞ্জ",
+    "মাদাগাস্কার দ্বীপপুঞ্জ",
+    "বাহামা দ্বীপপুঞ্জ",
+    "ফিজি দ্বীপপুঞ্জ"
+   ],
+   "answer": "বাহামা দ্বীপপুঞ্জ",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-122",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "জাপানের পার্লামেন্টের নাম কি?",
+   "options": [
+    "রাইখস্ট্যাগ",
+    "রিকসড্যাগ",
+    "ফোকেটিং",
+    "ডায়েট"
+   ],
+   "answer": "ডায়েট",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-123",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পুরস্কার ও সম্মাননা",
+   "question": "শান্তির জন্য প্রথম কোন মহিলা নোবেল পুরস্কার পান?",
+   "options": [
+    "আলভা মায়ারডাল",
+    "অংসান সুকী",
+    "শিরিন এবাদি",
+    "মাদার তেরেসা"
+   ],
+   "answer": "মাদার তেরেসা",
+   "explanation": "বইয়ের উত্তর 'Note': শান্তিতে প্রথম নারী নোবেলজয়ী বার্থা ভন সুটনার (১৯০৫) — অপশনে নেই; অপশনের চারজনের মধ্যে প্রথম মাদার তেরেসা (১৯৭৯), তাই 'ঘ' বসানো হয়েছে। যাচাই করুন।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs26-124",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক চুক্তি ও সনদ",
+   "question": "আটলান্টিক সনদে যুক্তরাষ্ট্র এবং ব্রিটিশের পক্ষে স্বাক্ষর করেন কে কে?",
+   "options": [
+    "রোনাল্ড রিগ্যান ও মার্গারেট থেচার",
+    "জর্জ ডব্লিউ বুশ ও টনি ব্লেয়ার",
+    "জিমি কার্টার ও রানী দ্বিতীয় এলিজাবেথ",
+    "ফ্রাঙ্কলিন ডি রুজভেল্ট ও উইনস্টোন চার্চিল"
+   ],
+   "answer": "ফ্রাঙ্কলিন ডি রুজভেল্ট ও উইনস্টোন চার্চিল",
+   "explanation": "১৪ আগস্ট ১৯৪১।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-125",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "গ্রিনপিস (Green Peace) কোন দেশের পরিবেশবাদী গ্রুপ?",
+   "options": [
+    "হল্যান্ড",
+    "পোল্যান্ড",
+    "ফিনল্যান্ড",
+    "নিউজিল্যান্ড"
+   ],
+   "answer": "হল্যান্ড",
+   "explanation": "বইয়ের তথ্য অনুযায়ী (সদর দপ্তর আমস্টারডাম)।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-126",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "ব্রিটেনের রানী কোন দেশটির সাংবিধানিক রাষ্ট্রপ্রধান নন?",
+   "options": [
+    "ফিজি",
+    "কানাডা",
+    "অস্ট্রিয়া",
+    "অস্ট্রেলিয়া"
+   ],
+   "answer": "অস্ট্রিয়া",
+   "explanation": "বইয়ের উত্তর 'ক, গ' — ফিজি (প্রজাতন্ত্র) ও অস্ট্রিয়া দুটোই সঠিক; দুটি অপশন সঠিক। প্রয়োজনে অপশন সম্পাদনা করুন।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs26-127",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "ফ্রান্সের মহান সম্রাট নেপোলিয়নের জীবনাবসান হয় কোথায়?",
+   "options": [
+    "ওয়াটার লু নামক স্থানে",
+    "দ্বীপ এলবার্তে",
+    "ভার্সাই নগরীতে",
+    "সেন্ট হেলেনা দ্বীপে"
+   ],
+   "answer": "সেন্ট হেলেনা দ্বীপে",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-128",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "গারুদা কোন দেশের বিমান সংস্থা?",
+   "options": [
+    "গ্রিস",
+    "জার্মানি",
+    "ইন্দোনেশিয়া",
+    "নেদারল্যান্ড"
+   ],
+   "answer": "ইন্দোনেশিয়া",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-129",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "কোনটি ভারতের সেভেন সিস্টারস রাজ্যসমূহের অন্তর্ভুক্ত নয়?",
+   "options": [
+    "কেরালা",
+    "ত্রিপুরা",
+    "মণিপুর",
+    "মিজোরাম"
+   ],
+   "answer": "কেরালা",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-130",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "ফিলিস্তিনের প্রেসিডেন্ট ইয়াসির আরাফাত-এর আনুষ্ঠানিক অন্ত্যেষ্টিক্রিয়া অনুষ্ঠানে যোগদানের জন্য বিশ্বের বিভিন্ন দেশের রাষ্ট্রপ্রধান/সরকারপ্রধানগণ কোথায় মিলিত হন?",
+   "options": [
+    "রামাল্লা",
+    "প্যারিস",
+    "কায়রো",
+    "জেরুজালেম"
+   ],
+   "answer": "কায়রো",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-131",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "United Nations Conference on Trade and Development (UNCTAD)-এর সদর দপ্তর কোথায়?",
+   "options": [
+    "হেগে",
+    "জেনেভায়",
+    "নিউইয়র্কে",
+    "ক্যানবেরায়"
+   ],
+   "answer": "জেনেভায়",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-132",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "যুক্তরাষ্ট্রের প্রেসিডেন্ট নির্বাচিত হতে হলে ন্যূনতম কত ইলেক্টোরাল ভোটের প্রয়োজন?",
+   "options": [
+    "২৭২",
+    "২৭১",
+    "২৭০",
+    "২৬৮"
+   ],
+   "answer": "২৭০",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-133",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "ইন্টারপোলের সদর দপ্তর কোথায় অবস্থিত?",
+   "options": [
+    "লন্ডন",
+    "লিও",
+    "রোম",
+    "প্যারিস"
+   ],
+   "answer": "লিও",
+   "explanation": "লিয়ঁ, ফ্রান্স।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-134",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "ফিলিস্তিনিদের মাতৃভূমিতে কখন ইসরাইল রাষ্ট্র প্রতিষ্ঠিত হয়?",
+   "options": [
+    "১৯৪৮",
+    "১৯৫০",
+    "১৯৬৭",
+    "১৯৭০"
+   ],
+   "answer": "১৯৪৮",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-135",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "পশ্চিম তিমুর-এর বর্তমান মর্যাদা কি?",
+   "options": [
+    "ইন্দোনেশিয়ার একটি অঙ্গরাজ্য",
+    "একটি স্বাধীন দেশ",
+    "অস্ট্রেলিয়ার একটি প্রদেশ",
+    "কোনোটি ঠিক নয়"
+   ],
+   "answer": "ইন্দোনেশিয়ার একটি অঙ্গরাজ্য",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-136",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "কফি আনান আফ্রিকা মহাদেশ থেকে নিয়োগকৃত জাতিসংঘের কততম মহাসচিব?",
+   "options": [
+    "প্রথম",
+    "তৃতীয়",
+    "দ্বিতীয়",
+    "চতুর্থ"
+   ],
+   "answer": "দ্বিতীয়",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-137",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "TI-এর সদর দপ্তর কোথায়?",
+   "options": [
+    "ম্যানিলা",
+    "বার্লিন",
+    "ব্যাংকক",
+    "সিঙ্গাপুর"
+   ],
+   "answer": "বার্লিন",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-138",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পুরস্কার ও সম্মাননা",
+   "question": "২০০৪ সালে শান্তির জন্য নোবেল পুরস্কার লাভ করেন কোন দেশের নাগরিক?",
+   "options": [
+    "ব্রাজিল",
+    "ইরান",
+    "সুইডেন",
+    "কেনিয়া"
+   ],
+   "answer": "কেনিয়া",
+   "explanation": "ওয়াঙ্গারি মাথাই।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-139",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "ভারতীয় লোকসভার নির্বাচিত সদস্য সংখ্যা কত?",
+   "options": [
+    "৫৪৫",
+    "৫৪৩",
+    "৬১০",
+    "৪১৫"
+   ],
+   "answer": "৫৪৩",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-140",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "প্রণালী ও খাল",
+   "question": "সুয়েজ খাল কোন দুটি সাগরকে সংযোজিত করে?",
+   "options": [
+    "লোহিত সাগর ও ভূমধ্যসাগর",
+    "ভূমধ্যসাগর ও আরব সাগর",
+    "লোহিত সাগর ও আরব সাগর",
+    "ভূমধ্যসাগর ও কাস্পিয়ান সাগর"
+   ],
+   "answer": "লোহিত সাগর ও ভূমধ্যসাগর",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-141",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক দিবস",
+   "question": "কোন তারিখে আন্তর্জাতিক পরিবেশ দিবস পালিত হয়?",
+   "options": [
+    "৫ জুলাই",
+    "২১ মার্চ",
+    "৫ জুন",
+    "২১ জুন"
+   ],
+   "answer": "৫ জুন",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-142",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "লেবানন কোন দেশের কাছ থেকে স্বাধীনতা লাভ করে?",
+   "options": [
+    "ব্রিটেন",
+    "ফ্রান্স",
+    "তুরস্ক",
+    "স্পেন"
+   ],
+   "answer": "ফ্রান্স",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-143",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "অক্ষাংশ, দ্রাঘিমা ও সময়",
+   "question": "গ্রিনিচ মান সময়ের সঙ্গে বাংলাদেশের সময়ের পার্থক্য কত ঘণ্টা?",
+   "options": [
+    "ছয় ঘণ্টা",
+    "আট ঘণ্টা",
+    "দশ ঘণ্টা",
+    "পাঁচ ঘণ্টা"
+   ],
+   "answer": "ছয় ঘণ্টা",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-144",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "ভারতের কোন রাজ্যের রাজধানী ইম্ফল?",
+   "options": [
+    "মিজোরাম",
+    "অরুণাচল",
+    "মণিপুর",
+    "মেঘালয়"
+   ],
+   "answer": "মণিপুর",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-145",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান",
+   "question": "ইউরো মুদ্রা কখন চালু হয়?",
+   "options": [
+    "১৯৯৭ সালের ১ জানুয়ারি",
+    "২০০০ সালের ১ মার্চ",
+    "২০০১ সালের ১ জানুয়ারি",
+    "১৯৯৮ সালের ১ নভেম্বর"
+   ],
+   "answer": "১৯৯৭ সালের ১ জানুয়ারি",
+   "explanation": "বইয়ের উত্তর 'Note': ইউরো চালু হয় ১ জানুয়ারি ১৯৯৯ (নোট ও মুদ্রা ১ জানুয়ারি ২০০২) — অপশনে নেই। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs26-146",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "টেকসই উন্নয়ন",
+   "question": "সহস্রাব্দ উন্নয়ন লক্ষ্যসমূহের সময়সীমা নির্ধারণ করা হয়েছে কোন সাল পর্যন্ত?",
+   "options": [
+    "২০১০",
+    "২০১৫",
+    "২০২০",
+    "২০২৫"
+   ],
+   "answer": "২০১৫",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-147",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "আবু সায়েফ গেরিলা গোষ্ঠী কোন দেশে তৎপর?",
+   "options": [
+    "ইরাক",
+    "ফিলিপাইন",
+    "ইন্দোনেশিয়া",
+    "থাইল্যান্ড"
+   ],
+   "answer": "ফিলিপাইন",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-148",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক ব্যক্তিত্ব ও গ্রন্থ",
+   "question": "মাদার তেরেসা কোন দেশে জন্মগ্রহণ করেন?",
+   "options": [
+    "আলবেনিয়া",
+    "মেসেডোনিয়া",
+    "সার্বিয়া",
+    "ইতালি"
+   ],
+   "answer": "মেসেডোনিয়া",
+   "explanation": "স্কোপজে (বর্তমান মেসিডোনিয়া)।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-149",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "জাতিসংঘের প্রথম মহাসচিব কে ছিলেন?",
+   "options": [
+    "কুর্ট ওয়াল্ডহেইম",
+    "পেরেজ দ্য কুয়েলার",
+    "ট্রাইগভেলাই",
+    "উ থান্ট"
+   ],
+   "answer": "ট্রাইগভেলাই",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-150",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক চুক্তি ও সনদ",
+   "question": "নারীর প্রতি সকল রকম বৈষম্য নির্মূল কনভেনশন (CEDAW) স্বাক্ষরিত হয় —",
+   "options": [
+    "১৯৭৫ সালে",
+    "১৯৭৬ সালে",
+    "১৯৭৯ সালে",
+    "১৯৮৯ সালে"
+   ],
+   "answer": "১৯৭৯ সালে",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-151",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "যুক্তরাষ্ট্রের একজন প্রেসিডেন্ট ১২ বছর ক্ষমতায় ছিলেন। তিনি হচ্ছেন —",
+   "options": [
+    "জেমস মনরো",
+    "ফ্রাঙ্কলিন রুজভেল্ট",
+    "হ্যারি এস ট্রুম্যান",
+    "তথ্যটি সঠিক নয়"
+   ],
+   "answer": "ফ্রাঙ্কলিন রুজভেল্ট",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-152",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "যুক্তরাষ্ট্রের কোন স্টেট-এ নির্বাচকমণ্ডলীর ভোটের (Electoral vote) সংখ্যা বেশি?",
+   "options": [
+    "নিউইয়র্ক",
+    "ক্যালিফোর্নিয়া",
+    "টেক্সাস",
+    "ফ্লোরিডা"
+   ],
+   "answer": "ক্যালিফোর্নিয়া",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-153",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক চুক্তি ও সনদ",
+   "question": "শেনজেন চুক্তি হচ্ছে —",
+   "options": [
+    "বাণিজ্য চুক্তি",
+    "কর হ্রাস করা চুক্তি",
+    "অবাধ চলাচল সংক্রান্ত চুক্তি",
+    "এর কোনোটিই নয়"
+   ],
+   "answer": "অবাধ চলাচল সংক্রান্ত চুক্তি",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-154",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "অভিন্ন ইউরোপ গঠনের লক্ষ্যে ম্যাসট্রিক্ট চুক্তি অনুমোদনের জন্য কোন দেশ দুবার গণভোটের আয়োজন করেছিল?",
+   "options": [
+    "লুক্সেমবার্গ",
+    "আয়ারল্যান্ড",
+    "গ্রিস",
+    "ডেনমার্ক"
+   ],
+   "answer": "ডেনমার্ক",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-155",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "যুক্তরাষ্ট্র ইউনিয়নে কোন স্টেট সর্বশেষে যোগ দেয়?",
+   "options": [
+    "হাওয়াই",
+    "অ্যারিজোনা",
+    "টেক্সাস",
+    "ফ্লোরিডা"
+   ],
+   "answer": "হাওয়াই",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-156",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "ভূ-রাজনীতি",
+   "question": "জাপান ও রাশিয়ার মধ্যকার বিরোধপূর্ণ দ্বীপটির নাম কি?",
+   "options": [
+    "কুড়িল দ্বীপপুঞ্জ",
+    "মার্শাল দ্বীপপুঞ্জ",
+    "দিয়াগো গার্সিয়া",
+    "গ্রেট বেরিয়ার রিফ"
+   ],
+   "answer": "কুড়িল দ্বীপপুঞ্জ",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-157",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "যুক্তরাষ্ট্রের কোন স্টেটটি ফ্রান্সের নিকট থেকে ক্রয় করা হয়েছিল?",
+   "options": [
+    "লুইসিয়ানা",
+    "উইসকনসিন",
+    "ফ্লোরিডা",
+    "নেবারাস্কা"
+   ],
+   "answer": "লুইসিয়ানা",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-158",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান",
+   "question": "উরুগুয়ে রাউন্ডের সংলাপ কত বছর ধরে চলেছিল?",
+   "options": [
+    "২ বছর",
+    "৮ বছর",
+    "৫ বছর",
+    "৬ বছর"
+   ],
+   "answer": "৮ বছর",
+   "explanation": "বইয়ের উত্তর 'খ' (৮ বছর), কিন্তু বইয়ের ব্যাখ্যায় সেপ্টেম্বর ১৯৮৬ – ডিসেম্বর ১৯৯৩, অর্থাৎ ৭ বছর ৪ মাস — অপশনে ৭ নেই; কাছাকাছি ৮ বছর। যাচাই করুন।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs26-159",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান",
+   "question": "বিশ্বব্যাংকের SOFT LOAN WINDOW হলো —",
+   "options": [
+    "MIGA",
+    "IBRD",
+    "IDA",
+    "IFC"
+   ],
+   "answer": "IDA",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-160",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "IAEA-এর নির্বাহী প্রধান হলেন —",
+   "options": [
+    "মোহম্মদ আল বারাদি",
+    "আমর মুসা",
+    "আয়াদ আলাওয়ি",
+    "হামিদ কারজাই"
+   ],
+   "answer": "মোহম্মদ আল বারাদি",
+   "explanation": "বইয়ের উত্তর 'Note' (বই ছাপার সময়ের মহাপরিচালক ইউকিয়া আমানো)। প্রশ্নটি সময়নির্ভর — পরীক্ষার সময় (২০০৪) মহাপরিচালক ছিলেন মোহাম্মদ আল বারাদি (ক)।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs26-161",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "কোন ভিটামিন ক্ষতস্থান হতে রক্ত পড়া বন্ধ করতে সাহায্য করে?",
+   "options": [
+    "ভিটামিন সি",
+    "ভিটামিন বি",
+    "ভিটামিন বি₂",
+    "ভিটামিন কে"
+   ],
+   "answer": "ভিটামিন কে",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-162",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "আকাশে বিজলী চমকায়—",
+   "options": [
+    "দুই খণ্ড মেঘ পর পর এলে",
+    "মেঘের মধ্যে বিদ্যুৎ কোষ তৈরি হলে",
+    "মেঘ বিদ্যুৎ পরিবাহী অবস্থায় এলে",
+    "মেঘের অসংখ্য পানি ও বরফ কণার মধ্যে চার্জ সঞ্চিত হলে"
+   ],
+   "answer": "মেঘের অসংখ্য পানি ও বরফ কণার মধ্যে চার্জ সঞ্চিত হলে",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-163",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "বিদ্যুৎবাহী তারে পাখি বসলে সাধারণত বিদ্যুৎ স্পৃষ্ট হয় না, কারণ—",
+   "options": [
+    "পাখির গায়ে বিদ্যুৎরোধী আবরণ থাকে",
+    "পাখির দেহের ভিতর দিয়ে বিদ্যুৎ প্রবাহিত হয় না",
+    "বিদ্যুৎ স্পৃষ্ট হলেও পাখি মরে না",
+    "মাটির সঙ্গে সংযোগ হয় না"
+   ],
+   "answer": "মাটির সঙ্গে সংযোগ হয় না",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-164",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "সালোকসংশ্লেষণ সবচেয়ে বেশি পরিমাণে হয়—",
+   "options": [
+    "সবুজ আলোতে",
+    "নীল আলোতে",
+    "লাল আলোতে",
+    "বেগুনী আলোতে"
+   ],
+   "answer": "লাল আলোতে",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-165",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "স্যালিক এসিড—",
+   "options": [
+    "আমলকিতে পাওয়া যায়",
+    "কমলালেবুতে পাওয়া যায়",
+    "আঙ্গুরে পাওয়া যায়",
+    "টমেটোতে পাওয়া যায়"
+   ],
+   "answer": "টমেটোতে পাওয়া যায়",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-166",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "হাড় ও দাঁতকে মজবুত করে—",
+   "options": [
+    "আয়োডিন",
+    "আয়রন",
+    "ম্যাগনেসিয়াম",
+    "ফসফরাস"
+   ],
+   "answer": "ফসফরাস",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-167",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "নিউমোনিয়া রোগে আক্রান্ত হয় মানব দেহের—",
+   "options": [
+    "ফুসফুস",
+    "যকৃত",
+    "কিডনি",
+    "প্লীহা"
+   ],
+   "answer": "ফুসফুস",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-168",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "শুষ্ক বরফ বলা হয়—",
+   "options": [
+    "হিমায়িত অক্সিজেনকে",
+    "হিমায়িত কার্বন মনোক্সাইডকে",
+    "হিমায়িত কার্বন-ডাই-অক্সাইডকে",
+    "ক্যালসিয়াম অক্সাইডকে"
+   ],
+   "answer": "হিমায়িত কার্বন-ডাই-অক্সাইডকে",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-169",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "বৈদ্যুতিক ইস্ত্রি এবং হিটারে ব্যবহৃত হয়—",
+   "options": [
+    "টাংস্টেন তার",
+    "নাইক্রোম তার",
+    "এন্টিমনি তার",
+    "কপার তার"
+   ],
+   "answer": "নাইক্রোম তার",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-170",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "বিজ্ঞানী ও আবিষ্কার",
+   "question": "শব্দের তীব্রতা নির্ণায়ক যন্ত্র—",
+   "options": [
+    "অডিও মিটার",
+    "অ্যামিটার",
+    "অডিওফোন",
+    "অলটিমিটার"
+   ],
+   "answer": "অডিও মিটার",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-171",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "হার্ডওয়্যার ও ডিসপ্লে",
+   "question": "ডিজিটাল ঘড়ি বা ক্যালকুলেটরে কালচে অনুজ্জ্বল যে লেখা ফুটে উঠে তা কিসের ভিত্তিতে তৈরি?",
+   "options": [
+    "এলইডি",
+    "আইসি",
+    "এলসিডি",
+    "সিলিকন চিপ"
+   ],
+   "answer": "সিলিকন চিপ",
+   "explanation": "বইয়ের উত্তর অনুযায়ী; অনেক গাইডে উত্তর 'এলসিডি'।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-172",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "শক্তি ও খনিজ সম্পদ",
+   "question": "দিনাজপুর জেলার বড়পুকুরিয়ায় কোন খনিজ প্রকল্পের কাজ চলছে?",
+   "options": [
+    "কঠিন শিলা",
+    "কয়লা",
+    "চুনাপাথর",
+    "কাদামাটি"
+   ],
+   "answer": "কয়লা",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-173",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "Adult Cell ক্লোন করে যে ভেড়ার জন্ম হয়েছে তার নাম দেয়া হয়েছে—",
+   "options": [
+    "শেলী",
+    "ডলি",
+    "মলি",
+    "নেলী"
+   ],
+   "answer": "ডলি",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-174",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বৃত্ত",
+   "question": "বৃত্তের পরিধি ও ব্যাসের অনুপাত—",
+   "options": [
+    "৩",
+    "২২/৭",
+    "২৫/৯",
+    "প্রায় ৫"
+   ],
+   "answer": "২২/৭",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-175",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "মানুষের ক্রোমোজোমের সংখ্যা কত?",
+   "options": [
+    "২৫ জোড়া",
+    "২৬ জোড়া",
+    "২৩ জোড়া",
+    "২৪ জোড়া"
+   ],
+   "answer": "২৩ জোড়া",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-176",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "সমুদ্রপৃষ্ঠে বায়ুর চাপ প্রতি বর্গ সে.মি. এ—",
+   "options": [
+    "৫ কি.মি.",
+    "১০ কি.মি.",
+    "২৭ কি.গ্রাম",
+    "১০ নিউটন"
+   ],
+   "answer": "১০ নিউটন",
+   "explanation": "বইয়ের উত্তর 'ঘ' (১০ নিউটন); প্রকৃত মান প্রায় ১০.১৩ নিউটন/বর্গ সেমি (১ কেজি-ওজন)। অপশন ক ও খ-তে একক (কি.মি.) অর্থহীন। যাচাই করুন।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs26-177",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "কাচ তৈরির প্রধান কাঁচামাল হলো—",
+   "options": [
+    "শাজিমাটি",
+    "চুনাপাথর",
+    "জিপশাম",
+    "বালি"
+   ],
+   "answer": "বালি",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-178",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "শক্তি ও পরিবেশ",
+   "question": "জীবাশ্ম জ্বালানি দহনের ফলে বায়ুমণ্ডলে যে গ্রিন হাউজ গ্যাসের পরিমাণ সব চাইতে বেশি বৃদ্ধি পাচ্ছে—",
+   "options": [
+    "জলীয় বাষ্প",
+    "ক্লোরোফ্লোরো কার্বন",
+    "কার্বন-ডাই-অক্সাইড",
+    "মিথেন"
+   ],
+   "answer": "কার্বন-ডাই-অক্সাইড",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-179",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "বস্তুর ওজন কোথায় সবচেয়ে বেশি?",
+   "options": [
+    "খনির ভিতর",
+    "পাহাড়ের উপর",
+    "মেরু অঞ্চলে",
+    "বিষুব অঞ্চলে"
+   ],
+   "answer": "মেরু অঞ্চলে",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-180",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "নাইট্রোজেন গ্যাস থেকে কোন সার প্রস্তুত করা হয়?",
+   "options": [
+    "টিএসপি",
+    "সবুজ সার",
+    "পটাশ",
+    "ইউরিয়া"
+   ],
+   "answer": "ইউরিয়া",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-181",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "সংখ্যা ধারা",
+   "question": "১, ৩, ৬, ১০, ১৫, ২১ ...... ধারাটির দশম পদ—",
+   "options": [
+    "৪৫",
+    "৫৫",
+    "৬২",
+    "৬৫"
+   ],
+   "answer": "৫৫",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-182",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "গড়",
+   "question": "পিতা ও মাতার বয়সের গড় ৪৫ বছর। আবার পিতা, মাতা ও এক পুত্রের বয়সের গড় ৩৬ বছর। পুত্রের বয়স—",
+   "options": [
+    "৯ বছর",
+    "১৪ বছর",
+    "১৫ বছর",
+    "১৮ বছর"
+   ],
+   "answer": "১৮ বছর",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-183",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অনুপাত ও সমানুপাত",
+   "question": "একটি জারে দুধ ও পানির অনুপাত ৫ : ১। দুধের পরিমাণ যদি পানি অপেক্ষা ৮ লিটার বেশি হয় তবে পানির পরিমাণ কত?",
+   "options": [
+    "২ লিটার",
+    "৪ লিটার",
+    "৬ লিটার",
+    "১০ লিটার"
+   ],
+   "answer": "২ লিটার",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-184",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লাভ-ক্ষতি",
+   "question": "টাকায় ৩টি করে লেবু কিনে টাকায় ২টি করে বিক্রি করলে শতকরা কত লাভ হবে?",
+   "options": [
+    "৫০%",
+    "৩০%",
+    "৩৩%",
+    "৩১%"
+   ],
+   "answer": "৫০%",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-185",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সময় ও কাজ",
+   "question": "১২ জন শ্রমিক ৩ দিনে ৭২০ টাকা আয় করে। তবে ৯ জন শ্রমিক সমপরিমাণ টাকা আয় করবে—",
+   "options": [
+    "৫ দিনে",
+    "৪ দিনে",
+    "৬ দিনে",
+    "৩ দিনে"
+   ],
+   "answer": "৪ দিনে",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-186",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সময় ও দূরত্ব",
+   "question": "লঞ্চ ও স্রোতের গতিবেগ যথাক্রমে ঘণ্টায় ১৮ কিমি ও ৬ কিমি। নদীপথে ৪৮ কিমি অতিক্রম করে পুনরায় ফিরে আসতে সময় লাগবে—",
+   "options": [
+    "১০ ঘণ্টা",
+    "৫ ঘণ্টা",
+    "৬ ঘণ্টা",
+    "৮ ঘণ্টা"
+   ],
+   "answer": "৬ ঘণ্টা",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-187",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ভগ্নাংশ",
+   "question": "কোনো সংখ্যার ১/২ অংশের সাথে ৬ যোগ করলে সংখ্যাটির ২/৩ অংশ হবে। সংখ্যাটি কত?",
+   "options": [
+    "৫৩",
+    "৬৩",
+    "৩৬",
+    "৩৫"
+   ],
+   "answer": "৩৬",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-188",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "৪৩ থেকে ৬০ এর মধ্যে মৌলিক সংখ্যার সংখ্যা—",
+   "options": [
+    "৫",
+    "৩",
+    "৭",
+    "৪"
+   ],
+   "answer": "৪",
+   "explanation": "৪৩, ৪৭, ৫৩, ৫৯।",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-189",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বাস্তব সংখ্যা",
+   "question": "যদি p একটি মৌলিক সংখ্যা হয় তবে √p —",
+   "options": [
+    "একটি স্বাভাবিক সংখ্যা",
+    "একটি পূর্ণ সংখ্যা",
+    "একটি মূলদ সংখ্যা",
+    "একটি অমূলদ সংখ্যা"
+   ],
+   "answer": "একটি অমূলদ সংখ্যা",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-190",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সূচক",
+   "question": "(√3·√5)⁴-এর মান কত?",
+   "options": [
+    "30",
+    "60",
+    "225",
+    "15"
+   ],
+   "answer": "225",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-191",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সময় ও কাজ",
+   "question": "ক এবং খ একত্রে একটি কাজ ১২ দিনে করতে পারে। ক একা কাজটি ২০ দিনে করতে পারে, খ একা কাজটি করতে পারবে —",
+   "options": [
+    "২৫ দিনে",
+    "৩০ দিনে",
+    "৩৫ দিনে",
+    "৪০ দিনে"
+   ],
+   "answer": "৩০ দিনে",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-192",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "৭২ সংখ্যাটির মোট ভাজক আছে—",
+   "options": [
+    "৯টি",
+    "১০টি",
+    "১১টি",
+    "১২টি"
+   ],
+   "answer": "১২টি",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-193",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "দুটি ক্রমিক পূর্ণসংখ্যা নির্ণয় করুন, যাদের বর্গের অন্তর ৪৭—",
+   "options": [
+    "২১ এবং ২২",
+    "২২ এবং ২৩",
+    "২৩ এবং ২৪",
+    "২৪ এবং ২৫"
+   ],
+   "answer": "২৩ এবং ২৪",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-194",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "x + y = 8, x − y = 6 হলে, x² + y²-এর মান —",
+   "options": [
+    "40",
+    "60",
+    "50",
+    "80"
+   ],
+   "answer": "50",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-195",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "a + 1/a = √3 হলে, a² + 1/a² -এর মান—",
+   "options": [
+    "6",
+    "4",
+    "2",
+    "1"
+   ],
+   "answer": "1",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-196",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ক্ষেত্রফল",
+   "question": "একটি বর্গক্ষেত্রের বাহুর দৈর্ঘ্য ৮ ফুট হলে, ঐ বর্গক্ষেত্রের কর্ণের ওপর অঙ্কিত বর্গক্ষেত্রের ক্ষেত্রফল কত?",
+   "options": [
+    "১৫৬ বর্গফুট",
+    "১৬৪ বর্গফুট",
+    "১২৮ বর্গফুট",
+    "২১৮ বর্গফুট"
+   ],
+   "answer": "১২৮ বর্গফুট",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-197",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বাস্তব সংখ্যা",
+   "question": "√2/(√6 + 2) সমান—",
+   "options": [
+    "√3 + √2",
+    "8 − √2",
+    "√3 − √2",
+    "√3 + 2"
+   ],
+   "answer": "√3 − √2",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-198",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "x² − 8x − 8y + 16 + y²-এর সঙ্গে কত যোগ করলে যোগফল একটি পূর্ণবর্গ হবে?",
+   "options": [
+    "−2xy",
+    "8xy",
+    "6xy",
+    "2xy"
+   ],
+   "answer": "2xy",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-199",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বহুপদী ও উৎপাদক",
+   "question": "x² − y² + 2y − 1-এর একটি উৎপাদক —",
+   "options": [
+    "x + y + 1",
+    "x − y",
+    "x + y − 1",
+    "x − y − 1"
+   ],
+   "answer": "x + y − 1",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs26-200",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বৃত্ত",
+   "question": "১৩ সেমি ব্যাসার্ধের বৃত্তের কেন্দ্র হতে ৫ সেমি দূরত্বে অবস্থিত জ্যা-এর দৈর্ঘ্য—",
+   "options": [
+    "২৪ সেমি",
+    "১৮ সেমি",
+    "১৬ সেমি",
+    "১২ সেমি"
+   ],
+   "answer": "২৪ সেমি",
+   "explanation": "",
+   "source": "২৬তম বিসিএস",
+   "bcs": 26,
+   "answerSource": "২৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  }
+ ]
+}

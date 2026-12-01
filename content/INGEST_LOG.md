@@ -45,6 +45,7 @@ a typing aid) → scripts/ingest/ovizatri/<pages>.py → validate. Lists (term �
 | ৫০তম বিসিএস | BCS QB P1 pp. 1–13 (অগ্রদূত) | bcs/bcs50.json | 197 (Q80 skipped; 3 low) | |
 | ৪৯তম বিসিএস (বিশেষ) | BCS QB P1 pp. 14–25 (উত্তরণ) | bcs/bcs49.json | 98 (Q18, Q69 'Blank' skipped; 3 low) | 100-mark general part only; pp. 26–30 = Bangla subject paper Q101–200 → skipped (DECISIONS #36) |
 | ৪৮তম বিসিএস (বিশেষ) | 41-48 pp. 8–13 (অগ্রদূত) | bcs/bcs48.json | 99 (Q27 needs a figure; 2 low) | প্রশ্নপত্র-১ only; pp. 1–7, 14–19 = মেডিকেল/ডেন্টাল প্রশ্নপত্র-২ → skipped |
+| ২৬তম বিসিএস | 40-10 pp. 209–228 (Professor's; 200-mark, 2-hour paper of 31.12.2004) | bcs/bcs26.json | 200 (14 low) | |
 | ২৭তম বিসিএস | 40-10 pp. 197–208 (Professor's; 100-mark, 18.11.2005; p. 201 = ad) | bcs/bcs27.json | 100 (4 low) | |
 | ২৮তম বিসিএস | 40-10 pp. 185–196 (Professor's; 100-mark, 28.11.2008) | bcs/bcs28.json | 100 (11 low; Q97 prints one option twice) | |
 | ২৯তম বিসিএস | 40-10 pp. 174–184 (Professor's; 100-mark, 14.08.2009) | bcs/bcs29.json | 100 (6 low) | |
@@ -68,5 +69,5 @@ a typing aid) → scripts/ingest/ovizatri/<pages>.py → validate. Lists (term �
 
 Re-read 2026-12-01: all non-figure skips (answer not in options, Blank/Note keys, hidden options) are now LOW questions; only figure questions remain in SKIPPED. Watch out: Bangla ৪ looks like Latin 8 in these scans (two "wrong" answers were misreads).
 
-**RESUME HERE (Question Bank):** `41-48 BCS` DONE (no 47th BCS in it). 38th–27th BCS DONE (36th Q10–20 missing from the PDF). NOW: 26th BCS in `40-10 BCS …` (starts p. 209). Write `scripts/ingest/bcs/bcs26.py`, then 25th … 10th; then BCIC QB, Petrobangla.
+**RESUME HERE (Question Bank):** `41-48 BCS` DONE (no 47th BCS in it). 38th–26th BCS DONE (36th Q10–20 missing from the PDF). NOW: 25th BCS in `40-10 BCS …` (starts p. 229). Write `scripts/ingest/bcs/bcs25.py`, then 24th … 10th; then BCIC QB, Petrobangla.
 Whole pages at 150 dpi (scripts/ingest/halves.py … 150 1 0.03 0.97 0.03 0.97) read fine; key = 'উত্তর' margin box (header strips: pdftoppm -r 45, top 13%). Then `40-10 BCS …` (342 pp), `BCIC QB` (67 pp), Petrobangla (172 pp, 2-page spreads).
