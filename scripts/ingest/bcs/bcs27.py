@@ -47,4 +47,14 @@ Q += [
  (33, E, "Structural Sentences (Simple-Complex-Compound)", "Identify the imperative sentence.", ["I shall go to college", "Matin is singing a song", "Stand up", "It has been raining since morning"], "গ", ""),
  (34, E, "Vocabulary", "Fill in the gap with the suitable word : To stay healthy, we must plan to have a balanced—", ["diet", "food", "drink", "environment"], "ক", ""),
 ]
-# RESUME: Q35 onward — next page to read: 201
+Q += [
+ (35, E, "Group Verbs", "The rich should not look down — the poor.", ["at", "for", "towards", "upon"], "ঘ", ""),
+ (36, E, "Verb", "I took a map with me, as I didn't want to — my way on the journey.", ["loose", "lose", "lost", "loss"], "খ", ""),
+ (37, E, "Appropriate Prepositions", "Every driver must be held — his own actions.", ["responsible for", "responsible to", "liable to", "blamed for"], "ক", ""),
+ (38, E, "Idioms & Phrases", "'Through thick and thin' means", ["under all conditions", "to make thick and thin", "not clear in understanding", "of great density"], "ক", ""),
+ (39, E, "Phrases", "'Prior to' means", ["after", "before", "immediately", "during the period of"], "খ", ""),
+ (40, E, "Vocabulary", "Nobody knocked him down; it was an—", ["incident", "occurrence", "accident", "event"], "গ", ""),
+ (41, MA, "ধারা", "১² + ২² + ৩² + ......... + ৫০² = কত?", ["৩৫৭২৫", "৪২৯২৫", "৪৫৫০০", "৪৭২২৫"], "খ", "", "৫০ × ৫১ × ১০১ / ৬ = ৪২৯২৫।"),
+ (42, MA, "লাভ-ক্ষতি", "৪ টাকায় ৫টি করে কিনে ৫ টাকায় ৪টি করে বিক্রয় করলে শতকরা কত লাভ হবে?", ["৪৫%", "৪৮.৫০%", "৫২.৭৫%", "৫৬.২৫%"], "ঘ", "", "২০টির ক্রয়মূল্য ১৬, বিক্রয়মূল্য ২৫ ⇒ ৯/১৬ × ১০০।"),
+]
+# RESUME: Q43 onward — next page to read: 203
