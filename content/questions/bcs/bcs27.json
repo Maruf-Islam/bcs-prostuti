@@ -1,0 +1,1806 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "bcs27",
+ "questions": [
+  {
+   "id": "bcs27-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "কোনটি উপন্যাস?",
+   "options": [
+    "নতুন চাঁদ",
+    "কন্যাকুমারী",
+    "গড্ডলিকা",
+    "নেমেসিস"
+   ],
+   "answer": "কন্যাকুমারী",
+   "explanation": "আবদুর রাজ্জাক।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "লৌকিক কাহিনীর প্রথম রচয়িতা কে?",
+   "options": [
+    "আলাওল",
+    "কোরেশী মগন",
+    "দৌলত কাজী",
+    "সৈয়দ সুলতান"
+   ],
+   "answer": "দৌলত কাজী",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: সাময়িকপত্র",
+   "question": "সাপ্তাহিক 'সুধাকর'-এর সম্পাদক কে?",
+   "options": [
+    "মুন্সি মোহাম্মদ রিয়াজউদ্দিন আহমদ",
+    "মুন্সি মোহাম্মদ মেহের উল্লা",
+    "শেখ আব্দুর রহিম",
+    "ইসমাইল হোসেন সিরাজী"
+   ],
+   "answer": "শেখ আব্দুর রহিম",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: সাময়িকপত্র",
+   "question": "মাসিক মোহাম্মদী কোন সালে প্রকাশিত হয়?",
+   "options": [
+    "১৯২৬",
+    "১৯২৭",
+    "১৯২৮",
+    "১৯২৯"
+   ],
+   "answer": "১৯২৭",
+   "explanation": "৬ নভেম্বর ১৯২৭ নতুনভাবে 'মাসিক মোহাম্মদী'।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: সাময়িকপত্র",
+   "question": "কোন পত্রিকাটি ১৯২৩ সালে প্রকাশিত হয়?",
+   "options": [
+    "কালিকলম",
+    "প্রগতি",
+    "কল্লোল",
+    "সবুজপত্র"
+   ],
+   "answer": "কল্লোল",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: সাময়িকপত্র",
+   "question": "ঢাকা থেকে প্রকাশিত হয় কোন পত্রিকাটি?",
+   "options": [
+    "অরণি",
+    "পরিচয়",
+    "নবশক্তি",
+    "ক্রান্তি"
+   ],
+   "answer": "ক্রান্তি",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের উৎস",
+   "question": "গ্রিক শব্দ কোনটি?",
+   "options": [
+    "তুফান",
+    "লুঙ্গী",
+    "কুশন",
+    "দাম"
+   ],
+   "answer": "দাম",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "উপসর্গ",
+   "question": "বাংলা ভাষায় কয়টি খাঁটি বাংলা উপসর্গ আছে?",
+   "options": [
+    "উনিশ",
+    "কুড়ি",
+    "একুশ",
+    "বাইশ"
+   ],
+   "answer": "একুশ",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: রবীন্দ্রনাথ ঠাকুর",
+   "question": "'শিশুরাজ্যে এই মেয়েটি একটি ছোটখাট বর্গির উপদ্রব বলিলেই হয়।' রবীন্দ্রনাথ ঠাকুরের কোন গল্পের সংলাপ?",
+   "options": [
+    "একরাত্রি",
+    "শুভা",
+    "সমাপ্তি",
+    "পোস্টমাস্টার"
+   ],
+   "answer": "সমাপ্তি",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-010",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কোনটি?",
+   "options": [
+    "বাঙ্গালা সাহিত্যের ইতিহাস",
+    "বঙ্গভাষা ও সাহিত্য",
+    "বাংলা সাহিত্যের কথা",
+    "বাংলা সাহিত্যের রূপরেখা"
+   ],
+   "answer": "বঙ্গভাষা ও সাহিত্য",
+   "explanation": "দীনেশচন্দ্র সেন (১৮৯৬)।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-011",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "কত খ্রিষ্টাব্দে শরৎচন্দ্র চট্টোপাধ্যায় কলকাতা বিশ্ববিদ্যালয়ের 'জগত্তারিণী' পদক লাভ করেন?",
+   "options": [
+    "১৯১৬",
+    "১৯২৩",
+    "১৯৩৩",
+    "১৯০৩"
+   ],
+   "answer": "১৯২৩",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-012",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "রাজা রামমোহন রচিত বাংলা ব্যাকরণের নাম কি?",
+   "options": [
+    "মাগধীয় ব্যাকরণ",
+    "গৌড়িয়া ব্যাকরণ",
+    "মাতৃভাষা ব্যাকরণ",
+    "ভাষা ও ব্যাকরণ"
+   ],
+   "answer": "গৌড়িয়া ব্যাকরণ",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-013",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "প্রত্যয়",
+   "question": "'মেছো' শব্দের প্রকৃতি-প্রত্যয় কি?",
+   "options": [
+    "মাছ + ও",
+    "মেছ + ও",
+    "মাছি + উয়া > ও",
+    "মাছ + উয়া > ও"
+   ],
+   "answer": "মাছ + উয়া > ও",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-014",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সন্ধি",
+   "question": "কোন সন্ধিটি নিপাতনে সিদ্ধ?",
+   "options": [
+    "বাক্‌ + দান = বাগদান",
+    "উৎ + ছেদ = উচ্ছেদ",
+    "পর + পর = পরস্পর",
+    "সম + সার = সংসার"
+   ],
+   "answer": "পর + পর = পরস্পর",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-015",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "বাংলা মৌলিক নাটকের যাত্রা শুরু হয় কোন নাট্যকারের হাতে?",
+   "options": [
+    "মধুসূদন দত্ত",
+    "দীনবন্ধু মিত্র",
+    "জ্যোতিন্দ্রনাথ ঠাকুর",
+    "রামনারায়ণ তর্করত্ন"
+   ],
+   "answer": "রামনারায়ণ তর্করত্ন",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-016",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমাস",
+   "question": "প্রত্যক্ষ কোনো বস্তুর সাথে পরোক্ষ কোনো বস্তুর তুলনা করলে প্রত্যক্ষ বস্তুটিকে বলা হয় —।",
+   "options": [
+    "উপমিত",
+    "উপমান",
+    "উপমেয়",
+    "রূপক"
+   ],
+   "answer": "উপমেয়",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-017",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'পাখি সব করে রব রাতি পোহাইল' পঙ্‌ক্তির রচয়িতা —।",
+   "options": [
+    "রামনারায়ণ তর্করত্ন",
+    "বিহারী লাল",
+    "কৃষ্ণচন্দ্র মজুমদার",
+    "মদনমোহন তর্কালংকার"
+   ],
+   "answer": "মদনমোহন তর্কালংকার",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-018",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'আমি কিংবদন্তীর কথা বলছি'—এর রচয়িতা কে?",
+   "options": [
+    "সিকান্দার আবু জাফর",
+    "আবু জাফর ওবায়দুল্লাহ",
+    "ফররুখ আহমদ",
+    "আহসান হাবীব"
+   ],
+   "answer": "আবু জাফর ওবায়দুল্লাহ",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-019",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'জীবনে জ্যাঠামি ও সাহিত্যে ন্যাকামি' সহ্য করতে পারতেন না—",
+   "options": [
+    "বঙ্কিমচন্দ্র",
+    "সৈয়দ মুজতবা আলী",
+    "প্রমথ চৌধুরী",
+    "প্রমথনাথ বিশী"
+   ],
+   "answer": "প্রমথ চৌধুরী",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-020",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পদ প্রকরণ",
+   "question": "'এ মাটি সোনার বাড়া'—এ উদ্ধৃতিতে 'সোনা' কোন অর্থে ব্যবহার করা হয়েছে?",
+   "options": [
+    "বিশেষণের অতিশায়ন",
+    "রূপবাচক বিশেষণ",
+    "উপাদান বাচক বিশেষণ",
+    "বিধেয় বিশেষণ"
+   ],
+   "answer": "বিশেষণের অতিশায়ন",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-021",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "What would have happened if—?",
+   "options": [
+    "The bridge is broken",
+    "The bridge would break",
+    "The bridge had broken",
+    "The bridge had been broken"
+   ],
+   "answer": "The bridge had broken",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-022",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "Explain the meaning of 'Bring to pass'.",
+   "options": [
+    "Cause to destroy",
+    "Cause to happen",
+    "Cause to carry out",
+    "Cause to convince"
+   ],
+   "answer": "Cause to happen",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-023",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Which of the following sentences is the correct one?",
+   "options": [
+    "Paper is made of wood",
+    "Paper is made from wood",
+    "Paper is made by wood",
+    "Paper is made on wood"
+   ],
+   "answer": "Paper is made from wood",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-024",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "The word <u>bounty</u> is closest in meaning to",
+   "options": [
+    "generosity",
+    "familiar",
+    "dividing line",
+    "sympathy"
+   ],
+   "answer": "generosity",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-025",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Give the correct passive form of 'My teacher embodies all the good qualities'.",
+   "options": [
+    "All the good qualities are embodied by my teacher.",
+    "All the good qualities are embodied in my teacher.",
+    "All the good qualities are embodied to my teacher.",
+    "All the good qualities are embodied on my teacher."
+   ],
+   "answer": "All the good qualities are embodied in my teacher.",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-026",
+   "subject": "English Language & Literature",
+   "topic": "Narration",
+   "question": "Choose the correct indirect speech— She asked me, 'Are you happy in your new job?'",
+   "options": [
+    "She asked me if I was happy in my new job",
+    "She asked me if I have been happy in my new job",
+    "She asked me whether I am happy in my new job",
+    "She asked me if I had been happy in my new job"
+   ],
+   "answer": "She asked me if I was happy in my new job",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-027",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "The meaning of the word 'obese' is —",
+   "options": [
+    "very fat",
+    "ugly",
+    "tardy",
+    "obnoxious"
+   ],
+   "answer": "very fat",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-028",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A person who writes about his own life writes—",
+   "options": [
+    "a diary",
+    "a biography",
+    "an autobiography",
+    "a chronicle"
+   ],
+   "answer": "an autobiography",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-029",
+   "subject": "English Language & Literature",
+   "topic": "WH Question",
+   "question": "Which of the following sentences is correct?",
+   "options": [
+    "Why have you done this?",
+    "Why you had done this?",
+    "Why you have done this?",
+    "Why did you done this?"
+   ],
+   "answer": "Why have you done this?",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-030",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "What will be the correct preposition to complete the sentence? 'I am not good— translation'",
+   "options": [
+    "in",
+    "about",
+    "with",
+    "at"
+   ],
+   "answer": "at",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-031",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Which is the noun of the word 'beautiful'",
+   "options": [
+    "Beauty",
+    "Beautify",
+    "Beauteous",
+    "Beautifully"
+   ],
+   "answer": "Beauty",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-032",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Fill in the blank with appropriate perposition. 'Hurry up! we have to go — five minutes.'",
+   "options": [
+    "in",
+    "on",
+    "by",
+    "for"
+   ],
+   "answer": "by",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-033",
+   "subject": "English Language & Literature",
+   "topic": "Structural Sentences (Simple-Complex-Compound)",
+   "question": "Identify the imperative sentence.",
+   "options": [
+    "I shall go to college",
+    "Matin is singing a song",
+    "Stand up",
+    "It has been raining since morning"
+   ],
+   "answer": "Stand up",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-034",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Fill in the gap with the suitable word : To stay healthy, we must plan to have a balanced—",
+   "options": [
+    "diet",
+    "food",
+    "drink",
+    "environment"
+   ],
+   "answer": "diet",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-035",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "The rich should not look down — the poor.",
+   "options": [
+    "at",
+    "for",
+    "towards",
+    "upon"
+   ],
+   "answer": "upon",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-036",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I took a map with me, as I didn't want to — my way on the journey.",
+   "options": [
+    "loose",
+    "lose",
+    "lost",
+    "loss"
+   ],
+   "answer": "lose",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-037",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Every driver must be held — his own actions.",
+   "options": [
+    "responsible for",
+    "responsible to",
+    "liable to",
+    "blamed for"
+   ],
+   "answer": "responsible for",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-038",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "'Through thick and thin' means",
+   "options": [
+    "under all conditions",
+    "to make thick and thin",
+    "not clear in understanding",
+    "of great density"
+   ],
+   "answer": "under all conditions",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-039",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "'Prior to' means",
+   "options": [
+    "after",
+    "before",
+    "immediately",
+    "during the period of"
+   ],
+   "answer": "before",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-040",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Nobody knocked him down; it was an—",
+   "options": [
+    "incident",
+    "occurrence",
+    "accident",
+    "event"
+   ],
+   "answer": "accident",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-041",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ধারা",
+   "question": "১² + ২² + ৩² + ......... + ৫০² = কত?",
+   "options": [
+    "৩৫৭২৫",
+    "৪২৯২৫",
+    "৪৫৫০০",
+    "৪৭২২৫"
+   ],
+   "answer": "৪২৯২৫",
+   "explanation": "৫০ × ৫১ × ১০১ / ৬ = ৪২৯২৫।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-042",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লাভ-ক্ষতি",
+   "question": "৪ টাকায় ৫টি করে কিনে ৫ টাকায় ৪টি করে বিক্রয় করলে শতকরা কত লাভ হবে?",
+   "options": [
+    "৪৫%",
+    "৪৮.৫০%",
+    "৫২.৭৫%",
+    "৫৬.২৫%"
+   ],
+   "answer": "৫৬.২৫%",
+   "explanation": "২০টির ক্রয়মূল্য ১৬, বিক্রয়মূল্য ২৫ ⇒ ৯/১৬ × ১০০।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-043",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "এক ব্যবসায়ী একটি পণ্যের মূল্য ২৫% বাড়ালো, অতঃপর বর্ধিত মূল্য থেকে ২৫% কমালো। সর্বশেষ মূল্য সর্বপ্রথম মূল্যের তুলনায়—",
+   "options": [
+    "৪৫% কমানো হয়েছে",
+    "৬.২৫% কমানো হয়েছে",
+    "৫% বাড়ানো হয়েছে",
+    "৬.২৫% বাড়ানো হয়েছে"
+   ],
+   "answer": "৬.২৫% কমানো হয়েছে",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-044",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সময় ও কাজ",
+   "question": "যদি একটি কাজ ৯ জন লোক ১২ দিনে করতে পারে, অতিরিক্ত ৩ জন লোক নিয়োগ করলে কাজটি কতদিনে শেষ হবে?",
+   "options": [
+    "৭",
+    "৯",
+    "১০",
+    "১২"
+   ],
+   "answer": "৯",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-045",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "শিক্ষা সফরে যাওয়ার জন্য ২৪০০ টাকায় বাস ভাড়া করা হলো এবং প্রত্যেক ছাত্র/ছাত্রী সমান ভাড়া বহন করবে ঠিক হলো। অতিরিক্ত ১০ জন ছাত্র/ছাত্রী যাওয়ায় প্রতি জনের ভাড়া ৮ টাকা কমে গেল। বাসে কতজন ছাত্র/ছাত্রী গিয়েছিল?",
+   "options": [
+    "৪০",
+    "৪৮",
+    "৫০",
+    "৬০"
+   ],
+   "answer": "৬০",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-046",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "গড়",
+   "question": "পিতা, মাতা ও পুত্রের বয়সের গড় ৩৭ বছর। আবার পিতা ও পুত্রের বয়সের গড় ৩৫ বছর। মাতার বয়স কত?",
+   "options": [
+    "৩৮ বছর",
+    "৪১ বছর",
+    "৪৫ বছর",
+    "৪৮ বছর"
+   ],
+   "answer": "৪১ বছর",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-047",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "যদি (x − y)² = 14 এবং xy = 2 হয় তবে x² + y² = কত?",
+   "options": [
+    "12",
+    "14",
+    "16",
+    "18"
+   ],
+   "answer": "18",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-048",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বৃত্ত",
+   "question": "বৃত্তের ব্যাস তিনগুণ বৃদ্ধি করলে ক্ষেত্রফল কতগুণ বৃদ্ধি পাবে?",
+   "options": [
+    "৪",
+    "৯",
+    "১২",
+    "১৬"
+   ],
+   "answer": "৯",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-049",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ক্ষেত্রফল",
+   "question": "একটি সমদ্বিবাহু সমকোণী ত্রিভুজের অতিভুজের দৈর্ঘ্য ১২ সেমি হলে ত্রিভুজটির ক্ষেত্রফল কত বর্গ সেমি?",
+   "options": [
+    "৩৬",
+    "৪৮",
+    "৫৬",
+    "৭২"
+   ],
+   "answer": "৩৬",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-050",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "৬০ থেকে ৮০ এর মধ্যবর্তী বৃহত্তম ও ক্ষুদ্রতম মৌলিক সংখ্যার অন্তর হবে",
+   "options": [
+    "৮",
+    "১২",
+    "১৮",
+    "১৪০"
+   ],
+   "answer": "১৮",
+   "explanation": "৭৯ − ৬১ = ১৮।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-051",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "NIPORT কি?",
+   "options": [
+    "জনসংখ্যা বিষয়ক গবেষণা প্রতিষ্ঠান",
+    "পোলট্রি ফার্ম বিষয়ক গবেষণা প্রতিষ্ঠান",
+    "নদীবন্দর বিষয়ক গবেষণা প্রতিষ্ঠান",
+    "বন্দর বিষয়ক গবেষণা প্রতিষ্ঠান"
+   ],
+   "answer": "জনসংখ্যা বিষয়ক গবেষণা প্রতিষ্ঠান",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-052",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "সংবিধানের কোন অনুচ্ছেদে 'রাষ্ট্র ও গণজীবনের সর্বস্তরে নারী পুরুষের সমান অধিকার লাভ করিবেন' বলা আছে?",
+   "options": [
+    "১০ নং অনুচ্ছেদে",
+    "২১ (২) নং অনুচ্ছেদে",
+    "২৭ নং অনুচ্ছেদে",
+    "২৮ (২) নং অনুচ্ছেদে"
+   ],
+   "answer": "২৮ (২) নং অনুচ্ছেদে",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-053",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "UNDP রিপোর্ট সেপ্টেম্বর ২০০৫ সাল মোতাবেক বাংলাদেশের মাথাপিছু আয় কত?",
+   "options": [
+    "৪৪৪ ডলার",
+    "৭৭০ ডলার",
+    "১০৭০ ডলার",
+    "১৭৭০ ডলার"
+   ],
+   "answer": "১৭৭০ ডলার",
+   "explanation": "মানব উন্নয়ন রিপোর্ট ২০০৫ (৭ সেপ্টেম্বর ২০০৫)।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-054",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "স্বাধীনতা যুদ্ধে অবদানের জন্য 'বীরপ্রতীক' উপাধি লাভ করে কতজন?",
+   "options": [
+    "৭ জন",
+    "৬৮ জন",
+    "১৭৫ জন",
+    "৪২৬ জন"
+   ],
+   "answer": "৪২৬ জন",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-055",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "বাংলাদেশের ইক্ষু গবেষণা ইনস্টিটিউট কোথায় অবস্থিত?",
+   "options": [
+    "দিনাজপুর",
+    "গোপালপুর",
+    "পাকশী",
+    "ঈশ্বরদী"
+   ],
+   "answer": "ঈশ্বরদী",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-056",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "টেকসই উন্নয়ন",
+   "question": "মিলেনিয়াম ডেভেলপমেন্ট গোল অর্জন করার কথা কোন সময়ে?",
+   "options": [
+    "২০১০ সাল",
+    "২০১৫ সাল",
+    "২০২০ সাল",
+    "২০২৫ সাল"
+   ],
+   "answer": "২০১৫ সাল",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-057",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "রাজারবাগ পুলিশ লাইনে 'দুর্জয়' ভাস্কর্যটির শিল্পী কে?",
+   "options": [
+    "হামিদুর রহমান",
+    "মৃণাল হক",
+    "শামিম শিকদার",
+    "নভেরা আহমেদ"
+   ],
+   "answer": "মৃণাল হক",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-058",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "যোগাযোগ ও অবকাঠামো",
+   "question": "চট্টগ্রাম-কক্সবাজার সাবমেরিন কেবলস অপটিক্যাল ফাইবার স্থাপন করার জন্য বাংলাদেশ সরকারকে কত দূরত্বের ব্যয় বহন করতে হবে?",
+   "options": [
+    "৭০০ কিমি",
+    "৫৭০ কিমি",
+    "৩০০ কিমি",
+    "১৭০ কিমি"
+   ],
+   "answer": "১৭০ কিমি",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-059",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "…… সেনানিবাসে অবস্থিত মুক্তিযুদ্ধের স্মৃতিস্তম্ভের নাম কি?",
+   "options": [
+    "বিজয়স্তম্ভ",
+    "বিজয়কেতন",
+    "স্বাধীনতা সোপান",
+    "রক্ত সোপান"
+   ],
+   "answer": "রক্ত সোপান",
+   "explanation": "প্রশ্নের প্রথম শব্দ (সেনানিবাসের নাম) জলছাপে ঢাকা। বইয়ের উত্তর 'রক্ত সোপান' — এটি সাভার সেনানিবাসে। প্রশ্ন সংশোধন করুন।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs27-060",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "বাংলাদেশের পোস্টাল একাডেমি কোথায় অবস্থিত?",
+   "options": [
+    "রাজশাহী",
+    "ঢাকা",
+    "চট্টগ্রাম",
+    "খুলনা"
+   ],
+   "answer": "রাজশাহী",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-061",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "যোগাযোগ ও অবকাঠামো",
+   "question": "প্রস্তাবিত পদ্মা সেতুর দৈর্ঘ্য কত কিমি?",
+   "options": [
+    "৫.০৩",
+    "৬.০৩",
+    "৪.৮",
+    "৬.৮"
+   ],
+   "answer": "৫.০৩",
+   "explanation": "বইয়ের উত্তর 'Note': পদ্মা সেতুর দৈর্ঘ্য ৬.১৫ কিমি (আগের প্রস্তাবে ৫.৮ কিমি) — অপশনে নেই। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs27-062",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "স্বাস্থ্য",
+   "question": "বাংলাদেশে সর্বপ্রথম কোন মহিলা টেস্টটিউব শিশুর মা হন?",
+   "options": [
+    "পারভীন ফাতেমা",
+    "ফিরোজা বেগম",
+    "রওশন জাহান",
+    "কানিজ ফাতেমা"
+   ],
+   "answer": "ফিরোজা বেগম",
+   "explanation": "৩০ মে ২০০১।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-063",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন",
+   "question": "বাংলাদেশ জাতিসংঘের কততম সদস্য?",
+   "options": [
+    "১৩৬তম",
+    "১৩৭তম",
+    "১৩৮তম",
+    "১৩৯তম"
+   ],
+   "answer": "১৩৬তম",
+   "explanation": "১৭ সেপ্টেম্বর ১৯৭৪।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-064",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভাষা আন্দোলন",
+   "question": "কেন্দ্রীয় শহীদ মিনারের স্থপতি কে?",
+   "options": [
+    "তানভীর কবীর",
+    "হামিদুর রহমান",
+    "হামিদুজ্জামান",
+    "অক্কার বাদল"
+   ],
+   "answer": "হামিদুর রহমান",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-065",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন",
+   "question": "জাতিসংঘ সাধারণ পরিষদের প্রথম বাংলাদেশী সভাপতি কে?",
+   "options": [
+    "বি এ সিদ্দিকী",
+    "খাজা ওয়াসিউদ্দিন",
+    "হুমায়ুন রশীদ চৌধুরী",
+    "শমসের মবিন চৌধুরী"
+   ],
+   "answer": "হুমায়ুন রশীদ চৌধুরী",
+   "explanation": "৪১তম অধিবেশন (১৯৮৬)।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-066",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "স্বাধীনতা যুদ্ধে অবদান রাখার জন্য কতজন মহিলাকে বীরপ্রতীক উপাধিতে ভূষিত করা হয়?",
+   "options": [
+    "৫ জন",
+    "৭ জন",
+    "২ জন",
+    "৬ জন"
+   ],
+   "answer": "২ জন",
+   "explanation": "ক্যাপ্টেন সেতারা বেগম ও তারামন বিবি।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-067",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "কর্মসংস্থান ব্যাংক প্রতিষ্ঠিত হয় কোন সনে?",
+   "options": [
+    "১৯৯৫",
+    "১৯৯৬",
+    "১৯৯৮",
+    "২০০১"
+   ],
+   "answer": "১৯৯৮",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-068",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "জনসংখ্যা",
+   "question": "লোকসংখ্যার দিক থেকে বাংলাদেশ বিশ্বের কততম স্থানে?",
+   "options": [
+    "৫ম",
+    "৭ম",
+    "৮ম",
+    "১০ম"
+   ],
+   "answer": "৮ম",
+   "explanation": "UNFPA ২০০৫ অনুযায়ী।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-069",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পর্যটন",
+   "question": "সেন্ট মার্টিন দ্বীপের আয়তন কত বর্গ কিলোমিটার?",
+   "options": [
+    "৮",
+    "১০",
+    "১২",
+    "১৪"
+   ],
+   "answer": "৮",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-070",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "বাংলাদেশে পরমাণু শক্তি কমিশন গঠিত হয় কোন সনে?",
+   "options": [
+    "১৯৭২",
+    "১৯৭৩",
+    "১৯৭৫",
+    "১৯৯৭"
+   ],
+   "answer": "১৯৭৩",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-071",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "কোন ইঞ্জিনে কার্বুরেটর থাকে?",
+   "options": [
+    "পেট্রোল ইঞ্জিনে",
+    "ডিজেল ইঞ্জিনে",
+    "রকেট ইঞ্জিনে",
+    "বিমান ইঞ্জিনে"
+   ],
+   "answer": "পেট্রোল ইঞ্জিনে",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-072",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "সর্বাপেক্ষা ছোট তরঙ্গ দৈর্ঘ্যের বিকিরণ হচ্ছে—",
+   "options": [
+    "আলফা রশ্মি",
+    "বিটা রশ্মি",
+    "গামা রশ্মি",
+    "রঞ্জন রশ্মি"
+   ],
+   "answer": "গামা রশ্মি",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-073",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "মানুষের হৃৎপিণ্ডে কতটি প্রকোষ্ঠ থাকে?",
+   "options": [
+    "দুটি",
+    "চারটি",
+    "ছয়টি",
+    "আটটি"
+   ],
+   "answer": "চারটি",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-074",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "প্রেসার কুকারে রান্না তাড়াতাড়ি হয়, কারণ—",
+   "options": [
+    "রান্নার জন্য শুধু তাপ নয় চাপও কাজে লাগে",
+    "বদ্ধ পাত্রে তাপ সংরক্ষিত হয়",
+    "উচ্চচাপে তরলের স্ফুটনাংক বৃদ্ধি পায়",
+    "সঞ্চিত বাষ্পের তাপ রান্নার সহায়ক"
+   ],
+   "answer": "উচ্চচাপে তরলের স্ফুটনাংক বৃদ্ধি পায়",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-075",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "বিলিরুবিন তৈরি হয়—",
+   "options": [
+    "পিত্তথলিতে",
+    "কিডনীতে",
+    "প্লীহায়",
+    "যকৃতে"
+   ],
+   "answer": "প্লীহায়",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-076",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "মানুষের গায়ের রং কোন উপাদানের উপর নির্ভর করে?",
+   "options": [
+    "মেলানিন",
+    "থায়ামিন",
+    "ক্যারোটিন",
+    "হিমোগ্লোবিন"
+   ],
+   "answer": "মেলানিন",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-077",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "বাদুড় অন্ধকারে চলাফেরা করে কিভাবে?",
+   "options": [
+    "তীক্ষ্ণ দৃষ্টিসম্পন্ন চোখের সাহায্যে",
+    "ক্রমাগত শব্দ উৎপন্নের মাধ্যমে অবস্থান নির্ণয় করে",
+    "সৃষ্ট শব্দের প্রতিধ্বনি শুনে",
+    "অলৌকিকভাবে"
+   ],
+   "answer": "সৃষ্ট শব্দের প্রতিধ্বনি শুনে",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-078",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "গাছের খাদ্য তালিকায় আছে",
+   "options": [
+    "N, P, K, S ও Zn",
+    "Na, P, K, S ও Zn",
+    "N, B, K, S ও Al",
+    "N, P, K, S ও Al"
+   ],
+   "answer": "N, P, K, S ও Zn",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-079",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "নিচের কোনটি DNA-এর নাইট্রোজেন বেস?",
+   "options": [
+    "ইউরাসিল",
+    "গোয়ানিন",
+    "পিরিডক্সিন",
+    "অ্যাসপারাজিন"
+   ],
+   "answer": "গোয়ানিন",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-080",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "নিচের কোনটি পরমাণুর নিউক্লিয়াসে থাকে না?",
+   "options": [
+    "meson",
+    "neutron",
+    "proton",
+    "electron"
+   ],
+   "answer": "electron",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-081",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "সাম্প্রতিক বিষয়াবলি",
+   "question": "২০০৫ সালে যুক্তরাষ্ট্রের দক্ষিণ বা দক্ষিণ-পশ্চিম অঞ্চলে সর্বপ্রথম কোন হারিকেনটি আঘাত হানে?",
+   "options": [
+    "ডেনিস",
+    "ক্যাটরিনা",
+    "আইভান",
+    "রিটা"
+   ],
+   "answer": "ক্যাটরিনা",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-082",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "কোন দেশটি স্ক্যান্ডিনেভিয়ার অন্তর্ভুক্ত নয়?",
+   "options": [
+    "ডেনমার্ক",
+    "ফিনল্যান্ড",
+    "নেদারল্যান্ডস",
+    "যুক্তরাষ্ট্র"
+   ],
+   "answer": "নেদারল্যান্ডস",
+   "explanation": "বইয়ের উত্তর 'গ, ঘ' — নেদারল্যান্ডস ও যুক্তরাষ্ট্র দুটোই স্ক্যান্ডিনেভিয়ার বাইরে; দুটি অপশন সঠিক। প্রয়োজনে অপশন সম্পাদনা করুন।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs27-083",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "মুসলমান প্রধান না হয়েও কোন দেশটি ইসলামী সহযোগিতা সংস্থার সদস্য?",
+   "options": [
+    "নাইজেরিয়া",
+    "লেবানন",
+    "নাইজার",
+    "উগান্ডা"
+   ],
+   "answer": "উগান্ডা",
+   "explanation": "বইয়ের তথ্য: উগান্ডায় মুসলমান ৩৬%।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-084",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "কিউবায় ক্ষেপণাস্ত্র সঙ্কটের সময় যুক্তরাষ্ট্রের প্রেসিডেন্ট কে ছিলেন?",
+   "options": [
+    "রিচার্ড এম নিক্সন",
+    "জন এফ কেনেডি",
+    "লিন্ডন বেইনস জনসন",
+    "হ্যারি এস ট্রুম্যান"
+   ],
+   "answer": "জন এফ কেনেডি",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-085",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "মার্কিন যুক্তরাষ্ট্রের কোন প্রেসিডেন্ট ১২ বছর ক্ষমতায় অধিষ্ঠিত ছিলেন?",
+   "options": [
+    "হ্যারি এস ট্রুম্যান",
+    "ফ্রাঙ্কলিন রুজভেল্ট",
+    "জেমস মনরো",
+    "তথ্যটি সঠিক নয়"
+   ],
+   "answer": "ফ্রাঙ্কলিন রুজভেল্ট",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-086",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "ভারতীয় লোকসভার নির্বাচিত সদস্য সংখ্যা কত?",
+   "options": [
+    "৫৪৩",
+    "৫৪৫",
+    "৪১৪",
+    "৫৪০"
+   ],
+   "answer": "৫৪৩",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-087",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "কোন দেশের মহিলারা সর্বপ্রথম ভোটাধিকার লাভ করে?",
+   "options": [
+    "মার্কিন যুক্তরাষ্ট্র",
+    "নিউজিল্যান্ড",
+    "বাহামা",
+    "সুইজারল্যান্ড"
+   ],
+   "answer": "নিউজিল্যান্ড",
+   "explanation": "১৮৯৩।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-088",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক চুক্তি ও সনদ",
+   "question": "রাসায়নিক অস্ত্র চুক্তি (Chemical Weapons Convention) কোন সালে স্বাক্ষরিত হয়?",
+   "options": [
+    "১৯৯০",
+    "১৯৯৩",
+    "১৯৯৬",
+    "১৯৯৯"
+   ],
+   "answer": "১৯৯৩",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-089",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "কোন পরিষদের সুপারিশক্রমে জাতিসংঘে নতুন সদস্য গ্রহণ করা হয়?",
+   "options": [
+    "অছি পরিষদ",
+    "সাধারণ পরিষদ",
+    "নিরাপত্তা পরিষদ",
+    "অর্থনৈতিক ও সামাজিক পরিষদ"
+   ],
+   "answer": "নিরাপত্তা পরিষদ",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-090",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পুরস্কার ও সম্মাননা",
+   "question": "কোন মুসলিম মনীষী সর্বপ্রথম নোবেল পুরস্কার পান?",
+   "options": [
+    "ইয়াসির আরাফাত",
+    "নাগীব মাহফুজ",
+    "আনোয়ার সাদাত",
+    "প্রফেসর আব্দুস সালাম"
+   ],
+   "answer": "আনোয়ার সাদাত",
+   "explanation": "১৯৭৮, শান্তি।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-091",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "বাদশা ফাহাদের পর সৌদি বাদশা কে হন?",
+   "options": [
+    "খালেদ",
+    "ফয়সাল",
+    "আব্দুল আজিজ",
+    "আবদুল্লাহ"
+   ],
+   "answer": "আবদুল্লাহ",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-092",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "অক্সফাম (Oxfam)-এর সদর দপ্তর কোথায়?",
+   "options": [
+    "নিউইয়র্ক",
+    "ক্যামেব্রিজ",
+    "লন্ডন",
+    "হেগ"
+   ],
+   "answer": "লন্ডন",
+   "explanation": "বইয়ের তথ্য অনুযায়ী।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-093",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "কোনটি বিংশ শতাব্দীর শেষভাগে উপনিবেশবাদের নিগড় থেকে মুক্ত হয়?",
+   "options": [
+    "হংকং",
+    "শ্রীলংকা",
+    "ম্যাকাউ",
+    "বাংলাদেশ"
+   ],
+   "answer": "ম্যাকাউ",
+   "explanation": "২০ ডিসেম্বর ১৯৯৯।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-094",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক চুক্তি ও সনদ",
+   "question": "নিচের কোন চুক্তিটি যুক্তরাষ্ট্রের সিনেটে অনুমোদিত হয়নি?",
+   "options": [
+    "এবিএম চুক্তি (ABM)",
+    "সল্ট-১ চুক্তি (SALT-1)",
+    "সল্ট-২ চুক্তি (SALT-2)",
+    "স্টার্ট-২ চুক্তি (START-2)"
+   ],
+   "answer": "সল্ট-২ চুক্তি (SALT-2)",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-095",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পুরস্কার ও সম্মাননা",
+   "question": "Amnesty International কত সালে নোবেল শান্তি পুরস্কার পেয়েছিল?",
+   "options": [
+    "১৯৭৭",
+    "১৯৭৮",
+    "১৯৭৯",
+    "১৯৮১"
+   ],
+   "answer": "১৯৭৭",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-096",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক চুক্তি ও সনদ",
+   "question": "START-2 কি?",
+   "options": [
+    "টিভিতে সম্প্রচারিত একটি সিরিয়াল",
+    "বাণিজ্য সংক্রান্ত একটি চুক্তি",
+    "কৌশলগত অস্ত্রহ্রাস সংক্রান্ত চুক্তি",
+    "এর কোনোটিই নয়"
+   ],
+   "answer": "কৌশলগত অস্ত্রহ্রাস সংক্রান্ত চুক্তি",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-097",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "আসিয়ান রিজিওনাল ফোরাম (ARF)-এর সদস্য সংখ্যা কত?",
+   "options": [
+    "২১",
+    "২২",
+    "২৩",
+    "২৬"
+   ],
+   "answer": "২৬",
+   "explanation": "বইয়ের উত্তর '২৬', কিন্তু বাংলাদেশ ২৬তম সদস্য হয় ২৮ জুলাই ২০০৬ — পরীক্ষার সময় (নভেম্বর ২০০৫) সদস্য ছিল ২৫; বর্তমানে ২৭। প্রশ্নটি সময়নির্ভর, যাচাই করুন।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs27-098",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "মালয়েশিয়ার সাবেক প্রধানমন্ত্রী ড. মাহাথির মোহাম্মদ কত বছর ক্ষমতায় ছিলেন?",
+   "options": [
+    "২১ বছর",
+    "২২ বছর",
+    "২৪ বছর",
+    "২৫ বছর"
+   ],
+   "answer": "২২ বছর",
+   "explanation": "১৯৮১–২০০৩।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-099",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন",
+   "question": "বাংলাদেশ কত সালে ইসলামী সম্মেলন সংস্থার সদস্যপদ লাভ করে?",
+   "options": [
+    "১৯৭২ সালে",
+    "১৯৭৩ সালে",
+    "১৯৭৪ সালে",
+    "১৯৭৫ সালে"
+   ],
+   "answer": "১৯৭৪ সালে",
+   "explanation": "",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs27-100",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "ইরাকের বর্তমান প্রেসিডেন্ট জালাল তালাবানি কোন সম্প্রদায়ের?",
+   "options": [
+    "সুন্নি",
+    "শিয়া",
+    "কুর্দি",
+    "খ্রিস্টান"
+   ],
+   "answer": "কুর্দি",
+   "explanation": "বইয়ের নোট: বর্তমান প্রেসিডেন্ট বারহাম সালিহ-ও কুর্দি।",
+   "source": "২৭তম বিসিএস",
+   "bcs": 27,
+   "answerSource": "২৭তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  }
+ ]
+}
