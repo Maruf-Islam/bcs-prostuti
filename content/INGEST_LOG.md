@@ -67,6 +67,14 @@ a typing aid) → scripts/ingest/ovizatri/<pages>.py → validate. Lists (term �
 | ৪৫তম বিসিএস | 41-48 pp. 33–43 (অগ্রদূত) | bcs/bcs45.json | 193 (skipped 178, 179, 181, 183, 185–187 — figures/garbled; 9 low) | |
 | ৪৬তম বিসিএস | 41-48 pp. 20–32 (অগ্রদূত) | bcs/bcs46.json | 192 (skipped 9, 22, 25, 26, 28, 30, 45 — figures / answer not in options; book has no Q200; 6 low) | |
 
+## Petrobangla (Eminent "বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ মন্ত্রণালয় জব সলিউশন" — `ilide.info-petrobangla-…pdf`)
+PDF = selected book pages only. PDF→book: PDF 9–15 = book 3–9 (portrait), PDF 16–61 = spreads 10–101, 62–67 = 150–161, 68 = 175, 69–79 = 176–197,
+80 = 225, 81–93 = 226–253, 94 = 254, 95–96 = 256–259, 97 = 263, 98–110 = 264–285 + 296–313 (gaps 286–295), 111–123 = 326–351, 124–127 = 506–513, 128+ = 557–688 (power sector/viva/reference).
+Render: scratchpad pg.py (pdfimages; landscape → L/R halves ×1.25). Answer = "ব্যাখ্যা (উত্তর: X)" under each question. `scripts/ingest/petro/<module>.py` → `petro/build.py`.
+| exam | book pages | file | questions | notes |
+|---|---|---|---|---|
+| বাপেক্স সহকারী ব্যবস্থাপক (সাধারণ) ২০২৩ | 3–12 | petrobangla/pb01_bapex_am_2023.json | 60 (6 low) | Q54–60 = book's সাম্প্রতিক set (answers as of 27.01.2023) |
+
 Re-read 2026-12-01: all non-figure skips (answer not in options, Blank/Note keys, hidden options) are now LOW questions; only figure questions remain in SKIPPED. Watch out: Bangla ৪ looks like Latin 8 in these scans (two "wrong" answers were misreads).
 
 **RESUME HERE (Question Bank):** `41-48 BCS` DONE (no 47th BCS in it). 38th–26th BCS DONE (36th Q10–20 missing from the PDF). **25th–10th BCS DROPPED (user, 2026-12-02).** NOW: Petrobangla (`ilide.info-petrobangla-jobsolution-eminent-…pdf`) — every question with a full explanation; then BCIC QB.

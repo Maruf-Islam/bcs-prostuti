@@ -109,3 +109,44 @@ Q += [
  (43, I, "দেশ পরিচিতি", "What is the capital of Canada?", ["Montreal", "Toronto", "Ottawa", "Edmonton"], "C",
   "কানাডার রাজধানী অটোয়া। আরও: আইসল্যান্ড – রেইকিয়াভিক, ফিনল্যান্ড – হেলসিংকি, আয়ারল্যান্ড – ডাবলিন, লাটভিয়া – রিগা, লিথুয়ানিয়া – ভিলনিয়াস, সুইডেন – স্টকহোম, পর্তুগাল – লিসবন, সার্বিয়া – বেলগ্রেড, কসোভো – প্রিস্টিনা।"),
 ]
+PAGES.update({**{k: 10 for k in range(45, 49)}, **{k: 11 for k in range(49, 54)}, **{k: 12 for k in range(54, 61)}})
+Q += [
+ (44, C, "আইসিটি পরিচিতি", "In the digital world, IoT stands for", ["Internet of Transmission", "Internet of Things", "Internet of Transmission (বইয়ে একই অপশন দুবার)", "Internet of Technologies"], "B",
+  "IoT = Internet of Things — ইন্টারনেটের মাধ্যমে নানা ইলেকট্রনিক ডিভাইস পরস্পর যুক্ত থাকে। আরও: GUI = Graphical User Interface, BIOS = Basic Input Output System, ASCII = American Standard Code for Information Interchange, BCD = Binary Coded Decimal, WiMAX = Worldwide Interoperability for Microwave Access, Wi-Fi = Wireless Fidelity, VSAT = Very Small Aperture Terminal।"),
+ (45, B, "যোগাযোগ ও অবকাঠামো", "Keane Bridge is located in ____.", ["Bogura", "Mymensingh", "Khulna", "Sylhet"], "D",
+  "কীন ব্রিজ সিলেট শহরে সুরমা নদীর উপর লোহার সেতু; আসামের গভর্নর মাইকেল কীনের নামে, নির্মাণ শুরু ১৯৩৩ সালে — সিলেটের 'প্রবেশদ্বার'। আরও: লালন শাহ সেতু – পদ্মা (কুষ্টিয়া), খান জাহান আলী সেতু – রূপসা (খুলনা), শাহ আমানত সেতু – কর্ণফুলী (চট্টগ্রাম), হাজী শরীয়তউল্লাহ সেতু – আড়িয়াল খাঁ (মাদারীপুর)।"),
+ (46, B, "সংস্কৃতি ও ঐতিহ্য", "Historical Panam City is located in", ["Dinajpur", "Rangpur", "Cumilla", "Narayanganj"], "D",
+  "পানাম নগর নারায়ণগঞ্জ জেলার সোনারগাঁয়ে অবস্থিত ঐতিহ্যবাহী প্রাচীন শহর; সোনারগাঁর বড় নগর, খাস নগর ও পানাম নগরের মধ্যে সবচেয়ে আকর্ষণীয়, বার ভূঁইয়াদের ইতিহাসের সাথে জড়িত। সোনারগাঁর পূর্বনাম সুবর্ণগ্রাম; ঈসা খাঁর স্ত্রী সোনাবিবির নামে নামকরণ।"),
+]
+LOW[47] = (C, "ইনপুট-আউটপুট ও সফটওয়্যার", "In Excel, the COUNT() function ____", ["counts cells having alphabets", "counts empty cells", "counts cells having number", "counts non-empty cells"], "D",
+           "বইয়ের উত্তর D। বাস্তবে Excel-এ COUNT() শুধু সংখ্যা থাকা সেল গোনে (=COUNT(A1:A5)); অ-ফাঁকা সব সেল গোনে COUNTA(), ফাঁকা সেল গোনে COUNTBLANK()।",
+           "সঠিক উত্তর C (counts cells having number) হওয়ার কথা; বইয়ের D আসলে COUNTA-এর কাজ।")
+Q += [
+ (48, B, "মুক্তিযুদ্ধ", "The military operation carried out by the Pakistan Army in the erstwhile East Pakistan in March 1971 was named operation?", ["Searchlight", "Jackpot", "Bliz", "Jinnah"], "A",
+  "২৫ মার্চ ১৯৭১ রাতে পাকিস্তান সেনাবাহিনীর গণহত্যা অভিযানের নাম 'অপারেশন সার্চলাইট'। আরও: অপারেশন জ্যাকপট – ১৯৭১ সালে মুক্তিবাহিনীর নৌ-কমান্ডো অভিযান; অপারেশন সি লায়ন – ব্রিটেনে জার্মান অভিযান (২য় বিশ্বযুদ্ধ); অপারেশন সি অ্যাঞ্জেল – ১৯৯১ সালের ঘূর্ণিঝড়ে যুক্তরাষ্ট্রের সাহায্য।"),
+ (49, B, "প্রতিষ্ঠান ও সংস্থা", "Rabindra University is located at", ["Mymensingh", "Shahzadpur", "Netrokona", "Modhupur"], "B",
+  "রবীন্দ্র বিশ্ববিদ্যালয়, বাংলাদেশ সিরাজগঞ্জের শাহজাদপুরে (কবিগুরুর কাছারিবাড়ির স্মৃতিধন্য এলাকা)। ভিত্তিপ্রস্তর ৮ মে ২০১৫; আইন পাস ২০১৬; একাডেমিক কার্যক্রম শুরু ২০১৮ সালে।"),
+ (50, G, "প্রণালী ও খাল", "The strait that runs between Asia and Europe is known as:", ["Hormuz", "Bosphorus", "Bering", "Malacca"], "B",
+  "বসফরাস প্রণালী মর্মর সাগর ও কৃষ্ণ সাগরকে যুক্ত করেছে এবং এশিয়া ও ইউরোপকে পৃথক করেছে। আরও: বেরিং – এশিয়া ও উত্তর আমেরিকা, জিব্রাল্টার – মরক্কো ও স্পেন, বাব এল মান্দেব – এশিয়া ও আফ্রিকা, ইংলিশ চ্যানেল ও ডোভার – ফ্রান্স ও ব্রিটেন, কোরিয়া প্রণালী – কোরিয়া ও জাপান।"),
+ (51, B, "ভূপ্রকৃতি ও নদনদী", "Bhasanchar is in the district of", ["Rangamati", "Cox's Bazar", "Noakhali", "Laxmipur"], "C",
+  "ভাসানচর মেঘনা নদী ও বঙ্গোপসাগরের মোহনায় জেগে ওঠা দ্বীপ; নোয়াখালী জেলার হাতিয়া উপজেলার চর ঈশ্বর ইউনিয়নের অন্তর্গত। আরও: চর ফ্যাশন, চর কুকরি মুকরি – ভোলা; মুহুরীর চর – ফেনী; চর আলেকজান্ডার – লক্ষ্মীপুর; নির্মল চর – রাজশাহী।"),
+ (52, C, "ইনপুট-আউটপুট ও সফটওয়্যার", "Which of the following key combination is used to create a new document in MS Word?", ["Ctrl + W", "Shift + N", "Ctrl + N", "Alt + N"], "C",
+  "Ctrl + N = নতুন ডকুমেন্ট/উইন্ডো। আরও: Ctrl + E = Center, Ctrl + L = Left, Ctrl + R = Right, Ctrl + J = Justify alignment, Ctrl + H = Replace, Ctrl + W = ডকুমেন্ট বন্ধ।"),
+ (53, I, "টেকসই উন্নয়ন", "The SDG goals are intended to be achieved by the year ____.", ["2025", "2030", "2033", "2041"], "B",
+  "টেকসই উন্নয়ন লক্ষ্যমাত্রা (SDG) ২০১৬–২০৩০ মেয়াদি: লক্ষ্য ১৭টি, সুনির্দিষ্ট উদ্দেশ্য (target) ১৬৯টি, সূচক ২৩২টি।"),
+ (54, B, "শক্তি ও খনিজ সম্পদ", "India-Bangladesh Friendship Pipeline (IBFPL) will transport diesel from India to BPC depot in", ["Tamabil", "Akhaura", "Benapole", "Parbatipur"], "D",
+  "ভারত–বাংলাদেশ মৈত্রী পাইপলাইন (১৩১.৫৭ কি.মি.) দিয়ে ভারতের শিলিগুড়ি থেকে দিনাজপুরের পার্বতীপুর ডিপোতে ডিজেল আসে; উদ্বোধন ১৮ মার্চ ২০২৩।"),
+ (55, I, "সাম্প্রতিক বিষয়াবলি", "Which country's population has dropped for the first time since 1961?", ["Japan", "China", "England", "France"], "B",
+  "২০২২ সালে ছয় দশকের মধ্যে (১৯৬১-র দুর্ভিক্ষের পর) প্রথমবার চীনের জনসংখ্যা কমেছে। UNFPA-র ২০২৩ প্রতিবেদন অনুযায়ী ভারত এখন সর্বাধিক জনবহুল, চীন দ্বিতীয়। চীন ১৯৭৯ সালে 'এক সন্তান নীতি', ২০১৬ সালে 'দুই সন্তান', ২০২১ সালে 'তিন সন্তান নীতি' নেয়।"),
+ (56, I, "খেলাধুলা", "Who won the Golden Boot award in 2022?", ["Kylian Mbappe", "Emiliano Martinez", "Luka Modric", "Lionel Messi"], "A",
+  "কাতার বিশ্বকাপ ২০২২ (২২তম): সর্বোচ্চ গোলদাতা (গোল্ডেন বুট) কিলিয়ান এমবাপ্পে (৮ গোল, ফ্রান্স); গোল্ডেন বল – লিওনেল মেসি; গোল্ডেন গ্লাভ – এমিলিয়ানো মার্তিনেজ; চ্যাম্পিয়ন আর্জেন্টিনা, রানার্স-আপ ফ্রান্স।"),
+ (57, I, "সাম্প্রতিক বিষয়াবলি", "Biotech (BioNTech), the company that invented COVID vaccine along with Pfizer, is a ____ company.", ["German", "Swedish", "French", "Spanish"], "A",
+  "BioNTech জার্মানির বায়োটেকনোলজি কোম্পানি; ফাইজারের সাথে যৌথভাবে কোভিড-১৯ টিকা Comirnaty তৈরি করে। ২০০৮ সালে উগুর শাহিন ও ওজলেম তুরেসি প্রতিষ্ঠা করেন। (বইয়ে 'Biotech' ও 'Prizer' ছাপা।)"),
+ (58, I, "খেলাধুলা", "Who was the player of tournament in ICC T20 World Cup 2022?", ["Ben Stokes", "Sam Curran", "Babar Azam", "Shaheen Afridi"], "B",
+  "৮ম টি-টোয়েন্টি বিশ্বকাপ ২০২২ (অস্ট্রেলিয়া, ১৬ দল): চ্যাম্পিয়ন ইংল্যান্ড, রানার্স-আপ পাকিস্তান; ফাইনাল ও টুর্নামেন্টসেরা – স্যাম কারেন।"),
+ (59, I, "খেলাধুলা", "How many teams will participate in FIFA World Cup 2026?", ["32", "40", "48", "56"], "C",
+  "২৩তম ফিফা বিশ্বকাপ ২০২৬ — যুক্তরাষ্ট্র, কানাডা ও মেক্সিকোতে; প্রথমবার ৪৮টি দল। ২০৩০ বিশ্বকাপ হবে তিন মহাদেশের ছয় দেশে (স্পেন, পর্তুগাল, মরক্কো; উদ্বোধনী ম্যাচ উরুগুয়ে, আর্জেন্টিনা, প্যারাগুয়েতে)।"),
+]
+LOW[60] = (I, "সাম্প্রতিক বিষয়াবলি", "Who is the new Prime Minister of New Zealand?", ["Jacinda Ardern", "Chris Hipkins", "Carmel Sepuloni", "Christopher Luxon"], "B",
+           "পরীক্ষার সময় (২৭.০১.২০২৩) নিউজিল্যান্ডের নতুন প্রধানমন্ত্রী ক্রিস হিপকিন্স (দায়িত্ব নেন ২৫ জানুয়ারি ২০২৩, জাসিন্ডা আরডার্নের পদত্যাগের পর)। বইয়ের আপডেট তথ্য: পরে প্রধানমন্ত্রী হন ক্রিস্টোফার লাক্সন (নভেম্বর ২০২৩)।",
+           "বই কোনো উত্তর-অক্ষর দেয়নি; পরীক্ষার তারিখ ধরে B বসানো হয়েছে। 'বর্তমান' জিজ্ঞেস করলে উত্তর সময়ের সাথে বদলায় — প্রয়োজনে বদলান।")
