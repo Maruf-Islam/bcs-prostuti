@@ -24,3 +24,4 @@ Maruf checks each one; after checking, set confidence to "high" (or correct the 
 | ☐ | questions/bcs/bcs46.json | bcs46-160 | ৪৬তম: প্রতিষ্ঠান নিয়ে ইতিবাচক তত্ত্ব — বই 'বাস্তববাদ'; প্রচলিত উত্তর উদারবাদ (ক)। low। | অগ্রদূত Recent Job Solution |
 | ☐ | questions/bcs/bcs46.json | bcs46-041, -064, -089 | ৪৬তম: একাধিক উত্তর / অপশনে ছাপার ভুল (quit=quiet)। low। | অগ্রদূত |
 | ☐ | questions/bcs/bcs45.json | bcs45-119, -129, -132, -137, -144, -145, -157, -190, -196 | ৪৫তম: বইয়ের উত্তর প্রচলিত তথ্যের সাথে মেলে না (তিব্বত, GHG খাত, NaCl কেলাস, ক্রোমোজোম ৪৬, বাতাস প্যারাচুম্বকীয়, মহাবিশ্বে হাইড্রোজেন, রাউটার, জ্ঞানই পুণ্য—সক্রেটিস) বা প্রশ্ন অস্পষ্ট। low — অ্যাপে "সংশোধন প্রয়োজন"। | অগ্রদূত Recent Job Solution |
+| ☐ | questions/bcs/bcs44.json | bcs44-075, -145, -156, -172 | ৪৪তম: 'Sitting happily' phrase নয় clause; Chrome ওপেন সোর্স নয়; ক্ষুদ্র নৃগোষ্ঠী সংখ্যা (বই উত্তর দেয়নি); বীর বিক্রম ১৭৫ (বই ৪২৬ দাগিয়েছে)। low। | A 2 Z Publication |
