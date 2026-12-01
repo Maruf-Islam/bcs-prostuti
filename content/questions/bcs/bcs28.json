@@ -1,0 +1,1806 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "bcs28",
+ "questions": [
+  {
+   "id": "bcs28-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: প্রাচীন যুগ (চর্যাপদ)",
+   "question": "চর্যাপদ আবিষ্কৃত হয় কোথা থেকে?",
+   "options": [
+    "বাঁকুড়ার এক গৃহস্থের গোয়াল ঘর থেকে",
+    "আরাকান রাজগ্রন্থাগার থেকে",
+    "নেপালের রাজগ্রন্থশালা থেকে",
+    "সুদূর চীন দেশ থেকে"
+   ],
+   "answer": "নেপালের রাজগ্রন্থশালা থেকে",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "মঙ্গলযুগের সর্বশেষ কবির নাম কি?",
+   "options": [
+    "বিজয়গুপ্ত",
+    "ভারতচন্দ্র রায়গুণাকর",
+    "মুকুন্দরাম চক্রবর্তী",
+    "কানাহরি দত্ত"
+   ],
+   "answer": "ভারতচন্দ্র রায়গুণাকর",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "বিদ্যাপতি কোথাকার কবি ছিলেন?",
+   "options": [
+    "নবদ্বীপের",
+    "মিথিলার",
+    "বৃন্দাবনের",
+    "বর্ধমানের"
+   ],
+   "answer": "মিথিলার",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "শ্রীকৃষ্ণকীর্তন কাব্যের বড়াই কি ধরনের চরিত্র?",
+   "options": [
+    "শ্রী রাধার ননদিনী",
+    "শ্রী রাধার শাশুড়ি",
+    "রাধাকৃষ্ণের প্রেমের দূতী",
+    "জনৈক গোপবালা"
+   ],
+   "answer": "রাধাকৃষ্ণের প্রেমের দূতী",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: লোকসাহিত্য",
+   "question": "লোকসাহিত্য কাকে বলে?",
+   "options": [
+    "গ্রামীণ নরনারীর প্রণয় সংবলিত উপাখ্যানকে",
+    "লোক সাধারণের কল্যাণে দেবতার স্তুতিমূলক রচনাকে",
+    "লোকের মুখে মুখে প্রচলিত কাহিনী, গান, ছড়া ইত্যাদিকে",
+    "গ্রামীণ অশিক্ষিত ও অখ্যাত লোকের সৃষ্ট রচনাকে"
+   ],
+   "answer": "লোকের মুখে মুখে প্রচলিত কাহিনী, গান, ছড়া ইত্যাদিকে",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "বাংলা সাহিত্যে কখন গদ্যের সূচনা হয়?",
+   "options": [
+    "নবম শতকে",
+    "ত্রয়োদশ শতকে",
+    "ষোড়শ শতকে",
+    "উনিশ শতকে"
+   ],
+   "answer": "উনিশ শতকে",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: সাময়িকপত্র",
+   "question": "বাংলা ভাষায় প্রথম সাময়িকপত্র কোনটি?",
+   "options": [
+    "দিকদর্শন",
+    "সংবাদ প্রভাকর",
+    "তত্ত্ববোধিনী",
+    "বঙ্গদর্শন"
+   ],
+   "answer": "দিকদর্শন",
+   "explanation": "১৮১৮, সম্পাদক জন ক্লার্ক মার্শম্যান।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "ইয়ং বেঙ্গল কি?",
+   "options": [
+    "বাংলাভাষা শিক্ষার্থী ইংরেজ",
+    "ইংরেজি ভাবধারাপুষ্ট বাঙালি যুবক",
+    "একটি সাহিত্যিক গোষ্ঠীর নাম",
+    "একটি সাময়িক পত্রের নাম"
+   ],
+   "answer": "ইংরেজি ভাবধারাপুষ্ট বাঙালি যুবক",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "দীনবন্ধু মিত্রের প্রহসন কোনটি?",
+   "options": [
+    "বুড়ো শালিকের ঘাড়ে রোঁ",
+    "বিয়ে পাগলা বুড়ো",
+    "কিঞ্চিত জলযোগ",
+    "কল্কি অবতার"
+   ],
+   "answer": "বিয়ে পাগলা বুড়ো",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-010",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "মীর মশাররফ হোসেনের নাটক কোনটি?",
+   "options": [
+    "নটির পূজা",
+    "বেহুলা গীতাভিনয়",
+    "নবীন তপস্বিনী",
+    "কৃষ্ণকুমারী"
+   ],
+   "answer": "বেহুলা গীতাভিনয়",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-011",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "কলকাতায় প্রথম রঙ্গমঞ্চ তৈরি হয় কত সালে?",
+   "options": [
+    "১৮১৭ সালে",
+    "১৮৩২ সালে",
+    "১৮৫২ সালে",
+    "১৭৫৩ সালে"
+   ],
+   "answer": "১৭৫৩ সালে",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-012",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: রবীন্দ্রনাথ ঠাকুর",
+   "question": "রবীন্দ্রনাথ ঠাকুরের অতিপ্রাকৃত গল্প কোনটি?",
+   "options": [
+    "একরাত্রি",
+    "নষ্টনীড়",
+    "ক্ষুধিত পাষাণ",
+    "মধ্যবর্তিনী"
+   ],
+   "answer": "ক্ষুধিত পাষাণ",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-013",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "বাংলা সাহিত্যের প্রথম মুসলিম ঔপন্যাসিকের নাম কি?",
+   "options": [
+    "মোতাহের হোসেন",
+    "ইসমাইল হোসেন সিরাজী",
+    "মীর মশাররফ হোসেন",
+    "ফররুখ আহমদ"
+   ],
+   "answer": "মীর মশাররফ হোসেন",
+   "explanation": "'রত্নবতী' (১৮৬৯)।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-014",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: কাজী নজরুল ইসলাম",
+   "question": "নজরুল ইসলামের সম্পাদিত পত্রিকা কোনটি?",
+   "options": [
+    "মাহে নও",
+    "সওগাত",
+    "ধূমকেতু",
+    "কালিকলম"
+   ],
+   "answer": "ধূমকেতু",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-015",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "জীবনানন্দ দাশের প্রবন্ধগ্রন্থ কোনটি?",
+   "options": [
+    "ধূসর পাণ্ডুলিপি",
+    "কবিতার কথা",
+    "ঝরা পালকের কবি",
+    "দুর্দিনের যাত্রী"
+   ],
+   "answer": "কবিতার কথা",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-016",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'সাত সাগরের মাঝি' কাব্যগ্রন্থের রচয়িতা কে?",
+   "options": [
+    "কাজী নজরুল ইসলাম",
+    "ফররুখ আহমদ",
+    "আব্দুল কাদির",
+    "বন্দে আলী মিয়া"
+   ],
+   "answer": "ফররুখ আহমদ",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-017",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "বাংলাদেশের ভাষা আন্দোলনভিত্তিক উপন্যাস কোনটি?",
+   "options": [
+    "অগ্নিসাক্ষী",
+    "চিলেকোঠার সেপাই",
+    "আরেক ফাল্গুন",
+    "অনেক সূর্যের আশা"
+   ],
+   "answer": "আরেক ফাল্গুন",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-018",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি?",
+   "options": [
+    "শঙ্খনীল কারাগার",
+    "কাঁটাতারে প্রজাপতি",
+    "জাহান্নাম হইতে বিদায়",
+    "আর্তনাদ"
+   ],
+   "answer": "জাহান্নাম হইতে বিদায়",
+   "explanation": "শওকত ওসমান (১৯৭১)।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-019",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "শওকত ওসমান কোন উপন্যাসের জন্য আদমজী পুরস্কার লাভ করেন?",
+   "options": [
+    "বনী আদম",
+    "জননী",
+    "চৌরসন্ধি",
+    "ক্রীতদাসের হাসি"
+   ],
+   "answer": "ক্রীতদাসের হাসি",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-020",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের অর্থ",
+   "question": "'উপরোধ' শব্দের অর্থ কি?",
+   "options": [
+    "প্রতিরোধ",
+    "উপস্থাপন",
+    "অনুরোধ",
+    "উপযোগী"
+   ],
+   "answer": "অনুরোধ",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-021",
+   "subject": "English Language & Literature",
+   "topic": "Degree",
+   "question": "Dhaka is becoming one of the — cities in Asia.",
+   "options": [
+    "more busy",
+    "busy",
+    "busiest",
+    "most busiest"
+   ],
+   "answer": "busiest",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-022",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "He had written the book before he —",
+   "options": [
+    "retired",
+    "had retired",
+    "has retired",
+    "will be retired"
+   ],
+   "answer": "retired",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-023",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Rizvi requested Rini — telephone to attend the meeting.",
+   "options": [
+    "over",
+    "through",
+    "with",
+    "by"
+   ],
+   "answer": "over",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-024",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "The word 'precedence' means—",
+   "options": [
+    "example",
+    "priority",
+    "elderly",
+    "case"
+   ],
+   "answer": "priority",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-025",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verb",
+   "question": "The prices of rice are —",
+   "options": [
+    "raising",
+    "risen",
+    "rising",
+    "raised"
+   ],
+   "answer": "rising",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-026",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "'To get along with' means—",
+   "options": [
+    "to adjust",
+    "to accompany",
+    "to interest",
+    "to walk"
+   ],
+   "answer": "to adjust",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-027",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'If winter comes, can spring be far behind?' These lines were written by—",
+   "options": [
+    "Keats",
+    "Frost",
+    "Eliot",
+    "Shelley"
+   ],
+   "answer": "Shelley",
+   "explanation": "'Ode to the West Wind'।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-028",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "The verb of the word 'short' is —",
+   "options": [
+    "enshort",
+    "shorten",
+    "shorted",
+    "shorting"
+   ],
+   "answer": "shorten",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-029",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "অ্যানালজি",
+   "question": "'Light' is to 'dark' as 'cold' is to—",
+   "options": [
+    "hot",
+    "heat",
+    "cool",
+    "winter"
+   ],
+   "answer": "hot",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-030",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Many prefer donating money — distributing clothes.",
+   "options": [
+    "than",
+    "but",
+    "to",
+    "without"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-031",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Julia has been ill — three months.",
+   "options": [
+    "since",
+    "about",
+    "in",
+    "for"
+   ],
+   "answer": "for",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-032",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "We were waiting <u>for the bus</u>. The underlined part is —",
+   "options": [
+    "a noun phrase",
+    "an infinitive phrase",
+    "a prepositional phrase",
+    "a verb phrase"
+   ],
+   "answer": "a prepositional phrase",
+   "explanation": "বইয়ের উত্তর 'ক' (noun phrase); কিন্তু 'for the bus' = preposition + noun phrase, অর্থাৎ prepositional phrase (গ) — প্রচলিত উত্তর 'গ' বসানো হয়েছে। যাচাই করুন।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs28-033",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "The word 'disinterested' means—",
+   "options": [
+    "lack of interest",
+    "indifferent",
+    "callous",
+    "neutral"
+   ],
+   "answer": "neutral",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-034",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who did write first english dictionary?",
+   "options": [
+    "Boswell",
+    "Ben Jonson",
+    "Samuel Johnson",
+    "Milton"
+   ],
+   "answer": "Samuel Johnson",
+   "explanation": "১৭৫৫।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-035",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "New programs will be — next week in Bangladesh Television.",
+   "options": [
+    "telecast",
+    "published",
+    "telecasted",
+    "broadcasted"
+   ],
+   "answer": "telecast",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-036",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "The word 'electorate' means—",
+   "options": [
+    "election office",
+    "a body of voters",
+    "many elections",
+    "candidates"
+   ],
+   "answer": "a body of voters",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-037",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'Animal Farm' was written by—",
+   "options": [
+    "George Orwell",
+    "Stevenson",
+    "Swift",
+    "Mark Twain"
+   ],
+   "answer": "George Orwell",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-038",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "There is no alternative — training.",
+   "options": [
+    "to",
+    "for",
+    "than",
+    "of"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-039",
+   "subject": "English Language & Literature",
+   "topic": "Articles",
+   "question": "Which sentence is correct?",
+   "options": [
+    "This is an unique case",
+    "This is a unique case",
+    "This is a very unique case",
+    "This is the most unique case"
+   ],
+   "answer": "This is a unique case",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-040",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "I cannot — to pay such high prices.",
+   "options": [
+    "able",
+    "but",
+    "try",
+    "afford"
+   ],
+   "answer": "afford",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-041",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রাচীন বাংলা",
+   "question": "কোন গোষ্ঠী থেকে বাঙালি জাতির প্রধান অংশ গড়ে উঠেছে?",
+   "options": [
+    "নেগ্রিটো",
+    "ভোটচীন",
+    "দ্রাবিড়",
+    "অস্ট্রিক"
+   ],
+   "answer": "অস্ট্রিক",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-042",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মধ্যযুগের বাংলা",
+   "question": "ঢাকায় সর্বপ্রথম কবে বাংলার রাজধানী স্থাপিত হয়?",
+   "options": [
+    "১২০৬ খ্রিষ্টাব্দে",
+    "১৩১০ খ্রিষ্টাব্দে",
+    "১৬১০ খ্রিষ্টাব্দে",
+    "১৫২৬ খ্রিষ্টাব্দে"
+   ],
+   "answer": "১৬১০ খ্রিষ্টাব্দে",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-043",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পাকিস্তান আমল ও স্বাধিকার আন্দোলন",
+   "question": "ঐতিহাসিক ২১-দফা দাবীর প্রথম দাবিটি কি ছিল?",
+   "options": [
+    "বাংলাকে অন্যতম রাষ্ট্রভাষা",
+    "প্রাদেশিক স্বায়ত্তশাসন",
+    "পূর্ববাংলার অর্থনৈতিক বৈষম্য দূরীকরণ",
+    "বিনা ক্ষতিপূরণে জমিদারী উচ্ছেদ"
+   ],
+   "answer": "বাংলাকে অন্যতম রাষ্ট্রভাষা",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-044",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "অপরাজেয় বাংলা কবে উদ্বোধন করা হয়?",
+   "options": [
+    "১৬ ডিসেম্বর ১৯৭৯",
+    "২৬ ডিসেম্বর ১৯৭৯",
+    "১ জানুয়ারি ১৯৮০",
+    "২১ ফেব্রুয়ারি ১৯৮০"
+   ],
+   "answer": "১৬ ডিসেম্বর ১৯৭৯",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-045",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "জাতীয় স্মৃতিসৌধের উচ্চতা কত?",
+   "options": [
+    "৪৬.৫ মি",
+    "৪৬ মি",
+    "৪৫.৫ মি",
+    "৪৫ মি"
+   ],
+   "answer": "৪৬.৫ মি",
+   "explanation": "প্রচলিত তথ্য; বাংলাপিডিয়া অনুযায়ী ১৫০ ফুট (৪৫.৭২ মিটার)।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-046",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পার্বত্য চট্টগ্রাম ও নৃগোষ্ঠী",
+   "question": "হাজংদের অধিবাস কোথায়?",
+   "options": [
+    "ময়মনসিংহ ও নেত্রকোনা",
+    "কক্সবাজার ও রামু",
+    "রংপুর ও দিনাজপুর",
+    "সিলেট ও মণিপুর"
+   ],
+   "answer": "ময়মনসিংহ ও নেত্রকোনা",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-047",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "নিঝুম দ্বীপের আয়তন কত?",
+   "options": [
+    "৮০ ব.মা.",
+    "৮২ ব.মা.",
+    "৮৫ ব.মা.",
+    "৯০ ব.মা."
+   ],
+   "answer": "৮০ ব.মা.",
+   "explanation": "বইয়ের উত্তর 'Note': নিঝুম দ্বীপের আয়তন ৫৬.৮৫৮ বর্গকিলোমিটার — অপশনে নেই। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs28-048",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "জনসংখ্যা",
+   "question": "বাংলাদেশে গ্রামের সংখ্যা কত?",
+   "options": [
+    "৮৫৪৫০টি",
+    "৮৪৫০০টি",
+    "৮৫৫০০টি",
+    "৮৩৯০০টি"
+   ],
+   "answer": "৮৫৪৫০টি",
+   "explanation": "বইয়ের উত্তর 'Note': আদমশুমারি ২০১১ অনুযায়ী গ্রামের সংখ্যা ৮৭,১৯১টি — অপশনে নেই। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs28-049",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "রাজনীতি ও শাসনব্যবস্থা",
+   "question": "বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন কবে হয়?",
+   "options": [
+    "৭ মার্চ ১৯৭৩",
+    "৫ মার্চ ১৯৭৩",
+    "৬ এপ্রিল ১৯৭৩",
+    "১১ এপ্রিল ১৯৭৩"
+   ],
+   "answer": "৭ মার্চ ১৯৭৩",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-050",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "স্থানীয় সরকার ও প্রশাসন",
+   "question": "বাংলাদেশের সবচেয়ে ছোট ইউনিয়ন কোনটি?",
+   "options": [
+    "সেন্টমার্টিন",
+    "লালপুর",
+    "হিলি",
+    "লালমোহন"
+   ],
+   "answer": "সেন্টমার্টিন",
+   "explanation": "বইয়ের উত্তর 'ক', কিন্তু বইয়ের ব্যাখ্যাতেই বলা: আদমশুমারি ২০১১ অনুযায়ী ক্ষুদ্রতম ইউনিয়ন ভোলার দৌলতখানের হাজীপুর — অপশনে নেই। যাচাই করুন।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs28-051",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "যুক্তরাষ্ট্রের সিনেটের মোট আসন সংখ্যা কতটি?",
+   "options": [
+    "৯৯",
+    "১০০",
+    "১০১",
+    "১০২"
+   ],
+   "answer": "১০০",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-052",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "ফেয়ার ফ্যাক্স কি?",
+   "options": [
+    "সংবাদ সংস্থা",
+    "পরিবেশ সংস্থা",
+    "গোয়েন্দা সংস্থা",
+    "মানবাধিকার সংস্থা"
+   ],
+   "answer": "গোয়েন্দা সংস্থা",
+   "explanation": "মার্কিন বেসরকারি অর্থনৈতিক গোয়েন্দা সংস্থা।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-053",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "NASA-এর সদর দফতর কোথায়?",
+   "options": [
+    "ফ্লোরিডা",
+    "হিউস্টন",
+    "কেপ কেনেডি",
+    "টেক্সাস"
+   ],
+   "answer": "ফ্লোরিডা",
+   "explanation": "বইয়ের উত্তর 'Note': NASA-র সদর দপ্তর ওয়াশিংটন ডিসিতে — অপশনে নেই। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs28-054",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "দক্ষিণ আফ্রিকা কত বছর শ্বেতাঙ্গ শাসনে ছিল?",
+   "options": [
+    "৩০০ বছর",
+    "৩৩৫ বছর",
+    "৩৪২ বছর",
+    "৫০০ বছর"
+   ],
+   "answer": "৩৪২ বছর",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-055",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "বসনিয়ায় যুদ্ধবিরতি স্বাক্ষরের মধ্যস্থতাকারী কে?",
+   "options": [
+    "বিল ক্লিনটন",
+    "জিমি কার্টার",
+    "নিক্সন",
+    "রিগান"
+   ],
+   "answer": "জিমি কার্টার",
+   "explanation": "২৩ ডিসেম্বর ১৯৯৪।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-056",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "ফ্রান্সের বর্তমান প্রেসিডেন্টের নাম কি?",
+   "options": [
+    "নিকোলাস সার্কোজি",
+    "জ্যাক শিরাক",
+    "ফ্রাঁসিয়ে মিতেরাঁ",
+    "জেনারেল দ্য গল"
+   ],
+   "answer": "নিকোলাস সার্কোজি",
+   "explanation": "বইয়ের উত্তর 'Note' (বই ছাপার সময় ইমানুয়েল ম্যাক্রোঁ)। প্রশ্নটি সময়নির্ভর — পরীক্ষার সময় (নভেম্বর ২০০৮) প্রেসিডেন্ট ছিলেন নিকোলাস সার্কোজি (ক)।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs28-057",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দেশ ও অঞ্চল",
+   "question": "হোয়াংহো নদীর উৎপত্তি স্থল কোথায়?",
+   "options": [
+    "হিমালয়",
+    "কুয়েনলুন পর্বত",
+    "ব্ল্যাক ফরেস্ট",
+    "আল্পস"
+   ],
+   "answer": "কুয়েনলুন পর্বত",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-058",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "ভূ-রাজনীতি",
+   "question": "মেক্সিকো ও যুক্তরাষ্ট্র বিভক্তকারী সীমারেখা কোনটি?",
+   "options": [
+    "সনোরা লাইন",
+    "ম্যাকনামারা লাইন",
+    "ডুরান্ড লাইন",
+    "হিন্ডারবার্গ লাইন"
+   ],
+   "answer": "সনোরা লাইন",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-059",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "ইউরোপের ককপিট বলা হয় কোন দেশকে?",
+   "options": [
+    "বেলজিয়াম",
+    "ফ্রান্স",
+    "জার্মানী",
+    "ফিনল্যান্ড"
+   ],
+   "answer": "বেলজিয়াম",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-060",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "বিশ্বের কোন দেশের সাক্ষরতার হার ১০০%?",
+   "options": [
+    "পোল্যান্ড",
+    "লিথুয়ানিয়া",
+    "কাজাখিস্তান",
+    "স্লোভাকিয়া"
+   ],
+   "answer": "পোল্যান্ড",
+   "explanation": "বইয়ের উত্তর 'Note': UNDP মানব উন্নয়ন রিপোর্ট ২০১৮ অনুযায়ী ১০০% সাক্ষরতার দেশ ইউক্রেন, অ্যান্ডোরা, উজবেকিস্তান ও উত্তর কোরিয়া — অপশনে নেই। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs28-061",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "রেফ্রিজারেটরে কমপ্রেসরের কাজ কি?",
+   "options": [
+    "ফ্রেয়নকে ঘনীভূত করা",
+    "ফ্রেয়নকে বাষ্পে পরিণত করা",
+    "ফ্রেয়নকে সংকুচিত করে এর তাপ ও তাপমাত্রা বাড়ানো",
+    "ফ্রেয়নকে ঠাণ্ডা করা"
+   ],
+   "answer": "ফ্রেয়নকে ঘনীভূত করা",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-062",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "এক গ্রাম পানির তাপমাত্রা ২০° হতে ৩০° সেলসিয়াসে বৃদ্ধির জন্যে কত তাপের প্রয়োজন?",
+   "options": [
+    "১ ক্যালরি",
+    "২ ক্যালরি",
+    "৩ ক্যালরি",
+    "৪ ক্যালরি"
+   ],
+   "answer": "১ ক্যালরি",
+   "explanation": "বইয়ের উত্তর 'Note': প্রয়োজনীয় তাপ = ১ × ১ × ১০ = ১০ ক্যালরি — অপশনে নেই। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs28-063",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "কোন শব্দ শোনার পরে কত সেকেন্ড পর্যন্ত এর রেশ আমাদের মস্তিষ্কে থাকে?",
+   "options": [
+    "১ সেকেন্ড",
+    "০.১ সেকেন্ড",
+    "০.০১ সেকেন্ড",
+    "০.০০১ সেকেন্ড"
+   ],
+   "answer": "০.১ সেকেন্ড",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-064",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "টেপ রেকর্ডার এবং কম্পিউটারের স্মৃতির ফিতায় কি ধরনের চুম্বক ব্যবহৃত হয়?",
+   "options": [
+    "স্থায়ী চুম্বক",
+    "অস্থায়ী চুম্বক",
+    "সংকর চুম্বক",
+    "প্রাকৃতিক চুম্বক"
+   ],
+   "answer": "স্থায়ী চুম্বক",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-065",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "টেলিভিশনে রঙিন ছবি উৎপাদনের জন্যে কয়টি মৌলিক রং-এর ছবি ব্যবহার করা হয়?",
+   "options": [
+    "১টি",
+    "২টি",
+    "৩টি",
+    "৪টি"
+   ],
+   "answer": "৩টি",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-066",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "আইসিটি পরিচিতি",
+   "question": "পৃথিবীতে কখন ল্যাপটপ কম্পিউটার প্রবর্তিত হয় এবং কোন কোম্পানি এটা তৈরি করে?",
+   "options": [
+    "কমপ্যাক, ১৯৮৫",
+    "এপসন, ১৯৮১",
+    "আইবিএম, ১৯৮৩",
+    "অ্যাপল, ১৯৭৭"
+   ],
+   "answer": "এপসন, ১৯৮১",
+   "explanation": "প্রথম ল্যাপটপ Osborne-1 (১৯৮১); একই বছর এপসন HX-20 (বইয়ের তথ্য)।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-067",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "যে যন্ত্রের সাহায্যে পরিবর্তী উচ্চ বিভবকে নিম্ন বিভবে এবং নিম্ন বিভবকে উচ্চ বিভবে রূপান্তরিত করা হয় তার নাম কি?",
+   "options": [
+    "ট্রান্সফর্মার",
+    "মোটর",
+    "জেনারেটর",
+    "ডায়নামো"
+   ],
+   "answer": "ট্রান্সফর্মার",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-068",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "বিদ্যুৎ বিলের হিসাব কিভাবে করা হয়?",
+   "options": [
+    "ওয়াট আওয়ারে",
+    "ওয়াটে",
+    "ভোল্টে",
+    "কিলোওয়াট ঘণ্টায়"
+   ],
+   "answer": "কিলোওয়াট ঘণ্টায়",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-069",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "কোনটি পানিতে দ্রবীভূত হয় না?",
+   "options": [
+    "গ্লিসারিন",
+    "ফিটকিরি",
+    "সোডিয়াম ক্লোরাইড",
+    "ক্যালসিয়াম কার্বনেট"
+   ],
+   "answer": "ক্যালসিয়াম কার্বনেট",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-070",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "পারমাণবিক চুল্লিতে তাপ পরিবাহক হিসেবে কোন ধাতু ব্যবহৃত হয়?",
+   "options": [
+    "সোডিয়াম",
+    "পটাসিয়াম",
+    "ম্যাগনেসিয়াম",
+    "কোনোটিই নয়"
+   ],
+   "answer": "সোডিয়াম",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-071",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "চা পাতায় কোন ভিটামিন থাকে?",
+   "options": [
+    "ভিটামিন-ই",
+    "ভিটামিন-কে",
+    "ভিটামিন-বি কমপ্লেক্স",
+    "ভিটামিন-এ"
+   ],
+   "answer": "ভিটামিন-বি কমপ্লেক্স",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-072",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "উদ্ভিদের পাতা হলদে হয়ে যায় কিসের অভাবে?",
+   "options": [
+    "নাইট্রোজেনের",
+    "ফসফরাসের",
+    "ইউরিয়ার",
+    "পটাসিয়ামের"
+   ],
+   "answer": "নাইট্রোজেনের",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-073",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "মানুষের স্পাইনাল কর্ডের দৈর্ঘ্য কত?",
+   "options": [
+    "১৫ ইঞ্চি (প্রায়)",
+    "১৭ ইঞ্চি (প্রায়)",
+    "১৮ ইঞ্চি (প্রায়)",
+    "২০ ইঞ্চি (প্রায়)"
+   ],
+   "answer": "১৮ ইঞ্চি (প্রায়)",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-074",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "ক্যান্সার রোগের কারণ কি?",
+   "options": [
+    "কোষের অস্বাভাবিক মৃত্যু",
+    "কোষের অস্বাভাবিক বৃদ্ধি",
+    "কোষের অস্বাভাবিক জমাট বাঁধা",
+    "উপরের সবগুলো"
+   ],
+   "answer": "কোষের অস্বাভাবিক বৃদ্ধি",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-075",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "ইনসুলিন নিঃসৃত হয় কোথা থেকে?",
+   "options": [
+    "অগ্ন্যাশয় হতে",
+    "প্যানক্রিয়াস হতে",
+    "লিভার হতে",
+    "পিটুইটারী গ্লান্ড হতে"
+   ],
+   "answer": "অগ্ন্যাশয় হতে",
+   "explanation": "বইয়ের উত্তর 'ক, খ' — অগ্ন্যাশয় ও প্যানক্রিয়াস একই অঙ্গ, দুটি অপশনই সঠিক। প্রয়োজনে অপশন সম্পাদনা করুন।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs28-076",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "সুষম খাদ্যের উপাদান কয়টি?",
+   "options": [
+    "৪টি",
+    "৫টি",
+    "৬টি",
+    "৮টি"
+   ],
+   "answer": "৬টি",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-077",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "জীবজগতের জন্যে সবচেয়ে ক্ষতিকারক রশ্মি কোনটি?",
+   "options": [
+    "আল্ট্রা-ভায়োলেট রশ্মি",
+    "বিটা রশ্মি",
+    "আলফা রশ্মি",
+    "গামা রশ্মি"
+   ],
+   "answer": "গামা রশ্মি",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-078",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "পরিবেশ ও দূষণ",
+   "question": "জনসংখ্যা বৃদ্ধির ফলে ব্যাপকভাবে ক্ষতিগ্রস্ত হচ্ছে কি?",
+   "options": [
+    "প্রাকৃতিক পরিবেশ",
+    "সামাজিক পরিবেশ",
+    "বায়বীয় পরিবেশ",
+    "সাংস্কৃতিক পরিবেশ"
+   ],
+   "answer": "প্রাকৃতিক পরিবেশ",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-079",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "অক্ষাংশ, দ্রাঘিমা ও সময়",
+   "question": "কোথায় দিন রাত্রি সর্বত্র সমান?",
+   "options": [
+    "মেরু অঞ্চলে",
+    "নিরক্ষরেখায়",
+    "উত্তর গোলার্ধে",
+    "দক্ষিণ গোলার্ধে"
+   ],
+   "answer": "নিরক্ষরেখায়",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-080",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "মহাকাশ ও প্রযুক্তি",
+   "question": "ছায়াপথ তার নিজ অক্ষকে কেন্দ্র করে ঘুরে আসতে যে সময় লাগে তাকে কি বলে?",
+   "options": [
+    "সৌর বছর",
+    "কসমিক ইয়ার",
+    "আলোক বর্ষ",
+    "পলিসার"
+   ],
+   "answer": "কসমিক ইয়ার",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-081",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "A rocket flying to the moon does not need wings because—",
+   "options": [
+    "it has no engine",
+    "space has too much dust",
+    "it has no fuel",
+    "space is airless"
+   ],
+   "answer": "space is airless",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-082",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "Rubber is notable for its —",
+   "options": [
+    "lightness",
+    "heaviness",
+    "elasticity",
+    "viscosity"
+   ],
+   "answer": "elasticity",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-083",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "Julius Caesar was the ruler of Rome about—",
+   "options": [
+    "1000 years ago",
+    "1500 years ago",
+    "2000 years ago",
+    "3000 years ago"
+   ],
+   "answer": "2000 years ago",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-084",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দেশ ও অঞ্চল",
+   "question": "The South Pole is located in the—",
+   "options": [
+    "Arctic",
+    "Antarctic",
+    "Antipodes",
+    "Occident"
+   ],
+   "answer": "Antarctic",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-085",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "অ্যানালজি",
+   "question": "Tiger : Zoology :: Mars :",
+   "options": [
+    "Astrology",
+    "Cryptology",
+    "Astronomy",
+    "Telescopy"
+   ],
+   "answer": "Astronomy",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-086",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "অ্যানালজি",
+   "question": "Break : Repain :: Wound :",
+   "options": [
+    "Heal",
+    "Hurt",
+    "Fix",
+    "Plaster"
+   ],
+   "answer": "Plaster",
+   "explanation": "বইয়ে 'Repair'-এর জায়গায় 'Repain' ছাপা।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-087",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "অ্যানালজি",
+   "question": "Frightened : Scream :: Angry :",
+   "options": [
+    "Cry",
+    "Shiver",
+    "Shout",
+    "Sneer"
+   ],
+   "answer": "Shout",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-088",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "He — consciousness as a result of his head hitting the car's dashboard.",
+   "options": [
+    "failed",
+    "broke",
+    "lost",
+    "passed"
+   ],
+   "answer": "lost",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-089",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Only after I — home, did I remember my doctor's appointment.",
+   "options": [
+    "going",
+    "go",
+    "went",
+    "gone"
+   ],
+   "answer": "went",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-090",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "When they had their first child, they put — a large sum for his education.",
+   "options": [
+    "aside",
+    "beside",
+    "outside",
+    "under"
+   ],
+   "answer": "aside",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-091",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "If you count 1 to 100, how many 5s will you pass on the way?",
+   "options": [
+    "10",
+    "11",
+    "18",
+    "19"
+   ],
+   "answer": "11",
+   "explanation": "বইয়ের উত্তর-কী ফাঁকা: বইয়ের ব্যাখ্যা অনুযায়ী 1–100-এ '5' অঙ্ক আছে 20 বার — অপশনে নেই। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs28-092",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "গাণিতিক যুক্তি",
+   "question": "A farmer had 17 hens. All but 9 died. How many live hens were left?",
+   "options": [
+    "0",
+    "9",
+    "8",
+    "16"
+   ],
+   "answer": "9",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-093",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সময় ও কাজ",
+   "question": "If two typist can type two pages in two minutes, how many typists will it take to type 18 pages in six minutes?",
+   "options": [
+    "3",
+    "6",
+    "9",
+    "18"
+   ],
+   "answer": "6",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-094",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "বর্ণ ধারা",
+   "question": "The fifth consonant from the beginning of this sentence is the letter—",
+   "options": [
+    "i",
+    "e",
+    "a",
+    "t"
+   ],
+   "answer": "t",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-095",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "দিন, মাস ও ক্যালেন্ডার",
+   "question": "If the second day of the month is a Monday, the eighteenth day of the month is a—",
+   "options": [
+    "Sunday",
+    "Tuesday",
+    "Wednesday",
+    "Monday"
+   ],
+   "answer": "Wednesday",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-096",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "দিক নির্ণয়",
+   "question": "Two men, starting at the same point, walk in opposite directions for 4 meters, turn left and walk another 3 meters. What is the distance between them?",
+   "options": [
+    "7 meters",
+    "14 meters",
+    "10 meters",
+    "6 meters"
+   ],
+   "answer": "10 meters",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-097",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "30% of 10 is 10% of which?",
+   "options": [
+    "30",
+    "60",
+    "30 (বইয়ে একই অপশন দুবার)",
+    "600"
+   ],
+   "answer": "30",
+   "explanation": "বইয়ে অপশন ক ও গ দুটোই '30' ছাপা (উত্তর-কী 'ক, গ'); সঠিক উত্তর 30। একটি অপশন সম্পাদনা করুন।",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs28-098",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "বয়স নির্ণয়",
+   "question": "Rahim is 12 years old. He is three times older than Karim. What will be the age of Rahim when he is two times older than Karim?",
+   "options": [
+    "15 years",
+    "16 years",
+    "17 years",
+    "18 years"
+   ],
+   "answer": "16 years",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-099",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ভগ্নাংশ",
+   "question": "Divide 30 by half and add 10. What do you get?",
+   "options": [
+    "25",
+    "45",
+    "55",
+    "70"
+   ],
+   "answer": "70",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs28-100",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সময় ও দূরত্ব",
+   "question": "If a man swims 4 miters upstream at 1 mph and back downstream to the same point at 4 mph, what is his average speed?",
+   "options": [
+    "0.8 mph",
+    "1.6 mph",
+    "2.4 mph",
+    "3.2 mph"
+   ],
+   "answer": "1.6 mph",
+   "explanation": "",
+   "source": "২৮তম বিসিএস",
+   "bcs": 28,
+   "answerSource": "২৮তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  }
+ ]
+}

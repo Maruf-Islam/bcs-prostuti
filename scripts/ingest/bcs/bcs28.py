@@ -111,4 +111,24 @@ Q += [
  (82, S, "পদার্থবিজ্ঞান", "Rubber is notable for its —", ["lightness", "heaviness", "elasticity", "viscosity"], "গ", ""),
  (83, I, "বিশ্ব ইতিহাস", "Julius Caesar was the ruler of Rome about—", ["1000 years ago", "1500 years ago", "2000 years ago", "3000 years ago"], "গ", ""),
 ]
-# RESUME: Q84 onward — next page to read: 195
+LOW[91] = (MA, "সংখ্যা", "If you count 1 to 100, how many 5s will you pass on the way?", ["10", "11", "18", "19"], "খ", "",
+           "বইয়ের উত্তর-কী ফাঁকা: বইয়ের ব্যাখ্যা অনুযায়ী 1–100-এ '5' অঙ্ক আছে 20 বার — অপশনে নেই।" + NONE)
+LOW[97] = (MA, "শতকরা", "30% of 10 is 10% of which?", ["30", "60", "30 (বইয়ে একই অপশন দুবার)", "600"], "ক", "",
+           "বইয়ে অপশন ক ও গ দুটোই '30' ছাপা (উত্তর-কী 'ক, গ'); সঠিক উত্তর 30। একটি অপশন সম্পাদনা করুন।")
+Q += [
+ (84, G, "দেশ ও অঞ্চল", "The South Pole is located in the—", ["Arctic", "Antarctic", "Antipodes", "Occident"], "খ", ""),
+ (85, MN, "অ্যানালজি", "Tiger : Zoology :: Mars :", ["Astrology", "Cryptology", "Astronomy", "Telescopy"], "গ", ""),
+ (86, MN, "অ্যানালজি", "Break : Repain :: Wound :", ["Heal", "Hurt", "Fix", "Plaster"], "ঘ", "", "বইয়ে 'Repair'-এর জায়গায় 'Repain' ছাপা।"),
+ (87, MN, "অ্যানালজি", "Frightened : Scream :: Angry :", ["Cry", "Shiver", "Shout", "Sneer"], "গ", ""),
+ (88, E, "Vocabulary", "He — consciousness as a result of his head hitting the car's dashboard.", ["failed", "broke", "lost", "passed"], "গ", ""),
+ (89, E, "Tense", "Only after I — home, did I remember my doctor's appointment.", ["going", "go", "went", "gone"], "গ", ""),
+ (90, E, "Group Verbs", "When they had their first child, they put — a large sum for his education.", ["aside", "beside", "outside", "under"], "ক", ""),
+ (92, MN, "গাণিতিক যুক্তি", "A farmer had 17 hens. All but 9 died. How many live hens were left?", ["0", "9", "8", "16"], "খ", ""),
+ (93, MA, "সময় ও কাজ", "If two typist can type two pages in two minutes, how many typists will it take to type 18 pages in six minutes?", ["3", "6", "9", "18"], "খ", ""),
+ (94, MN, "বর্ণ ধারা", "The fifth consonant from the beginning of this sentence is the letter—", ["i", "e", "a", "t"], "ঘ", ""),
+ (95, MN, "দিন, মাস ও ক্যালেন্ডার", "If the second day of the month is a Monday, the eighteenth day of the month is a—", ["Sunday", "Tuesday", "Wednesday", "Monday"], "গ", ""),
+ (96, MN, "দিক নির্ণয়", "Two men, starting at the same point, walk in opposite directions for 4 meters, turn left and walk another 3 meters. What is the distance between them?", ["7 meters", "14 meters", "10 meters", "6 meters"], "গ", ""),
+ (98, MN, "বয়স নির্ণয়", "Rahim is 12 years old. He is three times older than Karim. What will be the age of Rahim when he is two times older than Karim?", ["15 years", "16 years", "17 years", "18 years"], "খ", ""),
+ (99, MA, "ভগ্নাংশ", "Divide 30 by half and add 10. What do you get?", ["25", "45", "55", "70"], "ঘ", ""),
+ (100, MA, "সময় ও দূরত্ব", "If a man swims 4 miters upstream at 1 mph and back downstream to the same point at 4 mph, what is his average speed?", ["0.8 mph", "1.6 mph", "2.4 mph", "3.2 mph"], "খ", ""),
+]
