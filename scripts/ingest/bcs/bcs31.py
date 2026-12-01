@@ -35,4 +35,29 @@ Q = [
  (22, E, "Synonym", "Choose the one that best expresses the meaning of the given word : Omnipotent —", ["Feeble", "Supreme", "Impotent", "Vulnerable"], "খ", ""),
  (23, E, "Antonym", "Choose the word opposite in meaning to the given word : Repeal —", ["Abolish", "Enact", "Annul", "Nullify"], "খ", ""),
 ]
-# RESUME: Q24 onward — next page to read: 157
+Q += [
+ (24, E, "Antonym", "Choose the word opposite in meaning to the given word : Equity —", ["Uprightness", "Justice", "Integrity", "Bias"], "ঘ", ""),
+ (25, E, "Substitution", "Choose the one which can be substituted for the given words : A formal composition or speech expressing high praise of somebody —", ["elegy", "eulogy", "caricature", "exaggeration"], "খ", ""),
+ (26, E, "Vocabulary", "The word 'Shrug' indicating doubt or indifference is associated with —", ["shoulders", "head", "forehead", "eyebrows"], "ক", ""),
+ (27, E, "Vocabulary", "Fill in the blank : He is quite — in dealing with people.", ["unsubtle", "imprudent", "diplomatic", "impolite"], "গ", ""),
+ (28, E, "Conjunctions", "Fill in the blank : They suffered much— tornado had hit their village.", ["until", "since", "as if", "let alone"], "খ", ""),
+ (29, E, "Sentence Correction", "One of the four sentences given below is grammatically wrong. Choose the wrong sentence :", ["The land is belonged to an old lady.", "They parted from one another suddenly.", "The leader expressed himself forcibly.", "Mother bought me an icecream."], "ক", ""),
+ (30, E, "Sentence Correction", "One of the four sentences given below is grammatically wrong. Choose the wrong sentence :", ["He was always arguing with his brother.", "His failure resulted for lack of attention.", "When will you write to him about your plan?", "Who was the boy you were all laughing at?"], "খ", "", "result from + cause।"),
+ (31, E, "Correct Spelling", "Choose the correctly spelt word :", ["Volantory", "Volantary", "Voluntary", "Voluntory"], "গ", ""),
+ (32, E, "Correct Spelling", "Choose the correctly spelt word :", ["Accilerate", "Accelerate", "Accelerrate", "Accilarate"], "খ", ""),
+ (33, E, "Correct Spelling", "Choose the correctly spelt word :", ["Tsunami", "Sunami", "Suname", "Sunamee"], "ক", ""),
+ (34, E, "Group Verbs", "While living in poverty, the poet had to — a great deal of sufferings.", ["see through", "put up with", "pass by", "fall back"], "খ", ""),
+ (35, E, "Appropriate Prepositions", "Wordsworth introduced the readers — a new kind of poetry.", ["with", "at", "to", "by"], "গ", ""),
+ (36, E, "Phrases", "— his earlier study, the Professor's new study indicates a general warning trend in global weather.", ["In contrast of", "In contrast to", "In contrast by", "In contrast as"], "খ", ""),
+ (37, E, "Idioms & Phrases", "Only those who are not serious to their success work by — and starts.", ["long odds", "against time", "every inch", "fits"], "ঘ", ""),
+ (38, E, "Synonym", "Choose the word that best fits the underlined word : 'One day women will have what has so long been denied them — leisure, money and <u>room</u> to themselves'.", ["Space", "Liberty", "Office", "Capacity"], "ক", "", "Virginia Woolf।"),
+ (39, E, "Synonym", "Choose the word that best fits the underlined word : Crafty men <u>condemn</u> studies, simple men admire them and wise men use them.", ["Denounce", "Laud", "Compliment", "Acclaim"], "ক", ""),
+ (40, E, "Idioms & Phrases", "To end in smoke —", ["To create fire", "To go through suffering", "To come to nothing", "To see fire"], "গ", ""),
+ (41, B, "সংস্কৃতি ও ঐতিহ্য", "বাংলাদেশের লোকশিল্প জাদুঘর কোথায় অবস্থিত?", ["ময়নামতি", "সোনারগাঁ", "ঢাকা", "পাহাড়পুর"], "খ", ""),
+ (42, B, "জনসংখ্যা", "জাতিসংঘের জনসংখ্যা সংক্রান্ত রিপোর্ট ১৯৯৪ অনুযায়ী জনসংখ্যার দিক দিয়ে বাংলাদেশের স্থান কত?", ["সপ্তম", "নবম", "একাদশ", "ত্রয়োদশ"], "খ", ""),
+ (43, B, "প্রতিষ্ঠান ও সংস্থা", "ঢাকা বিশ্ববিদ্যালয় কবে প্রতিষ্ঠিত হয়?", ["১৯২১", "১৯২৫", "১৯২৯", "১৯৩৩"], "ক", ""),
+ (44, B, "বাংলাদেশের সংবিধান", "বাংলাদেশের সংবিধানের কত অনুচ্ছেদ অনুযায়ী বাংলাদেশ সরকারি কর্ম কমিশন গঠিত হয়?", ["১৩৭", "১৩৮", "১৪৭", "১৫০"], "ক", ""),
+ (45, B, "মধ্যযুগের বাংলা", "কে বাংলার সাল গণনা শুরু করেন?", ["লক্ষ্মণ সেন", "ইলিয়াস শাহ", "বিজয় সেন", "আকবর"], "ঘ", ""),
+ (46, B, "সংস্কৃতি ও ঐতিহ্য", "গম্ভীরা বাংলাদেশের কোন অঞ্চলের লোকসঙ্গীত?", ["চট্টগ্রাম", "রাংগামাটি", "চাঁপাইনবাবগঞ্জ", "জামালপুর"], "গ", ""),
+]
+# RESUME: Q47 onward — next page to read: 159
