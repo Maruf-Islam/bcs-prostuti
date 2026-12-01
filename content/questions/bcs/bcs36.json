@@ -1,0 +1,3336 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "bcs36",
+ "questions": [
+  {
+   "id": "bcs36-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "'বন্ধন' শব্দের সঠিক অক্ষর বিন্যাস কোনটি?",
+   "options": [
+    "ব+ন্+ধ+ন্",
+    "বন্+ধন্",
+    "ব+ন্ধ+ন",
+    "বান্+ধন্"
+   ],
+   "answer": "বন্+ধন্",
+   "explanation": "অক্ষর = syllable; বর্ণ নয়।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "বাংলা বর্ণমালায় অর্ধমাত্রার বর্ণ কয়টি?",
+   "options": [
+    "৭টি",
+    "৯টি",
+    "১০টি",
+    "৮টি"
+   ],
+   "answer": "৮টি",
+   "explanation": "ঋ, খ, গ, ণ, থ, ধ, প, শ।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "'বিজ্ঞান' শব্দের যুক্তবর্ণের সঠিক রূপ কোনটি?",
+   "options": [
+    "জ+ঞ",
+    "ঞ+গ",
+    "ঞ+জ",
+    "গ+ঞ"
+   ],
+   "answer": "জ+ঞ",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "প্রত্যয়",
+   "question": "নিচের কোন শব্দটি প্রত্যয়যোগে গঠিত হয়নি?",
+   "options": [
+    "সভাসদ",
+    "শুভেচ্ছা",
+    "ফলবান",
+    "তন্বী"
+   ],
+   "answer": "শুভেচ্ছা",
+   "explanation": "শুভ + ইচ্ছা — সন্ধিসাধিত শব্দ।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমাস",
+   "question": "বহুব্রীহি সমাসবদ্ধ পদ কোনটি?",
+   "options": [
+    "জনশ্রুতি",
+    "অনমনীয়",
+    "খাসমহল",
+    "তপোবন"
+   ],
+   "answer": "অনমনীয়",
+   "explanation": "নেই নমন যার = অনমনীয় (নঞ্‌ বহুব্রীহি)।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পদ প্রকরণ",
+   "question": "নিচের কোনটি বিশেষ্য পদ?",
+   "options": [
+    "জাত",
+    "গৈরিক",
+    "উদ্ধত",
+    "গাম্ভীর্য"
+   ],
+   "answer": "গাম্ভীর্য",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "নিচের কোন শব্দে ণত্ব বিধি অনুসারে 'ণ'-এর ব্যবহার হয়েছে?",
+   "options": [
+    "কল্যাণ",
+    "প্রবণ",
+    "নিক্বণ",
+    "বিপণি"
+   ],
+   "answer": "প্রবণ",
+   "explanation": "প্র উপসর্গের পর প-বর্গ থাকলে 'ন' → 'ণ'; বাকিগুলো স্বভাবত 'ণ'।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাক্য",
+   "question": "'মিথ্যাবাদীকে সবাই অপছন্দ করে'— বাক্যটিকে নেতিবাচক বাক্যে রূপান্তর করলে হয়—",
+   "options": [
+    "মিথ্যাবাদীকে সবাই পছন্দ করে",
+    "মিথ্যাবাদীকে সবাই পছন্দ না করে পারে না",
+    "মিথ্যাবাদীকে কেউ পছন্দ করে না",
+    "মিথ্যাবাদীকে কেউ অপছন্দ করে না"
+   ],
+   "answer": "মিথ্যাবাদীকে কেউ পছন্দ করে না",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "'Null and Void'-এর বাংলা পরিভাষা কী?",
+   "options": [
+    "বাতিল",
+    "পালাবদল",
+    "মামুলি",
+    "নিরপেক্ষ"
+   ],
+   "answer": "বাতিল",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-021",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'বিষাদ সিন্ধু' একটি—",
+   "options": [
+    "গবেষণা গ্রন্থ",
+    "ধর্মবিষয়ক প্রবন্ধ",
+    "ইতিহাস আশ্রয়ী উপন্যাস",
+    "আত্মজীবনী"
+   ],
+   "answer": "ইতিহাস আশ্রয়ী উপন্যাস",
+   "explanation": "মীর মশাররফ হোসেন।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-022",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "মধ্যযুগের শেষ কবি ভারতচন্দ্র রায়গুণাকর কত সালে মৃত্যুবরণ করেন?",
+   "options": [
+    "১৭৫৬",
+    "১৭৫২",
+    "১৭৬০",
+    "১৭৬২"
+   ],
+   "answer": "১৭৬০",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-023",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "'তোহফা' কাব্যটি কে রচনা করেন?",
+   "options": [
+    "দৌলত কাজী",
+    "মাগন ঠাকুর",
+    "সাবিরিদ খান",
+    "আলাওল"
+   ],
+   "answer": "আলাওল",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-024",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "এন্টনি ফিরিঙ্গি কী জাতীয় সাহিত্যের রচয়িতা?",
+   "options": [
+    "কবিগান",
+    "পুঁথি সাহিত্য",
+    "নাথ সাহিত্য",
+    "বৈষ্ণব পদ সাহিত্য"
+   ],
+   "answer": "কবিগান",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-025",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'রাজা প্রতাপাদিত্য চরিত্র' গ্রন্থটির প্রণেতা—",
+   "options": [
+    "উইলিয়াম কেরি",
+    "গোলকনাথ শর্মা",
+    "রামরাম বসু",
+    "হরপ্রসাদ রায়"
+   ],
+   "answer": "রামরাম বসু",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-026",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: সাময়িকপত্র",
+   "question": "'ইয়ং বেঙ্গল' গোষ্ঠীর মুখপত্ররূপে কোন পত্রিকা প্রকাশিত হয়?",
+   "options": [
+    "বঙ্গদূত",
+    "জ্ঞানান্বেষণ",
+    "জ্ঞানাঙ্কুর",
+    "সংবাদ প্রভাকর"
+   ],
+   "answer": "জ্ঞানান্বেষণ",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-027",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: সাময়িকপত্র",
+   "question": "হরিনাথ মজুমদার সম্পাদিত পত্রিকার নাম—",
+   "options": [
+    "অবকাশ রঞ্জিকা",
+    "বিবিধার্থ সংগ্রহ",
+    "কাব্য প্রকাশ",
+    "গ্রামবার্তা প্রকাশিকা"
+   ],
+   "answer": "গ্রামবার্তা প্রকাশিকা",
+   "explanation": "১৮৬৩, কুমারখালি।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-028",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "নিচের কোনটি ভ্রমণসাহিত্য বিষয়ক গ্রন্থ নয়?",
+   "options": [
+    "চার ইয়ারী কথা",
+    "পালামৌ",
+    "দৃষ্টিপাত",
+    "দেশে বিদেশে"
+   ],
+   "answer": "চার ইয়ারী কথা",
+   "explanation": "'চার ইয়ারী কথা' প্রমথ চৌধুরীর গল্পগ্রন্থ।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-029",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "নিচের যে উপন্যাসে গ্রামীণ সমাজ জীবনের চিত্র প্রাধান্য লাভ করেনি—",
+   "options": [
+    "গণদেবতা",
+    "পদ্মানদীর মাঝি",
+    "সীতারাম",
+    "পথের পাঁচালী"
+   ],
+   "answer": "সীতারাম",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-030",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: রবীন্দ্রনাথ ঠাকুর",
+   "question": "নিচের কোন চরিত্র দুটি রবীন্দ্রনাথের 'ঘরে বাইরে' উপন্যাসের?",
+   "options": [
+    "বিহারী-বিনোদিনী",
+    "নিখিলেস-বিমলা",
+    "মধুসূদন-কুমুদিনী",
+    "অমিত-লাবণ্য"
+   ],
+   "answer": "নিখিলেস-বিমলা",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-031",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: কাজী নজরুল ইসলাম",
+   "question": "কোনটি কাজী নজরুল ইসলামের উপন্যাস?",
+   "options": [
+    "রিক্তের বেদন",
+    "সর্বহারা",
+    "আলেয়া",
+    "কুহেলিকা"
+   ],
+   "answer": "কুহেলিকা",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-032",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "কোনটি মাইকেল মধুসূদন দত্তের পত্রকাব্য?",
+   "options": [
+    "ব্রজাঙ্গনা",
+    "বিলাতের পত্র",
+    "বীরাঙ্গনা",
+    "হিমালয়"
+   ],
+   "answer": "বীরাঙ্গনা",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-033",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: রবীন্দ্রনাথ ঠাকুর",
+   "question": "'একখানি ছোট ক্ষেত আমি একেলা'— রবীন্দ্রনাথ ঠাকুরের কোন কবিতার চরণ?",
+   "options": [
+    "সোনার তরী",
+    "চিত্রা",
+    "মানসী",
+    "বলাকা"
+   ],
+   "answer": "সোনার তরী",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-034",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'আমি কিংবদন্তীর কথা বলছি'— কবিতাটি কার লেখা?",
+   "options": [
+    "শামসুর রাহমান",
+    "আল মাহমুদ",
+    "আবুল ফজল",
+    "আবু জাফর ওবায়দুল্লাহ"
+   ],
+   "answer": "আবু জাফর ওবায়দুল্লাহ",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-035",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "কোনটি শওকত ওসমানের রচনা নয়?",
+   "options": [
+    "চৌরসন্ধি",
+    "ক্রীতদাসের হাসি",
+    "ভেজাল",
+    "বনি আদম"
+   ],
+   "answer": "ভেজাল",
+   "explanation": "'ভেজাল' সুকান্ত ভট্টাচার্যের কবিতা।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-036",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Professor Razzak was a scholar — refute. (Fill in the gap)",
+   "options": [
+    "in",
+    "of",
+    "after",
+    "by"
+   ],
+   "answer": "of",
+   "explanation": "বইয়ের উত্তর 'Note': 'refute' (verb) এর আগে preposition বসে না; শব্দটি 'repute' হলে উত্তর 'of' (a scholar of repute)। প্রশ্ন সংশোধন করুন।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs36-037",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'David Copperfield' is a/an—novel.",
+   "options": [
+    "Victorian",
+    "Eligabethan",
+    "Romantic",
+    "Modern"
+   ],
+   "answer": "Victorian",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-038",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'Elegy Written in a Country Churchyard' is written by—",
+   "options": [
+    "William Wordsworth",
+    "Thomas Gray",
+    "John Keats",
+    "W. B. Yeats"
+   ],
+   "answer": "Thomas Gray",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-039",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "John Smith is good — Mathematics. (Fill in the gap)",
+   "options": [
+    "at",
+    "in",
+    "of",
+    "after"
+   ],
+   "answer": "at",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-040",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Shakespeare's 'Measure for Measure' is a successful—",
+   "options": [
+    "tragedy",
+    "comedy",
+    "tragi-comedy",
+    "melodrama"
+   ],
+   "answer": "comedy",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-041",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Teacher said, 'The earth — round the sun.'",
+   "options": [
+    "moves",
+    "moved",
+    "has moved",
+    "will be moving"
+   ],
+   "answer": "moves",
+   "explanation": "চিরন্তন সত্য — Present Indefinite।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-042",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "The romantic age in English literature began with the publication of —.",
+   "options": [
+    "Preface to Shakespeare",
+    "Preface to Lyrical Ballads",
+    "Preface to Ancient Mariners",
+    "Preface to Dr. Johnson"
+   ],
+   "answer": "Preface to Lyrical Ballads",
+   "explanation": "১৭৯৮।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-043",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "In English grammar, —— deals with formation of sentences.",
+   "options": [
+    "Morphology",
+    "Etymology",
+    "Syntax",
+    "Semantics"
+   ],
+   "answer": "Syntax",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-044",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Which of the following books is written by Thomas Hardy?",
+   "options": [
+    "Vanity Fair",
+    "The Return of the Native",
+    "Pride and Prejudice",
+    "Oliver Twist"
+   ],
+   "answer": "The Return of the Native",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-045",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "He insisted — there. (Fill in the gap)",
+   "options": [
+    "on my going",
+    "is to go",
+    "over going",
+    "to go"
+   ],
+   "answer": "on my going",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-046",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "The idiom 'A stitch in time saves nine'—refers to the importance of—",
+   "options": [
+    "saving lives",
+    "timely action",
+    "saving time",
+    "time tailoring"
+   ],
+   "answer": "timely action",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-047",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'Frailty thy name is woman'— is a famous dialogue from.",
+   "options": [
+    "Christopher Marlowe",
+    "John Webstar",
+    "W. Shakespeare",
+    "T. S. Eliot"
+   ],
+   "answer": "W. Shakespeare",
+   "explanation": "Hamlet।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-048",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "The poem 'The Solitary Reaper' is written by—",
+   "options": [
+    "W. H. Auden",
+    "W. Wordsworth",
+    "W.B. Yeats",
+    "Ezra Pound"
+   ],
+   "answer": "W. Wordsworth",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-049",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'The Merchant of Venice' is a Shakespearean play about—",
+   "options": [
+    "a Jew",
+    "a Moor",
+    "a Roman",
+    "a Turk"
+   ],
+   "answer": "a Jew",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-050",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "What would be the right antonym for 'initiative'?",
+   "options": [
+    "apathy",
+    "indolence",
+    "enterprise",
+    "activity"
+   ],
+   "answer": "apathy",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-051",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "The play 'Candida' is by—",
+   "options": [
+    "James Joyce",
+    "Shakespeare",
+    "G. B. Shaw",
+    "Arthur Miller"
+   ],
+   "answer": "G. B. Shaw",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-052",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Which of the following writers belongs to the romantic period in English literature?",
+   "options": [
+    "A. Tennyson",
+    "Alexander Pope",
+    "John Dryden",
+    "S.T. Coleridge"
+   ],
+   "answer": "S.T. Coleridge",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-053",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "This could have worked if I — been more cautious.",
+   "options": [
+    "had",
+    "have",
+    "might",
+    "would"
+   ],
+   "answer": "had",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-054",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "The Climax of a plot is what happens—",
+   "options": [
+    "in the beginning",
+    "at the height",
+    "at the end",
+    "in the confrontation"
+   ],
+   "answer": "at the height",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-055",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "London town is found a living being in the works of—",
+   "options": [
+    "Thomas Hardy",
+    "Charles Dickens",
+    "W. Congreve",
+    "D. H. Lawrence"
+   ],
+   "answer": "Charles Dickens",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-056",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "I have been living in Dhaka—2000.",
+   "options": [
+    "since",
+    "from",
+    "after",
+    "till"
+   ],
+   "answer": "since",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-057",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "Give the antonym of the word 'transitory'.",
+   "options": [
+    "temporary",
+    "permanent",
+    "transparent",
+    "short-lived"
+   ],
+   "answer": "permanent",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-058",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "Verb of 'Number' is—",
+   "options": [
+    "number",
+    "enumerate",
+    "numbering",
+    "numerical"
+   ],
+   "answer": "number",
+   "explanation": "বইয়ের উত্তর 'ক' (number নিজেই verb); তবে 'enumerate'-ও verb (number-এর synonym) — দুটি অপশন সম্ভব। যাচাই করুন।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs36-059",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'Child is the father of man' is taken from the poem of—",
+   "options": [
+    "W. Wordsworth",
+    "S. T. Coleridge",
+    "P.B. Shelley",
+    "A.C. Swinburne"
+   ],
+   "answer": "W. Wordsworth",
+   "explanation": "'My Heart Leaps Up When I Behold'।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-060",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Slow and steady — the race. (Fill in the gap)",
+   "options": [
+    "win",
+    "wins",
+    "has won",
+    "won"
+   ],
+   "answer": "wins",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-061",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'Man is a political animal'— who said this?",
+   "options": [
+    "Dante",
+    "Plato",
+    "Aristotle",
+    "Socrates"
+   ],
+   "answer": "Aristotle",
+   "explanation": "Aristotle-এর 'Politics'।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-062",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who is known as 'the poet of nature' in English literature?",
+   "options": [
+    "Lord Tennyson",
+    "John Milton",
+    "William Wordsworth",
+    "John Keats"
+   ],
+   "answer": "William Wordsworth",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-063",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Identify the correct sentence?",
+   "options": [
+    "Yesterday, he has gone home",
+    "Yesterday, he did gone home",
+    "Yesterday, he had gone home",
+    "Yesterday, he went home"
+   ],
+   "answer": "Yesterday, he went home",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-064",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "\"A Passage to India\" is written by—",
+   "options": [
+    "E. M. Forster",
+    "Rudyard Kipling",
+    "Galls Worthy",
+    "A. H. Auden"
+   ],
+   "answer": "E. M. Forster",
+   "explanation": "১৯২৪।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-065",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'Gitanjali' of Rabindranath Tagore was translated by—",
+   "options": [
+    "W. B. Yeats",
+    "Robert Frost",
+    "John Keats",
+    "Rudyard Kipling"
+   ],
+   "answer": "W. B. Yeats",
+   "explanation": "বইয়ের উত্তর 'ক', কিন্তু বইয়ের ব্যাখ্যাতেই বলা: ইংরেজি অনুবাদ (Song Offerings) রবীন্দ্রনাথ নিজেই করেন, W. B. Yeats ভূমিকা লেখেন। যাচাই করুন।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs36-066",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "'Venerate' Means—",
+   "options": [
+    "defame",
+    "abuse",
+    "respect",
+    "accuse"
+   ],
+   "answer": "respect",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-067",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Credit tk 5000 — my account.",
+   "options": [
+    "in",
+    "with",
+    "against",
+    "to"
+   ],
+   "answer": "to",
+   "explanation": "credit … to an account; টাকার পরিমাণ শেষে থাকলে 'with'।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-068",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "'To do away with' means—",
+   "options": [
+    "to repeat",
+    "to start",
+    "to get rid of",
+    "to drive off"
+   ],
+   "answer": "to get rid of",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-069",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who of the following writers was not a novelist?",
+   "options": [
+    "Charles Dickens",
+    "W.B. Yeats",
+    "James Joyce",
+    "Jane Austen"
+   ],
+   "answer": "W.B. Yeats",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-070",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Which one is a correct sentence?",
+   "options": [
+    "paper is made of wood",
+    "paper is made from wood",
+    "paper is made by wood",
+    "paper is made on wood"
+   ],
+   "answer": "paper is made from wood",
+   "explanation": "উপাদান চোখে দেখে শনাক্ত করা না গেলে made from।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-071",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রাচীন বাংলা",
+   "question": "বাঙালি জাতির প্রধান অংশ কোন মূল জাতিগোষ্ঠীর অন্তর্ভুক্ত?",
+   "options": [
+    "দ্রাবিড়",
+    "নেগ্রিটো",
+    "ভোটচীন",
+    "অস্ট্রিক"
+   ],
+   "answer": "অস্ট্রিক",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-072",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রাচীন জনপদ",
+   "question": "বাংলার সর্বপ্রাচীন জনপদের নাম কি?",
+   "options": [
+    "পুণ্ড্র",
+    "তাম্রলিপ্ত",
+    "গৌড়",
+    "হরিকেল"
+   ],
+   "answer": "পুণ্ড্র",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-073",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মধ্যযুগের বাংলা",
+   "question": "বাংলা (দেশ ও ভাষা) নামের উৎপত্তির বিষয়টি কোন গ্রন্থে সর্বাধিক উল্লেখিত হয়েছে?",
+   "options": [
+    "আলমগীরনামা",
+    "আইন-ই-আকবরী",
+    "আকবরনামা",
+    "তুজুক-ই-আকবরী"
+   ],
+   "answer": "আইন-ই-আকবরী",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-074",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মধ্যযুগের বাংলা",
+   "question": "ঢাকার লালবাগের দুর্গ নির্মাণ করেন :",
+   "options": [
+    "শাহ সুজা",
+    "শায়েস্তা খান",
+    "মীর জুমলা",
+    "সুবেদার ইসলাম খান"
+   ],
+   "answer": "শায়েস্তা খান",
+   "explanation": "নির্মাণ শুরু করেন শাহজাদা মুহাম্মদ আজম (১৬৭৮), অধিকাংশ কাজ শায়েস্তা খানের সময়।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-075",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ব্রিটিশ আমল ও স্বাধীনতা আন্দোলন",
+   "question": "বাংলার 'ছিয়াত্তরের মন্বন্তর'-এর সময় কাল :",
+   "options": [
+    "১৭৭০ খ্রিষ্টাব্দ",
+    "১৭৬০ খ্রিষ্টাব্দ",
+    "১৭৬৫ খ্রিষ্টাব্দ",
+    "১৭৫৬ খ্রিষ্টাব্দ"
+   ],
+   "answer": "১৭৭০ খ্রিষ্টাব্দ",
+   "explanation": "১১৭৬ বঙ্গাব্দ।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-076",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভাষা আন্দোলন",
+   "question": "সর্বদলীয় কেন্দ্রীয় রাষ্ট্রভাষা সংগ্রাম পরিষদ গঠিত হয়?",
+   "options": [
+    "৩১ জানুয়ারি ১৯৫২",
+    "২ ফেব্রুয়ারি ১৯৫২",
+    "১৮ ফেব্রুয়ারি ১৯৫২",
+    "২০ জানুয়ারি ১৯৫২"
+   ],
+   "answer": "৩১ জানুয়ারি ১৯৫২",
+   "explanation": "বইয়ের উত্তর 'Note': স্বাধীনতা যুদ্ধ দলিলপত্র (খণ্ড-১) অনুযায়ী ৩০ জানুয়ারি ১৯৫২ (আহ্বায়ক কাজী গোলাম মাহবুব) — অপশনে নেই; প্রচলিত উত্তর ৩১ জানুয়ারি (ক)। যাচাই করুন।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs36-077",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পাকিস্তান আমল ও স্বাধিকার আন্দোলন",
+   "question": "৬ দফা দাবি পেশ করা হয় :",
+   "options": [
+    "১৯৭০ সালে",
+    "১৯৬৬ সালে",
+    "১৯৬৫ সালে",
+    "১৯৬৯ সালে"
+   ],
+   "answer": "১৯৬৬ সালে",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-078",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "বঙ্গবন্ধুর ১৯৭১ সালের ৭ মার্চ ভাষণের সময় পূর্ব পাকিস্তানে যে আন্দোলন চলছিল সেটি হলো :",
+   "options": [
+    "ইসলামাবাদের সামরিক সরকার পদত্যাগের আন্দোলন",
+    "পূর্ব পাকিস্তানের অসহযোগ আন্দোলন",
+    "প্রেসিডেন্ট ইয়াহিয়ার পদত্যাগ আন্দোলন",
+    "মার্শাল 'ল' পদত্যাগের আন্দোলন"
+   ],
+   "answer": "পূর্ব পাকিস্তানের অসহযোগ আন্দোলন",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-079",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "২৬ মার্চ ১৯৭১-এর স্বাধীনতা ঘোষণা বঙ্গবন্ধু জারী করেন—",
+   "options": [
+    "বেতার/রেডিওর মাধ্যমে",
+    "ওয়্যারলেসের মাধ্যমে",
+    "টেলিগ্রামের মাধ্যমে",
+    "টেলিভিশনের মাধ্যমে"
+   ],
+   "answer": "ওয়্যারলেসের মাধ্যমে",
+   "explanation": "ইপিআরের ওয়্যারলেসের মাধ্যমে।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-080",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "বাংলাদেশে রোপা আমন ধান কাটা হয়—",
+   "options": [
+    "আষাঢ়-শ্রাবণ মাসে",
+    "ভাদ্র-আশ্বিন মাসে",
+    "অগ্রহায়ণ-পৌষ মাসে",
+    "মাঘ-ফাল্গুন"
+   ],
+   "answer": "অগ্রহায়ণ-পৌষ মাসে",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-081",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বনভূমি",
+   "question": "সুন্দরবন-এর কত শতাংশ বাংলাদেশের ভৌগোলিক সীমার মধ্যে পড়েছে?",
+   "options": [
+    "৫০%",
+    "৫৮%",
+    "৬২%",
+    "৬৬%"
+   ],
+   "answer": "৬২%",
+   "explanation": "১০,০০০ বর্গকিমির মধ্যে ৬,০১৭ বর্গকিমি।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-082",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "টেকসই উন্নয়ন",
+   "question": "MDG- এর অন্যতম লক্ষ্য কি?",
+   "options": [
+    "দেশ থেকে পোলিও নির্মূল",
+    "HIV/AIDS নির্মূল করা",
+    "যক্ষ্মা নির্মূল করা",
+    "ক্ষুধা ও দারিদ্র্য দূর করা"
+   ],
+   "answer": "ক্ষুধা ও দারিদ্র্য দূর করা",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-083",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "তত্ত্বাবধায়ক সরকার ব্যবস্থা সংবিধানের কততম সংশোধনীর মাধ্যমে রদ করা হয়েছে?",
+   "options": [
+    "১২তম",
+    "১৩তম",
+    "১৪তম",
+    "১৫তম"
+   ],
+   "answer": "১৫তম",
+   "explanation": "৩০ জুন ২০১১; প্রবর্তন ১৩তম সংশোধনী (১৯৯৬)।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-084",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "রাজনীতি ও শাসনব্যবস্থা",
+   "question": "বাংলাদেশের জাতীয় সংসদ কয় কক্ষবিশিষ্ট?",
+   "options": [
+    "এক কক্ষ",
+    "দুই বা দ্বিকক্ষ",
+    "তিন কক্ষ",
+    "বহুকক্ষ বিশিষ্ট"
+   ],
+   "answer": "এক কক্ষ",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-085",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশ ও প্রতিবেশী",
+   "question": "ভারতের কতটি 'ছিটমহল' বাংলাদেশের ভৌগোলিক সীমায় অন্তর্ভুক্ত হয়েছে?",
+   "options": [
+    "১৬২টি",
+    "১১১টি",
+    "৫১টি",
+    "১০১টি"
+   ],
+   "answer": "১১১টি",
+   "explanation": "২০১৫ সালের বিনিময়ে।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-086",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সীমানা ও ভৌগোলিক অবস্থান",
+   "question": "বাংলাদেশের ভৌগোলিক অবস্থান কোনটি?",
+   "options": [
+    "২২°-৩০' ২০°-৩৪' দক্ষিণ অক্ষাংশে",
+    "৮০°-৩১' ৪০°-৩৪' দ্রাঘিমাংশে",
+    "৩৪°-২৫° ৩৮' উত্তর অক্ষাংশে",
+    "৮৮°০১' থেকে ৯২°৪১' পূর্ব দ্রাঘিমাংশে"
+   ],
+   "answer": "৮৮°০১' থেকে ৯২°৪১' পূর্ব দ্রাঘিমাংশে",
+   "explanation": "অপশন ক ও খ-এর কিছু অংশ জলছাপে ঢাকা — অনুমানে পড়া হয়েছে। সঠিক উত্তর ঘ নিশ্চিত; প্রয়োজনে অপশন সংশোধন করুন।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs36-087",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "জনসংখ্যা",
+   "question": "বাংলাদেশে প্রথম আদমশুমারি অনুষ্ঠিত হয় কবে?",
+   "options": [
+    "১৯৭২ সাল",
+    "১৯৭৩ সাল",
+    "১৯৭৪ সাল",
+    "১৯৭৭ সাল"
+   ],
+   "answer": "১৯৭৪ সাল",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-088",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পার্বত্য চট্টগ্রাম ও নৃগোষ্ঠী",
+   "question": "কোন উপজাতি বা ক্ষুদ্র নৃ-গোষ্ঠীর ধর্ম ইসলাম?",
+   "options": [
+    "রাখাইন",
+    "মারমা",
+    "পাঙন",
+    "খিয়াং"
+   ],
+   "answer": "পাঙন",
+   "explanation": "মৌলভীবাজারের কমলগঞ্জে বসবাস।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-089",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মধ্যযুগের বাংলা",
+   "question": "ঢাকার 'ধোলাই খাল' কে খনন করেন?",
+   "options": [
+    "পরিবিবি",
+    "ইসলাম খান",
+    "শায়েস্তা খান",
+    "ঈশা খান"
+   ],
+   "answer": "ইসলাম খান",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-090",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভাষা আন্দোলন",
+   "question": "বাংলাভাষাকে পাকিস্তান গণপরিষদ কোন তারিখে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দেয়?",
+   "options": [
+    "৯ মে ১৯৫৪",
+    "২২ ফেব্রুয়ারি ১৯৫৩",
+    "১৬ ফেব্রুয়ারি ১৯৫৬",
+    "২১ ফেব্রুয়ারি ১৯৫২"
+   ],
+   "answer": "৯ মে ১৯৫৪",
+   "explanation": "বইয়ের উত্তর 'Note': গণপরিষদ স্বীকৃতি দেয় ৭ মে ১৯৫৪ (অপশনে ৯ মে); সাংবিধানিক স্বীকৃতি ২৯ ফেব্রুয়ারি ১৯৫৬। প্রচলিত উত্তর 'ক' বসানো হয়েছে — যাচাই করুন।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs36-091",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "মুক্তিযুদ্ধকালীন কোন তারিখে বুদ্ধিজীবীদের ওপর ব্যাপক হত্যাকাণ্ড সংঘটিত হয়?",
+   "options": [
+    "২৫ মার্চ ১৯৭১",
+    "২৬ মার্চ ১৯৭১",
+    "১৪ ডিসেম্বর ১৯৭১",
+    "১৬ ডিসেম্বর ১৯৭১"
+   ],
+   "answer": "১৪ ডিসেম্বর ১৯৭১",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-092",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "বাংলাদেশকে স্বীকৃতি প্রদানকারী প্রথম ইউরোপীয় দেশ কোনটি?",
+   "options": [
+    "যুক্তরাজ্য",
+    "পূর্ব জার্মানি",
+    "স্পেন",
+    "গ্রিস"
+   ],
+   "answer": "পূর্ব জার্মানি",
+   "explanation": "১১ জানুয়ারি ১৯৭২।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-093",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "স্থানীয় সরকার ও প্রশাসন",
+   "question": "বাংলাদেশের বৃহত্তর জেলা কতটি?",
+   "options": [
+    "১৭টি",
+    "২০টি",
+    "৬৪টি",
+    "১৯টি"
+   ],
+   "answer": "১৯টি",
+   "explanation": "বইয়ের উত্তর 'Note': ১৯৪৭-এ ১৭টি, ১৯৬৯-এ পটুয়াখালী (১৮তম) ও টাঙ্গাইল (১৯তম), ১৯৭৮-এ জামালপুর (২০তম) — বই নির্দিষ্ট উত্তর দেয়নি। প্রচলিত উত্তর ১৯টি (ঘ) বসানো হয়েছে; যাচাই করুন।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs36-094",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পর্যটন",
+   "question": "'শুভলং' ঝরনা কোন জেলায় অবস্থিত?",
+   "options": [
+    "রাঙ্গামাটি",
+    "বান্দরবান",
+    "মৌলভীবাজার",
+    "সিলেট"
+   ],
+   "answer": "রাঙ্গামাটি",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-095",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "জলবায়ু",
+   "question": "বাংলাদেশের উষ্ণতম স্থানের নাম কি?",
+   "options": [
+    "পুটিয়া, রাজশাহী",
+    "নাচোল, চাঁপাইনবাবগঞ্জ",
+    "লালপুর, নাটোর",
+    "ঈশ্বরদি, পাবনা"
+   ],
+   "answer": "লালপুর, নাটোর",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-096",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "জাতীয় দিবস ও প্রতীক",
+   "question": "বাংলাদেশের জাতীয় পতাকা কবে গৃহীত হয়?",
+   "options": [
+    "১৭ জানুয়ারি ১৯৭২",
+    "২৬ মার্চ ১৯৭১",
+    "১৬ ডিসেম্বর ১৯৭১",
+    "২১ ফেব্রুয়ারি ১৯৭২"
+   ],
+   "answer": "১৭ জানুয়ারি ১৯৭২",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-097",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "জাতীয় দিবস ও প্রতীক",
+   "question": "কোনো রাষ্ট্রীয় অনুষ্ঠানে জাতীয় সংগীতের কত চরণ বাজানো হয়?",
+   "options": [
+    "প্রথম ১০টি",
+    "প্রথম ৪টি",
+    "প্রথম ৬টি",
+    "প্রথম ৫টি"
+   ],
+   "answer": "প্রথম ৪টি",
+   "explanation": "কণ্ঠে ১০ চরণ, যন্ত্রসংগীতে ৪ চরণ।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-098",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "ECNEC-এর চেয়ারম্যান বা সভাপতি কে?",
+   "options": [
+    "অর্থমন্ত্রী",
+    "প্রধানমন্ত্রী",
+    "পরিকল্পনামন্ত্রী",
+    "স্পীকার"
+   ],
+   "answer": "প্রধানমন্ত্রী",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-099",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "'অগ্নিশ্বর' কি ফসলের উন্নত জাত?",
+   "options": [
+    "ধান",
+    "কলা",
+    "পাট",
+    "গম"
+   ],
+   "answer": "কলা",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-100",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সাম্প্রতিক বাংলাদেশ",
+   "question": "বর্তমান সময়ে বাংলাদেশ সরকারের বড় অর্জন কোনটি?",
+   "options": [
+    "যুদ্ধাপরাধীদের বিচার",
+    "সমুদ্রসীমা বিজয়",
+    "বৈদেশিক মুদ্রার রিজার্ভ",
+    "বিদ্যুৎ উৎপাদন বৃদ্ধি"
+   ],
+   "answer": "যুদ্ধাপরাধীদের বিচার",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-101",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "কোন সংকটকে কেন্দ্র করে ১৯৫০ সালে 'শান্তির জন্য ঐক্য প্রস্তাব' জাতিসংঘের মাধ্যমে পেশ করা হয়?",
+   "options": [
+    "ভিয়েতনাম সংকট",
+    "সাইপ্রাস সংকট",
+    "কোরিয়া সংকট",
+    "প্যালেস্টাইন সংকট"
+   ],
+   "answer": "কোরিয়া সংকট",
+   "explanation": "Uniting for Peace Resolution, ৩ নভেম্বর ১৯৫০।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-102",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "প্রণালী ও খাল",
+   "question": "সুয়েজ খাল কোন বছর চালু হয়?",
+   "options": [
+    "১৯০৩",
+    "১৮৬৯",
+    "১৮৮৯",
+    "১৮৫৪"
+   ],
+   "answer": "১৮৬৯",
+   "explanation": "১৭ নভেম্বর ১৮৬৯।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-103",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক দিবস",
+   "question": "নিম্নলিখিত কোনটি International Mother Earth day?",
+   "options": [
+    "১৮ এপ্রিল",
+    "২০ এপ্রিল",
+    "২২ এপ্রিল",
+    "২৪ এপ্রিল"
+   ],
+   "answer": "২২ এপ্রিল",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-104",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "প্রেসিডেন্ট উইড্রো উইলসনের 14 points এ কত নম্বর point এ জাতিপুঞ্জের সৃষ্টির কথা উল্লেখ করা হয়েছে?",
+   "options": [
+    "৯",
+    "১২",
+    "১৩",
+    "১৪"
+   ],
+   "answer": "১৪",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-105",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "১৭৮৩ সালে ভার্সাইতে কয়টি চুক্তি স্বাক্ষরিত হয়?",
+   "options": [
+    "২",
+    "৩",
+    "৪",
+    "৫"
+   ],
+   "answer": "৪",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-106",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "লাওসের (Laos) সরকারি নাম কি?",
+   "options": [
+    "Loas People's Democratic Republic",
+    "Republic of Laos",
+    "Kingdom of Laos",
+    "Democratic Republic of Laos"
+   ],
+   "answer": "Loas People's Democratic Republic",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-107",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "নিচের কোন রাষ্ট্র সর্বাধিক রাষ্ট্রের সাথে সীমান্তযুক্ত?",
+   "options": [
+    "ভারত",
+    "চীন",
+    "মিয়ানমার",
+    "আফগানিস্তান"
+   ],
+   "answer": "চীন",
+   "explanation": "চীনের সাথে ১৪টি দেশের সীমান্ত।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-108",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "জাতিসংঘ উন্নয়ন কর্মসূচি (UNDP)-এর শীর্ষ পদটি কি?",
+   "options": [
+    "প্রশাসক",
+    "মহাপরিচালক",
+    "মহাসচিব",
+    "প্রেসিডেন্ট"
+   ],
+   "answer": "প্রশাসক",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-109",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পরিবেশ ও জলবায়ু কূটনীতি",
+   "question": "জলবায়ু পরিবর্তন মোকাবেলায় Green Climate Fund বিশ্বের দরিদ্র দেশগুলোর জন্য কি পরিমাণ অর্থ মঞ্জুর করেছে?",
+   "options": [
+    "৮০ বিলিয়ন ডলার",
+    "১০০ বিলিয়ন ডলার",
+    "১৫০ বিলিয়ন ডলার",
+    "২০০ বিলিয়ন ডলার"
+   ],
+   "answer": "১০০ বিলিয়ন ডলার",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-110",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক চুক্তি ও সনদ",
+   "question": "যুক্তরাষ্ট্র কবে এককভাবে ABM (Anti-Ballistic Missile) চুক্তি থেকে নিজেকে প্রত্যাহার করে?",
+   "options": [
+    "জুন ২০০১",
+    "জুন ২০০০",
+    "জুন ২০০২",
+    "জুন ২০০৩"
+   ],
+   "answer": "জুন ২০০২",
+   "explanation": "১৩ জুন ২০০২।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-111",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "আরব লীগ প্রতিষ্ঠা পায়—",
+   "options": [
+    "১৯৪৯",
+    "১৯৫০",
+    "১৯৪৫",
+    "১৯৪০"
+   ],
+   "answer": "১৯৪৫",
+   "explanation": "২২ মার্চ ১৯৪৫।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-112",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "Yalta Conference-এর একটি লক্ষ্য ছিল :",
+   "options": [
+    "বিশ্বযুদ্ধের কারণ নির্ণয়",
+    "জিব্রাল্টার প্রণালীর সুরক্ষা",
+    "জাতিসংঘ প্রতিষ্ঠা",
+    "যুদ্ধে ক্ষতিগ্রস্তদের ক্ষতিপূরণ প্রদান"
+   ],
+   "answer": "জাতিসংঘ প্রতিষ্ঠা",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-113",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "বর্তমানে NAM-এর সদস্য সংখ্যা—",
+   "options": [
+    "৩৩",
+    "১৫",
+    "৭৭",
+    "২১"
+   ],
+   "answer": "৩৩",
+   "explanation": "বইয়ের উত্তর 'Note': NAM-এর সদস্য সংখ্যা ১২০ (সর্বশেষ আজারবাইজান ও ফিজি) — অপশনে নেই। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs36-114",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক ব্যক্তিত্ব ও গ্রন্থ",
+   "question": "'War and Peace' উপন্যাসের রচয়িতা—",
+   "options": [
+    "লিও টলস্টয়",
+    "ডেভিড রিকার্ডো",
+    "কার্ল মার্কস",
+    "জেন অস্টিন"
+   ],
+   "answer": "লিও টলস্টয়",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-115",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "আন্তর্জাতিক রেড ক্রস-এর সদর দপ্তর :",
+   "options": [
+    "ভিয়েনা",
+    "জেনেভা",
+    "প্যারিস",
+    "লন্ডন"
+   ],
+   "answer": "জেনেভা",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-116",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "IAEA -এর সদর দপ্তর হচ্ছে :",
+   "options": [
+    "জেনেভা",
+    "ভিয়েনা",
+    "ওয়াশিংটন",
+    "প্যারিস"
+   ],
+   "answer": "ভিয়েনা",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-117",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "সার্ক প্রতিষ্ঠিত হয় :",
+   "options": [
+    "১৯৮২",
+    "১৯৮৫",
+    "১৯৮৪",
+    "১৯৮৩"
+   ],
+   "answer": "১৯৮৫",
+   "explanation": "৮ ডিসেম্বর ১৯৮৫।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-118",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "জাতিসংঘ কোন বছর প্রতিষ্ঠিত হয়?",
+   "options": [
+    "১৯৪১",
+    "১৯৪৫",
+    "১৯৪৮",
+    "১৯৪৯"
+   ],
+   "answer": "১৯৪৫",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-119",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "আলেপ্পো শহরটি কোথায় অবস্থিত?",
+   "options": [
+    "মিশর",
+    "ইরান",
+    "ইরাক",
+    "সিরিয়া"
+   ],
+   "answer": "সিরিয়া",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-120",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক ব্যক্তিত্ব ও গ্রন্থ",
+   "question": "মাদার তেরেসা কোন দেশে জন্মগ্রহণ করেন?",
+   "options": [
+    "ভারত",
+    "আলজেরিয়া",
+    "আলবেনিয়া",
+    "ফ্রান্স"
+   ],
+   "answer": "আলবেনিয়া",
+   "explanation": "বইয়ের উত্তর 'Note': জন্ম ১৯১০ সালে স্কোপজে (বর্তমান মেসিডোনিয়া), একটি আলবেনীয় পরিবারে — অপশনে স্কোপজে/মেসিডোনিয়া নেই; প্রচলিত উত্তর 'আলবেনিয়া' বসানো হয়েছে। যাচাই করুন।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs36-121",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সামাজিক নিরাপত্তা",
+   "question": "বাংলাদেশে কখন থেকে বয়স্কভাতা চালু হয়?",
+   "options": [
+    "১৯৯৮ সালে",
+    "১৯৯৯ সালে",
+    "২০০০ সালে",
+    "১৯৯৭ সালে"
+   ],
+   "answer": "১৯৯৮ সালে",
+   "explanation": "১৯৯৭-৯৮ অর্থবছরে প্রবর্তিত, কার্যক্রম শুরু এপ্রিল ১৯৯৮।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-122",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সীমানা ও ভৌগোলিক অবস্থান",
+   "question": "বাংলাদেশের সাথে ভারতের সীমানা কত?",
+   "options": [
+    "৫১৩৮ কি.মি",
+    "৪৩৭১ কি.মি",
+    "৪১৫৬ কি.মি",
+    "৩৯৭৮ কি.মি"
+   ],
+   "answer": "৪১৫৬ কি.মি",
+   "explanation": "বিজিবির তথ্য।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-123",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "যোগাযোগ ও অবকাঠামো",
+   "question": "মেয়র মোহাম্মদ হানিফ ফ্লাইওভারের দৈর্ঘ্য কত?",
+   "options": [
+    "১১.২ কি.মি",
+    "১২.২ কি.মি",
+    "১১.৮ কি.মি",
+    "১২.৮ কি.মি"
+   ],
+   "answer": "১১.৮ কি.মি",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-124",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বনভূমি",
+   "question": "সুন্দরবনে বাঘ গণনায় ব্যবহৃত হয়—",
+   "options": [
+    "পাগ-মার্ক",
+    "ফুটমার্ক",
+    "GIS",
+    "কোয়ার্ডবেট"
+   ],
+   "answer": "পাগ-মার্ক",
+   "explanation": "২০০৪-০৫ সালে পাগ-মার্ক (পায়ের ছাপ) পদ্ধতি; ২০১৫-তে ক্যামেরা ট্র্যাকিং।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-125",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "২০০৪ সালের ভয়ংকর সুনামি ঢেউয়ের গতি ছিল ঘণ্টায়—",
+   "options": [
+    "১০০-২০০ কি.মি",
+    "৩০০-৪০০ কি.মি",
+    "৭০০-৮০০ কি.মি",
+    "৯০০-১০০০ কি.মি"
+   ],
+   "answer": "৭০০-৮০০ কি.মি",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-126",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "ফিশারিজ ট্রেনিং ইনস্টিটিউট কোথায় অবস্থিত?",
+   "options": [
+    "ঢাকায়",
+    "খুলনায়",
+    "নারায়ণগঞ্জে",
+    "চাঁদপুরে"
+   ],
+   "answer": "চাঁদপুরে",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-127",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "সমুদ্রপৃষ্ঠ ৪৫cm বৃদ্ধি পেলে ২০৫০ সাল নাগাদ বাংলাদেশে climate refugee হবে?",
+   "options": [
+    "৩ কোটি",
+    "৩.৫ কোটি",
+    "৪ কোটি",
+    "৪.৫ কোটি"
+   ],
+   "answer": "৩.৫ কোটি",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-128",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "বায়ুমণ্ডল",
+   "question": "বায়ুমণ্ডলের মোট শক্তির কত শতাংশ সূর্য হতে আসে?",
+   "options": [
+    "৯০ শতাংশ",
+    "৯৪ শতাংশ",
+    "৯৮ শতাংশ",
+    "৯৯.৯৭ শতাংশ"
+   ],
+   "answer": "৯৯.৯৭ শতাংশ",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-129",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "বিশ্বব্যাংক অনুযায়ী ভবিষ্যতের জলবায়ু পরিবর্তনের ক্ষতিকর প্রভাব মোকাবেলায় বিশ্ব সাহায্যের কত শতাংশ বাংলাদেশকে প্রদান করবে?",
+   "options": [
+    "৩০%",
+    "৪০%",
+    "৫০%",
+    "৬০%"
+   ],
+   "answer": "৩০%",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-130",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "দুর্যোগ ব্যবস্থাপনা নীতিমালা ২০১৫ কবে জারি হয়েছে?",
+   "options": [
+    "১ জানুয়ারি",
+    "১১ জানুয়ারি",
+    "১৯ জানুয়ারি",
+    "২১ মার্চ"
+   ],
+   "answer": "১৯ জানুয়ারি",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-131",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "সুনামির কারণ হলো—",
+   "options": [
+    "ঘূর্ণিঝড়",
+    "চন্দ্র ও সূর্যের আকর্ষণ",
+    "সমুদ্রের তলদেশে ভূমিকম্পন",
+    "আগ্নেয়গিরির অগ্ন্যুৎপাত"
+   ],
+   "answer": "সমুদ্রের তলদেশে ভূমিকম্পন",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-132",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "যেসব অণুজীব রোগ সৃষ্টি করে তাদের বলা হয়—",
+   "options": [
+    "প্যাথজেনিক",
+    "ইনফেকশন",
+    "টক্সিন",
+    "জীবাণু"
+   ],
+   "answer": "প্যাথজেনিক",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-133",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "প্রেষণা ও আচরণ",
+   "question": "শিশুর মনস্তাত্ত্বিক চাহিদা পূরণে নিচের কোনটি জরুরি?",
+   "options": [
+    "স্বীকৃতি",
+    "স্নেহ",
+    "সাফল্য",
+    "উল্লেখিত সবকটি"
+   ],
+   "answer": "উল্লেখিত সবকটি",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-134",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "নিচের কোনটি আমিষ জাতীয় খাদ্য হজমে সাহায্য করে?",
+   "options": [
+    "ট্রিপসিন",
+    "লাইপেজ",
+    "টায়ালিন",
+    "অ্যামাইলেজ"
+   ],
+   "answer": "ট্রিপসিন",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-135",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "বায়ুমণ্ডলে শতকরা কতভাগ আর্গন বিদ্যমান?",
+   "options": [
+    "৭৮.০",
+    "০.৮",
+    "০.৪১",
+    "০.৩"
+   ],
+   "answer": "০.৮",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-136",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "মানুষের রক্তে লোহিত কণিকা কোথায় সঞ্চিত থাকে?",
+   "options": [
+    "হৃদযন্ত্রে",
+    "বৃক্কে",
+    "ফুসফুসে",
+    "প্লীহাতে"
+   ],
+   "answer": "প্লীহাতে",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-137",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "কোন যন্ত্রের সাহায্যে যান্ত্রিক শক্তিকে বিদ্যুৎ শক্তিতে রূপান্তরিত করা হয়?",
+   "options": [
+    "ট্রান্সফরমার",
+    "ডায়নামো",
+    "বৈদ্যুতিক মটর",
+    "হুইল"
+   ],
+   "answer": "ডায়নামো",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-138",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "মস্তিষ্ক কোন তন্ত্রের অঙ্গ?",
+   "options": [
+    "স্নায়ুতন্ত্রের",
+    "রেচনতন্ত্রের",
+    "পরিপাকতন্ত্রের",
+    "শ্বাসতন্ত্রের"
+   ],
+   "answer": "স্নায়ুতন্ত্রের",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-139",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "ভাইরাসজনিত রোগ নয় কোনটি?",
+   "options": [
+    "জন্ডিস",
+    "এইডস",
+    "নিউমোনিয়া",
+    "চোখ ওঠা"
+   ],
+   "answer": "নিউমোনিয়া",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-140",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "প্রাণিজগতের উৎপত্তি ও বংশসম্বন্ধীয় বিদ্যাকে বলে—",
+   "options": [
+    "বায়োলজী",
+    "জুওলজী",
+    "জেনেটিক",
+    "ইভোলিউশন"
+   ],
+   "answer": "জেনেটিক",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-141",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "কোন জ্বালানি পোড়ালে সালফার ডাই-অক্সাইড বাতাসে আসে?",
+   "options": [
+    "ডিজেল",
+    "পেট্রোল",
+    "অকটেন",
+    "সিএনজি"
+   ],
+   "answer": "ডিজেল",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-142",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "মোবাইল টেলিফোনের লাইনের মধ্য দিয়ে প্রবাহিত হয়—",
+   "options": [
+    "শব্দশক্তি",
+    "তড়িৎশক্তি",
+    "আলোকশক্তি",
+    "চৌম্বকশক্তি"
+   ],
+   "answer": "তড়িৎশক্তি",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-143",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "জীবজগতের জন্য সবচেয়ে ক্ষতিকর রশ্মি কোনটি?",
+   "options": [
+    "আলফা রশ্মি",
+    "বিটা রশ্মি",
+    "গামা রশ্মি",
+    "আল্ট্রাভায়োলেট রশ্মি"
+   ],
+   "answer": "গামা রশ্মি",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-144",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "কোন রং বেশি দূর থেকে দেখা যায়?",
+   "options": [
+    "সাদা",
+    "কালো",
+    "হলুদ",
+    "লাল"
+   ],
+   "answer": "লাল",
+   "explanation": "লালের তরঙ্গদৈর্ঘ্য সবচেয়ে বড়, বিক্ষেপণ সবচেয়ে কম।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-145",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "ক্যান্সার চিকিৎসায় ব্যবহৃত গামা বিকিরণের উৎস হলো—",
+   "options": [
+    "আইসোটোন",
+    "আইসোটোপ",
+    "আইসোবার",
+    "রাসায়নিক পদার্থ"
+   ],
+   "answer": "আইসোটোপ",
+   "explanation": "কোবাল্ট-৬০।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-146",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "হার্ডওয়্যার ও মেমরি",
+   "question": "নিচের কোন মেমোরীটি Non-volatile?",
+   "options": [
+    "SRAM",
+    "DRAM",
+    "ROM",
+    "উপরের সবগুলোই"
+   ],
+   "answer": "ROM",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-147",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "প্রোগ্রামিং ও অ্যালগরিদম",
+   "question": "নিচের কোনটি 3G Language নয়?",
+   "options": [
+    "C",
+    "Java",
+    "Assembly Language",
+    "Machine Language"
+   ],
+   "answer": "Assembly Language",
+   "explanation": "বইয়ের উত্তর 'Note': Machine Language (১ম প্রজন্ম) ও Assembly Language (২য় প্রজন্ম) — দুটোই 3G নয়; দুটি অপশন সঠিক। যাচাই করুন।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs36-148",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "হার্ডওয়্যার ও মেমরি",
+   "question": "নিচের কোন উক্তিটি সঠিক?",
+   "options": [
+    "১ কিলোবাইট = ১০২৪ বাইট",
+    "১ মেগাবাইট = ১০২৪ বাইট",
+    "১ কিলোবাইট = ১০০০ বাইট",
+    "১ মেগাবাইট = ১০০০ বাইট"
+   ],
+   "answer": "১ কিলোবাইট = ১০২৪ বাইট",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-149",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "Wi-fi কোন স্ট্যান্ডার্ড-এর উপর ভিত্তি করে কাজ করে?",
+   "options": [
+    "IEEE 802.11",
+    "IEEE 804.11",
+    "IEEE 803.11",
+    "IEEE 806.11"
+   ],
+   "answer": "IEEE 802.11",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-150",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "নিচের কোনটিতে সাধারণত ইনফ্রারেড ডিভাইস ব্যবহার করা হয়?",
+   "options": [
+    "WAN",
+    "Satellite Communication",
+    "MAN",
+    "TV রিমোর্ট কন্ট্রোলে"
+   ],
+   "answer": "TV রিমোর্ট কন্ট্রোলে",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-151",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "সংখ্যা পদ্ধতি",
+   "question": "(1011)₂ + (0101)₂ = ?",
+   "options": [
+    "(1100)₂",
+    "(11000)₂",
+    "(01100)₂",
+    "কোনোটিই নয়"
+   ],
+   "answer": "কোনোটিই নয়",
+   "explanation": "যোগফল (10000)₂।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-152",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "Wi MAX -এর পূর্ণরূপ কি?",
+   "options": [
+    "Worldwide Interoperability for Microwave Access",
+    "Worldwide Internet for Microwave Access",
+    "Worldwide Interconection for Microwave Access",
+    "কোনোটিই নয়"
+   ],
+   "answer": "Worldwide Interoperability for Microwave Access",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-153",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ডিজিটাল লজিক",
+   "question": "Boolean Algebra-এর নিচের কোনটি সঠিক?",
+   "options": [
+    "A + A' = 1",
+    "A . A = 1",
+    "A + A = 2A",
+    "উপরের কোনোটিই নয়"
+   ],
+   "answer": "A + A' = 1",
+   "explanation": "A' = A-এর পূরক (A bar)।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-154",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "হার্ডওয়্যার ও মেমরি",
+   "question": "8086 কত বিটের মাইক্রো প্রসেসর?",
+   "options": [
+    "8",
+    "16",
+    "32",
+    "উপরের কোনোটিই নয়"
+   ],
+   "answer": "16",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-155",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "Mobile Phone-এর কোনটি input device নয়?",
+   "options": [
+    "Keypad",
+    "Touch Screen",
+    "Camera",
+    "Power Supply"
+   ],
+   "answer": "Power Supply",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-156",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ডেটাবেজ",
+   "question": "নিচের কোনটি ডাটাবেজ language?",
+   "options": [
+    "Oracle",
+    "C",
+    "MS-Word",
+    "কোনোটিই নয়"
+   ],
+   "answer": "Oracle",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-157",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইন্টারনেট ও ই-কমার্স",
+   "question": "LinkedIn -এর ক্ষেত্রে কোনটি সঠিক?",
+   "options": [
+    "এটি একটি বিজনেস অরিয়েন্টেড সোশ্যাল নেটওয়ার্কিং সার্ভিস",
+    "এটি ২০০২ সালে প্রতিষ্ঠিত",
+    "২০০৬ সালে এটির সদস্যসংখ্যা ২০ মিলিয়নের অধিক হয়",
+    "উপরের সবগুলোই"
+   ],
+   "answer": "উপরের সবগুলোই",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-158",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "কমিউনিকেশন সিস্টেমে গেটওয়ে কি কাজে ব্যবহার হয়?",
+   "options": [
+    "বিভিন্ন নেটওয়ার্ক ডিভাইস সংযুক্ত করার কাজে",
+    "দুই বা তার অধিক ভিন্ন ধরনের নেটওয়ার্ককে সংযুক্ত করার কাজে",
+    "এটি নেটওয়ার্ক হাব কিংবা সুইচের মতই কাজ করে",
+    "কোনোটিই নয়"
+   ],
+   "answer": "দুই বা তার অধিক ভিন্ন ধরনের নেটওয়ার্ককে সংযুক্ত করার কাজে",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-159",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "হার্ডওয়্যার ও মেমরি",
+   "question": "নিচের কোনটি কম্পিউটারের প্রাইমারি মেমোরি?",
+   "options": [
+    "RAM",
+    "Hard Disk",
+    "Pen drive",
+    "কোনোটিই নয়"
+   ],
+   "answer": "RAM",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-160",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "Plotter কোন ধরনের ডিভাইস?",
+   "options": [
+    "ইনপুট",
+    "আউটপুট",
+    "মেমোরি",
+    "উপরের কোনোটিই নয়"
+   ],
+   "answer": "আউটপুট",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-161",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সেট",
+   "question": "A = {x : x মৌলিক সংখ্যা এবং x ≤ 5} হলে P(A) এর সদস্য সংখ্যা কত?",
+   "options": [
+    "8",
+    "7",
+    "6",
+    "3"
+   ],
+   "answer": "8",
+   "explanation": "A = {2, 3, 5} ⇒ 2³ = 8।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-162",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বিন্যাস ও সমাবেশ",
+   "question": "12টি পুস্তক থেকে 5টি কত প্রকারে বাছাই করা যায় যেখানে 2টি পুস্তক সর্বদাই অন্তর্ভুক্ত থাকবে?",
+   "options": [
+    "252",
+    "792",
+    "224",
+    "120"
+   ],
+   "answer": "120",
+   "explanation": "¹⁰C₃ = 120।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-163",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সম্ভাব্যতা",
+   "question": "আবহাওয়া অফিসের রিপোর্ট অনুযায়ী-২০১৫ সালের জুলাই মাসের ২য় সপ্তাহে বৃষ্টি হয়েছে মোট 5 দিন। ঐ সপ্তাহে বুধবার বৃষ্টি না হওয়ার সম্ভাবনা কত?",
+   "options": [
+    "1",
+    "5/7",
+    "2/7",
+    "1/7"
+   ],
+   "answer": "2/7",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-164",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "৩৫০ টাকা দরে ৩ কেজি মিষ্টি কিনে ৪ টাকা হারে ভ্যাট দিলে মোট কত ভ্যাট দিতে হবে?",
+   "options": [
+    "১৪ টাকা",
+    "৪২ টাকা",
+    "১২ টাকা",
+    "১০৫ টাকা"
+   ],
+   "answer": "৪২ টাকা",
+   "explanation": "১০৫০ × ৪/১০০ = ৪২।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-165",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "যদি তেলের মূল্য ২৫% বৃদ্ধি পায় তবে তেলের ব্যবহার শতকরা কত কমালে তেল বাবদ ব্যয় বৃদ্ধি পাবে না?",
+   "options": [
+    "১৬%",
+    "২০%",
+    "২৫%",
+    "২৮%"
+   ],
+   "answer": "২০%",
+   "explanation": "২৫/১২৫ × ১০০ = ২০%।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-166",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ল.সা.গু ও গ.সা.গু",
+   "question": "দুটি সংখ্যার গুণফল ৩৩৮০ এবং গ. সা. গু ১৩। সংখ্যা দুটির ল.সা.গু. কত?",
+   "options": [
+    "২৬০",
+    "৭৮০",
+    "১৩০",
+    "৪৯০"
+   ],
+   "answer": "২৬০",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-167",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ধারা",
+   "question": "1 + 3 + 5 + ........... + (2x − 1) কত?",
+   "options": [
+    "x(x − 1)",
+    "x(x + 1)/2",
+    "x(x + 1)",
+    "x²"
+   ],
+   "answer": "x²",
+   "explanation": "প্রথম x টি বিজোড় সংখ্যার যোগফল x²।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-168",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লগারিদম",
+   "question": "log√3 81 কত?",
+   "options": [
+    "4",
+    "27√3",
+    "8",
+    "1/8"
+   ],
+   "answer": "8",
+   "explanation": "81 = (√3)⁸।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-169",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সূচক",
+   "question": "যদি (25)²ˣ⁺³ = 5³ˣ⁺⁶ হয় তবে x = কত?",
+   "options": [
+    "0",
+    "1",
+    "−1",
+    "4"
+   ],
+   "answer": "0",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-171",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ক্ষেত্রফল",
+   "question": "একটি বর্গক্ষেত্রের কর্ণের দৈর্ঘ্য 4√2 একক হলে ঐ বর্গক্ষেত্রের ক্ষেত্রফল কত বর্গ একক?",
+   "options": [
+    "24",
+    "8",
+    "16",
+    "32"
+   ],
+   "answer": "16",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-172",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ত্রিভুজ ও কোণ",
+   "question": "ΔABC এ ∠A = 40°, ∠B = 70°, হলে ΔABC কি ধরনের ত্রিভুজ?",
+   "options": [
+    "সমকোণী",
+    "স্থূলকোণী",
+    "সমদ্বিবাহু",
+    "সমবাহু"
+   ],
+   "answer": "সমদ্বিবাহু",
+   "explanation": "∠C = 70° = ∠B।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-173",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "x² + y² = 185, x − y = 3 এর একটি সমাধান হল :",
+   "options": [
+    "(7, 4)",
+    "(9, 6)",
+    "(10, 7)",
+    "(11, 8)"
+   ],
+   "answer": "(11, 8)",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-174",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "a − [a − {a − (a − (a − 1))}] = কত?",
+   "options": [
+    "1",
+    "−1",
+    "a − 1",
+    "a + 1"
+   ],
+   "answer": "a − 1",
+   "explanation": "বইয়ে ভেতরের (a − 1) রেখাবন্ধনী (vinculum) দিয়ে ছাপা।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-175",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "x − 1/x = 1 হলে x³ − 1/x³ এর মান কত?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "4",
+   "explanation": "1³ + 3·1 = 4।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-176",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ধারা",
+   "question": "১ + ৫ + ৯ + ............ + ৮১ = ?",
+   "options": [
+    "৯৬১",
+    "৮৬১",
+    "৭৬১",
+    "৬৬১"
+   ],
+   "answer": "৮৬১",
+   "explanation": "n = ২১, যোগফল = ২১/২ × (১ + ৮১) = ৮৬১।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-177",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "বর্ণ ধারা",
+   "question": "প্রশ্নবোধক চিহ্ন (?)-এর স্থানে কি বসবে? [সারি ১: A₂ C₄ E₆ | সারি ২: G₃ I₅ ? | সারি ৩: M₅ O₉ Q₁₄]",
+   "options": [
+    "L₁₀",
+    "L₁₅",
+    "K₁₅",
+    "K₈"
+   ],
+   "answer": "K₈",
+   "explanation": "অক্ষর এক অক্ষর পরপর; প্রথম দুটির সংখ্যার যোগফল তৃতীয়টির সংখ্যা: ৩ + ৫ = ৮।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-178",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "গাণিতিক যুক্তি",
+   "question": "যদি, ৫ + ৩ = ২৮, ৯ + ১ = ৮১০, ২ + ১ = ১৩ হয় তবে, ৫ + ৪ = ?",
+   "options": [
+    "১৮",
+    "১৯",
+    "২০",
+    "২১"
+   ],
+   "answer": "১৯",
+   "explanation": "প্রথম অংশ বিয়োগফল, দ্বিতীয় অংশ যোগফল: ১ ও ৯।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-179",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "বর্ণ ধারা",
+   "question": "ইংরেজি বর্ণমালার ধারাবাহিকভাবে ১৮তম অক্ষরের বামদিকে ১০ম অক্ষর কোনটি?",
+   "options": [
+    "H",
+    "S",
+    "F",
+    "J"
+   ],
+   "answer": "H",
+   "explanation": "১৮তম R; তার বামে ১০ম = ৮ম অক্ষর H।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-180",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "দশমিক ভগ্নাংশ",
+   "question": "√১৫.৬০২৫ = ?",
+   "options": [
+    "৩.৮৫",
+    "৩.৭৫",
+    "৩.৯৫",
+    "৩.৬৫"
+   ],
+   "answer": "৩.৯৫",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-181",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "সংখ্যা ধারা",
+   "question": "৩, ৭, ৪, ১৪, ৫, ২১, ৬ ধারার অষ্টম সংখ্যাটি কত হবে?",
+   "options": [
+    "৬",
+    "৭",
+    "২৮",
+    "২৯"
+   ],
+   "answer": "২৮",
+   "explanation": "দুটি ধারা: ৩, ৪, ৫, ৬ এবং ৭, ১৪, ২১, ২৮।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-182",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ত্রিভুজ ও কোণ",
+   "question": "দুটি সমান্তরাল রেখা কটি বিন্দুতে ছেদ করে?",
+   "options": [
+    "৪",
+    "২",
+    "৮",
+    "১৬"
+   ],
+   "answer": "৪",
+   "explanation": "বইয়ের উত্তর 'Note': দুটি সমান্তরাল রেখা কখনও পরস্পরকে ছেদ করে না (০টি বিন্দু) — অপশনে নেই। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs36-185",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "যৌক্তিক বিশ্লেষণ",
+   "question": "আয়নায় প্রতিফলিত হলে নিচের কোন শব্দটির কোন পরিবর্তন হবে না?",
+   "options": [
+    "OPT",
+    "NOON",
+    "SOS",
+    "OTTO"
+   ],
+   "answer": "OTTO",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-186",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "সঠিক বানান কোনটি?",
+   "options": [
+    "কৃসংস্কার",
+    "কুসংকার",
+    "কুসংস্কার",
+    "কৃশংস্কার"
+   ],
+   "answer": "কুসংস্কার",
+   "explanation": "বইয়ের উত্তর 'Note': সঠিক বানান 'কুসংস্কার' — বই কোনো অপশন দাগায়নি; স্ক্যানে অপশন গ কাছাকাছি দেখায়। অপশনগুলো মিলিয়ে নিন।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs36-187",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "যৌক্তিক বিশ্লেষণ",
+   "question": "আয়না থেকে ২ ফুট দূরত্বে দাঁড়িয়ে, আয়নাতে আপনার প্রতিবিম্ব কতদূর দেখা যাবে?",
+   "options": [
+    "৫ ফুট",
+    "৪ ফুট",
+    "৩ ফুট",
+    "২ ফুট"
+   ],
+   "answer": "২ ফুট",
+   "explanation": "সমতল দর্পণে বস্তু যতদূরে, প্রতিবিম্বও দর্পণ থেকে ততদূরে।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-188",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "২-এর কত শতাংশ ৮ হবে?",
+   "options": [
+    "২০০",
+    "৪০০",
+    "৩৪৫",
+    "৩০০"
+   ],
+   "answer": "৪০০",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-189",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "সংখ্যা ধারা",
+   "question": "প্রশ্নবোধক স্থানে (?) কোনটি বসবে? ৩, ১০, ৯, ৮, ২৭, ৬, ৮১, ৪, ২৪৩ (?)",
+   "options": [
+    "২",
+    "৪",
+    "১৫",
+    "১২"
+   ],
+   "answer": "২",
+   "explanation": "দুটি ধারা: ৩, ৯, ২৭, ৮১, ২৪৩ এবং ১০, ৮, ৬, ৪, ২।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-191",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "নৈতিকভাবে বলা হয় মানবজীবনের—",
+   "options": [
+    "নৈতিক শক্তি",
+    "নৈতিক বিধি",
+    "নৈতিক আদর্শ",
+    "সবগুলোই"
+   ],
+   "answer": "নৈতিক আদর্শ",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-192",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "'Power : A New Social Analysis' গ্রন্থটি কার লেখা?",
+   "options": [
+    "ম্যাকিয়াভেলি",
+    "হবস",
+    "লক",
+    "রাসেল"
+   ],
+   "answer": "রাসেল",
+   "explanation": "বার্ট্রান্ড রাসেল (১৯৩৮)।",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-193",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "'সুবর্ণ মধ্যক' হলো—",
+   "options": [
+    "গাণিতিক মধ্যমান",
+    "দুটি চরমপন্থার মধ্যবর্তী পন্থা",
+    "সম্ভাব্য সব ধরনের কাজের মধ্যমান",
+    "একটি দার্শনিক সম্প্রদায়ের নাম"
+   ],
+   "answer": "দুটি চরমপন্থার মধ্যবর্তী পন্থা",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-194",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "নৈতিক আচরণবিধি (Code of ethics) বলতে বুঝায়—",
+   "options": [
+    "মৌলিক মূল্যবোধ সংক্রান্ত সাধারণ বচন যা সংগঠনের পেশাগত ভূমিকাকে সংজ্ঞায়িত করে",
+    "বাস্তবতার নিরিখে নির্দিষ্ট আচরণের মানদণ্ড নির্ধারণ সংক্রান্ত আচরণবিধি",
+    "দৈনন্দিন কার্যকলাপ ত্বরান্বিত করণে প্রণীত নৈতিক নিয়ম, মানদণ্ড বা আচরণবিধি",
+    "উপরের তিনটিই সঠিক"
+   ],
+   "answer": "উপরের তিনটিই সঠিক",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-195",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "মূল্যবোধ",
+   "question": "ব্যক্তিগত মূল্যবোধ লালন করে—",
+   "options": [
+    "সামাজিক মূল্যবোধকে",
+    "গণতান্ত্রিক মূল্যবোধকে",
+    "ব্যক্তিগত মূল্যবোধকে",
+    "স্বাধীনতার মূল্যবোধকে"
+   ],
+   "answer": "স্বাধীনতার মূল্যবোধকে",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-196",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "মূল্যবোধ",
+   "question": "মূল্যবোধ শিক্ষার অন্যতম লক্ষ্য হচ্ছে—",
+   "options": [
+    "দুর্নীতি রোধ করা",
+    "সামাজিক অবক্ষয় রোধ করা",
+    "রাজনৈতিক অবক্ষয় রোধ করা",
+    "সাংস্কৃতিক অবরোধ রক্ষণ করা"
+   ],
+   "answer": "সামাজিক অবক্ষয় রোধ করা",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-197",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "সুশাসন হচ্ছে এমন এক শাসন ব্যবস্থা যা শাসক ও শাসিতের মধ্যে—",
+   "options": [
+    "সুসম্পর্ক গড়ে তোলে",
+    "আস্থার সম্পর্ক গড়ে তোলে",
+    "শান্তির সম্পর্ক গড়ে তোলে",
+    "কোনোটিই নয়"
+   ],
+   "answer": "আস্থার সম্পর্ক গড়ে তোলে",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-198",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "সুশাসনের পূর্বশর্ত হচ্ছে—",
+   "options": [
+    "অর্থনৈতিক উন্নয়ন",
+    "অর্থনৈতিক ও সামাজিক উন্নয়ন",
+    "সামাজিক উন্নয়ন",
+    "সবগুলোই"
+   ],
+   "answer": "অর্থনৈতিক ও সামাজিক উন্নয়ন",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-199",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "মূল্যবোধ",
+   "question": "একজন জনপ্রশাসকের মৌলিক মূল্যবোধ হলো—",
+   "options": [
+    "স্বাধীনতা",
+    "ক্ষমতা",
+    "কর্মদক্ষতা",
+    "জনকল্যাণ"
+   ],
+   "answer": "জনকল্যাণ",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs36-200",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "সুশাসনের পথে অন্তরায় —",
+   "options": [
+    "আইনের শাসন",
+    "জবাবদিহিতা",
+    "স্বজনপ্রীতি",
+    "ন্যায়পরায়ণতা"
+   ],
+   "answer": "স্বজনপ্রীতি",
+   "explanation": "",
+   "source": "৩৬তম বিসিএস",
+   "bcs": 36,
+   "answerSource": "৩৬তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  }
+ ]
+}
