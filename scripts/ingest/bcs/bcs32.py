@@ -46,4 +46,28 @@ Q += [
  (31, E, "Sentence Correction", "Identify the incorrect word/phrase : <u>Every</u> man or woman <u>should</u> vote <u>for</u> the candidate of <u>their</u> choice.", ["Every", "should", "for", "their"], "ঘ", "", "Every + singular noun ⇒ his/her।"),
  (32, E, "Sentence Correction", "Identify the incorrect word/phrase : A doctor may be able <u>to diagnose</u> a problem <u>perfect</u>, but he may not able to find a drug <u>to which</u> the patient <u>will respond</u>.", ["to diagnose", "perfect", "to which", "will respond"], "খ", "", "perfect → perfectly (adverb)।"),
 ]
-# RESUME: Q33 onward — next page to read: 149
+LOW[40] = (E, "Idioms & Phrases", "To 'raise ones brows' indicate—", ["annoyance", "disapproval", "indifference", "surprise"], "ঘ", "",
+           "বইয়ের উত্তর 'খ, ঘ' — raise one's brows দিয়ে disapproval ও surprise দুটোই বোঝায়; দুটি অপশন সঠিক। 'surprise' বসানো হয়েছে, প্রয়োজনে সম্পাদনা করুন।")
+Q += [
+ (33, E, "Sentence Correction", "Identify the incorrect word/phrase : According to experts a good way <u>to</u> <u>improve</u> listening skills is <u>by</u> <u>watch</u> television, specially news and documentaries.", ["to", "improve", "by", "watch"], "ঘ", "", "by + gerund: watching।"),
+ (34, MN, "অ্যানালজি", "Choose the pair of words that expresses a relationship similar to that of the given pair : Words : writer", ["Laws : policeman", "Butter : baker", "Chalk : black board", "Joy : emotion"], "খ", ""),
+ (35, MN, "অ্যানালজি", "Choose the pair of words that expresses a relationship similar to that of the given pair : Patron : support", ["spouse : divorce", "Artist : imitation", "Counselor : advice", "Restaurant : customer"], "গ", ""),
+ (36, MN, "অ্যানালজি", "Choose the pair of words that expresses a relationship similar to that of the given pair : Heart : human", ["Wall : brick", "Hand : child", "Kitchen : house", "Engine : car"], "ঘ", ""),
+ (37, E, "Idioms & Phrases", "Choose the meaning of the given expression : \"No news is good news\"", ["It is likely that we expect bad news.", "It is likely to have bad news.", "It is likely that nothing bad has happened.", "It is unlikely that nothing bad has happpend."], "গ", ""),
+ (38, E, "Idioms & Phrases", "Choose the meaning of the given expression : A bird in hand is worth two in the bush.", ["Take what you have got readily available rather than expecting better in the future.", "The seen is better than the unseen.", "Promises are better than actuals.", "It is no good beating about the bush."], "ক", ""),
+ (39, E, EL, "The sentence 'Who would have thought Shylock was so unkind' expresses —", ["hyperbole", "interrogation", "command", "wonder"], "ঘ", ""),
+ (41, B, "খেলাধুলা", "প্রথম বাংলাদেশী এভারেস্ট বিজয়ী মুসা ইব্রাহীম কোন সালে মাউন্ট এভারেস্ট শৃঙ্গে আরোহণ করেন?", ["২০০৮", "২০১১", "২০০৯", "২০১০"], "ঘ", "", "২৩ মে ২০১০।"),
+ (42, B, "বাংলাদেশ ও প্রতিবেশী", "তামাবিল সীমান্তের সাথে ভারতের কোন শহরটি অবস্থিত?", ["করিমগঞ্জ", "খোয়াই", "পেট্রাপল", "ডাউকি"], "ঘ", ""),
+ (43, B, "প্রতিষ্ঠান ও সংস্থা", "BTRC-এর ইংরেজি পূর্ণরূপ কোনটি?", ["Bangladesh Telephone Regulatory Commission", "Bangladesh Telecommunication Regulatory Commission", "Bangladesh Telecom Regulatory Commission", "Bangladesh Telephone and Telegraph Regulatory Commission"], "খ", ""),
+ (44, B, "যোগাযোগ ও অবকাঠামো", "বাংলাদেশ রেলওয়ের সর্ববৃহৎ কারখানা কোথায়?", ["চট্টগ্রাম", "পাকশি", "সৈয়দপুর", "আখাউড়া"], "গ", ""),
+ (45, B, "বাংলাদেশের অর্থনীতি", "বাংলাদেশের White gold কোনটি?", ["ইলিশ", "পাট", "রূপা", "চিংড়ি"], "ঘ", ""),
+ (46, B, "সীমানা ও ভৌগোলিক অবস্থান", "বাংলাদেশের কোন জেলাটি বাংলাদেশ-ভারত সীমান্তের মধ্যে নয়?", ["পঞ্চগড়", "সাতক্ষীরা", "হবিগঞ্জ", "কক্সবাজার"], "ঘ", ""),
+ (47, B, "কৃষি", "'সোনালিকা' ও 'আকবর' বাংলাদেশের কৃষি ক্ষেত্রে কিসের নাম?", ["উন্নত কৃষি যন্ত্রপাতির নাম", "উন্নত জাতের ধানের নাম", "দুটি কৃষি বিষয়ক বেসরকারি সংস্থার নাম", "উন্নত জাতের গমের নাম"], "ঘ", ""),
+ (48, B, "প্রতিষ্ঠান ও সংস্থা", "'আলোকিত মানুষ চাই'— এটি কোন প্রতিষ্ঠানের শ্লোগান?", ["জাতীয় গ্রন্থ কেন্দ্র", "বিশ্বসাহিত্য কেন্দ্র", "সুশাসনের জন্য নাগরিক", "পাবলিক লাইব্রেরী"], "খ", ""),
+ (49, B, "জাতীয় দিবস ও প্রতীক", "বাংলাদেশের জাতীয় পতাকার দৈর্ঘ্য-প্রস্থের অনুপাত কোনটি?", ["৮ : ৫", "১০ : ৬", "১১ : ৮", "১১ : ৭"], "খ", ""),
+ (50, B, "কৃষি", "কোন জেলায় চা-বাগান বেশি?", ["সিলেট", "হবিগঞ্জ", "মৌলভীবাজার", "বান্দরবান"], "গ", ""),
+ (51, I, "দেশ পরিচিতি", "জনসংখ্যার ভিত্তিতে বৃহত্তর মুসলিম রাষ্ট্র কোনটি?", ["পাকিস্তান", "সৌদি আরব", "মিশর", "ইন্দোনেশিয়া"], "ঘ", ""),
+ (52, I, "আন্তর্জাতিক সংগঠন", "রেডক্রসের সদর দপ্তর কোথায় অবস্থিত?", ["প্যারিস", "লন্ডন", "নিউইয়র্ক", "জেনেভা"], "ঘ", ""),
+ (53, I, "বিশ্ব ইতিহাস", "'জুলিয়াস সীজার' কেন বিখ্যাত?", ["রোমান সম্রাট হিসেবে", "বর্ণবাদ বিরোধী হিসেবে", "ব্রিটেনের রাজা হিসেবে", "আমেরিকার প্রেসিডেন্ট হিসেবে"], "ক", ""),
+]
+# RESUME: Q54 onward — next page to read: 151
