@@ -1,0 +1,1806 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "bcs30",
+ "questions": [
+  {
+   "id": "bcs30-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: প্রাচীন যুগ (চর্যাপদ)",
+   "question": "বাংলা ভাষার আদি নিদর্শন চর্যাপদ আবিষ্কৃত হয় কত সালে?",
+   "options": [
+    "২০০৭",
+    "১৯০৭",
+    "১৯০৯",
+    "১৯১৬"
+   ],
+   "answer": "১৯০৭",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: ছদ্মনাম ও উপাধি",
+   "question": "নিচের কোনটি শরৎচন্দ্র চট্টোপাধ্যায়ের ছদ্মনাম?",
+   "options": [
+    "বীরবল",
+    "ভিমরুল",
+    "অনিলা দেবী",
+    "যাযাবর"
+   ],
+   "answer": "অনিলা দেবী",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'আধ্যাত্মিকা' উপন্যাসের লেখক কে?",
+   "options": [
+    "প্যারীচাঁদ মিত্র",
+    "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+    "দামোদর বন্দ্যোপাধ্যায়",
+    "শরৎচন্দ্র চট্টোপাধ্যায়"
+   ],
+   "answer": "প্যারীচাঁদ মিত্র",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের অর্থ",
+   "question": "'অনীক' শব্দের অর্থ—",
+   "options": [
+    "সূর্য",
+    "সমুদ্র",
+    "যুদ্ধক্ষেত্র",
+    "সৈনিক"
+   ],
+   "answer": "সৈনিক",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমাস",
+   "question": "জ্যোৎস্নারাত কোন্‌ সমাসের দৃষ্টান্ত?",
+   "options": [
+    "মধ্যপদলোপী কর্মধারয়",
+    "ষষ্ঠী তৎপুরুষ",
+    "পঞ্চমী তৎপুরুষ",
+    "উপমান কর্মধারয়"
+   ],
+   "answer": "মধ্যপদলোপী কর্মধারয়",
+   "explanation": "জ্যোৎস্না শোভিত রাত।",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "Anatomy শব্দের অর্থ—",
+   "options": [
+    "সাদৃশ্য",
+    "স্নায়ুতন্ত্র",
+    "শারীরবিদ্যা",
+    "অঙ্গ-সঞ্চালন"
+   ],
+   "answer": "শারীরবিদ্যা",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: প্রাচীন যুগ (চর্যাপদ)",
+   "question": "কোন্‌ কবি নিজেকে বাঙালি বলে পরিচয় দিয়েছেন?",
+   "options": [
+    "গোবিন্দ দাস",
+    "কায়কোবাদ",
+    "কাহ্ন পা",
+    "ভুসুকু পা"
+   ],
+   "answer": "ভুসুকু পা",
+   "explanation": "'আজি ভুসুকু বঙ্গালী ভইলী'।",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমার্থক শব্দ",
+   "question": "'আফতাব' শব্দের সমার্থ কোন্‌টি?",
+   "options": [
+    "অর্ণব",
+    "রাতুল",
+    "অর্ক",
+    "জলধি"
+   ],
+   "answer": "অর্ক",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সন্ধি",
+   "question": "বাগাড়ম্বর শব্দের সন্ধি-বিচ্ছেদ—",
+   "options": [
+    "বাগ + অম্বর",
+    "বাগ + আড়ম্বর",
+    "বাক্‌ + অম্বর",
+    "বাক্‌ + আড়ম্বর"
+   ],
+   "answer": "বাক্‌ + আড়ম্বর",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-010",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'সকালে উঠিয়া আমি মনে মনে বলি, সারাদিন আমি যেন ভাল হয়ে চলি'— এই চরণদ্বয়ের লেখক—",
+   "options": [
+    "রবীন্দ্রনাথ ঠাকুর",
+    "কুসুমকুমারী দাস",
+    "মদনমোহন তর্কালঙ্কার",
+    "কৃষ্ণচন্দ্র মজুমদার"
+   ],
+   "answer": "মদনমোহন তর্কালঙ্কার",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-011",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: লোকসাহিত্য",
+   "question": "'ঠাকুরমার ঝুলি' কী জাতীয় রচনার সংকলন?",
+   "options": [
+    "রূপকথা",
+    "ছোটগল্প",
+    "গ্রাম্যগীতিকা",
+    "রূপকথা-উপকথা"
+   ],
+   "answer": "রূপকথা",
+   "explanation": "দক্ষিণারঞ্জন মিত্র মজুমদার (১৯০৭)।",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-012",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "ছন্দ",
+   "question": "বাংলা ভাষায় ছন্দ প্রধানত কত প্রকার?",
+   "options": [
+    "২",
+    "৪",
+    "৩",
+    "৫"
+   ],
+   "answer": "৩",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-013",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'কাঁঠালপাড়া'য় জন্মগ্রহণ করেন কোন্‌ লেখক?",
+   "options": [
+    "শরৎচন্দ্র চট্টোপাধ্যায়",
+    "প্রভাত মুখোপাধ্যায়",
+    "কাজী ইমদাদুল হক",
+    "বঙ্কিমচন্দ্র চট্টোপাধ্যায়"
+   ],
+   "answer": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-014",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "নিচের কোন্‌টি অঘোষ অল্পপ্রাণ ধ্বনি?",
+   "options": [
+    "ভ",
+    "ঠ",
+    "ফ",
+    "চ"
+   ],
+   "answer": "চ",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-015",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "উপসর্গ",
+   "question": "'অপ' কী ধরনের উপসর্গ?",
+   "options": [
+    "সংস্কৃত",
+    "বাংলা",
+    "বিদেশি",
+    "মিশ্র"
+   ],
+   "answer": "সংস্কৃত",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-016",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "নিচের কোন্‌টি মীর মশাররফ হোসেনের জন্ম-মৃত্যু সাল?",
+   "options": [
+    "১৮৪৭-১৯১১",
+    "১৮৫২-১৯১২",
+    "১৮৫৭-১৯১১",
+    "১৮৪৭-১৯১২"
+   ],
+   "answer": "১৮৪৭-১৯১১",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-017",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: রবীন্দ্রনাথ ঠাকুর",
+   "question": "রবীন্দ্রনাথের 'সোনার তরী' কবিতা কোন্‌ ছন্দে রচিত?",
+   "options": [
+    "স্বরবৃত্ত",
+    "অক্ষরবৃত্ত",
+    "মন্দাক্রান্তা",
+    "মাত্রাবৃত্ত"
+   ],
+   "answer": "মাত্রাবৃত্ত",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-018",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "প্রত্যয়",
+   "question": "'সাহচর্য' শব্দের শুদ্ধ গঠন কোন্‌টি?",
+   "options": [
+    "সহ + চর + র্য",
+    "সহচর + ৎ ফলা",
+    "সহচর + য",
+    "কোনটিই নয়"
+   ],
+   "answer": "সহচর + য",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-019",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'পাহাড়তলী' গ্রামে জন্মগ্রহণ করেন—",
+   "options": [
+    "মুকুন্দরাম চক্রবর্তী",
+    "সৈয়দ শামসুল হক",
+    "শামসুর রাহমান",
+    "সেলিম আলদীন"
+   ],
+   "answer": "শামসুর রাহমান",
+   "explanation": "বইয়ের উত্তর 'Note': শামসুর রাহমানের পৈতৃক নিবাস নরসিংদীর রায়পুরার 'পাড়াতলী' গ্রামে (জন্ম পুরান ঢাকায়) — প্রশ্নে 'পাহাড়তলী' ছাপা। প্রচলিত উত্তর 'গ' বসানো হয়েছে; প্রশ্ন সংশোধন করুন।",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs30-020",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: সাময়িকপত্র",
+   "question": "'পূর্বাশা' পত্রিকার সম্পাদক ছিলেন—",
+   "options": [
+    "মুন্সী মেহেরুল্লা",
+    "সঞ্জয় ভট্টাচার্য",
+    "কামিনী রায়",
+    "মোজাম্মেল হক"
+   ],
+   "answer": "সঞ্জয় ভট্টাচার্য",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-021",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Choose the one that best expresses the meaning of the given word : IMPROVEMENT",
+   "options": [
+    "Promotion",
+    "Advancement",
+    "Betterment",
+    "Preference"
+   ],
+   "answer": "Betterment",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-022",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Choose the one that best expresses the meaning of the given word : AMICABLE",
+   "options": [
+    "Interesting",
+    "Loving",
+    "Affectionate",
+    "Friendly"
+   ],
+   "answer": "Friendly",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-023",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "Choose the word opposite in meaning to the given word : LIABILITY",
+   "options": [
+    "Treasure",
+    "Debt",
+    "Assets",
+    "Property"
+   ],
+   "answer": "Assets",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-024",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "Choose the word opposite in meaning to the given word : HATE",
+   "options": [
+    "Admire",
+    "Abhor",
+    "Concern",
+    "Loathe"
+   ],
+   "answer": "Admire",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-025",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Choose the one which can be substituted for the given words : A song embodying religious and sacred emotions —",
+   "options": [
+    "Lyric",
+    "Ode",
+    "Hymn",
+    "Ballad"
+   ],
+   "answer": "Hymn",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-026",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Choose the one which can be substituted for the given words : Time after twilight and before night —",
+   "options": [
+    "Evening",
+    "Dawn",
+    "Dusk",
+    "Eclipse"
+   ],
+   "answer": "Dusk",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-027",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Parliamentary democracy demands discipline and — to the rules.",
+   "options": [
+    "adherence",
+    "respectful",
+    "knowledge",
+    "awareness"
+   ],
+   "answer": "adherence",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-028",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Reason is the highest faculty — on human by their creator.",
+   "options": [
+    "entrusted",
+    "endowed",
+    "bestowed",
+    "conferred"
+   ],
+   "answer": "bestowed",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-029",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verb",
+   "question": "Rishan walks as if he — lame.",
+   "options": [
+    "is",
+    "had been",
+    "has",
+    "were"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-030",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "One of the four sentences given is grammatically wrong. That alternative is your answer :—",
+   "options": [
+    "Neither you nor I am in a sound position.",
+    "Laziness is detrimental for success.",
+    "He begged the favour of my granting him leave.",
+    "Your action is not in conformity with the law."
+   ],
+   "answer": "Laziness is detrimental for success.",
+   "explanation": "বইয়ের নোট: detrimental to success।",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-031",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "One of the four sentences given is grammatically wrong. That alternative is your answer :—",
+   "options": [
+    "He has no desire for fame.",
+    "I intend going to Rajshahi.",
+    "He is too miserly to part with his money.",
+    "He has invited me for dinnner."
+   ],
+   "answer": "I intend going to Rajshahi.",
+   "explanation": "বইয়ের উত্তর 'Note': intend-এর পর infinitive (I intend to go) — তাই 'খ'। তবে 'invited me for dinner' (হবে to dinner, বানানও 'dinnner' ছাপা) নিয়েও প্রশ্ন আছে। যাচাই করুন।",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs30-032",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "To keep one's head —",
+   "options": [
+    "to save oneself",
+    "to be self respectful",
+    "to keep calm",
+    "None of these"
+   ],
+   "answer": "to keep calm",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-033",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "To put the cart before the horse —",
+   "options": [
+    "to offer a person what he cannot eat",
+    "to force a person to do something",
+    "to raise obstacle",
+    "to reverse the natural order of things"
+   ],
+   "answer": "to reverse the natural order of things",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-034",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "To read between the lines —",
+   "options": [
+    "to concentrate",
+    "to suspect",
+    "to read carefully",
+    "to grasp the hidden meaning"
+   ],
+   "answer": "to grasp the hidden meaning",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-035",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Select the one which best expresses the same sentence in Passive voice : I know him.",
+   "options": [
+    "He is known by me.",
+    "He was known to me.",
+    "He has been known by me.",
+    "He is known to me."
+   ],
+   "answer": "He is known to me.",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-036",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Select the one which best expresses the same sentence in Active voice : A lion may be helped even by a little mouse.",
+   "options": [
+    "A little mouse may even help a lion.",
+    "Even a little mouse may help a lion.",
+    "A little mouse can even help a lion.",
+    "Even a little mouse ought to help a lion."
+   ],
+   "answer": "Even a little mouse may help a lion.",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-037",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Choose the correctly spelt word :—",
+   "options": [
+    "Liesure",
+    "Leisure",
+    "Leasure",
+    "Lesiure"
+   ],
+   "answer": "Leisure",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-038",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Choose the correctly spelt word :—",
+   "options": [
+    "Superceed",
+    "Superseed",
+    "Supercede",
+    "Supersede"
+   ],
+   "answer": "Supersede",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-039",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "The horror movie scared them out of their—",
+   "options": [
+    "wits",
+    "seats",
+    "lives",
+    "funds"
+   ],
+   "answer": "wits",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-040",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "The people who carry a coffin at a funeral are called —",
+   "options": [
+    "undertakers",
+    "supporters",
+    "pallbearers",
+    "mourners"
+   ],
+   "answer": "pallbearers",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-041",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মধ্যযুগের বাংলা",
+   "question": "বখতিয়ার খিলজি বাংলা জয় করেন কোন্‌ সালে?",
+   "options": [
+    "১২১২",
+    "১২০০",
+    "১২০৪",
+    "১২১১"
+   ],
+   "answer": "১২০৪",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-042",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রাচীন জনপদ",
+   "question": "প্রাচীন চন্দ্রদ্বীপের বর্তমান নাম কি?",
+   "options": [
+    "মালদ্বীপ",
+    "সন্দ্বীপ",
+    "হাতিয়া",
+    "বরিশাল"
+   ],
+   "answer": "বরিশাল",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-043",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "জাতীয় দিবস ও প্রতীক",
+   "question": "গণপ্রজাতন্ত্রী বাংলাদেশের মনোগ্রামে কতটি তারকা চিহ্ন রয়েছে?",
+   "options": [
+    "৪টি",
+    "৫টি",
+    "৬টি",
+    "২টি"
+   ],
+   "answer": "৪টি",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-044",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "বাংলাদেশের নদী গবেষণা ইনস্টিটিউট কোথায়?",
+   "options": [
+    "ফরিদপুর",
+    "চাঁদপুর",
+    "চট্টগ্রাম",
+    "নারায়ণগঞ্জ"
+   ],
+   "answer": "ফরিদপুর",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-045",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পর্যটন",
+   "question": "সাগরকন্যা কোন্‌ এলাকার ভৌগোলিক নাম?",
+   "options": [
+    "টেকনাফ",
+    "কক্সবাজার",
+    "পটুয়াখালী",
+    "খুলনা"
+   ],
+   "answer": "পটুয়াখালী",
+   "explanation": "কুয়াকাটা (পটুয়াখালী)।",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-046",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বিচার বিভাগ",
+   "question": "বাংলাদেশের নির্বাহী বিভাগ থেকে বিচার বিভাগ কবে পৃথক করা হয়?",
+   "options": [
+    "৩১-১০-০৭",
+    "১-১১-০৭",
+    "৩-১১-০৭",
+    "১-১০-০৭"
+   ],
+   "answer": "১-১১-০৭",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-047",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পাকিস্তান আমল ও স্বাধিকার আন্দোলন",
+   "question": "৬-দফা দাবি কোথায় উত্থাপিত হয়?",
+   "options": [
+    "ঢাকা",
+    "লাহোর",
+    "দিল্লি",
+    "চট্টগ্রাম"
+   ],
+   "answer": "লাহোর",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-048",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "শিল্প ও বাণিজ্য",
+   "question": "দেশের প্রথম ঔষধ পার্ক কোথায় স্থাপিত হচ্ছে?",
+   "options": [
+    "গজারিয়া",
+    "গাজীপুর",
+    "সাভার",
+    "ভালুকা"
+   ],
+   "answer": "গজারিয়া",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-049",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "ক্রিকেটে বাংলাদেশ কোন্‌ সালে টেস্ট মর্যাদা পায়?",
+   "options": [
+    "১৯৯৮",
+    "১৯৯৯",
+    "২০০০",
+    "২০০১"
+   ],
+   "answer": "২০০০",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-050",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "জাতীয় দিবস ও প্রতীক",
+   "question": "বাংলাদেশের জাতীয় ফল কোনটি?",
+   "options": [
+    "আম",
+    "কাঁঠাল",
+    "কলা",
+    "পেঁপে"
+   ],
+   "answer": "কাঁঠাল",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-051",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "ষোড়শ সার্ক সম্মেলন কোথায় অনুষ্ঠিত হয়?",
+   "options": [
+    "ঢাকা",
+    "কাঠমাণ্ডু",
+    "থিম্পু",
+    "মালে"
+   ],
+   "answer": "থিম্পু",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-052",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান",
+   "question": "বিশ্বের সবচেয়ে বড় অর্থনৈতিক জোট কোনটি?",
+   "options": [
+    "EU",
+    "WTO",
+    "NATO",
+    "FIFA"
+   ],
+   "answer": "WTO",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-053",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "বিজ্ঞানী ও আবিষ্কার",
+   "question": "আলফ্রেড নোবেল কি আবিষ্কার করেন?",
+   "options": [
+    "ডিনামাইট",
+    "বিদ্যুৎ",
+    "পোলিও টিকা",
+    "কয়লা"
+   ],
+   "answer": "ডিনামাইট",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-054",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "নিম্নের কোন্‌ দেশটি G-8 এর সদস্য নয়?",
+   "options": [
+    "জাপান",
+    "যুক্তরাজ্য",
+    "ফ্রান্স",
+    "সুইডেন"
+   ],
+   "answer": "সুইডেন",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-055",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "হাজার হ্রদের দেশ কোন্‌টি?",
+   "options": [
+    "নরওয়ে",
+    "ফিনল্যান্ড",
+    "ইন্দোনেশিয়া",
+    "জাপান"
+   ],
+   "answer": "ফিনল্যান্ড",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-056",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "কোথায় সেনাবাহিনী নেই?",
+   "options": [
+    "সুদান",
+    "সাইপ্রাস",
+    "মালদ্বীপ",
+    "ভুটান"
+   ],
+   "answer": "মালদ্বীপ",
+   "explanation": "মালদ্বীপের কোনো স্থলবাহিনী নেই (বইয়ের তথ্য)।",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-057",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "কবে রেডক্রস প্রতিষ্ঠিত হয়?",
+   "options": [
+    "১৮৬৪ সালে",
+    "১৮৬৮ সালে",
+    "১৮৬৬ সালে",
+    "১৮৬১ সালে"
+   ],
+   "answer": "১৮৬৪ সালে",
+   "explanation": "বইয়ের উত্তর 'Note': রেডক্রস প্রতিষ্ঠিত হয় ৯ ফেব্রুয়ারি ১৮৬৩ — অপশনে নেই। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs30-058",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক দিবস",
+   "question": "বিশ্ব মানবাধিকার দিবস কবে পালিত হয়?",
+   "options": [
+    "২৬ জুন",
+    "১ আগস্ট",
+    "১ মে",
+    "১০ ডিসেম্বর"
+   ],
+   "answer": "১০ ডিসেম্বর",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-059",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "FIFA প্রতিষ্ঠিত হয় কবে?",
+   "options": [
+    "১৯০৪",
+    "১৯২৪",
+    "১৯১৪",
+    "১৯০৫"
+   ],
+   "answer": "১৯০৪",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-060",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "কিরগিজস্তানের রাজধানী কোথায়?",
+   "options": [
+    "বিশকেক",
+    "আলমাআতা",
+    "আশখাবাদ",
+    "উলানবাটো"
+   ],
+   "answer": "বিশকেক",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-061",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "রাসায়নিক অগ্নিনির্বাপক কাজ করে অগ্নিতে—",
+   "options": [
+    "হাইড্রোজেন সরবরাহ করে",
+    "নাইট্রোজেন সরবরাহ করে",
+    "অক্সিজেন সরবরাহ করে",
+    "অক্সিজেন সরবরাহে প্রতিবন্ধকতা সৃষ্টি করে"
+   ],
+   "answer": "অক্সিজেন সরবরাহে প্রতিবন্ধকতা সৃষ্টি করে",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-062",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "গ্রিন হাউজ ইফেক্টের পরিণতিতে বাংলাদেশের সবচেয়ে গুরুতর ক্ষতি কী হবে?",
+   "options": [
+    "বৃষ্টিপাত কমে যাবে",
+    "নিম্নভূমি নিমজ্জিত হবে",
+    "উত্তাপ অনেক বেড়ে যাবে",
+    "সাইক্লোনের প্রবণতা বাড়বে"
+   ],
+   "answer": "নিম্নভূমি নিমজ্জিত হবে",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-063",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "সংকর ধাতু পিতলের উপাদান—",
+   "options": [
+    "তামা ও টিন",
+    "তামা ও দস্তা",
+    "তামা ও নিকেল",
+    "তামা ও সিসা"
+   ],
+   "answer": "তামা ও দস্তা",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-064",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "বৈদ্যুতিক পাখা ধীরে ধীরে ঘুরলে বিদ্যুত খরচ—",
+   "options": [
+    "কম হয়",
+    "খুব কম হয়",
+    "একই হয়",
+    "বেশি হয়"
+   ],
+   "answer": "একই হয়",
+   "explanation": "বইয়ের ব্যাখ্যা অনুযায়ী (পুরনো রেগুলেটর)।",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-065",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "রঙিন টেলিভিশন থেকে ক্ষতিকর রশ্মি বের হয়—",
+   "options": [
+    "গামা রশ্মি",
+    "বিটা রশ্মি",
+    "কসমিক রশ্মি",
+    "রঞ্জন রশ্মি"
+   ],
+   "answer": "গামা রশ্মি",
+   "explanation": "বইয়ের উত্তর 'ক' (গামা রশ্মি); তবে CRT রঙিন টেলিভিশন থেকে মৃদু রঞ্জন রশ্মি (X-ray) নির্গত হয় — অধিকাংশ গাইডে উত্তর 'ঘ'। যাচাই করুন।",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs30-066",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "ডায়াবেটিস রোগ সম্পর্কে যে তথ্যটি সত্য নয় তা হলো—",
+   "options": [
+    "এ রোগ মানবদেহের কিডনী নষ্ট করে।",
+    "চিনি জাতীয় খাবার বেশি খেলে এ রোগ হয়।",
+    "এ রোগ হলে রক্তে গ্লুকোজের মাত্রা বৃদ্ধি পায়।",
+    "ইনসুলিনের অভাবে এ রোগ হয়।"
+   ],
+   "answer": "চিনি জাতীয় খাবার বেশি খেলে এ রোগ হয়।",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-067",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "আধুনিক প্রযুক্তি ও চিকিৎসা",
+   "question": "এনজিওপ্লাস্টি হচ্ছে—",
+   "options": [
+    "হৃৎপিণ্ডের বন্ধ শিরা বেলুনের সাহায্যে ফুলানো",
+    "হৃৎপিণ্ডে নতুন শিরা সংযোজন",
+    "হৃৎপিণ্ডের মৃত টিস্যু কেটে ফেলে দেয়া",
+    "হৃৎপিণ্ডের টিস্যুতে নতুন টিস্যু সংযোজন"
+   ],
+   "answer": "হৃৎপিণ্ডের বন্ধ শিরা বেলুনের সাহায্যে ফুলানো",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-068",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "অ্যালুমিনিয়াম সালফেটকে চলতি বাংলায় কী বলে?",
+   "options": [
+    "ফিটকিরি",
+    "চুন",
+    "সেভিং সোপ",
+    "কস্টিক সোডা"
+   ],
+   "answer": "ফিটকিরি",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-069",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "ডেঙ্গু জ্বরের বাহক কোন্‌ মশা?",
+   "options": [
+    "কিউলেক্স",
+    "এডিস",
+    "অ্যানোফিলিস",
+    "সব ধরনের মশা"
+   ],
+   "answer": "এডিস",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-070",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "সুনামির (Tsunami) কারণ হলো—",
+   "options": [
+    "আগ্নেয়গিরির অগ্ন্যুৎপাত",
+    "ঘূর্ণিঝড়",
+    "চন্দ্র ও সূর্যের আকর্ষণ",
+    "সমুদ্র তলদেশের ভূমিকম্প"
+   ],
+   "answer": "সমুদ্র তলদেশের ভূমিকম্প",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-071",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "মহাকাশ ও প্রযুক্তি",
+   "question": "কত বছর পর পর হ্যালির ধূমকেতু দেখা যায়?",
+   "options": [
+    "৭০ বছর",
+    "৬৫ বছর",
+    "৭৬ বছর",
+    "৮০ বছর"
+   ],
+   "answer": "৭৬ বছর",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-072",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "জমির লবণাক্ততা নিয়ন্ত্রণ করে কোন্‌টি?",
+   "options": [
+    "কৃত্রিম সার প্রয়োগ",
+    "পানি সেচ",
+    "জমিতে নাইট্রোজেন ধরে রাখা",
+    "প্রাকৃতিক সার প্রয়োগ"
+   ],
+   "answer": "পানি সেচ",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-073",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "কিসের অভাবে ফসলের পরিপক্বতা বিলম্বিত হয়?",
+   "options": [
+    "দস্তা",
+    "সালফার",
+    "নাইট্রোজেন",
+    "পটাশিয়াম"
+   ],
+   "answer": "সালফার",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-074",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "শক্তি ও পরিবেশ",
+   "question": "নবায়নযোগ্য জ্বালানি কোন্‌টি?",
+   "options": [
+    "পরমাণু শক্তি",
+    "কয়লা",
+    "পেট্রোল",
+    "প্রাকৃতিক গ্যাস"
+   ],
+   "answer": "পরমাণু শক্তি",
+   "explanation": "বইয়ের উত্তর 'ক' (পরমাণু শক্তি), কিন্তু পারমাণবিক জ্বালানি সাধারণত নবায়নযোগ্য ধরা হয় না — চারটি অপশনই অনবায়নযোগ্য। যাচাই করুন।",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs30-075",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক দিবস",
+   "question": "বিশ্ব পরিবেশ দিবস কোন্‌টি?",
+   "options": [
+    "৫ মে",
+    "১৫ মে",
+    "৫ জুন",
+    "১৫ জুন"
+   ],
+   "answer": "৫ জুন",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-076",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "কম্পিউটার থেকে কম্পিউটারে তথ্য আদান-প্রদানের প্রযুক্তিকে বলা হয়—",
+   "options": [
+    "ই-মেইল",
+    "ইন্টারকম",
+    "ইন্টারনেট",
+    "টেলিগ্রাম"
+   ],
+   "answer": "ইন্টারনেট",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-077",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "কোন্‌ মাধ্যমে শব্দের গতি সর্বাপেক্ষা কম?",
+   "options": [
+    "শূন্যতায়",
+    "কঠিন পদার্থে",
+    "তরল পদার্থে",
+    "বায়বীয় পদার্থে"
+   ],
+   "answer": "বায়বীয় পদার্থে",
+   "explanation": "শূন্যে শব্দ চলে না; চলমান মাধ্যমের মধ্যে বায়বীয়তে সবচেয়ে কম।",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-078",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "কোন্‌ জারক রস পাকস্থলীতে দুগ্ধ জমাট বাঁধায়?",
+   "options": [
+    "পেপসিন",
+    "এমাইলেজ",
+    "রেনিন",
+    "ট্রিপসিন"
+   ],
+   "answer": "রেনিন",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-079",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "বিজ্ঞানী ও আবিষ্কার",
+   "question": "স্টিফেন হকিং বিশ্বের একজন অতিশয় বিখ্যাত—",
+   "options": [
+    "দার্শনিক",
+    "পদার্থবিদ",
+    "কবি",
+    "রসায়নবিদ"
+   ],
+   "answer": "পদার্থবিদ",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-080",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "ফল পাকানোর জন্য দায়ী কী?",
+   "options": [
+    "ইথিলিন",
+    "প্রপিন",
+    "লাইকোপেন",
+    "মিথিলিন"
+   ],
+   "answer": "ইথিলিন",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-081",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ল.সা.গু ও গ.সা.গু",
+   "question": "কোন লঘিষ্ঠ সংখ্যার সাথে ২ যোগ করলে যোগফল ১২, ১৮ এবং ২৪ দ্বারা বিভাজ্য হবে?",
+   "options": [
+    "৮৯",
+    "৭০",
+    "১৭০",
+    "১৪২"
+   ],
+   "answer": "৭০",
+   "explanation": "ল.সা.গু. ৭২ − ২ = ৭০।",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-082",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "নিচের কোন্‌টি মৌলিক সংখ্যা?",
+   "options": [
+    "৯১",
+    "৮৭",
+    "৬৩",
+    "৫৯"
+   ],
+   "answer": "৫৯",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-083",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "দশমিক ভগ্নাংশ",
+   "question": "নিচের কোন্‌টি ক্ষুদ্রতম সংখ্যা?",
+   "options": [
+    "০.৩",
+    "√০.৩",
+    "১/৩",
+    "২/৫"
+   ],
+   "answer": "০.৩",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-084",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "একটি সংখ্যা ৩০১ হতে যত বড় ৩৮১ হতে তত ছোট। সংখ্যাটি কত?",
+   "options": [
+    "৩৪০",
+    "৩৪১",
+    "৩৪২",
+    "৩৪৪"
+   ],
+   "answer": "৩৪১",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-085",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সময় ও কাজ",
+   "question": "ক ও খ একত্রে একটি কাজ ১২ দিনে করতে পারে। ক একা কাজটি ২০ দিনে করতে পারে। খ একা কাজটি কতদিনে করতে পারবে?",
+   "options": [
+    "২৫ দিনে",
+    "৩০ দিনে",
+    "৩৫ দিনে",
+    "৪০ দিনে"
+   ],
+   "answer": "৩০ দিনে",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-086",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বহুপদী ও উৎপাদক",
+   "question": "f(x) = x³ + kx² − 6x − 9; k-এর মান কত হলে f(3) = 0 হবে।",
+   "options": [
+    "1",
+    "−1",
+    "2",
+    "0"
+   ],
+   "answer": "0",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-087",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অসমতা",
+   "question": "x > y এবং z < 0 হলে নিচের কোনটি সঠিক?",
+   "options": [
+    "xz > yz",
+    "x/z > y/z",
+    "z/x < z/y",
+    "xz < yz"
+   ],
+   "answer": "xz < yz",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-088",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ক্ষেত্রফল",
+   "question": "একটি আয়তক্ষেত্রের দৈর্ঘ্য প্রস্থের দ্বিগুণ। আয়তক্ষেত্রটির ক্ষেত্রফল 1250 বর্গমিটার হলে এর দৈর্ঘ্য কত?",
+   "options": [
+    "30 মিটার",
+    "40 মিটার",
+    "50 মিটার",
+    "60 মিটার"
+   ],
+   "answer": "50 মিটার",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-089",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "স্থানাঙ্ক জ্যামিতি",
+   "question": "নিম্নের কোনটি বৃত্তের সমীকরণ?",
+   "options": [
+    "ax² + bx + c = 0",
+    "y² = ax",
+    "x² + y² = 16",
+    "y² = 2x + 7"
+   ],
+   "answer": "x² + y² = 16",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-090",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "a − 1/a = 3 হলে a³ + 1/a³ এর মান কত?",
+   "options": [
+    "9",
+    "18",
+    "27",
+    "36"
+   ],
+   "answer": "18",
+   "explanation": "বইয়ের উত্তর 'Note': প্রশ্নে ভুল আছে — a + 1/a = 3 হলে a³ + 1/a³ = 18 (খ); আবার a − 1/a = 3 হলে a³ − 1/a³ = 36 (ঘ)। প্রশ্ন সংশোধন করুন।",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs30-091",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লগারিদম",
+   "question": "logₐ(m/n) = কত?",
+   "options": [
+    "logₐm − logₐn",
+    "logₐm + logₐn",
+    "logₐm × logₐn",
+    "কোনোটিই নয়"
+   ],
+   "answer": "logₐm − logₐn",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-092",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "a + b = 7 এবং a² + b² = 25 হলে নিচের কোনটি ab এর মান হবে?",
+   "options": [
+    "12",
+    "10",
+    "6",
+    "কোনোটিই নয়"
+   ],
+   "answer": "12",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-093",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ত্রিভুজ ও কোণ",
+   "question": "দুটি সন্নিহিত কোণের সমষ্টি দুই সমকোণ হলে একটিকে অপরটির কি বলে?",
+   "options": [
+    "সন্নিহিত কোণ",
+    "সরলকোণ",
+    "পূরককোণ",
+    "সম্পূরক কোণ"
+   ],
+   "answer": "সম্পূরক কোণ",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-094",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বৃত্ত",
+   "question": "বৃত্তের কেন্দ্র ছেদকারী জ্যাকে কি বলা হয়?",
+   "options": [
+    "ব্যাস",
+    "ব্যাসার্ধ",
+    "বৃত্তচাপ",
+    "পরিধি"
+   ],
+   "answer": "ব্যাস",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-095",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ত্রিভুজ ও কোণ",
+   "question": "দুটি ত্রিভুজ পরস্পর সর্বসম হওয়ার জন্য নিচের কোন শর্তটি যথেষ্ট নয়?",
+   "options": [
+    "একটির তিন বাহু অপরটির তিন বাহুর সমান",
+    "একটির তিন কোণ অপরটির তিন কোণের সমান",
+    "একটির দুই কোণ ও এক বাহু অপরটির দুই বাহু ও অনুরূপ বাহুর সমান",
+    "একটির দুই বাহু ও অন্তর্ভুক্ত কোণ অপরটির দুই বাহু ও অন্তর্ভুক্ত কোণের সমান"
+   ],
+   "answer": "একটির তিন কোণ অপরটির তিন কোণের সমান",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-096",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "পিথাগোরাসের উপপাদ্য",
+   "question": "কোন ত্রিভুজের বাহুগুলোর অনুপাত নিচের কোন্‌টি হলে একটি সমকোণী ত্রিভুজ অঙ্কন সম্ভব হবে?",
+   "options": [
+    "৬ : ৫ : ৪",
+    "৩ : ৪ : ৫",
+    "১২ : ৮ : ৪",
+    "৬ : ৪ : ৩"
+   ],
+   "answer": "৩ : ৪ : ৫",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-097",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ত্রিকোণমিতি",
+   "question": "একটি মিনারের পাদদেশ হতে 20 মিটার দূরের একটি স্থান হতে মিনারটির শীর্ষবিন্দুর উন্নতি কোণ 30° হলে মিনারটির উচ্চতা কত?",
+   "options": [
+    "20√3 মিটার",
+    "20/√3 মিটার",
+    "20 মিটার",
+    "10√3 মিটার"
+   ],
+   "answer": "20/√3 মিটার",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-098",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "১৩¾% এর সমান—",
+   "options": [
+    "১১/৮০",
+    "১১/২০",
+    "১/৯",
+    "১/৮"
+   ],
+   "answer": "১১/৮০",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-099",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অনুপাত ও সমানুপাত",
+   "question": "৩, ৯, ও ৪ এর চতুর্থ সমানুপাতিক কত?",
+   "options": [
+    "৪",
+    "১৪",
+    "১৬",
+    "১২"
+   ],
+   "answer": "১২",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs30-100",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বহুপদী ও উৎপাদক",
+   "question": "3x³ + 2x² − 21x − 20 রাশিটির একটি উৎপাদক হচ্ছে—",
+   "options": [
+    "x + 2",
+    "x − 2",
+    "x + 1",
+    "x − 1"
+   ],
+   "answer": "x + 1",
+   "explanation": "",
+   "source": "৩০তম বিসিএস",
+   "bcs": 30,
+   "answerSource": "৩০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  }
+ ]
+}
