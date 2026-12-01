@@ -1,0 +1,1146 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "pb08_bgfcl_am_2021",
+ "questions": [
+  {
+   "id": "pb08_bgfcl_am_2021-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সন্ধি",
+   "question": "সন্ধি বিচ্ছেদ করুন: 'নিরবধি'",
+   "options": [
+    "নির + অবধি",
+    "নির + বধি",
+    "নিরঃ + অবধি",
+    "নিঃ + অবধি",
+    "কোনোটিই নয়"
+   ],
+   "answer": "নিঃ + অবধি",
+   "explanation": "নিরবধি = নিঃ + অবধি (বিসর্গ সন্ধি — ই-কারের পর র-জাত বিসর্গ র হয়)। আরও: নিঃ + আকার = নিরাকার, নিঃ + ঠুর = নিষ্ঠুর।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 68",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'গাজী মিয়ার বস্তানী' কী ধরনের রচনা?",
+   "options": [
+    "প্রবন্ধ",
+    "নাটক",
+    "উপন্যাস",
+    "কবিতা",
+    "কোনোটিই নয়"
+   ],
+   "answer": "উপন্যাস",
+   "explanation": "মীর মশাররফ হোসেনের রচনা — উপন্যাস: বিষাদ-সিন্ধু, রত্নবতী, গাজী মিয়াঁর বস্তানী, উদাসীন পথিকের মনের কথা; নাটক: বসন্তকুমারী, জমিদার দর্পণ, বেহুলা গীতাভিনয়; আত্মজীবনী: আমার জীবনী, বিবি কুলসুম; প্রবন্ধ: গো-জীবন; প্রহসন: এর উপায় কি, ভাই ভাই এইতো চাই, ফাঁস কাগজ, একি।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 68",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "উপসর্গ",
+   "question": "'অনাবৃষ্টি' শব্দটিতে 'অনা' উপসর্গটি কী অর্থে ব্যবহৃত হয়েছে?",
+   "options": [
+    "অভাব",
+    "অশুভ",
+    "নিকৃষ্ট",
+    "পুরনো",
+    "কোনোটিই নয়"
+   ],
+   "answer": "অভাব",
+   "explanation": "বাংলা উপসর্গ 'অনা' অভাব অর্থে: অনাবৃষ্টি (বৃষ্টির অভাব), অনাদর, অনাহার।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 68",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পদ প্রকরণ",
+   "question": "নিচের কোনটি বিশেষ্য পদ?",
+   "options": [
+    "পঞ্চায়েত",
+    "চিরন্তন",
+    "সে",
+    "এবং",
+    "কোনোটিই নয়"
+   ],
+   "answer": "পঞ্চায়েত",
+   "explanation": "যে বিশেষ্যে বেশ কিছু ব্যক্তি বা প্রাণীর সমষ্টি বোঝায় তা সমষ্টিবাচক বিশেষ্য: পঞ্চায়েত, জনতা, মাহফিল, বহর, দল। চিরন্তন – বিশেষণ, সে – সর্বনাম, এবং – অব্যয়।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 68",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "এককথায় প্রকাশ",
+   "question": "এককথায় প্রকাশ করুন: 'ইন্দ্রিয়কে জয় করেছে যে'",
+   "options": [
+    "ইন্দ্রজিত",
+    "জিতেশ",
+    "ইন্দ্রিয়জিত",
+    "জিতেন্দ্রিয়",
+    "কোনোটিই নয়"
+   ],
+   "answer": "জিতেন্দ্রিয়",
+   "explanation": "ইন্দ্রিয়কে জয় করেছে যে – জিতেন্দ্রিয়; ইন্দ্রকে জয় করেন যিনি – ইন্দ্রজিৎ; ইতিহাস রচনা করেন যিনি – ঐতিহাসিক; ইতিহাস বিষয়ে অভিজ্ঞ – ইতিহাসবেত্তা।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 68",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাগধারা",
+   "question": "বাগধারার অর্থ নির্ণয় করুন: 'বকধার্মিক'",
+   "options": [
+    "কপট",
+    "স্বার্থপর",
+    "চাটুকার",
+    "ভণ্ড ধার্মিক",
+    "কোনোটিই নয়"
+   ],
+   "answer": "ভণ্ড ধার্মিক",
+   "explanation": "বকধার্মিক = ভণ্ড ধার্মিক/ভণ্ড সাধু। আরও: ভিজে বিড়াল = কপটচারী, ধামাধরা/বয়ের খাঁ = চাটুকার, এসপার ওসপার = মীমাংসা।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 68",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'কাঁদো নদী কাঁদো' উপন্যাসটির রচয়িতা কে?",
+   "options": [
+    "মীর মশাররফ হোসেন",
+    "হুমায়ুন আজাদ",
+    "সৈয়দ ওয়ালীউল্লাহ",
+    "রশিদ করিম",
+    "কোনোটিই নয়"
+   ],
+   "answer": "সৈয়দ ওয়ালীউল্লাহ",
+   "explanation": "সৈয়দ ওয়ালীউল্লাহর উপন্যাস: লালসালু, চাঁদের অমাবস্যা, কাঁদো নদী কাঁদো; নাটক: বহিপীর, তরঙ্গভঙ্গ, সুড়ঙ্গ।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 68",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "এককথায় প্রকাশ",
+   "question": "এককথায় প্রকাশ করুন: 'সম্মুখে অগ্রসর হয়ে অভ্যর্থনা'।",
+   "options": [
+    "সংবর্ধনা",
+    "সম্মুখগমন",
+    "অগ্রগামী",
+    "প্রত্যুদ্গমন",
+    "কোনোটিই নয়"
+   ],
+   "answer": "প্রত্যুদ্গমন",
+   "explanation": "সম্মুখে অগ্রসর হয়ে অভ্যর্থনা – প্রত্যুদ্গমন। আরও: যে অল্পেই মনে রাখতে পারে – শ্রুতিধর, যা পূর্বে শোনা যায়নি – অশ্রুতপূর্ব, যে বিষয়ে কোনো বিতর্ক নেই – অবিসংবাদিত।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 68",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "নিচের কোন শব্দে স্বভাবতই 'ষ' হয়?",
+   "options": [
+    "ষড়ঋতু",
+    "কোষ",
+    "ভাষা",
+    "A, B, C সবগুলোই",
+    "কোনোটিই নয়"
+   ],
+   "answer": "A, B, C সবগুলোই",
+   "explanation": "কিছু শব্দে স্বভাবতই (নিয়ম ছাড়াই) মূর্ধন্য 'ষ' হয়: ষড়ঋতু, কোষ, ভাষা, আষাঢ়, ভাষণ, রোষ, মানুষ, পাষাণ ইত্যাদি।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 69",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-010",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'দত্তকুলোদ্ভব' কবি কে?",
+   "options": [
+    "অজিত দত্ত",
+    "মাইকেল মধুসূদন দত্ত",
+    "জীবনানন্দ দাশ",
+    "হুমায়ুন কবির",
+    "কোনোটিই নয়"
+   ],
+   "answer": "মাইকেল মধুসূদন দত্ত",
+   "explanation": "মাইকেল মধুসূদন দত্তকে 'দত্তকুলোদ্ভব কবি' বলা হয় — বাংলা সাহিত্যের প্রথম বিদ্রোহী কবি; 'মেঘনাদবধ কাব্য' প্রথম সার্থক মহাকাব্য। আরও: তিলোত্তমাসম্ভব কাব্য, ব্রজাঙ্গনা কাব্য, বীরাঙ্গনা কাব্য।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 69",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-011",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Some people ____ themselves into believing that they are the only honest and dedicated in the company.",
+   "options": [
+    "keep",
+    "fool",
+    "delude",
+    "force",
+    "None of these"
+   ],
+   "answer": "delude",
+   "explanation": "Delude oneself into doing something = নিজেকে মিথ্যা কিছুতে বিশ্বাস করানো/অলীক কল্পনায় ডুবিয়ে রাখা। Fool somebody into = অন্যকে ঠকিয়ে বিশ্বাস করানো; be forced into = বাধ্য হওয়া; keep-এর পর into অর্থবোধক নয়।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 69",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-012",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "The truck met with an accident and was ____ the traffic in Dhanmondi, so he had a hard time driving through the area.",
+   "options": [
+    "eliminating",
+    "obstructing",
+    "obviating",
+    "hiding",
+    "None of these"
+   ],
+   "answer": "obstructing",
+   "explanation": "Obstruct = বাধা দেওয়া — দুর্ঘটনায় পড়া ট্রাক যানবাহন আটকে রাখছিল, তাই ঐ এলাকায় গাড়ি চালাতে কষ্ট হয়েছিল। Eliminate = দূর করা, Obviate = সমস্যা এড়ানো, Hide = লুকানো।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 69",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-013",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Plastic bags are ____ symbols of consumer society, they are found wherever you travel.",
+   "options": [
+    "rare",
+    "ephemeral",
+    "ubiquitous",
+    "fleeting",
+    "None of these"
+   ],
+   "answer": "ubiquitous",
+   "explanation": "Ubiquitous = সর্বব্যাপী — প্লাস্টিক ব্যাগ ভোক্তা সমাজের সর্বত্র দেখা যায়। Rare = বিরল, Ephemeral = ক্ষণস্থায়ী, Fleeting = স্বল্পস্থায়ী।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 69",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-014",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "When their body size is considered, mammals and birds have much larger brain than ____.",
+   "options": [
+    "other vertebrates do",
+    "that other vertebrates have",
+    "are other vertebrates",
+    "other are vertebrates",
+    "None of these"
+   ],
+   "answer": "other vertebrates do",
+   "explanation": "Than-এর আগে-পরে তুলনা: mammals and birds-এর brain থাকার সাথে other vertebrates-এর থাকা (have) — than-এর পর subject + auxiliary (do/does/did): than other vertebrates do।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 69",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-015",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "The use of preservatives in food manufacturing ____ steadily over the past few decades and ____ no signs of abating.",
+   "options": [
+    "had risen, would show",
+    "would rise, will show",
+    "has risen, shows",
+    "rose, will show",
+    "None of these"
+   ],
+   "answer": "has risen, shows",
+   "explanation": "'Over the past few decades' present perfect চায় (has risen); and দিয়ে যুক্ত দ্বিতীয় clause বর্তমান অবস্থা বোঝায় (shows) — শুধু C-তে tense-এর সঙ্গতি আছে।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 70",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-016",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Choose the correct phrasing of the underlined part: The performance of our football players was rather <u>worst than I had expected.</u>",
+   "options": [
+    "worst than what I had expected",
+    "worse than what I had expected",
+    "worst than expectation",
+    "worst than what was expected",
+    "appreciated the method adopting method (বইয়ে ভুলবশত পরের প্রশ্নের অপশন)"
+   ],
+   "answer": "worse than what I had expected",
+   "explanation": "Than থাকলে আগের adjective comparative হবে: bad – worse – worst → worse than what I had expected।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 70",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-017",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Choose the correct phrasing of the underlined part: Rizwan admired the speed with which he completed the work and <u>appreciating the method adopted by him.</u>",
+   "options": [
+    "appreciating the method adopted by him",
+    "appreciate the method being adopted",
+    "appreciated the method adopted",
+    "appreciate the method of adoption",
+    "appreciated the method adopting method"
+   ],
+   "answer": "appreciated the method adopted",
+   "explanation": "And-এর আগের clause past indefinite (admired), তাই পরেরটিও past: appreciated; 'adopted' (V3) method-কে modify করছে। E-তে verb ঠিক থাকলেও 'method adopting method' বাহুল্য দোষে দুষ্ট।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 70",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-018",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Choose the correct phrasing of the underlined part: The pharmacist <u>hadn't hardly any of those kind</u> of medicines.",
+   "options": [
+    "hadn't hardly any of those kind",
+    "had hardly any of those kinds",
+    "had hardly not any of those kinds",
+    "had scarcely any of those kind",
+    "had hardly any of those kind"
+   ],
+   "answer": "had hardly any of those kinds",
+   "explanation": "Hardly নিজেই negative, তাই not বসবে না; 'those' plural বলে kinds হবে → had hardly any of those kinds।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 70",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-019",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Choose the correct phrasing of the underlined part: No sooner <u>do the bells ring</u> than the curtain rose.",
+   "options": [
+    "did the bell ring",
+    "did the bells ring",
+    "had the bell rang",
+    "had the bell rung",
+    "No correction required"
+   ],
+   "answer": "had the bell rung",
+   "explanation": "No sooner-এর পর past perfect, আর had বসে subject-এর আগে (inversion): No sooner had the bell rung than the curtain rose।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 70",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-020",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Choose the correct phrasing of the underlined part: They <u>were all shocked</u> at his failure in the competition.",
+   "options": [
+    "were all shocked",
+    "were shocked at all",
+    "had all shocked at",
+    "had all shocked by",
+    "had been all shocked on"
+   ],
+   "answer": "were all shocked",
+   "explanation": "Shock (বিস্মিত ও হতাশ করা) সাধারণত passive-এ বসে; সবাই হতাশ হওয়া বোঝাতে were all shocked (at) — কোনো পরিবর্তন লাগবে না।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 70",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-021",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Choose the correctly spelled word from the given options:",
+   "options": [
+    "Flamboyance",
+    "Flumboyance",
+    "Flamboyanse",
+    "Flamboyance (বইয়ে একই অপশন দুবার)",
+    "Flamboyanse (বইয়ে একই অপশন দুবার)"
+   ],
+   "answer": "Flamboyance",
+   "explanation": "শুদ্ধ বানান Flamboyance — জাঁকজমক, ধুমধাম। — সন্দেহ: বইয়ে A ও D দুটিই হুবহু 'Flamboyance' (আর C ও E দুটিই 'Flamboyanse') — দুটি সঠিক অপশন। 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে ঠিক করুন।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 71",
+   "confidence": "low"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-022",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Choose the correctly spelled word from the given options:",
+   "options": [
+    "Endorcement",
+    "Endorsement",
+    "Endoursement",
+    "Endorseement",
+    "Endoreccement"
+   ],
+   "answer": "Endorsement",
+   "explanation": "শুদ্ধ বানান Endorsement — অনুমোদন, সমর্থন।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 71",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-023",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Choose the correctly spelled word from the given options:",
+   "options": [
+    "Synchronization",
+    "Synchronizasion",
+    "Synchonization",
+    "Synchonizasion",
+    "synchonization"
+   ],
+   "answer": "Synchronization",
+   "explanation": "শুদ্ধ বানান Synchronization — ছন্দসমতা, সমলয়।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 71",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-024",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Choose the correctly spelled word from the given options:",
+   "options": [
+    "Missle",
+    "Missile",
+    "Misile",
+    "Messile",
+    "Missile (বইয়ে একই অপশন দুবার)"
+   ],
+   "answer": "Missile",
+   "explanation": "শুদ্ধ বানান Missile — ক্ষেপণাস্ত্র। (বইয়ে B ও E একই।)",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 71",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-025",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Choose the correctly spelled word from the given options:",
+   "options": [
+    "Inapropriate",
+    "Inaproopriate",
+    "Inaproopriate (বইয়ে একই অপশন দুবার)",
+    "Inappropriate",
+    "Inapproprate"
+   ],
+   "answer": "Inappropriate",
+   "explanation": "শুদ্ধ বানান Inappropriate — অনুপযুক্ত, অনুচিত, বেমানান।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 71",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-026",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সূচক",
+   "question": "If m and n are whole numbers such that mⁿ = 121, then the value of m(m − 1)ⁿ⁺¹ is = ?",
+   "options": [
+    "1000",
+    "676",
+    "121",
+    "10",
+    "None of these"
+   ],
+   "answer": "1000",
+   "explanation": "mⁿ = 121 = 11² ⇒ m = 11, n = 2। বইয়ের হিসাব: (m − 1)ⁿ⁺¹ = 10³ = 1000। — সন্দেহ: প্রশ্নে লেখা m(m − 1)ⁿ⁺¹ = 11 × 1000 = 11000 — অপশনে নেই, তাই E (None) হওয়ার কথা; বই 'm' গুণ বাদ দিয়ে A দিয়েছে। প্রশ্নে সম্ভবত মুদ্রণ ত্রুটি — যাচাই করুন।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 71",
+   "confidence": "low"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-027",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "If 65% of x = 13% of y, then find the value of x if y = 2000.",
+   "options": [
+    "200",
+    "300",
+    "400",
+    "500",
+    "None of these"
+   ],
+   "answer": "400",
+   "explanation": "0.65x = 0.13 × 2000 = 260 ⇒ x = 400।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 71",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-028",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "Which of the following numbers is divisible by 3?",
+   "options": [
+    "177",
+    "200",
+    "331",
+    "457",
+    "None of these"
+   ],
+   "answer": "177",
+   "explanation": "অঙ্কগুলোর যোগফল 3 দ্বারা বিভাজ্য হলে সংখ্যাটি 3 দ্বারা বিভাজ্য: 1 + 7 + 7 = 15 → 177 = 3 × 59। 200, 331, 457 বিভাজ্য নয়।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 71",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-029",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লাভ-ক্ষতি",
+   "question": "By selling a book at 600 taka, Salim makes a profit of 25%. What was the cost of the book in taka?",
+   "options": [
+    "480",
+    "500",
+    "520",
+    "540",
+    "None of these"
+   ],
+   "answer": "480",
+   "explanation": "২৫% লাভে বিক্রয়মূল্য 125 হলে ক্রয়মূল্য 100: 600 × 100/125 = 480 টাকা।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 72",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-030",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ভগ্নাংশ",
+   "question": "A cement mixture is composed of 3 elements. By weight, 1/3 of the mixture is sand, 3/5 is water and the remaining 12 pounds of the mixture is gravel. What is the weight of the entire mixture in pounds?",
+   "options": [
+    "60",
+    "80",
+    "90",
+    "180",
+    "None of these"
+   ],
+   "answer": "180",
+   "explanation": "নুড়ি = x − x/3 − 3x/5 = x/15 = 12 ⇒ x = 180 পাউন্ড।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 72",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-031",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "On Dhaka-Sylhet highway 5% of the drivers are fined for exceeding the speed limit. However, 80% of the drivers who exceed the speed limit are not fined. What percentage of drivers on this highway exceed the speed limit?",
+   "options": [
+    "10",
+    "15",
+    "20",
+    "25",
+    "None of these"
+   ],
+   "answer": "25",
+   "explanation": "সীমা অতিক্রমকারীদের 20% জরিমানা পায়, যা মোট চালকের 5%। 20% = 5 ⇒ 100% = 25 → 25% চালক গতিসীমা অতিক্রম করে।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 72",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-032",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "গড়",
+   "question": "If the average of 5 consecutive integers is 15 then what is the difference between least and the greatest of the 5 integers?",
+   "options": [
+    "4",
+    "5",
+    "8",
+    "10",
+    "None of these"
+   ],
+   "answer": "4",
+   "explanation": "x থেকে x + 4: গড় x + 2 = 15 ⇒ x = 13; বৃহত্তম 17; পার্থক্য 4 (যেকোনো ৫টি ক্রমিক পূর্ণসংখ্যায় পার্থক্য সবসময় 4)।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 72",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-033",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "If x = (y + 3)² then which of the following will be equal to (−2y − 6)²?",
+   "options": [
+    "−4x",
+    "−2x",
+    "4x",
+    "2x",
+    "None of these"
+   ],
+   "answer": "4x",
+   "explanation": "(−2y − 6)² = {−2(y + 3)}² = 4(y + 3)² = 4x।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 72",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-034",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ক্ষেত্রফল",
+   "question": "A rectangular plot of land has a fence along three of its four sides, the unfenced side and the side opposite the unfenced side have a length that is three times the length of the other two sides. If the area of the plot is 432 square feet, what is the total length of the fence in feet?",
+   "options": [
+    "60",
+    "72",
+    "80",
+    "90",
+    "None of these"
+   ],
+   "answer": "60",
+   "explanation": "প্রস্থ x, দৈর্ঘ্য 3x: 3x² = 432 ⇒ x = 12। বেড়া = 3x + x + x = 5x = 60 ফুট।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 73",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-035",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ত্রিভুজ ও কোণ",
+   "question": "What is the area in square feet of the triangle whose sides have lengths equal to 10, 6 and 4 feet respectively?",
+   "options": [
+    "480",
+    "24",
+    "48",
+    "30",
+    "None of these"
+   ],
+   "answer": "24",
+   "explanation": "বইয়ের ব্যাখ্যায় বাহু ধরা হয়েছে 10, 8, 6: s = 12, ক্ষেত্রফল = √(12 × 2 × 4 × 6) = 24 বর্গফুট। — সন্দেহ: প্রশ্নে বাহু 10, 6, 4 — 6 + 4 = 10, তাই ত্রিভুজই হয় না (ক্ষেত্রফল 0); সঠিক হতে পারে E (None)। প্রশ্নে সম্ভবত মুদ্রণ ত্রুটি (6-এর জায়গায় 8)।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 73",
+   "confidence": "low"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-036",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সময় ও কাজ",
+   "question": "An examiner checks 4 scripts in 5/3 hours. How many scripts can be checked in 50 minutes?",
+   "options": [
+    "2",
+    "3",
+    "22/3",
+    "25/6",
+    "None of these"
+   ],
+   "answer": "2",
+   "explanation": "5/3 ঘণ্টা = 100 মিনিটে 4টি ⇒ 50 মিনিটে 2টি।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 73",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-037",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "On dividing a number by 5, we get 3 as remainder. What will be the remainder when the square of this number is divided by 5?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "4",
+    "None of these"
+   ],
+   "answer": "4",
+   "explanation": "z = 5y + 3 ⇒ z² = 25y² + 30y + 9 = 5(5y² + 6y + 1) + 4 → ভাগশেষ 4 (যেমন 3² = 9, 8² = 64)।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 73",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-038",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "Due to a reduction in books price by 10%, the number of books sold increased by 35%. What was the percentage increase in revenue?",
+   "options": [
+    "17",
+    "18",
+    "19",
+    "20",
+    "None of these"
+   ],
+   "answer": "None of these",
+   "explanation": "আয় = দাম × বিক্রি = 0.90 × 1.35 = 1.215 → 21.5% বৃদ্ধি — অপশনে নেই, তাই None of these।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 73",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-039",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "For which of the following values of x is (x + 78)/x an integer?",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "13",
+    "None of these"
+   ],
+   "answer": "13",
+   "explanation": "(x + 78)/x = 1 + 78/x — x যেন 78-এর গুণনীয়ক হয়। 78 = 2 × 3 × 13, তাই x = 13 হলে 91/13 = 7।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 74",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-040",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "গড়",
+   "question": "The average of a set of 12 numbers, which includes 34 is A. If 34 is removed from the set and 38 is included to the set. What is the average of new set of numbers in terms of A?",
+   "options": [
+    "A + 4",
+    "(A + 38)/12",
+    "12A + 4",
+    "A + 1/3",
+    "None of these"
+   ],
+   "answer": "A + 1/3",
+   "explanation": "নতুন গড় = (12A − 34 + 38)/12 = A + 4/12 = A + 1/3।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 74",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-041",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "শিল্প ও বাণিজ্য",
+   "question": "Where is 'Bangabandhu Sheikh Mujib Industrial City' located?",
+   "options": [
+    "Dhaka",
+    "Chattogram",
+    "Khulna",
+    "Sylhet",
+    "None of these"
+   ],
+   "answer": "Chattogram",
+   "explanation": "বঙ্গবন্ধু শেখ মুজিব শিল্পনগর চট্টগ্রামের মিরসরাই ও সীতাকুণ্ড উপজেলায় বঙ্গোপসাগরের তীরে প্রায় ৩০,০০০ একরে বিস্তৃত (ফেনীর সোনাগাজীতেও অংশ আছে)।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 74",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-042",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "Which country is called the 'Land of Rising Sun'?",
+   "options": [
+    "Japan",
+    "South Korea",
+    "China",
+    "Thailand",
+    "None of these"
+   ],
+   "answer": "Japan",
+   "explanation": "উত্তর-পূর্ব এশিয়ার দেশ জাপানকে 'Land of the Rising Sun' (সূর্যোদয়ের দেশ) বলা হয়।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 74",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-043",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "Which of the following organizations control the price of crude oil in the global market?",
+   "options": [
+    "European Union",
+    "United Nations",
+    "APEC",
+    "OPEC",
+    "None of these"
+   ],
+   "answer": "OPEC",
+   "explanation": "১৯৬০ সালে প্রতিষ্ঠিত বিশ্বের তেল রপ্তানিকারক দেশগুলোর সংগঠন OPEC বিশ্বে অপরিশোধিত তেলের মূল্য নিয়ন্ত্রণ করে।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 74",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-044",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "শক্তি ও খনিজ সম্পদ",
+   "question": "Which one of the following is the largest gas field in Bangladesh?",
+   "options": [
+    "Meghna",
+    "Bakhrabad",
+    "Titas",
+    "Kamta",
+    "None of these"
+   ],
+   "answer": "Titas",
+   "explanation": "দেশের সবচেয়ে বড় গ্যাসক্ষেত্র তিতাস — ব্রাহ্মণবাড়িয়ায়; ১৯৬২ সালে পাকিস্তান শেল অয়েল কোম্পানি আবিষ্কার করে।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 74",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-045",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "শক্তি ও খনিজ সম্পদ",
+   "question": "When did 'The Bangladesh Petroleum Act' come in force?",
+   "options": [
+    "1972",
+    "1974",
+    "1976",
+    "1980",
+    "None of these"
+   ],
+   "answer": "1974",
+   "explanation": "'The Bangladesh Petroleum Act' কার্যকর হয় ২২ আগস্ট ১৯৭৪।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 75",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-046",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "Which of the following is not a metal?",
+   "options": [
+    "Gold",
+    "Diamond",
+    "Silver",
+    "Copper",
+    "None of these"
+   ],
+   "answer": "Diamond",
+   "explanation": "রাসায়নিক বন্ধনে ইলেকট্রন ত্যাগ করে ক্যাটায়ন তৈরি করে যেসব মৌল তারা ধাতু: সোডিয়াম, ক্যালসিয়াম, কপার, সিলভার, সোনা। হীরক কার্বনের রূপভেদ — কার্বন অধাতু, তাই হীরাও অধাতু।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 75",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-047",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "যোগাযোগ ও অবকাঠামো",
+   "question": "Which of the following is a land port of Bangladesh?",
+   "options": [
+    "Chattogram",
+    "Mongla",
+    "Hili",
+    "Barisal",
+    "None of these"
+   ],
+   "answer": "Hili",
+   "explanation": "হিলি স্থলবন্দর দিনাজপুরের হাকিমপুর উপজেলায়, প্রতিষ্ঠা ১৯৮৫। চট্টগ্রাম ও মোংলা সমুদ্রবন্দর, বরিশাল নদীবন্দর।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 75",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-048",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "শক্তি ও খনিজ সম্পদ",
+   "question": "Which one of the following is the state-owned oil refinery of Bangladesh?",
+   "options": [
+    "Bashundhara Refinery Limited",
+    "Jamuna Refinery Limited",
+    "Padma Refinery Limited",
+    "Eastern Refinery Limited",
+    "None of these"
+   ],
+   "answer": "Eastern Refinery Limited",
+   "explanation": "সরকারি মালিকানাধীন তেল শোধনাগার ইস্টার্ন রিফাইনারি লিমিটেড — ১৯৬৮ সালে প্রতিষ্ঠিত (বইয়ে ১৯৬৩), চট্টগ্রামে কর্ণফুলী নদীর তীরে।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 75",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-049",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "To migrate from a least developed country (LDC) to a developing country, gross national income per capita of a country has to be ____ dollars.",
+   "options": [
+    "1000",
+    "1210",
+    "1200",
+    "1230",
+    "None of these"
+   ],
+   "answer": "1230",
+   "explanation": "এলডিসি থেকে উত্তরণের শর্ত (২০১৮ মূল্যায়ন): তিন বছরের গড় মাথাপিছু আয় ১২৩০ ডলার, মানব সম্পদ সূচক ৬৬ বা তার বেশি, অর্থনৈতিক ভঙ্গুরতা সূচক ৩২ বা তার কম। বাংলাদেশ ২০২৬ সালে আনুষ্ঠানিকভাবে উন্নয়নশীল দেশ হবে।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 75",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-050",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "Where is the headquarter of International Atomic Energy Agency (IAEA) located?",
+   "options": [
+    "Austria",
+    "Australia",
+    "France",
+    "Italy",
+    "None of these"
+   ],
+   "answer": "Austria",
+   "explanation": "জাতিসংঘের আন্তর্জাতিক পরমাণু শক্তি সংস্থা IAEA ১৯৫৭ সালে প্রতিষ্ঠিত; সদর দপ্তর অস্ট্রিয়ার রাজধানী ভিয়েনায়।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 75",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-051",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দেশ ও অঞ্চল",
+   "question": "Which of the following is a Scandinavian country?",
+   "options": [
+    "England",
+    "Turkey",
+    "Italy",
+    "Denmark",
+    "None of these"
+   ],
+   "answer": "Denmark",
+   "explanation": "স্ক্যান্ডিনেভীয় বা নর্ডিক দেশ পাঁচটি: নরওয়ে, সুইডেন, ডেনমার্ক, ফিনল্যান্ড ও আইসল্যান্ড।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 75",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-052",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দেশ ও অঞ্চল",
+   "question": "'The Great Ocean Road' is located –",
+   "options": [
+    "Canada",
+    "West Africa",
+    "North America",
+    "Australia",
+    "None of these"
+   ],
+   "answer": "Australia",
+   "explanation": "অস্ট্রেলিয়ার দক্ষিণ-পূর্বের ভিক্টোরিয়া অঙ্গরাজ্যের সমুদ্রপাড় ঘেঁষে নির্মিত ২৪৩ কিমি দীর্ঘ আঁকাবাঁকা রাস্তাটি 'The Great Ocean Road'।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 75",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-053",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "শক্তি ও খনিজ সম্পদ",
+   "question": "Which of the following minerals is found at Jamalganj in Joypurhat district?",
+   "options": [
+    "Coal",
+    "White Clay",
+    "Lime stone",
+    "Hard rock",
+    "None of these"
+   ],
+   "answer": "Coal",
+   "explanation": "জয়পুরহাটের জামালগঞ্জে ১৯৫৯ সালে কয়লাখনি আবিষ্কৃত হয়; বাংলাদেশের উন্নতমানের কয়লার সন্ধান এখানে পাওয়া গেছে।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 76",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-054",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "শক্তি ও খনিজ সম্পদ",
+   "question": "What is the former name of Electricity Generation Company of Bangladesh Limited?",
+   "options": [
+    "Meghna Power Company Limited",
+    "Meghnaghat Power Company Limited",
+    "Padma Power Company Limited",
+    "Bangladesh Power Company Limited",
+    "None of these"
+   ],
+   "answer": "Meghnaghat Power Company Limited",
+   "explanation": "Electricity Generation Company of Bangladesh Limited-এর পূর্বনাম Meghnaghat Power Company — প্রতিষ্ঠা ২৩ নভেম্বর ১৯৯৬, নাম পরিবর্তন ১৬ ফেব্রুয়ারি ২০০৪।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 76",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-055",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "সাম্প্রতিক বিষয়াবলি",
+   "question": "What is the name of the latest variant of COVID-19?",
+   "options": [
+    "Gamma",
+    "beta",
+    "Omicron",
+    "Delta",
+    "None of these"
+   ],
+   "answer": "Omicron",
+   "explanation": "পরীক্ষার সময় (ডিসেম্বর ২০২১) করোনা ভাইরাসের সর্বশেষ ভ্যারিয়েন্ট ওমিক্রন (B.1.1.529) — ২৪ নভেম্বর ২০২১ দক্ষিণ আফ্রিকায় প্রথম শনাক্তের প্রতিবেদন। পরের ভ্যারিয়েন্টগুলোও (BA.2, XBB, JN.1…) ওমিক্রনেরই উপধরন।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 76",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-056",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সাম্প্রতিক বাংলাদেশ",
+   "question": "Who is the honorable state minister of ministry of power, energy and mineral resources?",
+   "options": [
+    "Tawfiq-e-Elahi Chowdhury",
+    "Nasrul Hamid",
+    "Sultan Ahmed",
+    "Md. Anisur Rahman",
+    "None of these"
+   ],
+   "answer": "Nasrul Hamid",
+   "explanation": "পরীক্ষার সময় (২০২১) বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ মন্ত্রণালয়ের মন্ত্রী ছিলেন প্রধানমন্ত্রী শেখ হাসিনা এবং প্রতিমন্ত্রী নসরুল হামিদ (তৌফিক-ই-ইলাহী চৌধুরী ছিলেন প্রধানমন্ত্রীর জ্বালানি উপদেষ্টা)। — সন্দেহ: সময়নির্ভর প্রশ্ন — আগস্ট ২০২৪-এর পর মন্ত্রণালয়ের দায়িত্বে অন্য কেউ; এখনকার জন্য উত্তর বদলাতে পারে।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 76",
+   "confidence": "low"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-057",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "জাতীয় দিবস ও প্রতীক",
+   "question": "On which date in 2021, the National Energy Security Day-2021 was observed across the country?",
+   "options": [
+    "8th August",
+    "10th November",
+    "10th December",
+    "9th August",
+    "None of these"
+   ],
+   "answer": "9th August",
+   "explanation": "৯ আগস্ট জাতীয় জ্বালানি নিরাপত্তা দিবস (২০১০ থেকে সরকারিভাবে পালিত) — ১৯৭৫ সালের এই দিনে বঙ্গবন্ধু শেল অয়েল কোম্পানির কাছ থেকে ৪৫ লাখ পাউন্ডে পাঁচটি গ্যাসক্ষেত্র (তিতাস, বাখরাবাদ, রশিদপুর, হবিগঞ্জ, কৈলাসটিলা) কিনে নেন।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 76",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-058",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পরিবেশ ও জলবায়ু কূটনীতি",
+   "question": "Who will serve as the chair of the 'Climate Vulnerable Forum' until 2022?",
+   "options": [
+    "Sheikh Hasina",
+    "Md. Nasheed",
+    "Abdul Zaher",
+    "Abu Naser",
+    "None of these"
+   ],
+   "answer": "Sheikh Hasina",
+   "explanation": "বৈশ্বিক উষ্ণায়নে বেশি ক্ষতিগ্রস্ত ৪৮টি দেশ নিয়ে ২০০৯ সালে গঠিত Climate Vulnerable Forum (CVF)-এর ২০২০–২০২২ মেয়াদে সভাপতি ছিল বাংলাদেশ — পদাধিকারবলে প্রধানমন্ত্রী শেখ হাসিনা।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 76",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-059",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "স্থানীয় সরকার ও প্রশাসন",
+   "question": "Which one is 12th city corporation in Bangladesh?",
+   "options": [
+    "Dhaka North",
+    "Mymensingh",
+    "Gazipur",
+    "Rajshahi",
+    "None of these"
+   ],
+   "answer": "Mymensingh",
+   "explanation": "বাংলাদেশে সিটি কর্পোরেশন ১২টি; সর্বশেষ (১২তম) ময়মনসিংহ সিটি কর্পোরেশন, প্রতিষ্ঠা ২ এপ্রিল ২০১৮।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 76",
+   "confidence": "high"
+  },
+  {
+   "id": "pb08_bgfcl_am_2021-060",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "Who is the first female vice president of the United States of America?",
+   "options": [
+    "Sanna Marin",
+    "Judith Kutit",
+    "Kamala Harris",
+    "Jacinda Ardern",
+    "None of these"
+   ],
+   "answer": "Kamala Harris",
+   "explanation": "যুক্তরাষ্ট্রের ইতিহাসে প্রথম নারী ভাইস প্রেসিডেন্ট কমলা হ্যারিস — ৪৬তম প্রেসিডেন্ট জো বাইডেনের রানিংমেট হিসেবে নির্বাচিত (২০২১)।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 76",
+   "confidence": "high"
+  }
+ ]
+}
