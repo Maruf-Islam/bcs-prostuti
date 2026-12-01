@@ -53,5 +53,7 @@ a typing aid) → scripts/ingest/ovizatri/<pages>.py → validate. Lists (term �
 | ৪৫তম বিসিএস | 41-48 pp. 33–43 (অগ্রদূত) | bcs/bcs45.json | 193 (skipped 178, 179, 181, 183, 185–187 — figures/garbled; 9 low) | |
 | ৪৬তম বিসিএস | 41-48 pp. 20–32 (অগ্রদূত) | bcs/bcs46.json | 192 (skipped 9, 22, 25, 26, 28, 30, 45 — figures / answer not in options; book has no Q200; 6 low) | |
 
+Re-read 2026-12-01: all non-figure skips (answer not in options, Blank/Note keys, hidden options) are now LOW questions; only figure questions remain in SKIPPED. Watch out: Bangla ৪ looks like Latin 8 in these scans (two "wrong" answers were misreads).
+
 **RESUME HERE (Question Bank):** `41-48 BCS Question Bank - Porikha.com -.pdf` DONE (the 47th BCS is NOT in this PDF). Next: `40-10 BCS …` p. 25 (39th বিশেষ — general part only; then 38th, 37th …).
 Whole pages at 150 dpi (scripts/ingest/halves.py … 150 1 0.03 0.97 0.03 0.97) read fine; key = 'উত্তর' margin box (header strips: pdftoppm -r 45, top 13%). Then `40-10 BCS …` (342 pp), `BCIC QB` (67 pp), Petrobangla (172 pp, 2-page spreads).

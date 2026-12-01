@@ -147,6 +147,24 @@
    "confidence": "high"
   },
   {
+   "id": "bcs46-009",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "১ হতে বড় ১০০০ এর মধ্যে কতগুলো সংখ্যা আছে যারা ১৬ দ্বারা বিভাজ্য নয় কিন্তু ৩০ দ্বারা বিভাজ্য?",
+   "options": [
+    "৩৩",
+    "৩৫",
+    "৩৭",
+    "৪১"
+   ],
+   "answer": "৩৩",
+   "explanation": "বইয়ের ব্যাখ্যা: সঠিক উত্তর ২৯ (৩০-এর গুণিতক ৩৩টি − ২৪০-এর গুণিতক ৪টি)। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Basic Math, January-2024 Edition, পৃ. ৩৭ এর ২১৭ নম্বর",
+   "confidence": "low"
+  },
+  {
    "id": "bcs46-010",
    "subject": "গাণিতিক যুক্তি",
    "topic": "ঘনবস্তু",
@@ -417,6 +435,24 @@
    "confidence": "high"
   },
   {
+   "id": "bcs46-028",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অনুপাত ও সমানুপাত",
+   "question": "একটি কমিটিতে পুরুষ এবং মহিলার সংখ্যা একটি অনুপাতে ৩ : ২ হলে এবং মহিলা সংখ্যা ২৫ জন হলে পুরুষের সংখ্যা কত?",
+   "options": [
+    "৩০",
+    "৩৫",
+    "৪০",
+    "৪৫"
+   ],
+   "answer": "৩০",
+   "explanation": "বইয়ের নোট: প্রশ্নটি অসঙ্গতিপূর্ণ (২৫ × ৩/২ = ৩৭.৫)। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "low"
+  },
+  {
    "id": "bcs46-029",
    "subject": "English Language & Literature",
    "topic": "Synonym",
@@ -433,6 +469,24 @@
    "bcs": 46,
    "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
    "confidence": "high"
+  },
+  {
+   "id": "bcs46-030",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "গড়",
+   "question": "পাঁচটি ধারাবাহিক পূর্ণসংখ্যার গড় হলো ১৫ সবচেয়ে বড় পূর্ণ সংখ্যা কত?",
+   "options": [
+    "১৮",
+    "২০",
+    "২২",
+    "২৪"
+   ],
+   "answer": "১৮",
+   "explanation": "বইয়ের ব্যাখ্যা: সঠিক উত্তর ১৭ (১৩, ১৪, ১৫, ১৬, ১৭)। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "low"
   },
   {
    "id": "bcs46-031",
@@ -685,6 +739,24 @@
    "bcs": 46,
    "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৫৫২",
    "confidence": "high"
+  },
+  {
+   "id": "bcs46-045",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Fill in the blank with the correct word: ... he lay on the ground groaning.",
+   "options": [
+    "Injured",
+    "Injuring",
+    "Having injured",
+    "Be injured"
+   ],
+   "answer": "Injured",
+   "explanation": "বইয়ের ব্যাখ্যা: সঠিক উত্তর 'Being injured'। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৪০১",
+   "confidence": "low"
   },
   {
    "id": "bcs46-046",
