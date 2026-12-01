@@ -1,0 +1,3462 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "bcs46",
+ "questions": [
+  {
+   "id": "bcs46-001",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ভগ্নাংশ",
+   "question": "নিচের কোন ভগ্নাংশটি ২/৩ হতে বড়?",
+   "options": [
+    "৩৩/৫০",
+    "৮/১১",
+    "৩/৫",
+    "১৩/২৭"
+   ],
+   "answer": "৮/১১",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Basic Math, January-2024 Edition, পৃ. ১০৭ এর ১৫ নম্বর",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-002",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সুদকষা",
+   "question": "বার্ষিক ৫% হার মুনাফায় ৪০০ টাকার ২ বছরের চক্রবৃদ্ধি মূলধন কত?",
+   "options": [
+    "৪৪০ টাকা",
+    "৪৪১ টাকা",
+    "৪৪৫ টাকা",
+    "৪৫০ টাকা"
+   ],
+   "answer": "৪৪১ টাকা",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Basic Math, January-2024 Edition, পৃ. ২৯৩ এর ২৩৯ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-003",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অনুপাত ও সমানুপাত",
+   "question": "১০০ হতে বড় দুইটি পূর্ণসংখ্যার যোগফল ৩০০ হলে সংখ্যা দুইটির অনুপাত কত?",
+   "options": [
+    "১ : ৯",
+    "২ : ৫",
+    "২ : ৩",
+    "৩ : ৫"
+   ],
+   "answer": "২ : ৩",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Basic Math, January-2024 Edition, পৃ. ৩০৭ এর ২০ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-004",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অসমতা",
+   "question": "x² − 7x + 12 ≤ 0 এর সমাধান সেট-",
+   "options": [
+    "(−∞, 3]",
+    "(3, 4)",
+    "[3, 4]",
+    "[4, ∞)"
+   ],
+   "answer": "[3, 4]",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Basic Math, January-2024 Edition, পৃ. ৬০৮ এর ৫৭ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-005",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "x² + y² + z² = 2, xy + yz + zx = 1 হলে, (x + 2y)² + (y + 2z)² + (z + 2x)² এর মান-",
+   "options": [
+    "12",
+    "19",
+    "16",
+    "14"
+   ],
+   "answer": "14",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Basic Math, January-2024 Edition, পৃ. ৫১২ এর ১০৭ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-006",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "3x − y = 3, 5x + y = 21 হলে (x, y) এর মান-",
+   "options": [
+    "(2, 5)",
+    "(2, 6)",
+    "(3, 5)",
+    "(3, 6)"
+   ],
+   "answer": "(3, 6)",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Basic Math, January-2024 Edition, পৃ. ৫৩৯ এর ৬ নম্বর",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-007",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সূচক",
+   "question": "½ × 2^(x−3) + 1 = 5 হলে x এর মান কত?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "6",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Basic Math, January-2024 Edition, পৃ. ৬৩৯ এর ২১৬ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-008",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লগারিদম",
+   "question": "log_√8 x = 3⅓ হলে x এর মান কত?",
+   "options": [
+    "32",
+    "8",
+    "3",
+    "√8"
+   ],
+   "answer": "32",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Basic Math, January-2024 Edition, পৃ. ৬২৩ এর ৮২ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-010",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ঘনবস্তু",
+   "question": "একটি সিলিন্ডারের বৃত্তীয় তলের ব্যাসার্ধ ২ সে.মি. এবং উচ্চতা ৬ সে.মি. হলে, উহার তলগুলির মোট ক্ষেত্রফল কত?",
+   "options": [
+    "১৬π বর্গ সে.মি.",
+    "৩২π বর্গ সে.মি.",
+    "৩৬π বর্গ সে.মি.",
+    "৪৮π বর্গ সে.মি."
+   ],
+   "answer": "৩২π বর্গ সে.মি.",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Basic Math, January-2024 Edition, পৃ. ৮৪৪ সিলিন্ডারের আলোচনা অংশ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-011",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ত্রিভুজ ও কোণ",
+   "question": "কোনো একটি ত্রিভুজের দুইটি কোণের পরিমাণ ২৮° ও ৬২°। ত্রিভুজটি কোন ধরনের?",
+   "options": [
+    "সমকোণী",
+    "সূক্ষ্মকোণী",
+    "স্থূলকোণী",
+    "সমদ্বিবাহু সমকোণী"
+   ],
+   "answer": "সমকোণী",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Basic Math, January-2024 Edition, পৃ. ৭৪৮ এর ১১১ নম্বর",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-012",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ক্ষেত্রফল",
+   "question": "4 সে.মি. বাহুবিশিষ্ট বর্গক্ষেত্রে পরিলিখিত বৃত্তের ক্ষেত্রফল কত?",
+   "options": [
+    "8π বর্গ সে.মি.",
+    "6π বর্গ সে.মি.",
+    "4π বর্গ সে.মি.",
+    "2√2π বর্গ সে.মি."
+   ],
+   "answer": "8π বর্গ সে.মি.",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Basic Math, January-2024 Edition, পৃ. ৮৩১ এর ২৫৭ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-013",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বিন্যাস ও সমাবেশ",
+   "question": "CONIC শব্দটির অক্ষরগুলো নিয়ে গঠিত বিন্যাস সংখ্যা কত?",
+   "options": [
+    "24",
+    "40",
+    "60",
+    "120"
+   ],
+   "answer": "60",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Basic Math, January-2024 Edition, পৃ. ৭০০ এর ১২৪ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-014",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সেট",
+   "question": "যদি A = {x : x হলো 5, 7 দ্বারা বিভাজ্য এবং x < 150} হয় তবে P(A) এর সদস্য সংখ্যা কত?",
+   "options": [
+    "8",
+    "12",
+    "14",
+    "16"
+   ],
+   "answer": "16",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Basic Math, January-2024 Edition, পৃ. ৬৭২ এর ৩২ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-015",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সম্ভাব্যতা",
+   "question": "একটি থলিতে 5টি নীল, 10টি সাদা, 20টি কালো বল আছে। দৈব চয়নের মাধ্যমে একটি বল তুললে সেটি সাদা না হওয়ার সম্ভাবনা কত?",
+   "options": [
+    "3/10",
+    "5/7",
+    "7/5",
+    "7/10"
+   ],
+   "answer": "5/7",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Basic Math, January-2024 Edition, পৃ. ৭১৩ এর ৩০ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-016",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "দিক নির্ণয়",
+   "question": "একজন লোক উত্তর-পশ্চিম দিকে মুখ করে আছে। সে ঘড়ির কাঁটার দিকে ৯০° ঘুরে, তারপরে ঘড়ির কাঁটার বিপরীত দিকে ১৮০° ঘুরে এবং তারপর একই দিকে আরো ৯০° ঘুরে। এখন সে কোন দিকে মুখ করে আছে?",
+   "options": [
+    "দক্ষিণ",
+    "দক্ষিণ-পশ্চিম",
+    "দক্ষিণ-পূর্ব",
+    "পূর্ব"
+   ],
+   "answer": "দক্ষিণ-পূর্ব",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-017",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "শব্দ বিন্যাস",
+   "question": "নিম্নের শব্দগুলো অভিধানে যে ক্রমে আছে সেভাবে সাজান- ১. Protect ২. Pragmatic ৩. Pastel ৪. Postal ৫. Pebble",
+   "options": [
+    "৪৩৫২১",
+    "৩৫৪২১",
+    "৩৪৫১২",
+    "৪৩৫১২"
+   ],
+   "answer": "৩৫৪২১",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-018",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "রক্তের সম্পর্ক",
+   "question": "একটি ছবিতে একজন পুরুষের দিকে ইঙ্গিত করে একজন মহিলা বলেন, \"তার ভাইয়ের বাবা আমার দাদার একমাত্র ছেলে।\" ছবির পুরুষের সঙ্গে উক্ত মহিলার সম্পর্ক কী?",
+   "options": [
+    "মা",
+    "খালা",
+    "বোন",
+    "কন্যা"
+   ],
+   "answer": "বোন",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-019",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "কোডিং-ডিকোডিং",
+   "question": "যদি E = 10, J = 20, O = 30 এবং T = 40 হয়, তাহলে B + E + S + T = ?",
+   "options": [
+    "৭১",
+    "৮২",
+    "৯০",
+    "৯২"
+   ],
+   "answer": "৯২",
+   "explanation": "প্রতিটি বর্ণ = অবস্থান × ২: B(4) + E(10) + S(38) + T(40) = 92।",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-020",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "ভিন্নধর্মী নির্ণয়",
+   "question": "নিচের কোন শব্দটি অন্যদের থেকে আলাদা?",
+   "options": [
+    "Kiwi",
+    "Eagle",
+    "Emu",
+    "Ostrich"
+   ],
+   "answer": "Eagle",
+   "explanation": "Eagle ছাড়া বাকিগুলো উড়তে পারে না।",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-021",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "বয়স নির্ণয়",
+   "question": "একজন মহিলা বলেছেন, \"আপনি যদি আমার নিজের বয়সকে উল্টে দেন তাহলে তা আমার স্বামীর বয়সকে নির্দেশ করে। তিনি আমার থেকে বয়সে বড় এবং আমাদের বয়সের পার্থক্য আমাদের মোট বয়সের যোগফলের এগারো ভাগের একভাগ।\" মহিলার বয়স কত?",
+   "options": [
+    "২৩ বছর",
+    "৩৪ বছর",
+    "৪৫ বছর",
+    "কোনোটিই নয়"
+   ],
+   "answer": "৪৫ বছর",
+   "explanation": "৪৫ ও ৫৪: পার্থক্য ৯ = (৪৫ + ৫৪) ÷ ১১।",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-023",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "বিন্যাস ও সমাবেশ",
+   "question": "একটি সভায় ১৫ জন লোক রয়েছে এবং তারা সকলেই সভা শেষে একে অপরের সাথে করমর্দন করে। মোট কতটি করমর্দন হবে?",
+   "options": [
+    "২১০",
+    "১০৫",
+    "২২৫",
+    "১৯৬"
+   ],
+   "answer": "১০৫",
+   "explanation": "¹⁵C₂ = ১০৫।",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-024",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "অ্যানালজি",
+   "question": "সেই জুটি নির্বাচন করুন যা \"Children : pediatrician\" জুটির মধ্যে প্রকাশিত সম্পর্কটির মতো একটি সম্পর্ককে সর্বোত্তমভাবে প্রকাশ করে।",
+   "options": [
+    "Adult : Orthopedist",
+    "Kidney : Nephrologist",
+    "Females : Gynecologist",
+    "Skin : Darmatologist"
+   ],
+   "answer": "Females : Gynecologist",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-027",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "সঠিক বানান কোনটি, চিহ্নিত করুন।",
+   "options": [
+    "Consciencious",
+    "Conscienctious",
+    "Consciencitious",
+    "Conscientious"
+   ],
+   "answer": "Conscientious",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-029",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "'Ubiquitous' শব্দটির সমার্থক শব্দ কোনটি চিহ্নিত করুন।",
+   "options": [
+    "Scarce",
+    "Abundant",
+    "Widespread",
+    "Limited"
+   ],
+   "answer": "Widespread",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-031",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "'Animal Liberation' গ্রন্থটির রচয়িতা কে?",
+   "options": [
+    "হেগেল",
+    "কান্ট",
+    "বেন্থাম",
+    "পিটার সিঙ্গার"
+   ],
+   "answer": "পিটার সিঙ্গার",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-032",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "কোন শ্রেণির ক্রিয়া নীতিবিদ্যার আলোচ্য বিষয়ের অন্তর্ভুক্ত?",
+   "options": [
+    "নৈতিকতা-নিরপেক্ষ ক্রিয়া",
+    "সামাজিক ক্রিয়া",
+    "ঐচ্ছিক ক্রিয়া",
+    "ইচ্ছা-নিরপেক্ষ ক্রিয়া"
+   ],
+   "answer": "ঐচ্ছিক ক্রিয়া",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত নৈতিকতা, মূল্যবোধ ও সুশাসন, পৃ. ১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-033",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "বাংলাদেশের 'নব্য-নৈতিকতার' প্রবর্তক হলেন-",
+   "options": [
+    "মোহাম্মদ বরকতুল্লাহ",
+    "জি. সি. দেব",
+    "আরজ আলী মাতুব্বর",
+    "আব্দুল মতীন"
+   ],
+   "answer": "আরজ আলী মাতুব্বর",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত নৈতিকতা, মূল্যবোধ ও সুশাসন, পৃ. ১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-034",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "নিচের কোনটি সুশাসনের মূলনীতি?",
+   "options": [
+    "স্বচ্ছতা ও জবাবদিহিতা",
+    "কর্তৃত্ববাদী শাসন",
+    "কেন্দ্রীভূত সিদ্ধান্ত গ্রহণ",
+    "স্বজনপ্রীতি ও পক্ষপাতিত্ব"
+   ],
+   "answer": "স্বচ্ছতা ও জবাবদিহিতা",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত নৈতিকতা, মূল্যবোধ ও সুশাসন, পৃ. ৩৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-035",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "\"মানুষ হও এবং মরে বাঁচ।\" এটি কার উক্তি?",
+   "options": [
+    "প্লেটো",
+    "হেগেল",
+    "জি. ই. ম্যুর",
+    "রাসেল"
+   ],
+   "answer": "হেগেল",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-036",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "দুর্নীতি প্রতিরোধ",
+   "question": "জাতীয় শুদ্ধাচার কৌশল নীতিমালা কত সালে পাশ হয়?",
+   "options": [
+    "২০১০",
+    "২০১১",
+    "২০১২",
+    "২০১৮"
+   ],
+   "answer": "২০১২",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত নৈতিকতা, মূল্যবোধ ও সুশাসন, পৃ. ১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-037",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "\"দর্শন হচ্ছে ধর্ম ও ধর্ম বিজ্ঞানের মধ্যবর্তী এক অনধিকৃত প্রদেশ।\" উক্তিটি কে করেছেন?",
+   "options": [
+    "আর. বি. পেরি",
+    "প্লেটো",
+    "সি. ডি. ব্রড",
+    "বার্ট্রান্ড রাসেল"
+   ],
+   "answer": "বার্ট্রান্ড রাসেল",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-038",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "'সুশাসন চারটি স্তম্ভের উপর নির্ভরশীল'- এই অভিমত কোন সংস্থা প্রকাশ করে?",
+   "options": [
+    "জাতিসংঘ",
+    "জাতিসংঘের উন্নয়ন কর্মসূচি",
+    "বিশ্বব্যাংক",
+    "এশিয়া উন্নয়ন ব্যাংক"
+   ],
+   "answer": "বিশ্বব্যাংক",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত নৈতিকতা, মূল্যবোধ ও সুশাসন, পৃ. ৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-039",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সাম্প্রতিক বাংলাদেশ",
+   "question": "নিচের কোনটি 'SMART Bangladesh' এর উপাদান?",
+   "options": [
+    "Smart Democracy",
+    "Smart Politics",
+    "Smart Society",
+    "Smart Parliament"
+   ],
+   "answer": "Smart Society",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ৫০১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-040",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "'Republic' গ্রন্থটির রচয়িতা কে?",
+   "options": [
+    "বার্কলে",
+    "জন লক",
+    "ডেকার্ট",
+    "প্লেটো"
+   ],
+   "answer": "প্লেটো",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত নৈতিকতা, মূল্যবোধ ও সুশাসন, পৃ. ১০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-041",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "Which of the following words can be used as a verb?",
+   "options": [
+    "mobile",
+    "sugar",
+    "media",
+    "sand"
+   ],
+   "answer": "sugar",
+   "explanation": "বইয়ের উত্তর: খ ও ঘ (sugar, sand) — দুটোই verb হিসেবে ব্যবহৃত হয়।",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs46-042",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "In which sentence 'like' is used as a preposition?",
+   "options": [
+    "He likes to eat fish.",
+    "He laughs like his father does.",
+    "He climbed the tree like a cat.",
+    "Like minded people are necessary to start a business."
+   ],
+   "answer": "He climbed the tree like a cat.",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৩৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-043",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "He died <u>following</u> the incident. The underlined word is a/an-",
+   "options": [
+    "adjective",
+    "adverb",
+    "noun",
+    "preposition"
+   ],
+   "answer": "preposition",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ১০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-044",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "<u>Writing a diary</u> is a very good practice to develop the writing skill. The underlined part is a/an-",
+   "options": [
+    "noun phrase",
+    "verbal phrase",
+    "adjective phrase",
+    "adverbial phrase"
+   ],
+   "answer": "noun phrase",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৫৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-046",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "Find out the meaning of the following phrase: 'By and large'",
+   "options": [
+    "very large",
+    "on the whole",
+    "far away",
+    "the largest one"
+   ],
+   "answer": "on the whole",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-047",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Choose the best alternative for the underlined. He <u>went back</u> on his promise of voting for me.",
+   "options": [
+    "withdrew",
+    "forgot",
+    "reinforced",
+    "support"
+   ],
+   "answer": "withdrew",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ১৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-048",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "'Let the cat out of the bag' means-",
+   "options": [
+    "bring out a cat from a bag",
+    "let a cat move at large",
+    "reveal a secret carelessly",
+    "take a pre-caucious steps"
+   ],
+   "answer": "reveal a secret carelessly",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৬৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-049",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "He is a man <u>to depend on</u>. The underlined part is-",
+   "options": [
+    "a noun phrase",
+    "an adjective phrase",
+    "an adverbial phrase",
+    "a prepositional phrase"
+   ],
+   "answer": "an adjective phrase",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৫৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-050",
+   "subject": "English Language & Literature",
+   "topic": "Clause",
+   "question": "His dream <u>that he will be a B.C.S cadre</u> finally came true. The underlined part is-",
+   "options": [
+    "a noun clause",
+    "an adjective clause",
+    "an independent clause",
+    "a co-ordinate clause"
+   ],
+   "answer": "a noun clause",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৫৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-051",
+   "subject": "English Language & Literature",
+   "topic": "Structural Sentences (Simple-Complex-Compound)",
+   "question": "Which of the following is a correct simple sentence?",
+   "options": [
+    "All that glitters is not gold.",
+    "All's well that ends well.",
+    "Do or die.",
+    "I saw an old man walking past me."
+   ],
+   "answer": "I saw an old man walking past me.",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৪৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-052",
+   "subject": "English Language & Literature",
+   "topic": "Structural Sentences (Simple-Complex-Compound)",
+   "question": "Which is the correct complex form of the sentence? 'A corrupt man cannot win the respect of others.'",
+   "options": [
+    "A man who is corrupt cannot respect others.",
+    "A man does not respect others who are corrupt.",
+    "A man who is corrupt cannot win the respect of others.",
+    "A man who can win the respect of others cannot be corrupt."
+   ],
+   "answer": "A man who is corrupt cannot win the respect of others.",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৪৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-053",
+   "subject": "English Language & Literature",
+   "topic": "Degree",
+   "question": "Find out the correct positive form of the sentence: 'Who is the better player than Zaman in the team'?",
+   "options": [
+    "Is there any other player in this team who is as good as Zaman?",
+    "Who is the best player than Zaman in this team?",
+    "Is there any other players in this team who is as good as Zaman?",
+    "Are there any other player in this team who are as good as Zaman?"
+   ],
+   "answer": "Is there any other player in this team who is as good as Zaman?",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-054",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Fill in the blank with the correct word: The submarine dipped to avoid ... by the enemy plane.",
+   "options": [
+    "see",
+    "seeing",
+    "being seen",
+    "seen"
+   ],
+   "answer": "being seen",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-055",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Fill in the blank with the correct word: In fear of ... he escaped elsewhere.",
+   "options": [
+    "arresting",
+    "arrested",
+    "being arrested",
+    "having arrested"
+   ],
+   "answer": "being arrested",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৩৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-056",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Fill in the blank with the correct word: I didn't follow who passed by me. It ... Shajib.",
+   "options": [
+    "were",
+    "must be",
+    "might be",
+    "was"
+   ],
+   "answer": "might be",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-057",
+   "subject": "English Language & Literature",
+   "topic": "Tense",
+   "question": "Fill in the blank with the correct word: Samin is my colleague. I ... him for ten years.",
+   "options": [
+    "know",
+    "knew",
+    "have known",
+    "have been known"
+   ],
+   "answer": "have known",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৩৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-058",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "The snow swirls ... the valley.",
+   "options": [
+    "up",
+    "in",
+    "down",
+    "through"
+   ],
+   "answer": "down",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ২০০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-059",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "There is a coffee shop ... the street.",
+   "options": [
+    "at",
+    "on",
+    "before",
+    "across"
+   ],
+   "answer": "across",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ১৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-060",
+   "subject": "English Language & Literature",
+   "topic": "Narration",
+   "question": "Identify the correct sentence:",
+   "options": [
+    "He has said to me that I will go but you will stay there in Dhaka.",
+    "He has told me that he will go but I will stay here in Dhaka.",
+    "He has told me that I would go but you would stay there in Dhaka.",
+    "He has told me that he would go but I would stay here in Dhaka."
+   ],
+   "answer": "He has told me that he will go but I will stay here in Dhaka.",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৮৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-061",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Identify the correct sentence:",
+   "options": [
+    "The room was darkened by switching off all the lights.",
+    "The room was darkened switching off all the lights.",
+    "The room was darkened to switch off all the lights.",
+    "Switching off all the lights the room was darkened."
+   ],
+   "answer": "The room was darkened by switching off all the lights.",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-062",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Identify the correct sentence:",
+   "options": [
+    "Had you been there on time, you could have had the information.",
+    "If you had been there on time, you could have the information.",
+    "If you had been there on time, you might get the information.",
+    "Had been you there, you could have got the information."
+   ],
+   "answer": "Had you been there on time, you could have had the information.",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৫১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-063",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Identify the correct sentence:",
+   "options": [
+    "There are trees on the both sides of the road.",
+    "There are trees on both the sides of the road.",
+    "There are trees, on both sied of the road.",
+    "There are trees on either sides of the road."
+   ],
+   "answer": "There are trees on both the sides of the road.",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-064",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "The antonym of 'boisterous' is-",
+   "options": [
+    "noisy",
+    "quit",
+    "unruly",
+    "cheerful"
+   ],
+   "answer": "quit",
+   "explanation": "বইয়ের ব্যাখ্যা: সঠিক উত্তর quiet (অপশনে ছাপা 'quit')।",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs46-065",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "'Plagiarism' means-",
+   "options": [
+    "The act of using someones else's idea as one's own.",
+    "The act of planning everything beforehand.",
+    "The act of playing a musical instrument.",
+    "The art of dealing with forgery."
+   ],
+   "answer": "The act of using someones else's idea as one's own.",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৮১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-066",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "The two cities in A Tale of Two Cities are-",
+   "options": [
+    "London and Manchester",
+    "London and Paris",
+    "Paris and New York",
+    "Paris and Geneva"
+   ],
+   "answer": "London and Paris",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৯২২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-067",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "The line 'Frailty, thou name is woman' occurs in Shakespeare's play-",
+   "options": [
+    "Hamlet",
+    "Macbeth",
+    "Othello",
+    "King Lear"
+   ],
+   "answer": "Hamlet",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৯৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-068",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who of the following complied an English Dictionary?",
+   "options": [
+    "Samuel Johnson",
+    "T.S Eliot",
+    "John Dryden",
+    "William Congreve"
+   ],
+   "answer": "Samuel Johnson",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৯১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-069",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Which is not a poetry form?",
+   "options": [
+    "Sonnet",
+    "Balald",
+    "Tale",
+    "Epic"
+   ],
+   "answer": "Tale",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-070",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'I am a man more sinned against than sinning'. This is uttered by-",
+   "options": [
+    "Horatio",
+    "Hamlet",
+    "King Lear",
+    "Macbeth"
+   ],
+   "answer": "King Lear",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৩৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-071",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Which event influenced the literature of the Romantic period?",
+   "options": [
+    "French Revolution",
+    "Industrial Revolution",
+    "Russian Revolution",
+    "Hundred Years' War"
+   ],
+   "answer": "French Revolution",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৯১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-072",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "The author of 'A Farewell to Arms' is-",
+   "options": [
+    "Somerset Maugham",
+    "Ernest Hemingway",
+    "D. H. Lawrence",
+    "Jane Austen"
+   ],
+   "answer": "Ernest Hemingway",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৯২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-073",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who is the most famous satirist in English literature?",
+   "options": [
+    "Alexander Pope",
+    "Jonathan Swift",
+    "John Dryden",
+    "William Wordsworth"
+   ],
+   "answer": "Jonathan Swift",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৯৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-074",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Which period is known as 'The Golden Age of English Literature'?",
+   "options": [
+    "The Victorian Age",
+    "The Elizabethan Age",
+    "The Eighteen century",
+    "The Restoration period"
+   ],
+   "answer": "The Elizabethan Age",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৮৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-075",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Which novel is written by an Indian novelist?",
+   "options": [
+    "The Ministry of Utmost Happiness",
+    "The Return of the Native",
+    "Things Fall Apart",
+    "Heart of Darkness"
+   ],
+   "answer": "The Ministry of Utmost Happiness",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৯৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-076",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "বাংলা ভাষায় কোন স্বরধ্বনি উচ্চারণকালে জিহ্বা উচ্চ অবস্থানে থাকে?",
+   "options": [
+    "আ",
+    "এ",
+    "উ",
+    "ও"
+   ],
+   "answer": "উ",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ৩২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-077",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের উৎস",
+   "question": "বাংলা শব্দ ভাণ্ডারে অনার্য জাতির ব্যবহৃত শব্দ-",
+   "options": [
+    "তৎসম",
+    "তদ্ভব",
+    "দেশি",
+    "বিদেশি"
+   ],
+   "answer": "দেশি",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ৪৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-078",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'ধ্বনিবিজ্ঞান ও বাংলা ধ্বনিতত্ত্ব' গ্রন্থের রচয়িতা-",
+   "options": [
+    "মুহম্মদ আবদুল হাই",
+    "মুহম্মদ শহীদুল্লাহ্‌",
+    "মুনীর চৌধুরী",
+    "মুহম্মদ এনামুল হক"
+   ],
+   "answer": "মুহম্মদ আবদুল হাই",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ২৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-079",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "বাংলা বর্ণমালায় যৌগিক স্বর কয়টি?",
+   "options": [
+    "১টি",
+    "২টি",
+    "৩টি",
+    "৪টি"
+   ],
+   "answer": "২টি",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ৩২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-080",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের প্রকারভেদ",
+   "question": "যোগরূঢ় শব্দ কোনটি?",
+   "options": [
+    "কলম",
+    "মলম",
+    "বাঁশি",
+    "শাখামৃগ"
+   ],
+   "answer": "শাখামৃগ",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-081",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "উপসর্গ",
+   "question": "উপসর্গযুক্ত শব্দ-",
+   "options": [
+    "বিদ্যা",
+    "বিদ্রোহী",
+    "বিষয়",
+    "বিপুল"
+   ],
+   "answer": "বিদ্রোহী",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-082",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বিভক্তি",
+   "question": "বিভক্তিযুক্ত শব্দ কোনটি?",
+   "options": [
+    "সরোবরে",
+    "চশমা",
+    "সরোজ",
+    "চম্পক"
+   ],
+   "answer": "সরোবরে",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ৫৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-083",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "প্রত্যয়",
+   "question": "কোনটি প্রত্যয়-সাধিত শব্দ?",
+   "options": [
+    "ভাইবোন",
+    "রাজপথ",
+    "বকলম",
+    "ঐকিক"
+   ],
+   "answer": "ঐকিক",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-084",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সন্ধি",
+   "question": "'শিরশ্ছেদ' শব্দের সন্ধিবিচ্ছেদ-",
+   "options": [
+    "শির+ছেদ",
+    "শিরঃ+ছেদ",
+    "শিরশ্‌+ছেদ",
+    "শির+উচ্ছেদ"
+   ],
+   "answer": "শিরঃ+ছেদ",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ৩৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-085",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমাস",
+   "question": "'নীলকর' কোন সমাসের দৃষ্টান্ত?",
+   "options": [
+    "দ্বন্দ্ব",
+    "বহুব্রীহি",
+    "নিত্য",
+    "উপপদ তৎপুরুষ"
+   ],
+   "answer": "উপপদ তৎপুরুষ",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত রিসেন্ট জব সলুশন; জানুয়ারি-২৪, পৃ. ৩৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-086",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "'Pedagogy' শব্দের পরিভাষা-",
+   "options": [
+    "সহশিক্ষা",
+    "নারীশিক্ষা",
+    "শিক্ষাতত্ত্ব",
+    "শিক্ষানীতি"
+   ],
+   "answer": "শিক্ষাতত্ত্ব",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত Competitive English; ২য় সংস্করণ, পৃ. ৮১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-087",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বিপরীতার্থক শব্দ",
+   "question": "'বঙ্কিম' এর বিপরীত শব্দ কোনটি?",
+   "options": [
+    "বন্ধুর",
+    "অসম",
+    "সুষম",
+    "ঋজু"
+   ],
+   "answer": "ঋজু",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ৫০০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-088",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "বাংলা একাডেমি 'প্রমিত বাংলা বানানের নিয়ম' কত সালে প্রণীত হয়?",
+   "options": [
+    "১৯৯০",
+    "১৯৯২",
+    "১৯৯৪",
+    "১৯৯৬"
+   ],
+   "answer": "১৯৯২",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ৩৫০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-089",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "কোন বানানটি শুদ্ধ?",
+   "options": [
+    "মুলো",
+    "মুলা",
+    "ধুলি",
+    "ধূলো"
+   ],
+   "answer": "মুলো",
+   "explanation": "বইয়ের উত্তর: ক ও খ (মুলো, মুলা) দুটোই শুদ্ধ।",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ৩১৩",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs46-090",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমার্থক শব্দ",
+   "question": "'নদী'র সমার্থ শব্দ কোনটি?",
+   "options": [
+    "সিন্ধু",
+    "হিল্লোল",
+    "তটিনী",
+    "নির্ঝর"
+   ],
+   "answer": "তটিনী",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ৪৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-091",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: প্রাচীন যুগ (চর্যাপদ)",
+   "question": "চর্যাপদের কবিরা ছিলেন-",
+   "options": [
+    "মহাযানী বৌদ্ধ",
+    "বজ্রযানী বৌদ্ধ",
+    "বাউল",
+    "সহজযানী বৌদ্ধ"
+   ],
+   "answer": "সহজযানী বৌদ্ধ",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-092",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: অন্ধকার যুগ",
+   "question": "'শূন্যপুরাণের' রচয়িতা-",
+   "options": [
+    "রামাই পণ্ডিত",
+    "হলায়ুধ মিশ্র",
+    "কাহ্নপা",
+    "কুক্কুরীপা"
+   ],
+   "answer": "রামাই পণ্ডিত",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-093",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "বাংলা সাহিত্যের ইতিহাসে কাঁকিল্যা গ্রাম কেন উল্লেখযোগ্য?",
+   "options": [
+    "শ্রীচৈতন্যদেবের জন্মস্থান",
+    "বড়ু চণ্ডীদাসের জন্মস্থান",
+    "চর্যাপদের প্রাপ্তিস্থান",
+    "শ্রীকৃষ্ণকীর্তন কাব্যের প্রাপ্তিস্থান"
+   ],
+   "answer": "শ্রীকৃষ্ণকীর্তন কাব্যের প্রাপ্তিস্থান",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-094",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "'যে সবে বঙ্গেত জন্মি হিংসে বঙ্গবাণী। সে সব কাহার জন্ম নির্ণয় ন জানি।।' কবিতাংশটি কোন কাব্যের অন্তর্গত?",
+   "options": [
+    "নূরনামা",
+    "নসিহতনামা",
+    "মধুমালতী",
+    "ইউসুফ-জুলেখা"
+   ],
+   "answer": "নূরনামা",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ১১২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-095",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "আলাওল কোন শতাব্দীর কবি?",
+   "options": [
+    "পঞ্চদশ",
+    "ষোড়শ",
+    "সপ্তদশ",
+    "অষ্টাদশ"
+   ],
+   "answer": "সপ্তদশ",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ১১১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-096",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: লোকসাহিত্য",
+   "question": "কোন বাংলা গানকে ইউনেস্কো Heritage of Humanity অভিধায় ভূষিত করেছে?",
+   "options": [
+    "রবীন্দ্র সংগীত",
+    "নজরুল সংগীত",
+    "ভাটিয়ালি গান",
+    "বাউল গান"
+   ],
+   "answer": "বাউল গান",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ১১৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-097",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "চণ্ডীচরণ মুন্সী কে?",
+   "options": [
+    "শ্রীরামপুর মিশনের লিপিকার",
+    "ফোর্ট উইলিয়াম কলেজের পণ্ডিত",
+    "কেরী সাহেবের মুন্সী গ্রন্থের রচয়িতা",
+    "সমাচার চন্দ্রিকা পত্রিকার সম্পাদক"
+   ],
+   "answer": "ফোর্ট উইলিয়াম কলেজের পণ্ডিত",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-098",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'রত্নপরীক্ষা' গ্রন্থের রচয়িতা-",
+   "options": [
+    "রামমোহন রায়",
+    "অক্ষয়কুমার দত্ত",
+    "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+    "রাধানাথ শিকদার"
+   ],
+   "answer": "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ১২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-099",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "স্বর্ণকুমারী দেবীর পিতার নাম-",
+   "options": [
+    "দ্বারকানাথ ঠাকুর",
+    "দেবেন্দ্রনাথ ঠাকুর",
+    "রথীন্দ্রনাথ ঠাকুর",
+    "প্রমথ চৌধুরী"
+   ],
+   "answer": "দেবেন্দ্রনাথ ঠাকুর",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ১৫০, ১৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-100",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "ভীষ্মদেব খোশনবীশ বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের কোন গ্রন্থের চরিত্র?",
+   "options": [
+    "কমলাকান্ত",
+    "লোকরহস্য",
+    "মুচিরাম গুড়ের জীবনচরিত",
+    "যুগলাঙ্গুরীয়"
+   ],
+   "answer": "কমলাকান্ত",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-101",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "দীনবন্ধু মিত্রের 'নীলদর্পণ' নাটকের ইংরেজি অনুবাদক-",
+   "options": [
+    "জশুয়া মার্শম্যান",
+    "ডেভিড হেয়ার",
+    "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+    "মাইকেল মধুসূদন দত্ত"
+   ],
+   "answer": "মাইকেল মধুসূদন দত্ত",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ১৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-102",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: রবীন্দ্রনাথ ঠাকুর",
+   "question": "'রঞ্জন' চরিত্রটি রবীন্দ্রনাথ ঠাকুরের কোন নাটকের?",
+   "options": [
+    "বিসর্জন",
+    "রক্তকরবী",
+    "মুক্তধারা",
+    "ডাকঘর"
+   ],
+   "answer": "রক্তকরবী",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-103",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'তৈল' প্রবন্ধটি লিখেছেন-",
+   "options": [
+    "সুকুমার রায়",
+    "রমেশচন্দ্র মজুমদার",
+    "শিবনারায়ণ রায়",
+    "হরপ্রসাদ শাস্ত্রী"
+   ],
+   "answer": "হরপ্রসাদ শাস্ত্রী",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ১৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-104",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'নাম রেখেছি কোমল গান্ধার' কাব্যের রচয়িতা-",
+   "options": [
+    "রবীন্দ্রনাথ ঠাকুর",
+    "বিষ্ণু দে",
+    "অমিয় চক্রবর্তী",
+    "প্রেমেন্দ্র মিত্র"
+   ],
+   "answer": "বিষ্ণু দে",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ২৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-105",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: কাজী নজরুল ইসলাম",
+   "question": "'ও মন রমজানের ঐ রোজার শেষে এলো খুশির ঈদ'- গানটির রচয়িতা-",
+   "options": [
+    "কাজী নজরুল ইসলাম",
+    "গোলাম মোস্তফা",
+    "জসীমউদ্দীন",
+    "আব্বাস উদ্দীন আহমদ"
+   ],
+   "answer": "কাজী নজরুল ইসলাম",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ২১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-106",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "শামসুর রাহমানের রচিত উপন্যাস-",
+   "options": [
+    "পতঙ্গ পিঞ্জর",
+    "প্রেম একটি লাল গোলাপ",
+    "রৌদ্র করোটিতে",
+    "অদ্ভুত আঁধার এক"
+   ],
+   "answer": "অদ্ভুত আঁধার এক",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ২৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-107",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "সেলিম আল দীনের নাটকে অনুসৃত শিল্পতত্ত্ব-",
+   "options": [
+    "অস্তিত্ববাদ",
+    "অভিব্যক্তিবাদ",
+    "পরাবাস্তববাদ",
+    "দ্বৈতাদ্বৈতবাদ"
+   ],
+   "answer": "দ্বৈতাদ্বৈতবাদ",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-108",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'পৃথক পালঙ্ক' কাব্যগ্রন্থের কবি-",
+   "options": [
+    "আল মাহমুদ",
+    "রফিক আজাদ",
+    "আবুল হাসান",
+    "আবুল হোসেন"
+   ],
+   "answer": "আবুল হাসান",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ২৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-109",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "কোন গল্পকারের গল্পে ম্যাজিক রিয়েলিজমের প্রতিফলন ঘটেছে?",
+   "options": [
+    "জ্যোতিপ্রকাশ দত্ত",
+    "রিজিয়া রহমান",
+    "শহীদুল জহির",
+    "দিলারা হাশেম"
+   ],
+   "answer": "শহীদুল জহির",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-110",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "\"একুশ মানে মাথা নত না করা\"- এই অমর পঙক্তির রচয়িতা-",
+   "options": [
+    "আবদুল গাফফার চৌধুরী",
+    "আবুল ফজল",
+    "মুনীর চৌধুরী",
+    "সিরাজুল ইসলাম"
+   ],
+   "answer": "আবুল ফজল",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলা; ১৩তম সংস্করণ, পৃ. ২২০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-111",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "শক্তি ও পরিবেশ",
+   "question": "নিচের কোনটি গ্রীনহাউজ গ্যাস নয়?",
+   "options": [
+    "জলীয় বাষ্প (H₂O)",
+    "কার্বন ডাইঅক্সাইড (CO₂)",
+    "মিথেন (CH₄)",
+    "নাইট্রিক অক্সাইড (NO)"
+   ],
+   "answer": "জলীয় বাষ্প (H₂O)",
+   "explanation": "বইয়ের উত্তর 'ক'। তবে জলীয় বাষ্প একটি গ্রিনহাউস গ্যাস; প্রত্যক্ষ গ্রিনহাউস গ্যাস নয় নাইট্রিক অক্সাইড (NO) — 'ঘ' হওয়ার কথা। যাচাই করুন।",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ৩৮৪",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs46-112",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "জলীয় দ্রবণে pH এর সর্বোচ্চ মান কোনটি?",
+   "options": [
+    "৭",
+    "১০",
+    "১৪",
+    "২০"
+   ],
+   "answer": "১৪",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ১৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-113",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "কোন অর্গানেলটি পর্দা দ্বারা আবেষ্টিত থাকে না?",
+   "options": [
+    "রাইবোসোম",
+    "ক্লোরোপ্লাস্ট",
+    "মাইটোকন্ড্রিয়া",
+    "পারোক্সিসোম"
+   ],
+   "answer": "রাইবোসোম",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ২০০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-114",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "প্রাকৃতিক ইউরেনিয়ামে শতকরা কতভাগ ²³⁸U আইসোটোপ থাকে?",
+   "options": [
+    "50%",
+    "99.3%",
+    "0%",
+    "69.3%"
+   ],
+   "answer": "99.3%",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-115",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "জীববিজ্ঞানে কী ধরনের তথ্য প্রযুক্তি ব্যবহার করা হয়?",
+   "options": [
+    "বায়োইনফরমেটিক্স",
+    "বায়োমেট্রিক্স",
+    "বায়োকেমিস্ট্রি",
+    "কোনোটিই নয়"
+   ],
+   "answer": "বায়োইনফরমেটিক্স",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ২১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-116",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "গমের মোজাইক ভাইরাস কীভাবে ছড়ায়?",
+   "options": [
+    "ইদুঁরের মাধ্যমে",
+    "মাইটের মাধ্যমে",
+    "বাতাসের মাধ্যমে",
+    "পাখির মাধ্যমে"
+   ],
+   "answer": "মাইটের মাধ্যমে",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-117",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "এন্টিবডি তৈরি করে নিচের কোনটি?",
+   "options": [
+    "Red blood corpscle",
+    "Thrombocyte",
+    "B Lymphocyte",
+    "Monocyte"
+   ],
+   "answer": "B Lymphocyte",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ৩৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-118",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "অত্যাবশ্যকীয় অ্যামাইনো এসিড কোনটি?",
+   "options": [
+    "গ্লাইসিন (Glycine)",
+    "সেরিন (Serine)",
+    "সিস্টিন (Cistine)",
+    "ভ্যালিন (Valine)"
+   ],
+   "answer": "ভ্যালিন (Valine)",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ২৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-119",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "প্রকৃতিতে মৌলিক বল কয়টি?",
+   "options": [
+    "২টি",
+    "৩টি",
+    "৪টি",
+    "৫টি"
+   ],
+   "answer": "৪টি",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-120",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "মহাকাশ ও প্রযুক্তি",
+   "question": "জেমস্ ওয়েব টেলিস্কোপ কোন ধরনের রেডিয়েশন ব্যবহার করে?",
+   "options": [
+    "Ultra-violet",
+    "Infrared",
+    "Visible",
+    "X-ray"
+   ],
+   "answer": "Infrared",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ৩৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-121",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "কোনটি আলোর প্রাথমিক রং হিসাবে বিবেচনা করা হয় না?",
+   "options": [
+    "সবুজ",
+    "নীল",
+    "লাল",
+    "হলুদ"
+   ],
+   "answer": "হলুদ",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-122",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "রক্ত জমাট বাঁধার জন্য প্রয়োজনীয় ভিটামিনটি হল-",
+   "options": [
+    "Vitamin K",
+    "Vitamin A",
+    "Vitamin B",
+    "Vitamin C"
+   ],
+   "answer": "Vitamin K",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ২৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-123",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "ফোটন শক্তি 'E' এর সমীকরণটি হল-",
+   "options": [
+    "hλ/c",
+    "hc/λ",
+    "cλ/h",
+    "chλ"
+   ],
+   "answer": "hc/λ",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-124",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "দ্বিপদ নামকরণে দ্বিতীয় নামটি নির্দেশ করে-",
+   "options": [
+    "প্রজাতি",
+    "বর্গ",
+    "রাজ্য",
+    "শ্রেণি"
+   ],
+   "answer": "প্রজাতি",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বিজ্ঞান; ২য় সংস্করণ, পৃ. ১৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-125",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "ধাতব কার্বোনেটের সাথে এসিডের বিক্রিয়ায় উৎপন্ন হয়-",
+   "options": [
+    "লবণ",
+    "পানি",
+    "কার্বন ডাইঅক্সাইড",
+    "সবগুলো"
+   ],
+   "answer": "সবগুলো",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-126",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "অপারেটিং সিস্টেম",
+   "question": "Windows অপারেটিং সিস্টেম সম্পর্কিত নিম্নের কোন তথ্যটি সঠিক?",
+   "options": [
+    "এটি মাল্টি টাস্কিং অপারেটিং সিস্টেম",
+    "এটি Open source অপারেটিং সিস্টেম",
+    "ক এবং খ উভয়ই সত্য",
+    "কোনোটিই সত্য নয়"
+   ],
+   "answer": "এটি মাল্টি টাস্কিং অপারেটিং সিস্টেম",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-127",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "হার্ডওয়্যার ও মেমরি",
+   "question": "নিচের কোনটি কম্পিউটার মেমোরি হিসেবে দ্রুততম?",
+   "options": [
+    "RAM",
+    "Hard Disk",
+    "ROM",
+    "Register"
+   ],
+   "answer": "Register",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ৪৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-128",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "হার্ডওয়্যার ও মেমরি",
+   "question": "নিচের কোনটি কম্পিউটার সিস্টেমের কার্যক্ষমতায় কোনো ভূমিকা রাখে না?",
+   "options": [
+    "Size of RAM",
+    "Size of ROM",
+    "Size of Cache Memory",
+    "Size of Register"
+   ],
+   "answer": "Size of ROM",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-129",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "সংখ্যা পদ্ধতি",
+   "question": "নিচের কোনটি অক্টাল সংখ্যা (২৪)₈ এর সঠিক বাইনারি রূপ?",
+   "options": [
+    "(111 101)₂",
+    "(010 100)₂",
+    "(111 100)₂",
+    "(101 010)₂"
+   ],
+   "answer": "(010 100)₂",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-130",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "অপারেটিং সিস্টেম",
+   "question": "একটি অপারেটিং সিস্টেম একজন ব্যক্তিকে বিভিন্ন symbols, icon অথবা visual metaphor এর মাধ্যমে কম্পিউটারের সাথে সংযোগ স্থাপনে ভূমিকা পালন করে। নিচের কোনটি এ শ্রেণির কাজকে নির্দেশ করে?",
+   "options": [
+    "Command-Line Interface",
+    "Graphical User Interface",
+    "Block User Interface",
+    "Tap User Interface"
+   ],
+   "answer": "Graphical User Interface",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-131",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "প্রোগ্রামিং ও অ্যালগরিদম",
+   "question": "নিচের কোন বিবৃতিটি কম্পাইলার সম্পর্কিত সঠিক?",
+   "options": [
+    "এটি Interpreter এর চেয়ে অনুবাদ করতে বেশি সময় লাগে",
+    "এটি প্রতি লাইন প্রোগ্রাম পড়ে এবং অনুবাদ করে",
+    "এটি একবারে পুরো প্রোগ্রাম অনুবাদ করে",
+    "এটি মেশিন প্রোগ্রামকে সোর্স প্রোগ্রামে রূপান্তর করে"
+   ],
+   "answer": "এটি একবারে পুরো প্রোগ্রাম অনুবাদ করে",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ১০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-132",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইন্টারনেট ও ই-কমার্স",
+   "question": "নিচের কোনটি সোস্যাল মিডিয়া প্ল্যাটফর্ম নয়?",
+   "options": [
+    "Facebook",
+    "Twitter",
+    "Instagram",
+    "Google"
+   ],
+   "answer": "Google",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-133",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "Cellular Data Network এর ক্ষেত্রে GPRS বলতে কী বুঝায়?",
+   "options": [
+    "Global Positioning Radio Service",
+    "General Positioning Radio Service",
+    "Global Packet Radio Service",
+    "General Packet Radio Service"
+   ],
+   "answer": "General Packet Radio Service",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ১৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-134",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "কম্পিউটার নিরাপত্তা",
+   "question": "বাহিরের আক্রমণ থেকে প্রাইভেট নেটওয়ার্ক রক্ষার্থে নিচের কোনটি ব্যবহৃত হয়?",
+   "options": [
+    "Antivirus",
+    "Digital Signature",
+    "Encryption",
+    "Firewall"
+   ],
+   "answer": "Firewall",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-135",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইন্টারনেট ও ই-কমার্স",
+   "question": "নিচের কোনটি সার্চ ইঞ্জিন নয়?",
+   "options": [
+    "Bing",
+    "Google",
+    "Yahoo",
+    "Safari"
+   ],
+   "answer": "Safari",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-136",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "ইন্টারনেট জগতে hyper-linked document গুলোর কালেকশানকে কী বলে?",
+   "options": [
+    "HTML",
+    "Email",
+    "WWW",
+    "DWS"
+   ],
+   "answer": "WWW",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-137",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "আধুনিক প্রযুক্তি",
+   "question": "গ্রাহকের চাহিদা অনুযায়ী, ইউটিলিটি-ভিত্তিক কম্পিউটিং পরিষেবা প্রদানের জন্য কোন প্রযুক্তিটি Distributed Computing এর একটি দৃষ্টান্ত?",
+   "options": [
+    "Remote Sensing",
+    "Cloud Computing",
+    "Remote Invocation",
+    "Private Computing"
+   ],
+   "answer": "Cloud Computing",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-138",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "নিচের কোন নেটওয়ার্কটি সবচেয়ে বেশি জায়গা ব্যাপ্তি হয়?",
+   "options": [
+    "LAN",
+    "WAN",
+    "MAN",
+    "PAN"
+   ],
+   "answer": "WAN",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২০১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-139",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "আধুনিক প্রযুক্তি",
+   "question": "নিচের কোন প্রযুক্তি Face Recognition সিস্টেমে ব্যবহার করা হয়?",
+   "options": [
+    "Applied AI",
+    "Applied IoT",
+    "Virtual Reality",
+    "কোনোটিই নয়"
+   ],
+   "answer": "Applied AI",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ১৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-140",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "নেটওয়ার্ক ট্রান্সমিশন রেট বোঝাতে ব্যবহৃত 'MbPS' এর পূর্ণরূপ কী?",
+   "options": [
+    "Megabytes per second",
+    "Megabits per second",
+    "Milibits per second",
+    "কোনোটিই নয়"
+   ],
+   "answer": "Megabits per second",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-141",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক দিবস",
+   "question": "কোন দিনটি বিশ্ব শরণার্থী দিবস হিসেবে পালিত হয়?",
+   "options": [
+    "৫ জুন",
+    "১০ জুন",
+    "২০ জুন",
+    "২৫ জুন"
+   ],
+   "answer": "২০ জুন",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৭ম সংস্করণ, পৃ. ৩৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-142",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "জাতিসংঘ মাদক ও অপরাধ সংক্রান্ত সংস্থা UNODC-র প্রধান কার্যালয় কোথায় অবস্থিত?",
+   "options": [
+    "রোম",
+    "ভিয়েনা",
+    "জেনেভা",
+    "পিটসবার্গ"
+   ],
+   "answer": "ভিয়েনা",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৭ম সংস্করণ, পৃ. ২৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-143",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সীমানা ও ভৌগোলিক অবস্থান",
+   "question": "বাংলাদেশ-ভারত স্থল সীমান্ত সম্পর্কিত প্রটোকলটি কত সালে স্বাক্ষরিত হয়?",
+   "options": [
+    "১৯৭৪",
+    "২০১১",
+    "২০১৩",
+    "২০১৫"
+   ],
+   "answer": "১৯৭৪",
+   "explanation": "বইয়ের উত্তর ১৯৭৪ (স্থল সীমান্ত চুক্তির সাল)। স্থল সীমান্ত চুক্তির প্রটোকল স্বাক্ষরিত হয় ২০১১ সালে (খ)। যাচাই করুন।",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ১৮৬",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs46-144",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দেশ ও অঞ্চল",
+   "question": "আলেপ্পো শহরটি কোন দেশে অবস্থিত?",
+   "options": [
+    "ইরান",
+    "ইরাক",
+    "জর্ডান",
+    "সিরিয়া"
+   ],
+   "answer": "সিরিয়া",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৭ম সংস্করণ, পৃ. ৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-145",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "উন্নয়নশীল দেশসমূহের বৈশ্বিক জোট 'জি-৭৭' এর বর্তমান সদস্য সংখ্যা কত?",
+   "options": [
+    "১০৫",
+    "১১৫",
+    "১২৫",
+    "১৩৫"
+   ],
+   "answer": "১৩৫",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৭ম সংস্করণ, পৃ. ২৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-146",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "টেকসই উন্নয়ন",
+   "question": "'২০৩০ সালের মধ্যে বিশ্বের দরিদ্র নারী, পুরুষ ও শিশুর সংখ্যা অর্ধেক কমিয়ে আনতে হবে'- এটি টেকসই উন্নয়ন লক্ষ্যমাত্রার কোন অভীষ্ট লক্ষ্য?",
+   "options": [
+    "টার্গেট ১-১",
+    "টার্গেট ১-২",
+    "টার্গেট ১-৩",
+    "টার্গেট ১-৪"
+   ],
+   "answer": "টার্গেট ১-২",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-147",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "ভূ-রাজনীতি",
+   "question": "বৈশ্বিক উন্নয়ন উদ্যোক্তা এর প্রস্তাবক হচ্ছে-",
+   "options": [
+    "চীন",
+    "জাপান",
+    "ডেনমার্ক",
+    "সুইডেন"
+   ],
+   "answer": "চীন",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-148",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন",
+   "question": "বাংলাদেশ কত সালে আন্তর্জাতিক শ্রম সংস্থার সদস্যপদ লাভ করে?",
+   "options": [
+    "১৯৭২",
+    "১৯৭৩",
+    "১৯৭৪",
+    "১৯৭৫"
+   ],
+   "answer": "১৯৭২",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ১৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-149",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশের অভিবাসী নারী শ্রমিকদের সর্বাধিক গন্তব্যস্থল-",
+   "options": [
+    "সৌদি আরব",
+    "কুয়েত",
+    "ওমান",
+    "জর্ডান"
+   ],
+   "answer": "সৌদি আরব",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-150",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পরিবেশ ও জলবায়ু কূটনীতি",
+   "question": "কপ-২৮ সম্মেলনটি কী সম্পর্কিত?",
+   "options": [
+    "শরণার্থীর অধিকার",
+    "জ্বালানি নিরাপত্তা",
+    "সমুদ্র সীমানা",
+    "জলবায়ু পরিবর্তন"
+   ],
+   "answer": "জলবায়ু পরিবর্তন",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৭ম সংস্করণ, পৃ. ২৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-151",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বৈশ্বিক সূচক",
+   "question": "বৈশ্বিক সন্ত্রাসবাদ সূচক-২০২৩ অনুযায়ী কোন দেশটি সবচেয়ে বেশি সন্ত্রাসবাদের ঝুঁকির মধ্যে?",
+   "options": [
+    "আফগানিস্তান",
+    "মায়ানমার",
+    "পেরু",
+    "মালি"
+   ],
+   "answer": "আফগানিস্তান",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৭ম সংস্করণ, পৃ. ২১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-152",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বৈশ্বিক সূচক",
+   "question": "বৈশ্বিক শান্তিসূচক-২০২৩ অনুযায়ী বিশ্বের সবচেয়ে শান্তিপূর্ণ দেশ হলো-",
+   "options": [
+    "আইসল্যান্ড",
+    "জাপান",
+    "সিঙ্গাপুর",
+    "সুইজারল্যান্ড"
+   ],
+   "answer": "আইসল্যান্ড",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৭ম সংস্করণ, পৃ. ২১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-153",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "'বার বিধি' (The Twelve Tables) কী?",
+   "options": [
+    "রোমান আইনের ভিত্তি",
+    "স্থাপত্যের ১২টি নির্দেশনা",
+    "ফুটবল খেলার নিয়মাবলি",
+    "স্থানীয়/দেশি খেলা"
+   ],
+   "answer": "রোমান আইনের ভিত্তি",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-154",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দেশ ও অঞ্চল",
+   "question": "সিয়াচেন হিমবার (Siachen Glaciar) কোন দুইটি দেশের মধ্যে অবস্থিত?",
+   "options": [
+    "ভারত ও চীন",
+    "নেপাল ও চীন",
+    "পাকিস্তান ও চীন",
+    "ভারত ও পাকিস্তান"
+   ],
+   "answer": "ভারত ও পাকিস্তান",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৭ম সংস্করণ, পৃ. ২০২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-155",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "টেকসই উন্নয়ন",
+   "question": "টেকসই উন্নয়ন লক্ষ্যমাত্রার (SDG) চতুর্থ লক্ষ্যমাত্রা কোনটি?",
+   "options": [
+    "জলবায়ু কার্যক্রম",
+    "মানসম্মত শিক্ষা",
+    "দারিদ্র্য বিমোচন",
+    "শান্তি, ন্যায়বিচার ও কার্যকর প্রতিষ্ঠান"
+   ],
+   "answer": "মানসম্মত শিক্ষা",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৭ম সংস্করণ, পৃ. ২৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-156",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পরিবেশ ও জলবায়ু কূটনীতি",
+   "question": "জৈব নিরাপত্তা বিষয়ক (Biosafety to the Convention of Biological Diversity) হচ্ছে-",
+   "options": [
+    "কার্টাগেনা প্রটোকল",
+    "মন্ট্রিল প্রটোকল",
+    "কিয়াটো প্রটোকল",
+    "প্যারিস চুক্তি"
+   ],
+   "answer": "কার্টাগেনা প্রটোকল",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৭ম সংস্করণ, পৃ. ২৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-157",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পরিবেশ ও জলবায়ু কূটনীতি",
+   "question": "'Friday For Future' কোন ধরনের আন্দোলন?",
+   "options": [
+    "ধর্মীয় আন্দোলন",
+    "পরিবেশবাদী আন্দোলন",
+    "শান্তিবাদী আন্দোলন",
+    "গণতান্ত্রিক আন্দোলন"
+   ],
+   "answer": "পরিবেশবাদী আন্দোলন",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-158",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "আন্তর্জাতিক আদালতের (International Court of Justice) সভাপতির মেয়াদ কত বৎসর?",
+   "options": [
+    "২ বৎসর",
+    "৩ বৎসর",
+    "৬ বৎসর",
+    "৯ বৎসর"
+   ],
+   "answer": "৩ বৎসর",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি; ৭ম সংস্করণ, পৃ. ২৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-159",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "উত্তর আটলান্টিক চুক্তির কত নম্বর ধারায় যৌথ নিরাপত্তার ধারণাটি ব্যক্ত হয়েছে?",
+   "options": [
+    "আর্টিকেল ২",
+    "আর্টিকেল ৩",
+    "আর্টিকেল ৪",
+    "আর্টিকেল ৫"
+   ],
+   "answer": "আর্টিকেল ৫",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-160",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সম্পর্ক তত্ত্ব",
+   "question": "আন্তর্জাতিক সম্পর্কের কোন তত্ত্বটি আন্তর্জাতিক প্রতিষ্ঠানের কার্যকরী ভূমিকার বিষয়ে ইতিবাচক ধারণা প্রদান করে?",
+   "options": [
+    "উদারবাদ",
+    "বাস্তববাদ",
+    "মার্কসবাদ",
+    "কোনোটিই নয়"
+   ],
+   "answer": "বাস্তববাদ",
+   "explanation": "বইয়ের উত্তর 'খ' (বাস্তববাদ)। তবে প্রচলিত তত্ত্বে আন্তর্জাতিক প্রতিষ্ঠান সম্পর্কে ইতিবাচক ধারণা দেয় উদারবাদ (ক); বাস্তববাদ সংশয়ী। যাচাই করুন।",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs46-161",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "যোগাযোগ ও অবকাঠামো",
+   "question": "হিলি স্থলবন্দরটি বাংলাদেশের কোথায় অবস্থিত?",
+   "options": [
+    "বিরামপুর, দিনাজপুর",
+    "ঘোড়াঘাট, দিনাজপুর",
+    "হাকিমপুর, দিনাজপুর",
+    "পাঁচ বিবি, জয়পুরহাট"
+   ],
+   "answer": "হাকিমপুর, দিনাজপুর",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ৩৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-162",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "অক্ষাংশ, দ্রাঘিমা ও সময়",
+   "question": "ঢাকা থেকে পূর্বদিকে অবস্থিত একটি স্থানের সাথে দ্রাঘিমার পার্থক্য ৪৫°। ঢাকার সময় মধ্যাহ্ন ১২.০০ টা হলে ঐ স্থানটির স্থানীয় সময় হবে-",
+   "options": [
+    "সকাল ০৯.০০ টা",
+    "বিকাল ০৩.০০ টা",
+    "সন্ধ্যা ০৬.০০ টা",
+    "রাত ০৯.০০ টা"
+   ],
+   "answer": "বিকাল ০৩.০০ টা",
+   "explanation": "প্রতি ১° দ্রাঘিমায় ৪ মিনিট: ৪৫° = ৩ ঘণ্টা; পূর্বে বলে সময় বেশি।",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-163",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "ভূমিরূপ ও পর্বত",
+   "question": "কোন দুটি প্লেটের সংযোগস্থল বরাবর মাউন্ট এভারেস্ট অবস্থিত?",
+   "options": [
+    "ইন্ডিয়ান ও ইউরেশিয়ান",
+    "ইন্ডিয়ান ও বার্মিজ",
+    "ইন্ডিয়ান ও আফ্রিকান",
+    "বার্মিজ ও ইউরেশিয়ান"
+   ],
+   "answer": "ইন্ডিয়ান ও ইউরেশিয়ান",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-164",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "বায়ুমণ্ডল",
+   "question": "উচ্চতা বৃদ্ধির সাথে ট্রপোমণ্ডলে বায়ুর ক্রমহ্রাসমান তাপমাত্রা হল-",
+   "options": [
+    "৫.৫° সেলসিয়াস/কিলোমিটার",
+    "৬.৫° সেলসিয়াস/কিলোমিটার",
+    "৭.৫° সেলসিয়াস/কিলোমিটার",
+    "৮.৫° সেলসিয়াস/কিলোমিটার"
+   ],
+   "answer": "৬.৫° সেলসিয়াস/কিলোমিটার",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-165",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পরিবেশ ও জলবায়ু কূটনীতি",
+   "question": "দুবাইয়ে অনুষ্ঠিত জাতিসংঘ জলবায়ু বিষয়ক সম্মেলন (কপ-২৮) মূল ফোকাস ছিল-",
+   "options": [
+    "জীবাশ্ম জ্বালানির ব্যবহার পর্যায়ক্রমে হ্রাসকরণ",
+    "জীববৈচিত্র্য সংরক্ষণ বিষয়ক",
+    "ওজোনস্তর ক্ষয় নিয়ন্ত্রণ বিষয়ক",
+    "মরুকরণ প্রক্রিয়া হ্রাসকরণ"
+   ],
+   "answer": "জীবাশ্ম জ্বালানির ব্যবহার পর্যায়ক্রমে হ্রাসকরণ",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত মাসিক পরিক্রমা; জানুয়ারি-২০২৪, পৃ. ১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-166",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "অক্ষাংশ, দ্রাঘিমা ও সময়",
+   "question": "নিরক্ষীয় তল থেকে উত্তর মেরুর কৌণিক দূরত্ব বা উৎপন্ন কোণ কত?",
+   "options": [
+    "১৮০°",
+    "৩৬০°",
+    "৯০°",
+    "০°"
+   ],
+   "answer": "৯০°",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-167",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "জাপানিজ শব্দ 'সুনামি' এর অর্থ কী?",
+   "options": [
+    "বিশালাকৃতির ঢেউ",
+    "সামুদ্রিক ঢেউ",
+    "জলোচ্ছ্বাস",
+    "পোতাশ্রয়ের ঢেউ"
+   ],
+   "answer": "পোতাশ্রয়ের ঢেউ",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা, পৃ. ২৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-168",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "বৈশ্বিক উষ্ণায়নের জন্য ঝুঁকিপূর্ণ নয় কোনটি?",
+   "options": [
+    "মরুকরণ",
+    "বন্যা",
+    "সমুদ্র পৃষ্ঠের উচ্চতা বৃদ্ধি",
+    "ভূমিকম্প"
+   ],
+   "answer": "ভূমিকম্প",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-169",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "বন্যা নিয়ন্ত্রণে সাধারণ ব্যবস্থাপনার অন্তর্ভুক্ত নয় কোনটি?",
+   "options": [
+    "নদী খননের মাধ্যমে পানি পরিবহন সক্ষমতা বৃদ্ধি করা",
+    "নদী শাসন ব্যবস্থা সুনিশ্চিত করা",
+    "নদীর দুই তীরে বনাঞ্চল সৃষ্টি করা",
+    "বন্যার পূর্বাভাস ও সতর্কীকরণ ব্যবস্থার উন্নয়ন সাধন করা"
+   ],
+   "answer": "বন্যার পূর্বাভাস ও সতর্কীকরণ ব্যবস্থার উন্নয়ন সাধন করা",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-170",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "নিচের কোনটি কৃষি আবহাওয়াজনিত আপদ (Hazard)?",
+   "options": [
+    "ভূমিকম্প",
+    "ভূমিধস",
+    "সুনামি",
+    "খরা"
+   ],
+   "answer": "খরা",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা, পৃ. ২৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-171",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রাচীন জনপদ",
+   "question": "পাহাড়পুরের 'সোমপুর মহাবিহার' বাংলার কোন শাসন আমলের স্থাপত্য কীর্তির নিদর্শন?",
+   "options": [
+    "মৌর্য",
+    "পাল",
+    "গুপ্ত",
+    "চন্দ্র"
+   ],
+   "answer": "পাল",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ৪৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-172",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "মুজিবনগর সরকারকে গার্ড অব অনার নেতৃত্ব দেন কে?",
+   "options": [
+    "মোহাম্মদ সোলায়মান",
+    "আব্দুল খালেক",
+    "মাহবুব উদ্দিন আহমেদ",
+    "শৈলেন্দ্র কিশোর চৌধুরী"
+   ],
+   "answer": "মাহবুব উদ্দিন আহমেদ",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-173",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পাকিস্তান আমল ও স্বাধিকার আন্দোলন",
+   "question": "ঐতিহাসিক ৬-দফা দাবিতে কোন দুটি বিষয় কেন্দ্রিয় সরকারের হাতে রাখার প্রস্তাব ছিল?",
+   "options": [
+    "বৈদেশিক বাণিজ্য ও প্রতিরক্ষা",
+    "অর্থ ও পররাষ্ট্র",
+    "স্বরাষ্ট্র ও পরিকল্পনা",
+    "প্রতিরক্ষা ও পররাষ্ট্র"
+   ],
+   "answer": "প্রতিরক্ষা ও পররাষ্ট্র",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ১০১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-174",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রাচীন জনপদ",
+   "question": "বাংলার প্রাচীন জনপদ হরিকেল এর বর্তমান নাম কী?",
+   "options": [
+    "সিলেট ও চট্টগ্রাম",
+    "ঢাকা ও ময়মনসিংহ",
+    "কুমিল্লা ও নোয়াখালী",
+    "রাজশাহী ও রংপুর"
+   ],
+   "answer": "সিলেট ও চট্টগ্রাম",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ১২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-175",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "জনসংখ্যা",
+   "question": "বাংলাদেশের কোন বিভাগে জনসংখ্যার ঘনত্ব সবচেয়ে কম?",
+   "options": [
+    "সিলেট",
+    "খুলনা",
+    "বরিশাল",
+    "চট্টগ্রাম"
+   ],
+   "answer": "বরিশাল",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ২৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-176",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "ট্রেডিং কর্পোরেশন অব বাংলাদেশ কোন মন্ত্রণালয়ের আওতাভুক্ত?",
+   "options": [
+    "পরিকল্পনা",
+    "শিল্প",
+    "বাণিজ্য",
+    "অর্থ"
+   ],
+   "answer": "বাণিজ্য",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ৩৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-177",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশ সরকার কোন উৎস থেকে সর্বোচ্চ রাজস্ব আয় করে?",
+   "options": [
+    "ভূমি রাজস্ব",
+    "মূল্য সংযোজন কর",
+    "আয়কর",
+    "আমদানি শুল্ক"
+   ],
+   "answer": "মূল্য সংযোজন কর",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ২৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-178",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পার্বত্য চট্টগ্রাম ও নৃগোষ্ঠী",
+   "question": "মারমাদের সবচেয়ে বড় উৎসবের নাম কী?",
+   "options": [
+    "বিজু",
+    "রাশ",
+    "সাংগ্রাই",
+    "বাইশু"
+   ],
+   "answer": "সাংগ্রাই",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ২৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-179",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "বিশ্বকাপ ক্রিকেট-২০২৩ এ বাংলাদেশের কোন খেলোয়াড় সর্বোচ্চ রান করেন?",
+   "options": [
+    "লিটন দাস",
+    "মুশফিকুর রহিম",
+    "সাকিব আল হাসান",
+    "মাহমুদুল্লাহ রিয়াদ"
+   ],
+   "answer": "মাহমুদুল্লাহ রিয়াদ",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-180",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "বাংলাদেশের পররাষ্ট্র নীতি সংক্রান্ত নির্দেশনা সংবিধানের কত অনুচ্ছেদে উল্লেখ করা হয়েছে?",
+   "options": [
+    "২৫",
+    "২৬",
+    "২৭",
+    "২৮"
+   ],
+   "answer": "২৫",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ৩৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-181",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পার্বত্য চট্টগ্রাম ও নৃগোষ্ঠী",
+   "question": "মাতৃপ্রধান পরিবার ব্যবস্থার প্রচলন কোন জাতিসত্তায় রয়েছে?",
+   "options": [
+    "গারো",
+    "সাওতাল",
+    "মনিপুরি",
+    "চাকমা"
+   ],
+   "answer": "গারো",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ২৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-182",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "রাজনীতি ও শাসনব্যবস্থা",
+   "question": "অ্যাটর্নি জেনারেল রাষ্ট্রের কোন অংশের কর্মকর্তা?",
+   "options": [
+    "প্রধানমন্ত্রীর কার্যালয়",
+    "বিচার বিভাগ",
+    "নির্বাহী বিভাগ",
+    "মন্ত্রিপরিষদ বিভাগ"
+   ],
+   "answer": "নির্বাহী বিভাগ",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ৩৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-183",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "বাংলাদেশে কোন নদী কার্পজাতীয় মাছের রেণুর প্রধান উৎস?",
+   "options": [
+    "সালদা",
+    "হালদা",
+    "পদ্মা",
+    "কুমার"
+   ],
+   "answer": "হালদা",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ২৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-184",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "উন্নয়ন পরিকল্পনা",
+   "question": "ব-দ্বীপ পরিকল্পনা-২১০০ এ কয়টি ভৌগোলিক হটস্পট নির্ধারণ করা হয়েছে?",
+   "options": [
+    "৬",
+    "৭",
+    "৮",
+    "৯"
+   ],
+   "answer": "৬",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত ভূগোল ও পরিবেশ, পৃ. ২৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-185",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "বাংলাদেশের সংবিধান প্রণয়ন কমিটির একমাত্র নারী সদস্য কে ছিলেন?",
+   "options": [
+    "সাজেদা চৌধুরী",
+    "নুরজাহান মোর্শেদ",
+    "রাফিয়া আক্তার ডলি",
+    "রাজিয়া বানু"
+   ],
+   "answer": "রাজিয়া বানু",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ৩৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-186",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ব্যক্তিত্ব",
+   "question": "কৃষ্ণগহ্বর নিয়ে কোন বাঙালি বিজ্ঞানী গবেষণা করেছেন?",
+   "options": [
+    "কুদরত-ই-খুদা",
+    "কাজী মোতাহার হোসেন",
+    "জামাল নজরুল ইসলাম",
+    "আব্দুল মতিন চৌধুরী"
+   ],
+   "answer": "জামাল নজরুল ইসলাম",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-187",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সাম্প্রতিক বাংলাদেশ",
+   "question": "কোন ক্ষেত্রে অবদানের জন্য প্রধানমন্ত্রী শেখ হাসিনা ২০১৬ সালে প্ল্যানেট ৫০-৫০ চ্যাম্পিয়ন পদক পান?",
+   "options": [
+    "মানবাধিকার",
+    "নারীর ক্ষমতায়ন",
+    "শিশু মৃত্যুহার হ্রাস",
+    "মাতৃ মৃত্যুহার হ্রাস"
+   ],
+   "answer": "নারীর ক্ষমতায়ন",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ৪১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-188",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "উন্নয়ন পরিকল্পনা",
+   "question": "বাংলাদেশের ২য় প্রেক্ষিত পরিকল্পনার মেয়াদ কবে শেষ হবে?",
+   "options": [
+    "২০৩১",
+    "২০৩৫",
+    "২০৪১",
+    "২০৪৫"
+   ],
+   "answer": "২০৪১",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ৩০১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-189",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "২০২২-২৩ অর্থবছরে বাংলাদেশ কোন দেশ থেকে পণ্য রপ্তানি বাবদ সবচেয়ে বেশি আয় করেছে?",
+   "options": [
+    "যুক্তরাষ্ট্র",
+    "যুক্তরাজ্য",
+    "জার্মানি",
+    "স্পেন"
+   ],
+   "answer": "যুক্তরাষ্ট্র",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ৩৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-190",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "বাংলাদেশের নবীনতম নদী কোনটি?",
+   "options": [
+    "পদ্মা",
+    "যমুনা",
+    "জিঞ্জিরাম",
+    "মেঘনা"
+   ],
+   "answer": "জিঞ্জিরাম",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-191",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "'মুজিব : একটি জাতির রূপকার' চলচ্চিত্রের পরিচালক কে?",
+   "options": [
+    "গুরু দত্ত",
+    "শিবু সিরিল",
+    "শ্যাম বেনেগাল",
+    "বিশাল ভরদ্বাজ"
+   ],
+   "answer": "শ্যাম বেনেগাল",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ১০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-192",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন",
+   "question": "বঙ্গবন্ধু শেখ মুজিবুর রহমান জাতিসংঘের সাধারণ পরিষদে ১৯৭৪ সালের কোন মাসে বাংলায় বক্তৃতা দেন?",
+   "options": [
+    "সেপ্টেম্বর",
+    "অক্টোবর",
+    "নভেম্বর",
+    "ডিসেম্বর"
+   ],
+   "answer": "সেপ্টেম্বর",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-193",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "'The Foreshadowing of Bangladesh' গবেষণা গ্রন্থটির লেখক কে?",
+   "options": [
+    "রেহমান সোবহান",
+    "আনিসুর রহমান",
+    "নুরুল ইসলাম",
+    "হারুন-অর-রশিদ"
+   ],
+   "answer": "হারুন-অর-রশিদ",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-194",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "রাজনীতি ও শাসনব্যবস্থা",
+   "question": "বাংলাদেশের প্রথম রাষ্ট্রপতি কে?",
+   "options": [
+    "বঙ্গবন্ধু শেখ মুজিবুর রহমান",
+    "সৈয়দ নজরুল ইসলাম",
+    "তাজউদ্দীন আহমেদ",
+    "বিচারপতি আবু সাঈদ চৌধুরী"
+   ],
+   "answer": "বঙ্গবন্ধু শেখ মুজিবুর রহমান",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ৪১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-195",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "রাজনীতি ও শাসনব্যবস্থা",
+   "question": "দ্বাদশ জাতীয় সংসদ নির্বাচনে ভোটার উপস্থিতির হার কত শতাংশ ছিল?",
+   "options": [
+    "৪০.৮",
+    "৪০.৯",
+    "৪১.৬",
+    "৪১.৮"
+   ],
+   "answer": "৪১.৮",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "৪৬তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-196",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "বাংলাদেশ সংবিধানের কত নম্বর অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি প্রধান বিচারপতি নিয়োগ দেন?",
+   "options": [
+    "৯৫",
+    "৯৬",
+    "৯৭",
+    "৯৮"
+   ],
+   "answer": "৯৫",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ৩৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-197",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পাকিস্তান আমল ও স্বাধিকার আন্দোলন",
+   "question": "১৯৫৪ সালের নির্বাচনে যুক্তফ্রন্ট কতটি আসনে জয়লাভ করেছিল?",
+   "options": [
+    "২১৯",
+    "২২১",
+    "২২৩",
+    "২২৫"
+   ],
+   "answer": "২২৩",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-198",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশ সর্বাধিক জনশক্তি রপ্তানি করে কোন দেশে?",
+   "options": [
+    "সংযুক্ত আরব আমিরাত",
+    "সৌদি আরব",
+    "কুয়েত",
+    "মালয়েশিয়া"
+   ],
+   "answer": "সৌদি আরব",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি; ৭ম সংস্করণ, পৃ. ৩৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs46-199",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সাম্প্রতিক বাংলাদেশ",
+   "question": "কতজন নারী ২০২৩ সালে বেগম রোকেয়া পদক পেয়েছেন?",
+   "options": [
+    "৩",
+    "৪",
+    "৫",
+    "৬"
+   ],
+   "answer": "৫",
+   "explanation": "",
+   "source": "৪৬তম বিসিএস",
+   "bcs": 46,
+   "answerSource": "অগ্রদূত মাসিক পরিক্রমা; জানুয়ারি-২০২৪, পৃ. ২২",
+   "confidence": "high"
+  }
+ ]
+}
