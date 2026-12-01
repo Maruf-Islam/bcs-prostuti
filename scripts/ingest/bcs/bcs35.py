@@ -63,4 +63,26 @@ Q += [
  (47, E, EL, "The 'climax' of a plot is what happens—", ["in the beginning", "at the end", "at the height", "in the confrontation"], "গ", ""),
  (48, E, "Vocabulary", "Choose the pair of words that expresses a relationship similar to that of \"Harm : Damage\"—", ["Sweet : Sour", "Injure : Incapacitate", "Stout : Weak", "Hook : Crook"], "খ", ""),
 ]
-# RESUME: Q49 onward — next page to read: 111
+Q += [
+ (49, E, EL, "Othello is a Shakespeare's play about—", ["A Jew", "A Roman", "A Turk", "A Moor"], "ঘ", ""),
+ (50, E, "Vocabulary", "In the 18th Century the Mughal Empire begun to—", ["discriminate", "disintegrate", "differentiate", "dislocate"], "খ", ""),
+ (51, E, "Vocabulary", "Being fat does not necessarily kill you, but it— the risk that you will suffer from nasty diseases.", ["increases", "emphasizes", "encourages", "involves"], "ঘ", ""),
+ (52, E, EL, "The poem \"Isle of Innisfree\" is written by—", ["Dylan Thomas", "Ezra Pound", "W.H. Auden", "W.B. Yeats"], "ঘ", ""),
+ (53, E, EL, "Riders to the Sea is—", ["an epic poem", "a novella", "a one-act play", "a theatrical adaptation of a poem"], "গ", "", "J.M. Synge।"),
+ (54, E, "Vocabulary", "\"It is time to review the <u>protocol</u> on testing nuclear weapons\". Here the underlined word means—", ["Record of rules", "Summary of rules", "Procedures", "Problems"], "ক", ""),
+ (55, E, "Determiners & their usages with Nouns", "— amazing song haunted me for a long time.", ["These", "Those", "Thus", "That"], "ঘ", ""),
+ (56, E, "Vocabulary", "Let us beging by looking at the <u>minutes</u> of the meeting. Here the underlined word means—", ["time record", "time frame", "written record", "written analysis"], "গ", ""),
+ (57, E, "Vocabulary", "The noise level in Dhaka city has increased <u>exponentially</u>. Here the underlined word means—", ["amazingly", "shockingly", "steadily", "rapidly"], "ঘ", ""),
+ (58, E, EL, "Which of the following writers belong to the Elizabethan period?", ["Christopher Marlowe", "Alexander Pope", "John Dryden", "Samuel Beckett"], "ক", ""),
+ (59, E, "Vocabulary", "Women are too often— by family commitments.", ["confused", "controlled", "contaminated", "constrained"], "ঘ", ""),
+ (60, E, EL, "\"To be, or not be, that is the question\"— is a famous dialogue from—", ["Othello", "Romeo and Juliet", "Hamlet", "Macbeth"], "গ", ""),
+ (61, E, EL, "Class relations and societal conflict is the key understanding of—", ["Feminism", "Formalism", "Structuralism", "Marxism"], "ঘ", ""),
+ (62, E, "Vocabulary", "Societies living in the <u>periphery</u> are always ignored. Here the underlined word means—", ["offshore areas", "marginal areas", "remote places", "backward regions"], "খ", ""),
+ (63, E, "Idioms & Phrases", "The idiom \"A stitch in time saves nine\"— refers the importance of—", ["saving lives", "timely action", "saving time", "time tailoring"], "খ", ""),
+ (64, E, "Appropriate Prepositions", "Which is the correct sentence?", ["He insisted on seeing her", "He insisted for seeing her", "He insisted in seeing her", "He insisted to be seeing her"], "ক", ""),
+ (65, E, "Foreign Phrases", "The phrase \"nouveau riche\" means—", ["Riche rich", "Well off", "New high class", "New rich"], "ঘ", ""),
+ (66, E, "Antonym", "What would be the best antonym of \"hibernate\"?", ["dormancy", "liveliness", "sluggishness", "democracy"], "খ", ""),
+ (67, E, "Noun", "I am in the process of collecting <u>material</u> for my story. The underlined word is a/an—", ["Verb", "Adjective", "Adverb", "Noun"], "ঘ", ""),
+ (68, E, "Adjective", "Depression is often <u>hereditary</u>. The underlined word is a/an—", ["Adverb", "Adjective", "Noun", "Verb"], "খ", ""),
+]
+# RESUME: Q69 onward — next page to read: 113
