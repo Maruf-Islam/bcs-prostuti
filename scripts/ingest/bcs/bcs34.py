@@ -33,4 +33,30 @@ Q = [
  (20, BN, MOD, "১৯৮৫ সালে নাসির উদ্দিন স্বর্ণপদক কে পান?", ["সৈয়দ আলী আহসান", "সৈয়দ ওয়ালীউল্লাহ", "সৈয়দ শামসুল হক", "সিকান্দার আবু জাফর"], "ক", ""),
  (21, I, "আন্তর্জাতিক ব্যক্তিত্ব ও গ্রন্থ", "Who is known as the 'Lady of the Lamp'?", ["Sorojini Naidu", "Hellen Killer", "Florence Nightingale", "Madame Teresa"], "গ", ""),
 ]
-# RESUME: Q22 onward — next page to read: 129
+LOW[22] = (I, "পুরস্কার ও সম্মাননা", "For which of the following disciplines Nobel Prize is awarded?", ["Physics and Chemistry", "Physiology or Medicine", "Literature, Peace and Economics", "All of the above"], "ঘ", "",
+           "বইয়ের উত্তর-কী 'গ', কিন্তু বইয়ের ব্যাখ্যাতেই ছয়টি ক্ষেত্রের (পদার্থ, রসায়ন, চিকিৎসা, সাহিত্য, শান্তি, অর্থনীতি) কথা — সঠিক 'All of the above' (ঘ) বসানো হয়েছে। যাচাই করুন।")
+Q += [
+ (23, S, "মহাকাশ ও প্রযুক্তি", "Lunar eclipse occurs on—", ["A new moon day", "A full moon day", "A half moon day", "A moonless day"], "খ", ""),
+ (24, I, "আন্তর্জাতিক দিবস", "World 'No-Tobacco Day' is observed on—", ["May 25", "May 28", "May 30", "May 31"], "ঘ", ""),
+ (25, G, "সমুদ্র ও মহাসাগর", "Which one of the following ecosystems covers the largest area of the earth's surface?", ["Desert Ecosystem", "Mountain Ecosystem", "Fresh water Ecosystem", "Marine Ecosystem"], "ঘ", ""),
+ (26, I, "খেলাধুলা", "In Cricket game the length of pitch between the two wickets is—", ["24 yards", "23 yards", "22 yards", "21 yards"], "গ", ""),
+ (27, I, "আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান", "IMF (International Monitory Fund) is the result of—", ["Hawana Conference", "Geneva Conference", "Rome Conference", "Brettonwood Conference"], "ঘ", "", "জুলাই ১৯৪৪।"),
+ (28, S, "জীববিজ্ঞান", "Dengue fever is spread by—", ["Aedes aegypti mosquito", "Common House flies", "Anophiles mosquito", "Rats and squirrels"], "ক", ""),
+ (29, I, "আন্তর্জাতিক সংগঠন", "The International Court of Justice is located in—", ["New York", "London", "Geneva", "Hague"], "ঘ", ""),
+ (30, MA, "বাস্তব সংখ্যা", "√169 is equal to—", ["11", "13", "15", "17"], "খ", ""),
+ (31, I, "খেলাধুলা", "Badminton is the national sport of—", ["Malaysia", "Scotland", "China", "Nepal"], "ক", ""),
+ (32, I, "দেশ পরিচিতি", "EURO is the currency of—", ["Asia", "Europe", "America", "Africa"], "খ", ""),
+ (33, S, "জীববিজ্ঞান", "Photosynthesis takes place in—", ["Roots of the plants", "Stems of the plants", "Green parts of the plants", "All parts of the plants"], "গ", ""),
+ (34, C, "আইসিটি পরিচিতি", "The term PC means—", ["Private Computer", "Prime Computer", "Personal Computer", "Professional Computer"], "গ", ""),
+ (35, E, "Conditional Sentence", "Fill in the blank of the following sentence with the right form of verb. If I — a king!", ["am", "was", "were", "shall be"], "গ", ""),
+ (36, MN, "অ্যানালজি", "Tiger : Zoology :: Mars :—", ["Astrology", "Cryptology", "Astronomy", "Telescopy"], "গ", ""),
+ (37, E, "Idioms & Phrases", "Maiden speech means—", ["First speech", "Middle speech", "Maid servant's speech", "Final speech"], "ক", ""),
+ (38, E, "Foreign Phrases", "N.B. stands for—", ["Note before", "No bar", "Non bearing", "Nota bene"], "ঘ", ""),
+ (39, E, "Gender", "What is the masculine gender of \"mare\"?", ["Mermaid", "Bear", "Stallion", "Dog"], "গ", ""),
+ (40, MN, "অ্যানালজি", "Botany is to plants as Zoology is to—", ["Flowers", "Rivers", "Mountains", "Animals"], "ঘ", ""),
+ (41, B, "মুক্তিযুদ্ধ", "১৯৭১ সনের কত তারিখে মুজিবনগরে স্বাধীন বাংলাদেশের অস্থায়ী সরকার গঠিত হয়?", ["৭ মার্চ ১৯৭১ খ্রি.", "২৬ মার্চ ১৯৭১ খ্রি.", "১০ এপ্রিল ১৯৭১ খ্রি.", "১৬ ডিসেম্বর ১৯৭১ খ্রি."], "গ", "", "শপথ ১৭ এপ্রিল ১৯৭১।"),
+ (42, B, "ব্যক্তিত্ব", "বঙ্গবন্ধু শেখ মুজিবুর রহমান কত তারিখে জন্মগ্রহণ করেন?", ["১ মার্চ ১৯১৯ খ্রি.", "১৭ মার্চ ১৯২০ খ্রি.", "১৪ আগস্ট ১৯৪৭ খ্রি.", "২১ জুন ১৯৪১ খ্রি."], "খ", ""),
+ (43, B, "বাংলাদেশ ও প্রতিবেশী", "বহুল আলোচিত মুহুরীর চর কোন জেলায় অবস্থিত?", ["নোয়াখালী", "ফেনী", "লালমনিরহাট", "সাতক্ষীরা"], "খ", ""),
+ (44, B, "সংস্কৃতি ও ঐতিহ্য", "বাংলাদেশ টেলিভিশনের যাত্রা শুরু হয় কত সনে?", ["১৯৪৭ খ্রি.", "১৯৫৮ খ্রি.", "১৯৬৪ খ্রি.", "১৯৬৫ খ্রি."], "গ", "", "২৫ ডিসেম্বর ১৯৬৪।"),
+]
+# RESUME: Q45 onward — next page to read: 131
