@@ -1,0 +1,3462 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "bcs40",
+ "questions": [
+  {
+   "id": "bcs40-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "কারক",
+   "question": "বাক্যের ক্রিয়ার সাথে অন্যান্য পদের যে সম্পর্ক তাকে কী বলে?",
+   "options": [
+    "বিভক্তি",
+    "কারক",
+    "প্রত্যয়",
+    "অনুসর্গ"
+   ],
+   "answer": "কারক",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের উৎস",
+   "question": "'গির্জা' কোন ভাষার অন্তর্গত শব্দ?",
+   "options": [
+    "ফারসি",
+    "পর্তুগিজ",
+    "ওলন্দাজ",
+    "পাঞ্জাবি"
+   ],
+   "answer": "পর্তুগিজ",
+   "explanation": "পর্তুগিজ শব্দ: আনারস, আলপিন, আলমারি, গুদাম, চাবি, পাউরুটি, পাদ্রি, বালতি।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বিপরীতার্থক শব্দ",
+   "question": "কোন শব্দযুগল বিপরীতার্থক নয়?",
+   "options": [
+    "ঐচ্ছিক-অনাবশ্যিক",
+    "কুটিল-সরল",
+    "কম-বেশি",
+    "কদাচার-সদাচার"
+   ],
+   "answer": "ঐচ্ছিক-অনাবশ্যিক",
+   "explanation": "ঐচ্ছিক-এর বিপরীত আবশ্যিক।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বিভক্তি",
+   "question": "দ্বারা, দিয়া, কর্তৃক—বাংলা ব্যাকরণ অনুযায়ী কোন বিভক্তি?",
+   "options": [
+    "তৃতীয়া বিভক্তি",
+    "প্রথমা বিভক্তি",
+    "দ্বিতীয়া বিভক্তি",
+    "শূন্য বিভক্তি"
+   ],
+   "answer": "তৃতীয়া বিভক্তি",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের অর্থ",
+   "question": "'অভিরাম' শব্দের অর্থ কী?",
+   "options": [
+    "বিরামহীন",
+    "বালিশ",
+    "চলন",
+    "সুন্দর"
+   ],
+   "answer": "সুন্দর",
+   "explanation": "অভিরাম অর্থ মনোহর, সুন্দর, তৃপ্তিদায়ক।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাগধারা",
+   "question": "শরতের শিশির—বাগধারা শব্দটির অর্থ কী?",
+   "options": [
+    "সুসময়ের বন্ধু",
+    "সুসময়ের সঞ্চয়",
+    "শরতের শোভা",
+    "শরতের শিউলি ফুল"
+   ],
+   "answer": "সুসময়ের বন্ধু",
+   "explanation": "অর্থ সুসময়ের বন্ধু, ক্ষণস্থায়ী; 'দুধের মাছি'-ও সুসময়ের বন্ধু।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাগধারা",
+   "question": "শিব রাত্রির সলতে—বাগধারাটির অর্থ কী?",
+   "options": [
+    "শিবরাত্রির আলো",
+    "একমাত্র সঞ্চয়",
+    "একমাত্র সন্তান",
+    "শিবরাত্রির গুরুত্ব"
+   ],
+   "answer": "একমাত্র সন্তান",
+   "explanation": "একমাত্র জীবিত বংশধর; বাবা-মার একমাত্র সন্তান।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "এককথায় প্রকাশ",
+   "question": "'প্রোষিতভর্তৃকা'—শব্দটির অর্থ কী?",
+   "options": [
+    "ভর্ৎসনাপ্রাপ্ত তরুণী",
+    "যে নারীর স্বামী বিদেশে অবস্থান করে",
+    "ভূমিতে প্রোথিত তরুমূল",
+    "যে বিবাহিতা নারী পিত্রালয়ে অবস্থান করে"
+   ],
+   "answer": "যে নারীর স্বামী বিদেশে অবস্থান করে",
+   "explanation": "যে পুরুষের স্ত্রী বিদেশে থাকে — প্রোষিতপত্নীক; চিরকাল পিতৃগৃহবাসিনী — চিরন্টী।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "প্রত্যয়",
+   "question": "বাংলা কৃৎ-প্রত্যয় সাধিত শব্দ কোনটি?",
+   "options": [
+    "কারক",
+    "লিখিত",
+    "বেদনা",
+    "খেলনা"
+   ],
+   "answer": "খেলনা",
+   "explanation": "√খেল্‌ + অনা = খেলনা; কারক, লিখিত, বেদনা সংস্কৃত কৃৎ প্রত্যয়ে গঠিত।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-010",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "'Attested'-এর বাংলা পরিভাষা কোনটি?",
+   "options": [
+    "সত্যায়িত",
+    "প্রত্যয়িত",
+    "সত্যায়ন",
+    "সংলগ্ন/সংলাগ"
+   ],
+   "answer": "সত্যায়িত",
+   "explanation": "বইয়ের উত্তর 'Note': বাংলা একাডেমি English-Bangla Dictionary অনুযায়ী Attested = সত্যায়িত/প্রত্যয়িত; প্রশাসনিক পরিভাষা অনুযায়ী Attested = সত্যায়িত, Certified = প্রত্যয়িত। 'ক' রাখা হয়েছে — যাচাই করুন।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs40-011",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "কোনটি শুদ্ধ বানান?",
+   "options": [
+    "প্রজ্বল",
+    "প্রোজ্জল",
+    "প্রোজ্বল",
+    "প্রোজ্জ্বল"
+   ],
+   "answer": "প্রোজ্জ্বল",
+   "explanation": "প্র + উজ্জ্বল = প্রোজ্জ্বল।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-012",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের প্রকারভেদ",
+   "question": "'জোছনা' কোন শ্রেণির শব্দ?",
+   "options": [
+    "যৌগিক",
+    "তৎসম",
+    "দেশি",
+    "অর্ধ-তৎসম"
+   ],
+   "answer": "অর্ধ-তৎসম",
+   "explanation": "অর্ধ-তৎসম: জোছনা, ছেরাদ্দ, গিন্নি, বোষ্টম, কুচ্ছিত।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-013",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "এককথায় প্রকাশ",
+   "question": "'জিজীবিষা' শব্দটি দিয়ে বোঝায়—",
+   "options": [
+    "জয়ের ইচ্ছা",
+    "হত্যার ইচ্ছা",
+    "বেঁচে থাকার ইচ্ছা",
+    "শোনার ইচ্ছা"
+   ],
+   "answer": "বেঁচে থাকার ইচ্ছা",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-014",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "প্রত্যয়",
+   "question": "'সর্বাঙ্গীণ' শব্দের সঠিক প্রকৃতি-প্রত্যয়—",
+   "options": [
+    "সর্বঙ্গ+ঈন",
+    "সর্ব+অঙ্গীন",
+    "সর্ব+ঙ্গীন",
+    "সর্বাঙ্গ+ঈন"
+   ],
+   "answer": "সর্বাঙ্গ+ঈন",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-015",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "এককথায় প্রকাশ",
+   "question": "অন্যের রচনা থেকে চুরি করাকে বলা হয়—",
+   "options": [
+    "বেতসবৃত্তি",
+    "পতঙ্গবৃত্তি",
+    "জলৌকাবৃত্তি",
+    "কুম্ভিলকবৃত্তি"
+   ],
+   "answer": "কুম্ভিলকবৃত্তি",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-016",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের অর্থ",
+   "question": "'ঊর্ণনাভ' শব্দটি দিয়ে বুঝায়—",
+   "options": [
+    "টিকটিকি",
+    "তেলেপোকা",
+    "উইপোকা",
+    "মাকড়সা"
+   ],
+   "answer": "মাকড়সা",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-017",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: প্রাচীন যুগ (চর্যাপদ)",
+   "question": "চর্যাপদে কোন ধর্মমতের কথা আছে?",
+   "options": [
+    "খ্রিস্টধর্ম",
+    "প্যাগানিজম",
+    "জৈনধর্ম",
+    "বৌদ্ধধর্ম"
+   ],
+   "answer": "বৌদ্ধধর্ম",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-018",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: প্রাচীন যুগ (চর্যাপদ)",
+   "question": "উল্লিখিতদের মধ্যে কে প্রাচীন যুগের কবি নন?",
+   "options": [
+    "কাহ্নপাদ",
+    "লুইপাদ",
+    "শান্তিপাদ",
+    "রমনীপাদ"
+   ],
+   "answer": "রমনীপাদ",
+   "explanation": "প্রথম কবি লুইপাদ; সবচেয়ে বেশি পদ (১৩টি) কাহ্নপাদের।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-019",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "উল্লিখিত কোন রচনাটি পুঁথি সাহিত্যের অন্তর্গত নয়?",
+   "options": [
+    "ময়মনসিংহ গীতিকা",
+    "ইউসুফ জুলেখা",
+    "পদ্মাবতী",
+    "লাইলী মজনু"
+   ],
+   "answer": "ময়মনসিংহ গীতিকা",
+   "explanation": "ময়মনসিংহ গীতিকা লোকগীতিকা; চন্দ্রকুমার দে সংগ্রহ, ড. দীনেশচন্দ্র সেন সম্পাদনা।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-020",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "জীবনীকাব্য রচনার জন্য বিখ্যাত :",
+   "options": [
+    "ফকির গরীবুল্লাহ",
+    "নরহরি চক্রবর্তী",
+    "বিপ্রদাস পিপিলাই",
+    "বৃন্দাবন দাস"
+   ],
+   "answer": "বৃন্দাবন দাস",
+   "explanation": "বৃন্দাবন দাস — শ্রীচৈতন্যভাগবত।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-021",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "বৈষ্ণব পদাবলির সঙ্গে কোন ভাষা সম্পর্কিত?",
+   "options": [
+    "সন্ধ্যাভাষা",
+    "অধিভাষা",
+    "ব্রজবুলি",
+    "সংস্কৃত ভাষা"
+   ],
+   "answer": "ব্রজবুলি",
+   "explanation": "ব্রজবুলি: বাংলা ও মৈথিলির মিশ্রণে কৃত্রিম কবিভাষা।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-022",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "বাংলা আধুনিক উপন্যাস-এর প্রবর্তক ছিলেন—",
+   "options": [
+    "রবীন্দ্রনাথ ঠাকুর",
+    "প্যারীচাঁদ মিত্র",
+    "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+    "বঙ্কিমচন্দ্র চট্টোপাধ্যায়"
+   ],
+   "answer": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+   "explanation": "বইয়ের উত্তর 'ঘ' (বঙ্কিমচন্দ্র — প্রথম সার্থক উপন্যাস 'দুর্গেশনন্দিনী', ১৮৬৫); বইয়ের ব্যাখ্যাতেই প্যারীচাঁদ মিত্রের 'আলালের ঘরের দুলাল' (১৮৫৮) প্রথম বাংলা উপন্যাস বলা হয়েছে। 'প্রবর্তক' বলতে কোনটি বোঝায় যাচাই করুন।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs40-023",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: রবীন্দ্রনাথ ঠাকুর",
+   "question": "'কিন্তু আরম্ভের পূর্বেও আরম্ভ আছে। সন্ধ্যাবেলায় দীপ জ্বালার আগে সকালবেলায় সলতে পাকানো'—বাক্যদ্বয় কোন রচনা থেকে উদ্ধৃত?",
+   "options": [
+    "নৌকাডুবি",
+    "চোখের বালি",
+    "যোগাযোগ",
+    "শেষের কবিতা"
+   ],
+   "answer": "যোগাযোগ",
+   "explanation": "'যোগাযোগ' উপন্যাসের প্রথম অধ্যায়; ১৯২৭ সালে বিচিত্রা পত্রিকায় 'তিন পুরুষ' নামে।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-024",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি?",
+   "options": [
+    "একটি কালো মেয়ের কথা",
+    "তেইশ নম্বর তৈলচিত্র",
+    "আয়নামতির পালা",
+    "ইছামতী"
+   ],
+   "answer": "একটি কালো মেয়ের কথা",
+   "explanation": "তারাশঙ্কর বন্দ্যোপাধ্যায়ের উপন্যাস।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-025",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'কালো বরফ' উপন্যাসটির বিষয় :",
+   "options": [
+    "তেভাগা আন্দোলন",
+    "ভাষা আন্দোলন",
+    "মুক্তিযুদ্ধ",
+    "দেশভাগ"
+   ],
+   "answer": "দেশভাগ",
+   "explanation": "মাহমুদুল হকের উপন্যাস।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-026",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: সাময়িকপত্র",
+   "question": "'ঢাকা প্রকাশ' সাপ্তাহিক পত্রিকাটির সম্পাদক কে?",
+   "options": [
+    "কৃষ্ণচন্দ্র মজুমদার",
+    "রামানন্দ চট্টোপাধ্যায়",
+    "শামসুর রাহমান",
+    "সিকানদার আবু জাফর"
+   ],
+   "answer": "কৃষ্ণচন্দ্র মজুমদার",
+   "explanation": "ঢাকা প্রকাশ (১৮৬১)।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-027",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: রবীন্দ্রনাথ ঠাকুর",
+   "question": "'জীবনস্মৃতি' কার রচনা?",
+   "options": [
+    "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+    "রবীন্দ্রনাথ ঠাকুর",
+    "বিভূতিভূষণ বন্দ্যোপাধ্যায়",
+    "রোকেয়া সাখাওয়াত হোসেন"
+   ],
+   "answer": "রবীন্দ্রনাথ ঠাকুর",
+   "explanation": "আত্মজীবনীমূলক প্রবন্ধ গ্রন্থ (১৯১২)।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-028",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "দীনবন্ধু মিত্রের 'নীলদর্পণ' নাটকটি ইংরেজিতে অনুবাদ করেন কে?",
+   "options": [
+    "প্যারীচাঁদ মিত্র",
+    "মাইকেল মধুসূদন দত্ত",
+    "প্রমথ চৌধুরী",
+    "দ্বিজেন্দ্রলাল রায়"
+   ],
+   "answer": "মাইকেল মধুসূদন দত্ত",
+   "explanation": "A Native ছদ্মনামে 'Nil Darpan or The Indigo Planting Mirror' (১৮৬১)।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-029",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'সকালে উঠিয়া আমি মনে মনে বলি, সারাদিন আমি যেন ভালো হয়ে চলি' চরণ দুটির রচয়িতা কে?",
+   "options": [
+    "চণ্ডীচরণ মুন্সী",
+    "কাজী নজরুল ইসলাম",
+    "রবীন্দ্রনাথ ঠাকুর",
+    "মদনমোহন তর্কালঙ্কার"
+   ],
+   "answer": "মদনমোহন তর্কালঙ্কার",
+   "explanation": "'আমার পণ' কবিতা।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-030",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "জসীমউদ্দীনের রচনা কোনটি?",
+   "options": [
+    "যাদের দেখেছি",
+    "পথে প্রবাসে",
+    "কাল নিরবধি",
+    "ভবিষ্যতের বাঙালী"
+   ],
+   "answer": "যাদের দেখেছি",
+   "explanation": "পথে প্রবাসে — অন্নদাশঙ্কর রায়; কাল নিরবধি — আনিসুজ্জামান; ভবিষ্যতের বাঙালী — এস ওয়াজেদ আলি।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-031",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'কিন্তু মনুষ্য কখনো পাষাণ হয় না'—উক্তিটি কোন উপন্যাসের?",
+   "options": [
+    "রবীন্দ্রনাথের 'চোখের বালি'",
+    "শরৎচন্দ্রের 'পথের দাবী'",
+    "শওকত ওসমানের 'ক্রীতদাসের হাসি'",
+    "বঙ্কিমচন্দ্রের 'রাজসিংহ'"
+   ],
+   "answer": "বঙ্কিমচন্দ্রের 'রাজসিংহ'",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-032",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "ইয়ংবেঙ্গল গোষ্ঠীভুক্ত ছিলেন কে?",
+   "options": [
+    "অক্ষয়কুমার দত্ত",
+    "এন্টনি ফিরিঙ্গি",
+    "মাইকেল মধুসূদন দত্ত",
+    "কালীপ্রসন্নসিংহ ঠাকুর"
+   ],
+   "answer": "মাইকেল মধুসূদন দত্ত",
+   "explanation": "ডিরোজিওর শিষ্যরা ইয়ংবেঙ্গল নামে পরিচিত।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-034",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'আগুন পাখি'-উপন্যাসটির রচয়িতা কে?",
+   "options": [
+    "রাহাত খান",
+    "হাসান আজিজুল হক",
+    "সেলিনা হোসেন",
+    "ইমদাদুল হক মিলন"
+   ],
+   "answer": "হাসান আজিজুল হক",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-035",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'একুশে ফেব্রুয়ারি'র বিখ্যাত গানটির সুরকার কে?",
+   "options": [
+    "সুবীর সাহা",
+    "সুধীন দাস",
+    "আলতাফ মাহমুদ",
+    "আলতাফ মামুন"
+   ],
+   "answer": "আলতাফ মাহমুদ",
+   "explanation": "প্রথম সুরকার আবদুল লতিফ; বর্তমান সুরকার আলতাফ মাহমুদ।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-036",
+   "subject": "English Language & Literature",
+   "topic": "Adjective",
+   "question": "'Please write to me at the <u>above</u> address.' The word 'above' in this sentence is a/an—",
+   "options": [
+    "noun",
+    "adjective",
+    "pronoun",
+    "adverb"
+   ],
+   "answer": "adjective",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-037",
+   "subject": "English Language & Literature",
+   "topic": "Same Word Used as Different Parts of Speech",
+   "question": "In which sentence is the word 'past' used as a preposition?",
+   "options": [
+    "Writing letters is a thing of the past.",
+    "I look back on the past without regret.",
+    "I called out to him as he ran past.",
+    "Tania was a wonderful singer, but she's past her prime."
+   ],
+   "answer": "Tania was a wonderful singer, but she's past her prime.",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-038",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "The word 'sibling' means —",
+   "options": [
+    "a brother",
+    "a sister",
+    "a brother or sister",
+    "an infant"
+   ],
+   "answer": "a brother or sister",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-039",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Fill in the blank: As she was talking, he suddenly broke —, saying, 'That's a lie!'",
+   "options": [
+    "off",
+    "in",
+    "down",
+    "into"
+   ],
+   "answer": "in",
+   "explanation": "Break in = কথার মাঝে কথা বলা।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-040",
+   "subject": "English Language & Literature",
+   "topic": "Preposition",
+   "question": "Fill in the blank: You may go for a walk if you feel — it.",
+   "options": [
+    "about",
+    "on",
+    "like",
+    "for"
+   ],
+   "answer": "like",
+   "explanation": "Feel like something = কিছু করার ঝোঁক থাকা।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-041",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Identify the word which is spelt incorrectly:",
+   "options": [
+    "consciencious",
+    "perseverance",
+    "convalescence",
+    "maintenance"
+   ],
+   "answer": "consciencious",
+   "explanation": "শুদ্ধ: conscientious।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-042",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "'You look terrific in that dress!' The word 'terrific' in the above sentence means—",
+   "options": [
+    "excellent",
+    "funny",
+    "very ugly",
+    "horrible"
+   ],
+   "answer": "excellent",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-043",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Someone who is capricious is —",
+   "options": [
+    "easily irritated",
+    "wise and willing to cooperate",
+    "exceedingly conceited and arrogant",
+    "known for sudden changes in attitude or behaviour"
+   ],
+   "answer": "known for sudden changes in attitude or behaviour",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-044",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which one of the following words is masculine?",
+   "options": [
+    "mare",
+    "lad",
+    "pillow",
+    "pony"
+   ],
+   "answer": "lad",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-045",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A man whose wife has died is called a —",
+   "options": [
+    "widow",
+    "widower",
+    "spinster",
+    "bachelor"
+   ],
+   "answer": "widower",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-046",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Which word is similar to 'appal'?",
+   "options": [
+    "deceive",
+    "confuse",
+    "dismay",
+    "solicit"
+   ],
+   "answer": "dismay",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-047",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "Which word means the opposite of 'dearth'?",
+   "options": [
+    "lack",
+    "abundance",
+    "poverty",
+    "shortage"
+   ],
+   "answer": "abundance",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-048",
+   "subject": "English Language & Literature",
+   "topic": "Number",
+   "question": "Identify the word which remains the same in its plural form :",
+   "options": [
+    "aircraft",
+    "intention",
+    "mouse",
+    "thesis"
+   ],
+   "answer": "aircraft",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-049",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "Identify the determiner in the following sentence : 'I have no news for you.'",
+   "options": [
+    "have",
+    "news",
+    "no",
+    "for"
+   ],
+   "answer": "no",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-050",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "'A lost opportunity never returns.' Here 'lost' is a —",
+   "options": [
+    "gerund",
+    "verbal noun",
+    "gerundial infinitive",
+    "participle"
+   ],
+   "answer": "participle",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-051",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "The saying 'enough is enough' is used when you want—",
+   "options": [
+    "something to continue",
+    "something to stop",
+    "something to continue until it's enough",
+    "to tell instructions are clear"
+   ],
+   "answer": "something to stop",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-052",
+   "subject": "English Language & Literature",
+   "topic": "Phrases",
+   "question": "'He ran <u>with great speed</u>.' The underlined part of the sentence is a —",
+   "options": [
+    "noun phrase",
+    "adverb phrase",
+    "adjective phrase",
+    "participle phrase"
+   ],
+   "answer": "adverb phrase",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-053",
+   "subject": "English Language & Literature",
+   "topic": "Structural Sentences (Simple-Complex-Compound)",
+   "question": "'We must not be late, else we will miss the train.' This is a —",
+   "options": [
+    "compound sentence",
+    "complex sentence",
+    "simple sentence",
+    "interrogative sentence"
+   ],
+   "answer": "compound sentence",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-054",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Change the voice : 'Who is calling me?'",
+   "options": [
+    "By whom am I called?",
+    "By whom I am called?",
+    "By whom am I being called?",
+    "Whom am I called by?"
+   ],
+   "answer": "By whom am I being called?",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-055",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "An extra message added at the end of a letter after it is signed is called—",
+   "options": [
+    "corrigendum",
+    "postscript",
+    "NB",
+    "RSVP"
+   ],
+   "answer": "postscript",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-056",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'The Rape of the Lock' by Alexander Pope is a/an —",
+   "options": [
+    "epic",
+    "ballad",
+    "mock-heroic poem",
+    "elegy"
+   ],
+   "answer": "mock-heroic poem",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-057",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Which of the following is not an American poet?",
+   "options": [
+    "Robert Frost",
+    "W.B.Yeats",
+    "Emily Dickinson",
+    "Langston Hughes"
+   ],
+   "answer": "W.B.Yeats",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-058",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "William Shakespeare was born in —",
+   "options": [
+    "1616",
+    "1664",
+    "1564",
+    "1493"
+   ],
+   "answer": "1564",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-059",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Tennyson's 'In Memoriam' is an elegy on the death of —",
+   "options": [
+    "John Milton",
+    "John Keats",
+    "Arthur Henry Hallam",
+    "Sydney Smith"
+   ],
+   "answer": "Arthur Henry Hallam",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-060",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'Sweet Helen, make me immortal with a kiss.' The sentence has been taken from the play —",
+   "options": [
+    "Romeo and Juliet",
+    "Caesar and Cleopatra",
+    "Doctor Faustus",
+    "Antony and Cleopatra"
+   ],
+   "answer": "Doctor Faustus",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-061",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'What's in a name? That which we call a rose By any other name would smell as sweet'—Who said this?",
+   "options": [
+    "Juliet",
+    "Romeo",
+    "Portia",
+    "Rosalind"
+   ],
+   "answer": "Juliet",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-062",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'Man's love is of man's life a thing apart, 'Tis woman's whole existence.'— This is taken from the poem of —",
+   "options": [
+    "P. B. Shelley",
+    "Lord Byron",
+    "John Keats",
+    "Edmund Spenser"
+   ],
+   "answer": "Lord Byron",
+   "explanation": "Byron-এর Don Juan।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-063",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who translated the 'Rubaiyat of Omar Khayyam' into English?",
+   "options": [
+    "Thomas Carlyle",
+    "Edward Fitzgerald",
+    "D. G. Rossetti",
+    "William Thackeray"
+   ],
+   "answer": "Edward Fitzgerald",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-064",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'Ulysses' is a novel written by —",
+   "options": [
+    "Joseph Conrad",
+    "Thomas Hardy",
+    "Charles Dickens",
+    "James Joyce"
+   ],
+   "answer": "James Joyce",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-065",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "The short story 'The Diamond Necklace' was written by—",
+   "options": [
+    "Guy de Maupassant",
+    "O Henry",
+    "Somerset Maugham",
+    "George Orwell"
+   ],
+   "answer": "Guy de Maupassant",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-066",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'All the perfumes of Arabia will not sweeten this little hand.'—Who said this?",
+   "options": [
+    "Macbeth",
+    "Lady Macbeth",
+    "Lady Macduff",
+    "Macduff"
+   ],
+   "answer": "Lady Macbeth",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-067",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'Where are the songs of Spring? Aye, where are they? Think not of them, thou hast thy music too.' — Who wrote this?",
+   "options": [
+    "William Wordsworth",
+    "Robert Browning",
+    "John Keats",
+    "Samuel Coleridge"
+   ],
+   "answer": "John Keats",
+   "explanation": "Keats-এর 'To Autumn'।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-068",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who is the central character of 'Wuthering Heights' by Emily Bronte?",
+   "options": [
+    "Mr. Earnshaw",
+    "Catherine",
+    "Heathcliff",
+    "Hindley Earnshaw"
+   ],
+   "answer": "Heathcliff",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-069",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'The old order changeth, yielding place to new.'—This line is extracted from Tennyson's poem —",
+   "options": [
+    "The Lotos-Eaters",
+    "Tithonus",
+    "Locksley Hall",
+    "Morte d' Arthur"
+   ],
+   "answer": "Morte d' Arthur",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-070",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who wrote the poem 'The Good-Morrow'?",
+   "options": [
+    "George Herbert",
+    "Andrew Marvell",
+    "John Donne",
+    "Henry Vaughan"
+   ],
+   "answer": "John Donne",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-071",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মধ্যযুগের বাংলা",
+   "question": "আলাউদ্দিন হোসেন শাহ্‌ কখন বৃহত্তর বাংলা শাসন করেন?",
+   "options": [
+    "১৪৯৮-১৫১৬ খ্রিষ্টাব্দ",
+    "১৪৯৮-১৫১৭ খ্রিষ্টাব্দ",
+    "১৪৯৮-১৫১৮ খ্রিষ্টাব্দ",
+    "১৪৯৮-১৫১৯ খ্রিষ্টাব্দ"
+   ],
+   "answer": "১৪৯৮-১৫১৯ খ্রিষ্টাব্দ",
+   "explanation": "১৪৯৩ সালে মসনদে বসেন; কামতাপুর জয়ের পর ১৪৯৮–১৫১৯ বৃহত্তর বাংলা শাসন।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-072",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রাচীন বাংলা",
+   "question": "প্রাচীন বাংলা মৌর্য শাসনের প্রতিষ্ঠাতা কে?",
+   "options": [
+    "অশোক মৌর্য",
+    "চন্দ্রগুপ্ত মৌর্য",
+    "সমুদ্র গুপ্ত",
+    "এর কোনোটিই না"
+   ],
+   "answer": "চন্দ্রগুপ্ত মৌর্য",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-073",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ব্রিটিশ আমল ও স্বাধীনতা আন্দোলন",
+   "question": "ইউরোপীয় বণিকদের মধ্যে বাংলায় প্রথম এসেছিলেন—",
+   "options": [
+    "পর্তুগিজরা",
+    "ইংরেজরা",
+    "ওলন্দাজরা",
+    "ফরাসিরা"
+   ],
+   "answer": "পর্তুগিজরা",
+   "explanation": "পর্তুগিজরা ১৫১৬ সালে বাংলায় আসে।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-074",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "১৯৭১ সালে মুক্তিযুদ্ধের সময় জাতিসংঘে কোন দেশ বাংলাদেশের পক্ষে 'ভেটো' প্রদান করেছিল?",
+   "options": [
+    "যুক্তরাজ্য",
+    "ফ্রান্স",
+    "যুক্তরাষ্ট্র",
+    "সোভিয়েত ইউনিয়ন"
+   ],
+   "answer": "সোভিয়েত ইউনিয়ন",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-075",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "বঙ্গবন্ধুর ঐতিহাসিক ৭ই মার্চের ভাষণ সংবিধানের কোন তফসিলে অন্তর্ভুক্ত করা হয়েছে?",
+   "options": [
+    "চতুর্থ তফসিল",
+    "পঞ্চম তফসিল",
+    "ষষ্ঠ তফসিল",
+    "সপ্তম তফসিল"
+   ],
+   "answer": "পঞ্চম তফসিল",
+   "explanation": "পঞ্চদশ সংশোধনী (২০১১)।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-076",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ব্রিটিশ আমল ও স্বাধীনতা আন্দোলন",
+   "question": "'বঙ্গভঙ্গ' কালে ভারতের ভাইসরয় কে ছিলেন?",
+   "options": [
+    "লর্ড কার্জন",
+    "লর্ড ওয়াভেল",
+    "লর্ড মাউন্ট ব্যাটেন",
+    "লর্ড লিনলিথগো"
+   ],
+   "answer": "লর্ড কার্জন",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-077",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বনভূমি",
+   "question": "বাংলাদেশের কোন বনভূমি শালবৃক্ষের জন্য বিখ্যাত?",
+   "options": [
+    "সিলেটের বনভূমি",
+    "পার্বত্য চট্টগ্রামের বনভূমি",
+    "ভাওয়াল ও মধুপুরের বনভূমি",
+    "খুলনা, বরিশাল ও পটুয়াখালীর বনভূমি"
+   ],
+   "answer": "ভাওয়াল ও মধুপুরের বনভূমি",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-078",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "বাংলাদেশে সবচেয়ে বেশি পাট উৎপন্ন হয় কোন জেলায়?",
+   "options": [
+    "ফরিদপুর",
+    "রংপুর",
+    "জামালপুর",
+    "শেরপুর"
+   ],
+   "answer": "ফরিদপুর",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-080",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পার্বত্য চট্টগ্রাম ও নৃগোষ্ঠী",
+   "question": "'গারো উপজাতি' কোন জেলায় বাস করে?",
+   "options": [
+    "পার্বত্য চট্টগ্রাম",
+    "সিলেট",
+    "ময়মনসিংহ",
+    "টাঙ্গাইল"
+   ],
+   "answer": "ময়মনসিংহ",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-082",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "জনসংখ্যা",
+   "question": "বাংলাদেশের প্রথম আদমশুমারি অনুষ্ঠিত হয় —",
+   "options": [
+    "১৯৭২ সালে",
+    "১৯৭৩ সালে",
+    "১৯৭৪ সালে",
+    "১৯৭৫ সালে"
+   ],
+   "answer": "১৯৭৪ সালে",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-083",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "Inclusive Development Index (IDI)-এর ভিত্তিতে দক্ষিণ এশিয়ায় বাংলাদেশের স্থান কত?",
+   "options": [
+    "প্রথম স্থান",
+    "দ্বিতীয় স্থান",
+    "তৃতীয় স্থান",
+    "চতুর্থ স্থান"
+   ],
+   "answer": "দ্বিতীয় স্থান",
+   "explanation": "WEF-এর সূচক; প্রথম নেপাল।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-084",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "২০১৮ সালে বাংলাদেশের মোট রপ্তানি আয় কত?",
+   "options": [
+    "$৪০ বিলিয়ন মার্কিন ডলার",
+    "$৪১ বিলিয়ন মার্কিন ডলার",
+    "$৪২ বিলিয়ন মার্কিন ডলার",
+    "$৪৩ বিলিয়ন মার্কিন ডলার"
+   ],
+   "answer": "$৪১ বিলিয়ন মার্কিন ডলার",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-085",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "শিল্প ও বাণিজ্য",
+   "question": "Alliance যে দেশভিত্তিক গার্মেন্টস ব্রান্ডগুলোর সংগঠন—",
+   "options": [
+    "যুক্তরাজ্যের",
+    "যুক্তরাষ্ট্রের",
+    "কানাডার",
+    "ইউরোপিয়ান ইউনিয়নের"
+   ],
+   "answer": "যুক্তরাষ্ট্রের",
+   "explanation": "রানা প্লাজা দুর্ঘটনার পর ২০১৩ সালে; ইইউ ব্রান্ডের সংগঠন Accord।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-086",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "২০১৮ সালে বাংলাদেশের GDP-তে শিল্প খাতের অবদান কত শতাংশ ছিল?",
+   "options": [
+    "২৯.৬৬%",
+    "৩০.৬৬%",
+    "৩২.৬৬%",
+    "৩৩.৬৬%"
+   ],
+   "answer": "৩৩.৬৬%",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-087",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "২০১৮-১৯ অর্থবছরে রপ্তানি প্রণোদনা রাখা হয়েছে—",
+   "options": [
+    "সাড়ে ৪ হাজার কোটি টাকা",
+    "সাড়ে ৫ হাজার কোটি টাকা",
+    "সাড়ে ৩ হাজার কোটি টাকা",
+    "সাড়ে ৬ হাজার কোটি টাকা"
+   ],
+   "answer": "সাড়ে ৪ হাজার কোটি টাকা",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-088",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশে প্রথম ভ্যাট (VAT) চালু হয়—",
+   "options": [
+    "১৯৯১ সালে",
+    "১৯৭৩ সালে",
+    "১৯৮৬ সালে",
+    "১৯৯৬ সালে"
+   ],
+   "answer": "১৯৯১ সালে",
+   "explanation": "১ জুলাই ১৯৯১।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-089",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "সংবিধানের কোন সংশোধনকে 'first distortion of constitution' বলে আখ্যায়িত করা হয়?",
+   "options": [
+    "৫ম সংশোধন",
+    "৪র্থ সংশোধন",
+    "৩য় সংশোধন",
+    "২য় সংশোধন"
+   ],
+   "answer": "৫ম সংশোধন",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-090",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "স্বাধীনতার ঘোষণাপত্র সংবিধানের কততম তফসিলে সংযোজন করা হয়েছে?",
+   "options": [
+    "চতুর্থ",
+    "পঞ্চম",
+    "ষষ্ঠ",
+    "সপ্তম"
+   ],
+   "answer": "সপ্তম",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-091",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান প্রবর্তিত হয়—",
+   "options": [
+    "১৭ এপ্রিল, ১৯৭১",
+    "১৬ ডিসেম্বর, ১৯৭২",
+    "৭ মার্চ, ১৯৭২",
+    "২৬ মার্চ, ১৯৭৩"
+   ],
+   "answer": "১৬ ডিসেম্বর, ১৯৭২",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-092",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "সংবিধানের কোন অনুচ্ছেদে 'সরকারি কর্ম কমিশন' (PSC) গঠনের উল্লেখ আছে?",
+   "options": [
+    "১৩৭ নং অনুচ্ছেদে",
+    "১৩৫ নং অনুচ্ছেদে",
+    "১৩৮ নং অনুচ্ছেদে",
+    "১৩৪ নং অনুচ্ছেদে"
+   ],
+   "answer": "১৩৭ নং অনুচ্ছেদে",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-093",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পাকিস্তান আমল ও স্বাধিকার আন্দোলন",
+   "question": "আওয়ামী লীগের ৬-দফা পেশ করা হয়েছিল—",
+   "options": [
+    "১৯৬৬ সালে",
+    "১৯৬৭ সালে",
+    "১৯৬৮ সালে",
+    "১৯৬৯ সালে"
+   ],
+   "answer": "১৯৬৬ সালে",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-094",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পাকিস্তান আমল ও স্বাধিকার আন্দোলন",
+   "question": "বঙ্গবন্ধুসহ আগরতলা ষড়যন্ত্র মামলায় মোট আসামি সংখ্যা ছিল কত জন?",
+   "options": [
+    "৩৪ জন",
+    "৩৫ জন",
+    "৩৬ জন",
+    "৩২ জন"
+   ],
+   "answer": "৩৫ জন",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-095",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "আইন ও সালিশ কেন্দ্র কি ধরনের সংস্থা?",
+   "options": [
+    "অর্থনৈতিক",
+    "মানবাধিকার",
+    "ধর্মীয়",
+    "খেলাধুলা"
+   ],
+   "answer": "মানবাধিকার",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-096",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "রাজনীতি ও শাসনব্যবস্থা",
+   "question": "Almond ও Powel চাপ সৃষ্টিকারী গোষ্ঠীকে বিভক্ত করেছেন—",
+   "options": [
+    "৩ ভাগে",
+    "৪ ভাগে",
+    "৫ ভাগে",
+    "৬ ভাগে"
+   ],
+   "answer": "৪ ভাগে",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-097",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন",
+   "question": "বাংলাদেশ জাতিসংঘের —",
+   "options": [
+    "১৪৬তম সদস্য",
+    "১৩৬তম সদস্য",
+    "১২৬তম সদস্য",
+    "১১৬তম সদস্য"
+   ],
+   "answer": "১৩৬তম সদস্য",
+   "explanation": "১৭ সেপ্টেম্বর ১৯৭৪।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-098",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "রাজনীতি ও শাসনব্যবস্থা",
+   "question": "বাংলাদেশে প্রথম জাতীয় সংসদের নির্বাচন হয় —",
+   "options": [
+    "৭ ফেব্রুয়ারি, ১৯৭৩",
+    "৭ জানুয়ারি, ১৯৭৩",
+    "৭ মার্চ, ১৯৭৩",
+    "৭ এপ্রিল, ১৯৭৩"
+   ],
+   "answer": "৭ মার্চ, ১৯৭৩",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-099",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "স্বাস্থ্য",
+   "question": "তৃণমূল পর্যায়ে স্বাস্থ্য সেবা নিশ্চিত করতে কমিউনিটি ক্লিনিক চালু করা হয়—",
+   "options": [
+    "১৩ হাজার ১২৫টি",
+    "১৩ হাজার ১৩০টি",
+    "১৩ হাজার ১৩৬টি",
+    "১৩ হাজার ১৪৬টি"
+   ],
+   "answer": "১৩ হাজার ১৩৬টি",
+   "explanation": "পরীক্ষাকালীন তথ্য (২০১৭); বর্তমানে সংখ্যা বেশি।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-100",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "'Let there be Light'-বিখ্যাত ছবিটি পরিচালনা করেন—",
+   "options": [
+    "আমজাদ হোসেন",
+    "জহির রায়হান",
+    "খান আতাউর রহমান",
+    "শেখ নিয়ামত আলী"
+   ],
+   "answer": "জহির রায়হান",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-101",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "যুক্তরাষ্ট্রের Guantanamo Bay Detention Camp কোথায় অবস্থিত?",
+   "options": [
+    "ফ্লোরিডা",
+    "হাইতি",
+    "কিউবা",
+    "জ্যামাইকা"
+   ],
+   "answer": "কিউবা",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-102",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "টেকসই উন্নয়ন",
+   "question": "টেকসই উন্নয়ন সংক্রান্ত ২০৩০ এজেন্ডা (The 2030 Agenda for Sustainable Development)- তে কয়টি লক্ষ্য (goal) রয়েছে?",
+   "options": [
+    "১৫",
+    "১৭",
+    "২১",
+    "২৭"
+   ],
+   "answer": "১৭",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-103",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক চুক্তি ও সনদ",
+   "question": "জাতিসংঘ কোন সালে মানবাধিকার সংক্রান্ত বৈশ্বিক ঘোষণার ঐতিহাসিক নথিটি গ্রহণ করে?",
+   "options": [
+    "১৯৪৮",
+    "১৯৫৬",
+    "১৯৪৫",
+    "২০০০"
+   ],
+   "answer": "১৯৪৮",
+   "explanation": "১০ ডিসেম্বর ১৯৪৮; ৩০টি ধারা।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-104",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দেশ ও অঞ্চল",
+   "question": "মিনস্ক নিচের কোন দেশের রাজধানী?",
+   "options": [
+    "তাজাকিস্তান",
+    "আজারবাইজান",
+    "পর্তুগাল",
+    "বেলারুশ"
+   ],
+   "answer": "বেলারুশ",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-105",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "সাম্প্রতিক বিষয়াবলি",
+   "question": "সর্বশেষ মিউনিখ নিরাপত্তা সম্মেলন কোন সালের কোন মাসে অনুষ্ঠিত হয়েছে?",
+   "options": [
+    "সেপ্টেম্বর, ২০১৮",
+    "মার্চ, ২০১৯",
+    "ফেব্রুয়ারি, ২০১৯",
+    "ডিসেম্বর, ২০১৮"
+   ],
+   "answer": "ফেব্রুয়ারি, ২০১৯",
+   "explanation": "৫৫তম সম্মেলন, ১৫-১৭ ফেব্রুয়ারি ২০১৯ (পরীক্ষাকালীন তথ্য)।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-106",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পরিবেশ ও জলবায়ু কূটনীতি",
+   "question": "'V20' গ্রুপ কিসের সাথে সম্পর্কিত?",
+   "options": [
+    "কৃষি উন্নয়ন",
+    "দারিদ্র বিমোচন",
+    "জলবায়ু পরিবর্তন",
+    "বিনিয়োগ সম্পর্কিত"
+   ],
+   "answer": "জলবায়ু পরিবর্তন",
+   "explanation": "Vulnerable Twenty, ৮ অক্টোবর ২০১৫, লিমা।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-107",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক চুক্তি ও সনদ",
+   "question": "জাতিসংঘে সমুদ্র আইন কত সালে স্বাক্ষরিত হয়েছিল?",
+   "options": [
+    "১৯৭৯ সালে",
+    "১৯৮২ সালে",
+    "১৯৮৩ সালে",
+    "১৯৯৮ সালে"
+   ],
+   "answer": "১৯৮২ সালে",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-108",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পরিবেশ ও জলবায়ু কূটনীতি",
+   "question": "বিশ্বের সর্বশেষ জলবায়ু সম্মেলন (ডিসেম্বর, ২০১৮) কোথায় অনুষ্ঠিত হয়?",
+   "options": [
+    "কাটোউইস, পোল্যান্ড",
+    "প্যারিস, ফ্রান্স",
+    "রোম, ইতালি",
+    "বেইজিং, চীন"
+   ],
+   "answer": "কাটোউইস, পোল্যান্ড",
+   "explanation": "COP-24।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-109",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "Sunshine Policy-এর সাথে কোন দুটি দেশ জড়িত?",
+   "options": [
+    "চীন, রাশিয়া",
+    "উত্তর কোরিয়া, দক্ষিণ কোরিয়া",
+    "জাপান, থাইল্যান্ড",
+    "তাইওয়ান, হংকং"
+   ],
+   "answer": "উত্তর কোরিয়া, দক্ষিণ কোরিয়া",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-110",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান",
+   "question": "BRICS কর্তৃক প্রতিষ্ঠিত ব্যাংকের নাম হচ্ছে—",
+   "options": [
+    "New Development Bank (NDB)",
+    "BRICS Development Bank (BDB)",
+    "Economic Development Bank (EDB)",
+    "International Commercial Bank (ICB)"
+   ],
+   "answer": "New Development Bank (NDB)",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-111",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "ভূ-রাজনীতি",
+   "question": "চীন নিচের কোন আফ্রিকান দেশটিতে সামরিক ঘাঁটি স্থাপনের মাধ্যমে কৌশলগত সম্পর্ক স্থাপন করেছে?",
+   "options": [
+    "ইথিওপিয়া",
+    "জাম্বিয়া",
+    "লাইবেরিয়া",
+    "জিবুতি"
+   ],
+   "answer": "জিবুতি",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-112",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "পাকিস্তান নিয়ন্ত্রিত কাশ্মীরের কোন অংশে ভারত সম্প্রতি (ফেব্রুয়ারি, ২০১৯) সামরিক বিমান হামলা পরিচালনা করে?",
+   "options": [
+    "এবোটাবাদ",
+    "বালাকোট",
+    "কোয়েটা",
+    "গিলগিট"
+   ],
+   "answer": "বালাকোট",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-113",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "নিচের কোন দেশে ২০২২ সালের G-২০ বাৎসরিক সম্মেলন অনুষ্ঠিত হবে?",
+   "options": [
+    "ইতালি",
+    "যুক্তরাষ্ট্র",
+    "ভারত",
+    "ব্রাজিল"
+   ],
+   "answer": "ভারত",
+   "explanation": "পরীক্ষাকালীন (২০১৯) পরিকল্পনা অনুযায়ী উত্তর; পরে ২০২২-এর সম্মেলন ইন্দোনেশিয়ায় ও ২০২৩-এর ভারতে হয়।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-114",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক ব্যক্তিত্ব ও গ্রন্থ",
+   "question": "'দ্যা আইডিয়া অব জাস্টিস'-গ্রন্থের রচয়িতা কে?",
+   "options": [
+    "মার্থা ন্যুসবাম",
+    "জোসেফ স্টিগলিটজ",
+    "অমর্ত্য সেন",
+    "জন রাউলস"
+   ],
+   "answer": "অমর্ত্য সেন",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-115",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "ভূ-রাজনীতি",
+   "question": "শ্রীলংকার কোন সমুদ্রবন্দর চীনের নিকট ৯৯ বছরের জন্য লীজ দেয়া হয়েছে?",
+   "options": [
+    "ত্রিঙ্কোমালী",
+    "হাম্বানটোটা",
+    "গল বন্দর",
+    "পোর্ট অব কলম্বো"
+   ],
+   "answer": "হাম্বানটোটা",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-116",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "নিচের কোন সংস্থাটির সচিবালয় বাংলাদেশে অবস্থিত?",
+   "options": [
+    "BIMSTEC",
+    "CICA",
+    "IORA",
+    "SAARC"
+   ],
+   "answer": "BIMSTEC",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-117",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "নিচের কোন সংস্থাটির স্থায়ী সদর দপ্তর নেই?",
+   "options": [
+    "NATO",
+    "NAM",
+    "EU",
+    "ASEAN"
+   ],
+   "answer": "NAM",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-118",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "জাতিসংঘ বিষয়ক আলোচনায় পি৫ (P5) বলতে কি বুঝায়?",
+   "options": [
+    "নিরাপত্তা পরিষদের পাঁচটি স্থায়ী সদস্য রাষ্ট্র",
+    "পাঁচটি পরমাণু শক্তিধর রাষ্ট্র",
+    "পাঁচটি জাতিসংঘ সংস্থা",
+    "উপরের কোনটিই নয়"
+   ],
+   "answer": "নিরাপত্তা পরিষদের পাঁচটি স্থায়ী সদস্য রাষ্ট্র",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-119",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দেশ ও অঞ্চল",
+   "question": "কোন দেশটি ইউরোপের বাল্টিক অঞ্চলে অবস্থিত নয়?",
+   "options": [
+    "ফিনল্যান্ড",
+    "পোল্যান্ড",
+    "অস্ট্রিয়া",
+    "সুইডেন"
+   ],
+   "answer": "অস্ট্রিয়া",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-120",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন",
+   "question": "OIC-এর কততম শীর্ষ সম্মেলনে বঙ্গবন্ধু শেখ মুজিবুর রহমান অংশগ্রহণ করেন?",
+   "options": [
+    "২য় শীর্ষ সম্মেলন",
+    "৫ম শীর্ষ সম্মেলন",
+    "৪র্থ শীর্ষ সম্মেলন",
+    "৭ম শীর্ষ সম্মেলন"
+   ],
+   "answer": "২য় শীর্ষ সম্মেলন",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-121",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "ভূমিরূপ ও পর্বত",
+   "question": "নিচের কোনটি পাললিক শিলা?",
+   "options": [
+    "মার্বেল",
+    "কয়লা",
+    "গ্রানাইট",
+    "নিস"
+   ],
+   "answer": "কয়লা",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-122",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "মানচিত্র",
+   "question": "নিচের কোনটি বৃহৎ স্কেল মানচিত্র?",
+   "options": [
+    "১ : ১০,০০০",
+    "১ : ১০০,০০০",
+    "১ : ১০০০,০০০",
+    "১ : ২৫০০,০০০"
+   ],
+   "answer": "১ : ১০,০০০",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-123",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "বায়ুপ্রবাহ ও জলবায়ু",
+   "question": "সমবৃষ্টিপাত সম্পন্ন স্থানসমূহকে যোগকারী রেখাকে বলা হয়—",
+   "options": [
+    "আইসোথার্ম",
+    "আইসোবার",
+    "আইসোহাইট",
+    "আইসোহেলাইন"
+   ],
+   "answer": "আইসোহাইট",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-124",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বনভূমি",
+   "question": "বাংলাদেশের লাউয়াছড়া জাতীয় উদ্যান কী ধরনের বনভূমি?",
+   "options": [
+    "ক্রান্তীয় চিরহরিৎ, আধা-চিরহরিৎ জাতীয়",
+    "ক্রান্তীয় আর্দ্র পত্র পতনশীল জাতীয়",
+    "পত্র পতনশীল জাতীয়",
+    "ম্যানগ্রোভ জাতীয়"
+   ],
+   "answer": "ক্রান্তীয় চিরহরিৎ, আধা-চিরহরিৎ জাতীয়",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-125",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "বাংলাদেশে সংঘটিত বন্যার রেকর্ড অনুযায়ী (১৯৭১-২০০৭) কোন সালের বন্যায় সবচেয়ে বেশি এলাকা প্লাবিত হয়?",
+   "options": [
+    "১৯৭৪",
+    "১৯৮৮",
+    "১৯৯৮",
+    "২০০৭"
+   ],
+   "answer": "১৯৮৮",
+   "explanation": "বইয়ের উত্তর 'খ' (১৯৮৮; ৬০টি জেলা, ১,২০,৯৭৩ বর্গকিমি বলে উল্লেখ)। প্রচলিত হিসাবে ১৯৯৮ সালের বন্যায় সবচেয়ে বেশি এলাকা (~৬৮%) প্লাবিত হয়েছিল। যাচাই করুন।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs40-126",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "সার্ক দুর্যোগ ব্যবস্থাপনা কেন্দ্র কোথায় অবস্থিত?",
+   "options": [
+    "নয়াদিল্লি",
+    "কলম্বো",
+    "ঢাকা",
+    "কাঠমুন্ডু"
+   ],
+   "answer": "নয়াদিল্লি",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-127",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "বনভূমি",
+   "question": "নিচের কোনটি জলজ উদ্ভিদ নয়?",
+   "options": [
+    "হিজল",
+    "করচ",
+    "ডুমুর",
+    "গজারী"
+   ],
+   "answer": "গজারী",
+   "explanation": "গজারি শালবনের বৃক্ষ। স্ক্যানে 'ক' অপশন জলছাপে ঢাকা ('হিজল' ধরা হয়েছে, বইয়ের ব্যাখ্যায় হিজল, করচ, ডুমুর জলাবন বৃক্ষ) — যাচাই করুন।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs40-128",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "নিচের কোনটি মানবসৃষ্ট আপদ (hazard) নয়?",
+   "options": [
+    "বায়ু দূষণ",
+    "দুর্ভিক্ষ",
+    "মহামারী",
+    "কালবৈশাখী (Norwester)"
+   ],
+   "answer": "কালবৈশাখী (Norwester)",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-129",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশের অর্থনৈতিক সেক্টরগুলোর মধ্যে কোন খাতে বেশি কর্মসংস্থান হয়?",
+   "options": [
+    "নির্মাণ খাত",
+    "কৃষি খাত",
+    "সেবা খাত",
+    "শিল্প কারখানা খাত"
+   ],
+   "answer": "কৃষি খাত",
+   "explanation": "অর্থনৈতিক সমীক্ষা ২০১৮: কৃষি ৪০.৬%, সেবা ৩৯%, শিল্প ২০.৪%।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-130",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "বাংলাদেশের উপকূলীয় সমভূমিতে বসবাসকারী জনগোষ্ঠী যে ধরনের বন্যা কবলিত হয় তার নাম—",
+   "options": [
+    "নদীজ বন্যা",
+    "আকস্মিক বন্যা",
+    "বৃষ্টিজনিত বন্যা",
+    "জলোচ্ছ্বাসজনিত বন্যা"
+   ],
+   "answer": "জলোচ্ছ্বাসজনিত বন্যা",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-131",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "³⁵₁₇Cl মৌলের নিউট্রন সংখ্যা কত?",
+   "options": [
+    "17",
+    "18",
+    "35",
+    "70"
+   ],
+   "answer": "18",
+   "explanation": "৩৫ − ১৭ = ১৮।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-132",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "কোনো কঠিন পদার্থ বিশুদ্ধ নাকি অবিশুদ্ধ তা কিসের মাধ্যমে নির্ণয় করা যায়?",
+   "options": [
+    "ঘনীভবন",
+    "বাষ্পীভবন",
+    "গলনাঙ্ক",
+    "স্ফুটনাঙ্ক"
+   ],
+   "answer": "গলনাঙ্ক",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-133",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "অ্যানোডে কোন বিক্রিয়া সম্পন্ন হয়?",
+   "options": [
+    "জারণ",
+    "বিজারণ",
+    "প্রশমন",
+    "পানিযোজন"
+   ],
+   "answer": "জারণ",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-134",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "একটি বাল্বে '60W–220V' লেখা আছে। বাল্বটির রোধ কত ওহম (Ohm)?",
+   "options": [
+    "16.36",
+    "160",
+    "280",
+    "806.67"
+   ],
+   "answer": "806.67",
+   "explanation": "R = V²/P = 220²/60 = 806.67 Ω।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-135",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "শক্তি ও পরিবেশ",
+   "question": "নবায়নযোগ্য জ্বালানির উৎস—",
+   "options": [
+    "তেল",
+    "গ্যাস",
+    "কয়লা",
+    "বায়োগ্যাস"
+   ],
+   "answer": "বায়োগ্যাস",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-136",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "কার্বোহাইড্রেডে C, H এবং O-এর অনুপাত কত?",
+   "options": [
+    "১ : ১ : ২",
+    "১ : ২ : ১",
+    "১ : ৩ : ২",
+    "১ : ৩ : ১"
+   ],
+   "answer": "১ : ২ : ১",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-137",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "AC কে DC করার যন্ত্র—",
+   "options": [
+    "রেকটিফায়ার",
+    "অ্যামপ্লিফায়ার",
+    "ট্রান্সজিস্টর",
+    "ডায়োড"
+   ],
+   "answer": "রেকটিফায়ার",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-138",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "বিদ্যুৎ শক্তিকে শব্দ শক্তিতে রূপান্তরিত করা হয় কোন্‌ যন্ত্রের মাধ্যমে—",
+   "options": [
+    "লাউড স্পিকার",
+    "অ্যামপ্লিফায়ার",
+    "জেনারেটর",
+    "মাল্টিমিটার"
+   ],
+   "answer": "লাউড স্পিকার",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-139",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "বাতাসের আর্দ্রতা মাপার যন্ত্রের নাম কি?",
+   "options": [
+    "মাইক্রোমিটার",
+    "হাইগ্রোমিটার",
+    "ব্যারোমিটার",
+    "গ্রাভিমিটার"
+   ],
+   "answer": "হাইগ্রোমিটার",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-140",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "কোথায় সাঁতার কাটা সহজ?",
+   "options": [
+    "পুকুরে",
+    "খালে",
+    "নদীতে",
+    "সাগরে"
+   ],
+   "answer": "সাগরে",
+   "explanation": "সমুদ্রের পানির ঘনত্ব বেশি।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-141",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "ডিমে কোন ভিটামিন নেই?",
+   "options": [
+    "ভিটামিন-এ",
+    "ভিটামিন-বি",
+    "ভিটামিন-সি",
+    "ভিটামিন-ডি"
+   ],
+   "answer": "ভিটামিন-সি",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-142",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "কোনটির জন্য পুষ্প রঙিন ও সুন্দর হয়?",
+   "options": [
+    "ক্রোমোপ্লাস্ট",
+    "ক্লোরোপ্লাস্ট",
+    "ক্রোমোটোপ্লাস্ট",
+    "লিউকোপ্লাস্ট"
+   ],
+   "answer": "ক্রোমোপ্লাস্ট",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-143",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "সোডিয়াম এসিটেটের সংকেত —",
+   "options": [
+    "CH₂COONa",
+    "(CH₃COO)₂Ca",
+    "CH₃COONa",
+    "CHCOONa"
+   ],
+   "answer": "CH₃COONa",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-144",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "আধুনিক প্রযুক্তি ও চিকিৎসা",
+   "question": "ক্যান্সার চিকিৎসায় ব্যবহৃত গামা বিকিরণের উৎস কি?",
+   "options": [
+    "আইসোটোন",
+    "আইসোটোপ",
+    "আইসোবার",
+    "আইসোমার"
+   ],
+   "answer": "আইসোটোপ",
+   "explanation": "সাধারণত কোবাল্ট-৬০।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-145",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "খাদ্য তৈরির জন্য উদ্ভিদ বায়ু থেকে গ্রহণ করে —",
+   "options": [
+    "অক্সিজেন",
+    "কার্বন ডাই-অক্সাইড",
+    "নাইট্রোজেন",
+    "জলীয় বাষ্প"
+   ],
+   "answer": "কার্বন ডাই-অক্সাইড",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-146",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "মুদ্রিত লেখা সরাসরি ইনপুট নেয়ার জন্য নীচের কোনটি ব্যবহৃত হয়?",
+   "options": [
+    "OMR",
+    "OCR",
+    "MICR",
+    "Scanner"
+   ],
+   "answer": "MICR",
+   "explanation": "বইয়ের উত্তর 'গ' (MICR — ব্যাংকে চেক)। তবে সাধারণ মুদ্রিত লেখাকে মেশিনপাঠ্য টেক্সটে রূপান্তরের জন্য OCR (খ) বেশি প্রচলিত উত্তর। যাচাই করুন।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs40-147",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "প্রোগ্রামিং ও অ্যালগরিদম",
+   "question": "নিচের কোন প্রোগ্রামটি একটি সম্পূর্ণ কম্পিউটার প্রোগ্রামকে একবারে অনুবাদ ও সম্পাদন করে?",
+   "options": [
+    "Interpreter",
+    "Emulator",
+    "Compiler",
+    "Simulator"
+   ],
+   "answer": "Compiler",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-148",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "নিচের কোনটি একই সাথে ইনপুট ও আউটপুট হিসেবে কাজ করে?",
+   "options": [
+    "Mouse",
+    "Microphone",
+    "Touch Screen",
+    "Printer"
+   ],
+   "answer": "Touch Screen",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-149",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "সংখ্যা পদ্ধতি",
+   "question": "নিচের কোনটি Octal number নয়?",
+   "options": [
+    "19",
+    "77",
+    "15",
+    "101"
+   ],
+   "answer": "19",
+   "explanation": "অক্টালে ৮ ও ৯ অঙ্ক নেই।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-150",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ডেটাবেজ",
+   "question": "একটি রিলেশনাল ডাটাবেস মডেলে নিচের কোনটি দ্বারা Relation প্রকাশ করা হয়?",
+   "options": [
+    "Tuples",
+    "Attributes",
+    "Tables",
+    "Rows"
+   ],
+   "answer": "Tables",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-151",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "Bluetooth কিসের উদাহরণ?",
+   "options": [
+    "Personal Area Network",
+    "Local Area Network",
+    "Virtual Private Network",
+    "কোনোটিই নয়"
+   ],
+   "answer": "Personal Area Network",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-152",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "মোবাইল ফোনে কোন Mode-এ যোগাযোগ হয়?",
+   "options": [
+    "Simplex",
+    "Half-duplex",
+    "Full-duplex",
+    "কোনোটিই নয়"
+   ],
+   "answer": "Full-duplex",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-153",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "অপারেটিং সিস্টেম",
+   "question": "Time-shared OS-এর জন্য কোন scheduling policy সবচেয়ে ভাল?",
+   "options": [
+    "First come first serve",
+    "Round-robin",
+    "Shortest job first",
+    "Last come first serve"
+   ],
+   "answer": "Round-robin",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-154",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "সংখ্যা পদ্ধতি",
+   "question": "নিচের কোনটি ৫২₍₁₆₎ এর বাইনারী রূপ?",
+   "options": [
+    "01010010₍₂₎",
+    "01110011₍₂₎",
+    "00001100₍₂₎",
+    "11110000₍₂₎"
+   ],
+   "answer": "01010010₍₂₎",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-155",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইন্টারনেট ও ই-কমার্স",
+   "question": "প্রথম Web browser কোনটি?",
+   "options": [
+    "Netscape Navigator",
+    "World wide web",
+    "Internet Explorer",
+    "Safari"
+   ],
+   "answer": "World wide web",
+   "explanation": "১৯৯০ সালে Tim Berners-Lee (পরে নাম Nexus)।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-156",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইন্টারনেট ও ই-কমার্স",
+   "question": "Social Networking Site-এ যোগাযোগে কোন media ব্যবহৃত হয়?",
+   "options": [
+    "Image/video",
+    "Audio",
+    "Text",
+    "উপরের সবগুলো"
+   ],
+   "answer": "উপরের সবগুলো",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-157",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "কম্পিউটার নিরাপত্তা",
+   "question": "Firewall কি protection দেবার জন্য ব্যবহৃত হয়?",
+   "options": [
+    "Fire attacks",
+    "Unauthorized access",
+    "Virus attacks",
+    "Data-driven attacks"
+   ],
+   "answer": "Unauthorized access",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-158",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "আধুনিক প্রযুক্তি",
+   "question": "TV remote এর Carrier Frequency-র range কত?",
+   "options": [
+    "< 100 MHZ",
+    "< 1 GHZ",
+    "< 2 GHZ",
+    "Infra-red range-এর"
+   ],
+   "answer": "Infra-red range-এর",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-159",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "হার্ডওয়্যার ও মেমরি",
+   "question": "CPU কোন address generate করে?",
+   "options": [
+    "Physical address",
+    "Logical address",
+    "Both physical and logical addresses",
+    "উপরের কোনটি নয়"
+   ],
+   "answer": "Logical address",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-160",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "H.323 Protocol সাধারণত কি কাজে ব্যবহৃত হয়?",
+   "options": [
+    "File transfer",
+    "VoIP",
+    "Data Security",
+    "File download"
+   ],
+   "answer": "VoIP",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-162",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ল.সা.গু ও গ.সা.গু",
+   "question": "নিচের কোন পূর্ণ সংখ্যাটিকে ৩, ৪, ৫ এবং ৬ দ্বারা ভাগ করলে যথাক্রমে ১, ২, ৩, ও ৪ অবশিষ্ট থাকে?",
+   "options": [
+    "৪৮",
+    "৫৪",
+    "৫৮",
+    "৬০"
+   ],
+   "answer": "৫৮",
+   "explanation": "ল.সা.গু ৬০ − ২ = ৫৮।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-163",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অনুপাত ও সমানুপাত",
+   "question": "পনির ও তপনের আয়ের অনুপাত 4 : 3। তপন ও রবিনের আয়ের অনুপাত 5 : 4। পনিরের আয় 120 টাকা হলে, রবিনের আয় কত?",
+   "options": [
+    "36 টাকা",
+    "12 টাকা",
+    "72 টাকা",
+    "84 টাকা"
+   ],
+   "answer": "72 টাকা",
+   "explanation": "২০ : ১৫ : ১২ ⇒ রবিন = ৭২।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-165",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লাভ-ক্ষতি",
+   "question": "একটি মটর সাইকেল ১২% ক্ষতিতে বিক্রি করা হলো। যদি বিক্রয় মূল্য ১২০০ টাকা বেশি হতো, তাহলে ৮% লাভ হতো। মটর সাইকেলের ক্রয় মূল্য —",
+   "options": [
+    "৬০০০ টাকা",
+    "৫০০০ টাকা",
+    "৪০০০ টাকা",
+    "৮০০০ টাকা"
+   ],
+   "answer": "৬০০০ টাকা",
+   "explanation": "২০% = ১২০০ ⇒ ৬০০০।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-166",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "{(০.৯)³ + (০.৪)³} ÷ (০.৯ + ০.৪) এর মান কত?",
+   "options": [
+    "০.৩৬",
+    "০.৫১",
+    "০.৮১",
+    "০.৬১"
+   ],
+   "answer": "০.৬১",
+   "explanation": "a² − ab + b² = ০.৮১ − ০.৩৬ + ০.১৬ = ০.৬১।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-167",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অসমতা",
+   "question": "3x − 2 > 2x − 1 এর সমাধান সেট কোনটি?",
+   "options": [
+    "[1, ∞)",
+    "(1, ∞)",
+    "[1/2, ∞)",
+    "[−1, ∞)"
+   ],
+   "answer": "(1, ∞)",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-168",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "দ্বিঘাত সমীকরণ ও রাশি",
+   "question": "6x² − 7x − 4 = 0 সমীকরণে মূলদ্বয়ের প্রকৃতি কোনটি?",
+   "options": [
+    "বাস্তব ও সমান",
+    "বাস্তব ও অসমান",
+    "অবাস্তব",
+    "পূর্ণ বর্গ সংখ্যা"
+   ],
+   "answer": "বাস্তব ও অসমান",
+   "explanation": "নিশ্চায়ক = ৪৯ + ৯৬ = ১৪৫ > ০।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-169",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "যদি x⁴ − x² + 1 = 0 হয়, তবে x³ + 1/x³ = ?",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "0"
+   ],
+   "answer": "0",
+   "explanation": "x + 1/x = √3 ⇒ x³ + 1/x³ = 3√3 − 3√3 = 0।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-170",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সূচক",
+   "question": "x^(x√x) = (x√x)^x হলে, x এর মান কত?",
+   "options": [
+    "3/2",
+    "4/5",
+    "9/4",
+    "2/3"
+   ],
+   "answer": "9/4",
+   "explanation": "x√x = 3x/2 ⇒ √x = 3/2 ⇒ x = 9/4।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-171",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লগারিদম",
+   "question": "কোন শর্তে logₐ1 = 0 ?",
+   "options": [
+    "a > 0, a ≠ 1",
+    "a ≠ 0, a > 1",
+    "a > 0, a = 1",
+    "a ≠ 1, a < 0"
+   ],
+   "answer": "a > 0, a ≠ 1",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-172",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ত্রিভুজ ও কোণ",
+   "question": "চিত্রে Q, R, L একই সরলরেখায়; ∠PQR = 55°, ∠LRN = 90° এবং PQ ∥ MR, PQ = PR হলে, ∠NRP এর মান নীচের কোনটি? (বইয়ে চিত্রসহ)",
+   "options": [
+    "90°",
+    "55°",
+    "45°",
+    "35°"
+   ],
+   "answer": "35°",
+   "explanation": "∠PRQ = ∠PQR = 55°; ∠NRQ = 90° ⇒ ∠NRP = 35°।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-173",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সেট",
+   "question": "P = {x : x, 12 এর গুণনীয়কসমূহ} এবং Q = {x : x, 3 এর গুণিতক এবং x ≤ 12} হলে, P − Q কত?",
+   "options": [
+    "{1, 2, 4}",
+    "{1, 3, 4}",
+    "{1, 3, 6}",
+    "{1, 2, 6}"
+   ],
+   "answer": "{1, 2, 4}",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-174",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ত্রিকোণমিতি",
+   "question": "cos(nπ/2) অনুক্রমটির চতুর্থ পদ কোনটি?",
+   "options": [
+    "−1",
+    "1",
+    "1/2",
+    "0"
+   ],
+   "answer": "1",
+   "explanation": "cos 2π = 1।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-175",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বিন্যাস ও সমাবেশ",
+   "question": "৬ জন খেলোয়াড়কে সমান সংখ্যক দুইটি দলে কত ভাবে বিভক্ত করা যায়?",
+   "options": [
+    "১০",
+    "২০",
+    "৬০",
+    "১২০"
+   ],
+   "answer": "২০",
+   "explanation": "বইয়ের উত্তর ২০ = ৬!/(৩!)²। দল দুটি আলাদা (নামযুক্ত) না হলে ২ দিয়ে ভাগ করতে হয়: ১০ (ক)। যাচাই করুন।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs40-176",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "শুদ্ধ বানান কোনটি?",
+   "options": [
+    "অধোগতি",
+    "অধঃগতি",
+    "অধগতি",
+    "অধোঃগতি"
+   ],
+   "answer": "অধোগতি",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-177",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "সঠিক বানান কোনটি?",
+   "options": [
+    "Indwelling",
+    "Indwling",
+    "Indweling",
+    "Indeulling"
+   ],
+   "answer": "Indwelling",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-178",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "বর্ণ ধারা",
+   "question": "বাংলা 'ব্যঞ্জনবর্ণ'-মালায় 'ম' অক্ষরটির পূর্বের পঞ্চম অক্ষরটি কী?",
+   "options": [
+    "'ধ'",
+    "'ন'",
+    "'প'",
+    "'ল'"
+   ],
+   "answer": "'ন'",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-179",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "কোডিং-ডিকোডিং",
+   "question": "যদি ABC = ZYX হয়, তবে GIVV = ?",
+   "options": [
+    "TERE",
+    "TEER",
+    "TREE",
+    "FREE"
+   ],
+   "answer": "TREE",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-181",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "রাস্তা সমান করার রোলার সরাবার জন্য সহজ হবে, যদি রোলারকে—",
+   "options": [
+    "ঠেলে নিয়ে যাওয়া হয়",
+    "টেনে নিয়ে যাওয়া হয়",
+    "তুলে নিয়ে যাওয়া হয়",
+    "সমান সহজ হয়"
+   ],
+   "answer": "টেনে নিয়ে যাওয়া হয়",
+   "explanation": "টানার সময় রোলারের কার্যকর ওজন কমে (F sinθ উপরের দিকে)।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-182",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "দশমিক ভগ্নাংশ",
+   "question": ".১ × .০১ × .০০১ = ?",
+   "options": [
+    "১.০০০১",
+    ".১০০০১",
+    ".০০০০১",
+    ".০০০০০১"
+   ],
+   "answer": ".০০০০০১",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-183",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "কোডিং-ডিকোডিং",
+   "question": "যদি চ × G = ৪২ হয় তবে J × ট = ?",
+   "options": [
+    "১২০",
+    "৯২",
+    "১১৫",
+    "১১০"
+   ],
+   "answer": "১১০",
+   "explanation": "বইয়ের উত্তর 'Note': চ বাংলা ব্যঞ্জনবর্ণের ৬ষ্ঠ, G ইংরেজির ৭ম ⇒ ৬ × ৭ = ৪২; J (১০) × ট (১১) = ১১০। প্রশ্নের সংখ্যা ছাপায় অস্পষ্ট — যাচাই করুন।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs40-185",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "সংখ্যা ধারা",
+   "question": "(1, A), (3, C), (5, E), ? — প্রশ্নবোধক স্থানে কোনটি বসবে? (বইয়ে ঘরের ভেতরে উপরে সংখ্যা, নিচে বর্ণ)",
+   "options": [
+    "9, I",
+    "7, G",
+    "11, K",
+    "10, P"
+   ],
+   "answer": "7, G",
+   "explanation": "সংখ্যা +২; বর্ণ সংখ্যার অবস্থান অনুযায়ী।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-187",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "কোন শব্দগুচ্ছ শুদ্ধ?",
+   "options": [
+    "আয়ত্তাধীন, অহোরাত্রি, অদ্যপি",
+    "গড্ডালিকা, চিন্ময়, কল্যান",
+    "গৃহস্ত, গণনা, ইদানিং",
+    "আবশ্যক, মিথস্ক্রিয়া, গীতালি"
+   ],
+   "answer": "আবশ্যক, মিথস্ক্রিয়া, গীতালি",
+   "explanation": "শুদ্ধ: আয়ত্ত/অধীন, অহোরাত্র, অদ্যাপি, গড্ডলিকা, কল্যাণ, গৃহস্থ, ইদানীং।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-188",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "গাণিতিক যুক্তি",
+   "question": "ভারসাম্য রক্ষা করতে নির্দেশিত স্থানে কত কেজি রাখতে হবে? (বাম দিকে ভারকেন্দ্র থেকে ৭ মিটার দূরে ১০০ কেজি; ডান দিকে ৫ মিটার দূরে ?)",
+   "options": [
+    "১২০",
+    "১৪০",
+    "১৬০",
+    "৮০"
+   ],
+   "answer": "১৪০",
+   "explanation": "১০০ × ৭ = x × ৫ ⇒ x = ১৪০।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-189",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "দিক নির্ণয়",
+   "question": "একজন ব্যক্তি ভ্রমণে ৪ মাইল উত্তরে, ১২ মাইল পূর্বে, তারপর আবার ১২ মাইল উত্তরে যায়। সে শুরুর স্থান থেকে কত মাইল দূরে?",
+   "options": [
+    "১৭",
+    "২৮",
+    "২১",
+    "২০"
+   ],
+   "answer": "২০",
+   "explanation": "√(১২² + ১৬²) = ২০।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-190",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "ঢাকা থেকে হংকং হয়ে প্লেন নিউইয়র্ক যাওয়ার সময় দিনের সময় কালকে অপেক্ষাকৃত ছোট মনে হয়, কেন?",
+   "options": [
+    "পৃথিবী পশ্চিম দিকে ঘুরছে বলে",
+    "পৃথিবী সূর্যের চারদিকে ঘুরছে বলে",
+    "এক্ষেত্রে এসব ঘূর্ণনের কোন প্রভাব নেই",
+    "অন্য কোন কারণ আছে"
+   ],
+   "answer": "পৃথিবী সূর্যের চারদিকে ঘুরছে বলে",
+   "explanation": "বইয়ের উত্তর 'খ'। আসলে কারণ পৃথিবীর আহ্নিক গতি (পশ্চিম থেকে পূর্বে আবর্তন) — পূর্বমুখী যাত্রায় দিন ছোট লাগে; বার্ষিক গতি (খ) নয়। যাচাই করুন।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs40-191",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "বাংলাদেশে 'নব-নৈতিকতা'র প্রবর্তক হলেন—",
+   "options": [
+    "মোহাম্মদ বরকতুল্লা",
+    "জি. সি. দেব",
+    "আরজ আলী মাতুব্বর",
+    "আবদুল মতীন"
+   ],
+   "answer": "আরজ আলী মাতুব্বর",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-192",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "'আমরা যে সমাজেই বসবাস করি না কেন, আমরা সকলেই ভালো নাগরিক হওয়ার প্রত্যাশা করি'। এটি—",
+   "options": [
+    "নৈতিক অনুশাসন",
+    "রাজনৈতিক ও সামাজিক অনুশাসন",
+    "আইনের শাসন",
+    "আইনের অধ্যাদেশ"
+   ],
+   "answer": "নৈতিক অনুশাসন",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-193",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "সভ্য সমাজের মানদণ্ড হলো—",
+   "options": [
+    "গণতন্ত্র",
+    "বিচার ব্যবস্থা",
+    "সংবিধান",
+    "আইনের শাসন"
+   ],
+   "answer": "আইনের শাসন",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-194",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নাগরিক অধিকার",
+   "question": "'বিপরীত বৈষম্য'-এর নীতিটি প্রয়োগ করা হয়—",
+   "options": [
+    "নারীদের ক্ষেত্রে",
+    "সংখ্যালঘুদের ক্ষেত্রে",
+    "প্রতিবন্ধীদের ক্ষেত্রে",
+    "পিছিয়ে পড়া জনগোষ্ঠীর ক্ষেত্রে"
+   ],
+   "answer": "সংখ্যালঘুদের ক্ষেত্রে",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-195",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "মূল্যবোধ",
+   "question": "মূল্যবোধ হলো—",
+   "options": [
+    "মানুষের সঙ্গে মানুষের পারস্পরিক সম্পর্ক নির্ধারণ",
+    "মানুষের আচরণ পরিচালনাকারী নীতি ও মানদণ্ড",
+    "সমাজজীবনে মানুষের সুখী হওয়ার প্রয়োজনীয় উপাদান",
+    "মানুষের প্রাতিষ্ঠানিক কার্যাবলীর দিক নির্দেশনা"
+   ],
+   "answer": "মানুষের আচরণ পরিচালনাকারী নীতি ও মানদণ্ড",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-196",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "জাতিসংঘের অভিমত অনুসারে সুশাসনের লক্ষ্য ও উদ্দেশ্য হলো—",
+   "options": [
+    "দারিদ্র বিমোচন",
+    "মৌলিক অধিকার রক্ষা",
+    "মৌলিক স্বাধীনতার উন্নয়ন",
+    "নারীদের উন্নয়ন ও সুরক্ষা"
+   ],
+   "answer": "মৌলিক স্বাধীনতার উন্নয়ন",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-197",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "সুশাসন প্রতিষ্ঠায় নাগরিকের কর্তব্য হলো —",
+   "options": [
+    "সরকার পরিচালনায় সাহায্য করা",
+    "নিজের অধিকার ভোগ করা",
+    "সৎভাবে ব্যবসা-বাণিজ্য করা",
+    "নিয়মিত কর প্রদান করা"
+   ],
+   "answer": "সরকার পরিচালনায় সাহায্য করা",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-198",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "মূল্যবোধ",
+   "question": "মূল্যবোধের চালিকা শক্তি হলো—",
+   "options": [
+    "উন্নয়ন",
+    "গণতন্ত্র",
+    "সংস্কৃতি",
+    "সুশাসন"
+   ],
+   "answer": "সংস্কৃতি",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-199",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "অর্থনৈতিক ক্ষেত্রে সুশাসন প্রতিষ্ঠিত হলে —",
+   "options": [
+    "দুর্নীতি দূর হয়",
+    "বিনিয়োগ বৃদ্ধি পায়",
+    "আইনের শাসন",
+    "প্রতিষ্ঠিত হয়"
+   ],
+   "answer": "বিনিয়োগ বৃদ্ধি পায়",
+   "explanation": "",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs40-200",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নাগরিক অধিকার",
+   "question": "তথ্য পাওয়া মানুষের কী ধরনের অধিকার?",
+   "options": [
+    "রাজনৈতিক",
+    "অর্থনৈতিক",
+    "মৌলিক",
+    "সামাজিক"
+   ],
+   "answer": "মৌলিক",
+   "explanation": "সংবিধানের ৩৯ অনুচ্ছেদ: চিন্তা, বিবেক ও বাক-স্বাধীনতা।",
+   "source": "৪০তম বিসিএস",
+   "bcs": 40,
+   "answerSource": "৪০তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  }
+ ]
+}
