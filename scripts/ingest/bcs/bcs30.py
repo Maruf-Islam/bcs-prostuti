@@ -31,4 +31,30 @@ Q = [
  (17, BN, RT, "রবীন্দ্রনাথের 'সোনার তরী' কবিতা কোন্‌ ছন্দে রচিত?", ["স্বরবৃত্ত", "অক্ষরবৃত্ত", "মন্দাক্রান্তা", "মাত্রাবৃত্ত"], "ঘ", ""),
  (18, BN, "প্রত্যয়", "'সাহচর্য' শব্দের শুদ্ধ গঠন কোন্‌টি?", ["সহ + চর + র্য", "সহচর + ৎ ফলা", "সহচর + য", "কোনটিই নয়"], "গ", ""),
 ]
-# RESUME: Q20 onward — next page to read: 167
+LOW[31] = (E, "Sentence Correction", "One of the four sentences given is grammatically wrong. That alternative is your answer :—", ["He has no desire for fame.", "I intend going to Rajshahi.", "He is too miserly to part with his money.", "He has invited me for dinnner."], "খ", "",
+           "বইয়ের উত্তর 'Note': intend-এর পর infinitive (I intend to go) — তাই 'খ'। তবে 'invited me for dinner' (হবে to dinner, বানানও 'dinnner' ছাপা) নিয়েও প্রশ্ন আছে। যাচাই করুন।")
+Q += [
+ (20, BN, PP, "'পূর্বাশা' পত্রিকার সম্পাদক ছিলেন—", ["মুন্সী মেহেরুল্লা", "সঞ্জয় ভট্টাচার্য", "কামিনী রায়", "মোজাম্মেল হক"], "খ", ""),
+ (21, E, "Synonym", "Choose the one that best expresses the meaning of the given word : IMPROVEMENT", ["Promotion", "Advancement", "Betterment", "Preference"], "গ", ""),
+ (22, E, "Synonym", "Choose the one that best expresses the meaning of the given word : AMICABLE", ["Interesting", "Loving", "Affectionate", "Friendly"], "ঘ", ""),
+ (23, E, "Antonym", "Choose the word opposite in meaning to the given word : LIABILITY", ["Treasure", "Debt", "Assets", "Property"], "গ", ""),
+ (24, E, "Antonym", "Choose the word opposite in meaning to the given word : HATE", ["Admire", "Abhor", "Concern", "Loathe"], "ক", ""),
+ (25, E, "Substitution", "Choose the one which can be substituted for the given words : A song embodying religious and sacred emotions —", ["Lyric", "Ode", "Hymn", "Ballad"], "গ", ""),
+ (26, E, "Substitution", "Choose the one which can be substituted for the given words : Time after twilight and before night —", ["Evening", "Dawn", "Dusk", "Eclipse"], "গ", ""),
+ (27, E, "Vocabulary", "Parliamentary democracy demands discipline and — to the rules.", ["adherence", "respectful", "knowledge", "awareness"], "ক", ""),
+ (28, E, "Vocabulary", "Reason is the highest faculty — on human by their creator.", ["entrusted", "endowed", "bestowed", "conferred"], "গ", ""),
+ (29, E, "Right Form of Verb", "Rishan walks as if he — lame.", ["is", "had been", "has", "were"], "ঘ", ""),
+ (30, E, "Sentence Correction", "One of the four sentences given is grammatically wrong. That alternative is your answer :—", ["Neither you nor I am in a sound position.", "Laziness is detrimental for success.", "He begged the favour of my granting him leave.", "Your action is not in conformity with the law."], "খ", "", "বইয়ের নোট: detrimental to success।"),
+ (32, E, "Idioms & Phrases", "To keep one's head —", ["to save oneself", "to be self respectful", "to keep calm", "None of these"], "গ", ""),
+ (33, E, "Idioms & Phrases", "To put the cart before the horse —", ["to offer a person what he cannot eat", "to force a person to do something", "to raise obstacle", "to reverse the natural order of things"], "ঘ", ""),
+ (34, E, "Idioms & Phrases", "To read between the lines —", ["to concentrate", "to suspect", "to read carefully", "to grasp the hidden meaning"], "ঘ", ""),
+ (35, E, "Voice Change", "Select the one which best expresses the same sentence in Passive voice : I know him.", ["He is known by me.", "He was known to me.", "He has been known by me.", "He is known to me."], "ঘ", ""),
+ (36, E, "Voice Change", "Select the one which best expresses the same sentence in Active voice : A lion may be helped even by a little mouse.", ["A little mouse may even help a lion.", "Even a little mouse may help a lion.", "A little mouse can even help a lion.", "Even a little mouse ought to help a lion."], "খ", ""),
+ (37, E, "Correct Spelling", "Choose the correctly spelt word :—", ["Liesure", "Leisure", "Leasure", "Lesiure"], "খ", ""),
+ (38, E, "Correct Spelling", "Choose the correctly spelt word :—", ["Superceed", "Superseed", "Supercede", "Supersede"], "ঘ", ""),
+ (39, E, "Idioms & Phrases", "The horror movie scared them out of their—", ["wits", "seats", "lives", "funds"], "ক", ""),
+ (40, E, "Substitution", "The people who carry a coffin at a funeral are called —", ["undertakers", "supporters", "pallbearers", "mourners"], "গ", ""),
+ (41, B, "মধ্যযুগের বাংলা", "বখতিয়ার খিলজি বাংলা জয় করেন কোন্‌ সালে?", ["১২১২", "১২০০", "১২০৪", "১২১১"], "গ", ""),
+ (42, B, "প্রাচীন জনপদ", "প্রাচীন চন্দ্রদ্বীপের বর্তমান নাম কি?", ["মালদ্বীপ", "সন্দ্বীপ", "হাতিয়া", "বরিশাল"], "ঘ", ""),
+]
+# RESUME: Q43 onward — next page to read: 169
