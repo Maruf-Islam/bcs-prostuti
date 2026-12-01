@@ -73,4 +73,25 @@ Q += [
  (55, E, "Voice Change", "Identify the correct passive form of 'He is going to open a shop.'", ["He is being gone to open a shop", "A shop is being gone opened by him", "A shop will be opened by him", "A shop is going to be opened by him"], "ঘ", ""),
  (56, E, "Synonym", "Identify the correct synonym for the word 'Magnanimous.'", ["generous", "unkind", "revengeful", "friendly"], "ক", ""),
 ]
-# RESUME: Q57 onward — next page to read: 215
+Q += [
+ (57, E, "Group Verbs", "Fill in the blank with the correct phrase : — your shoes before entering the mosque.", ["put out", "put off", "put away", "put on"], "খ", ""),
+ (58, E, "Conditional Sentence", "Fill in the blank with the correct phrase : He — arrested if he had tried to leave the country.", ["would", "could be", "would have been", "must be"], "গ", ""),
+ (59, E, "Vocabulary", "Choose the right word to fill the blank : Two of the children have to sleep in one bed, but the other three have — ones.", ["different", "separate", "complete", "lonely"], "খ", ""),
+ (60, E, "Vocabulary", "Choose the right word to fill the blank : The Democratic party's candidate —defeat in the small hours of the morning.", ["consented", "agreed", "accepted", "granted"], "গ", ""),
+ (61, E, "Vocabulary", "The proper function of the press is surely to ... the man in the street with facts.", ["equip", "deliver", "proffer", "provide"], "ঘ", ""),
+ (62, E, "Adverb", "Choose the right word to fill the blank : Since his retirement, Mr. Chowdhury, who was a teacher, — has written four novels.", ["usually", "presently", "already", "formerly"], "ঘ", ""),
+ (63, E, "Appropriate Prepositions", "Choose the right word to fill the blank : I should appreciate it if you could complete this work — Thursday.", ["till", "untill", "upto", "by"], "ঘ", ""),
+ (64, E, "Vocabulary", "Choose the right word to fill the blank : It will be your task to make sure the — of traffic is maintained without interruption.", ["circulation", "flow", "current", "procession"], "খ", ""),
+ (65, E, "Vocabulary", "'Paediatric' relates to the treatment of :", ["Adults", "Children", "Women", "Old people"], "খ", ""),
+ (66, E, "Vocabulary", "The word 'ecological' is related to —:", ["Demography", "Pollution", "Atmosphere", "Environment"], "ঘ", ""),
+ (67, E, "Correct Spelling", "The correct spelling is —:", ["Humorious", "Humorous", "Humourius", "Humurious"], "খ", ""),
+ (68, E, "Vocabulary", "A 'pilgrim' is a person who undertakes a journey to a—", ["Mosque", "A new country", "Holy place", "Bazar"], "গ", ""),
+ (69, E, "Substitution", "A person who writes about his own life writes —", ["A biography", "A diary", "A chronicle", "An autobiography"], "ঘ", ""),
+ (70, E, "Idioms & Phrases", "What is the meaning of 'White Elephant'?", ["An elephant of white colour", "A hoarder", "A black marketer", "A very costly or troublesome possession"], "ঘ", ""),
+ (71, E, "Vocabulary", "If we want concrete proof, we are looking for—.", ["Building material", "Something to cover a path", "Clear evidence", "A cement Mixer"], "গ", ""),
+ (72, E, "Group Verbs", "The lights have been blown — by the strong wind.", ["Out", "Away", "Up", "Off"], "ক", ""),
+ (73, E, "Tense", "As the sun—, I decided to go out.", ["Has shone", "Shine", "Shines", "Was shining"], "ঘ", ""),
+ (74, E, "Idioms & Phrases", "Maiden speech means —.", ["Late speech", "Early speech", "Final speech", "First speech"], "ঘ", ""),
+ (75, E, "Idioms & Phrases", "'Out and out' means—.", ["Not at all", "Brave", "Thoroughly", "Whole heatedly"], "গ", ""),
+]
+# RESUME: Q76 onward — next page to read: 216 (right col bottom) / 217
