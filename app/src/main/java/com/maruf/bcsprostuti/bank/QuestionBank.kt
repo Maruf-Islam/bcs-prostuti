@@ -107,6 +107,17 @@ class BankViewModel(
         viewModelScope.launch(Dispatchers.IO) { c.corrections.set(q.id, answer) }
     }
 
+    /** Full edit of a doubtful question (wrong word, no / two right options). */
+    fun edit(q: Question, question: String, options: List<String>, answer: String) {
+        _ui.value = _ui.value.let { u ->
+            u.copy(
+                questions = u.questions.map { if (it.id == q.id) it.copy(question = question, options = options, answer = answer, confidence = "high") else it },
+                corrected = u.corrected + q.id,
+            )
+        }
+        viewModelScope.launch(Dispatchers.IO) { c.corrections.edit(q.id, question, options, answer) }
+    }
+
     /** Tapped an option: wrong answers go to the mistake bank, like in a quiz. */
     fun answer(q: Question, chosen: String, right: Boolean) {
         tally.value = tally.value.let { (r, w) -> if (right) (r + 1) to w else r to (w + 1) }
@@ -218,6 +229,7 @@ fun BankScreen(
                     needsCorrection = q.confidence == "low",
                     corrected = q.id in ui.corrected,
                     onCorrect = { vm.correct(q, it) },
+                    onEdit = { nq, no, na -> vm.edit(q, nq, no, na) },
                     onAnswer = { chosen, right -> vm.answer(q, chosen, right) },
                 )
             }

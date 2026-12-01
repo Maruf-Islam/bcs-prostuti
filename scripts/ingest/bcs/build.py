@@ -31,9 +31,14 @@ def main(modname):
     uc_path = os.path.join(ROOT, "scripts/ingest/user_corrections.json")
     uc = json.load(open(uc_path)) if os.path.exists(uc_path) else {}
     for q in out:
-        a = uc.get(q["id"])
-        if a and a in q["options"]:
-            q["answer"], q["confidence"] = a, "high"
+        fix = uc.get(q["id"])
+        if not fix:
+            continue
+        fix = {"answer": fix} if isinstance(fix, str) else fix
+        opts = fix.get("options") or q["options"]
+        if fix["answer"] in opts:
+            q["question"] = fix.get("question") or q["question"]
+            q["options"], q["answer"], q["confidence"] = opts, fix["answer"], "high"
             q["explanation"] = (q["explanation"] + " (উত্তর অ্যাপে যাচাই করে সংশোধিত)").strip()
     os.makedirs(os.path.join(ROOT, "content/questions/bcs"), exist_ok=True)
     path = os.path.join(ROOT, f"content/questions/bcs/{modname}.json")

@@ -18,9 +18,17 @@ def load_store():
     return json.load(open(STORE, encoding="utf-8")) if os.path.exists(STORE) else {}
 
 
-def apply(q, ans):
-    if ans not in q.get("options", []):
+def apply(q, fix):
+    """fix = answer text (old format) or {answer, question?, options?}."""
+    if isinstance(fix, str):
+        fix = {"answer": fix}
+    opts = fix.get("options") or q.get("options", [])
+    ans = fix["answer"]
+    if opts and ans not in opts:
         return False
+    if fix.get("question"):
+        q["question"] = fix["question"]
+    q["options"] = opts
     q["answer"] = ans
     q["confidence"] = "high"
     if NOTE not in q.get("explanation", ""):
@@ -31,7 +39,7 @@ def apply(q, ans):
 def main(backup):
     b = json.load(open(backup, encoding="utf-8"))
     kv = {e["key"]: e["value"] for e in b.get("kv", [])}
-    got = {k: v["answer"] for k, v in json.loads(kv.get("corrections", "{}")).items()}
+    got = {k: {x: v[x] for x in ("answer", "question", "options") if v.get(x)} for k, v in json.loads(kv.get("corrections", "{}")).items()}
     store = load_store(); store.update(got)
     json.dump(store, open(STORE, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
     done = 0

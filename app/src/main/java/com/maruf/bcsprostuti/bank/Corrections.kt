@@ -11,9 +11,12 @@ import kotlinx.serialization.builtins.serializer
 import kotlinx.serialization.json.Json
 import java.time.Instant
 
-/** The user's verified answer for a doubtful (low-confidence) question. */
+/**
+ * The user's fix for a doubtful (low-confidence) question: the right answer, and optionally a corrected question text
+ * and options (when the book printed a wrong word, two right answers or none).
+ */
 @Serializable
-data class Correction(val answer: String, val at: String = "")
+data class Correction(val answer: String, val at: String = "", val question: String? = null, val options: List<String>? = null)
 
 /**
  * "সংশোধন প্রয়োজন": the user picks the right answer for a doubtful question. Stored in kv["corrections"]
@@ -30,19 +33,40 @@ class Corrections(private val kv: KvDao, private val content: ContentDao) {
     suspend fun all(): Map<String, Correction> = decode(kv.get(KEY)?.value)
     fun observe(): Flow<Map<String, Correction>> = kv.observe(KEY).map { decode(it?.value) }
 
+    /** Only the answer (question/options unchanged, or keep an earlier text edit). */
     suspend fun set(questionId: String, answer: String) {
-        kv.put(KvEntry(KEY, json.encodeToString(ser, all() + (questionId to Correction(answer, Instant.now().toString())))))
-        content.correctAnswer(questionId, answer)
+        val old = all()[questionId]
+        save(questionId, Correction(answer, Instant.now().toString(), old?.question, old?.options))
     }
 
-    /** After an import: put the user's answers back into the (possibly overwritten) rows. */
+    /** Full edit: question text, options and answer (answer must be one of the options). */
+    suspend fun edit(questionId: String, question: String, options: List<String>, answer: String) =
+        save(questionId, Correction(answer, Instant.now().toString(), question, options))
+
+    private suspend fun save(id: String, c: Correction) {
+        kv.put(KvEntry(KEY, json.encodeToString(ser, all() + (id to c))))
+        apply(id, c)
+    }
+
+    private suspend fun apply(id: String, c: Correction) {
+        val q = content.questionsByIds(listOf(id)).firstOrNull() ?: return
+        content.upsertQuestions(listOf(fixed(q, c)))
+    }
+
+    /** After an import: put the user's fixes back into the (possibly overwritten) rows. */
     suspend fun applyTo(ids: Collection<String>) {
         val all = all()
         if (all.isEmpty()) return
-        for (id in ids) all[id]?.let { content.correctAnswer(id, it.answer) }
+        for (id in ids) all[id]?.let { apply(id, it) }
     }
 
-    companion object {
+    companion object Fix {
+        fun fixed(q: com.maruf.bcsprostuti.data.Question, c: Correction): com.maruf.bcsprostuti.data.Question {
+            val opts = c.options?.takeIf { it.size >= 2 } ?: q.options
+            val ans = if (c.answer in opts || opts.isEmpty()) c.answer else q.answer
+            return q.copy(question = c.question?.takeIf { it.isNotBlank() } ?: q.question, options = opts, answer = ans, confidence = "high")
+        }
         const val KEY = "corrections"
     }
+
 }

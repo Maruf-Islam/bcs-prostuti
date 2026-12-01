@@ -102,8 +102,9 @@ is absolute, day = `cursor % 112`, and from round 2 the subtitle says "রাউ
   options are buttons — a tap shows right/wrong, the correct option and the explanation. Taps go through
   `ExamRepository.recordTap` (same rules as a quiz: wrong → mistake bank; a mistake answered → SRS step).
 - **সংশোধন প্রয়োজন** (`bank/Corrections.kt`): low-confidence questions show an orange banner (book's answer + doubt
-  note); tapping an option saves it as the answer: kv["corrections"] {id: {answer, at}} + `ContentDao.correctAnswer`
-  (answer, confidence 'high' → joins quizzes). `ContentImporter` re-applies corrections after every question upsert.
+  note); tapping an option saves it as the answer; "প্রশ্ন/অপশন সম্পাদনা" edits question text, options and the
+  right one (no / two right options, misprinted word): kv["corrections"] {id: {answer, at, question?, options?}}
+  → `Corrections.fixed()` rewrites the row (confidence 'high' → joins quizzes). `ContentImporter` re-applies corrections after every question upsert.
   Exam hub button "সংশোধন প্রয়োজন" (`ExamFilter.FIX`) lists them. Fold into content: `scripts/apply_corrections.py`.
 - **Quotes** (`quotes/`): kv `quotes`; a random one on the start splash.
 
@@ -231,6 +232,8 @@ Every content JSON is an envelope: `{"schema":"bcs-content/1","pack":"<name>", <
   option). The app shows them underlined + coloured (`ui/components/Mcq.kt → MarkedText`); `Srs.normKey` ignores
   the tags. Expert PDF: `.venv-ingest/bin/python scripts/ingest/expert_underlines.py` (PyMuPDF venv, gitignored;
   detector `scripts/ingest/underlines.py`, idempotent). Transcribed scans: write the tags by hand.
+- Question-bank transcription: questions with no correct option, two answers, misprints or watermark-hidden options are
+  imported as LOW (with a note) for the user to fix in the app; only figure-dependent questions are skipped.
 - `sample: true` = seed content (not from a book); ignored once real items exist for that topic/list.
 - `config.json` (`bcs-config/1`): raise `"version"` when changing it. Subject ids: bangla, english, bangladesh,
   international, geography, science, ict, math, mental, ethics.

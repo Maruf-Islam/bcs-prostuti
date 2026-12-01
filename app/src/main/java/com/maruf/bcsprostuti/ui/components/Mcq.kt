@@ -2,6 +2,7 @@ package com.maruf.bcsprostuti.ui.components
 
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -90,8 +91,14 @@ fun McqCard(
     /** Already verified by the user. */
     corrected: Boolean = false,
     onCorrect: ((answer: String) -> Unit)? = null,
+    /** Full manual fix: corrected question text, options and the right option. */
+    onEdit: ((question: String, options: List<String>, answer: String) -> Unit)? = null,
     onAnswer: ((chosen: String, right: Boolean) -> Unit)? = null,
 ) {
+    var editDialog by rememberSaveable(question) { mutableStateOf(false) }
+    if (editDialog && onEdit != null) {
+        EditMcqDialog(question, options, answer, onDismiss = { editDialog = false }) { q, o, a -> editDialog = false; onEdit(q, o, a) }
+    }
     val colors = BcsTheme.colors
     var chosen by rememberSaveable(question) { mutableStateOf<String?>(null) }
     var shown by rememberSaveable(question) { mutableStateOf(false) }
@@ -106,7 +113,7 @@ fun McqCard(
                     Text(if (editing) "উত্তর বদলান" else "সংশোধন প্রয়োজন", style = MaterialTheme.typography.titleSmall, color = colors.orange)
                     MarkedText("বইয়ের/বর্তমান উত্তর: $answer", MaterialTheme.typography.bodySmall)
                     if (explanation.isNotBlank()) MarkedText(explanation, MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    Text("যাচাই করে সঠিক অপশনে চাপ দিন — সেটিই উত্তর হিসেবে সংরক্ষিত হবে।", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text("যাচাই করে সঠিক অপশনে চাপ দিন — সেটিই উত্তর হিসেবে সংরক্ষিত হবে। কোনো অপশন সঠিক না হলে, দুটি সঠিক হলে বা প্রশ্নে ভুল শব্দ থাকলে 'প্রশ্ন/অপশন সম্পাদনা'।", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
         }
@@ -153,7 +160,10 @@ fun McqCard(
             }
         }
         if (fixMode) {
-            if (editing) TextButton(onClick = { editing = false }, modifier = Modifier.align(Alignment.End)) { Text("বাতিল") }
+            Row(Modifier.align(Alignment.End)) {
+                if (onEdit != null) TextButton(onClick = { editDialog = true }) { Text("প্রশ্ন/অপশন সম্পাদনা") }
+                if (editing) TextButton(onClick = { editing = false }) { Text("বাতিল") }
+            }
         } else if (!reveal) {
             TextButton(onClick = { shown = true }, modifier = Modifier.align(Alignment.End)) {
                 Text(if (options.isEmpty()) "উত্তর দেখুন" else "উত্তর না দিয়ে দেখুন")
@@ -182,3 +192,45 @@ fun McqCard(
         note?.invoke()
     }
 }
+
+/** Edit a doubtful MCQ by hand: question text, options (2–4) and which one is right. */
+@Composable
+private fun EditMcqDialog(
+    question: String,
+    options: List<String>,
+    answer: String,
+    onDismiss: () -> Unit,
+    onSave: (String, List<String>, String) -> Unit,
+) {
+    var q by remember { mutableStateOf(question) }
+    val opts = remember { androidx.compose.runtime.mutableStateListOf(*(options + List((4 - options.size).coerceAtLeast(0)) { "" }).toTypedArray()) }
+    var right by remember { mutableStateOf(options.indexOf(answer).coerceAtLeast(0)) }
+    val clean = opts.map { it.trim() }
+    val ok = q.isNotBlank() && clean[right].isNotBlank() && clean.filter { it.isNotBlank() }.let { it.size >= 2 && it.size == it.distinct().size }
+    androidx.compose.material3.AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text("প্রশ্ন সম্পাদনা") },
+        text = {
+            Column(Modifier.androidx_verticalScroll()) {
+                androidx.compose.material3.OutlinedTextField(q, { q = it }, label = { Text("প্রশ্ন") }, modifier = Modifier.fillMaxWidth())
+                Text("সঠিক অপশনের বাম পাশের বৃত্তে চাপ দিন। <u>…</u> লিখলে সেই অংশ দাগ দেওয়া দেখাবে।", style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 6.dp))
+                opts.forEachIndexed { i, o ->
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        androidx.compose.material3.RadioButton(selected = right == i, onClick = { right = i })
+                        androidx.compose.material3.OutlinedTextField(o, { opts[i] = it }, label = { Text(Srs.LETTERS.getOrElse(i) { "${i + 1}" }) },
+                            modifier = Modifier.weight(1f), singleLine = false)
+                    }
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(enabled = ok, onClick = { onSave(q.trim(), clean.filter { it.isNotBlank() }, clean[right]) }) { Text("সংরক্ষণ") }
+        },
+        dismissButton = { TextButton(onClick = onDismiss) { Text("বাতিল") } },
+    )
+}
+
+@Composable
+private fun Modifier.androidx_verticalScroll(): Modifier =
+    this.then(Modifier.verticalScroll(androidx.compose.foundation.rememberScrollState()))
