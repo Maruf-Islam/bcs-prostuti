@@ -232,6 +232,16 @@ Every content JSON is an envelope: `{"schema":"bcs-content/1","pack":"<name>", <
   option). The app shows them underlined + coloured (`ui/components/Mcq.kt → MarkedText`); `Srs.normKey` ignores
   the tags. Expert PDF: `.venv-ingest/bin/python scripts/ingest/expert_underlines.py` (PyMuPDF venv, gitignored;
   detector `scripts/ingest/underlines.py`, idempotent). Transcribed scans: write the tags by hand.
+- **Repeated questions are stored once** (user rule): `scripts/dedupe.py` (run automatically by `scripts/ingest/*/build.py`;
+  `test.sh`/`build.sh`/`update.sh`/`push-content.sh` refuse to go on while duplicates exist) keeps one copy of every
+  question with the same text + option set, joins all its exams into `source` with " · " ("৪৪তম বিসিএস · ৩৮তম বিসিএস"),
+  keeps the longest explanation, and marks it low if the books' answers differ. Removed copies are kept in full in
+  `content/questions/merged.json` (`"mergedQuestions":[{id, into, …question}]`, so re-running after a rebuild is stable);
+  the app deletes those ids and moves a user's correction to `into`. `bank/Sources` + `ExamFilter` match every part of
+  `source` (exam buttons, BCS-number chips, custom exam). Primary copy: bcs > petrobangla > bcic > ovizatri > expert.
+- Petrobangla (Eminent জব সলিউশন): `scripts/ingest/petro/<module>.py` → `petro/build.py` → `content/questions/petrobangla/`.
+  Options A–E (5th "কোনোটিই নয়" allowed), `bcs` null, `source` starts with "পেট্রোবাংলা: ", **every question needs an
+  explanation** (user wants it after every tap); accounting/engineering (post-specific) questions are skipped.
 - Question-bank transcription: questions with no correct option, two answers, misprints or watermark-hidden options are
   imported as LOW (with a note) for the user to fix in the app; only figure-dependent questions are skipped.
 - `sample: true` = seed content (not from a book); ignored once real items exist for that topic/list.

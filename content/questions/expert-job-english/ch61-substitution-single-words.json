@@ -21,24 +21,6 @@
    "bcs": 26
   },
   {
-   "id": "expert-ch61-0990-05",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "A person who believes that laws and governments are not necessary is known as- ( যে ব্যক্তি আইন ও সরকারের প্রয়োজন নেই বলে বিশ্বাস করে সে একজন নৈরাজ্যবাদী হিসেবে পরিচিত )",
-   "options": [
-    "a militant",
-    "an anarchist",
-    "a terrorist",
-    "an extremist"
-   ],
-   "answer": "an anarchist",
-   "explanation": "",
-   "source": "৩৯তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮২",
-   "confidence": "high",
-   "bcs": 39
-  },
-  {
    "id": "expert-ch61-0990-06",
    "subject": "English Language & Literature",
    "topic": "Substitution",
@@ -75,41 +57,6 @@
    "bcs": 37
   },
   {
-   "id": "expert-ch61-0990-08",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "If a person cannot stop taking drugs, he or she is ------.",
-   "options": [
-    "attached to them",
-    "committed to them",
-    "addicted to them",
-    "devoted to them"
-   ],
-   "answer": "addicted to them",
-   "explanation": "",
-   "source": "৩৩তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮২",
-   "confidence": "high",
-   "bcs": 33
-  },
-  {
-   "id": "expert-ch61-0990-09",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "Geriatrics is the branch of medicine concerned with the diseases and care of-",
-   "options": [
-    "newly-weds",
-    "old women",
-    "newborn babies",
-    "old people"
-   ],
-   "answer": "old people",
-   "explanation": "",
-   "source": "৩৯তম বিসিএস (বিশেষ)",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮২",
-   "confidence": "high"
-  },
-  {
    "id": "expert-ch61-0990-10",
    "subject": "English Language & Literature",
    "topic": "Substitution",
@@ -121,7 +68,7 @@
     "size"
    ],
    "answer": "state",
-   "explanation": "",
+   "explanation": "পরিবেশের একটা অবস্থা হলো জলবায়ু। এরূপ “অবস্থা ” অর্থ প্রদানে সঠিক অর্থযুক্ত শব্দ state উত্তর।",
    "source": "২৫তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮২",
    "confidence": "high",
@@ -162,24 +109,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৩",
    "confidence": "high",
    "bcs": 30
-  },
-  {
-   "id": "expert-ch61-0991-17",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "The word ‘electorate’ means -",
-   "options": [
-    "election office",
-    "a body of voters",
-    "many elections",
-    "candidates"
-   ],
-   "answer": "a body of voters",
-   "explanation": "",
-   "source": "২৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৩",
-   "confidence": "high",
-   "bcs": 28
   },
   {
    "id": "expert-ch61-0991-18",
@@ -247,7 +176,7 @@
     "official"
    ],
    "answer": "natural",
-   "explanation": "",
+   "explanation": "First language বলতে মূলত মায়ের ভাষাকে বুঝায় তাই উত্তর হিসেবে natural না থাকলে main/ important উত্তর করা যাবে।",
    "source": "২৫তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৩",
    "confidence": "high",
@@ -283,7 +212,7 @@
     "short"
    ],
    "answer": "long",
-   "explanation": "Stockings ( লম্বা মোজা ); long socks- মোজা",
+   "explanation": "Stockings ( লম্বা মোজা ); long socks- লম্ব া মোজা Table/ MCQ থেকে কমন ছিলো",
    "source": "২৫তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৩",
    "confidence": "high",
@@ -306,24 +235,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৩",
    "confidence": "high",
    "bcs": 15
-  },
-  {
-   "id": "expert-ch61-0991-27",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "In English grammar, --- deals with formation of sentences.",
-   "options": [
-    "Morphology",
-    "Etymology",
-    "Syntax",
-    "Semantics"
-   ],
-   "answer": "Syntax",
-   "explanation": "",
-   "source": "৩৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৩",
-   "confidence": "high",
-   "bcs": 36
   },
   {
    "id": "expert-ch61-0992-28",
@@ -516,64 +427,11 @@
     "break easily"
    ],
    "answer": "stick together",
-   "explanation": "",
+   "explanation": "যদি কোন কিছুর প্রবণতা হয় আঠালো তবে তা কাজ হলো একসাথে লেগে যাওয়া; Table/ MCQ থেকে কমন ছিলো",
    "source": "২০তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৪",
    "confidence": "high",
    "bcs": 20
-  },
-  {
-   "id": "expert-ch61-0992-40",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "Someone who is capricious is--",
-   "options": [
-    "easily irritated",
-    "wise and willing to cooperate",
-    "exceedingly conceited and arrogant",
-    "know for sudden changes in attitude or behaviour"
-   ],
-   "answer": "know for sudden changes in attitude or behaviour",
-   "explanation": "",
-   "source": "৪০তম বিসিএস - ১৯",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৪",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch61-0992-41",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "Class relations and societal conflict is the key understanding of ---.",
-   "options": [
-    "feminism",
-    "structuralism",
-    "formalism",
-    "Marxism"
-   ],
-   "answer": "Marxism",
-   "explanation": "Marxism হচ্ছে কার্ল মার্কসের দেয়া রাজনৈতিক এবং অর্থনৈতিক মতকবাদসমূহ যেগুলো সমাজে বিভিন্ন শ্রেণীর মধ্যে বিরোধিতা বা দ্বন্দ্বের সৃষ্ট সামাজিক পরিবর্তন ও বিকাশ ব্যাখা করেছে। =======০০====== https://www.facebook.com/expertalim/ Source: এই অধ্যায় আলোচনা সহায়তায় প্রধান উৎসসমূহ: Higher English Grammar- P.K. DE SARKAR; Applied English Grammar & composition-PC Das; Pocket oxford Dictionary (POD); Concise Oxford Dictionary (COD); Cambridge dictionary BCS, Bank ও অন্যান্য পরীক্ষার জন্য এই অধ্যায়টি খুবই খুবই গুরুত্বপূর্ণ। কারণ এখান থেকে প্রশ্ন হয়েই থাকে। অধ্যায়টি যেভাবে সাজানো- Part-01: এই অংশে বিষয় অনুসারে সাজানো (একজাতীয় Part-02: (A-Z) বর্ণ ক্রমানুসারে সাজানো (অন্যান্য সাধারণ Start Part-01: বিষয় অনুসারে সাজানো (একজাতীয় যে সব বিষয়ে আলোচনা আছে সেগুলো একনজরে দেখে নিন, তারপর বিস্তারিত পড়–ন-",
-   "source": "৩৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৪",
-   "confidence": "high",
-   "bcs": 35
-  },
-  {
-   "id": "expert-ch61-0994-02",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "A “pilgrim” is a person who undertakes a journey to a -",
-   "options": [
-    "Holy place",
-    "New country",
-    "Mosque",
-    "Bazar"
-   ],
-   "answer": "Holy place",
-   "explanation": "",
-   "source": "১৬, ২৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৬",
-   "confidence": "high",
-   "bcs": 26
   },
   {
    "id": "expert-ch61-0994-04",
@@ -710,41 +568,6 @@
    "source": "ঢাঃবিঃ অধিভুক্ত ৭ কলেজ (বিজ্ঞান অনুষদ) ১৮-১৯, ATEO-০৫, প্রতিরক্ষা মন্ত্রণালয়ের অধীনে সাইফার অফিসার-০৫, SESIP এর থানা একাডেমিক সুপারভাইজার-১৫, বাংলাদেশ কৃষি ব্যাংক (সুপারভাইজার)-১২, কুঃবিঃ (B) ০৯-১০, রাঃবিঃ (F ১ ) ১২-১৩, বেঃরোঃবিঃ ( D) ১২-১৩",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৭",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch61-0996-19",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "Words inscribed on a tomb is an-",
-   "options": [
-    "epitome",
-    "epithet",
-    "epitaph",
-    "episode"
-   ],
-   "answer": "epitaph",
-   "explanation": "",
-   "source": "Cash Officer (Bangladesh Bank) - ১১, প্রতিরক্ষা মন্ত্রণাঃ অধীন এডমিনিষ্ট্রেশন অফিসার ও পারসোনাল অফিসার-০৬",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৮",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch61-0996-22",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "“A speech full of too many words” is-",
-   "options": [
-    "An unimportant speech",
-    "A big speech",
-    "Maiden speech",
-    "A verbose speech"
-   ],
-   "answer": "A verbose speech",
-   "explanation": "অনেক কথাপূর্ণ বক্তব্যকে বলে A verbose speech. Status/ Work of Person ( বিগত সাল ভিত্তিক - Table 32 Alien/Foreigner বিদেশী One residing in a foreign country 33 Architect স্থপতি One who plans and draws the designs of building 34 Auctioneer নিলামকারী One who sells things at public auction 35 Cartographer মানচিত্রকর One who draws maps 36 Cobbler মুচি One who mends shoes 37 Colleague সহকর্মী One who works in the same place 38 Contemporary সমকালীন One who is living at the same time with another/ /সমসাময়িক Two persons living in the same age. 39 Cosmopolitan বিশ্বপ্রেমিক One who is free from national prejudices or looking upon the whole as his own. 40 Drover পশু ব্যবসায়ী One who deals in cattle 41 Emigrant, প্রবাসী One leaving country to settle in another Expatriate ব্যাখ্যা: A Biography- জীবনী, জীবন ইতিহাস; B History- ইতিহাস; C Manuscript- পান্ডুলিপি; D Autobiography- আত্নজীবনী,আত্নচরিত্ত",
-   "source": "১৪, ৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮৮",
-   "confidence": "high",
-   "bcs": 38
   },
   {
    "id": "expert-ch61-0996-21",
@@ -1734,24 +1557,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch61-1005-101",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "Geriatrics is the branch of medicine concerned with the diseases and care of—",
-   "options": [
-    "newly-weds",
-    "old women",
-    "newborn babies",
-    "old people"
-   ],
-   "answer": "old people",
-   "explanation": "",
-   "source": "৩৯তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৭",
-   "confidence": "high",
-   "bcs": 39
-  },
-  {
    "id": "expert-ch61-1005-103",
    "subject": "English Language & Literature",
    "topic": "Substitution",
@@ -1869,24 +1674,6 @@
    "source": "রাঃবিঃ ০৭-০৮, বিসিআইসি’এর সহ: ব্যবস্থাপক (প্রশাসন)-১১",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৮",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch61-1007-112",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "When we want to mean a government by the richest class we use the term---",
-   "options": [
-    "Oligarchy",
-    "plutocracy",
-    "autocracy",
-    "Aristocracy"
-   ],
-   "answer": "plutocracy",
-   "explanation": "",
-   "source": "৩৯তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৯৯",
-   "confidence": "high",
-   "bcs": 39
   },
   {
    "id": "expert-ch61-1007-113",
@@ -2161,24 +1948,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch61-1009-129",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "The word “omnivorous” means:",
-   "options": [
-    "eating only fruits",
-    "eating all types of food",
-    "eating only meat",
-    "eating grass and plants only"
-   ],
-   "answer": "eating all types of food",
-   "explanation": "",
-   "source": "৩৭তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০১",
-   "confidence": "high",
-   "bcs": 37
-  },
-  {
    "id": "expert-ch61-1009-130",
    "subject": "English Language & Literature",
    "topic": "Substitution",
@@ -2228,42 +1997,6 @@
    "source": "মাধ্যমিক সহকারি শিক্ষক নিয়োগ-০৯",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০১",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch61-1012-143",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "Many islands make up-",
-   "options": [
-    "an isles",
-    "an archipelago",
-    "a peninsula",
-    "a continent"
-   ],
-   "answer": "an archipelago",
-   "explanation": "অনেকগুলো দ্বীপ মিলে ˆতরি হয় দ্বীপপুঞ্জ বা archipelago",
-   "source": "১৪তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৪",
-   "confidence": "high",
-   "bcs": 14
-  },
-  {
-   "id": "expert-ch61-1012-144",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "If a substance is cohesive, it tends to--",
-   "options": [
-    "retain heat",
-    "bend without too much difficulty",
-    "stick together",
-    "break easily"
-   ],
-   "answer": "stick together",
-   "explanation": "যদি কোন কিছুর প্রবণতা হয় আঠালো তবে তা কাজ হলো একসাথে লেগে যাওয়া; Table/ MCQ থেকে কমন ছিলো",
-   "source": "২০তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৪",
-   "confidence": "high",
-   "bcs": 20
   },
   {
    "id": "expert-ch61-1012-140",
@@ -2332,24 +2065,6 @@
    "source": "বিভিন্ন মন্ত্রণালয়ের উপ-সহকারী প্রকৌশলী-১৬, Exim Bank - ১১",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৪",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch61-1013-147",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "Climate is a --- of the environment.",
-   "options": [
-    "state",
-    "situation",
-    "rank",
-    "size"
-   ],
-   "answer": "state",
-   "explanation": "পরিবেশের একটা অবস্থা হলো জলবায়ু। এরূপ “অবস্থা ” অর্থ প্রদানে সঠিক অর্থযুক্ত শব্দ state উত্তর।",
-   "source": "২৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৫",
-   "confidence": "high",
-   "bcs": 25
   },
   {
    "id": "expert-ch61-1013-148",
@@ -2898,24 +2613,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch61-1017-194",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "The word ‘electorate’ means -",
-   "options": [
-    "election office",
-    "a body of voters",
-    "many elections",
-    "candidates"
-   ],
-   "answer": "a body of voters",
-   "explanation": "",
-   "source": "২৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০০৯",
-   "confidence": "high",
-   "bcs": 28
-  },
-  {
    "id": "expert-ch61-1018-199",
    "subject": "English Language & Literature",
    "topic": "Substitution",
@@ -2983,24 +2680,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১০",
    "confidence": "high",
    "bcs": 41
-  },
-  {
-   "id": "expert-ch61-1018-198",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "A fantasy is- ( কল্পনা/কাল্পনিক )",
-   "options": [
-    "a funny film",
-    "a history record",
-    "an imaginary story",
-    "a real-life event"
-   ],
-   "answer": "an imaginary story",
-   "explanation": "",
-   "source": "১৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১০",
-   "confidence": "high",
-   "bcs": 16
   },
   {
    "id": "expert-ch61-1018-202",
@@ -3239,24 +2918,6 @@
    "source": "সরকারি মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক- ১৯, বিভিন্ন মন্ত্রণালয়ের সহকারী মেইনটেন্যান্স ইঞ্জিনিয়ার-২০১৭",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৩",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch61-1021-220",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "The word “Homogenous” means-",
-   "options": [
-    "of the same kind",
-    "of the same place",
-    "of the same race",
-    "of the same density"
-   ],
-   "answer": "of the same kind",
-   "explanation": "",
-   "source": "১৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৩",
-   "confidence": "high",
-   "bcs": 16
   },
   {
    "id": "expert-ch61-1021-222",
@@ -3616,24 +3277,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch61-1025-250",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "First language means the --- language.",
-   "options": [
-    "important",
-    "main",
-    "natural",
-    "official"
-   ],
-   "answer": "natural",
-   "explanation": "First language বলতে মূলত মায়ের ভাষাকে বুঝায় তাই উত্তর হিসেবে natural না থাকলে main/ important উত্তর করা যাবে।",
-   "source": "২৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৭",
-   "confidence": "high",
-   "bcs": 25
-  },
-  {
    "id": "expert-ch61-1025-253",
    "subject": "English Language & Literature",
    "topic": "Substitution",
@@ -3771,24 +3414,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch61-1026-261",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "Class relations and societal conflict is the key understanding of -----.",
-   "options": [
-    "feminism",
-    "structuralism",
-    "formalism",
-    "marxism"
-   ],
-   "answer": "marxism",
-   "explanation": "Marxism হচ্ছে কার্ল মার্কসের দেয়া রাজনৈতিক এবং অর্থনৈতিক মতবাদসমূহ যেগুলো সমাজে বিভিন্ন শ্রেণীর মধ্যে বিরোধিতা বা দ্বন্দ্বের সৃষ্ট সামাজিক পরিবর্তন ও বিকাশ ব্যাখা করেছে।",
-   "source": "৩৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৮",
-   "confidence": "high",
-   "bcs": 35
-  },
-  {
    "id": "expert-ch61-1026-262",
    "subject": "English Language & Literature",
    "topic": "Substitution",
@@ -3908,24 +3533,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch61-1026-266",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "The word “omnivorous” means:",
-   "options": [
-    "eating all types of food",
-    "eating only fruits",
-    "eating only meat",
-    "eating grass and plants"
-   ],
-   "answer": "eating all types of food",
-   "explanation": "",
-   "source": "৩৭তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০১৮",
-   "confidence": "high",
-   "bcs": 37
-  },
-  {
    "id": "expert-ch61-1026-271",
    "subject": "English Language & Literature",
    "topic": "Substitution",
@@ -4028,24 +3635,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch61-1029-279",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "Stockings are --- socks.",
-   "options": [
-    "long",
-    "small",
-    "big",
-    "short"
-   ],
-   "answer": "long",
-   "explanation": "Stockings ( লম্বা মোজা ); long socks- লম্ব া মোজা Table/ MCQ থেকে কমন ছিলো",
-   "source": "২৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২১",
-   "confidence": "high",
-   "bcs": 25
-  },
-  {
    "id": "expert-ch61-1029-277",
    "subject": "English Language & Literature",
    "topic": "Substitution",
@@ -4095,24 +3684,6 @@
    "source": "IFIC Bank Ltd. (MTO) – ১৩, কারিগারি শিক্ষা অধিদপ্তরে ইনস্ট্রাক্টর-০৫",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২২",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch61-1030-282",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "‘Razzmatazz’ means--",
-   "options": [
-    "A musical instrument",
-    "A well-planned programmer",
-    "A noisy activity",
-    "A musical drama"
-   ],
-   "answer": "A noisy activity",
-   "explanation": "",
-   "source": "১৭তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২২",
-   "confidence": "high",
-   "bcs": 17
   },
   {
    "id": "expert-ch61-1030-283",
@@ -4201,24 +3772,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch61-1030-289",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "In English grammar, --- deals with formation of sentences.",
-   "options": [
-    "Morphology",
-    "Etymology",
-    "Syntax",
-    "Semantics"
-   ],
-   "answer": "Syntax",
-   "explanation": "",
-   "source": "৩৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২২",
-   "confidence": "high",
-   "bcs": 36
-  },
-  {
    "id": "expert-ch61-1030-290",
    "subject": "English Language & Literature",
    "topic": "Substitution",
@@ -4251,24 +3804,6 @@
    "source": "চঃবিঃ ( D- সকাল) ১৮-১৯, ইঃবিঃ (C) ১১-১২, বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ( D ) ১৫-১৬",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২২",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch61-1031-293",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "“Plebiscite” is a term related to-",
-   "options": [
-    "Medicine",
-    "Politics",
-    "Law",
-    "Technology"
-   ],
-   "answer": "Politics",
-   "explanation": "A Medicine- ঔষুধ; B Politics- রাজনীতি; C Law- আইন; D Technology- প্রযুক্তি;",
-   "source": "১৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৩",
-   "confidence": "high",
-   "bcs": 15
   },
   {
    "id": "expert-ch61-1031-294",
@@ -4592,24 +4127,6 @@
    "source": "জঃবিঃ (B) ০৯-১০ , ঢাঃবিঃ (A) ১৭-১৮",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৫",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch61-1033-320",
-   "subject": "English Language & Literature",
-   "topic": "Substitution",
-   "question": "A man whose wife has died is called-",
-   "options": [
-    "widow",
-    "spinster",
-    "widower",
-    "Bachelor"
-   ],
-   "answer": "widower",
-   "explanation": "",
-   "source": "৪০তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৫",
-   "confidence": "high",
-   "bcs": 40
   },
   {
    "id": "expert-ch61-1034-323",

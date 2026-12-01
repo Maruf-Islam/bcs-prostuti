@@ -33,7 +33,7 @@
    ],
    "answer": "had better get",
    "explanation": "",
-   "source": "১৮তম বিসিএস",
+   "source": "১৮তম বিসিএস · ১৮, ৩২তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৭",
    "confidence": "high",
    "bcs": 18
@@ -55,24 +55,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৭",
    "confidence": "high",
    "bcs": 28
-  },
-  {
-   "id": "expert-ch39-0545-04",
-   "subject": "English Language & Literature",
-   "topic": "Right Form of Verbs",
-   "question": "He gave up --- football when he got married.",
-   "options": [
-    "to play",
-    "of playing",
-    "play",
-    "playing"
-   ],
-   "answer": "playing",
-   "explanation": "",
-   "source": "২৪তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৭",
-   "confidence": "high",
-   "bcs": 24
   },
   {
    "id": "expert-ch39-0545-05",
@@ -104,29 +86,11 @@
     "I forbade him not to go."
    ],
    "answer": "I forbade him from going.",
-   "explanation": "এই প্রশ্নটির উত্তর নিয়ে ভিন্ন ভিন্ন মতামত আছে। চূড়ান্ত সিদ্ধান্ত হলো অর্থগত ও নিয়মানুসারে a/c দুটোই সঠিক। তবে পরীক্ষার হলে হুবহু কমন পড়লে আপনি অপশন C I forbade him to go কে উত্তর করবেন।",
+   "explanation": "এই প্রশ্নটির উত্তর নিয়ে ভিন্ন ভিন্ন মতামত আছে। চূড়ান্ত সিদ্ধান্ত হলো অর্থগত ও নিয়মানুসারে a/c দুটোই সঠিক। তবে পরীক্ষার হলে হুবহু কমন পড়লে আপনি অপশন C I forbade him to go. কে উত্তর করবেন।",
    "source": "১৬তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৭",
    "confidence": "high",
    "bcs": 16
-  },
-  {
-   "id": "expert-ch39-0546-08",
-   "subject": "English Language & Literature",
-   "topic": "Right Form of Verbs",
-   "question": "He advised me --- smoking.",
-   "options": [
-    "giving up",
-    "to give up",
-    "in giving up",
-    "from giving up"
-   ],
-   "answer": "to give up",
-   "explanation": "",
-   "source": "২৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৮",
-   "confidence": "high",
-   "bcs": 25
   },
   {
    "id": "expert-ch39-0546-10",
@@ -163,24 +127,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৮",
    "confidence": "high",
    "bcs": 34
-  },
-  {
-   "id": "expert-ch39-0546-12",
-   "subject": "English Language & Literature",
-   "topic": "Right Form of Verbs",
-   "question": "The speaker failed to make the audience --- to him patiently.",
-   "options": [
-    "to listen",
-    "listen",
-    "listened",
-    "listening"
-   ],
-   "answer": "listen",
-   "explanation": "",
-   "source": "১৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৮",
-   "confidence": "high",
-   "bcs": 15
   },
   {
    "id": "expert-ch39-0546-14",
@@ -232,42 +178,6 @@
    "source": "কুঃবিঃ (B) ১৯-২০",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪০",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch39-0548-03",
-   "subject": "English Language & Literature",
-   "topic": "Right Form of Verbs",
-   "question": "Travelers --- their reservations well in advance if they want to fly during the Eid holidays.",
-   "options": [
-    "had better to get",
-    "had to get better",
-    "had better get",
-    "had better got"
-   ],
-   "answer": "had better get",
-   "explanation": "",
-   "source": "১৮, ৩২তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪০",
-   "confidence": "high",
-   "bcs": 32
-  },
-  {
-   "id": "expert-ch39-0548-04",
-   "subject": "English Language & Literature",
-   "topic": "Right Form of Verbs",
-   "question": "The boy from the village said, “I --- starve than beg. ”",
-   "options": [
-    "better",
-    "rather",
-    "would rather",
-    "would better"
-   ],
-   "answer": "would rather",
-   "explanation": "",
-   "source": "১৩তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪০",
-   "confidence": "high",
-   "bcs": 13
   },
   {
    "id": "expert-ch39-0548-05",
@@ -334,23 +244,6 @@
    "answer": "to have told",
    "explanation": "",
    "source": "চঃবিঃ (E) ০৫-০৬",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪০",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch39-0548-09",
-   "subject": "English Language & Literature",
-   "topic": "Right Form of Verbs",
-   "question": "Everyone should --- the truth .",
-   "options": [
-    "to speak",
-    "speak",
-    "spoken",
-    "speaking"
-   ],
-   "answer": "speak",
-   "explanation": "",
-   "source": "স্বাস্থ্য ও পরি. মন্ত্রণা. নার্সিং সেবা অধিদপ্তরের মিডওয়াইফ -২০১৭",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪০",
    "confidence": "high"
   },
@@ -1411,23 +1304,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch39-0555-88",
-   "subject": "English Language & Literature",
-   "topic": "Right Form of Verbs",
-   "question": "My uncle considered --- his business , when it was running really low.",
-   "options": [
-    "sell",
-    "selling",
-    "to sell",
-    "to be selling"
-   ],
-   "answer": "selling",
-   "explanation": "",
-   "source": "বাখরাবাদ গ্যাস ডিসট্রিবিউশন কোম্পানি লি. (সহকারী ম্যানেজার, জেনারেল) -১৭, বাংলাদেশ টু্যরিজম বোর্ড (হিসাবরক্ষক)-১৭",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৭",
-   "confidence": "high"
-  },
-  {
    "id": "expert-ch39-0555-90",
    "subject": "English Language & Literature",
    "topic": "Right Form of Verbs",
@@ -1494,24 +1370,6 @@
    "source": "বাংলাদেশ জুট মিল করপোরেশনের অফিসার-১৭",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৮",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch39-0556-98",
-   "subject": "English Language & Literature",
-   "topic": "Right Form of Verbs",
-   "question": "I do not mind --- with the cooking but I am not going to washes the dishes.",
-   "options": [
-    "to help",
-    "help",
-    "helping",
-    "for helping"
-   ],
-   "answer": "helping",
-   "explanation": "",
-   "source": "২৪তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৮",
-   "confidence": "high",
-   "bcs": 24
   },
   {
    "id": "expert-ch39-0556-100",
@@ -1922,42 +1780,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch39-0560-136",
-   "subject": "English Language & Literature",
-   "topic": "Right Form of Verbs",
-   "question": "He advised me --- smoking.",
-   "options": [
-    "giving up",
-    "to give up",
-    "in giving up",
-    "from giving up"
-   ],
-   "answer": "to give up",
-   "explanation": "",
-   "source": "২৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫২",
-   "confidence": "high",
-   "bcs": 25
-  },
-  {
-   "id": "expert-ch39-0560-137",
-   "subject": "English Language & Literature",
-   "topic": "Right Form of Verbs",
-   "question": "Choose the correct sentence.",
-   "options": [
-    "I forbade him from going.",
-    "I forbade him going.",
-    "I forbade him to go.",
-    "I forbade him not to go."
-   ],
-   "answer": "I forbade him from going.",
-   "explanation": "এই প্রশ্নটির উত্তর নিয়ে ভিন্ন ভিন্ন মতামত আছে। চূড়ান্ত সিদ্ধান্ত হলো অর্থগত ও নিয়মানুসারে a/c দুটোই সঠিক। তবে পরীক্ষার হলে হুবহু কমন পড়লে আপনি অপশন C I forbade him to go. কে উত্তর করবেন।",
-   "source": "১৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫২",
-   "confidence": "high",
-   "bcs": 16
-  },
-  {
    "id": "expert-ch39-0560-138",
    "subject": "English Language & Literature",
    "topic": "Right Form of Verbs",
@@ -2058,24 +1880,6 @@
    "source": "পরিবার পরিকল্পনা অধি. পরিবার কল্যাণ পরিদর্শিকা-১৮",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৩",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch39-0561-147",
-   "subject": "English Language & Literature",
-   "topic": "Right Form of Verbs",
-   "question": "It is time (do) the work. ( কাজ করার এটাই উপযুক্ত সময় )",
-   "options": [
-    "did",
-    "doing",
-    "does",
-    "to do"
-   ],
-   "answer": "to do",
-   "explanation": "",
-   "source": "১৩তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৩",
-   "confidence": "high",
-   "bcs": 13
   },
   {
    "id": "expert-ch39-0561-148",
@@ -2368,24 +2172,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch39-0563-176",
-   "subject": "English Language & Literature",
-   "topic": "Right Form of Verbs",
-   "question": "Fill in the blank. If I --- a king! ( আমি যদি রাজা হতাম )",
-   "options": [
-    "am",
-    "was",
-    "were",
-    "shall be"
-   ],
-   "answer": "were",
-   "explanation": "",
-   "source": "৩৪তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৫",
-   "confidence": "high",
-   "bcs": 34
-  },
-  {
    "id": "expert-ch39-0563-182",
    "subject": "English Language & Literature",
    "topic": "Right Form of Verbs",
@@ -2469,24 +2255,6 @@
    "source": "পোস্টমাস্টার জেনারেল/পোস্টাল অপরেটর -১৬",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৬",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch39-0564-192",
-   "subject": "English Language & Literature",
-   "topic": "Right Form of Verbs",
-   "question": "The speaker failed to make the audience --- to him patiently.",
-   "options": [
-    "to listen",
-    "listen",
-    "listened",
-    "listening"
-   ],
-   "answer": "listen",
-   "explanation": "",
-   "source": "১৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৬",
-   "confidence": "high",
-   "bcs": 15
   },
   {
    "id": "expert-ch39-0564-188",
@@ -2608,23 +2376,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch39-0565-05",
-   "subject": "English Language & Literature",
-   "topic": "Right Form of Verbs",
-   "question": "I fancy I --- pale. (আমি যদি ফেকাশে/বর্ণহীন হয়ে যেতাম)",
-   "options": [
-    "turn",
-    "would turn",
-    "turned",
-    "were turned"
-   ],
-   "answer": "turned",
-   "explanation": "",
-   "source": "রাজশাহী কৃষি উন্নয়ন ব্যাংক (সুপারভাইজার)-১৫",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৭",
-   "confidence": "high"
-  },
-  {
    "id": "expert-ch39-0565-06",
    "subject": "English Language & Literature",
    "topic": "Right Form of Verbs",
@@ -2655,23 +2406,6 @@
    "answer": "closing",
    "explanation": "",
    "source": "১০ম শিক্ষক নিবন্ধন-১৪, জাঃবিঃ (C ২ ) ১৫-১৬, (C) ১৬-১৭, রাঃবিঃ (E- odd roll) ১২-১৩ near same, N.U.(Arts) ১২-১৩ , ০৬-০৭",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৭",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch39-0565-08",
-   "subject": "English Language & Literature",
-   "topic": "Right Form of Verbs",
-   "question": "“আমি কাজটি করিয়েছি” -কোন অনুবাদটি সঠিক?",
-   "options": [
-    "I did the work.",
-    "I have done the work.",
-    "I got the work done.",
-    "I finished the work."
-   ],
-   "answer": "I got the work done.",
-   "explanation": "",
-   "source": "রাঃ বিঃ (E) বিজোড় ১৫-১৬",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৫৭",
    "confidence": "high"
   },

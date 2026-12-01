@@ -3,24 +3,6 @@
  "pack": "expert-job-english-ch28",
  "questions": [
   {
-   "id": "expert-ch28-0439-01",
-   "subject": "English Language & Literature",
-   "topic": "Phrases",
-   "question": "He worked <u>with all sincerity.</u> The underlined phrase is-",
-   "options": [
-    "a noun phrase",
-    "an adjective phrase",
-    "an infinitive phrase",
-    "an adverbial phrase"
-   ],
-   "answer": "an adverbial phrase",
-   "explanation": "",
-   "source": "৩৭তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩১",
-   "confidence": "high",
-   "bcs": 37
-  },
-  {
    "id": "expert-ch28-0439-02",
    "subject": "English Language & Literature",
    "topic": "Phrases",
@@ -50,10 +32,10 @@
     "a verb phrase"
    ],
    "answer": "a noun phrase",
-   "explanation": "উপরের বাক্যে for the bus মূলত Adverbial Phrase । কিন্তু অপশনে Adverbial Phrase নেই তাই এটিকে Prepositional Phrase বলা যাবে। কারণ Verb এর পরে যেসব Adverbial Phrase, preposition দিয়ে শুরু কিন্তু noun দিয়ে শেষ হয় সেগুলোকে Prepositional Phrase বলা যায়। যেমন: Zarif put the doraemon dills in his toy box. “Please try to think out of the box” We were waiting for the bus. এই বাক্যগুলোতে underlined করা অংশগুলো মূলত Adverbial phrase তবে এদেরকে Prepositional Phrase- ও বলা যাবে। বিশেষ দ্রষ্টব্য: Preposition দিয়ে শুরু আর Preposition দিয়ে শেষ এমন Phrase কেও Prepositional Phrase বলে। যেমন: in front of = সম্মুখে, on account of = জন্যে, ইত্যাদি।",
+   "explanation": "উপরের বাক্যে for the bus মূলত Adverbial Phrase । কিন্তু অপশনে Adverbial Phrase নেই তাই এটিকে Prepositional Phrase বলা যাবে। কারণ Verb এর পরে যেসব Adverbial Phrase, preposition দিয়ে শুরু কিন্তু noun দিয়ে শেষ হয় সেগুলোকে Prepositional Phrase বলা যায়। যেমন: Zarif put the doraemon dills in his toy box. “Please try to think out of the box” We were waiting for the bus. এই বাক্যগুলোতে underlined করা অংশগুলো মূলত Adverbial phrase তবে এদেরকে Prepositional Phrase- ও বলা যাবে। বিশেষ দ্রষ্টব্য: Preposition দিয়ে শুরু আর Preposition দিয়ে শেষ এমন Phrase কেও Prepositional Phrase বলে। যেমন: in front of = সম্মুখে, on account of = জন্যে, ইত্যাদি। — সন্দেহ: বইভেদে উত্তর ভিন্ন: Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩১: 'a noun phrase'; Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৪০: 'a prepositional phrase' — যাচাই করে সঠিক অপশনে চাপ দিন।",
    "source": "২৮তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩১",
-   "confidence": "high",
+   "confidence": "low",
    "bcs": 28
   },
   {
@@ -448,24 +430,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch28-0446-33",
-   "subject": "English Language & Literature",
-   "topic": "Phrases",
-   "question": "He worked <u>with all sincerity.</u> The underlined phrase is-",
-   "options": [
-    "a noun phrase",
-    "an adjective phrase",
-    "an infinitive phrase",
-    "an adverbial phrase"
-   ],
-   "answer": "an adverbial phrase",
-   "explanation": "",
-   "source": "৩৭তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৮",
-   "confidence": "high",
-   "bcs": 37
-  },
-  {
    "id": "expert-ch28-0446-35",
    "subject": "English Language & Literature",
    "topic": "Phrases",
@@ -600,24 +564,6 @@
    "source": "রাঃবিঃ (BSC) ১৩-১৪",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩৯",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch28-0448-43",
-   "subject": "English Language & Literature",
-   "topic": "Phrases",
-   "question": "We were waiting <u>for the bus.</u> The underline part is-",
-   "options": [
-    "a noun phrase",
-    "an infinitive phrase",
-    "a prepositional phrase",
-    "a verb phrase"
-   ],
-   "answer": "a prepositional phrase",
-   "explanation": "",
-   "source": "২৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৪০",
-   "confidence": "high",
-   "bcs": 28
   },
   {
    "id": "expert-ch28-0448-47",

@@ -55,6 +55,22 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
 
+/**
+ * A question that appeared in several exams is stored once (scripts/dedupe.py) with all of them in `source`,
+ * joined by [SEP] ("৪৪তম বিসিএস · ৩৮তম বিসিএস"); each part is matched to an exam body on its own.
+ */
+object Sources {
+    const val SEP = " · "
+    private val BCS_NO = Regex("([০-৯0-9]+)তম বিসিএস")
+
+    fun parts(source: String): List<String> = source.split(SEP).map { it.trim() }.filter { it.isNotEmpty() }
+
+    /** Every BCS number the question appeared in: the `bcs` field plus "NNতম বিসিএস" in the source. */
+    fun bcsNumbers(bcs: Int?, source: String): Set<Int> =
+        BCS_NO.findAll(source).mapNotNull { m -> m.groupValues[1].map { c -> if (c in '০'..'৯') '0' + (c - '০') else c }.joinToString("").toIntOrNull() }
+            .toSet() + listOfNotNull(bcs)
+}
+
 /** Which exam a question belongs to, for the বিসিএস / পেট্রোবাংলা / বিসিআইসি buttons ("all" = everything). */
 object ExamFilter {
     const val ALL = "all"
@@ -64,8 +80,8 @@ object ExamFilter {
     fun matches(m: QuestionMeta, exam: String, cfg: AppConfig): Boolean = when (exam) {
         ALL -> true
         FIX -> m.confidence == "low"
-        "bcs" -> m.bcs != null || cfg.examBodyOf(m.source)?.id == "bcs"
-        else -> cfg.examBodyOf(m.source)?.id == exam
+        "bcs" -> m.bcs != null || Sources.parts(m.source).any { cfg.examBodyOf(it)?.id == "bcs" }
+        else -> Sources.parts(m.source).any { cfg.examBodyOf(it)?.id == exam }
     }
 
     fun label(exam: String, cfg: AppConfig): String =
@@ -146,9 +162,9 @@ class BankViewModel(
                 )
                 else -> {
                     val qs = inTopic.map { it.id }.chunked(500).flatMap { c.db.content().questionsByIds(it) }
-                        .sortedWith(compareByDescending<Question> { it.bcs ?: 0 }.thenBy { it.id })
+                        .sortedWith(compareByDescending<Question> { it.bcs ?: Sources.bcsNumbers(null, it.source).maxOrNull() ?: 0 }.thenBy { it.id })
                     val fixed = c.corrections.all().keys
-                    BankUi(false, title, questions = qs, bcsNumbers = qs.mapNotNull { it.bcs }.distinct().sortedDescending(), corrected = fixed.intersect(qs.map { it.id }.toSet()))
+                    BankUi(false, title, questions = qs, bcsNumbers = qs.flatMap { Sources.bcsNumbers(it.bcs, it.source) }.distinct().sortedDescending(), corrected = fixed.intersect(qs.map { it.id }.toSet()))
                 }
             }
         }
@@ -198,7 +214,7 @@ fun BankScreen(
             }
             return@Column
         }
-        val shown = ui.questions.filter { bcs == null || it.bcs == bcs }
+        val shown = ui.questions.filter { bcs == null || bcs in Sources.bcsNumbers(it.bcs, it.source) }
         Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
                 Text("${Bn.num(shown.size)}টি প্রশ্ন", style = MaterialTheme.typography.titleSmall)

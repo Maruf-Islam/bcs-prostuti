@@ -20,24 +20,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch29-0449-01",
-   "subject": "English Language & Literature",
-   "topic": "Clause",
-   "question": "This is the book <u>I lost.</u> Here “I lost” is-",
-   "options": [
-    "A noun clause",
-    "An adverbial clause",
-    "An adjective clause",
-    "None of the three"
-   ],
-   "answer": "An adjective clause",
-   "explanation": "বাক্যে the book এর পরে একটি clause marker “that/ which” উহ্য আছে যা পূর্বপদ the book এর পাশেই ছিল, তাই এটি একটি adjective clause । িভ ও িড বসে, সেসব জায়গায় interjectional বসে QR ত েদখে কী দুঃখের বিষয়! লোকটি মৃত) এই েক । ােড",
-   "source": "৩৭তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৪১",
-   "confidence": "high",
-   "bcs": 37
-  },
-  {
    "id": "expert-ch29-0449-50",
    "subject": "English Language & Literature",
    "topic": "Clause",
@@ -155,24 +137,6 @@
    "source": "খুঃবিঃ ( প্রযুক্তিবিদ্যা স্কুল) ০৮-০৯",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৪৩",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch29-0452-12",
-   "subject": "English Language & Literature",
-   "topic": "Clause",
-   "question": "This is the book <u>I lost.</u> Here “I lost” is-",
-   "options": [
-    "A noun clause",
-    "An adverbial clause",
-    "An adjective clause",
-    "None of the three"
-   ],
-   "answer": "An adjective clause",
-   "explanation": "বাক্যে the book এর পরে একটি clause marker “that/which” উহ্য আছে যা পূর্বপদ the book এর পাশেই ছিল, তাই এটি একটি adjective clause ।",
-   "source": "৩৭তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৪৪",
-   "confidence": "high",
-   "bcs": 37
   },
   {
    "id": "expert-ch29-0452-13",

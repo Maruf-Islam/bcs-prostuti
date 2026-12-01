@@ -46,3 +46,5 @@ def main(modname):
     from collections import Counter
     print(len(out), "questions;", Counter(q["subject"] for q in out))
 main(sys.argv[1])
+# a question already in the bank is kept once, with this exam added to its source
+import subprocess; subprocess.run([sys.executable, os.path.join(ROOT, "scripts/dedupe.py")], check=True)

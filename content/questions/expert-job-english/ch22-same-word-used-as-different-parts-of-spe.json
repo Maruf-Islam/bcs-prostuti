@@ -3,24 +3,6 @@
  "pack": "expert-job-english-ch22",
  "questions": [
   {
-   "id": "expert-ch22-0384-01",
-   "subject": "English Language & Literature",
-   "topic": "Same Word Used as Different Parts of Speech",
-   "question": "The sun went <u>down. The</u> underlined word is used here as a/an: -",
-   "options": [
-    "preposition",
-    "adverb",
-    "noun",
-    "conjunction"
-   ],
-   "answer": "adverb",
-   "explanation": "Down / Like শব্দগুলো জোর প্রদান করতে বাক্যের শুরুতে বা শেষে থাকলে / Main verb কে modify করলে তা adverb হবে। Above থেকে ১টি প্রশ্ন",
-   "source": "৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৬",
-   "confidence": "high",
-   "bcs": 38
-  },
-  {
    "id": "expert-ch22-0384-02",
    "subject": "English Language & Literature",
    "topic": "Same Word Used as Different Parts of Speech",
@@ -51,9 +33,10 @@
    ],
    "answer": "adverb",
    "explanation": "near শব্দটি Main verb কে modify করেছে বিধায় এটি adverb । - এর পরে বসলে Noun হয়। (সে তার ভাবনায় সবকিছু হারাল) Pronoun হয়। যেমন: All are present here. verb হয়। ) adjective হয়। যেমন: All men are mortal Main verb কে modify করলে তা adverb Remind: Parts of Speech অধ্যায়গুলোর Basic",
-   "source": "",
+   "source": "২৫তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৬",
-   "confidence": "high"
+   "confidence": "high",
+   "bcs": 25
   },
   {
    "id": "expert-ch22-0385-01",
@@ -173,24 +156,6 @@
    "source": "রাঃবিঃ (Marketing) ০৪-০৫",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৭",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch22-0385-10",
-   "subject": "English Language & Literature",
-   "topic": "Same Word Used as Different Parts of Speech",
-   "question": "The sun went <u>down. The</u> underlined word is used here as a/an: -",
-   "options": [
-    "preposition",
-    "adverb",
-    "noun",
-    "conjunction"
-   ],
-   "answer": "adverb",
-   "explanation": "",
-   "source": "৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৭",
-   "confidence": "high",
-   "bcs": 38
   },
   {
    "id": "expert-ch22-0386-12",
@@ -362,24 +327,6 @@
    "source": "Dental- ০৭-০৮",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৯",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch22-0387-23",
-   "subject": "English Language & Literature",
-   "topic": "Same Word Used as Different Parts of Speech",
-   "question": "The day of my sister’s marriage ceremony is drawing <u>near.</u> Here <u>near</u> is-",
-   "options": [
-    "adjective",
-    "adverb",
-    "noun",
-    "pronoun"
-   ],
-   "answer": "adverb",
-   "explanation": "",
-   "source": "২৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৯",
-   "confidence": "high",
-   "bcs": 25
   },
   {
    "id": "expert-ch22-0387-24",

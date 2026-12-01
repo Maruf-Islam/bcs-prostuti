@@ -3,24 +3,6 @@
  "pack": "expert-job-english-ch15",
  "questions": [
   {
-   "id": "expert-ch15-0226-01",
-   "subject": "English Language & Literature",
-   "topic": "Inversion of Verb & Adverb",
-   "question": "Only after I --- home, did I remember my doctor’s appointment.",
-   "options": [
-    "going",
-    "go",
-    "went",
-    "gone"
-   ],
-   "answer": "went",
-   "explanation": "এই ব াক্যে পরবতীর্ অংশ inversion অবস্থায় past tense এ আছে বিধায় ১ম অংশে went হয়েছে।",
-   "source": "২৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২১৮",
-   "confidence": "high",
-   "bcs": 28
-  },
-  {
    "id": "expert-ch15-0227-01",
    "subject": "English Language & Literature",
    "topic": "Inversion of Verb & Adverb",
@@ -206,24 +188,6 @@
    "source": "চঃবিঃ ০৫-০৬",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২০",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch15-0229-15",
-   "subject": "English Language & Literature",
-   "topic": "Inversion of Verb & Adverb",
-   "question": "Only after I --- home, did I remember my doctor’s appointment.",
-   "options": [
-    "going",
-    "go",
-    "went",
-    "gone"
-   ],
-   "answer": "went",
-   "explanation": "এই বাক্যে পরবতীর্ অংশ inversion অবস্থায় past tense এ আছে বিধায় ১ম অংশে went হয়েছে।",
-   "source": "২৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২২১",
-   "confidence": "high",
-   "bcs": 28
   },
   {
    "id": "expert-ch15-0229-17",

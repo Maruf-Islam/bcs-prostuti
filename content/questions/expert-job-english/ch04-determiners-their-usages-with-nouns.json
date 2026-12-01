@@ -15,9 +15,10 @@
    ],
    "answer": "much",
    "explanation": "Uncountable noun এর পরিমাণ বোঝাতে Little, a little, very little, the little, much, much of, amount of, etc. হলো determiner; Dual Determiner থেকে ২টি প্রশ্ন:",
-   "source": "৩৫-তম বিসিএস ও অন্যান্য",
+   "source": "৩৫-তম বিসিএস ও অন্যান্য · ৩৫তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৬",
-   "confidence": "high"
+   "confidence": "high",
+   "bcs": 35
   },
   {
    "id": "expert-ch04-0044-02",
@@ -36,42 +37,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৬",
    "confidence": "high",
    "bcs": 40
-  },
-  {
-   "id": "expert-ch04-0044-03",
-   "subject": "English Language & Literature",
-   "topic": "Determiners & their usages with Nouns",
-   "question": "---amazing song haunted me for a long time.",
-   "options": [
-    "These",
-    "those",
-    "thus",
-    "that"
-   ],
-   "answer": "that",
-   "explanation": "বাক্যে song হলো singular noun । তাই এর determiner হিসেবে that বসেছে। a Few/ a Little এর ব্যবহার থেকে ২টি প্রশ্ন:",
-   "source": "৩৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৬",
-   "confidence": "high",
-   "bcs": 35
-  },
-  {
-   "id": "expert-ch04-0044-04",
-   "subject": "English Language & Literature",
-   "topic": "Determiners & their usages with Nouns",
-   "question": "I still have --- money in my pocket.",
-   "options": [
-    "a few",
-    "a little",
-    "many",
-    "quite a few"
-   ],
-   "answer": "a little",
-   "explanation": "বাক্যে still- ( এখনও) শব্দটি থাকায় হা-বোধক অর্থে uncountable noun এর পূর্বে a little বসবে। বাক্যের অর্থ: আমার পকেটে এখনও অল্পকিছু টাকা আছে; এবং Suggestion যে পরিক্ষার যে Topic গুলো বেশি পড়তে হবে- 1, 2, 5, 6, 8 1, 3, 4, 5, 7, 8 1, 2, 3, 6, 10 1-5, 8-10 BCS প্রশ্নসমূহ - Some, Any, No এর ব্যবহার থেকে ২টি প্রশ্ন:",
-   "source": "৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৬",
-   "confidence": "high",
-   "bcs": 38
   },
   {
    "id": "expert-ch04-0044-05",
@@ -128,24 +93,6 @@
    "bcs": 42
   },
   {
-   "id": "expert-ch04-0045-01",
-   "subject": "English Language & Literature",
-   "topic": "Determiners & their usages with Nouns",
-   "question": "The determiner in the sentence. “Will it take much time?”",
-   "options": [
-    "will",
-    "take",
-    "much",
-    "time"
-   ],
-   "answer": "much",
-   "explanation": "",
-   "source": "৩৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭",
-   "confidence": "high",
-   "bcs": 35
-  },
-  {
    "id": "expert-ch04-0045-02",
    "subject": "English Language & Literature",
    "topic": "Determiners & their usages with Nouns",
@@ -161,24 +108,6 @@
    "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (G , Law) ১৬-১৭",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch04-0045-03",
-   "subject": "English Language & Literature",
-   "topic": "Determiners & their usages with Nouns",
-   "question": "Identify the determiner. ‘Bring me that book’.",
-   "options": [
-    "bring",
-    "that",
-    "me",
-    "book"
-   ],
-   "answer": "that",
-   "explanation": "",
-   "source": "৪২তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭",
-   "confidence": "high",
-   "bcs": 42
   },
   {
    "id": "expert-ch04-0045-04",
@@ -266,24 +195,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch04-0047-15",
-   "subject": "English Language & Literature",
-   "topic": "Determiners & their usages with Nouns",
-   "question": "--- amazing song haunted me for a long time.",
-   "options": [
-    "These",
-    "Those",
-    "Thus",
-    "That"
-   ],
-   "answer": "That",
-   "explanation": "বাক্যে song হলো singular তাই এর জন্য that বসেছে।",
-   "source": "৩৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯",
-   "confidence": "high",
-   "bcs": 35
-  },
-  {
    "id": "expert-ch04-0047-16",
    "subject": "English Language & Literature",
    "topic": "Determiners & their usages with Nouns",
@@ -333,24 +244,6 @@
    "source": "নার্সিং মিওয়াফারি অধি. সিনিয়র স্টাফ নার্স- ২০১৮",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch04-0047-18",
-   "subject": "English Language & Literature",
-   "topic": "Determiners & their usages with Nouns",
-   "question": "Identify the determiner: ‘I have no news for you?",
-   "options": [
-    "have",
-    "news",
-    "no",
-    "for"
-   ],
-   "answer": "no",
-   "explanation": "",
-   "source": "৪০তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৯",
-   "confidence": "high",
-   "bcs": 40
   },
   {
    "id": "expert-ch04-0047-19",
@@ -540,24 +433,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch04-0049-35",
-   "subject": "English Language & Literature",
-   "topic": "Determiners & their usages with Nouns",
-   "question": "I still have --- money in my pocket.",
-   "options": [
-    "a few",
-    "quite a few",
-    "many",
-    "a little"
-   ],
-   "answer": "a little",
-   "explanation": "বাক্যে still- ( এখনও) শব্দটি থাকায় হা-বোধক অর্থে uncountable noun এর পূর্বে a little বসবে। বাক্যের অর্থ: আমার পকেটে এখনও অল্পকিছু টাকা আছে;",
-   "source": "৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪১",
-   "confidence": "high",
-   "bcs": 38
-  },
-  {
    "id": "expert-ch04-0050-36",
    "subject": "English Language & Literature",
    "topic": "Determiners & their usages with Nouns",
@@ -723,7 +598,7 @@
    ],
    "answer": "fewer",
    "explanation": "বাক্যগুলোতে than থাকায় comparative রূপ c) fewer/ b) lesser বসতে পারবে। এখন plural",
-   "source": "শিক্ষা মন্ত্রণালয়ের শিক্ষা প্রকৌশল অধিদপ্তরের সহকারী প্রকৌশলী (পু) ১৯, মহাহিসাব নিরীক্ষা ও নিয়ন্ত্রকের কার্যালয়ের অধীনে (অডিটর) -১৫",
+   "source": "শিক্ষা মন্ত্রণালয়ের শিক্ষা প্রকৌশল অধিদপ্তরের সহকারী প্রকৌশলী (পু) ১৯, মহাহিসাব নিরীক্ষা ও নিয়ন্ত্রকের কার্যালয়ের অধীনে (অডিটর) -১৫ · IFIC Bank Ltd. Trainee Assistant Officer (TAO)১৮ · পরিবার পরিকল্পনা অধি. পরিবার কল্যাণ পরিদর্শিকা ১৮, সমাজসেবা অধি. ফিল্ড সুপারভা. ২০১৭, মহা হিসাব নিরীক্ষাক ও নিয়স্ত্রকের কার্যালয়ে অডিটর ২০১৫",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩",
    "confidence": "high"
   },
@@ -1066,24 +941,6 @@
    "source": "বাংলাদেশ পল্লী বিদু্যৎতায়ন বোর্ডের সহকারী সচিব/সহকারী পরিচালক (প্রশাসন ১৬",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৬",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch04-0054-76",
-   "subject": "English Language & Literature",
-   "topic": "Determiners & their usages with Nouns",
-   "question": "I have --- interest in the matter. ( এই বিষয়ে আমার কোন আগ্রহ নেই )",
-   "options": [
-    "some",
-    "any",
-    "none",
-    "no"
-   ],
-   "answer": "no",
-   "explanation": "",
-   "source": "২৪তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৬",
-   "confidence": "high",
-   "bcs": 24
   },
   {
    "id": "expert-ch04-0054-77",

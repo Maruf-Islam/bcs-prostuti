@@ -147,24 +147,6 @@
    "confidence": "high"
   },
   {
-   "id": "bcs45-009",
-   "subject": "বাংলা ভাষা ও সাহিত্য",
-   "topic": "অব্যয়",
-   "question": "'তুমি তো ভারি সুন্দর ছবি আঁক।' বাক্যটিতে কোন প্রকারের অব্যয় পদ ব্যবহৃত হয়েছে?",
-   "options": [
-    "পদান্বয়ী অব্যয়",
-    "অনুসর্গ অব্যয়",
-    "অনন্বয়ী অব্যয়",
-    "অনুকার অব্যয়"
-   ],
-   "answer": "অনন্বয়ী অব্যয়",
-   "explanation": "",
-   "source": "৪৫তম বিসিএস",
-   "bcs": 45,
-   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ৫০৮",
-   "confidence": "high"
-  },
-  {
    "id": "bcs45-010",
    "subject": "বাংলা ভাষা ও সাহিত্য",
    "topic": "শব্দের প্রকারভেদ",
@@ -234,24 +216,6 @@
    "source": "৪৫তম বিসিএস",
    "bcs": 45,
    "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ৫০৫",
-   "confidence": "high"
-  },
-  {
-   "id": "bcs45-014",
-   "subject": "বাংলা ভাষা ও সাহিত্য",
-   "topic": "বিপরীতার্থক শব্দ",
-   "question": "'সরল' শব্দের বিপরীতার্থক নয় নিচের কোনটি?",
-   "options": [
-    "কুটিল",
-    "জটিল",
-    "বক্র",
-    "গরল"
-   ],
-   "answer": "গরল",
-   "explanation": "",
-   "source": "৪৫তম বিসিএস",
-   "bcs": 45,
-   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ৪৭৫",
    "confidence": "high"
   },
   {
@@ -867,24 +831,6 @@
    "confidence": "high"
   },
   {
-   "id": "bcs45-049",
-   "subject": "English Language & Literature",
-   "topic": "Conditional Sentence",
-   "question": "This could have worked if I ... been more far-sighted.",
-   "options": [
-    "have",
-    "had",
-    "might",
-    "would"
-   ],
-   "answer": "had",
-   "explanation": "",
-   "source": "৪৫তম বিসিএস",
-   "bcs": 45,
-   "answerSource": "অগ্রদূত Competitive English, পৃ. ৪৯৯",
-   "confidence": "high"
-  },
-  {
    "id": "bcs45-050",
    "subject": "English Language & Literature",
    "topic": "Vocabulary",
@@ -1026,24 +972,6 @@
    "source": "৪৫তম বিসিএস",
    "bcs": 45,
    "answerSource": "অগ্রদূত Competitive English, পৃ. ১৯২",
-   "confidence": "high"
-  },
-  {
-   "id": "bcs45-058",
-   "subject": "English Language & Literature",
-   "topic": "Appropriate Prepositions",
-   "question": "He divided the money ... the two children.",
-   "options": [
-    "between",
-    "over",
-    "among",
-    "in between"
-   ],
-   "answer": "between",
-   "explanation": "",
-   "source": "৪৫তম বিসিএস",
-   "bcs": 45,
-   "answerSource": "অগ্রদূত Competitive English, পৃ. ১৯৪",
    "confidence": "high"
   },
   {
@@ -3273,24 +3201,6 @@
    ],
    "answer": "৫৭ জন",
    "explanation": "পরীক্ষার সময়ের উত্তর (৫৭ জন); সংখ্যাটি প্রতি বছর বাড়ে।",
-   "source": "৪৫তম বিসিএস",
-   "bcs": 45,
-   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
-   "confidence": "high"
-  },
-  {
-   "id": "bcs45-185",
-   "subject": "মানসিক দক্ষতা",
-   "topic": "কোডিং-ডিকোডিং",
-   "question": "যদি চ × G = ৪২ হয় তবে J × ট = ?",
-   "options": [
-    "১২০",
-    "৯২",
-    "১১৫",
-    "১১০"
-   ],
-   "answer": "১১০",
-   "explanation": "চ বাংলা ব্যঞ্জনবর্ণের ৬ষ্ঠ, G ইংরেজির ৭ম ⇒ ৪২; J (১০) × ট (১১) = ১১০।",
    "source": "৪৫তম বিসিএস",
    "bcs": 45,
    "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",

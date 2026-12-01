@@ -122,24 +122,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch23-0392-10",
-   "subject": "English Language & Literature",
-   "topic": "Morpheme",
-   "question": "Which of the following words has been formed with a prefix?",
-   "options": [
-    "amoral",
-    "authentic",
-    "amnesia",
-    "aspersions"
-   ],
-   "answer": "amoral",
-   "explanation": "",
-   "source": "৩৯তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৮৪",
-   "confidence": "high",
-   "bcs": 39
-  },
-  {
    "id": "expert-ch23-0392-11",
    "subject": "English Language & Literature",
    "topic": "Morpheme",

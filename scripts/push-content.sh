@@ -6,6 +6,7 @@ set -euo pipefail
 source "$(dirname "$0")/env.sh"
 cd "$ROOT"
 python3 scripts/validate.py --quiet
+python3 scripts/dedupe.py --check >/dev/null || { echo "একই প্রশ্ন একাধিকবার আছে — চালান: python3 scripts/dedupe.py"; exit 1; }
 rm -rf build/packs && mkdir -p build/packs
 python3 - "$@" <<'EOF'
 import datetime, json, pathlib, sys

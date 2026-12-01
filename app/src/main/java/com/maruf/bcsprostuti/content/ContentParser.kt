@@ -26,7 +26,13 @@ data class ContentJson(
     val memoItems: List<MemoJson> = emptyList(),
     val vocab: List<VocabJson> = emptyList(),
     val questions: List<QuestionJson> = emptyList(),
+    /** Duplicates folded into another question by scripts/dedupe.py: the importer deletes `id` (see [MergedJson]). */
+    val mergedQuestions: List<MergedJson> = emptyList(),
 )
+
+/** A repeated question that now lives on as [into] (whose source lists every exam it appeared in). */
+@Serializable
+data class MergedJson(val id: String = "", val into: String = "", val source: String = "")
 
 @Serializable
 data class ChapterJson(
@@ -109,6 +115,8 @@ sealed interface ParsedFile {
         val vocab: List<VocabWord> = emptyList(),
         val questions: List<Question> = emptyList(),
         val problems: List<String> = emptyList(),
+        /** duplicate question id → id of the question it was merged into */
+        val merged: Map<String, String> = emptyMap(),
     ) : ParsedFile
 
     data class Config(val text: String) : ParsedFile
@@ -249,7 +257,8 @@ object ContentParser {
         }
 
         val vocab = vocabFromJson(listId, c.vocab)
-        return ParsedFile.Content(chapters, memo, vocab.vocab, questions, problems + vocab.problems)
+        val merged = c.mergedQuestions.map { nfc(it.id) to nfc(it.into) }.filter { (a, b) -> a.isNotEmpty() && b.isNotEmpty() && a != b }.toMap()
+        return ParsedFile.Content(chapters, memo, vocab.vocab, questions, problems + vocab.problems, merged)
     }
 
     private fun vocabFromJson(listId: String, items: List<VocabJson>): ParsedFile.Content {

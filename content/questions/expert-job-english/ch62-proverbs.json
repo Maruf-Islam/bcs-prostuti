@@ -3,24 +3,6 @@
  "pack": "expert-job-english-ch62",
  "questions": [
   {
-   "id": "expert-ch62-1035-01",
-   "subject": "English Language & Literature",
-   "topic": "Proverbs",
-   "question": "The idiom “A stitch in time saves nine” – refers to the importance of-",
-   "options": [
-    "Saving lives",
-    "timely action",
-    "Saving time",
-    "time tailoring"
-   ],
-   "answer": "timely action",
-   "explanation": "",
-   "source": "৩৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২৭",
-   "confidence": "high",
-   "bcs": 36
-  },
-  {
    "id": "expert-ch62-1035-02",
    "subject": "English Language & Literature",
    "topic": "Proverbs",
@@ -314,24 +296,6 @@
    "source": "ইঃবিঃ (B) ০৫-০৬ , (C) ১৪-১৫",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩০",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch62-1038-15",
-   "subject": "English Language & Literature",
-   "topic": "Proverbs",
-   "question": "The meaning of the given expressions: A birds in hand is worth two in the bush.",
-   "options": [
-    "Take what you have got readily available rather than expecting better in the future.",
-    "The seen is better than unseen.",
-    "Promise are better than actual.",
-    "It is good beating about the bush."
-   ],
-   "answer": "Take what you have got readily available rather than expecting better in the future.",
-   "explanation": "",
-   "source": "৩২তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩০",
-   "confidence": "high",
-   "bcs": 32
   },
   {
    "id": "expert-ch62-1038-16",

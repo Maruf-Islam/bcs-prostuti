@@ -108,6 +108,14 @@ class ContentImporter(
                         // the user's corrections of doubtful questions survive content updates
                         com.maruf.bcsprostuti.bank.Corrections(db.kv(), c).applyTo(parsed.questions.map { it.id })
                     }
+                    if (parsed.merged.isNotEmpty()) {
+                        // repeated questions now live once (with every exam in `source`): drop the copies,
+                        // and a fix the user made on a copy moves to the question it was merged into
+                        val corrections = com.maruf.bcsprostuti.bank.Corrections(db.kv(), c)
+                        corrections.moveAll(parsed.merged)
+                        parsed.merged.keys.chunked(500).forEach { c.deleteQuestions(it) }
+                        corrections.applyTo(parsed.merged.values.toSet())
+                    }
                 }
                 Report(
                     files = 1, chapters = parsed.chapters.size, memo = parsed.memo.size, vocab = parsed.vocab.size,

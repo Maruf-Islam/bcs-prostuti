@@ -21,42 +21,6 @@
    "bcs": 41
   },
   {
-   "id": "expert-ch18-0270-02",
-   "subject": "English Language & Literature",
-   "topic": "Preposition",
-   "question": "Which 'but' is a preposition?",
-   "options": [
-    "It is but right to admit our faults.",
-    "What can we do but sit and wait?",
-    "We tried hard, but did not succeed",
-    "There is no one but likes him."
-   ],
-   "answer": "What can we do but sit and wait?",
-   "explanation": "১ম বাক্যে but একটি Adverb কারণ এটি পরের right (Adj) কে মডিফাই করেছে। ২য় বাক্যে ছাড়া অর্থে but একটি Preposition । এবং শেষ দুটি বাক্যে but হলো Conjunction ।",
-   "source": "৪১তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬২",
-   "confidence": "high",
-   "bcs": 41
-  },
-  {
-   "id": "expert-ch18-0270-03",
-   "subject": "English Language & Literature",
-   "topic": "Preposition",
-   "question": "In which sentence is the word “Past” used as a preposition.",
-   "options": [
-    "Writing letters is a think of the past.",
-    "I look back on the past without regret.",
-    "I called out to him as he ran past.",
-    "Tanina was a wonderful singer, but she’s past her prime."
-   ],
-   "answer": "Tanina was a wonderful singer, but she’s past her prime.",
-   "explanation": "১ম ও ২য় বাক্যে article (the) এর পর past শব্দটি noun । আর ৩য় বাক্যে main verb এর পর past শব্দটি adverb; এবং শেষ বাক্যটিতে “her prime” এই phrase টিকে যোগ করায় past শব্দটি preposition ।",
-   "source": "৪০তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬২",
-   "confidence": "high",
-   "bcs": 40
-  },
-  {
    "id": "expert-ch18-0270-04",
    "subject": "English Language & Literature",
    "topic": "Preposition",
@@ -108,24 +72,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৩",
    "confidence": "high",
    "bcs": 26
-  },
-  {
-   "id": "expert-ch18-0271-07",
-   "subject": "English Language & Literature",
-   "topic": "Preposition",
-   "question": "‘Among’ is a preposition that is used when ---- people are involved.",
-   "options": [
-    "two",
-    "more than two",
-    "two or more than two",
-    "four only"
-   ],
-   "answer": "more than two",
-   "explanation": "দুটি ব্যি ক্ত বা বস্তুর মধ্যে বন্টন, ভাগ, তুলনা, পার্থক্য ইত্যাদি বোঝাতে between এবং দুইয়ের অধিক ব্যক্তি বা বস্তুর মধ্যে বন্টন, ভাগ, তুলনা , পার্থক্য ইত্যাদি বোঝাতে among ব্যবহৃত হয়। by এবং with ব্যবহার থেকে ২টি প্রশ্ন-",
-   "source": "৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৩",
-   "confidence": "high",
-   "bcs": 38
   },
   {
    "id": "expert-ch18-0271-08",
@@ -216,24 +162,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৩",
    "confidence": "high",
    "bcs": 28
-  },
-  {
-   "id": "expert-ch18-0271-13",
-   "subject": "English Language & Literature",
-   "topic": "Preposition",
-   "question": "Would you please find out Bangladesh -- -- the map?",
-   "options": [
-    "in",
-    "on",
-    "over",
-    "at"
-   ],
-   "answer": "on",
-   "explanation": "কোন কিছুর উপরে বুঝাতে on বসে।",
-   "source": "৪২তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৩",
-   "confidence": "high",
-   "bcs": 42
   },
   {
    "id": "expert-ch18-0271-14",
@@ -344,24 +272,6 @@
    "bcs": 18
   },
   {
-   "id": "expert-ch18-0272-20",
-   "subject": "English Language & Literature",
-   "topic": "Preposition",
-   "question": "Choose the correct sentence.",
-   "options": [
-    "The train is running in time.",
-    "The train is running on time.",
-    "The train is running with time.",
-    "The train is running to time."
-   ],
-   "answer": "The train is running on time.",
-   "explanation": "নির্দিষ্ট সময়ে চলামান থাকা অর্থে এখানে on উত্তর। No preposition থেকে ১টি প্রশ্ন-",
-   "source": "২৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৪",
-   "confidence": "high",
-   "bcs": 26
-  },
-  {
    "id": "expert-ch18-0272-21",
    "subject": "English Language & Literature",
    "topic": "Preposition",
@@ -396,24 +306,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৪",
    "confidence": "high",
    "bcs": 37
-  },
-  {
-   "id": "expert-ch18-0272-24",
-   "subject": "English Language & Literature",
-   "topic": "Preposition",
-   "question": "Fill in the blank: You may go for a walk if you feel --- it.",
-   "options": [
-    "about",
-    "on",
-    "like",
-    "for"
-   ],
-   "answer": "like",
-   "explanation": "কোন কাজ করতে ইচ্ছা পোষণ করা অর্থে Feel like বসে। তাই উত্তর - c Our Facebook Page: যুক্ত হতে ক্লিক করুন। https://www.facebook.com/expertalim/ এখান থেকে বিস্তারিত শুরু",
-   "source": "৪০তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৬৪",
-   "confidence": "high",
-   "bcs": 40
   },
   {
    "id": "expert-ch18-0275-21",

@@ -21,24 +21,6 @@
    "bcs": 26
   },
   {
-   "id": "expert-ch34-0491-03",
-   "subject": "English Language & Literature",
-   "topic": "Tense",
-   "question": "I have been living in Dhaka --- 2000.",
-   "options": [
-    "since",
-    "from",
-    "after",
-    "till"
-   ],
-   "answer": "since",
-   "explanation": "সালের নাম উল্লেখ থাকলে তা নির্দিষ্ট সময় বুঝায় তাই এর পূর্বে since বসে। https://www.youtube.com/c/ExpertEnglishA পরবতীর্ পৃষ্ঠা থেকে বিস্তারিত আলোচনা শুরু এবং Suggestion যে পরিক্ষার যে Topic গুলো বেশি পড়তে হবে- 3, 5, 6, 8, 10, 11, 12, 15, 17, 19 4, 6, 7-10, 12, 14-16, 18, 20 1, 3, 4, 6, 10-15, 17-20 1-9, 11-14, 16, 18, 20 BCS প্রশ্নসমূহ-",
-   "source": "৩৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৩",
-   "confidence": "high",
-   "bcs": 36
-  },
-  {
    "id": "expert-ch34-0491-04",
    "subject": "English Language & Literature",
    "topic": "Tense",
@@ -69,7 +51,7 @@
    ],
    "answer": "since",
    "explanation": "",
-   "source": "২৬তম বিসিএস",
+   "source": "২৬তম বিসিএস · বাংলাদেশ প্রতিযোগিতা কমিশনের বিভিন্ন পদ ১৯, কমন প্রশ্ন: সংস্কৃতি বিষয়ক মন্ত্রনালয়ের প্রত্নতত্ত্ব অধিদপ্তরের এস্টিমেটর ১৯",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৩",
    "confidence": "high",
    "bcs": 26
@@ -276,7 +258,7 @@
    ],
    "answer": "gets",
    "explanation": "always, often, ইত্যাদি adverb গুলো main verb এর পূর্বে বসে তাই b সঠিক এবং c ভুল।",
-   "source": "রাঃবিঃ গণযোগাযোগ-০৬-০৭",
+   "source": "রাঃবিঃ গণযোগাযোগ-০৬-০৭ · রাঃবিঃ ০৬-০৭",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৮৬",
    "confidence": "high"
   },
@@ -791,24 +773,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch34-0500-72",
-   "subject": "English Language & Literature",
-   "topic": "Tense",
-   "question": "I have been living in Dhaka ---- 2000.",
-   "options": [
-    "since",
-    "from",
-    "after",
-    "till"
-   ],
-   "answer": "since",
-   "explanation": "",
-   "source": "৩৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯২",
-   "confidence": "high",
-   "bcs": 36
-  },
-  {
    "id": "expert-ch34-0500-73",
    "subject": "English Language & Literature",
    "topic": "Tense",
@@ -911,41 +875,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch34-0501-78",
-   "subject": "English Language & Literature",
-   "topic": "Tense",
-   "question": "Julia has been ill --- three months. ( জুলিয়া তিন মাস যাবৎ অসুস্থ )",
-   "options": [
-    "since",
-    "about",
-    "in",
-    "for"
-   ],
-   "answer": "for",
-   "explanation": "",
-   "source": "২৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৩",
-   "confidence": "high",
-   "bcs": 28
-  },
-  {
-   "id": "expert-ch34-0501-79",
-   "subject": "English Language & Literature",
-   "topic": "Tense",
-   "question": "He/She has been ill --- Friday last. ( সে গত শুক্রবার হতে অসুস্থ হয়েছে )",
-   "options": [
-    "from",
-    "since",
-    "on",
-    "at"
-   ],
-   "answer": "since",
-   "explanation": "",
-   "source": "বাংলাদেশ প্রতিযোগিতা কমিশনের বিভিন্ন পদ ১৯, কমন প্রশ্ন: সংস্কৃতি বিষয়ক মন্ত্রনালয়ের প্রত্নতত্ত্ব অধিদপ্তরের এস্টিমেটর ১৯",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৩",
-   "confidence": "high"
-  },
-  {
    "id": "expert-ch34-0501-82",
    "subject": "English Language & Literature",
    "topic": "Tense",
@@ -992,27 +921,9 @@
    ],
    "answer": "since",
    "explanation": "half past three অর্থ ৩টা ৩০মিনিট যা ঘড়ির নির্দিষ্ট সময় নির্দেশ করে বিধায় since বসেছে। MCQ পাবেন preposition অধ্যায়ে- িভ Past Indefinite tense হয়; ও িড যেমন: I gave him a pen yesterday. েদখে করার ক্ষেত্রে didn’t / did আনতে হয় এক্ষেত্রে মূল QR ত েক ােড গতকালের আগের দিন ), the ি অনেক আগে ), once ক etc. থাকলে বাক্যটি last night, last noon, Past Indefinite Tense করু ন )",
-   "source": "চঃবিঃ ০৮-০৯",
+   "source": "চঃবিঃ ০৮-০৯ · চঃবিঃ ০৮- ০৯",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৩",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch34-0501-83",
-   "subject": "English Language & Literature",
-   "topic": "Tense",
-   "question": "Identify the correct sentence? ( গতকাল সে বাড়িতে গেল )",
-   "options": [
-    "Yesterday, he has gone home.",
-    "Yesterday, he did gone home.",
-    "Yesterday, he had gone home.",
-    "Yesterday, he went home."
-   ],
-   "answer": "Yesterday, he went home.",
-   "explanation": "",
-   "source": "৩৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৩",
-   "confidence": "high",
-   "bcs": 36
   },
   {
    "id": "expert-ch34-0502-85",
@@ -1317,23 +1228,6 @@
    "answer": "was cooking",
    "explanation": "",
    "source": "প্রাক. সহ. শিক্ষক ২০১৮ (স্থগিত ২০১৪) ১৫ জেলা, বেসাম. বিমান কতৃর্. (ফায়ার লিডার) ১১ সেপ্টে. ২১",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৬",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch34-0504-110",
-   "subject": "English Language & Literature",
-   "topic": "Tense",
-   "question": "He had written the book before he ----.",
-   "options": [
-    "will be retired",
-    "has retired",
-    "had retired",
-    "retired"
-   ],
-   "answer": "retired",
-   "explanation": "",
-   "source": "মাদক নিয়ন্ত্রণ অধি.-সিপাই (২৯ জানু. ২১)",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৬",
    "confidence": "high"
   },

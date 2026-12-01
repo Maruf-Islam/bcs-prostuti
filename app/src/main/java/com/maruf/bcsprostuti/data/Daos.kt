@@ -20,6 +20,7 @@ interface ContentDao {
     @Upsert suspend fun upsertMemo(items: List<MemoItem>)
     @Upsert suspend fun upsertVocab(items: List<VocabWord>)
     @Upsert suspend fun upsertQuestions(items: List<Question>)
+    @Query("DELETE FROM question WHERE id IN (:ids)") suspend fun deleteQuestions(ids: List<String>)
 
     @Query("SELECT * FROM subject ORDER BY sortOrder") suspend fun subjects(): List<Subject>
     @Query("SELECT * FROM subject ORDER BY sortOrder") fun observeSubjects(): Flow<List<Subject>>

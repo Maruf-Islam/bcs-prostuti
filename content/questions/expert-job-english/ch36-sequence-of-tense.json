@@ -15,7 +15,7 @@
    ],
    "answer": "was shining",
    "explanation": "",
-   "source": "২৬তম বিসিএস",
+   "source": "২৬তম বিসিএস · ২৪তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১০",
    "confidence": "high",
    "bcs": 26
@@ -91,24 +91,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch36-0519-06",
-   "subject": "English Language & Literature",
-   "topic": "Sequence of Tense",
-   "question": "As the sun ---, I decided to go out. ( যেহেতু সূর্য আলো দিচ্ছিল, আমি বাইরে যাওয়ার সিদ্ধান্ত নিয়েছিলাম)",
-   "options": [
-    "has shine",
-    "shine",
-    "shines",
-    "was shining"
-   ],
-   "answer": "was shining",
-   "explanation": "",
-   "source": "২৪তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১১",
-   "confidence": "high",
-   "bcs": 24
-  },
-  {
    "id": "expert-ch36-0519-03",
    "subject": "English Language & Literature",
    "topic": "Sequence of Tense",
@@ -141,24 +123,6 @@
    "source": "জাঃবিঃ (এইচ) ইউনিট (আইআইটি) ২০১৮-১৯",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১১",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch36-0520-07",
-   "subject": "English Language & Literature",
-   "topic": "Sequence of Tense",
-   "question": "An intensive search was conducted by the detective to locate those criminals who---.",
-   "options": [
-    "have had escaped .",
-    "had escaped.",
-    "are escaping.",
-    "have been escaping."
-   ],
-   "answer": "had escaped.",
-   "explanation": "",
-   "source": "২০তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১২",
-   "confidence": "high",
-   "bcs": 20
   },
   {
    "id": "expert-ch36-0520-08",
@@ -346,24 +310,6 @@
    "source": "বাংলাদেশ প্রতিযোগিতা কমিশনের বিভিন্ন পদ-১৯",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৩",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch36-0521-25",
-   "subject": "English Language & Literature",
-   "topic": "Sequence of Tense",
-   "question": "He said that he --- the previous day. ( সে বরলো যে সে আগের দিন এসেছিল)",
-   "options": [
-    "has come",
-    "had come",
-    "came",
-    "arrived"
-   ],
-   "answer": "had come",
-   "explanation": "",
-   "source": "২৯তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১৩",
-   "confidence": "high",
-   "bcs": 29
   },
   {
    "id": "expert-ch36-0521-21",

@@ -14,29 +14,11 @@
     "He has got everything."
    ],
    "answer": "He is very tired.",
-   "explanation": "all in অর্থ অত্যন্ত পরিশ্রান্ত বা ক্লান্ত তাই সঠিক উত্তর- very tired",
+   "explanation": "all in অর্থ- অত্যন্ত পরিশ্রান্ত বা ক্লান্ত তাই সঠিক উত্তর- very tired",
    "source": "১৭তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫২",
    "confidence": "high",
    "bcs": 17
-  },
-  {
-   "id": "expert-ch58-0860-03",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "The phrase “Achilles heel” means:",
-   "options": [
-    "A strong point",
-    "A weak point",
-    "A permanent solution",
-    "A serious idea"
-   ],
-   "answer": "A weak point",
-   "explanation": "Achilles heel- ক্ষুদ্র কিন্তু দুর্বল অংশ",
-   "source": "৩৭তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫২",
-   "confidence": "high",
-   "bcs": 37
   },
   {
    "id": "expert-ch58-0860-04",
@@ -183,24 +165,6 @@
    "bcs": 15
   },
   {
-   "id": "expert-ch58-0861-13",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "The condition of most slum dwellers is so miserable that it cannot <u>be described</u> in words.",
-   "options": [
-    "Beggars description",
-    "cuts to the quick",
-    "boils down to this",
-    "keeps open house"
-   ],
-   "answer": "Beggars description",
-   "explanation": "",
-   "source": "১৪তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫৩",
-   "confidence": "high",
-   "bcs": 14
-  },
-  {
    "id": "expert-ch58-0861-14",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -217,24 +181,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫৩",
    "confidence": "high",
    "bcs": 17
-  },
-  {
-   "id": "expert-ch58-0861-15",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "“Call to mind” means-",
-   "options": [
-    "fantasize",
-    "attend",
-    "remember",
-    "request"
-   ],
-   "answer": "remember",
-   "explanation": "",
-   "source": "৩৩তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫৩",
-   "confidence": "high",
-   "bcs": 33
   },
   {
    "id": "expert-ch58-0861-18",
@@ -266,29 +212,11 @@
     "destruct"
    ],
    "answer": "Come to nothing",
-   "explanation": "End in smoke অর্থ ফলপ্রসূ না হওয়া/ come to nothing;",
-   "source": "৩১তম বিসিএস",
+   "explanation": "End in smoke অর্থ- ফলপ্রসূ না হওয়া/ come to nothing;",
+   "source": "৩১তম বিসিএস · তথ্য মন্ত্রনালয়ের অধীন চলচ্চিত্র ও প্রকাশনা অধিদপ্তরের ক্যামেরাম্যান-১৯, হুবহু কমন প্রশ্ন: পররাষ্ট মন্ত্রণালয়ের সুপারিনটেনডেন্ট - ১৯, জাঃকঃকাঃনঃইঃবিঃ ( C) ১৮-১৯, ঢাঃবিঃ (C) ০৬-০৭, ইঃবিঃ (BBA) ১১-১২, ইঃবিঃ (G) ১১- ১২, Textile ১২-১৩ , রাঃবিঃ (J) ১৭-১৮",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫৩",
    "confidence": "high",
    "bcs": 31
-  },
-  {
-   "id": "expert-ch58-0861-20",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "The saying ‘enough is enough’ is used when you want ---.",
-   "options": [
-    "something to continue",
-    "something to stop",
-    "something to continue until it’s enough",
-    "to tell instructions are clear"
-   ],
-   "answer": "something to stop",
-   "explanation": "enough is enough এর অর্থ ইহাই যথেষ্ট অর্থাৎ পর্যাপ্ত হয়েছে এখন বন্ধ করতে হবে এরূপ- H গ্র্রুপ থেকে ২টি প্রশ্ন:",
-   "source": "৪০তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫৩",
-   "confidence": "high",
-   "bcs": 40
   },
   {
    "id": "expert-ch58-0861-21",
@@ -410,65 +338,11 @@
     "Brave"
    ],
    "answer": "all",
-   "explanation": "whole heartedly অর্থ আন্তরিকভাবে, not at all অর্থ আদৌ নয় এবং Brave অর্থ সাহসী; Out and out অর্থ সম্পূর্ণ; পুরোপুরি আর thoroughly অর্থও সম্পূর্ণরূপে; সমগ্রভাবে। সুতরাং উত্তর - c;",
+   "explanation": "whole heartedly অর্থ- আন্তরিকভাবে, not at all অর্থ- আদৌ নয় এবং Brave অর্থ- সাহসী; Out and out অর্থ- সম্পূর্ণ; পুরোপুরি আর thoroughly অর্থও সম্পূর্ণরূপে; সমগ্রভাবে। সুতরাং উত্তর - c;",
    "source": "২৬তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫৪",
    "confidence": "high",
    "bcs": 26
-  },
-  {
-   "id": "expert-ch58-0862-28",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "‘Once in a blue moon’ means-",
-   "options": [
-    "always",
-    "very rarely",
-    "nearly",
-    "hourly"
-   ],
-   "answer": "very rarely",
-   "explanation": "",
-   "source": "৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫৪",
-   "confidence": "high",
-   "bcs": 38
-  },
-  {
-   "id": "expert-ch58-0862-29",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "The horror movie scared them out of their ---.",
-   "options": [
-    "wits",
-    "seats",
-    "lives",
-    "funds"
-   ],
-   "answer": "wits",
-   "explanation": "",
-   "source": "৩০তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫৪",
-   "confidence": "high",
-   "bcs": 30
-  },
-  {
-   "id": "expert-ch58-0862-30",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "‘Pass away’ means-",
-   "options": [
-    "disappear",
-    "die",
-    "erase",
-    "fall"
-   ],
-   "answer": "die",
-   "explanation": "",
-   "source": "৩৩তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫৪",
-   "confidence": "high",
-   "bcs": 33
   },
   {
    "id": "expert-ch58-0862-31",
@@ -554,7 +428,7 @@
     "put together his ideas"
    ],
    "answer": "make his ideas understood",
-   "explanation": "",
+   "explanation": "get his ideas/ make his ideas understood = কোনো ধারনা পাওয়া/ বুঝতে পারা/ আভাস পাওয়া",
    "source": "৩২তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫৪",
    "confidence": "high",
@@ -615,24 +489,6 @@
    "bcs": 14
   },
   {
-   "id": "expert-ch58-0863-41",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "“To do away with” means-",
-   "options": [
-    "to repeat",
-    "to start",
-    "to get rid of",
-    "to drive off"
-   ],
-   "answer": "to get rid of",
-   "explanation": "",
-   "source": "৩৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫৫",
-   "confidence": "high",
-   "bcs": 36
-  },
-  {
    "id": "expert-ch58-0863-43",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -649,24 +505,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫৫",
    "confidence": "high",
    "bcs": 27
-  },
-  {
-   "id": "expert-ch58-0863-44",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "Choose the meaning of the idiom- ‘Take the bull by the horns’",
-   "options": [
-    "To challenge the enemy with courage",
-    "Force the enemy to submit",
-    "out of one’s wit",
-    "Surrender before the enemy"
-   ],
-   "answer": "To challenge the enemy with courage",
-   "explanation": "",
-   "source": "৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৫৫",
-   "confidence": "high",
-   "bcs": 38
   },
   {
    "id": "expert-ch58-0863-46",
@@ -1286,24 +1124,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch58-0873-40",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "When a person says he is ‘all in’ , it means-",
-   "options": [
-    "He is very tired.",
-    "He has arrived.",
-    "He has finished packing.",
-    "He has got everything."
-   ],
-   "answer": "He is very tired.",
-   "explanation": "all in অর্থ- অত্যন্ত পরিশ্রান্ত বা ক্লান্ত তাই সঠিক উত্তর- very tired",
-   "source": "১৭তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৬৫",
-   "confidence": "high",
-   "bcs": 17
-  },
-  {
    "id": "expert-ch58-0873-47",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -1389,24 +1209,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch58-0874-52",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "The phrase “Achilles heel” means:",
-   "options": [
-    "A strong point",
-    "A weak point",
-    "A permanent solution",
-    "A serious idea"
-   ],
-   "answer": "A weak point",
-   "explanation": "Achilles heel- ক্ষুদ্র কিন্তু দুর্বল অংশ অর্থাৎ a weak point. ==========০০========== Herculean task বার বার আসে তাই অনেক গুরুত্বপূর্ণ মনে রাখার কৌশল: A herculean task:: হারকিউলিক্স ছিলেন গ্রীক যোদ্ধা যিনি কঠিন কঠিন কাজ করতে পারতেন। task মানে কাজ। Hints: পাথর সরানো একটা মনে রাখতে পারেন। সুতরাং Herculean task এর ভাবার্থ হলো: accomplished with great difficulty, a very difficult job, etc. Man Compare Tips: আপনার পরিচিত কোন মানুষের স্বভাব",
-   "source": "৩৭তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৬৬",
-   "confidence": "high",
-   "bcs": 37
-  },
-  {
    "id": "expert-ch58-0874-51",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -1490,24 +1292,6 @@
    "source": "স্বরাষ্ট্র মন্ত্রণালয়ের কারা তত্ত্বাবধায়ক-১০, জনস্বাস্থ্য প্রকৌশল অধিদপ্তরের এস্টিমেটর-১৮, ইঃবিঃ (গ) ০৪০-০৫, বেঃরোঃবিঃ (BBA) ১০-১১, জাঃকঃকাঃনঃইঃবিঃ (ঘ) ১৬-১৭",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৬৭",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch58-0875-60",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "The expression “after one’s own heart” means- ( নিজের পছন্দমত )",
-   "options": [
-    "To be in low spirit",
-    "To be in high spirit",
-    "With complete devotion",
-    "To one’s own liking"
-   ],
-   "answer": "To one’s own liking",
-   "explanation": "",
-   "source": "২৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৬৭",
-   "confidence": "high",
-   "bcs": 25
   },
   {
    "id": "expert-ch58-0875-62",
@@ -1732,24 +1516,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch58-0879-76",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "A “bull <u>market”</u> means that share prices are-",
-   "options": [
-    "rising",
-    "moving",
-    "falling",
-    "static"
-   ],
-   "answer": "rising",
-   "explanation": "",
-   "source": "১৭তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭১",
-   "confidence": "high",
-   "bcs": 17
-  },
-  {
    "id": "expert-ch58-0879-81",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -1971,24 +1737,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch58-0881-93",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "Only those who are not serious to their success work --- and starts.",
-   "options": [
-    "long odds",
-    "against time",
-    "every inch",
-    "by fits"
-   ],
-   "answer": "by fits",
-   "explanation": "",
-   "source": "৩১তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭৩",
-   "confidence": "high",
-   "bcs": 31
-  },
-  {
    "id": "expert-ch58-0881-96",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -2088,59 +1836,6 @@
    "answer": "Leaving nothing behind",
    "explanation": "Bag and baggage -Idiom - তল্পি-তল্পাসহ; With all belongings, Leaving nothing behind অর্থ- কোনো কিছুই না রেখে।",
    "source": "প্রতিরক্ষা মন্ত্রণা. মিলিটারি ইঞ্জি. সার্ভিসেসের স্টোরম্যান-১৮, BRDB উপ-প্রকল্প কর্মকতার্-১৩, পল্লী উন্নয়ন বোর্ডের মাঠ সংগঠন-১৪, প্রাকমিক বিদ্যালয় সহকারী শিক্ষক (মেঘনা) -১২, জাঃকঃকাঃনঃইঃবিঃ ( A) ১৫-১৬, ইঃবিঃ০৫-০৬",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭৪",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch58-0882-104",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "“Bill of fare” is-",
-   "options": [
-    "A chart of bus fare.",
-    "A price list.",
-    "A valuable document.",
-    "A list of dishes at a restaurant."
-   ],
-   "answer": "A list of dishes at a restaurant.",
-   "explanation": "",
-   "source": "১৭তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭৪",
-   "confidence": "high",
-   "bcs": 17
-  },
-  {
-   "id": "expert-ch58-0882-105",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "“Boot leg” means-",
-   "options": [
-    "smuggle",
-    "export",
-    "import",
-    "distribute"
-   ],
-   "answer": "smuggle",
-   "explanation": "Bootleg/ smuggle- চোরাচালান।",
-   "source": "১৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭৪",
-   "confidence": "high",
-   "bcs": 15
-  },
-  {
-   "id": "expert-ch58-0882-106",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "“By and large” means-",
-   "options": [
-    "Very large",
-    "Mostly",
-    "Everywhere",
-    "Far away"
-   ],
-   "answer": "Mostly",
-   "explanation": "By and large এর অর্থ- মোটের উপর বা প্রধানত বা মূলত বা সামগ্রিকভাবে। ============০০============",
-   "source": "Bangladesh Bank-১১, BRDB এর সহ. পল্লী উন্নয়ন কর্মকতার্-০৬, ইঃবিঃ (G) ১১-১২, হুবহু কমন প্রশ্ন: বাংলাদেশ পরিঃ বু্যঃ জুুনিয়র পরিঃ সহঃ (৩-১-২০২০)",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭৪",
    "confidence": "high"
   },
@@ -2534,24 +2229,6 @@
    "source": "Agrani Bank Ltd. (Officer) - ১১",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭৮",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch58-0886-137",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "“Call to mind” means-",
-   "options": [
-    "fantasize",
-    "attend",
-    "remember",
-    "request"
-   ],
-   "answer": "remember",
-   "explanation": "",
-   "source": "৩৩তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭৮",
-   "confidence": "high",
-   "bcs": 33
   },
   {
    "id": "expert-ch58-0887-138",
@@ -3169,23 +2846,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch58-0893-191",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "End in smoke is–",
-   "options": [
-    "Come to nothing",
-    "catch fire",
-    "stop smoking",
-    "destruct"
-   ],
-   "answer": "Come to nothing",
-   "explanation": "End in smoke অর্থ- ফলপ্রসূ না হওয়া/ come to nothing;",
-   "source": "তথ্য মন্ত্রনালয়ের অধীন চলচ্চিত্র ও প্রকাশনা অধিদপ্তরের ক্যামেরাম্যান-১৯, হুবহু কমন প্রশ্ন: পররাষ্ট মন্ত্রণালয়ের সুপারিনটেনডেন্ট - ১৯, জাঃকঃকাঃনঃইঃবিঃ ( C) ১৮-১৯, ঢাঃবিঃ (C) ০৬-০৭, ইঃবিঃ (BBA) ১১-১২, ইঃবিঃ (G) ১১- ১২, Textile ১২-১৩ , রাঃবিঃ (J) ১৭-১৮",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৮৫",
-   "confidence": "high"
-  },
-  {
    "id": "expert-ch58-0893-192",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -3594,24 +3254,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch58-0899-222",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "Despite being a brilliant scientist, he does not seem to <u>get his ideas</u> across.",
-   "options": [
-    "make his ideas understood",
-    "get his ideas down pat",
-    "summaries his ideas",
-    "put together his ideas"
-   ],
-   "answer": "make his ideas understood",
-   "explanation": "get his ideas/ make his ideas understood = কোনো ধারনা পাওয়া/ বুঝতে পারা/ আভাস পাওয়া",
-   "source": "৩২তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৯১",
-   "confidence": "high",
-   "bcs": 32
-  },
-  {
    "id": "expert-ch58-0899-223",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -3729,24 +3371,6 @@
    "source": "রপ্তানি প্রক্রিয়া. কতৃর্. (সহ. ব্যব.) ০২ ফেব্র্রু ২১",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৯৩",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch58-0901-232",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "A person whose “head in the clouds” is-",
-   "options": [
-    "proud",
-    "a day dreamer",
-    "an aviator",
-    "useless"
-   ],
-   "answer": "a day dreamer",
-   "explanation": "",
-   "source": "২৩তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৯৩",
-   "confidence": "high",
-   "bcs": 23
   },
   {
    "id": "expert-ch58-0901-238",
@@ -4517,24 +4141,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch58-0911-299",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "“Maiden speech” means-",
-   "options": [
-    "First speech",
-    "Last speech",
-    "late speech",
-    "Early speech"
-   ],
-   "answer": "First speech",
-   "explanation": "",
-   "source": "৩৪, ২৩তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯০৩",
-   "confidence": "high",
-   "bcs": 34
-  },
-  {
    "id": "expert-ch58-0911-300",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -4671,24 +4277,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch58-0914-313",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "‘Once in a blue moon’ means-",
-   "options": [
-    "always",
-    "very rarely",
-    "nearly",
-    "hourly"
-   ],
-   "answer": "very rarely",
-   "explanation": "Once in a blue moon অর্থ- very rarely , hardly , কালেভদ্রে / খুব দেরিতে ।",
-   "source": "৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯০৬",
-   "confidence": "high",
-   "bcs": 38
-  },
-  {
    "id": "expert-ch58-0914-315",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -4791,24 +4379,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch58-0914-323",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "The horror movie scared them out of their ---.",
-   "options": [
-    "wits",
-    "seats",
-    "lives",
-    "funds"
-   ],
-   "answer": "wits",
-   "explanation": "out of one’s wits; অত্যন্ত বিচলিত।",
-   "source": "৩০তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯০৬",
-   "confidence": "high",
-   "bcs": 30
-  },
-  {
    "id": "expert-ch58-0914-325",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -4841,24 +4411,6 @@
    "source": "ইঃবিঃ (G) ১০-১১",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯০৭",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch58-0915-331",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "“Out and out” means-",
-   "options": [
-    "not",
-    "at",
-    "all",
-    "Brave"
-   ],
-   "answer": "all",
-   "explanation": "whole heartedly অর্থ- আন্তরিকভাবে, not at all অর্থ- আদৌ নয় এবং Brave অর্থ- সাহসী; Out and out অর্থ- সম্পূর্ণ; পুরোপুরি আর thoroughly অর্থও সম্পূর্ণরূপে; সমগ্রভাবে। সুতরাং উত্তর - c;",
-   "source": "২৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯০৭",
-   "confidence": "high",
-   "bcs": 26
   },
   {
    "id": "expert-ch58-0915-333",
@@ -5065,24 +4617,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch58-0917-347",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "“put up with” means-",
-   "options": [
-    "stay together",
-    "tolerate",
-    "keep trust",
-    "protect"
-   ],
-   "answer": "tolerate",
-   "explanation": "",
-   "source": "৩৩তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯০৯",
-   "confidence": "high",
-   "bcs": 33
-  },
-  {
    "id": "expert-ch58-0917-348",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -5132,24 +4666,6 @@
    "source": "মাধ্যমিক সহকারী শিক্ষক-০৪",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯০৯",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch58-0918-354",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "My presence to him was like a red rag to a ---.",
-   "options": [
-    "horse",
-    "bee",
-    "monkey",
-    "bull"
-   ],
-   "answer": "bull",
-   "explanation": "আমার উপস্থিতি তার কাছে ষাড়কে ক্ষেপিয়ে তোলার মতো-",
-   "source": "৩৭তম বিসিএস (লিখিত)",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯১০",
-   "confidence": "high",
-   "bcs": 37
   },
   {
    "id": "expert-ch58-0918-355",
@@ -5286,24 +4802,6 @@
    "source": "জাতীয় সংসদে সহকারী সচিব-০৬, হুবহু কমন প্রশ্ন: বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (B) সেট-এ/বি/সি , ১৯-২০",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯১১",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch58-0921-366",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "“Swan song” means-",
-   "options": [
-    "First work",
-    "Last work",
-    "Early work",
-    "Middle work"
-   ],
-   "answer": "Last work",
-   "explanation": "",
-   "source": "২৩তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯১৩",
-   "confidence": "high",
-   "bcs": 23
   },
   {
    "id": "expert-ch58-0921-367",
@@ -5476,24 +4974,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch58-0922-382",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "What is the meaning of “Soft soap”?",
-   "options": [
-    "To speak ill of others.",
-    "To speak high of others.",
-    "To recognize others good deeds.",
-    "Flattery for self motives."
-   ],
-   "answer": "Flattery for self motives.",
-   "explanation": "",
-   "source": "১৪তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯১৪",
-   "confidence": "high",
-   "bcs": 14
-  },
-  {
    "id": "expert-ch58-0922-383",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -5543,24 +5023,6 @@
    "source": "কারিগরী শিক্ষা অধিঃ ইন্সট্রাক্টর-০৫",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯১৫",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch58-0923-388",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "I have seen such a <u>slow coach</u> like you, this small work has taken you three full months. Here “a <u>slow coach”</u> means-",
-   "options": [
-    "an irresponsible person",
-    "a careless person",
-    "an unthoughtful person",
-    "a very lazy person"
-   ],
-   "answer": "a very lazy person",
-   "explanation": "",
-   "source": "১৩তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯১৫",
-   "confidence": "high",
-   "bcs": 13
   },
   {
    "id": "expert-ch58-0923-389",
@@ -5731,24 +5193,6 @@
    "source": "বেঃরোঃবিঃ (E) ১৪-১৫, রাঃবিঃ (E- বিজোড়) ১৫-১৬",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯১৮",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch58-0927-404",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "“To do away with” means-",
-   "options": [
-    "to repeat",
-    "to start",
-    "to get rid of",
-    "to drive off"
-   ],
-   "answer": "to get rid of",
-   "explanation": "To do away with sth অর্থ- কোনো কিছু থেকে নিস্তার পাওয়া বা মুক্তি পাওয়া অর্থাৎ to get rid of sth.",
-   "source": "৩৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯১৯",
-   "confidence": "high",
-   "bcs": 36
   },
   {
    "id": "expert-ch58-0927-405",
@@ -6008,24 +5452,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch58-0929-422",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "Choose the meaning of the idiom-‘Take the bull by the horns’",
-   "options": [
-    "To challenge the enemy with courage",
-    "Force the enemy to submit",
-    "out of one’s wit",
-    "Surrender before the enemy"
-   ],
-   "answer": "To challenge the enemy with courage",
-   "explanation": "",
-   "source": "৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২১",
-   "confidence": "high",
-   "bcs": 38
-  },
-  {
    "id": "expert-ch58-0929-425",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -6180,23 +5606,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch58-0930-438",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "“To get along with” means-",
-   "options": [
-    "to adjust",
-    "to accompany",
-    "to interest",
-    "to walk"
-   ],
-   "answer": "to adjust",
-   "explanation": "To get along with (কারো সাথে) মানিয়া চলা অর্থাৎ Adjust;",
-   "source": "কারিগরি শিক্ষা অধি. (০৫ মার্চ ২১), বাংলাদেশ পল্লী বিদু্যতায়ন সহ. জেনারেল ম্যানে. (অর্থ হিসাব/ অর্থ-রাজস্ব) ১৮",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২২",
-   "confidence": "high"
-  },
-  {
    "id": "expert-ch58-0930-439",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -6212,42 +5621,6 @@
    "source": "সমাজসেবা অধিদপ্তরের সমাজসেবা অফিসার-০৬",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২২",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch58-0930-440",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "Choose the best translation of “ কতৃর্পক্ষ তাকে তিরস্কার করলো ”",
-   "options": [
-    "The authorities criticized him.",
-    "The authorities took him to book.",
-    "The authorities reins to him.",
-    "The authorities took him to task."
-   ],
-   "answer": "The authorities took him to task.",
-   "explanation": "",
-   "source": "৩৩তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২২",
-   "confidence": "high",
-   "bcs": 33
-  },
-  {
-   "id": "expert-ch58-0930-441",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "“Three score” is-",
-   "options": [
-    "thirty times",
-    "three hundred time",
-    "three times twenty ( ৩ বার ২০ = ৬০ )",
-    "more than three"
-   ],
-   "answer": "three times twenty ( ৩ বার ২০ = ৬০ )",
-   "explanation": "",
-   "source": "১৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২২",
-   "confidence": "high",
-   "bcs": 16
   },
   {
    "id": "expert-ch58-0930-442",
@@ -6420,24 +5793,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch58-0932-452",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "If a man is “Worth his salt” he is ---.",
-   "options": [
-    "a soldier",
-    "a thirsty man",
-    "a worthless employee",
-    "a highly paid worker"
-   ],
-   "answer": "a highly paid worker",
-   "explanation": "",
-   "source": "১৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২৪",
-   "confidence": "high",
-   "bcs": 18
-  },
-  {
    "id": "expert-ch58-0932-453",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -6470,24 +5825,6 @@
    "source": "পল্লী উন্ন. ও সম. বিভাগের ১টি বাড়ি ১টি খা. প্রকল্পে উপজেলা সমন্বয়কারী-২০১৭",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২৫",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch58-0933-460",
-   "subject": "English Language & Literature",
-   "topic": "Idioms & Phrases",
-   "question": "What is the meaning of 'White Elephant'?",
-   "options": [
-    "A very costly and troublesome possessing",
-    "A precious and rare possession",
-    "An elephant of white colour",
-    "A big elephant"
-   ],
-   "answer": "A very costly and troublesome possessing",
-   "explanation": "কাজে আসে না অথচ দামি ও অসুবিধাজনক সম্পত্তি/ a very costly and troublesome possession.",
-   "source": "১০তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯২৫",
-   "confidence": "high",
-   "bcs": 10
   },
   {
    "id": "expert-ch58-0933-456",

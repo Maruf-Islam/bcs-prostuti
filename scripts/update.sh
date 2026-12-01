@@ -37,6 +37,7 @@ step "২/৭ ব্যাকআপ"
 
 step "৩/৭ টেস্ট"
 python3 scripts/validate.py --quiet
+python3 scripts/dedupe.py --check >/dev/null || { echo "একই প্রশ্ন একাধিকবার আছে — চালান: python3 scripts/dedupe.py"; exit 1; }
 ./gradlew --quiet testDebugUnitTest
 
 step "৪/৭ সংস্করণ"

@@ -122,24 +122,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch31-0464-46",
-   "subject": "English Language & Literature",
-   "topic": "WH Question",
-   "question": "Which of the following sentence is correct?",
-   "options": [
-    "Why you have done this?",
-    "Why did you have done this?",
-    "Why have you done this?",
-    "Why you had done this?"
-   ],
-   "answer": "Why have you done this?",
-   "explanation": "",
-   "source": "১৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫৬",
-   "confidence": "high",
-   "bcs": 15
-  },
-  {
    "id": "expert-ch31-0464-47",
    "subject": "English Language & Literature",
    "topic": "WH Question",

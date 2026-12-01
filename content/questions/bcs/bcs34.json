@@ -633,24 +633,6 @@
    "confidence": "high"
   },
   {
-   "id": "bcs34-036",
-   "subject": "মানসিক দক্ষতা",
-   "topic": "অ্যানালজি",
-   "question": "Tiger : Zoology :: Mars :—",
-   "options": [
-    "Astrology",
-    "Cryptology",
-    "Astronomy",
-    "Telescopy"
-   ],
-   "answer": "Astronomy",
-   "explanation": "",
-   "source": "৩৪তম বিসিএস",
-   "bcs": 34,
-   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
-   "confidence": "high"
-  },
-  {
    "id": "bcs34-037",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -1135,42 +1117,6 @@
    "bcs": 34,
    "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
    "confidence": "high"
-  },
-  {
-   "id": "bcs34-064",
-   "subject": "সাধারণ বিজ্ঞান",
-   "topic": "জীববিজ্ঞান",
-   "question": "সুষম খাদ্যের উপাদান কয়টি?",
-   "options": [
-    "৪টি",
-    "৬টি",
-    "৫টি",
-    "৮টি"
-   ],
-   "answer": "৬টি",
-   "explanation": "",
-   "source": "৩৪তম বিসিএস",
-   "bcs": 34,
-   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
-   "confidence": "high"
-  },
-  {
-   "id": "bcs34-065",
-   "subject": "সাধারণ বিজ্ঞান",
-   "topic": "জীববিজ্ঞান",
-   "question": "ইনসুলিন নিঃসৃত হয় কোথা থেকে?",
-   "options": [
-    "অগ্ন্যাশয় হতে",
-    "প্যানক্রিয়াস হতে",
-    "লিভার হতে",
-    "পিটুইটারী গ্লান্ড হতে"
-   ],
-   "answer": "অগ্ন্যাশয় হতে",
-   "explanation": "বইয়ের উত্তর 'ক, খ' — অগ্ন্যাশয় ও প্যানক্রিয়াস একই অঙ্গ, দুটি অপশনই সঠিক। প্রয়োজনে অপশন সম্পাদনা করুন।",
-   "source": "৩৪তম বিসিএস",
-   "bcs": 34,
-   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
-   "confidence": "low"
   },
   {
    "id": "bcs34-066",

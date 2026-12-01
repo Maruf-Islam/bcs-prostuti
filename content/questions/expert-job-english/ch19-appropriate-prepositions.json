@@ -21,24 +21,6 @@
    "bcs": 24
   },
   {
-   "id": "expert-ch19-0293-02",
-   "subject": "English Language & Literature",
-   "topic": "Appropriate Prepositions",
-   "question": "What are you so angry ---? ( তুমি কোন/কি বিষয়ে এত রাগান্বিত? )",
-   "options": [
-    "about",
-    "at",
-    "with",
-    "for"
-   ],
-   "answer": "about",
-   "explanation": "",
-   "source": "২৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৫",
-   "confidence": "high",
-   "bcs": 25
-  },
-  {
    "id": "expert-ch19-0293-03",
    "subject": "English Language & Literature",
    "topic": "Appropriate Prepositions",
@@ -144,24 +126,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৫",
    "confidence": "high",
    "bcs": 36
-  },
-  {
-   "id": "expert-ch19-0293-09",
-   "subject": "English Language & Literature",
-   "topic": "Appropriate Prepositions",
-   "question": "Eight/Nine men were concerned --- the plot.",
-   "options": [
-    "at",
-    "with",
-    "in",
-    "for"
-   ],
-   "answer": "in",
-   "explanation": "কোন ষড়যন্ত্রে জড়িত থাকা বা সংশ্লিষ্ট থাকা অর্থে Concern in বসে। কিন্তু কোনো কিছুর জন্য উদ্বিগ্ন হওয়া অর্থে Concern for বসে। বাক্যের অর্থ: দশজন লোকে ষড়যন্ত্র নিয়ে উদ্বিগ্ন ছিল।",
-   "source": "৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৫",
-   "confidence": "high",
-   "bcs": 38
   },
   {
    "id": "expert-ch19-0293-10",
@@ -605,7 +569,7 @@
     "from"
    ],
    "answer": "for",
-   "explanation": "",
+   "explanation": "কোন কিছুর জন্য ছল/অজুহাত বুঝাতে Excuse, pretext; ইত্যাদির পর for বসে। সমজাতীয় অর্থে of এর ব্যবহার থেকে ৩টি প্রশ্ন-",
    "source": "২১তম বিসিএস (লিখিত)",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৭",
    "confidence": "high",
@@ -646,24 +610,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৭",
    "confidence": "high",
    "bcs": 27
-  },
-  {
-   "id": "expert-ch19-0295-37",
-   "subject": "English Language & Literature",
-   "topic": "Appropriate Prepositions",
-   "question": "Choose the correct sentence:",
-   "options": [
-    "He refrained to take any drastic action.",
-    "He refrained on taking any drastic action.",
-    "He refrained in taking any drastic action.",
-    "He refrained from taking any drastic action."
-   ],
-   "answer": "He refrained from taking any drastic action.",
-   "explanation": "",
-   "source": "৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৭",
-   "confidence": "high",
-   "bcs": 38
   },
   {
    "id": "expert-ch19-0295-38",
@@ -738,24 +684,6 @@
    "bcs": 26
   },
   {
-   "id": "expert-ch19-0296-43",
-   "subject": "English Language & Literature",
-   "topic": "Appropriate Prepositions",
-   "question": "He warned me --- the danger. (সে বিপদটির ব্যাপারে আমাকে সর্তক করল)",
-   "options": [
-    "about",
-    "on",
-    "of",
-    "for"
-   ],
-   "answer": "of",
-   "explanation": "",
-   "source": "৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৮",
-   "confidence": "high",
-   "bcs": 38
-  },
-  {
    "id": "expert-ch19-0296-44",
    "subject": "English Language & Literature",
    "topic": "Appropriate Prepositions",
@@ -826,24 +754,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৮",
    "confidence": "high",
    "bcs": 17
-  },
-  {
-   "id": "expert-ch19-0296-48",
-   "subject": "English Language & Literature",
-   "topic": "Appropriate Prepositions",
-   "question": "His illness is a mere pretext --- his absence.",
-   "options": [
-    "to",
-    "with",
-    "for",
-    "from"
-   ],
-   "answer": "for",
-   "explanation": "কোন কিছুর জন্য ছল/অজুহাত বুঝাতে Excuse, pretext; ইত্যাদির পর for বসে। সমজাতীয় অর্থে of এর ব্যবহার থেকে ৩টি প্রশ্ন-",
-   "source": "২১তম বিসিএস (লিখিত)",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮৮",
-   "confidence": "high",
-   "bcs": 21
   },
   {
    "id": "expert-ch19-0296-49",

@@ -14,63 +14,11 @@
     "Numerical"
    ],
    "answer": "Enumerate",
-   "explanation": "এই প্রশ্নে প্রকৃত উত্তর Enumerate; তবে Enumerate না থাকলে number উত্তর করা যেতো।",
+   "explanation": "এই প্রশ্নে প্রকৃত উত্তর Enumerate; তবে Enumerate না থাকলে number উত্তর করা যেতো। ইংরেজি শব্দের Singular-Plural: ইংরেজি শব্দগুলোর Singular number কিছু নিয়ম ও পার্থক্য নিচে ধারাবাহিকভাবে দেওয়া হলো-",
    "source": "৩৬তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৪",
    "confidence": "high",
    "bcs": 36
-  },
-  {
-   "id": "expert-ch06-0082-02",
-   "subject": "English Language & Literature",
-   "topic": "Number",
-   "question": "What is the plural form of the word ‘louse’?",
-   "options": [
-    "louses",
-    "lice",
-    "lices",
-    "licess"
-   ],
-   "answer": "lice",
-   "explanation": "",
-   "source": "৩৮তম বিসিএস ও অন্যান্য",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৪",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch06-0082-03",
-   "subject": "English Language & Literature",
-   "topic": "Number",
-   "question": "Identity the word that remains the same in plural form.",
-   "options": [
-    "deer",
-    "horse",
-    "elephant",
-    "tiger"
-   ],
-   "answer": "deer",
-   "explanation": "Sheep, deer, pair এগুলো নিজেই Plural; এদের সাথে s/es যুক্ত হয় না।",
-   "source": "৪২তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৪",
-   "confidence": "high",
-   "bcs": 42
-  },
-  {
-   "id": "expert-ch06-0082-05",
-   "subject": "English Language & Literature",
-   "topic": "Number",
-   "question": "Which one of the following words is in singular form?",
-   "options": [
-    "agenda",
-    "oases",
-    "radius",
-    "formulae"
-   ],
-   "answer": "radius",
-   "explanation": "radius হচ্ছে singular এর plural হলো Radii/ Radiuses; অন্যান্য অপশনে শব্দগুলো plural;",
-   "source": "৩৭-তম ও ৩৮-তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৪",
-   "confidence": "high"
   },
   {
    "id": "expert-ch06-0082-06",
@@ -102,27 +50,10 @@
    ],
    "answer": "Radius",
    "explanation": "Bacterium-Bacteria, Phenomenon- Phenomena, Radius- Radii/ Radiuses, Criterion- Criteria . ~ 74 ~ Follow Expert, Be Expert টপিকভিত্তিক Basic + Advanced Rules",
-   "source": "৩৮তম, ৩৭তম বিসিএস, ও অন্যান্য",
+   "source": "৩৮তম, ৩৭তম বিসিএস, ও অন্যান্য · ৩৮তম, ৩৭তম বিসিএস, রাঃবিঃ (G-২) ১৭-১৮, বাণিজ্য মন্ত্রণালয়ের অধীনে বাংলাদেশ ট্যারিপ কমিশনের গবেষণা কর্মকর্তা - ১৮",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৪",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch06-0083-01",
-   "subject": "English Language & Literature",
-   "topic": "Number",
-   "question": "The verb of “Number” is-",
-   "options": [
-    "Number",
-    "Enumerate",
-    "Numbering",
-    "Numerical"
-   ],
-   "answer": "Enumerate",
-   "explanation": "এই প্রশ্নে প্রকৃত উত্তর Enumerate; তবে Enumerate না থাকলে number উত্তর করা যেতো। ইংরেজি শব্দের Singular-Plural: ইংরেজি শব্দগুলোর Singular number কিছু নিয়ম ও পার্থক্য নিচে ধারাবাহিকভাবে দেওয়া হলো-",
-   "source": "৩৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৫",
    "confidence": "high",
-   "bcs": 36
+   "bcs": 37
   },
   {
    "id": "expert-ch06-0083-02",
@@ -567,23 +498,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch06-0087-32",
-   "subject": "English Language & Literature",
-   "topic": "Number",
-   "question": "What is the plural form of the word ‘louse’?",
-   "options": [
-    "louses",
-    "lice",
-    "lices",
-    "licess"
-   ],
-   "answer": "lice",
-   "explanation": "কতকগুলো Noun এর মাঝের Vowel এবং Consonant পরিবর্তন করে Plural করতে হবে।যেমন: Singular- Louse, Dormouse, Mouse; Plural- Lice, Dormice, Mice",
-   "source": "৩৮তম বিসিএস, পরিবার কল্যাণ পরিদর্শিকা প্রশিক্ষণার্থী -১০, কারিগরি শিক্ষা অধি. (০৫ মার্চ ২১)",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭৯",
-   "confidence": "high"
-  },
-  {
    "id": "expert-ch06-0087-33",
    "subject": "English Language & Literature",
    "topic": "Number",
@@ -992,24 +906,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch06-0091-60",
-   "subject": "English Language & Literature",
-   "topic": "Number",
-   "question": "Liza had given me two ---.",
-   "options": [
-    "pair of jean",
-    "pairs of jean",
-    "pair of jeans",
-    "pairs of jeans"
-   ],
-   "answer": "pair of jeans",
-   "explanation": "Pair এর সাথে s যুক্ত হয় না কিন্তু jeans এর সাথে s বসে।",
-   "source": "৪২তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
-   "confidence": "high",
-   "bcs": 42
-  },
-  {
    "id": "expert-ch06-0091-61",
    "subject": "English Language & Literature",
    "topic": "Number",
@@ -1025,24 +921,6 @@
    "source": "সংস্কৃতি বিষয়ক মন্ত্রণা লয়ের প্রত্নতত্ত্ব অধিদপ্তরের এস্টিমেটর ১৯",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch06-0091-62",
-   "subject": "English Language & Literature",
-   "topic": "Number",
-   "question": "Identify the word that can be used as both singular and plural:",
-   "options": [
-    "Wood",
-    "light",
-    "issue",
-    "fish"
-   ],
-   "answer": "fish",
-   "explanation": "",
-   "source": "৪১তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
-   "confidence": "high",
-   "bcs": 41
   },
   {
    "id": "expert-ch06-0091-63",
@@ -1061,24 +939,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
    "confidence": "high",
    "bcs": 40
-  },
-  {
-   "id": "expert-ch06-0091-64",
-   "subject": "English Language & Literature",
-   "topic": "Number",
-   "question": "Identity the word that remains the same in plural form.",
-   "options": [
-    "deer",
-    "horse",
-    "elephant",
-    "tiger"
-   ],
-   "answer": "deer",
-   "explanation": "",
-   "source": "৪২তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৩",
-   "confidence": "high",
-   "bcs": 42
   },
   {
    "id": "expert-ch06-0091-65",
@@ -1519,23 +1379,6 @@
    "answer": "spectra",
    "explanation": "",
    "source": "জাঃকঃকাঃনঃইঃবিঃ ইউনিট এ - এল ২০১৮ -১৯ , ১২তম প্রভাষক নিবন্ধন ২০১৫ , সড়ক ও জনপথ গণপূর্ত অধিদপ্তর উপ সহকারী প্রকৌশলী (সিভিল) - ১০, বাংলাদেশ কৃষি ব্যাংক অফিসার (ক্যাশ) ২০১৭",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch06-0095-95",
-   "subject": "English Language & Literature",
-   "topic": "Number",
-   "question": "Which one is singular form.",
-   "options": [
-    "Bacteria",
-    "Phenomena",
-    "Radius",
-    "Criteria"
-   ],
-   "answer": "Radius",
-   "explanation": "",
-   "source": "৩৮তম, ৩৭তম বিসিএস, রাঃবিঃ (G-২) ১৭-১৮, বাণিজ্য মন্ত্রণালয়ের অধীনে বাংলাদেশ ট্যারিপ কমিশনের গবেষণা কর্মকর্তা - ১৮",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮৭",
    "confidence": "high"
   },

@@ -33,7 +33,7 @@
    ],
    "answer": "had",
    "explanation": "",
-   "source": "৩৬তম বিসিএস",
+   "source": "৩৬তম বিসিএস · ৩৬, ৩৫তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২০",
    "confidence": "high",
    "bcs": 36
@@ -175,24 +175,6 @@
    "source": "রাঃবিঃ ০৯-১০",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৪",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch38-0532-10",
-   "subject": "English Language & Literature",
-   "topic": "Conditional Sentence",
-   "question": "If a ruby is heated, it ----- temporarily lose its colour. ( ruby শব্দের অর্থ - কালো/ লাল মূল্যবান পাথর )",
-   "options": [
-    "will",
-    "would",
-    "does",
-    "has"
-   ],
-   "answer": "will",
-   "explanation": "",
-   "source": "১৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫২৪",
-   "confidence": "high",
-   "bcs": 18
   },
   {
    "id": "expert-ch38-0532-11",
@@ -945,24 +927,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch38-0538-71",
-   "subject": "English Language & Literature",
-   "topic": "Conditional Sentence",
-   "question": "This could have worked if I --- been more cautious/far-sighted.",
-   "options": [
-    "had",
-    "have",
-    "might",
-    "would"
-   ],
-   "answer": "had",
-   "explanation": "",
-   "source": "৩৬, ৩৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩০",
-   "confidence": "high",
-   "bcs": 36
-  },
-  {
    "id": "expert-ch38-0538-72",
    "subject": "English Language & Literature",
    "topic": "Conditional Sentence",
@@ -1201,24 +1165,6 @@
    "source": "আইন, বিচার ও সংসদ বিষয়ক মন্ত্রণালয়ের সাব- রেজিস্ট্রার-১৬, ঢাঃবিঃ (D) ০২-০৩",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩১",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch38-0540-94",
-   "subject": "English Language & Literature",
-   "topic": "Conditional Sentence",
-   "question": "If I had known, you were coming ---.",
-   "options": [
-    "I would go to the station",
-    "I would have gone to the station",
-    "I had gone to the station",
-    "I would be going to the station"
-   ],
-   "answer": "I would have gone to the station",
-   "explanation": "",
-   "source": "২৩তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩২",
-   "confidence": "high",
-   "bcs": 23
   },
   {
    "id": "expert-ch38-0540-96",
@@ -1528,23 +1474,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch38-0543-126",
-   "subject": "English Language & Literature",
-   "topic": "Conditional Sentence",
-   "question": "I will write down the phone number --- I forget.",
-   "options": [
-    "if",
-    "unless",
-    "even though",
-    "in case"
-   ],
-   "answer": "in case",
-   "explanation": "",
-   "source": "ঢাঃবিঃ (B) ০৭-০৮",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৫",
-   "confidence": "high"
-  },
-  {
    "id": "expert-ch38-0543-128",
    "subject": "English Language & Literature",
    "topic": "Conditional Sentence",
@@ -1566,23 +1495,6 @@
    "subject": "English Language & Literature",
    "topic": "Conditional Sentence",
    "question": "While going to office, take your umbrella --- it rains. (চঃবিঃ (C) ০৭-০৮)",
-   "options": [
-    "unless",
-    "until",
-    "in case",
-    "although"
-   ],
-   "answer": "in case",
-   "explanation": "",
-   "source": "ঢাঃবিঃ (B) ০৩-০৪",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩৫",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch38-0543-130",
-   "subject": "English Language & Literature",
-   "topic": "Conditional Sentence",
-   "question": "Choose the right option. Give her a telephone number --- she gets lost.",
    "options": [
     "unless",
     "until",

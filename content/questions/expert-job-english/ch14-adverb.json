@@ -39,24 +39,6 @@
    "bcs": 38
   },
   {
-   "id": "expert-ch14-0213-03",
-   "subject": "English Language & Literature",
-   "topic": "Adverb",
-   "question": "‘Come on, it’s time to go home’ Here ‘home’ is a/an-",
-   "options": [
-    "noun",
-    "verb",
-    "adjective",
-    "adverb"
-   ],
-   "answer": "adverb",
-   "explanation": "",
-   "source": "৪১তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০৫",
-   "confidence": "high",
-   "bcs": 41
-  },
-  {
    "id": "expert-ch14-0214-01",
    "subject": "English Language & Literature",
    "topic": "Adverb",
@@ -191,24 +173,6 @@
    "source": "বি আর সি সিনিয়র অফিসার-৯৮",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০৬",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch14-0215-11",
-   "subject": "English Language & Literature",
-   "topic": "Adverb",
-   "question": "The mother sat <u>vigilantly</u> beside the sick baby . Here “vigilantly” is-",
-   "options": [
-    "a",
-    "noun",
-    "an",
-    "adverb"
-   ],
-   "answer": "noun",
-   "explanation": "",
-   "source": "৩৭তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০৭",
-   "confidence": "high",
-   "bcs": 37
   },
   {
    "id": "expert-ch14-0215-12",
@@ -649,23 +613,6 @@
    "answer": "Adverb",
    "explanation": "",
    "source": "ঢাকা পানি সরবরাহ ও পয়ঃনিষ্কাশন কতৃর্পক্ষ ( WASA )-এর উপ-সহকারী প্রকৌশলী (সিভিল) ২০১৯",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২১১",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch14-0219-45",
-   "subject": "English Language & Literature",
-   "topic": "Adverb",
-   "question": "There are many reasons --- people make friends.",
-   "options": [
-    "why",
-    "for",
-    "as",
-    "although"
-   ],
-   "answer": "why",
-   "explanation": "",
-   "source": "বঃবিঃ (Unit-B ) : ১৪-১৫",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২১১",
    "confidence": "high"
   },
@@ -1344,8 +1291,8 @@
     "none"
    ],
    "answer": "adverb",
-   "explanation": "",
-   "source": "প্রাথমিক সহকারী শিক্ষক -১০",
+   "explanation": "comparative degree তে যত---তত অর্থে more ব্যবহৃত হলে তা adverb হবে। কারণ more শব্দটি main verb কে modify করে। যেমন: The more you read , the more you learn.",
+   "source": "প্রাথমিক সহকারী শিক্ষক -১০ · প্রাথমিক সহকারী শিক্ষক-১০",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২১৭",
    "confidence": "high"
   },

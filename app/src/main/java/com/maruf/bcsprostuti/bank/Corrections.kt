@@ -53,6 +53,14 @@ class Corrections(private val kv: KvDao, private val content: ContentDao) {
         content.upsertQuestions(listOf(fixed(q, c)))
     }
 
+    /** Duplicates merged away ([from] id → kept id): a fix on a removed copy moves to the kept question unless it has its own. */
+    suspend fun moveAll(from: Map<String, String>) {
+        val all = all()
+        val moved = from.filter { (old, new) -> old in all && new !in all }
+        if (moved.isEmpty()) return
+        kv.put(KvEntry(KEY, json.encodeToString(ser, all + moved.map { (old, new) -> new to all.getValue(old) })))
+    }
+
     /** After an import: put the user's fixes back into the (possibly overwritten) rows. */
     suspend fun applyTo(ids: Collection<String>) {
         val all = all()

@@ -39,23 +39,6 @@
    "bcs": 10
   },
   {
-   "id": "expert-ch03-0016-03",
-   "subject": "English Language & Literature",
-   "topic": "Noun",
-   "question": "The <u>warning</u> of the authority falls on deaf ears. Here warning-",
-   "options": [
-    "adjective",
-    "noun",
-    "adverb",
-    "verb"
-   ],
-   "answer": "noun",
-   "explanation": "Determiner(the) এবং Preposition (of) এর মাঝে একটি মাত্র word থাকলে তা noun হয়।",
-   "source": "৩৯ তম বিসিএস (বিশেষ)",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮",
-   "confidence": "high"
-  },
-  {
    "id": "expert-ch03-0016-04",
    "subject": "English Language & Literature",
    "topic": "Noun",
@@ -108,24 +91,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮",
    "confidence": "high",
    "bcs": 24
-  },
-  {
-   "id": "expert-ch03-0016-07",
-   "subject": "English Language & Literature",
-   "topic": "Noun",
-   "question": "Which word is correct?",
-   "options": [
-    "Furnitures",
-    "Informations",
-    "Scenaries",
-    "Proceeds"
-   ],
-   "answer": "Proceeds",
-   "explanation": "Proceeds (noun)- অর্থ আয় বা লাভ বা ফলাফল। অন্য অপশনগুলো ভুল কারণ এগুলোর সাথে s যুক্ত যাবে না। নিয়ম: uncountable noun এর Plural করা যায় না। -----০০---- টপিকভিত্তিক Basic + Advanced Rules",
-   "source": "৪২তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৮",
-   "confidence": "high",
-   "bcs": 42
   },
   {
    "id": "expert-ch03-0017-01",
@@ -599,7 +564,7 @@
    ],
    "answer": "father",
    "explanation": "",
-   "source": "স্থানীয় সরকার, পল্লী উন্নয়ন ও সম. মন্ত্র ণা. সহকারী প্রকৌশলী (সিভিল) -১৭",
+   "source": "স্থানীয় সরকার, পল্লী উন্নয়ন ও সম. মন্ত্র ণা. সহকারী প্রকৌশলী (সিভিল) -১৭ · স্থানীয় সরকার, পল্লি উন্নয়ন ও সমবায় মন্ত্রণা. সহ. প্রকৌশলী (সিভিল)-১৭",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩",
    "confidence": "high"
   },
@@ -633,7 +598,7 @@
    ],
    "answer": "water",
    "explanation": "",
-   "source": "(কলেজ/সমপর্যায়) নিবন্ধন ও প্রত্যয়ন পরীক্ষা-১১, রাঃ বিঃ (D) অবাণিজ্য ১৫-১৬",
+   "source": "(কলেজ/সমপর্যায়) নিবন্ধন ও প্রত্যয়ন পরীক্ষা-১১, রাঃ বিঃ (D) অবাণিজ্য ১৫-১৬ · (কলেজ/সমপর্যায়) নিবন্ধন ও প্রত্যয়ন পরীক্ষা-১১, রাঃবিঃ (D ) অবাণিজ্য ১৫-১৬",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩",
    "confidence": "high"
   },
@@ -1078,24 +1043,6 @@
    "source": "সরকারী কর্ম কমি. (সিনি. ইন্সট্রাক্টর) ১৮ সেপ্টে. ২১",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch03-0025-81",
-   "subject": "English Language & Literature",
-   "topic": "Noun",
-   "question": "What kind of noun is “girl ”",
-   "options": [
-    "Proper noun",
-    "Common noun",
-    "Material noun",
-    "Collective noun"
-   ],
-   "answer": "Common noun",
-   "explanation": "",
-   "source": "১০তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৭",
-   "confidence": "high",
-   "bcs": 10
   },
   {
    "id": "expert-ch03-0025-79",
@@ -2000,24 +1947,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch03-0036-156",
-   "subject": "English Language & Literature",
-   "topic": "Noun",
-   "question": "Frailty thy name is woman. Here ‘frailty ( ভঙ্গুরতা)’ is-",
-   "options": [
-    "a noun",
-    "an adjective",
-    "an adverb",
-    "a verb"
-   ],
-   "answer": "a noun",
-   "explanation": "",
-   "source": "৩৭তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৮",
-   "confidence": "high",
-   "bcs": 37
-  },
-  {
    "id": "expert-ch03-0036-157",
    "subject": "English Language & Literature",
    "topic": "Noun",
@@ -2322,24 +2251,6 @@
    "source": "খুঃবিঃ ০৮-০৯ ( বিজ্ঞান, প্রকৌশল স্কুল) ০৮-০৯, ইঃবিঃ (F) ১৫-১৬",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩০",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch03-0039-184",
-   "subject": "English Language & Literature",
-   "topic": "Noun",
-   "question": "Which word is correct?",
-   "options": [
-    "Furnitures",
-    "Informations",
-    "Scenaries",
-    "Proceeds"
-   ],
-   "answer": "Proceeds",
-   "explanation": "অপশন a,b,c ভুল কারণ uncountable noun এর সাথে s যুক্ত হয় না। অন্যদিকে Proceeds শব্দটির সাথে s সাধারণভাবেই যুক্ত। যার অর্থ মুনাফা/ profit-",
-   "source": "৪২তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩১",
-   "confidence": "high",
-   "bcs": 42
   },
   {
    "id": "expert-ch03-0039-185",

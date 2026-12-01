@@ -21,24 +21,6 @@
    "bcs": 24
   },
   {
-   "id": "expert-ch35-0507-02",
-   "subject": "English Language & Literature",
-   "topic": "Tense with Conjunctions",
-   "question": "He walks as if he --- lame.",
-   "options": [
-    "was",
-    "were",
-    "had been",
-    "is"
-   ],
-   "answer": "were",
-   "explanation": "",
-   "source": "৩৯তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৯৯",
-   "confidence": "high",
-   "bcs": 39
-  },
-  {
    "id": "expert-ch35-0507-05",
    "subject": "English Language & Literature",
    "topic": "Tense with Conjunctions",
@@ -147,42 +129,6 @@
    "bcs": 26
   },
   {
-   "id": "expert-ch35-0508-01",
-   "subject": "English Language & Literature",
-   "topic": "Tense with Conjunctions",
-   "question": "I opened the door as soon as I --- the bell.",
-   "options": [
-    "have heard",
-    "was hearing",
-    "heard",
-    "am heard"
-   ],
-   "answer": "heard",
-   "explanation": "As soon as যুক্ত একটি clause past indefinite tense- এ হলে অপর টিও past indefinite tense হয়। বাক্যের বাংলা “ আমি বেল শুনেই/ শোনামাত্রই দরজা খুললাম ”",
-   "source": "২৪তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০০",
-   "confidence": "high",
-   "bcs": 24
-  },
-  {
-   "id": "expert-ch35-0508-11",
-   "subject": "English Language & Literature",
-   "topic": "Tense with Conjunctions",
-   "question": "They suffered much --- tornado had hit their village?",
-   "options": [
-    "until",
-    "since",
-    "as if",
-    "let alone"
-   ],
-   "answer": "since",
-   "explanation": "“ যেহেতু/ কারণ ” অর্থে যেই অংশে কারণ থাকে সেটি since যুক্ত past perfect tense, অপর অংশ/ফলাফল অংশ Past Ind. tense হয়। গঠন: Past Ind. + since+ past perfect. যেমন: They suffered much since tornado had hit the village. ( তারা অনেক ভুগেছিলো কারণ গ্রামে টর্নেডো আঘাত হেনেছিলো ) Till/ Until/ Unless এর ব্যবহার থেকে ১টি প্রশ্ন",
-   "source": "৩১তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০০",
-   "confidence": "high",
-   "bcs": 31
-  },
-  {
    "id": "expert-ch35-0508-03",
    "subject": "English Language & Literature",
    "topic": "Tense with Conjunctions",
@@ -280,7 +226,7 @@
    ],
    "answer": "He talks as if he knew everything.",
    "explanation": "",
-   "source": "১২ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়-২) ২০১৫, প্রাক-প্রাথমিক সহঃ শিঃ নিঃ পরিক্ষা-১৫",
+   "source": "১২ তম বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন পরীক্ষা (স্কুল পর্যায়-২) ২০১৫, প্রাক-প্রাথমিক সহঃ শিঃ নিঃ পরিক্ষা-১৫ · প্রাক-প্রাথমিক সহঃ শিঃ নিঃ পরিক্ষা-১৫",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০১",
    "confidence": "high"
   },
@@ -591,24 +537,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch35-0512-35",
-   "subject": "English Language & Literature",
-   "topic": "Tense with Conjunctions",
-   "question": "When water --- , it turns into ice.",
-   "options": [
-    "will freeze",
-    "freezes",
-    "would freeze",
-    "froze"
-   ],
-   "answer": "freezes",
-   "explanation": "",
-   "source": "৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৪",
-   "confidence": "high",
-   "bcs": 38
-  },
-  {
    "id": "expert-ch35-0512-37",
    "subject": "English Language & Literature",
    "topic": "Tense with Conjunctions",
@@ -814,42 +742,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch35-0514-67",
-   "subject": "English Language & Literature",
-   "topic": "Tense with Conjunctions",
-   "question": "My uncle arrived while I --- the dinner. ( যখন আমি রাতের খাবার রান্না করছিলাম তখন আমার চা পেঁৗছেছিলো )",
-   "options": [
-    "would cook",
-    "had cooked",
-    "cook",
-    "was cooking"
-   ],
-   "answer": "was cooking",
-   "explanation": "",
-   "source": "২৪তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৬",
-   "confidence": "high",
-   "bcs": 24
-  },
-  {
-   "id": "expert-ch35-0514-69",
-   "subject": "English Language & Literature",
-   "topic": "Tense with Conjunctions",
-   "question": "As they waited Rahim argued against war ----.",
-   "options": [
-    "while his brother discusses the effects of pollution.",
-    "while his brother discussed the effects of pollution.",
-    "while his brother was discussing the effects of pollution.",
-    "while his brother had discussing the effects of pollution."
-   ],
-   "answer": "while his brother was discussing the effects of pollution.",
-   "explanation": "",
-   "source": "২১তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৬",
-   "confidence": "high",
-   "bcs": 21
-  },
-  {
    "id": "expert-ch35-0514-70",
    "subject": "English Language & Literature",
    "topic": "Tense with Conjunctions",
@@ -865,24 +757,6 @@
    "source": "বাংলাদেশ ব্যাংক (সহ. পরিচালক) -১৩",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৬",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch35-0514-71",
-   "subject": "English Language & Literature",
-   "topic": "Tense with Conjunctions",
-   "question": "Do not make a noise while your father - -- . (তোমার পিতা ঘুমাচ্ছে গোলমাল করো না)",
-   "options": [
-    "is",
-    "sleeping",
-    "has",
-    "slept"
-   ],
-   "answer": "is",
-   "explanation": "",
-   "source": "২৪, ২৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৬",
-   "confidence": "high",
-   "bcs": 26
   },
   {
    "id": "expert-ch35-0514-72",
@@ -1021,24 +895,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch35-0516-85",
-   "subject": "English Language & Literature",
-   "topic": "Tense with Conjunctions",
-   "question": "They suffered much --- tornado had hit their village?",
-   "options": [
-    "until",
-    "since",
-    "as if",
-    "let alone"
-   ],
-   "answer": "since",
-   "explanation": "",
-   "source": "৩১তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৮",
-   "confidence": "high",
-   "bcs": 31
-  },
-  {
    "id": "expert-ch35-0516-86",
    "subject": "English Language & Literature",
    "topic": "Tense with Conjunctions",
@@ -1124,23 +980,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch35-0517-95",
-   "subject": "English Language & Literature",
-   "topic": "Tense with Conjunctions",
-   "question": "No sooner had the teacher --- the class than the students stood up.",
-   "options": [
-    "enter",
-    "entering",
-    "entered",
-    "was entering"
-   ],
-   "answer": "entered",
-   "explanation": "",
-   "source": "রাঃবিঃ ০৮-০৯",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৯",
-   "confidence": "high"
-  },
-  {
    "id": "expert-ch35-0517-96",
    "subject": "English Language & Literature",
    "topic": "Tense with Conjunctions",
@@ -1158,57 +997,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch35-0517-97",
-   "subject": "English Language & Literature",
-   "topic": "Tense with Conjunctions",
-   "question": "No sooner--- I shut the door, when the telephone rang.",
-   "options": [
-    "had",
-    "did",
-    "will",
-    "would"
-   ],
-   "answer": "had",
-   "explanation": "",
-   "source": "চঃবিঃ (D) ১৭-১৮",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৯",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch35-0517-101",
-   "subject": "English Language & Literature",
-   "topic": "Tense with Conjunctions",
-   "question": "সে এমনভাবে কথা বলে যেন সব জানে। -বাক্যটির সঠিক ইংরেজি কি?",
-   "options": [
-    "He talks after knowing everything.",
-    "He talks like he knows everything.",
-    "He talks knowing everything.",
-    "He talks as if he knew everything."
-   ],
-   "answer": "He talks as if he knew everything.",
-   "explanation": "",
-   "source": "প্রাক-প্রাথমিক সহঃ শিঃ নিঃ পরিক্ষা-১৫",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৯",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch35-0517-102",
-   "subject": "English Language & Literature",
-   "topic": "Tense with Conjunctions",
-   "question": "He --- up at 7 O’clock every morning. ( সে প্রতিদিন সকাল ৭টায় ঘুম হতে উঠে )",
-   "options": [
-    "got",
-    "getting",
-    "get",
-    "gets"
-   ],
-   "answer": "gets",
-   "explanation": "",
-   "source": "রাঃবিঃ ০৬-০৭",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৯",
-   "confidence": "high"
-  },
-  {
    "id": "expert-ch35-0517-98",
    "subject": "English Language & Literature",
    "topic": "Tense with Conjunctions",
@@ -1220,8 +1008,8 @@
     "A gold is a precious metal."
    ],
    "answer": "Scarcely had we started when it began to rain.",
-   "explanation": "",
-   "source": "প্রাথমিক বিদ্যালয় প্রধান শিক্ষক (রাজশাহী ন বিভাগ)-০৮",
+   "explanation": "a) অর্থগত কারণে grasp বাদ দিয়ে miss হবে। c) তে interrogative বাক্যে subject এর আগে auxiliary verb হয় বিধায় why have you --- হবে। d) Gold একটি uncountable noun বিধায় এর সামনে a বসবে না।",
+   "source": "প্রাথমিক বিদ্যালয় প্রধান শিক্ষক (রাজশাহী ন বিভাগ)-০৮ · প্রাথমিক সহকারী শিক্ষক(রাজশাহী)-০৮",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৯",
    "confidence": "high"
   },
@@ -1239,23 +1027,6 @@
    "answer": "None.",
    "explanation": "",
    "source": "ইঃবিঃ ০৪-০৫",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৯",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch35-0517-104",
-   "subject": "English Language & Literature",
-   "topic": "Tense with Conjunctions",
-   "question": "“I have been waiting --- half past three.” ( সে সাড়ে তিনটা হতে অপেক্ষা করছে )",
-   "options": [
-    "from",
-    "over",
-    "till",
-    "since"
-   ],
-   "answer": "since",
-   "explanation": "half past three অর্থ ৩টা ৩০মিনিট যা ঘড়ির নির্দিষ্ট সময় নির্দেশ করে বিধায় since বসেছে। =======Chapter Close======",
-   "source": "চঃবিঃ ০৮- ০৯",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০৯",
    "confidence": "high"
   }

@@ -264,42 +264,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch59-0940-18",
-   "subject": "English Language & Literature",
-   "topic": "Foreign Phrases",
-   "question": "Full expression of “N.B.” is–",
-   "options": [
-    "note before",
-    "nota bene",
-    "note beside",
-    "note better"
-   ],
-   "answer": "nota bene",
-   "explanation": "",
-   "source": "৩৪তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩২",
-   "confidence": "high",
-   "bcs": 34
-  },
-  {
-   "id": "expert-ch59-0940-19",
-   "subject": "English Language & Literature",
-   "topic": "Foreign Phrases",
-   "question": "N.B. (Nota Bene) means-",
-   "options": [
-    "Note well",
-    "take notice",
-    "look into",
-    "a+b"
-   ],
-   "answer": "a+b",
-   "explanation": "",
-   "source": "৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩২",
-   "confidence": "high",
-   "bcs": 38
-  },
-  {
    "id": "expert-ch59-0940-20",
    "subject": "English Language & Literature",
    "topic": "Foreign Phrases",
@@ -348,40 +312,6 @@
    "explanation": "",
    "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ ১৮-১৯ ইউনিট ডি, Sonali Bank Ltd. (SO) - ১৪",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩২",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch59-0940-23",
-   "subject": "English Language & Literature",
-   "topic": "Foreign Phrases",
-   "question": "“Novel” means something new and derived from –",
-   "options": [
-    "French",
-    "Arabic",
-    "Latin",
-    "Greek"
-   ],
-   "answer": "Latin",
-   "explanation": "",
-   "source": "সহকারী থানা শিক্ষা অফিসার-০৬",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩২",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch59-0941-26",
-   "subject": "English Language & Literature",
-   "topic": "Foreign Phrases",
-   "question": "What is the meaning of the word “inter alia”?",
-   "options": [
-    "Between the place",
-    "Among other things",
-    "Above all",
-    "None of the above"
-   ],
-   "answer": "Among other things",
-   "explanation": "",
-   "source": "মাধ্যমিক সহকারী শিক্ষক-০৯",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩৩",
    "confidence": "high"
   },
   {
@@ -505,24 +435,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch59-0942-37",
-   "subject": "English Language & Literature",
-   "topic": "Foreign Phrases",
-   "question": "Cul-de-sac means-",
-   "options": [
-    "selection",
-    "dead end",
-    "error",
-    "bubble"
-   ],
-   "answer": "dead end",
-   "explanation": "",
-   "source": "২২তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩৪",
-   "confidence": "high",
-   "bcs": 22
-  },
-  {
    "id": "expert-ch59-0942-38",
    "subject": "English Language & Literature",
    "topic": "Foreign Phrases",
@@ -555,24 +467,6 @@
    "source": "৮ম বিজেএস (সহকারী জজ)-১৩",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩৪",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch59-0942-44",
-   "subject": "English Language & Literature",
-   "topic": "Foreign Phrases",
-   "question": "The phrase “nouveau riche” means-",
-   "options": [
-    "Riche rich",
-    "well of",
-    "New high class",
-    "New rich"
-   ],
-   "answer": "New rich",
-   "explanation": "",
-   "source": "৩৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩৪",
-   "confidence": "high",
-   "bcs": 35
   }
  ]
 }

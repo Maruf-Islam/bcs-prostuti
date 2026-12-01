@@ -175,8 +175,8 @@ def check_content(f, d, cfg, seen):
         if s and s not in cfg["subject_names"]:
             err(f, f"{w}: subject হুবহু নাম হতে হবে (পেয়েছি '{s}')")
         opts = q.get("options", [])
-        if opts and len(opts) != 4:
-            warn(f, f"{w}: {len(opts)}টি অপশন (সাধারণত ৪টি)")
+        if opts and len(opts) not in (4, 5):
+            warn(f, f"{w}: {len(opts)}টি অপশন (সাধারণত ৪টি, পেট্রোবাংলায় ৫টি)")
         if opts and ans and ans not in opts:
             err(f, f"{w}: answer অপশনের কোনোটার সাথে হুবহু মেলে না")
         if len(set(opts)) != len(opts):

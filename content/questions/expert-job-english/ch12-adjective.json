@@ -3,42 +3,6 @@
  "pack": "expert-job-english-ch12",
  "questions": [
   {
-   "id": "expert-ch12-0198-01",
-   "subject": "English Language & Literature",
-   "topic": "Adjective",
-   "question": "“Please write to me at the above address.” Here “above” is-",
-   "options": [
-    "noun",
-    "adverb",
-    "preposition",
-    "adjective"
-   ],
-   "answer": "adjective",
-   "explanation": "এখানে article(the) এবং noun(address) এর মাঝের above শব্দটি adjective এর ন্যায় বসেছে।",
-   "source": "৪০তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯০",
-   "confidence": "high",
-   "bcs": 40
-  },
-  {
-   "id": "expert-ch12-0198-03",
-   "subject": "English Language & Literature",
-   "topic": "Adjective",
-   "question": "Depression is often <u>hereditary.</u> The underlined word is a/an-",
-   "options": [
-    "adverb",
-    "noun",
-    "adjective",
-    "verb"
-   ],
-   "answer": "adjective",
-   "explanation": "সাধারণত Linking verb+ Adverb + adjective হয়। এখানে “is” linking verb এরপর “often” Adverb এবং তার পরের শব্দটি Adjective",
-   "source": "৩৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯০",
-   "confidence": "high",
-   "bcs": 35
-  },
-  {
    "id": "expert-ch12-0198-04",
    "subject": "English Language & Literature",
    "topic": "Adjective",
@@ -771,24 +735,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch12-0205-56",
-   "subject": "English Language & Literature",
-   "topic": "Adjective",
-   "question": "All the people at the NAM conference are ---.",
-   "options": [
-    "mathematic teachers",
-    "mathematics teachers",
-    "mathematics teacher",
-    "mathematic’s teachers"
-   ],
-   "answer": "mathematics teachers",
-   "explanation": "Mathematics শব্দের সাথে এমনিতেই s থাকে। আর শুরুতে all the People আছে তাই teacher s হবে।",
-   "source": "১৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৭",
-   "confidence": "high",
-   "bcs": 18
-  },
-  {
    "id": "expert-ch12-0205-60",
    "subject": "English Language & Literature",
    "topic": "Adjective",
@@ -1229,24 +1175,6 @@
    "source": "পরিবার কল্যাণ পরিদর্শিকা প্রশিক্ষণার্থী-১৫, প্রাথমিক সহকারী শিক্ষক-১০",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৯৯",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch12-0208-94",
-   "subject": "English Language & Literature",
-   "topic": "Adjective",
-   "question": "Depression is often <u>hereditary.</u> The underlined word is a/an-",
-   "options": [
-    "adverb",
-    "noun",
-    "adjective",
-    "verb"
-   ],
-   "answer": "adjective",
-   "explanation": "",
-   "source": "৩৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২০০",
-   "confidence": "high",
-   "bcs": 35
   },
   {
    "id": "expert-ch12-0208-95",

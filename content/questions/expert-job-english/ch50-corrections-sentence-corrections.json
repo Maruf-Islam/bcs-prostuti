@@ -21,24 +21,6 @@
    "bcs": 11
   },
   {
-   "id": "expert-ch50-0706-02",
-   "subject": "English Language & Literature",
-   "topic": "Corrections",
-   "question": "Which one is a correct sentence?",
-   "options": [
-    "The doctor found my pulse.",
-    "The doctor took my pulse.",
-    "The doctor examined my pulse.",
-    "The doctor saw my pulse."
-   ],
-   "answer": "The doctor took my pulse.",
-   "explanation": "",
-   "source": "৪১তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৮",
-   "confidence": "high",
-   "bcs": 41
-  },
-  {
    "id": "expert-ch50-0706-03",
    "subject": "English Language & Literature",
    "topic": "Corrections",
@@ -68,7 +50,7 @@
     "Rahim ate the whole fish almost."
    ],
    "answer": "Rahim ate almost the whole fish.",
-   "explanation": "কোন কিছুর প্রায়/কাছাকাছি বুঝাতে almost/ nearly/about +--- Noun বসে। ( রহিম প্রায় পুরো মাছটি খেয়ে নিলো) এরূপ অর্থ প্রদানে [প্রায় পুরো মাছটি] = [the whole fish] এর পূর্বে almost বসেছে Group Verb Related correction:",
+   "explanation": "কোন কিছুর প্রায়/ কাছাকাছি বুঝাতে almost/ nearly/ about ইত্যাদি main verb এর ঠিক পরেই বসে তাই অপশন a সঠিক উত্তর। Chapter Link: এ অধ্যায় সংক্রান্ত আরো অনেক Correction MCQ পাবেন মূল অধ্যায়ে। Article Related Correction",
    "source": "২৩তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৮",
    "confidence": "high",
@@ -109,24 +91,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৯",
    "confidence": "high",
    "bcs": 16
-  },
-  {
-   "id": "expert-ch50-0707-02",
-   "subject": "English Language & Literature",
-   "topic": "Corrections",
-   "question": "Choose the correct sentence. ( ধনীরা সবসময় সুখী নয়/সুখী হয় না)",
-   "options": [
-    "The rich is not always happy.",
-    "Rich is not always happy.",
-    "The rich is not happy always.",
-    "The rich are not always happy."
-   ],
-   "answer": "The rich are not always happy.",
-   "explanation": "Rich (Adjective) subject হয় না বিধায় অপশন- b ভুল; আর the rich( ধনীরা ) যা plural noun যার পর verb plural হয় ; তাই a, c ভুল এবং সঠিক উত্তর- d;",
-   "source": "১১তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৯৯",
-   "confidence": "high",
-   "bcs": 11
   },
   {
    "id": "expert-ch50-0708-03",
@@ -231,24 +195,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch50-0708-09",
-   "subject": "English Language & Literature",
-   "topic": "Corrections",
-   "question": "Which of the following is a correct sentence?",
-   "options": [
-    "He was so clever to miss the point.",
-    "He was too clever not to miss the point.",
-    "He is too clever to miss the point.",
-    "He was clever to grasp the point."
-   ],
-   "answer": "He is too clever to miss the point.",
-   "explanation": "option- a ভুল কারণ so--- that বসে। অপশন b ভুল কারণ too ---- to যুক্ত বাক্য এমনিতেই নেগেটিভ তাই ঐ বাক্যে no/not বসে না। অপশন c সঠিক। আর option- d, too --- to এর মত গঠনগত হয়নি তাই ভুল।",
-   "source": "১৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০০",
-   "confidence": "high",
-   "bcs": 15
-  },
-  {
    "id": "expert-ch50-0708-10",
    "subject": "English Language & Literature",
    "topic": "Corrections",
@@ -281,24 +227,6 @@
    "source": "ঢাঃবিঃ (D) ০৮-০৯",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০১",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch50-0709-12",
-   "subject": "English Language & Literature",
-   "topic": "Corrections",
-   "question": "Choose the correct sentence.",
-   "options": [
-    "Rahim ate almost the whole fish.",
-    "Rahim almost ate the whole fish",
-    "Almost Rahim ate the whole fish.",
-    "Rahim ate the whole fish almost."
-   ],
-   "answer": "Rahim ate almost the whole fish.",
-   "explanation": "কোন কিছুর প্রায়/ কাছাকাছি বুঝাতে almost/ nearly/ about ইত্যাদি main verb এর ঠিক পরেই বসে তাই অপশন a সঠিক উত্তর। Chapter Link: এ অধ্যায় সংক্রান্ত আরো অনেক Correction MCQ পাবেন মূল অধ্যায়ে। Article Related Correction",
-   "source": "২৩তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০১",
-   "confidence": "high",
-   "bcs": 23
   },
   {
    "id": "expert-ch50-0709-14",
@@ -414,8 +342,8 @@
     "He is the best boy in the class."
    ],
    "answer": "He is the best boy in the class.",
-   "explanation": "",
-   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক -০১",
+   "explanation": "A পারিবারিক সম্পর্কে র বাইরে কারো সাথে বয়সে বড় বুঝাতে oldest হবে। B comparatively better একসাথে বসে না তাই যেকোন একটা হবে। C better than এর স্থলে the best of থাকলে সঠিক হতো;",
+   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক -০১ · প্রাথমিক সহকারী শিক্ষক ( IDA/ADB Project- ০১",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০২",
    "confidence": "high"
   },
@@ -435,24 +363,6 @@
    "source": "প্রতিরক্ষা মন্ত্রণালয়ের অধীনে সাইফার অফিসার -৯৯",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৩",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch50-0711-29",
-   "subject": "English Language & Literature",
-   "topic": "Corrections",
-   "question": "Which of the following sentence is correct one?",
-   "options": [
-    "Paper is made of wood.",
-    "Paper is made from wood.",
-    "Paper is made by wood.",
-    "Paper is made on wood."
-   ],
-   "answer": "Paper is made from wood.",
-   "explanation": "",
-   "source": "৩৬, ২১তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৩",
-   "confidence": "high",
-   "bcs": 36
   },
   {
    "id": "expert-ch50-0711-30",
@@ -932,23 +842,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch50-0715-62",
-   "subject": "English Language & Literature",
-   "topic": "Corrections",
-   "question": "Which of the following sentence is incorrect -",
-   "options": [
-    "Are you on this committee?",
-    "What’s the time by your watch?",
-    "He repented of his action.",
-    "Each of the boys have a pen."
-   ],
-   "answer": "Each of the boys have a pen.",
-   "explanation": "",
-   "source": "জাতীয় কবি কাজী ন: ই: বি: (ডি - - ইউনিট): ১৬-১৭",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৭",
-   "confidence": "high"
-  },
-  {
    "id": "expert-ch50-0715-64",
    "subject": "English Language & Literature",
    "topic": "Corrections",
@@ -1013,23 +906,6 @@
    "answer": "It is a quarter past ten.",
    "explanation": "সময় বলার ক্ষেত্রে ১৫ মিনিট বুঝাতে a quarter হয়। তাই উত্তর b; বাক্যের বাংলা: এখন সোয়া দশটা বাজে।",
    "source": "পরিবার পরিকল্পনা অধিদপ্তরে সহকারী পরিকল্পনা কর্মকর্তা -১২",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৭",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch50-0715-68",
-   "subject": "English Language & Literature",
-   "topic": "Corrections",
-   "question": "Identify the faulty sentence.",
-   "options": [
-    "It is eleven-thirty.",
-    "It is half past eleven.",
-    "It is quarter to past-eleven.",
-    "It is eleven O’clock."
-   ],
-   "answer": "It is quarter to past-eleven.",
-   "explanation": "ভুল অপশন বের করতে বলেছে। অপশন c তে quarter এর আগে a নাই তাই এটিই ভুল হিসেবে উত্তর। Mixed Chapter Based MCQ যে সমস্ত সমস্যা বেশি দেখানো হয়েছে- সেগুলো সংক্ষেপে বুঝে নিন, Slow and steady এর পর win( ভুল ) কিন্তু wins Time and tide এর পর waits( ভুল ) কিন্তু wait সঠিক: স্বাক্ষর করা অর্থে Sign( চিহ্ন ) ভুল: কিন্তু Signature( বাড়ীতে যাওয়া অর্থে go/ went to home( ভুল ) কিন্তু কালি দিয়ে লিখার ক্ষেত্রে by/with ink এর স্থলে in ink শারিরীক অসুস্থ অর্থে sick (ভুল) ill সঠিক, My father is sick/ ill. [sick জীবিকা নির্বাহ অর্থে Bread and butter are( ভুল ) কিন্তু সন্দেহের সুযোগ নেই/ পর্যাপ্ত সুযোগ নেই /জায়গা নেই /উপায় no room সঠিক; There is no room for doubt in it. There is no room in the bench. Since + নির্দিষ্ট সময়, for + অনির্দিষ্ট সময়: যুক্ত বাক্যটি I have been waiting here since morning. He has been reading for six months.",
-   "source": "অর্থ মন্ত্রণালয়ের অধীন জাতীয় সঞ্চয় পরিদপ্তরের সহকারী পরিচালক -০৭",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৭",
    "confidence": "high"
   },
@@ -1132,23 +1008,6 @@
    "answer": "He was too clever to miss the point.",
    "explanation": "A তে than এর পূর্বে comparative হয় বিধায় good এর স্থানে better হবে। B তে interrogative বাক্যে subject এর আগে auxiliary verb হয় বিধায় why have you --- হবে। D admits এর সাথে of হবে।",
    "source": "প্রাথমিক সহকারী শিক্ষক (মেঘনা)-১২",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৯",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch50-0717-78",
-   "subject": "English Language & Literature",
-   "topic": "Corrections",
-   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
-   "options": [
-    "He was too clever to grasp the point.",
-    "Scarcely had we started when it began to rain.",
-    "Why you have done this?",
-    "A Gold is a precious metal."
-   ],
-   "answer": "Scarcely had we started when it began to rain.",
-   "explanation": "a) অর্থগত কারণে grasp বাদ দিয়ে miss হবে। c) তে interrogative বাক্যে subject এর আগে auxiliary verb হয় বিধায় why have you --- হবে। d) Gold একটি uncountable noun বিধায় এর সামনে a বসবে না।",
-   "source": "প্রাথমিক সহকারী শিক্ষক(রাজশাহী)-০৮",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০৯",
    "confidence": "high"
   },
@@ -2135,23 +1994,6 @@
    "answer": "Listen to my advice.",
    "explanation": "luggage , information এরা uncountable noun যার plural হয় না বিধায় a, d ভুল। এবং b সঠিক। sweet (adjective) কে জোড় প্রদান করতে too এর স্থলে very হবে।",
    "source": "প্রাথমিক সহকারী শিক্ষক (রাজশাহী বিভাগ)-০৭",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২১",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch50-0729-174",
-   "subject": "English Language & Literature",
-   "topic": "Corrections",
-   "question": "কোন বাক্যটি শুদ্ধ?",
-   "options": [
-    "Among my friends he is eldest.",
-    "He is comparatively better today.",
-    "He is better than all the boys.",
-    "He is the best boy in the class."
-   ],
-   "answer": "He is the best boy in the class.",
-   "explanation": "A পারিবারিক সম্পর্কে র বাইরে কারো সাথে বয়সে বড় বুঝাতে oldest হবে। B comparatively better একসাথে বসে না তাই যেকোন একটা হবে। C better than এর স্থলে the best of থাকলে সঠিক হতো;",
-   "source": "প্রাথমিক সহকারী শিক্ষক ( IDA/ADB Project- ০১",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭২১",
    "confidence": "high"
   },

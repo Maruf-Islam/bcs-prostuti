@@ -3,42 +3,6 @@
  "pack": "expert-job-english-ch07",
  "questions": [
   {
-   "id": "expert-ch07-0101-01",
-   "subject": "English Language & Literature",
-   "topic": "Gender",
-   "question": "The word “sibling” means-",
-   "options": [
-    "a brother",
-    "a sister",
-    "a brother or sister",
-    "an infant"
-   ],
-   "answer": "a brother or sister",
-   "explanation": "",
-   "source": "৪০তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩",
-   "confidence": "high",
-   "bcs": 40
-  },
-  {
-   "id": "expert-ch07-0101-02",
-   "subject": "English Language & Literature",
-   "topic": "Gender",
-   "question": "Which one of the following is a common gender?",
-   "options": [
-    "king",
-    "sovereign",
-    "emperor",
-    "queen"
-   ],
-   "answer": "sovereign",
-   "explanation": "king( রাজা ) = Masculine; sovereign ( শাসক ) = Common; emperor ( সম্রাট ) = Masculine; queen ( রাণী ) = Feminine;",
-   "source": "৪১তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৩",
-   "confidence": "high",
-   "bcs": 41
-  },
-  {
    "id": "expert-ch07-0101-04",
    "subject": "English Language & Literature",
    "topic": "Gender",
@@ -174,42 +138,6 @@
    "source": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের স্বাস্থ্য প্রকৌশল অধিদপ্তররের এস্টিমেটর (পুর)- ১৯, প্রাক. সহ. শিক্ষক ২০১৮ (স্থগিত ২০১৪) ২০ জেলা",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৪",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch07-0103-09",
-   "subject": "English Language & Literature",
-   "topic": "Gender",
-   "question": "The word “sibling” means-",
-   "options": [
-    "a brother",
-    "a sister",
-    "a brother or sister",
-    "an infant"
-   ],
-   "answer": "a brother or sister",
-   "explanation": "",
-   "source": "৪০তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৫",
-   "confidence": "high",
-   "bcs": 40
-  },
-  {
-   "id": "expert-ch07-0103-05",
-   "subject": "English Language & Literature",
-   "topic": "Gender",
-   "question": "Which one of the following is a common gender?",
-   "options": [
-    "king",
-    "sovereign",
-    "emperor",
-    "queen"
-   ],
-   "answer": "sovereign",
-   "explanation": "king( রাজা ) = Masculine; sovereign ( শাসক ) = Common; emperor ( সম্রাট ) = Masculine; queen ( রাণী ) = Feminine;",
-   "source": "৪১তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৫",
-   "confidence": "high",
-   "bcs": 41
   },
   {
    "id": "expert-ch07-0103-10",
@@ -552,24 +480,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch07-0106-32",
-   "subject": "English Language & Literature",
-   "topic": "Gender",
-   "question": "What is the opposite/masculine gender of “Mare”?",
-   "options": [
-    "Mermaid",
-    "stallion",
-    "bear",
-    "dog"
-   ],
-   "answer": "stallion",
-   "explanation": "",
-   "source": "৩৪তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮",
-   "confidence": "high",
-   "bcs": 34
-  },
-  {
    "id": "expert-ch07-0106-33",
    "subject": "English Language & Literature",
    "topic": "Gender",
@@ -582,7 +492,7 @@
    ],
    "answer": "drone",
    "explanation": "bee স্ত্রী মৌমাছি masculine form হলো drone পুং মৌমাছি। hart অর্থ হরিণ colt অর্থ অশ্বশাবক আর stag অর্থ হরিণ।",
-   "source": "শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের শ্রম পরিদর্শক (সেফটি); মেকানিক্যালর ে টকনোলজি - ১৯, মাধ্য. ও উচ্চ মাধ্য. শিক্ষা অধি. ( প্রদর্শক) ২৭ আগস্ট ২১",
+   "source": "শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের শ্রম পরিদর্শক (সেফটি); মেকানিক্যালর ে টকনোলজি - ১৯, মাধ্য. ও উচ্চ মাধ্য. শিক্ষা অধি. ( প্রদর্শক) ২৭ আগস্ট ২১ · গণপূর্ত অধিদপ্তরের উপসহকারী প্রকৌশলী - ১১, পররাষ্ট্র মন্ত্রণালয়ের সাইফার অফিসার- ১২, প্রাক - প্রাথমিক সহকারী শিক্ষক (সিলেট) -১৫, ইঃবিঃ ( B) ১৩- ১৪, বেসাম. বিমান কতৃর্. (Inspector) ১০ সেপ্টে. ২১",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯৮",
    "confidence": "high"
   },
@@ -1314,23 +1224,6 @@
    "answer": "Sow",
    "explanation": "",
    "source": "পাঃবিঃপ্রঃবিঃ (বিজ্ঞান) ১৬- ১৭, কুঃবিঃ( B ) ১৫-১৬",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch07-0110-85",
-   "subject": "English Language & Literature",
-   "topic": "Gender",
-   "question": "What is the masculine form of “Bee”?",
-   "options": [
-    "Hart",
-    "Drone",
-    "stag",
-    "colt"
-   ],
-   "answer": "Drone",
-   "explanation": "",
-   "source": "গণপূর্ত অধিদপ্তরের উপসহকারী প্রকৌশলী - ১১, পররাষ্ট্র মন্ত্রণালয়ের সাইফার অফিসার- ১২, প্রাক - প্রাথমিক সহকারী শিক্ষক (সিলেট) -১৫, ইঃবিঃ ( B) ১৩- ১৪, বেসাম. বিমান কতৃর্. (Inspector) ১০ সেপ্টে. ২১",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০২",
    "confidence": "high"
   },

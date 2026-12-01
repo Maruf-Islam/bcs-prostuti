@@ -1299,24 +1299,6 @@
    "confidence": "high"
   },
   {
-   "id": "bcs29-073",
-   "subject": "সাধারণ বিজ্ঞান",
-   "topic": "জীববিজ্ঞান",
-   "question": "সুষম খাদ্যের উপাদান কয়টি?",
-   "options": [
-    "৪টি",
-    "৫টি",
-    "৬টি",
-    "৮টি"
-   ],
-   "answer": "৬টি",
-   "explanation": "",
-   "source": "২৯তম বিসিএস",
-   "bcs": 29,
-   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
-   "confidence": "high"
-  },
-  {
    "id": "bcs29-074",
    "subject": "সাধারণ বিজ্ঞান",
    "topic": "শক্তি ও পরিবেশ",

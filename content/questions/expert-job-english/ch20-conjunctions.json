@@ -15,7 +15,7 @@
    ],
    "answer": "although I was",
    "explanation": "",
-   "source": "৩৫তম বিসিএস (লিখিত)",
+   "source": "৩৫তম বিসিএস (লিখিত) · আইন, বিচার ও ন সংসদ মন্ত্রণালয়ের সহকারী সচিব (ড্রাফটিং)-০৫",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৫৪",
    "confidence": "high",
    "bcs": 35
@@ -68,7 +68,7 @@
     "let alone"
    ],
    "answer": "since",
-   "explanation": "since এর পূর্বের অংশ past indefinite tense হলে পরের অংশ past perfect tense হতে পারে। In case, In case of, if, থেকে ১টি প্রশ্ন",
+   "explanation": "“ যেহেতু/ কারণ ” অর্থে যেই অংশে কারণ থাকে সেটি since যুক্ত past perfect tense, অপর অংশ/ফলাফল অংশ Past Ind. tense হয়। গঠন: Past Ind. + since+ past perfect. যেমন: They suffered much since tornado had hit the village. ( তারা অনেক ভুগেছিলো কারণ গ্রামে টর্নেডো আঘাত হেনেছিলো ) Till/ Until/ Unless এর ব্যবহার থেকে ১টি প্রশ্ন",
    "source": "৩১তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৫৪",
    "confidence": "high",
@@ -91,24 +91,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৫৪",
    "confidence": "high",
    "bcs": 24
-  },
-  {
-   "id": "expert-ch20-0362-06",
-   "subject": "English Language & Literature",
-   "topic": "Conjunctions",
-   "question": "'I shall help you <u>provided</u> you obey me.' Here the underlined word is a/an-",
-   "options": [
-    "adverb",
-    "adjective",
-    "conjunction",
-    "verb"
-   ],
-   "answer": "conjunction",
-   "explanation": "এই বাক্যের Provided অর্থ “যদি” যা মূলত if এর মতই একটি conjunction; [বিশ্লেষণমূলক আলোচনাসহ এই বইটি দেশের সকল ছাত্রছাত্রীদের হাতে পেঁৗছাতে চাই। এজন্য আপনাদের আন্তরিক সহযোগিতা কাম্য। বইটি ভালো লাগলে আপনার বন্ধুকে রেফার করুন] / বিস্তারিত আলোচনা এখান থেকে শুরু এই অধ্যায়ের সাথে প্রাসঙ্গিক বিষয়/ অধ্যায় হলো- relative pronoun/ relative adjective/ relative adverb, Clause, etc. থাকলে structural sentence অধ্যায়ের সাথে সহজে যোগসূত্র স্থাপন করা যাবে। তাই",
-   "source": "৪১তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৫৪",
-   "confidence": "high",
-   "bcs": 41
   },
   {
    "id": "expert-ch20-0364-01",
@@ -1489,24 +1471,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch20-0375-101",
-   "subject": "English Language & Literature",
-   "topic": "Conjunctions",
-   "question": "'I shall help you <u>provided</u> you obey me.' Here the underlined word is a/an-",
-   "options": [
-    "adverb",
-    "adjective",
-    "conjunction",
-    "verb"
-   ],
-   "answer": "conjunction",
-   "explanation": "",
-   "source": "৪১তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৬৭",
-   "confidence": "high",
-   "bcs": 41
-  },
-  {
    "id": "expert-ch20-0376-105",
    "subject": "English Language & Literature",
    "topic": "Conjunctions",
@@ -1590,24 +1554,6 @@
    "source": "৯ম প্রভাষক নিবন্ধন-১৩, ইঃবিঃ (G) ১৬-১৭",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৬৮",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch20-0376-114",
-   "subject": "English Language & Literature",
-   "topic": "Conjunctions",
-   "question": "Select the right word: “He ran fast lest he --- miss the train.”",
-   "options": [
-    "may",
-    "should",
-    "might",
-    "would"
-   ],
-   "answer": "should",
-   "explanation": "",
-   "source": "২৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৬৮",
-   "confidence": "high",
-   "bcs": 26
   },
   {
    "id": "expert-ch20-0376-109",
@@ -2035,24 +1981,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch20-0379-140",
-   "subject": "English Language & Literature",
-   "topic": "Conjunctions",
-   "question": "They suffered much --- tornado had hit their village.",
-   "options": [
-    "until",
-    "since",
-    "as if",
-    "let alone"
-   ],
-   "answer": "since",
-   "explanation": "since এর পূর্বের অংশ past indefinite tense হলে পরের অংশ past perfect tense হতে পারে।",
-   "source": "৩১তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭১",
-   "confidence": "high",
-   "bcs": 31
-  },
-  {
    "id": "expert-ch20-0379-141",
    "subject": "English Language & Literature",
    "topic": "Conjunctions",
@@ -2184,7 +2112,7 @@
    ],
    "answer": "in case",
    "explanation": "",
-   "source": "মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তরের পরিদর্শক-১৩",
+   "source": "মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তরের পরিদর্শক-১৩ · ঢাঃবিঃ (B) ০৭-০৮",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭২",
    "confidence": "high"
   },
@@ -2221,24 +2149,6 @@
    "source": "ঢাঃবিঃ (C) ১৪-১৫ , চঃবিঃ (C) ০৭-০৮",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭২",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch20-0380-153",
-   "subject": "English Language & Literature",
-   "topic": "Conjunctions",
-   "question": "Water boils --- you heat it to 100 degree centigrade.",
-   "options": [
-    "despite",
-    "until",
-    "if",
-    "although"
-   ],
-   "answer": "if",
-   "explanation": "",
-   "source": "২৪তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭২",
-   "confidence": "high",
-   "bcs": 24
   },
   {
    "id": "expert-ch20-0380-148",
@@ -2462,23 +2372,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch20-0382-167",
-   "subject": "English Language & Literature",
-   "topic": "Conjunctions",
-   "question": "--- a child can understand it.",
-   "options": [
-    "Though",
-    "Even",
-    "Although",
-    "Since"
-   ],
-   "answer": "Even",
-   "explanation": "",
-   "source": "বিভিন্ন মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা (মুক্তিযোদ্ধা কোটা)-১৮",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৪",
-   "confidence": "high"
-  },
-  {
    "id": "expert-ch20-0382-01",
    "subject": "English Language & Literature",
    "topic": "Conjunctions",
@@ -2543,40 +2436,6 @@
    "answer": "should",
    "explanation": "",
    "source": "চঃবিঃ ০৬-০৭",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৪",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch20-0382-168",
-   "subject": "English Language & Literature",
-   "topic": "Conjunctions",
-   "question": "There are many reasons --- people make friends.",
-   "options": [
-    "why",
-    "for",
-    "as",
-    "although"
-   ],
-   "answer": "why",
-   "explanation": "",
-   "source": "বঃবিঃ (B) ১৪-১৫",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৪",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch20-0382-06",
-   "subject": "English Language & Literature",
-   "topic": "Conjunctions",
-   "question": "I could not sleep --- very tired.",
-   "options": [
-    "although I was",
-    "in spite of",
-    "despite",
-    "despite I was"
-   ],
-   "answer": "although I was",
-   "explanation": "",
-   "source": "আইন, বিচার ও ন সংসদ মন্ত্রণালয়ের সহকারী সচিব (ড্রাফটিং)-০৫",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৩৭৪",
    "confidence": "high"
   },

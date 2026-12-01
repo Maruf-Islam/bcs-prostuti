@@ -51,7 +51,7 @@
    ],
    "answer": "A letter was being written by Shila.",
    "explanation": "",
-   "source": "১৬তম বিসিএস",
+   "source": "১৬তম বিসিএস · PSC এর সহকারী পরিচালক-০৬, জনস্বাস্থ্য প্রকৌশল অধিদপ্তরে উপ-সহকারী প্রকৌশলী (সিভিল)-১৫, থানা সহকারী শিক্ষা অফিসার-০৪",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৩",
    "confidence": "high",
    "bcs": 16
@@ -123,28 +123,10 @@
    ],
    "answer": "He is known to me.",
    "explanation": "",
-   "source": "৩০তম বিসিএস",
+   "source": "৩০তম বিসিএস · প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (২৫ জেলা) -১৯/ (কপোতাক্ষ) -১০, রেজিস্টার্ড প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (জবা) -১১, জঃবিঃ ( C ) ১৫-১৬, গণপূর্ত অধিদপ্তরের উপসহকারী প্রকৌশলী (সিভিল)-১৭, এই নিয়মে হুবহু কমন প্রশ্ন: প্রাথমিক বিদ্যালয় সহকারী র্শিক্ষক (১র্- ধাপ)- ১৯",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৪",
    "confidence": "high",
    "bcs": 30
-  },
-  {
-   "id": "expert-ch41-0592-08",
-   "subject": "English Language & Literature",
-   "topic": "Voice Change",
-   "question": "The passive of- “Do you know them?”",
-   "options": [
-    "Are they known by you?",
-    "Would they be known by you?",
-    "Are they known with you?",
-    "Are they known to you?"
-   ],
-   "answer": "Are they known to you?",
-   "explanation": "",
-   "source": "৩৯তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৪",
-   "confidence": "high",
-   "bcs": 39
   },
   {
    "id": "expert-ch41-0592-11",
@@ -163,24 +145,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৪",
    "confidence": "high",
    "bcs": 26
-  },
-  {
-   "id": "expert-ch41-0592-12",
-   "subject": "English Language & Literature",
-   "topic": "Voice Change",
-   "question": "Who is calling me? The best passive form is-",
-   "options": [
-    "By whom am I being called?",
-    "By whom am I called?",
-    "By whom I was called?",
-    "By whom I am called?"
-   ],
-   "answer": "By whom am I being called?",
-   "explanation": "",
-   "source": "৪০তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৪",
-   "confidence": "high",
-   "bcs": 40
   },
   {
    "id": "expert-ch41-0592-13",
@@ -217,24 +181,6 @@
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৪",
    "confidence": "high",
    "bcs": 26
-  },
-  {
-   "id": "expert-ch41-0592-16",
-   "subject": "English Language & Literature",
-   "topic": "Voice Change",
-   "question": "Identify the right passive voice of ‘It is impossible to do this’",
-   "options": [
-    "Doing this is impossible.",
-    "This is impossible to be done.",
-    "This is must be done.",
-    "This can’t be done."
-   ],
-   "answer": "This is impossible to be done.",
-   "explanation": "",
-   "source": "৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৪",
-   "confidence": "high",
-   "bcs": 38
   },
   {
    "id": "expert-ch41-0595-01",
@@ -371,24 +317,6 @@
    "source": "কুঃবিঃ (C) ১৫-১৬",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৮",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch41-0597-12",
-   "subject": "English Language & Literature",
-   "topic": "Voice Change",
-   "question": "The best passive form of- “We don’t like idle people.”",
-   "options": [
-    "We are not liked by idle people.",
-    "Idle people are not like us.",
-    "Idle people are not liked by us.",
-    "Idle people are not of our liking."
-   ],
-   "answer": "Idle people are not liked by us.",
-   "explanation": "",
-   "source": "১৭তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৮৯",
-   "confidence": "high",
-   "bcs": 17
   },
   {
    "id": "expert-ch41-0597-14",
@@ -593,40 +521,6 @@
    "explanation": "",
    "source": "দুর্নীতি দমন বু্যরোর পরিদর্শক-০৩, প্রশাসানিক কর্মকর্তা (পররাষ্ট্র)-০৪, প্রাথমিক সহকারী শিক্ষক (করতোয়া)-১৩, গৃহায়ন ও গনপূর্ত মন্ত্রণালয়ের আবাসন পরিদপ্তরের সহকারী পরিচালক-০৬, ডেন্টাল ভর্তি পরীক্ষা ১৭-১৮",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯১",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch41-0599-34",
-   "subject": "English Language & Literature",
-   "topic": "Voice Change",
-   "question": "The correct passive of- “Shila was writing a letter.” is-",
-   "options": [
-    "A letter was writing by Shila.",
-    "A letter is being put into a stable.",
-    "A letter was being written by Shila.",
-    "A letter was been written by Shila."
-   ],
-   "answer": "A letter was being written by Shila.",
-   "explanation": "",
-   "source": "PSC এর সহকারী পরিচালক-০৬, জনস্বাস্থ্য প্রকৌশল অধিদপ্তরে উপ-সহকারী প্রকৌশলী (সিভিল)-১৫, থানা সহকারী শিক্ষা অফিসার-০৪",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯১",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch41-0600-36",
-   "subject": "English Language & Literature",
-   "topic": "Voice Change",
-   "question": "The passive of- “I have written a letter.”",
-   "options": [
-    "A letter is being written by me.",
-    "A letter has being written by me.",
-    "A letter has been written by me.",
-    "A letter was being written by me."
-   ],
-   "answer": "A letter has been written by me.",
-   "explanation": "",
-   "source": "বাংলাদেশ প্রতিযোগিতা কমিশনের বিভিন্ন পদ -১৯",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯২",
    "confidence": "high"
   },
   {
@@ -851,24 +745,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch41-0602-55",
-   "subject": "English Language & Literature",
-   "topic": "Voice Change",
-   "question": "The correct passive form of “You must shut these doors.",
-   "options": [
-    "These must be shut doors.",
-    "Shut the you must.",
-    "shut must be the doors.",
-    "These doors must be shut."
-   ],
-   "answer": "These doors must be shut.",
-   "explanation": "",
-   "source": "৩৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৪",
-   "confidence": "high",
-   "bcs": 35
-  },
-  {
    "id": "expert-ch41-0603-58",
    "subject": "English Language & Literature",
    "topic": "Voice Change",
@@ -951,23 +827,6 @@
    "answer": "He was shocked at the news.",
    "explanation": "",
    "source": "বেঃরঃবি (বিজনেস স্ট্যাডিস অনুষদ) ১১-১২, ইঃবিঃ (D) ১৩-১৪",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৬",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch41-0604-67",
-   "subject": "English Language & Literature",
-   "topic": "Voice Change",
-   "question": "The passive form of- “I know him.”",
-   "options": [
-    "He is known by me.",
-    "He is known to me.",
-    "I was known by him.",
-    "He was known to me"
-   ],
-   "answer": "He is known to me.",
-   "explanation": "",
-   "source": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (২৫ জেলা) -১৯/ (কপোতাক্ষ) -১০, রেজিস্টার্ড প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (জবা) -১১, জঃবিঃ ( C ) ১৫-১৬, গণপূর্ত অধিদপ্তরের উপসহকারী প্রকৌশলী (সিভিল)-১৭, এই নিয়মে হুবহু কমন প্রশ্ন: প্রাথমিক বিদ্যালয় সহকারী র্শিক্ষক (১র্- ধাপ)- ১৯",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৬",
    "confidence": "high"
   },
@@ -1143,24 +1002,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch41-0607-82",
-   "subject": "English Language & Literature",
-   "topic": "Voice Change",
-   "question": "The passive of- “Do you know them?”",
-   "options": [
-    "Are they known by you?",
-    "Would they be known by you?",
-    "Are they known with you?",
-    "Are they known to you?"
-   ],
-   "answer": "Are they known to you?",
-   "explanation": "Passive voice এ known এর পর সাধারনত to বসে।",
-   "source": "৩৯তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৯৯",
-   "confidence": "high",
-   "bcs": 39
-  },
-  {
    "id": "expert-ch41-0607-83",
    "subject": "English Language & Literature",
    "topic": "Voice Change",
@@ -1312,24 +1153,6 @@
    "source": "বঃশেঃমুঃরঃবিঃপ্রঃবিঃ (E) ১৩-১৪",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০১",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch41-0610-102",
-   "subject": "English Language & Literature",
-   "topic": "Voice Change",
-   "question": "Who is calling me? The best passive form is-",
-   "options": [
-    "By whom am I being called?",
-    "By whom am I called?",
-    "By whom I was called?",
-    "By whom I am called?"
-   ],
-   "answer": "By whom am I being called?",
-   "explanation": "",
-   "source": "৪০তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০২",
-   "confidence": "high",
-   "bcs": 40
   },
   {
    "id": "expert-ch41-0610-104",
@@ -1621,24 +1444,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch41-0612-126",
-   "subject": "English Language & Literature",
-   "topic": "Voice Change",
-   "question": "The correct passive of- “Open the window.”",
-   "options": [
-    "The window should be opened.",
-    "Let the window be opened .",
-    "Let the window be opened by you.",
-    "The window must be opened."
-   ],
-   "answer": "Let the window be opened .",
-   "explanation": "",
-   "source": "২৩তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৪",
-   "confidence": "high",
-   "bcs": 23
-  },
-  {
    "id": "expert-ch41-0612-127",
    "subject": "English Language & Literature",
    "topic": "Voice Change",
@@ -1754,23 +1559,6 @@
    "answer": "Read the book.",
    "explanation": "",
    "source": "প্রাক-প্রাথমিক সহকারী শিক্ষক-১৩",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৫",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch41-0613-135",
-   "subject": "English Language & Literature",
-   "topic": "Voice Change",
-   "question": "Let the sentence be --- thought.",
-   "options": [
-    "pen",
-    "penned",
-    "with pen",
-    "cut"
-   ],
-   "answer": "penned",
-   "explanation": "",
-   "source": "১২ তম শিক্ষক নিবন্ধন (স্কুল/সমপর্যায়) -১৫, রাঃবিঃ (F , অবাণিয্য) ১৫-১৬",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬০৫",
    "confidence": "high"
   },

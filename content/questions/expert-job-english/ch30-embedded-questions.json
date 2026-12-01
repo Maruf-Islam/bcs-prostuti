@@ -158,24 +158,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch30-0460-16",
-   "subject": "English Language & Literature",
-   "topic": "Embedded Questions",
-   "question": "Can you tell me where ------?",
-   "options": [
-    "does Mr. Ali live",
-    "Mr. Ali does live",
-    "Mr. Ali lives",
-    "lives Mr. Ali"
-   ],
-   "answer": "Mr. Ali lives",
-   "explanation": "",
-   "source": "১৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৫২",
-   "confidence": "high",
-   "bcs": 18
-  },
-  {
    "id": "expert-ch30-0460-13",
    "subject": "English Language & Literature",
    "topic": "Embedded Questions",

@@ -183,24 +183,6 @@
    "bcs": 22
   },
   {
-   "id": "expert-ch05-0058-11",
-   "subject": "English Language & Literature",
-   "topic": "Pronoun",
-   "question": "Which one of the following is a distributive pronoun?",
-   "options": [
-    "Such",
-    "either",
-    "that",
-    "any"
-   ],
-   "answer": "either",
-   "explanation": "",
-   "source": "৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০",
-   "confidence": "high",
-   "bcs": 38
-  },
-  {
    "id": "expert-ch05-0058-13",
    "subject": "English Language & Literature",
    "topic": "Pronoun",
@@ -215,7 +197,8 @@
    "explanation": "",
    "source": "৩৮তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫০",
-   "confidence": "high"
+   "confidence": "high",
+   "bcs": 38
   },
   {
    "id": "expert-ch05-0058-14",
@@ -322,24 +305,6 @@
    "source": "বিভিন্ন মন্ত্রণালয় ব্যক্তিগত কর্মকর্তা -১৯",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch05-0059-20",
-   "subject": "English Language & Literature",
-   "topic": "Pronoun",
-   "question": "‘Who’s that?’ Here ‘that’ is a/an-",
-   "options": [
-    "pronoun",
-    "conjunction",
-    "adjective",
-    "adverb"
-   ],
-   "answer": "pronoun",
-   "explanation": "",
-   "source": "৪১তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫১",
-   "confidence": "high",
-   "bcs": 41
   },
   {
    "id": "expert-ch05-0059-22",
@@ -852,24 +817,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch05-0065-63",
-   "subject": "English Language & Literature",
-   "topic": "Pronoun",
-   "question": "Choose the correct sentence.",
-   "options": [
-    "Let he and you be witness.",
-    "Let you and him be witness.",
-    "Let you and he be witness.",
-    "Let him and you be witness."
-   ],
-   "answer": "Let you and him be witness.",
-   "explanation": "",
-   "source": "১২তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭",
-   "confidence": "high",
-   "bcs": 12
-  },
-  {
    "id": "expert-ch05-0065-69",
    "subject": "English Language & Literature",
    "topic": "Pronoun",
@@ -936,24 +883,6 @@
    "source": "Bangladesh Bank (Asstance Director) - ০৬, সহকারী পল্লী উন্নয়ন কর্মকতার্ -০৬",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch05-0065-70",
-   "subject": "English Language & Literature",
-   "topic": "Pronoun",
-   "question": "He insisted ----- there.",
-   "options": [
-    "on my going",
-    "is to go",
-    "over going",
-    "to go"
-   ],
-   "answer": "on my going",
-   "explanation": "",
-   "source": "৩৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৭",
-   "confidence": "high",
-   "bcs": 36
   },
   {
    "id": "expert-ch05-0065-71",
@@ -1432,24 +1361,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch05-0070-103",
-   "subject": "English Language & Literature",
-   "topic": "Pronoun",
-   "question": "Which of the following sentences is correct?",
-   "options": [
-    "One of my friends are lawyers.",
-    "One of my friend is a lawyer.",
-    "One of my friends is a lawyer.",
-    "One of my friends are a lawyer."
-   ],
-   "answer": "One of my friends is a lawyer.",
-   "explanation": "",
-   "source": "১৬তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২",
-   "confidence": "high",
-   "bcs": 16
-  },
-  {
    "id": "expert-ch05-0070-104",
    "subject": "English Language & Literature",
    "topic": "Pronoun",
@@ -1462,9 +1373,10 @@
    ],
    "answer": "gets",
    "explanation": "One of বাক্যের Subject হলে, এরপর Plural Noun/ Pronoun হয়, কিন্তু Verb টি Singular হয়। e.g. I like it. Avoid it. Start it. Enjoy it.",
-   "source": "কারিগরি শিক্ষা অধি. (বিভিন্ন পদ) ২০ আগস্ট ২১",
+   "source": "কারিগরি শিক্ষা অধি. (বিভিন্ন পদ) ২০ আগস্ট ২১ · ২৪তম বিসিএস",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২",
-   "confidence": "high"
+   "confidence": "high",
+   "bcs": 24
   },
   {
    "id": "expert-ch05-0070-105",
@@ -1496,7 +1408,7 @@
    ],
    "answer": "problem",
    "explanation": "a ও c নিয়মানুসারে দুটোই সঠিক কিন্তু বাক্যে last আছে বিধায় past tense হবে, তাই Ans: c ।",
-   "source": "চঃবিঃ (D) ১২-১৩",
+   "source": "চঃবিঃ (D) ১২-১৩ · চঃবিঃ (ডি- ইউনিট)ঃ ১২-১৩",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬২",
    "confidence": "high"
   },
@@ -1586,24 +1498,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch05-0071-114",
-   "subject": "English Language & Literature",
-   "topic": "Pronoun",
-   "question": "Who, Which, What are-",
-   "options": [
-    "Demonstrative pronoun",
-    "Relative pronoun",
-    "Indefinite pronoun",
-    "Reflexive pronoun"
-   ],
-   "answer": "Relative pronoun",
-   "explanation": "",
-   "source": "১২তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৩",
-   "confidence": "high",
-   "bcs": 12
-  },
-  {
    "id": "expert-ch05-0071-116",
    "subject": "English Language & Literature",
    "topic": "Pronoun",
@@ -1636,42 +1530,6 @@
    "source": "অগ্রনী ব্যাংক SO(C) -১৭",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৪",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch05-0072-119",
-   "subject": "English Language & Literature",
-   "topic": "Pronoun",
-   "question": "I have read the book --- you lent me.",
-   "options": [
-    "that",
-    "whom",
-    "whose",
-    "what"
-   ],
-   "answer": "that",
-   "explanation": "স্পর্শনীয় বস্তুবাচক পূর্বপদের পাশে that/which বসে এবং যে কোন বিষয়/অস্পর্শনীয় পূর্বপদের পাশে what বসে। এখানে পূর্বপদ( book ) বস্তুবাচক তাই উত্তর- that; তবে that না থাকলে which হতে পারে।",
-   "source": "২৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৪",
-   "confidence": "high",
-   "bcs": 25
-  },
-  {
-   "id": "expert-ch05-0072-120",
-   "subject": "English Language & Literature",
-   "topic": "Pronoun",
-   "question": "Choose the correct sentence.",
-   "options": [
-    "The man that said that was a fool.",
-    "The man whom said that was a fool.",
-    "The man who said that was a fool.",
-    "The man which said was a fool."
-   ],
-   "answer": "The man who said that was a fool.",
-   "explanation": "",
-   "source": "১০তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৪",
-   "confidence": "high",
-   "bcs": 10
   },
   {
    "id": "expert-ch05-0072-121",
@@ -1720,7 +1578,7 @@
    ],
    "answer": "why",
    "explanation": "",
-   "source": "বঃবিঃ (Unit- B : ১৪-১৫",
+   "source": "বঃবিঃ (Unit- B : ১৪-১৫ · বঃবিঃ (Unit-B ) : ১৪-১৫ · বঃবিঃ (B) ১৪-১৫",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৪",
    "confidence": "high"
   },
@@ -1793,24 +1651,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch05-0073-131",
-   "subject": "English Language & Literature",
-   "topic": "Pronoun",
-   "question": "My uncle has three sons, --- work in the same office.",
-   "options": [
-    "All of them",
-    "Who all",
-    "They all",
-    "all of whom"
-   ],
-   "answer": "all of whom",
-   "explanation": "",
-   "source": "১৫তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৫",
-   "confidence": "high",
-   "bcs": 15
-  },
-  {
    "id": "expert-ch05-0073-128",
    "subject": "English Language & Literature",
    "topic": "Pronoun",
@@ -1877,24 +1717,6 @@
    "source": "রাঃবিঃ ০৫-০৬",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৫",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch05-0074-133",
-   "subject": "English Language & Literature",
-   "topic": "Pronoun",
-   "question": "Tell me --- that.",
-   "options": [
-    "whom told you",
-    "that told you",
-    "who told you",
-    "told you"
-   ],
-   "answer": "who told you",
-   "explanation": "",
-   "source": "২৪তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৬",
-   "confidence": "high",
-   "bcs": 24
   },
   {
    "id": "expert-ch05-0074-136",
@@ -2135,41 +1957,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch05-0076-152",
-   "subject": "English Language & Literature",
-   "topic": "Pronoun",
-   "question": "Which word is an example of a distributive pronoun ?",
-   "options": [
-    "such",
-    "either",
-    "that",
-    "any"
-   ],
-   "answer": "either",
-   "explanation": "",
-   "source": "৩৮তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮",
-   "confidence": "high"
-  },
-  {
-   "id": "expert-ch05-0076-153",
-   "subject": "English Language & Literature",
-   "topic": "Pronoun",
-   "question": "<u>Each</u> of the sons followed --- father’s trade. ( পুত্রদের প্রত্যেকে তার বাবার আদর্শ অনুসরণ করে )",
-   "options": [
-    "their",
-    "her",
-    "whose",
-    "his"
-   ],
-   "answer": "his",
-   "explanation": "",
-   "source": "৩৩তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৬৮",
-   "confidence": "high",
-   "bcs": 33
-  },
-  {
    "id": "expert-ch05-0076-154",
    "subject": "English Language & Literature",
    "topic": "Pronoun",
@@ -2372,24 +2159,6 @@
    "source": "বশেমুরবিপবি (B) ১৬-১৭",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০",
    "confidence": "high"
-  },
-  {
-   "id": "expert-ch05-0078-170",
-   "subject": "English Language & Literature",
-   "topic": "Pronoun",
-   "question": "One should be careful about --- duty.",
-   "options": [
-    "her",
-    "his",
-    "the",
-    "one’s"
-   ],
-   "answer": "one’s",
-   "explanation": "",
-   "source": "২৩তম বিসিএস",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৭০",
-   "confidence": "high",
-   "bcs": 23
   },
   {
    "id": "expert-ch05-0078-171",

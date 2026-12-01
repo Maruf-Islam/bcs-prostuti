@@ -53,6 +53,32 @@ class ContentTest {
     }
 
     @Test
+    fun mergedQuestionsAreParsed() {
+        val json = """
+            {"schema":"bcs-content/1","pack":"merged-questions","mergedQuestions":[
+              {"id":"expert-1","into":"bcs26-041","question":"Q?","source":"২৬তম বিসিএস"},
+              {"id":"self","into":"self"}, {"id":"","into":"x"}
+            ]}
+        """.trimIndent()
+        val r = ContentParser.parse("merged.json", json) as ParsedFile.Content
+        assertEquals(mapOf("expert-1" to "bcs26-041"), r.merged)
+        assertTrue(r.questions.isEmpty() && r.problems.isEmpty())
+    }
+
+    @Test
+    fun everyExamInAMergedSourceCounts() {
+        val s = "২৬তম বিসিএস · ২১তম বিসিএস · পেট্রোবাংলা: বাপেক্স সহকারী ব্যবস্থাপক (সাধারণ) ২০২৩"
+        assertEquals(setOf(26, 21), com.maruf.bcsprostuti.bank.Sources.bcsNumbers(null, s))
+        assertEquals(setOf(26, 44), com.maruf.bcsprostuti.bank.Sources.bcsNumbers(44, "26তম বিসিএস"))
+        assertEquals(3, com.maruf.bcsprostuti.bank.Sources.parts(s).size)
+        val cfg = AppConfig.parse(File(root, "content/config.json").readText())
+        val meta = com.maruf.bcsprostuti.data.QuestionMeta("q", "বাংলা ভাষা ও সাহিত্য", "সমাস", s, 26, "high")
+        assertTrue(com.maruf.bcsprostuti.bank.ExamFilter.matches(meta, "bcs", cfg))
+        assertTrue(com.maruf.bcsprostuti.bank.ExamFilter.matches(meta, "petrobangla", cfg))
+        assertTrue(!com.maruf.bcsprostuti.bank.ExamFilter.matches(meta, "bcic", cfg))
+    }
+
+    @Test
     fun chapterSubjectNameMapsToId() {
         val json = """{"schema":"bcs-content/1","chapters":[{"id":"bd-01","subject":"বাংলাদেশ বিষয়াবলি","order":1,"title":"সংবিধান","pageStart":1,"pageEnd":30}]}"""
         val r = ContentParser.parse("c.json", json, mapOf("বাংলাদেশ বিষয়াবলি" to "bangladesh")) as ParsedFile.Content
