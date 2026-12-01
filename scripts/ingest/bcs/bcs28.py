@@ -46,4 +46,24 @@ Q += [
  (30, E, "Appropriate Prepositions", "Many prefer donating money — distributing clothes.", ["than", "but", "to", "without"], "গ", ""),
  (31, E, "Appropriate Prepositions", "Julia has been ill — three months.", ["since", "about", "in", "for"], "ঘ", ""),
 ]
-# RESUME: Q33 onward — next page to read: 189
+LOW[47] = (B, "ভূপ্রকৃতি ও নদনদী", "নিঝুম দ্বীপের আয়তন কত?", ["৮০ ব.মা.", "৮২ ব.মা.", "৮৫ ব.মা.", "৯০ ব.মা."], "ক", "",
+           "বইয়ের উত্তর 'Note': নিঝুম দ্বীপের আয়তন ৫৬.৮৫৮ বর্গকিলোমিটার — অপশনে নেই।" + NONE)
+LOW[48] = (B, "জনসংখ্যা", "বাংলাদেশে গ্রামের সংখ্যা কত?", ["৮৫৪৫০টি", "৮৪৫০০টি", "৮৫৫০০টি", "৮৩৯০০টি"], "ক", "",
+           "বইয়ের উত্তর 'Note': আদমশুমারি ২০১১ অনুযায়ী গ্রামের সংখ্যা ৮৭,১৯১টি — অপশনে নেই।" + NONE)
+Q += [
+ (33, E, "Vocabulary", "The word 'disinterested' means—", ["lack of interest", "indifferent", "callous", "neutral"], "ঘ", ""),
+ (34, E, EL, "Who did write first english dictionary?", ["Boswell", "Ben Jonson", "Samuel Johnson", "Milton"], "গ", "", "১৭৫৫।"),
+ (35, E, "Verb", "New programs will be — next week in Bangladesh Television.", ["telecast", "published", "telecasted", "broadcasted"], "ক", ""),
+ (36, E, "Vocabulary", "The word 'electorate' means—", ["election office", "a body of voters", "many elections", "candidates"], "খ", ""),
+ (37, E, EL, "'Animal Farm' was written by—", ["George Orwell", "Stevenson", "Swift", "Mark Twain"], "ক", ""),
+ (38, E, "Appropriate Prepositions", "There is no alternative — training.", ["to", "for", "than", "of"], "ক", ""),
+ (39, E, "Articles", "Which sentence is correct?", ["This is an unique case", "This is a unique case", "This is a very unique case", "This is the most unique case"], "খ", ""),
+ (40, E, "Verb", "I cannot — to pay such high prices.", ["able", "but", "try", "afford"], "ঘ", ""),
+ (41, B, "প্রাচীন বাংলা", "কোন গোষ্ঠী থেকে বাঙালি জাতির প্রধান অংশ গড়ে উঠেছে?", ["নেগ্রিটো", "ভোটচীন", "দ্রাবিড়", "অস্ট্রিক"], "ঘ", ""),
+ (42, B, "মধ্যযুগের বাংলা", "ঢাকায় সর্বপ্রথম কবে বাংলার রাজধানী স্থাপিত হয়?", ["১২০৬ খ্রিষ্টাব্দে", "১৩১০ খ্রিষ্টাব্দে", "১৬১০ খ্রিষ্টাব্দে", "১৫২৬ খ্রিষ্টাব্দে"], "গ", ""),
+ (43, B, "পাকিস্তান আমল ও স্বাধিকার আন্দোলন", "ঐতিহাসিক ২১-দফা দাবীর প্রথম দাবিটি কি ছিল?", ["বাংলাকে অন্যতম রাষ্ট্রভাষা", "প্রাদেশিক স্বায়ত্তশাসন", "পূর্ববাংলার অর্থনৈতিক বৈষম্য দূরীকরণ", "বিনা ক্ষতিপূরণে জমিদারী উচ্ছেদ"], "ক", ""),
+ (44, B, "সংস্কৃতি ও ঐতিহ্য", "অপরাজেয় বাংলা কবে উদ্বোধন করা হয়?", ["১৬ ডিসেম্বর ১৯৭৯", "২৬ ডিসেম্বর ১৯৭৯", "১ জানুয়ারি ১৯৮০", "২১ ফেব্রুয়ারি ১৯৮০"], "ক", ""),
+ (45, B, "সংস্কৃতি ও ঐতিহ্য", "জাতীয় স্মৃতিসৌধের উচ্চতা কত?", ["৪৬.৫ মি", "৪৬ মি", "৪৫.৫ মি", "৪৫ মি"], "ক", "", "প্রচলিত তথ্য; বাংলাপিডিয়া অনুযায়ী ১৫০ ফুট (৪৫.৭২ মিটার)।"),
+ (46, B, "পার্বত্য চট্টগ্রাম ও নৃগোষ্ঠী", "হাজংদের অধিবাস কোথায়?", ["ময়মনসিংহ ও নেত্রকোনা", "কক্সবাজার ও রামু", "রংপুর ও দিনাজপুর", "সিলেট ও মণিপুর"], "ক", ""),
+]
+# RESUME: Q49 onward — next page to read: 191
