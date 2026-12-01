@@ -2660,8 +2660,8 @@
     "Oracle"
    ],
    "answer": "MySQL",
-   "explanation": "",
-   "source": "৪৩তম বিসিএস",
+   "explanation": "ওপেন সোর্স DBMS বিনামূল্যে ব্যবহার ও সোর্স কোড পরিবর্তন করা যায়: MySQL, PostgreSQL, MariaDB, SQLite, InterBase। Microsoft SQL Server ও Oracle বাণিজ্যিক; Microsoft Access একটি ডেটাবেজ প্রোগ্রাম।",
+   "source": "৪৩তম বিসিএস · পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস কোম্পানি কম্পিউটার অপারেটর ২০২৩",
    "bcs": 43,
    "answerSource": "Matrix কম্পিউটার ও তথ্য প্রযুক্তি (সেপ্টেম্বর'২০২১ সংস্করণ), পৃ. ১৭৮",
    "confidence": "high"

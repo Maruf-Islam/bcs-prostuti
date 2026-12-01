@@ -7977,6 +7977,25 @@
    "confidence": "high",
    "bcs": 30,
    "into": "bcs30-006"
+  },
+  {
+   "id": "pb02_pgcl_co_2023-068",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ডেটাবেজ",
+   "question": "নিচের কোনটি Open Source DBMS?",
+   "options": [
+    "MySQL",
+    "Microsoft SQL Server",
+    "Microsoft Access",
+    "Oracle"
+   ],
+   "answer": "MySQL",
+   "explanation": "ওপেন সোর্স DBMS বিনামূল্যে ব্যবহার ও সোর্স কোড পরিবর্তন করা যায়: MySQL, PostgreSQL, MariaDB, SQLite, InterBase। Microsoft SQL Server ও Oracle বাণিজ্যিক; Microsoft Access একটি ডেটাবেজ প্রোগ্রাম।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস কোম্পানি কম্পিউটার অপারেটর ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 22",
+   "confidence": "high",
+   "into": "bcs43-151"
   }
  ]
 }
