@@ -1,0 +1,1068 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "pb04_titas_am_2021",
+ "questions": [
+  {
+   "id": "pb04_titas_am_2021-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "এককথায় প্রকাশ",
+   "question": "এককথায় প্রকাশ করুন: শত্রুকে দমন করে যে—",
+   "options": [
+    "শত্রুঘ্ন",
+    "অরিন্দম",
+    "কূজন",
+    "নির্ভীক"
+   ],
+   "answer": "অরিন্দম",
+   "explanation": "শত্রুকে দমন করে যে – অরিন্দম; শত্রুকে বধ করে যে – শত্রুঘ্ন; এখনও শত্রু জন্মায় নাই যাহার – অজাতশত্রু; যার ঈহা (চেষ্টা) নাই – নিরীহ; পাখির ডাক – কূজন; ভয় নেই যার – নির্ভীক।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 32",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাগধারা",
+   "question": "'অশ্বমেধ যজ্ঞ' বাগধারাটির অর্থ—",
+   "options": [
+    "ঘোড়া নিধন",
+    "বিপুল আয়োজন",
+    "ধ্বংস করা",
+    "হত্যাযজ্ঞ"
+   ],
+   "answer": "বিপুল আয়োজন",
+   "explanation": "অশ্বমেধ যজ্ঞ = বিপুল আয়োজন। আরও: অন্ধের যষ্টি = একমাত্র অবলম্বন, দিবাস্বপ্ন = অলীক কল্পনা, টনক নড়া = সজাগ হওয়া, কাঠখোট্টা = নীরস ও অনমনীয়, কাগজে কলমে = লিখিতভাবে, কপাল ফেরা = সৌভাগ্য লাভ, এলাহি কাণ্ড = বিরাট আয়োজন, উড়োকথা = গুজব।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 32",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "শুদ্ধ বানান নির্ণয় করুন:",
+   "options": [
+    "অন্বেষণ",
+    "অন্বেশন",
+    "অন্বেষন",
+    "অন্বেশণ"
+   ],
+   "answer": "অন্বেষণ",
+   "explanation": "শুদ্ধ বানান 'অন্বেষণ' (মূর্ধন্য ষ, মূর্ধন্য ণ — ষ-এর পরে ণত্ব বিধানে ণ)। আরও শুদ্ধ বানান: ভ্রমর, বিদ্রূপ, গরিব, ধনী, অন্নপূর্ণা, গণ্ডূষ, স্মরণ, সম্বন্ধ, আসক্তি, অস্থিমজ্জা, মরীচিকা, সুপুরুষ, বাহুল্য, সম্প্রদায়, বর্বর, আশীর্বাদ, বঞ্চিত, লণ্ঠন, মানহানি, আশ্চর্য।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 32",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "শুদ্ধ বানান নির্ণয় করুন:",
+   "options": [
+    "দেদিপ্যমান",
+    "দেদিপ্যমাণ",
+    "দেদীপ্যমাণ",
+    "দেদীপ্যমান"
+   ],
+   "answer": "দেদীপ্যমান",
+   "explanation": "শুদ্ধ বানান 'দেদীপ্যমান' (দী-তে দীর্ঘ ঈ, মান-এ দন্ত্য ন)। আরও: শয়নগৃহ, ক্ষুদ্র, চঞ্চল, মহাশয়, বৃহৎ, প্রসন্ন, নিঃশেষ, অভিপ্রায়, কাপুরুষ, কুলাঙ্গার, দিব্যকর্ণ, মারপিট, ক্ষীর, শিরোমণি, কস্মিনকালে, নৈয়ায়িক, কর্তব্য, দুশ্চিন্তা, মহিমা।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 32",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "শুদ্ধ বানান নির্ণয় করুন:",
+   "options": [
+    "কল্যানীয়েসু",
+    "কল্যাণীয়েষু",
+    "কল্যাণিয়েষু",
+    "কল্যানিয়েষু"
+   ],
+   "answer": "কল্যাণীয়েষু",
+   "explanation": "শুদ্ধ বানান 'কল্যাণীয়েষু' (মূর্ধন্য ণ, দীর্ঘ ঈ, মূর্ধন্য ষ) — বয়ঃকনিষ্ঠ পুরুষকে লেখা পত্রের সম্বোধন। আরও শুদ্ধ: সামান্য, পৈতৃক, দীর্ঘজীবী, চেহারা, কষ্ট, আবশ্যক, আশঙ্কা, গ্রীষ্ম, স্নেহ, স্মরণ, নিস্পৃহ, জ্ঞাতি, গোয়ালিনী, পয়সা, অর্ধেক।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 32",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের অর্থ",
+   "question": "'কিরীট' শব্দের অর্থ—",
+   "options": [
+    "কীট পতঙ্গ",
+    "ছুরি",
+    "তলোয়ার",
+    "মুকুট"
+   ],
+   "answer": "মুকুট",
+   "explanation": "কিরীট = মুকুট, পাগড়ি। আরও: কিরাত = জাতিবিশেষ, অভিরাম = সুন্দর, শতদল = পদ্ম, অত্যাহিত = অতি অনিষ্ট, অপোগণ্ড = অপ্রাপ্তবয়স্ক, আশী = সাপের বিষদাঁত, লোকান্তর = মৃত্যু।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 32",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের অর্থ",
+   "question": "'অভিনিবেশ' শব্দের অর্থ—",
+   "options": [
+    "অভিযোগ",
+    "মনোযোগ",
+    "অদ্ভুত",
+    "মারাত্মক"
+   ],
+   "answer": "মনোযোগ",
+   "explanation": "অভিনিবেশ = মনোযোগ, একাগ্রতা। আরও: লহর = ঢেউ, চন্দ্রালোক = জ্যোৎস্না, লোচন = চক্ষু, রজনীকান্ত = চাঁদ, ঝঞ্ঝা = ঝড়, পৃচ্ছা = জিজ্ঞাসা, তুরগ = ঘোড়া, ধাম = ঘর।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 32",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের অর্থ",
+   "question": "'পীত' শব্দের অর্থ—",
+   "options": [
+    "সবুজ",
+    "হলুদ",
+    "গোলাপি",
+    "শুভ্র"
+   ],
+   "answer": "হলুদ",
+   "explanation": "পীত = হলুদ রং; পিত্ত। আরও: ফরমান = খবর/আদেশ, অসি = তরবারি, অনিন্দ্য = সুনাম/নিন্দাহীন, পয়স্বিনী = গরু, কাবেরী = গঙ্গা, মনজিল = গন্তব্য, দরিকা = কন্যা, কপোত = কবুতর।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 33",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের অর্থ",
+   "question": "'অমিত' শব্দের অর্থ—",
+   "options": [
+    "বন্ধুর",
+    "পঙ্কিল",
+    "শত্রু",
+    "অসীম"
+   ],
+   "answer": "অসীম",
+   "explanation": "অমিত = অসীম, প্রচুর, অঢেল, অপরিমিত। আরও: ইন্দ্রজাল = জাদু, প্রবর = বংশ, বায়স = কাক, অন্যপুষ্ট = কোকিল, রোনাজারি = কান্না, জব = কথা, গণ্ডদেশ = কপোল, ময়ূখ = কিরণ।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 33",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-010",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের অর্থ",
+   "question": "'কুহেলি' শব্দের অর্থ—",
+   "options": [
+    "কুয়াশা",
+    "রাত্রি",
+    "ঢেউ",
+    "চাদর"
+   ],
+   "answer": "কুয়াশা",
+   "explanation": "কুহেলি = কুয়াশা। আরও: রাত্রি = অমানিশা, ঢেউ = ঊর্মি, কোপ = ক্রোধ, শ্যামল = কালো, শিরোজ = চুল, কলিকা = মুকুল।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 33",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-011",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Arif is always admired for his great political ____.",
+   "options": [
+    "appreciation",
+    "viability",
+    "distinction",
+    "acumen"
+   ],
+   "answer": "acumen",
+   "explanation": "Acumen = সূক্ষ্ম বুদ্ধি (discernment) — political acumen = রাজনৈতিক বিচক্ষণতা। Appreciation = প্রশংসা, Viability = টেকসইতা, Distinction = স্বতন্ত্র বৈশিষ্ট্য।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 33",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-012",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Arif did not properly utilize the time as he went on ____ on one point alone.",
+   "options": [
+    "dilating",
+    "diluting",
+    "devoting",
+    "deliberating"
+   ],
+   "answer": "deliberating",
+   "explanation": "Deliberate = কোনো বিষয়ে অত্যন্ত সতর্কতা ও মনোযোগের সাথে চিন্তা বা আলোচনা করা — এক বিষয়েই ভাবতে থাকায় সময় নষ্ট হয়েছে। Dilate = প্রসারিত হওয়া, Dilute = তরল মিশিয়ে পাতলা করা, Devote = নিবেদন করা।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 33",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-013",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "There were ____ views on the issue of winding up the company.",
+   "options": [
+    "independent",
+    "modest",
+    "adverse",
+    "divergent"
+   ],
+   "answer": "divergent",
+   "explanation": "Divergent = ভিন্নমুখী/ভিন্ন ভিন্ন (মত)। Winding up = বন্ধ করে দেওয়া — কোম্পানি বন্ধের বিষয়ে ভিন্ন ভিন্ন মত ছিল। Independent = স্বাধীন, Modest = বিনয়ী, Adverse = প্রতিকূল।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 33",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-014",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Would you mind ____ a cup of tea with me?",
+   "options": [
+    "to have",
+    "having",
+    "to drink",
+    "drink"
+   ],
+   "answer": "having",
+   "explanation": "Mind-এর পর verb + ing (gerund) বসে → having। এমন আরও: admit, appreciate, consider, avoid, complete, stop, delay, deny, finish, discuss, enjoy, suggest, keep, mention, miss, postpone, tolerate।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 33",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-015",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I absolutely refuse to put ____ with that sort of conduct.",
+   "options": [
+    "up",
+    "on",
+    "off",
+    "out"
+   ],
+   "answer": "up",
+   "explanation": "Put up with = সহ্য করা। আরও: put off = স্থগিত করা, put out = নেভানো, put down = দমন করা, put away = সরিয়ে রাখা, put up = থাকা/বাস করা, put on = পরিধান করা, put forward = উত্থাপন করা।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 34",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-016",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "The government must ____ all resources of energy.",
+   "options": [
+    "collect",
+    "gather",
+    "muster",
+    "harness"
+   ],
+   "answer": "harness",
+   "explanation": "Harness = কোনো শক্তি বা সম্পদকে নিয়ন্ত্রণ করে কাজে লাগানো — সরকারকে সব জ্বালানি সম্পদ যথাযথভাবে কাজে লাগাতে হবে। Gather = জড়ো করা, Collect = সংগ্রহ করা, Muster = সৈন্য জড়ো করা।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 34",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-017",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "The victim applied for and was ____ legal aid by Government.",
+   "options": [
+    "offered",
+    "granted",
+    "allowed",
+    "awarded"
+   ],
+   "answer": "granted",
+   "explanation": "Grant = (আনুষ্ঠানিক বা আইনি অনুরোধে) মঞ্জুর করা — আবেদন করার পর সাহায্য মঞ্জুর হয়েছে। Offer = প্রস্তাব করা, Allow = অনুমতি দেওয়া, Award = পুরস্কৃত করা।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 34",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-018",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "This book is a useful ____ to our library.",
+   "options": [
+    "arrival",
+    "discovery",
+    "asset",
+    "addition"
+   ],
+   "answer": "addition",
+   "explanation": "Addition = সংযোজন — বইটি আমাদের লাইব্রেরির দরকারি সংযোজন। Arrival = আগমন, Discovery = আবিষ্কার, Asset = সম্পদ।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 34",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-019",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "We had a ____ of cold weather in November.",
+   "options": [
+    "phase",
+    "length",
+    "spell",
+    "time"
+   ],
+   "answer": "spell",
+   "explanation": "Spell = স্বল্প সময়ের ব্যাপ্তিকাল — a spell of cold weather (কিছুদিন ঠান্ডা আবহাওয়া)। Phase = ধাপ, Length = দৈর্ঘ্য।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 34",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-020",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A cure for all diseases is known as –",
+   "options": [
+    "Antidote",
+    "Purgative",
+    "Panacea",
+    "Placebo"
+   ],
+   "answer": "Panacea",
+   "explanation": "Panacea = সর্বরোগের ঔষধ। Antidote = প্রতিষেধক, Purgative = জোলাপ/অন্ত্র পরিষ্কারক ঔষধ, Placebo = রোগীকে সান্ত্বনা দিতে দেওয়া নিরাময়ক্ষমতাহীন 'ঔষধ'।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 34",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-021",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Find the appropriate meaning of the word: Wary",
+   "options": [
+    "Sad",
+    "Tired",
+    "Vigilant",
+    "Distorted"
+   ],
+   "answer": "Vigilant",
+   "explanation": "Wary = সতর্ক (vigilant, alert)। Sad = দুঃখপ্রাপ্ত, Tired = ক্লান্ত (weary), Distorted = বিকৃত।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 34",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-022",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Find the appropriate meaning of the word: Brisk",
+   "options": [
+    "Swift",
+    "Hefty",
+    "Fat",
+    "Clean"
+   ],
+   "answer": "Swift",
+   "explanation": "Brisk = দ্রুত, চটপটে (swift, fleet)। Hefty = হৃষ্টপুষ্ট, Fat = চর্বি (tallow, lard), Clean = পরিষ্কার (rub, scour)।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 34",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-023",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Find the appropriate meaning of the word: Sumptuous",
+   "options": [
+    "Delicious",
+    "Luxury",
+    "Fat",
+    "Tasty"
+   ],
+   "answer": "Luxury",
+   "explanation": "Sumptuous = ব্যয়বহুল, জাঁকজমকপূর্ণ (luxury, pompous)। Delicious = সুস্বাদু (tasty, palatable)।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 35",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-024",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Find the appropriate meaning of the word: Obstinate",
+   "options": [
+    "Complex",
+    "Stubborn",
+    "Unusual",
+    "Orthodox"
+   ],
+   "answer": "Stubborn",
+   "explanation": "Obstinate = একগুঁয়ে (stubborn)। Complex = জটিল (intricate), Unusual = ব্যতিক্রমী (abnormal), Orthodox = গোঁড়া (fanatic, bigoted)।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 35",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-025",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Find the appropriate meaning of the word: Fidelity",
+   "options": [
+    "Loyalty",
+    "Paltry",
+    "Respectability",
+    "Susceptibility"
+   ],
+   "answer": "Loyalty",
+   "explanation": "Fidelity = বিশ্বস্ততা (loyalty)। Paltry = তুচ্ছ (trivial), Respectability = সম্মান (esteem), Susceptibility = সংবেদনশীলতা (sensitivity)।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 35",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-026",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অনুপাত ও সমানুপাত",
+   "question": "A dog takes 3 leaps for every 5 leaps of a hare. If one leap of the dog is equal to 3 leaps of the hare, the ratio of the speed of the dog to that of the hare is:",
+   "options": [
+    "8:5",
+    "9:7",
+    "9:5",
+    "8:7"
+   ],
+   "answer": "9:5",
+   "explanation": "একই সময়ে কুকুর ৩ লাফ = ৩ × ৩ = ৯ খরগোশ-লাফ দূরত্ব, খরগোশ যায় ৫ লাফ। বেগের অনুপাত = দূরত্বের অনুপাত = 9 : 5।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 35",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-027",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লাভ-ক্ষতি",
+   "question": "The ratio of the cost of two articles is 7:3. The first one was sold at a loss of 20% and the second one was sold at a gain of 40%. What is the overall percentage of gain / loss?",
+   "options": [
+    "2% loss",
+    "2% gain",
+    "4% loss",
+    "4% gain"
+   ],
+   "answer": "2% loss",
+   "explanation": "ক্রয়মূল্য 70 ও 30 (মোট 100)। বিক্রয়মূল্য = 70 × 0.8 + 30 × 1.4 = 56 + 42 = 98। মোট ক্ষতি 2 → 2% ক্ষতি।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 35",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-028",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "Asad went to the market to buy 12 oranges. But he found that he had the money to buy only 10 oranges. He calculated that if the price per piece of orange was Tk. 3 less, he could have bought 12 oranges. How much money did Asad have?",
+   "options": [
+    "150",
+    "160",
+    "175",
+    "180"
+   ],
+   "answer": "180",
+   "explanation": "টাকা x হলে x/10 − x/12 = 3 ⇒ (6x − 5x)/60 = 3 ⇒ x = 180 টাকা।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 35",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-029",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "Solution X contains 40% salt and 60% water by weights. Solution Y contains 25% salt and 75% water. If a mixture of X and Y contains 30% salt, what percent of the weight of this mixture is solution X?",
+   "options": [
+    "10%",
+    "33.3%",
+    "40%",
+    "42.5%"
+   ],
+   "answer": "33.3%",
+   "explanation": "লবণের হিসাবে: 40X + 25Y = 30(X + Y) ⇒ 10X = 5Y ⇒ X : Y = 1 : 2। মিশ্রণে X = 1/3 × 100 = 33.3%।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 36",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-030",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "গড়",
+   "question": "A student's marks were wrongly entered as 83 instead of 63. Due to the error the average marks for the class got increased by 0.5. Find the number of students in the class.",
+   "options": [
+    "10",
+    "20",
+    "40",
+    "73"
+   ],
+   "answer": "40",
+   "explanation": "ভুলে মোট নম্বর বেড়েছে 83 − 63 = 20; গড় বেড়েছে 0.5। ছাত্রসংখ্যা = 20 ÷ 0.5 = 40।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 36",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-031",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লাভ-ক্ষতি",
+   "question": "By mixing two qualities of pulses in the ratio 2:3 and selling the mixture at the rate of Tk. 22 per kilogram, a shopkeeper makes a profit of 10%. If the cost of the smaller quantity be Tk. 14 per kg, the cost in Tk. per kg of the larger quantity is:",
+   "options": [
+    "23",
+    "24",
+    "25",
+    "26"
+   ],
+   "answer": "24",
+   "explanation": "৫ কেজির বিক্রয়মূল্য = 5 × 22 = 110 টাকা; ১০% লাভে ক্রয়মূল্য = 110 × 100/110 = 100 টাকা। 2 × 14 + 3x = 100 ⇒ 3x = 72 ⇒ x = 24 টাকা। (বইয়ে প্রশ্নের একটি অংশ দুবার ছাপা।)",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 36",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-032",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সময় ও দূরত্ব",
+   "question": "Jamal covered a distance of 340 miles between city A and city B taking a total of 5 hours. If a part of the distance was covered at 60 miles per hour speed and the balance at 80 miles per hour speed, how many hours did he travel at 60 miles per hour?",
+   "options": [
+    "2",
+    "2.5",
+    "3",
+    "None"
+   ],
+   "answer": "3",
+   "explanation": "60 mph-এ x মাইল: x/60 + (340 − x)/80 = 5 ⇒ 4x + 1020 − 3x = 1200 ⇒ x = 180 মাইল। সময় = 180/60 = 3 ঘণ্টা।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 36",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-033",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "গড়",
+   "question": "The average age of husband, wife and their child 3 years ago was 27 years and that of wife and the child 5 years ago was 20 years. The present age of husband is:",
+   "options": [
+    "35",
+    "40",
+    "50",
+    "None"
+   ],
+   "answer": "40",
+   "explanation": "৩ বছর আগে তিনজনের বয়সের সমষ্টি 81, এখন 81 + 9 = 90। ৫ বছর আগে স্ত্রী ও সন্তানের সমষ্টি 40, এখন 40 + 10 = 50। স্বামীর বয়স = 90 − 50 = 40 বছর।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 37",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-034",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লাভ-ক্ষতি",
+   "question": "In a certain store, the profit is 320% of the cost. If the cost increase by 25% but the selling price remains constant, approximately what percentage of the selling price is the profit?",
+   "options": [
+    "30",
+    "70",
+    "100",
+    "250"
+   ],
+   "answer": "70",
+   "explanation": "ক্রয়মূল্য 100 হলে বিক্রয়মূল্য 420। ক্রয়মূল্য 25% বেড়ে 125; লাভ = 295। বিক্রয়মূল্যের শতকরা = 295/420 × 100 ≈ 70%।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 37",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-035",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "The electricity bill of a certain establishment is partially fixed and partially varies as the number of units of electricity consumed. When in a certain month 540 units are consumed, the bill is Tk. 1800. In another month 620 units are consumed and the bill is Tk. 2040. In yet another month if 500 units are consumed what would be the bill (in Tk.) for the month?",
+   "options": [
+    "1920",
+    "1560",
+    "1840",
+    "1680"
+   ],
+   "answer": "1680",
+   "explanation": "80 ইউনিটের পার্থক্যে বিল বাড়ে 240 → প্রতি ইউনিট 3 টাকা। স্থির অংশ = 1800 − 540 × 3 = 180। 500 ইউনিটে বিল = 180 + 1500 = 1680 টাকা।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 37",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-036",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সময় ও দূরত্ব",
+   "question": "A man traveled a distance of 61 km in 9 hours. He traveled partly on foot at 4 km/hr and partly on bicycle at 9 km/hr. What is the distance (in km) traveled on foot?",
+   "options": [
+    "10",
+    "12",
+    "14",
+    "16"
+   ],
+   "answer": "16",
+   "explanation": "পায়ে x km: x/4 + (61 − x)/9 = 9 ⇒ 9x + 244 − 4x = 324 ⇒ 5x = 80 ⇒ x = 16 km।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 37",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-037",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অনুপাত ও সমানুপাত",
+   "question": "X, Y and Z share Tk. 1800 in such a way that X had 2.5 times as much as Y, and Y has 4 times as much as Z. How much money (in taka) does Z receive?",
+   "options": [
+    "120",
+    "132",
+    "145",
+    "200"
+   ],
+   "answer": "120",
+   "explanation": "Y = 4Z, X = 2.5 × 4Z = 10Z ⇒ X : Y : Z = 10 : 4 : 1। Z = 1800 × 1/15 = 120 টাকা।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 37",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-038",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "In a market survey 20% respondents opted for product A whereas 60% opted for product B, the remaining individuals were not certain. If the difference in number between those who opted for product B and those who were uncertain was 720, how many individuals were covered in the survey?",
+   "options": [
+    "1440",
+    "1800",
+    "3600",
+    "None"
+   ],
+   "answer": "1800",
+   "explanation": "অনিশ্চিত = 100 − (20 + 60) = 20%। 60% − 20% = 40% = 720 ⇒ 100% = 720 × 100/40 = 1800।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 38",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-039",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "গড়",
+   "question": "The captain of a cricket team of 11 members is 26 years old and the wicket keeper is 3 years older than him. If the ages of these two are excluded, the average age of the remaining players is one year less than the average age of the whole team. What is the average age of the team?",
+   "options": [
+    "23",
+    "24",
+    "25",
+    "None"
+   ],
+   "answer": "23",
+   "explanation": "দলের গড় k: 11k = 26 + 29 + 9(k − 1) ⇒ 11k = 46 + 9k ⇒ 2k = 46 ⇒ k = 23 বছর।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 38",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-040",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অসমতা",
+   "question": "For which values of x is the value of (x² − 6x + 8) negative?",
+   "options": [
+    "2 < x < 4",
+    "x < 4",
+    "8 > x > 6",
+    "x > 8"
+   ],
+   "answer": "2 < x < 4",
+   "explanation": "x² − 6x + 8 = (x − 2)(x − 4) < 0 হয় যখন একটি গুণনীয়ক ধনাত্মক ও অন্যটি ঋণাত্মক: x > 2 এবং x < 4 ⇒ 2 < x < 4।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 38",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-041",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "When the stock prices are persistently on the rise, it is known as ____ market.",
+   "options": [
+    "lucrative",
+    "prospective",
+    "bullish",
+    "bearish"
+   ],
+   "answer": "bullish",
+   "explanation": "Bull (bullish) market = শেয়ারের মূল্য ক্রমাগত বাড়তে থাকা বাজার; Bear (bearish) market = শেয়ারের মূল্য ক্রমাগত কমতে থাকা বাজার।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 38",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-042",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "শক্তি ও খনিজ সম্পদ",
+   "question": "'Maitree Super Thermal Power Project' is located at–",
+   "options": [
+    "Rampal",
+    "Matarbari",
+    "Payra",
+    "Haripur"
+   ],
+   "answer": "Rampal",
+   "explanation": "রামপাল বিদ্যুৎ প্রকল্পের নাম 'মৈত্রী সুপার থার্মাল পাওয়ার প্রজেক্ট' — কয়লাভিত্তিক, বাগেরহাটের রামপালে পশুর নদীর তীরে, ১৩২০ মেগাওয়াট; ভারতের সহায়তায়, নির্মাতা ভারতের ন্যাশনাল থার্মাল পাওয়ার কোম্পানি।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 38",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-043",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "সংখ্যা পদ্ধতি",
+   "question": "One petabyte is equal to 1024–",
+   "options": [
+    "Exabyte",
+    "Terabyte",
+    "Giga",
+    "Zetta"
+   ],
+   "answer": "Terabyte",
+   "explanation": "১ পেটাবাইট = ১০২৪ টেরাবাইট। ১ বাইট = ৮ বিট, ১ নিবল = ৪ বিট, ১ KB = ১০২৪ বাইট, ১ MB = ১০২৪ KB, ১ GB = ১০২৪ MB, ১ TB = ১০২৪ GB।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 39",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-044",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "Which country is not a member of OPEC?",
+   "options": [
+    "Algeria",
+    "Indonesia",
+    "Nigeria",
+    "Malaysia"
+   ],
+   "answer": "Malaysia",
+   "explanation": "OPEC গঠিত ১৪ সেপ্টেম্বর ১৯৬০; সদর দপ্তর প্রথমে জেনেভা, ১৯৬৫ সাল থেকে ভিয়েনা। প্রতিষ্ঠাতা ৫ দেশ: ইরান, ইরাক, কুয়েত, সৌদি আরব, ভেনিজুয়েলা। বইয়ের সময় সদস্য ১২টি: ইরাক, ইরান, কুয়েত, ভেনিজুয়েলা, সৌদি আরব, নাইজেরিয়া, কঙ্গো প্রজাতন্ত্র, গ্যাবন, আলজেরিয়া, লিবিয়া, সংযুক্ত আরব আমিরাত, নিরক্ষীয় গিনি। ইন্দোনেশিয়া ১৯৬২-তে যোগ দিলেও ২০০৯-এ সদস্যপদ স্থগিত (পরে ২০১৬-তে আবার স্থগিত); মালয়েশিয়া কখনো সদস্য ছিল না। — সন্দেহ: বইয়ের উত্তর 'B/D' — ইন্দোনেশিয়া ও মালয়েশিয়া দুটিই এখন সদস্য নয়; দুটি সঠিক উত্তর। 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে ঠিক করুন।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 39",
+   "confidence": "low"
+  },
+  {
+   "id": "pb04_titas_am_2021-045",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "Which vitamin is necessary for blood clotting?",
+   "options": [
+    "A",
+    "D",
+    "K",
+    "E"
+   ],
+   "answer": "K",
+   "explanation": "ভিটামিন K-এর প্রভাবে রক্ত তঞ্চন (জমাট বাঁধা) হয়, ফলে ক্ষতস্থানের রক্তপাত বন্ধ হয়। ভিটামিন A-র অভাবে রাতকানা, D-র অভাবে শিশুদের রিকেটস, E-র অভাবে প্রজনন ক্ষমতা ব্যাহত হয়। (বইয়ে 'clothing' ছাপা।)",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 39",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-046",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "ভূমিরূপ ও পর্বত",
+   "question": "The waterfall 'Victoria' is on the river –",
+   "options": [
+    "Amazon",
+    "Missouri",
+    "St Lawrence",
+    "Zambezi"
+   ],
+   "answer": "Zambezi",
+   "explanation": "জিম্বাবুয়ে ও জাম্বিয়ার সীমান্তে ভিক্টোরিয়া জলপ্রপাত (স্থানীয় নাম মোসি-ওয়া-তুনিয়া) জাম্বেজি নদীতে; বিশ্ব ঐতিহ্য। আরও: অ্যাঞ্জেল – ভেনেজুয়েলা (সর্বোচ্চ), নায়াগ্রা – যুক্তরাষ্ট্র-কানাডা, স্ট্যানলি ও লিভিংস্টোন – কঙ্গো।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 39",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-047",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বিচার বিভাগ",
+   "question": "The term 'Amicus Curiae' is related to –",
+   "options": [
+    "Judiciary",
+    "Physics",
+    "Medical Science",
+    "mathematics"
+   ],
+   "answer": "Judiciary",
+   "explanation": "আদালত কোনো বিষয়ে বিশেষজ্ঞের মতামত নিতে পারে; এমন বিশেষজ্ঞকে বলা হয় অ্যামিকাস কিউরি বা আদালতের বন্ধু — বিচার বিভাগ সংক্রান্ত পরিভাষা।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 39",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-048",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "In computer terminology, OCR stands for –",
+   "options": [
+    "Optical Character Reader",
+    "Optical Card Reader",
+    "Online Code Reader",
+    "Optical Code Reader"
+   ],
+   "answer": "Optical Character Reader",
+   "explanation": "OCR = Optical Character Reader/Recognition — ছাপা বা হাতে লেখা অক্ষর পড়ে কম্পিউটারে ইনপুট দেয়; প্রাথমিক ইনপুট ডিভাইস হিসেবে স্ক্যানার ব্যবহৃত হয়।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 39",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-049",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "Which country is the largest producer of natural gas?",
+   "options": [
+    "Qatar",
+    "Russia",
+    "Saudi Arabia",
+    "Nigeria"
+   ],
+   "answer": "Russia",
+   "explanation": "বইয়ের উত্তর: যুক্তরাষ্ট্র — প্রাকৃতিক গ্যাস উৎপাদন ও ব্যবহারে প্রথম যুক্তরাষ্ট্র, আমদানিতে প্রথম জার্মানি (বইয়ের তথ্য), রপ্তানিতে প্রথম রাশিয়া। অপশনের মধ্যে উৎপাদনে সবচেয়ে এগিয়ে রাশিয়া (দ্বিতীয়)। — সন্দেহ: সঠিক উত্তর (যুক্তরাষ্ট্র) অপশনে নেই — কোনো অপশন সঠিক নয়; 'B' বসানো হয়েছে কারণ রাশিয়া দ্বিতীয়। প্রয়োজনে সম্পাদনা করুন।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 40",
+   "confidence": "low"
+  },
+  {
+   "id": "pb04_titas_am_2021-050",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "আইসিটি পরিচিতি",
+   "question": "In computer terminology, IoT stands for –",
+   "options": [
+    "Internet of Technologies",
+    "Internet of Things",
+    "Internet of Transmission",
+    "Internet of Technologies (বইয়ে একই অপশন দুবার)"
+   ],
+   "answer": "Internet of Things",
+   "explanation": "IoT = Internet of Things — ইলেকট্রনিক্স, সফটওয়্যার, সেন্সর ও নেটওয়ার্কে যুক্ত বস্তুর জাল; যেমন স্মার্ট হোম, স্মার্ট ফ্রিজ, অফিস অটোমেশন।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 40",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-052",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "টেকসই উন্নয়ন",
+   "question": "The SDG goals are intended to be achieved by year –",
+   "options": [
+    "2025",
+    "2030",
+    "2033",
+    "2035"
+   ],
+   "answer": "2030",
+   "explanation": "SDG (Sustainable Development Goals) জাতিসংঘ সাধারণ পরিষদের ৭০তম অধিবেশনে গৃহীত; মেয়াদ ২০১৬–২০৩০, লক্ষ্য ১৭টি, সুনির্দিষ্ট উদ্দেশ্য ১৬৯টি, সূচক ২৩২টি।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 40",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-053",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "How many goals did Messi score to break Pele's international goal scoring record?",
+   "options": [
+    "75",
+    "75 (বইয়ে একই অপশন দুবার)",
+    "77",
+    "79"
+   ],
+   "answer": "79",
+   "explanation": "পেলের আন্তর্জাতিক গোল ৭৭টি (দক্ষিণ আমেরিকান রেকর্ড); রেকর্ড ভাঙতে দরকার ছিল ৭৮। সেপ্টেম্বর ২০২১-এ বলিভিয়ার বিপক্ষে হ্যাটট্রিকে মেসি ৭৯ গোলে পৌঁছে রেকর্ড ভাঙেন (অক্টোবর ২০২১-এ তাঁর গোল ৮০)।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 40",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-054",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক ব্যক্তিত্ব ও গ্রন্থ",
+   "question": "The book 'How to Avoid a Climate Disaster' is written by",
+   "options": [
+    "Jeff Bezos",
+    "Larry Page",
+    "Bill Gates",
+    "Mark Zuckerberg"
+   ],
+   "answer": "Bill Gates",
+   "explanation": "'How to Avoid a Climate Disaster: The Solutions We Have and the Breakthroughs We Need' (২০২১) — লেখক মাইক্রোসফটের প্রতিষ্ঠাতা বিল গেটস।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 40",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-055",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "Which political party has won the German Election 2021?",
+   "options": [
+    "SPD",
+    "FDP",
+    "CDU",
+    "CSU"
+   ],
+   "answer": "SPD",
+   "explanation": "২৬ সেপ্টেম্বর ২০২১-এর জার্মান নির্বাচনে সবচেয়ে বেশি আসন পায় সোশ্যাল ডেমোক্রেটিক পার্টি (SPD); দলের প্রার্থী ওলাফ শলৎস চ্যান্সেলর হন।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 40",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-056",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "সাম্প্রতিক বিষয়াবলি",
+   "question": "In England, Tulip Siddiq is acting as the shadow minister for the Ministry of –",
+   "options": [
+    "Child care",
+    "Labor",
+    "Education",
+    "Human rights"
+   ],
+   "answer": "Child care",
+   "explanation": "২০১৬ সাল থেকে টিউলিপ সিদ্দিক ব্রিটেনের লেবার পার্টির শিশুবিষয়ক (চাইল্ড কেয়ার) ছায়ামন্ত্রী (পরীক্ষার সময় ২০২১)। তিনি বঙ্গবন্ধু শেখ মুজিবুর রহমানের নাতনি ও শেখ রেহানার কন্যা। — সন্দেহ: 'is acting' — সময়নির্ভর তথ্য; পরে তিনি অন্য দায়িত্বে যান (২০২৪-এ ট্রেজারির ইকোনমিক সেক্রেটারি, জানুয়ারি ২০২৫-এ পদত্যাগ)। প্রয়োজনে সম্পাদনা করুন।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 41",
+   "confidence": "low"
+  },
+  {
+   "id": "pb04_titas_am_2021-057",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "Summer Olympics 2024 will be hosted by –",
+   "options": [
+    "Japan",
+    "France",
+    "Italy",
+    "England"
+   ],
+   "answer": "France",
+   "explanation": "৩৩তম অলিম্পিক ২০২৪ – প্যারিস, ফ্রান্স; ৩৪তম ২০২৮ – লস অ্যাঞ্জেলেস; ৩৫তম ২০৩২ – ব্রিসবেন। আরও: বিশ্বকাপ ফুটবল ২০২৬ – যুক্তরাষ্ট্র, কানাডা, মেক্সিকো; ২০তম এশিয়ান গেমস ২০২৬ – নাগোয়া, জাপান; ৯ম টি-২০ বিশ্বকাপ ২০২৪ – ওয়েস্ট ইন্ডিজ ও যুক্তরাষ্ট্র।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 41",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-058",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "Bangladesh is scheduled to officially become a developing country in –",
+   "options": [
+    "2025",
+    "2026",
+    "2027",
+    "2028"
+   ],
+   "answer": "2026",
+   "explanation": "জাতিসংঘের CDP (Committee for Development Policy) প্রতি তিন বছর পর এলডিসিগুলোর মূল্যায়ন করে; সুপারিশ ECOSOC হয়ে সাধারণ পরিষদে যায়। বাংলাদেশ ২০১৮ সালে প্রথম সব শর্ত পূরণ করে; ২০২৬ সালে চূড়ান্তভাবে এলডিসি থেকে উত্তরণ।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 41",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-059",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন",
+   "question": "Bangladesh is providing ____ million foreign currency assistance to Sri Lanka.",
+   "options": [
+    "$200",
+    "$250",
+    "$450",
+    "$500"
+   ],
+   "answer": "$250",
+   "explanation": "বৈদেশিক মুদ্রা সংকটে পড়া শ্রীলঙ্কাকে কারেন্সি সোয়াপের আওতায় ২৫০ মিলিয়ন ডলার ঋণ সহায়তা দেয় বাংলাদেশ — কোনো দেশকে বাংলাদেশের প্রথম ঋণ সহায়তা। (বইয়ের আরও তথ্য: জানুয়ারি ২০২৩-এ আইএমএফ বাংলাদেশকে ৪৭০ কোটি ডলার ঋণ অনুমোদন করে।)",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 41",
+   "confidence": "high"
+  },
+  {
+   "id": "pb04_titas_am_2021-060",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "শক্তি ও খনিজ সম্পদ",
+   "question": "The country's 28th gas field is in –",
+   "options": [
+    "Moulvibazar",
+    "Beanibazar",
+    "Kanaighatt",
+    "Zakiganj"
+   ],
+   "answer": "Zakiganj",
+   "explanation": "দেশের ২৮তম গ্যাসক্ষেত্র সিলেটের জকিগঞ্জে — আবিষ্কার করে বাপেক্স; ৬৮ বিসিএফ গ্যাসের মধ্যে ৪৮ বিসিএফ উত্তোলনযোগ্য। (আপডেট: মে ২০২৩-এ ভোলার ইলিশা-১ দেশের ২৯তম গ্যাসক্ষেত্র।)",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 41",
+   "confidence": "high"
+  }
+ ]
+}

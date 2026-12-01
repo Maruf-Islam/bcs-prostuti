@@ -8014,6 +8014,25 @@
    "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 22",
    "confidence": "high",
    "into": "bcs43-151"
+  },
+  {
+   "id": "pb04_titas_am_2021-051",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "অপারেটিং সিস্টেম",
+   "question": "Which key combination is used to permanently delete a file or folder?",
+   "options": [
+    "Alt + Delete",
+    "Ctrl + Delete",
+    "Shift + Delete",
+    "End + Delete"
+   ],
+   "answer": "Shift + Delete",
+   "explanation": "শুধু Delete দিলে ফাইল Recycle Bin-এ থাকে, সেখান থেকে Restore করা যায়। Shift + Delete দিলে Recycle Bin-এ না গিয়ে স্থায়ীভাবে মুছে যায়।",
+   "source": "পেট্রোবাংলা: তিতাস গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 40",
+   "confidence": "high",
+   "into": "pb01_bapex_am_2023-041"
   }
  ]
 }
