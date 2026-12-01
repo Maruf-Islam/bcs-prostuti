@@ -1,0 +1,1788 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "bcs34",
+ "questions": [
+  {
+   "id": "bcs34-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: প্রাচীন যুগ (চর্যাপদ)",
+   "question": "'চর্যাপদ' কত সালে আবিষ্কৃত হয়?",
+   "options": [
+    "১৮০০",
+    "১৮৫৭",
+    "১৯০৭",
+    "১৯০৯"
+   ],
+   "answer": "১৯০৭",
+   "explanation": "হরপ্রসাদ শাস্ত্রী, নেপালের রাজগ্রন্থাগার।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: প্রাচীন যুগ (চর্যাপদ)",
+   "question": "বাংলা সাহিত্যের পঠন-পাঠনের সুবিধার জন্য বাংলা সাহিত্যের ইতিহাসকে তিনটি যুগে ভাগ করা হয়েছে—বাংলা সাহিত্যের প্রাচীন যুগ।",
+   "options": [
+    "৪৫০-৬৫০",
+    "৬৫০-৮৫০",
+    "৬৫০-১২০০",
+    "৬৫০-১২৫০"
+   ],
+   "answer": "৬৫০-১২০০",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "মধ্যযুগের কবি নন কে?",
+   "options": [
+    "জয়নন্দী",
+    "বড়ু চণ্ডীদাস",
+    "গোবিন্দ দাস",
+    "জ্ঞান দাস"
+   ],
+   "answer": "জয়নন্দী",
+   "explanation": "জয়নন্দী চর্যাপদের (প্রাচীন যুগ) কবি।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: অন্ধকার যুগ",
+   "question": "বাংলা সাহিত্যে অন্ধকার যুগ বলতে—",
+   "options": [
+    "১১৯৯-১২৫০ পর্যন্ত",
+    "১২০১-১৩৫০ পর্যন্ত",
+    "১২৫০-১৩৫০ পর্যন্ত",
+    "১২৫০-১৪৫০ পর্যন্ত"
+   ],
+   "answer": "১২০১-১৩৫০ পর্যন্ত",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "ফোর্ট উইলিয়াম কলেজের অধ্যক্ষ কে ছিলেন?",
+   "options": [
+    "উইলিয়াম কেরি",
+    "লর্ড ওয়েলেসলি",
+    "মৃত্যুঞ্জয় বিদ্যালঙ্কার",
+    "রামরাম বসু"
+   ],
+   "answer": "উইলিয়াম কেরি",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'বাংলা সাহিত্যের জনক' হিসেবে কার নাম চির স্মরণীয়?",
+   "options": [
+    "মাইকেল মধুসূদন দত্ত",
+    "রাজা রামমোহন রায়",
+    "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+    "বঙ্কিমচন্দ্র চট্টোপাধ্যায়"
+   ],
+   "answer": "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+   "explanation": "বইয়ের উত্তর 'Note': বাংলা গদ্যের জনক বিদ্যাসাগর, উপন্যাসের জনক বঙ্কিমচন্দ্র, আধুনিক কবিতার জনক মধুসূদন — 'বাংলা সাহিত্যের জনক' বলে নির্দিষ্ট কেউ নেই। প্রচলিত উত্তর 'গ' বসানো হয়েছে; যাচাই করুন।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs34-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "মাইকেল মধুসূদন দত্তের রচনা নয় কোনটি?",
+   "options": [
+    "তিলোত্তমা কাব্য",
+    "মেঘনাদ বধ কাব্য",
+    "বেতাল পঞ্চবিংশতি",
+    "বীরাঙ্গনা"
+   ],
+   "answer": "বেতাল পঞ্চবিংশতি",
+   "explanation": "'বেতাল পঞ্চবিংশতি' বিদ্যাসাগরের।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'কুলীন কুলসর্বস্ব' নাটকটি কার লেখা?",
+   "options": [
+    "মাইকেল মধুসূদন দত্ত",
+    "দীনবন্ধু মিত্র",
+    "রামনারায়ণ তর্করত্ন",
+    "রবীন্দ্রনাথ ঠাকুর"
+   ],
+   "answer": "রামনারায়ণ তর্করত্ন",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'নীল দর্পণ' নাটকটির বিষয়বস্তু কি?",
+   "options": [
+    "নীলকরদের অত্যাচার",
+    "ভাষা আন্দোলন",
+    "অসহযোগ আন্দোলন",
+    "তে-ভাগা আন্দোলন"
+   ],
+   "answer": "নীলকরদের অত্যাচার",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-010",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: রবীন্দ্রনাথ ঠাকুর",
+   "question": "'ঘরে বাইরে' উপন্যাসটি কার লেখা?",
+   "options": [
+    "আলাওল",
+    "কাজী দীন মহম্মদ",
+    "কাজী মোতাহের হোসেন",
+    "রবীন্দ্রনাথ ঠাকুর"
+   ],
+   "answer": "রবীন্দ্রনাথ ঠাকুর",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-011",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "সৈয়দ মুজতবা আলীর প্রবন্ধ গ্রন্থ কোনটি?",
+   "options": [
+    "পঞ্চতন্ত্র",
+    "কালান্তর",
+    "প্রবন্ধ সংগ্রহ",
+    "শাশ্বত বঙ্গ"
+   ],
+   "answer": "পঞ্চতন্ত্র",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-012",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: সাময়িকপত্র",
+   "question": "'তত্ত্ববোধিনী' পত্রিকার সম্পাদক কে ছিলেন?",
+   "options": [
+    "অক্ষয়কুমার দত্ত",
+    "প্যারীচাঁদ মিত্র",
+    "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+    "সৈয়দ মুজতবা আলী"
+   ],
+   "answer": "অক্ষয়কুমার দত্ত",
+   "explanation": "১৮৪৩।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-013",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "ভাষা আন্দোলনভিত্তিক নাটক কোনটি?",
+   "options": [
+    "কবর",
+    "পায়ের আওয়াজ পাওয়া যায়",
+    "জন্ডিস ও বিবিধ বেলুন",
+    "ওরা কদম আলী"
+   ],
+   "answer": "কবর",
+   "explanation": "মুনীর চৌধুরী।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-014",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: ছদ্মনাম ও উপাধি",
+   "question": "'ভানুসিংহ ঠাকুর' কার ছদ্মনাম?",
+   "options": [
+    "দীনবন্ধু মিত্র",
+    "রবীন্দ্রনাথ ঠাকুর",
+    "প্রমথ চৌধুরী",
+    "জীবনানন্দ দাস"
+   ],
+   "answer": "রবীন্দ্রনাথ ঠাকুর",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-015",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "কোন কাব্যটি পল্লীকবি জসীমউদ্দীন রচিত?",
+   "options": [
+    "চৈতালী",
+    "রাখালী",
+    "ফনিমনসা",
+    "আলো পৃথিবী"
+   ],
+   "answer": "রাখালী",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-016",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'তুমি আসবে বলে হে স্বাধীনতা'— কার কবিতা?",
+   "options": [
+    "শওকত ওসমান",
+    "সিকান্দার আবু জাফর",
+    "সুফিয়া কামাল",
+    "শামসুর রাহমান"
+   ],
+   "answer": "শামসুর রাহমান",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-017",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'দেয়াল' রচনাটি কার?",
+   "options": [
+    "হুমায়ূন আহমেদ",
+    "তারাশঙ্কর বন্দ্যোপাধ্যায়",
+    "বুদ্ধদেব বসু",
+    "সেলিনা হোসেন"
+   ],
+   "answer": "হুমায়ূন আহমেদ",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-018",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি?",
+   "options": [
+    "ক্রীতদাসের হাসি",
+    "মাটি আর অশ্রু",
+    "হাঙর নদী গ্রেনেড",
+    "সারেং বউ"
+   ],
+   "answer": "হাঙর নদী গ্রেনেড",
+   "explanation": "সেলিনা হোসেন (১৯৭৬)।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-019",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি আমি কি ভুলিতে পারি।'—এ গানের প্রথম সুরকার কে?",
+   "options": [
+    "আবদুল গাফফার চৌধুরী",
+    "আসাদ চৌধুরী",
+    "আলতাফ মাহমুদ",
+    "আবদুল লতিফ"
+   ],
+   "answer": "আবদুল লতিফ",
+   "explanation": "পরবর্তীতে সুরারোপ করেন আলতাফ মাহমুদ।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-020",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "১৯৮৫ সালে নাসির উদ্দিন স্বর্ণপদক কে পান?",
+   "options": [
+    "সৈয়দ আলী আহসান",
+    "সৈয়দ ওয়ালীউল্লাহ",
+    "সৈয়দ শামসুল হক",
+    "সিকান্দার আবু জাফর"
+   ],
+   "answer": "সৈয়দ আলী আহসান",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-021",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক ব্যক্তিত্ব ও গ্রন্থ",
+   "question": "Who is known as the 'Lady of the Lamp'?",
+   "options": [
+    "Sorojini Naidu",
+    "Hellen Killer",
+    "Florence Nightingale",
+    "Madame Teresa"
+   ],
+   "answer": "Florence Nightingale",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-022",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পুরস্কার ও সম্মাননা",
+   "question": "For which of the following disciplines Nobel Prize is awarded?",
+   "options": [
+    "Physics and Chemistry",
+    "Physiology or Medicine",
+    "Literature, Peace and Economics",
+    "All of the above"
+   ],
+   "answer": "All of the above",
+   "explanation": "বইয়ের উত্তর-কী 'গ', কিন্তু বইয়ের ব্যাখ্যাতেই ছয়টি ক্ষেত্রের (পদার্থ, রসায়ন, চিকিৎসা, সাহিত্য, শান্তি, অর্থনীতি) কথা — সঠিক 'All of the above' (ঘ) বসানো হয়েছে। যাচাই করুন।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs34-023",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "মহাকাশ ও প্রযুক্তি",
+   "question": "Lunar eclipse occurs on—",
+   "options": [
+    "A new moon day",
+    "A full moon day",
+    "A half moon day",
+    "A moonless day"
+   ],
+   "answer": "A full moon day",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-024",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক দিবস",
+   "question": "World 'No-Tobacco Day' is observed on—",
+   "options": [
+    "May 25",
+    "May 28",
+    "May 30",
+    "May 31"
+   ],
+   "answer": "May 31",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-025",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "সমুদ্র ও মহাসাগর",
+   "question": "Which one of the following ecosystems covers the largest area of the earth's surface?",
+   "options": [
+    "Desert Ecosystem",
+    "Mountain Ecosystem",
+    "Fresh water Ecosystem",
+    "Marine Ecosystem"
+   ],
+   "answer": "Marine Ecosystem",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-026",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "In Cricket game the length of pitch between the two wickets is—",
+   "options": [
+    "24 yards",
+    "23 yards",
+    "22 yards",
+    "21 yards"
+   ],
+   "answer": "22 yards",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-027",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান",
+   "question": "IMF (International Monitory Fund) is the result of—",
+   "options": [
+    "Hawana Conference",
+    "Geneva Conference",
+    "Rome Conference",
+    "Brettonwood Conference"
+   ],
+   "answer": "Brettonwood Conference",
+   "explanation": "জুলাই ১৯৪৪।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-028",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "Dengue fever is spread by—",
+   "options": [
+    "Aedes aegypti mosquito",
+    "Common House flies",
+    "Anophiles mosquito",
+    "Rats and squirrels"
+   ],
+   "answer": "Aedes aegypti mosquito",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-029",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "The International Court of Justice is located in—",
+   "options": [
+    "New York",
+    "London",
+    "Geneva",
+    "Hague"
+   ],
+   "answer": "Hague",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-030",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বাস্তব সংখ্যা",
+   "question": "√169 is equal to—",
+   "options": [
+    "11",
+    "13",
+    "15",
+    "17"
+   ],
+   "answer": "13",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-031",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "Badminton is the national sport of—",
+   "options": [
+    "Malaysia",
+    "Scotland",
+    "China",
+    "Nepal"
+   ],
+   "answer": "Malaysia",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-032",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "EURO is the currency of—",
+   "options": [
+    "Asia",
+    "Europe",
+    "America",
+    "Africa"
+   ],
+   "answer": "Europe",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-033",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "Photosynthesis takes place in—",
+   "options": [
+    "Roots of the plants",
+    "Stems of the plants",
+    "Green parts of the plants",
+    "All parts of the plants"
+   ],
+   "answer": "Green parts of the plants",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-034",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "আইসিটি পরিচিতি",
+   "question": "The term PC means—",
+   "options": [
+    "Private Computer",
+    "Prime Computer",
+    "Personal Computer",
+    "Professional Computer"
+   ],
+   "answer": "Personal Computer",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-035",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Fill in the blank of the following sentence with the right form of verb. If I — a king!",
+   "options": [
+    "am",
+    "was",
+    "were",
+    "shall be"
+   ],
+   "answer": "were",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-036",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "অ্যানালজি",
+   "question": "Tiger : Zoology :: Mars :—",
+   "options": [
+    "Astrology",
+    "Cryptology",
+    "Astronomy",
+    "Telescopy"
+   ],
+   "answer": "Astronomy",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-037",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "Maiden speech means—",
+   "options": [
+    "First speech",
+    "Middle speech",
+    "Maid servant's speech",
+    "Final speech"
+   ],
+   "answer": "First speech",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-038",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "N.B. stands for—",
+   "options": [
+    "Note before",
+    "No bar",
+    "Non bearing",
+    "Nota bene"
+   ],
+   "answer": "Nota bene",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-039",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "What is the masculine gender of \"mare\"?",
+   "options": [
+    "Mermaid",
+    "Bear",
+    "Stallion",
+    "Dog"
+   ],
+   "answer": "Stallion",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-040",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "অ্যানালজি",
+   "question": "Botany is to plants as Zoology is to—",
+   "options": [
+    "Flowers",
+    "Rivers",
+    "Mountains",
+    "Animals"
+   ],
+   "answer": "Animals",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-041",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "১৯৭১ সনের কত তারিখে মুজিবনগরে স্বাধীন বাংলাদেশের অস্থায়ী সরকার গঠিত হয়?",
+   "options": [
+    "৭ মার্চ ১৯৭১ খ্রি.",
+    "২৬ মার্চ ১৯৭১ খ্রি.",
+    "১০ এপ্রিল ১৯৭১ খ্রি.",
+    "১৬ ডিসেম্বর ১৯৭১ খ্রি."
+   ],
+   "answer": "১০ এপ্রিল ১৯৭১ খ্রি.",
+   "explanation": "শপথ ১৭ এপ্রিল ১৯৭১।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-042",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ব্যক্তিত্ব",
+   "question": "বঙ্গবন্ধু শেখ মুজিবুর রহমান কত তারিখে জন্মগ্রহণ করেন?",
+   "options": [
+    "১ মার্চ ১৯১৯ খ্রি.",
+    "১৭ মার্চ ১৯২০ খ্রি.",
+    "১৪ আগস্ট ১৯৪৭ খ্রি.",
+    "২১ জুন ১৯৪১ খ্রি."
+   ],
+   "answer": "১৭ মার্চ ১৯২০ খ্রি.",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-043",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশ ও প্রতিবেশী",
+   "question": "বহুল আলোচিত মুহুরীর চর কোন জেলায় অবস্থিত?",
+   "options": [
+    "নোয়াখালী",
+    "ফেনী",
+    "লালমনিরহাট",
+    "সাতক্ষীরা"
+   ],
+   "answer": "ফেনী",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-044",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "বাংলাদেশ টেলিভিশনের যাত্রা শুরু হয় কত সনে?",
+   "options": [
+    "১৯৪৭ খ্রি.",
+    "১৯৫৮ খ্রি.",
+    "১৯৬৪ খ্রি.",
+    "১৯৬৫ খ্রি."
+   ],
+   "answer": "১৯৬৪ খ্রি.",
+   "explanation": "২৫ ডিসেম্বর ১৯৬৪।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-045",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "রাজনীতি ও শাসনব্যবস্থা",
+   "question": "বাংলাদেশ জাতীয় সংসদের প্রথম নির্বাচন কবে অনুষ্ঠিত হয়?",
+   "options": [
+    "৭ মার্চ ১৯৭৩ খ্রি.",
+    "৭ এপ্রিল ১৯৭৩ খ্রি.",
+    "১৬ ডিসেম্বর ১৯৭২ খ্রি.",
+    "৭ ডিসেম্বর ১৯৭২ খ্রি."
+   ],
+   "answer": "৭ মার্চ ১৯৭৩ খ্রি.",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-046",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ব্রিটিশ আমল ও স্বাধীনতা আন্দোলন",
+   "question": "চিরস্থায়ী বন্দোবস্ত প্রবর্তন করা হয় কত সনে?",
+   "options": [
+    "১৭৫৭ খ্রি.",
+    "১৭৭০ খ্রি.",
+    "১৮৫৭ খ্রি.",
+    "১৭৯৩ খ্রি."
+   ],
+   "answer": "১৭৯৩ খ্রি.",
+   "explanation": "লর্ড কর্নওয়ালিস।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-047",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন",
+   "question": "বাংলাদেশ উন্নয়ন ফোরামের সমন্বয়কারী কোন সংস্থা?",
+   "options": [
+    "এডিবি",
+    "বিশ্বব্যাংক",
+    "জাইকা",
+    "আইএমএফ"
+   ],
+   "answer": "বিশ্বব্যাংক",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-048",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশ ও প্রতিবেশী",
+   "question": "বাংলাদেশ ও বার্মার সীমান্তবর্তী নদী কোনটি?",
+   "options": [
+    "গোমতী",
+    "জিঞ্জিরাম",
+    "নাফ",
+    "কর্ণফুলী"
+   ],
+   "answer": "নাফ",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-049",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশে শেয়ারবাজার কার্যক্রম কোন সংস্থা নিয়ন্ত্রণ করে?",
+   "options": [
+    "অর্থ মন্ত্রণালয়",
+    "প্রধানমন্ত্রীর কার্যালয়",
+    "বাংলাদেশ ব্যাংক",
+    "সিকিউরিটিজ এক্সচেঞ্জ কমিশন"
+   ],
+   "answer": "সিকিউরিটিজ এক্সচেঞ্জ কমিশন",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-050",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ব্যক্তিত্ব",
+   "question": "জামাল নজরুল ইসলাম কে?",
+   "options": [
+    "ফুটবল খেলোয়াড়",
+    "অর্থনীতিবিদ",
+    "কবি",
+    "বৈজ্ঞানিক"
+   ],
+   "answer": "বৈজ্ঞানিক",
+   "explanation": "পদার্থবিজ্ঞানী ও জ্যোতির্বিজ্ঞানী।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-051",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভাষা আন্দোলন",
+   "question": "নিচের কোন সংস্থাটি ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসাবে স্বীকৃতি দিয়েছে?",
+   "options": [
+    "UNDP",
+    "UNESCO",
+    "UNICEF",
+    "UNCTAD"
+   ],
+   "answer": "UNESCO",
+   "explanation": "১৭ নভেম্বর ১৯৯৯।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-052",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "'তাহরির স্কয়ার' কোথায় অবস্থিত?",
+   "options": [
+    "সিউল",
+    "আম্মান",
+    "কায়রো",
+    "তেহরান"
+   ],
+   "answer": "কায়রো",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-053",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "কোনটি D-8 ভুক্ত দেশ নয়?",
+   "options": [
+    "নাইজেরিয়া",
+    "ভারত",
+    "মালয়েশিয়া",
+    "তুরস্ক"
+   ],
+   "answer": "ভারত",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-054",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "অ্যামনেস্টি ইন্টারন্যাশনাল-এর সদর দপ্তর কোথায় অবস্থিত?",
+   "options": [
+    "লন্ডন",
+    "নিউইয়র্ক",
+    "প্যারিস",
+    "ভিয়েনা"
+   ],
+   "answer": "লন্ডন",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-055",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "'আরব বসন্ত' বলতে কি বুঝায়?",
+   "options": [
+    "আরবের বিভিন্ন দেশে গণজাগরণ",
+    "আরব অঞ্চলে বসন্তকাল",
+    "আরব রাজতন্ত্র",
+    "আরবীয় মহিলাদের ক্ষমতায়ন"
+   ],
+   "answer": "আরবের বিভিন্ন দেশে গণজাগরণ",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-056",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "আয়তনে পৃথিবীর সবচেয়ে ছোট দেশ?",
+   "options": [
+    "ফিজি",
+    "ভ্যাটিকান",
+    "কুয়েত",
+    "মালদ্বীপ"
+   ],
+   "answer": "ভ্যাটিকান",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-057",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "এশিয়ার হিন্দু রাষ্ট্র কোনটি?",
+   "options": [
+    "নেপাল",
+    "ভারত",
+    "ভূটান",
+    "মালদ্বীপ"
+   ],
+   "answer": "নেপাল",
+   "explanation": "বইয়ের উত্তর 'Note': নেপাল ১৯৬২-র সংবিধানে হিন্দু রাষ্ট্র ছিল, কিন্তু ১৮ মে ২০০৬ থেকে ধর্মনিরপেক্ষ — পরীক্ষার সময় (২০১৩) কোনো অপশন সঠিক নয়; সাবেক হিন্দু রাষ্ট্র হিসেবে 'নেপাল' বসানো হয়েছে। কোনো অপশন সঠিক নয় — 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে সঠিক উত্তর বসান।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs34-058",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "'লয়াজিরগা' কোন দেশের আইন সভা?",
+   "options": [
+    "ফিজি",
+    "সিরিয়া",
+    "লেবানন",
+    "আফগানিস্তান"
+   ],
+   "answer": "আফগানিস্তান",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-059",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "কোপেন হেগেন কোন দেশের রাজধানী?",
+   "options": [
+    "ডেনমার্ক",
+    "বেলজিয়াম",
+    "ভিয়েতনাম",
+    "আর্মেনিয়া"
+   ],
+   "answer": "ডেনমার্ক",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-060",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "শ্যামদেশ কোন দেশের পুরাতন নাম?",
+   "options": [
+    "মিসর",
+    "ইরাক",
+    "ইরান",
+    "থাইল্যান্ড"
+   ],
+   "answer": "থাইল্যান্ড",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-061",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "ইউরিয়া সার থেকে উদ্ভিদ কি খাদ্য উপাদান গ্রহণ করে?",
+   "options": [
+    "ফসফরাস",
+    "নাইট্রোজেন",
+    "পটাশিয়াম",
+    "সালফার"
+   ],
+   "answer": "নাইট্রোজেন",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-062",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "পরমাণুর নিউক্লিয়াসে কি কি থাকে?",
+   "options": [
+    "নিউট্রন ও প্রোটন",
+    "ইলেকট্রন ও প্রোটন",
+    "নিউট্রন ও পজিট্রন",
+    "ইলেকট্রন ও পজিট্রন"
+   ],
+   "answer": "নিউট্রন ও প্রোটন",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-063",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "রক্তে হিমোগ্লোবিনের কাজ কি?",
+   "options": [
+    "অক্সিজেন পরিবহন করা",
+    "রোগ প্রতিরোধ করা",
+    "রক্ত জমাট বাঁধতে সাহায্য করা",
+    "উপরে উল্লিখিত সব কয়টিই"
+   ],
+   "answer": "অক্সিজেন পরিবহন করা",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-064",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "সুষম খাদ্যের উপাদান কয়টি?",
+   "options": [
+    "৪টি",
+    "৬টি",
+    "৫টি",
+    "৮টি"
+   ],
+   "answer": "৬টি",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-065",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "ইনসুলিন নিঃসৃত হয় কোথা থেকে?",
+   "options": [
+    "অগ্ন্যাশয় হতে",
+    "প্যানক্রিয়াস হতে",
+    "লিভার হতে",
+    "পিটুইটারী গ্লান্ড হতে"
+   ],
+   "answer": "অগ্ন্যাশয় হতে",
+   "explanation": "বইয়ের উত্তর 'ক, খ' — অগ্ন্যাশয় ও প্যানক্রিয়াস একই অঙ্গ, দুটি অপশনই সঠিক। প্রয়োজনে অপশন সম্পাদনা করুন।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs34-066",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "পানির জীব হয়েও বাতাসে নিঃশ্বাস নেয়—",
+   "options": [
+    "পটকা মাছ",
+    "হাঙ্গর",
+    "শুশুক",
+    "জেলী ফিস"
+   ],
+   "answer": "শুশুক",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-067",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "অতিরিক্ত খাদ্য থেকে লিভারে সঞ্চিত সুগার হল—",
+   "options": [
+    "গ্লাইকোজেন",
+    "গ্লুকোজ",
+    "ফ্রুক্টোজ (Fructose)",
+    "সুক্রোজ"
+   ],
+   "answer": "গ্লাইকোজেন",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-068",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "প্রাণী জগতের উৎপত্তি ও বংশ সম্বন্ধীয় বিদ্যাকে বলে—",
+   "options": [
+    "জুওলজী",
+    "বায়োলজী",
+    "ইভোলিউশন",
+    "জেনেটিক্স"
+   ],
+   "answer": "জেনেটিক্স",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-069",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "কোন খাদ্যে প্রোটিন বেশি?",
+   "options": [
+    "ভাত",
+    "গরুর মাংস",
+    "মসুর ডাল",
+    "ময়দা"
+   ],
+   "answer": "মসুর ডাল",
+   "explanation": "১০০ গ্রাম মসুর ডালে ২৫.১ গ্রাম, গরুর মাংসে ২২.৬ গ্রাম (বইয়ের তথ্য)।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-070",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "হাড় ও দাঁতকে মজবুত করে—",
+   "options": [
+    "আয়োডিন",
+    "আয়রন",
+    "ম্যাগনেসিয়াম",
+    "ক্যালসিয়াম ও ফসফরাস"
+   ],
+   "answer": "ক্যালসিয়াম ও ফসফরাস",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-071",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "সুনামীর কারণ হলো—",
+   "options": [
+    "আগ্নেয়গিরির অগ্ন্যুৎপাত",
+    "ঘূর্ণিঝড়",
+    "চন্দ্র ও সূর্যের আকর্ষণ",
+    "সমুদ্রের তলদেশে ভূমিকম্প"
+   ],
+   "answer": "সমুদ্রের তলদেশে ভূমিকম্প",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-072",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "ডায়াবেটিস রোগ সম্পর্কে যে তথ্যটি সঠিক নয় তা হল—",
+   "options": [
+    "এ রোগে মানবদেহের কিডনি নষ্ট করে",
+    "চিনি জাতীয় খাবার খেলে এ রোগ হয়",
+    "এ রোগ হলে রক্তে গ্লুকোজের পরিমাণ বৃদ্ধি পায়",
+    "ইনসুলিনের অভাবে এ রোগ হয়"
+   ],
+   "answer": "চিনি জাতীয় খাবার খেলে এ রোগ হয়",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-073",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "বায়ুপ্রবাহ ও জলবায়ু",
+   "question": "প্রাকৃতিক কোন উৎস হতে সবচেয়ে বেশি মৃদু পানি পাওয়া যায়?",
+   "options": [
+    "নদী",
+    "সাগর",
+    "হ্রদ",
+    "বৃষ্টিপাত"
+   ],
+   "answer": "বৃষ্টিপাত",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-074",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "শক্তি ও পরিবেশ",
+   "question": "নবায়নযোগ্য জ্বালানি কোনটি?",
+   "options": [
+    "পরমাণু শক্তি",
+    "কয়লা",
+    "পেট্রোল",
+    "প্রাকৃতিক গ্যাস"
+   ],
+   "answer": "পরমাণু শক্তি",
+   "explanation": "বইয়ের উত্তর 'ক' (পরমাণু শক্তি), কিন্তু পারমাণবিক জ্বালানি (ইউরেনিয়াম) সাধারণত নবায়নযোগ্য ধরা হয় না — চারটি অপশনই অনবায়নযোগ্য। যাচাই করুন।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs34-075",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "জমির লবণাক্ততা নিয়ন্ত্রণ করে কোনটি?",
+   "options": [
+    "কৃত্রিম সার প্রয়োগ",
+    "পানি সেচ",
+    "মাটিতে নাইট্রোজেন ধরে রাখা",
+    "প্রাকৃতিক গ্যাস প্রয়োগ"
+   ],
+   "answer": "পানি সেচ",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-076",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "নিচের কোনটির বিদ্যুৎ পরিবাহিতা সবচেয়ে বেশি?",
+   "options": [
+    "তামা",
+    "রূপা",
+    "সোনা",
+    "কার্বন"
+   ],
+   "answer": "রূপা",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-077",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "কোন ডালের সঙ্গে ল্যাথারিজম রোগের সম্পর্ক আছে?",
+   "options": [
+    "অড়হর",
+    "ছোলা",
+    "খেসারী",
+    "মটর"
+   ],
+   "answer": "খেসারী",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-078",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "মানবদেহে শক্তি উৎপাদনের প্রধান উৎস—",
+   "options": [
+    "পরিপাক",
+    "খাদ্য গ্রহণ",
+    "শ্বসন",
+    "রক্ত সংবহন"
+   ],
+   "answer": "শ্বসন",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-079",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "বরফ পানিতে ভাসে কারণ বরফের তুলনায় পানির—",
+   "options": [
+    "ঘনত্ব কম",
+    "ঘনত্ব বেশি",
+    "তাপমাত্রা বেশি",
+    "দ্রবণীয়তা বেশি"
+   ],
+   "answer": "ঘনত্ব বেশি",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-080",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "গাড়ির ব্যাটারিতে কোন এসিড ব্যবহৃত হয়?",
+   "options": [
+    "নাইট্রিক",
+    "সালফিউরিক",
+    "হাইড্রোক্লোরিক",
+    "পারক্লোরিক"
+   ],
+   "answer": "সালফিউরিক",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-081",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "দশমিক ভগ্নাংশ",
+   "question": "কোন সংখ্যার ০.১̇ ভাগ এবং ০.১ ভাগের মধ্যে পার্থক্য ১.০ হলে, সংখ্যাটি কত?",
+   "options": [
+    "১০",
+    "৯",
+    "৯০",
+    "১০০"
+   ],
+   "answer": "৯০",
+   "explanation": "০.১̇ = ১/৯; ক/৯ − ক/১০ = ১ ⇒ ক = ৯০।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-082",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ক্ষেত্রফল",
+   "question": "একটি আয়তাকার কক্ষের ক্ষেত্রফল ১৯২ বর্গমিটার। এর দৈর্ঘ্য ৪ মিটার কমালে এবং প্রস্থ ৪ মিটার বাড়ালে ক্ষেত্রফল অপরিবর্তিত থাকে। আয়তাকার কক্ষের সমান পরিসীমাবিশিষ্ট বর্গাকার কক্ষের ক্ষেত্রফল কত হবে?",
+   "options": [
+    "২২৫ বর্গমিটার",
+    "১৪৪ বর্গমিটার",
+    "১৬৯ বর্গমিটার",
+    "১৯৬ বর্গমিটার"
+   ],
+   "answer": "১৯৬ বর্গমিটার",
+   "explanation": "দৈর্ঘ্য ১৬, প্রস্থ ১২; পরিসীমা ৫৬ ⇒ বর্গের বাহু ১৪।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-083",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সূচক",
+   "question": "(5ⁿ⁺² + 35 × 5ⁿ⁻¹)/(4 × 5ⁿ) এর মান কত?",
+   "options": [
+    "4",
+    "8",
+    "5",
+    "7"
+   ],
+   "answer": "8",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-084",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ত্রিভুজ ও কোণ",
+   "question": "বিষমবাহু ΔABC-এর বাহুগুলির মান এমনভাবে নির্ধারিত যে, AD মধ্যমা দ্বারা গঠিত ΔABD-এর ক্ষেত্রফল x বর্গমিটার। ΔABC-এর ক্ষেত্রফল কত?",
+   "options": [
+    "x² বর্গমিটার",
+    "2x বর্গমিটার",
+    "(x/2)² বর্গমিটার",
+    "(√x/3)³ বর্গমিটার"
+   ],
+   "answer": "2x বর্গমিটার",
+   "explanation": "মধ্যমা ত্রিভুজকে সমান দুই ভাগে ভাগ করে।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-085",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সেট",
+   "question": "A = {1, 2, 3}, B = ∅ হলে A ∪ B = কত?",
+   "options": [
+    "{1, 2, 3}",
+    "{1, 2, ∅}",
+    "{2, 3, ∅}",
+    "∅"
+   ],
+   "answer": "{1, 2, 3}",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-086",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "x + y = 2, x² + y² = 4 হলে x³ + y³ = কত?",
+   "options": [
+    "8",
+    "9",
+    "16",
+    "25"
+   ],
+   "answer": "8",
+   "explanation": "xy = 0 ⇒ (x + y)³ − 3xy(x + y) = 8।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-087",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "গড়",
+   "question": "তিনটি ক্রমিক সংখ্যার গুণফল তাদের যোগফলের ৫ গুণ; সংখ্যা তিনটির গড় কত?",
+   "options": [
+    "৬",
+    "৩",
+    "৫",
+    "৪"
+   ],
+   "answer": "৪",
+   "explanation": "সংখ্যা তিনটি ৩, ৪, ৫।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-088",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বৃত্ত",
+   "question": "একটি বৃত্তের পরিধি ও ক্ষেত্রফল যথাক্রমে ১৩২ সেন্টিমিটার ও ১৩৮৬ বর্গসেন্টিমিটার। বৃত্তটির বৃহত্তম জ্যা-এর দৈর্ঘ্য কত?",
+   "options": [
+    "৬৬ সেন্টিমিটার",
+    "৪২ সেন্টিমিটার",
+    "২১ সেন্টিমিটার",
+    "২২ সেন্টিমিটার"
+   ],
+   "answer": "৪২ সেন্টিমিটার",
+   "explanation": "r = ২১, বৃহত্তম জ্যা = ব্যাস = ৪২।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-089",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "একটি শ্রেণিতে যতজন ছাত্র-ছাত্রী আছে প্রত্যেকে তত পয়সার চেয়ে আরও ২৫ পয়সা বেশি করে চাঁদা দেওয়ায় মোট ৭৫ টাকা উঠল। ঐ শ্রেণির ছাত্র-ছাত্রীর সংখ্যা কত?",
+   "options": [
+    "70",
+    "85",
+    "75",
+    "100"
+   ],
+   "answer": "75",
+   "explanation": "x(x + ২৫) = ৭৫০০ ⇒ x = ৭৫।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-090",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "মামুন 240 টাকায় একই রকম কতগুলি কলম কিনে দেখল যে, যদি সে একটি কলম বেশি পেত তাহলে প্রতিটি কলমের মূল্য 1 টাকা কম পড়ত। সে কতগুলো কলম কিনেছিল?",
+   "options": [
+    "13টি",
+    "14টি",
+    "15টি",
+    "16টি"
+   ],
+   "answer": "15টি",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-091",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বহুভুজ",
+   "question": "একটি পঞ্চভুজের সমষ্টি—",
+   "options": [
+    "৪ সমকোণ",
+    "৬ সমকোণ",
+    "৮ সমকোণ",
+    "১০ সমকোণ"
+   ],
+   "answer": "৬ সমকোণ",
+   "explanation": "অন্তঃস্থ কোণের সমষ্টি (৫ − ২) × ১৮০° = ৫৪০° = ৬ সমকোণ।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-092",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "ঘড়ি",
+   "question": "ঘড়িতে এখন ৮টা বাজে। ঘন্টার কাঁটা ও মিনিটের কাঁটার মধ্যকার কোণটি হলো—",
+   "options": [
+    "১৫০°",
+    "৬০°",
+    "৯০°",
+    "১২০°"
+   ],
+   "answer": "১২০°",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-093",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "দিন, মাস ও ক্যালেন্ডার",
+   "question": "১৭ দিন আগে আবদুর রহিম বলেছিল যে তার জন্মদিন 'আগামীকাল'। আজ ২৩ তারিখ হলে তার জন্মদিন কোন তারিখে?",
+   "options": [
+    "৭",
+    "৮",
+    "৯",
+    "১০"
+   ],
+   "answer": "৭",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-094",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "সংখ্যা ধারা",
+   "question": "০.০৩, ০.১২, ০.৪৮— শূন্যস্থানে সংখ্যাটি কত হবে?",
+   "options": [
+    "০.৯৬",
+    "১.৪৮",
+    "১.৯২",
+    "১.৫০"
+   ],
+   "answer": "১.৯২",
+   "explanation": "প্রতি পদ আগের পদের ৪ গুণ।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-095",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অনুপাত ও সমানুপাত",
+   "question": "২০ ফুট লম্বা একটি বাঁশ এমনভাবে কেটে দু'ভাগ করা হলো যেন ছোট অংশে বড় অংশের দুই তৃতীয়াংশ হয়, ছোট অংশের দৈর্ঘ্য কত ফুট?",
+   "options": [
+    "৬",
+    "৭",
+    "৮",
+    "১০"
+   ],
+   "answer": "৮",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-096",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "যৌক্তিক বিশ্লেষণ",
+   "question": "ইদানীং আপনার মনে হচ্ছে সংসারে আপনার গুরুত্ব হ্রাস পাচ্ছে। আপনি এমন অবস্থায়—",
+   "options": [
+    "খুবই হতাশাবোধ করবেন",
+    "বন্ধুদের সাথে বিষয়টি আলাপ করবেন",
+    "সংসারের প্রতি গভীর মনোযোগ দেবেন",
+    "ক্ষোভ ও দুঃখ প্রকাশ করে মন খারাপ করবেন"
+   ],
+   "answer": "সংসারের প্রতি গভীর মনোযোগ দেবেন",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-097",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "গাণিতিক যুক্তি",
+   "question": "আমার কক্ষে এক বৃদ্ধ দম্পতি ও তাদের সাথে দুই দম্পতি প্রত্যেকে দুইজন করে সন্তানসহ আমার কক্ষে প্রবেশ করলেন। আমার কক্ষে মোট কতজন লোক হ'ল?",
+   "options": [
+    "৯",
+    "১০",
+    "১১",
+    "১২"
+   ],
+   "answer": "১১",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-098",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "রক্তের সম্পর্ক",
+   "question": "ক খ-এর পুত্র। খ এবং গ পরস্পর বোন। ঘ হচ্ছে গ-এর মা, চ, ঘ-এর পুত্র। চ-এর সংগে ক-এর সম্পর্ক কি?",
+   "options": [
+    "ক এর মামা চ",
+    "ক এর খালু চ",
+    "চ এর নানা ক",
+    "ক এর চাচা চ"
+   ],
+   "answer": "ক এর মামা চ",
+   "explanation": "",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs34-099",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "অ্যানালজি",
+   "question": "প্রাণদ : জল :: মহীজ : ?",
+   "options": [
+    "সম্বর",
+    "গ্রহ",
+    "নিঃসর্গ",
+    "অশ্ব"
+   ],
+   "answer": "গ্রহ",
+   "explanation": "মহীজ = মঙ্গলগ্রহ।",
+   "source": "৩৪তম বিসিএস",
+   "bcs": 34,
+   "answerSource": "৩৪তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  }
+ ]
+}
