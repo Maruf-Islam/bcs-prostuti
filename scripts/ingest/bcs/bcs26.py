@@ -53,4 +53,24 @@ Q += [
  (37, BN, RT, "'ভানুসিংহ ঠাকুরের পদাবলী'— এর রচয়িতা কে?", ["ভানু বন্দ্যোপাধ্যায়", "চণ্ডীদাস", "রবীন্দ্রনাথ ঠাকুর", "ভারতচন্দ্র চট্টোপাধ্যায়"], "গ", ""),
  (38, BN, "উপসর্গ", "প্র, পরা, অপ—", ["বাংলা উপসর্গ", "সংস্কৃত উপসর্গ", "বিদেশী উপসর্গ", "উপসর্গ স্থানীয় অব্যয়"], "খ", ""),
 ]
-# RESUME: Q39 onward — next page to read: 213
+Q += [
+ (39, BN, "বচন", "টা, টি, খানা ইত্যাদি—", ["পদাশ্রিত নির্দেশক", "প্রকৃতি", "বিভক্তি", "উপসর্গ"], "ক", ""),
+ (40, BN, NZ, "কাজী নজরুল ইসলাম কোন কবিতা রচনার জন্য কারাবরণ করেন?", ["বিদ্রোহী", "প্রলয়োল্লাস", "আনন্দময়ীর আগমনে", "নারী"], "গ", ""),
+ (41, E, "Subject-Verb Agreement", "Choose the correct sentence.", ["Everybody have gone there.", "Everybody are gone there.", "Everybody has gone there.", "Everybody has went there."], "গ", ""),
+ (42, E, "Appropriate Prepositions", "Choose the correct sentence.", ["The train is running in time.", "The train is running on time.", "The train is running with time.", "The train is running to time."], "খ", ""),
+ (43, E, "Appropriate Prepositions", "Choose the correct preposition. My brother has no interest — music.", ["for", "in", "with", "at"], "খ", ""),
+ (44, E, "Right Form of Verb", "Fill in the blank with right option. I am looking forward — you.", ["to seeing", "seeing", "to see", "to have seen"], "ক", ""),
+ (45, E, "Voice Change", "Choose the correct form (passive) of— 'Who will do the work?'", ["Who will be done the work?", "Who will done the work?", "By whom will the work be done?", "Whom will the work be done?"], "গ", ""),
+ (46, E, "Tense", "Choose the correct sentence.", ["I have looked for a good doctor before I met you.", "I had looked for a good doctor before I met you.", "I looked for a good doctor before I had met you.", "I am looking for a good doctor before meeting you."], "খ", ""),
+ (47, E, "Appropriate Prepositions", "Fill in the blank with correct preposition. He is devoid — commonsense.", ["of", "from", "introduction", "at"], "ক", "", "অপশন গ বইয়ে 'introduction' ছাপা।"),
+ (48, E, "Conjunctions", "Select the right word. He ran fast lest he — miss the train.", ["can", "should", "could", "has"], "খ", ""),
+ (49, E, "Subject-Verb Agreement", "The Arabian Nights — still a great favourite.", ["has", "are", "is", "were"], "গ", ""),
+ (50, E, "Group Verbs", "Choose the correct preposition. The police is looking — the case.", ["after", "on", "up", "into"], "ঘ", ""),
+ (51, E, "Correct Spelling", "Choose the correct spelling.", ["ascertain", "assertain", "asertain", "asartain"], "ক", ""),
+ (52, E, "Sentence Correction", "Select the correct sentence.", ["The man was tall who stole my bag.", "The man stole my bag who was tall.", "The man who stole my bag was tall.", "The man was tall who is stealing tall my bag."], "গ", ""),
+ (53, E, "Tense", "Complete the sentence with the correct verb from : 'Neela — her hand when she was cooking dinner.", ["is burning", "burnt", "will burn", "was burning"], "খ", ""),
+ (54, E, "Group Verbs", "Choose the correct preposition. The tree has been blown— by the storm.", ["away", "up", "off", "out"], "ক", ""),
+ (55, E, "Voice Change", "Identify the correct passive form of 'He is going to open a shop.'", ["He is being gone to open a shop", "A shop is being gone opened by him", "A shop will be opened by him", "A shop is going to be opened by him"], "ঘ", ""),
+ (56, E, "Synonym", "Identify the correct synonym for the word 'Magnanimous.'", ["generous", "unkind", "revengeful", "friendly"], "ক", ""),
+]
+# RESUME: Q57 onward — next page to read: 215
