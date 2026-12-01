@@ -2977,6 +2977,24 @@
    "into": "expert-bcs-1115-11"
   },
   {
+   "id": "expert-ch08-0125-94",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The deadline was nearby, So Mrs. Jamila had her students --- their essays.",
+   "options": [
+    "completing",
+    "to complete",
+    "complete",
+    "completed"
+   ],
+   "answer": "complete",
+   "explanation": "",
+   "source": "গ্যাস ফিল্ড বাখরাবাদ (সহ. ব্যাব.) ১৬ অক্টো. ২১",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১১৭",
+   "confidence": "high",
+   "into": "pb03_bgdcl_am_2021-009"
+  },
+  {
    "id": "expert-ch08-0132-159",
    "subject": "English Language & Literature",
    "topic": "Verb",

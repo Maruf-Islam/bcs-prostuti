@@ -1,0 +1,546 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "pb03_bgdcl_am_2021",
+ "questions": [
+  {
+   "id": "pb03_bgdcl_am_2021-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "দ্বিরুক্ত শব্দ",
+   "question": "ধ্বন্যাত্মক শব্দদ্বিত্ব কোনটি?",
+   "options": [
+    "বাড়াবাড়ি",
+    "ঝিকিমিকি",
+    "পটাপট",
+    "পায়ে পায়ে"
+   ],
+   "answer": "পটাপট",
+   "explanation": "শব্দদ্বিত্ব তিন ধরনের: অনুকার দ্বিত্ব (আম-টাম, ঘর-টর, ছাগল-টাগল), ধ্বন্যাত্মক দ্বিত্ব — প্রাকৃতিক ধ্বনির অনুকরণে (কুট কুট, টুং টাং; মাঝে স্বরধ্বনি এলে: খপাখপ, গবাগব, দমাদম, পটাপট) এবং পুনরাবৃত্ত দ্বিত্ব (জ্বর জ্বর, পর পর, হাতে হাতে, জোরে জোরে)।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 24",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "লিঙ্গ",
+   "question": "কোন শব্দের নারীবাচক শব্দ হয় না?",
+   "options": [
+    "শিক্ষক",
+    "গুরু",
+    "বাঘ",
+    "সভাপতি"
+   ],
+   "answer": "সভাপতি",
+   "explanation": "কিছু শব্দ কেবল পুরুষবাচক: সভাপতি, কৃতদার, অকৃতদার, কবিরাজ, ঢাকী, যোদ্ধা। নিত্য স্ত্রীবাচক: সতীন, সৎমা, এয়ো, দাই, সধবা। শিক্ষক – শিক্ষিকা, গুরু – গুরুপত্নী, বাঘ – বাঘিনি।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 24",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাচ্য ও উক্তি",
+   "question": "কাজটা ভালো দেখায় না — এটি কোন বাচ্যের উদাহরণ?",
+   "options": [
+    "কর্তৃবাচ্য",
+    "কর্মবাচ্য",
+    "ভাববাচ্য",
+    "কর্মকর্তৃবাচ্য"
+   ],
+   "answer": "কর্মকর্তৃবাচ্য",
+   "explanation": "যে বাক্যে কর্মপদই কর্তৃস্থানীয় হয়ে বাক্য গঠন করে তা কর্মকর্তৃবাচ্য: সুতি কাপড় অনেক দিন টেকে; বাঁশি বাজে এ মধুর লগনে; কাজটা ভালো দেখায় না। কর্তৃবাচ্য: ছাত্ররা অঙ্ক করছে; কর্মবাচ্য: শিকারি কর্তৃক বাঘ নিহত হয়েছে; ভাববাচ্য: আমার খাওয়া হলো না।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 24",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "প্রত্যয়",
+   "question": "নিচের কোনটি তদ্ধিত প্রত্যয়?",
+   "options": [
+    "ছাপা + খানা",
+    "জন + অক",
+    "রাঁধ + উনি",
+    "কাঁদ + না"
+   ],
+   "answer": "ছাপা + খানা",
+   "explanation": "শব্দের সাথে যুক্ত প্রত্যয় তদ্ধিত: 'খানা' বিদেশি তদ্ধিত প্রত্যয় — ছাপা + খানা = ছাপাখানা, বৈঠক + খানা = বৈঠকখানা। ধাতুর সাথে যুক্ত প্রত্যয় কৃৎ: √জন্‌ + অক = জনক, √রাঁধ + উনি = রাঁধুনি, √কাঁদ + না = কান্না।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 24",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "বাংলা ভাষায় মৌলিক ব্যঞ্জনধ্বনির সংখ্যা কত?",
+   "options": [
+    "৩০",
+    "৩২",
+    "৩৭",
+    "৩৯"
+   ],
+   "answer": "৩০",
+   "explanation": "ভাষার ক্ষুদ্রতম একক ধ্বনি। বাংলা ভাষায় মৌলিক ধ্বনি ৩৭টি: মৌলিক স্বরধ্বনি ৭টি এবং মৌলিক ব্যঞ্জনধ্বনি ৩০টি।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 24",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা ভাষা ও ব্যাকরণ পরিচিতি",
+   "question": "রূপতত্ত্বের অন্তর্ভুক্ত কোনটি?",
+   "options": [
+    "প্রতিশব্দ",
+    "বাগধারা",
+    "ক্রিয়াবিশেষণ",
+    "উক্তি"
+   ],
+   "answer": "ক্রিয়াবিশেষণ",
+   "explanation": "রূপতত্ত্বের আলোচ্য: বিশেষ্য, সর্বনাম, বিশেষণ, ক্রিয়া, ক্রিয়াবিশেষণ ইত্যাদি। ধ্বনিতত্ত্ব: সন্ধি, বাগ্‌যন্ত্র, উচ্চারণ; বাক্যতত্ত্ব: উক্তি, যতিচিহ্ন, বাচ্য; অর্থতত্ত্ব: প্রতিশব্দ, বিপরীত শব্দ, শব্দজোড়, বাগধারা।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 24",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা ভাষা ও ব্যাকরণ পরিচিতি",
+   "question": "কোনটি ভাষাবংশের নাম নয়?",
+   "options": [
+    "আফ্রিকীয়",
+    "দ্রাবিড়ীয়",
+    "ইন্দো-ইউরোপীয়",
+    "হিস্পানি"
+   ],
+   "answer": "হিস্পানি",
+   "explanation": "ভাষাবংশ: ইন্দো-ইউরোপীয়, চীনা-তিব্বতীয়, আফ্রিকীয়, সেমীয়-হেমীয়, দ্রাবিড়ীয়, অস্ট্রো-এশীয় ইত্যাদি। বাংলা ইন্দো-ইউরোপীয় পরিবারের (নিকটতম আত্মীয় অসমিয়া ও ওড়িয়া)। হিস্পানি (স্প্যানিশ) একটি ভাষা, ভাষাবংশ নয়।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 25",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "উপভাষা",
+   "question": "বাংলাদেশের উত্তর-পশ্চিমাঞ্চলে প্রচলিত উপভাষার নাম কী?",
+   "options": [
+    "পশ্চিমী",
+    "পূর্বী",
+    "বরেন্দ্রি",
+    "রাঢ়ি"
+   ],
+   "answer": "বরেন্দ্রি",
+   "explanation": "উত্তর-পশ্চিম অঞ্চল – বরেন্দ্রি; মধ্য ও দক্ষিণ অঞ্চল – বঙ্গালি; পূর্ব অঞ্চল, ত্রিপুরা ও বরাক – পূর্বী; রংপুর অঞ্চল (ও বিহারের পূর্ব, পশ্চিমবঙ্গের উত্তর) – কামরূপী; পশ্চিমবঙ্গ – রাঢ়ি; পশ্চিমবঙ্গের পশ্চিম ও ঝাড়খণ্ডের পূর্ব – ঝাড়খণ্ডি।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 25",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-009",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "The deadline was nearby, so Mrs. Jamila had her students ____ their essays.",
+   "options": [
+    "completing",
+    "to complete",
+    "complete",
+    "completed"
+   ],
+   "answer": "complete",
+   "explanation": "Causative have-এর পর doer (ব্যক্তি) থাকলে main verb base form (had her students complete), receiver (বস্তু) থাকলে past participle (had the car repaired)। Make/let-এর পর base form; get + doer + to-infinitive (got Rahim to do); help-এর পর base form বা to + V1।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১ · গ্যাস ফিল্ড বাখরাবাদ (সহ. ব্যাব.) ১৬ অক্টো. ২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 25",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-010",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "My husband asked him if he'd ever been convicted ____ a crime.",
+   "options": [
+    "of",
+    "with",
+    "on",
+    "by"
+   ],
+   "answer": "of",
+   "explanation": "আদালতে আনুষ্ঠানিকভাবে কাউকে দোষী সাব্যস্ত করলে convicted of। আরও: penalty for, relieve of, obliged to, solution to, proficiency in।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 25",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-011",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "Rashed, two of ____ brothers attend primary school, wishes to be a school teacher after his graduation.",
+   "options": [
+    "them",
+    "which",
+    "whom",
+    "whose"
+   ],
+   "answer": "whose",
+   "explanation": "Whose possessive-এর মতো কাজ করে, পরে noun বসে (whose brothers) — Rashed সম্পর্কে বাড়তি তথ্য দিচ্ছে।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 26",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-012",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "Antonym of FALLACY is:",
+   "options": [
+    "Truth",
+    "Abandon",
+    "Oblique",
+    "Freedom"
+   ],
+   "answer": "Truth",
+   "explanation": "Fallacy = মিথ্যা/ভ্রান্ত ধারণা (false, fake) → বিপরীত Truth (সত্য)। Abandon = ত্যাগ করা (relinquish), Oblique = বক্র (curved), Freedom = স্বাধীনতা (emancipation)।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 26",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-013",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "What is the meaning of idiom 'pour cold water on'?",
+   "options": [
+    "Discourage",
+    "Encourage",
+    "To be calm",
+    "Deceive"
+   ],
+   "answer": "Discourage",
+   "explanation": "Pour cold water on = কোনো কিছুর সমালোচনা করে নিরুৎসাহিত করা। আরও: for good = স্থায়ীভাবে, milk and water = দুর্বল/ভীরু, apple of one's eye = অতি প্রিয়, bring to book = তিরস্কার করা।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 26",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-014",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Choose the word that is spelled correctly?",
+   "options": [
+    "Anniversary",
+    "Aniverssary",
+    "Aniversary",
+    "Anniversarry"
+   ],
+   "answer": "Anniversary",
+   "explanation": "শুদ্ধ বানান Anniversary (বার্ষিকী)। আরও: Misspell, Achieve, Ascertain, Accessories, Cigarette, Adversity।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 26",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-015",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Passive Voice of 'They held a meeting very early'.",
+   "options": [
+    "A meeting is held by them very early.",
+    "A meeting will be held by them very early.",
+    "A meeting was hold by them very early.",
+    "A meeting was held by them very early."
+   ],
+   "answer": "A meeting was held by them very early.",
+   "explanation": "বাক্যটি past indefinite: object (a meeting) subject হয়, এরপর was + V3 (held) + by them + বাকি অংশ → A meeting was held by them very early।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 26",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-016",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Synonym of ENCROACH is –",
+   "options": [
+    "spread out",
+    "infest",
+    "weaken",
+    "trespass"
+   ],
+   "answer": "trespass",
+   "explanation": "Encroach = সীমালঙ্ঘন/অনধিকার প্রবেশ করা → Trespass। Spread out = ছড়িয়ে পড়া (deploy), Infest = উপদ্রব করা (bother, molest), Weaken = দুর্বল করা (impair)।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 26",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-017",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বৃত্ত",
+   "question": "If the ratio of the area of a sector to the area of the circle is 3:5, what is the ratio of the length of the arc in the sector to the circumference of the circle?",
+   "options": [
+    "3/5",
+    "2/7",
+    "1/3",
+    "1/2"
+   ],
+   "answer": "3/5",
+   "explanation": "বৃত্তকলার ক্ষেত্রফল/বৃত্তের ক্ষেত্রফল = (θ/360°)πr²/πr² = θ/360° = 3/5। চাপের দৈর্ঘ্য/পরিধি = (θ/360°)2πr/2πr = θ/360° = 3/5।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 27",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-018",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "দ্বিঘাত সমীকরণ ও রাশি",
+   "question": "x² − (a + b)x + ab = 0; x = ?",
+   "options": [
+    "a, b",
+    "a",
+    "b",
+    "ab"
+   ],
+   "answer": "a, b",
+   "explanation": "x² − ax − bx + ab = 0 ⇒ x(x − a) − b(x − a) = 0 ⇒ (x − a)(x − b) = 0 ⇒ x = a অথবা x = b।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 27",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-019",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লাভ-ক্ষতি",
+   "question": "When a plot is sold for Tk. 18,700, the owner loses 15%. At what price must that plot be sold in order to gain 15%?",
+   "options": [
+    "Tk. 21,000",
+    "Tk. 22,500",
+    "Tk. 25,300",
+    "Tk. 25,800"
+   ],
+   "answer": "Tk. 25,300",
+   "explanation": "১৫% ক্ষতিতে বিক্রয়মূল্য ৮৫: ক্রয়মূল্য = 18,700 × 100/85 = 22,000 টাকা। ১৫% লাভে বিক্রয়মূল্য = 22,000 × 115/100 = 25,300 টাকা।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 27",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-020",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সময় ও দূরত্ব",
+   "question": "Two bikes start at the same time from two destinations 300 km apart and travel towards each other. If they cross each other at a distance of 130 km from one of the destinations, what is the ratio of their speeds?",
+   "options": [
+    "17:13",
+    "7:3",
+    "1:3",
+    "2:3"
+   ],
+   "answer": "17:13",
+   "explanation": "একই সময়ে চলায় দূরত্বের অনুপাত = বেগের অনুপাত। একটি যায় 130 km, অন্যটি 300 − 130 = 170 km → বেগের অনুপাত 17 : 13 (বা 13 : 17; অপশনে আছে 17:13)।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 27",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-021",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ক্ষেত্রফল",
+   "question": "The total cost of flooring a room at Tk. 8.50 per square meter is Tk. 510. If the length of the room is 8m, what is its breadth?",
+   "options": [
+    "7.5 m",
+    "8.5 m",
+    "10.5 m",
+    "12.5 m"
+   ],
+   "answer": "7.5 m",
+   "explanation": "ক্ষেত্রফল = 510 ÷ 8.50 = 60 বর্গমিটার। প্রস্থ = 60 ÷ 8 = 7.5 মিটার।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 27",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-022",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "A worker union contract specifies a 6% salary increase plus a Tk. 450 bonus for each worker. For a worker, this is equivalent to 8% salary increase. What was this worker's salary before the new contract?",
+   "options": [
+    "21,500",
+    "22,000",
+    "22,500",
+    "23,500"
+   ],
+   "answer": "22,500",
+   "explanation": "আগের বেতন x: 1.06x + 450 = 1.08x ⇒ 0.02x = 450 ⇒ x = 22,500 টাকা।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 28",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-023",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "4x = 52, x² − 5² = ?",
+   "options": [
+    "81",
+    "9",
+    "144",
+    "12"
+   ],
+   "answer": "144",
+   "explanation": "4x = 52 ⇒ x = 13। x² − 5² = 169 − 25 = 144।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 28",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-024",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "How many cantons (states) are there in Switzerland?",
+   "options": [
+    "10",
+    "15",
+    "25",
+    "26"
+   ],
+   "answer": "26",
+   "explanation": "সুইজারল্যান্ড ইউরোপীয় ইউনিয়নের বাইরের ইউরোপীয় রাষ্ট্র; রাজধানী বার্ন, বৃহত্তম নগরী জুরিখ; মোট ক্যান্টন (প্রদেশ) ২৬টি।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 28",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-025",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "Which among the following is popular as Windy City?",
+   "options": [
+    "Venice",
+    "Chicago",
+    "New York",
+    "Tokyo"
+   ],
+   "answer": "Chicago",
+   "explanation": "শিকাগো 'বাতাসের শহর' (Windy City) ও 'উদ্যানের শহর'। আরও উপনাম: সাত পাহাড়ের শহর – রোম, মোটর গাড়ির শহর – ডেট্রয়েট, প্রাসাদের শহর – কলকাতা, গোলাপী শহর – জয়পুর, স্বর্ণনগরী – জোহানেসবার্গ, চির বসন্তের শহর – কিটো, পৃথিবীর ছাদ – পামির মালভূমি, সম্মেলনের শহর – জেনেভা, পবিত্র শহর – ভ্যাটিকান সিটি।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 28",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-026",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "Who was the first Governor General of India?",
+   "options": [
+    "Warren Hastings",
+    "William Bentinck",
+    "Lord Dalhousie",
+    "Lord Canning"
+   ],
+   "answer": "Warren Hastings",
+   "explanation": "বইয়ের উত্তর A: ওয়ারেন হেস্টিংস ১৭৭২ সালে বাংলার গভর্নর, ১৭৭৩ সালের রেগুলেটিং অ্যাক্টে বাংলার (ফোর্ট উইলিয়ামের) প্রথম গভর্নর জেনারেল; দ্বৈতশাসন বিলুপ্ত ও রাজস্ব বোর্ড স্থাপন করেন। লর্ড উইলিয়াম বেন্টিঙ্ক ১৮২৯ সালে সতীদাহ প্রথা রহিত করেন এবং ১৮৩৩ সালের চার্টার অ্যাক্টে ভারতের প্রথম গভর্নর জেনারেল হন। লর্ড ডালহৌসি – প্রথম রেলপথ (১৮৫৪), বিধবা বিবাহ আইন (১৮৫৬); লর্ড ক্যানিং – প্রথম ভাইসরয় (১৮৫৮)। — সন্দেহ: বাংলার প্রথম গভর্নর জেনারেল ওয়ারেন হেস্টিংস হলেও 'ভারতের প্রথম গভর্নর জেনারেল' লর্ড উইলিয়াম বেন্টিঙ্ক (B) — বইয়ের A সন্দেহজনক। যাচাই করে সঠিক অপশনে চাপ দিন।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 28",
+   "confidence": "low"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-027",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "The currency of Ethiopia is –",
+   "options": [
+    "Dobra",
+    "Dong",
+    "Rand",
+    "Birr"
+   ],
+   "answer": "Birr",
+   "explanation": "ইথিওপিয়ার মুদ্রা বির। আরও: আফগানিস্তান – আফগানি, নেপাল – রুপি, জাপান – ইয়েন, উত্তর/দক্ষিণ কোরিয়া – ওন, রাশিয়া – রুবল, কাজাখস্তান – তেঙ্গে, তুর্কমেনিস্তান – মানাত, তুরস্ক – লিরা, জর্জিয়া – লারি, পোল্যান্ড – জলটি, নরওয়ে – ক্রোন, হাইতি – গুর্দ, ভিয়েতনাম – ডং; ডোবরা – সাও টোমে ও প্রিন্সিপে, র‍্যান্ড – দক্ষিণ আফ্রিকা।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 28",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-028",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "Who has won the US Open 2021 men's singles title?",
+   "options": [
+    "Daniil Medvedev",
+    "Dominic Thiem",
+    "Novak Djokovic",
+    "Roger Federer"
+   ],
+   "answer": "Daniil Medvedev",
+   "explanation": "ইউএস ওপেন ২০২১ পুরুষ একক চ্যাম্পিয়ন দানিল মেদভেদেভ (ফাইনালে জোকোভিচকে হারিয়ে)। বইয়ের আপডেট (গ্র্যান্ড স্লাম ২০২৩): অস্ট্রেলিয়ান, ফরাসি ও ইউএস ওপেন – নোভাক জোকোভিচ, উইম্বলডন – কার্লোস আলকারাজ।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 29",
+   "confidence": "high"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-029",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "সাম্প্রতিক বিষয়াবলি",
+   "question": "Who is the current Prime Minister of Japan?",
+   "options": [
+    "Noda Yoshihiko",
+    "Fumio Kishida",
+    "Yoshihide Suga",
+    "Shinzo Abe"
+   ],
+   "answer": "Fumio Kishida",
+   "explanation": "পরীক্ষার সময় (১৬.১০.২০২১) জাপানের প্রধানমন্ত্রী ফুমিও কিশিদা (লিবারেল ডেমোক্রেটিক পার্টি; দায়িত্ব নেন ৪ অক্টোবর ২০২১)। তার আগে ইয়োশিহিদে সুগা ও শিনজো আবে। — সন্দেহ: 'বর্তমান' প্রধানমন্ত্রী সময়ের সাথে বদলায় — কিশিদার পর শিগেরু ইশিবা (২০২৪) ও পরে সানায়ে তাকাইচি (২০২৫) — এখনকার জন্য কোনো অপশন সঠিক নাও হতে পারে।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 29",
+   "confidence": "low"
+  },
+  {
+   "id": "pb03_bgdcl_am_2021-030",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পুরস্কার ও সম্মাননা",
+   "question": "Who won the Nobel Prize 2021 in literature?",
+   "options": [
+    "Louise Gluck",
+    "Abdulrazak Gurnah",
+    "Olga Tokarczuk",
+    "Kazuo Ishiguro"
+   ],
+   "answer": "Abdulrazak Gurnah",
+   "explanation": "২০২১ সালে সাহিত্যে নোবেল পান তানজানিয়ায় জন্ম নেওয়া ব্রিটিশ ঔপন্যাসিক আবদুলরাজাক গুরনাহ। লুইস গ্লিক – ২০২০, ওলগা তোকারচুক – ২০১৮, কাজুও ইশিগুরো – ২০১৭। (বইয়ের আপডেট: ২০২৩ সালে সাহিত্যে নোবেল জন ফসে, নরওয়ে।)",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সাধারণ) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 29",
+   "confidence": "high"
+  }
+ ]
+}
