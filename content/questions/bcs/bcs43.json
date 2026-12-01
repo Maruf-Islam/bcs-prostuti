@@ -1,0 +1,3534 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "bcs43",
+ "questions": [
+  {
+   "id": "bcs43-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "কত সালে 'দুর্গেশনন্দিনী' উপন্যাস প্রথম প্রকাশিত হয়?",
+   "options": [
+    "১৮৬০",
+    "১৮৬১",
+    "১৮৬৫",
+    "১৮৬৭"
+   ],
+   "answer": "১৮৬৫",
+   "explanation": "বঙ্কিমচন্দ্রের প্রথম উপন্যাস; বাংলা সাহিত্যের প্রথম সার্থক উপন্যাস।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ২৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "বাংলা সাহিত্যে প্রথম মহিলা ঔপন্যাসিকের নাম কী?",
+   "options": [
+    "বেগম রোকেয়া",
+    "কাদম্বরী দেবী",
+    "স্বর্ণকুমারী দেবী",
+    "নূরুন্নাহার ফয়জুন্নেসা"
+   ],
+   "answer": "স্বর্ণকুমারী দেবী",
+   "explanation": "১৮৭৬ সালে তাঁর প্রথম উপন্যাস 'দীপনির্বাণ' প্রকাশিত হয়।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'আমার দেখা নয়াচীন' কে লিখেছেন?",
+   "options": [
+    "মওলানা ভাসানী",
+    "আবুল ফজল",
+    "শহীদুল্লা কায়সার",
+    "শেখ মুজিবুর রহমান"
+   ],
+   "answer": "শেখ মুজিবুর রহমান",
+   "explanation": "বঙ্গবন্ধুর ১৯৫২ সালের চীন সফরের ডায়েরি; ২০২০ সালের একুশে গ্রন্থমেলায় বাংলা একাডেমি প্রকাশ করে।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "মনসা দেবীকে নিয়ে লেখা বিজয়গুপ্তের মঙ্গলকাব্যের নাম কী?",
+   "options": [
+    "'মনসামঙ্গল'",
+    "'মনসাবিজয়'",
+    "'পদ্মাপুরাণ'",
+    "'পদ্মাবতী'"
+   ],
+   "answer": "'পদ্মাপুরাণ'",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ৪৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "দৌলত উজির বাহরাম খান সাহিত্য সৃষ্টিতে কার পৃষ্ঠপোষকতা লাভ করেন?",
+   "options": [
+    "সুলতান গিয়াসউদ্দিন আজম শাহ",
+    "কোরেশী মাগন ঠাকুর",
+    "সুলতান বরবক শাহ",
+    "জমিদার নিজাম শাহ"
+   ],
+   "answer": "জমিদার নিজাম শাহ",
+   "explanation": "তিনি নিজাম শাহের কাছ থেকেই দৌলত উজির উপাধি পেয়েছিলেন।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "ধাতু",
+   "question": "কোনটি নামধাতুর উদাহরণ?",
+   "options": [
+    "চল্‌",
+    "কর্‌",
+    "বেতা",
+    "পড়্‌"
+   ],
+   "answer": "বেতা",
+   "explanation": "বেত (বিশেষ্য) + আ = √বেতা (নামধাতু)।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ৬২৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাগধারা",
+   "question": "'গড্ডলিকা প্রবাহ' বাগধারায় 'গড্ডল' শব্দের অর্থ কী?",
+   "options": [
+    "স্রোত",
+    "ভেড়া",
+    "একত্র",
+    "ভাসা"
+   ],
+   "answer": "ভেড়া",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাক্য",
+   "question": "'তাতে সমাজ জীবন চলে না' - এ বাক্যটির অস্তিবাচক রূপ কোনটি?",
+   "options": [
+    "তাতে সমাজ জীবন চলে।",
+    "তাতে না সমাজ জীবন চলে।",
+    "তাতে সমাজ জীবন অচল হয়ে পড়ে।",
+    "তাতে সমাজ জীবন সচল হয়ে পড়ে।"
+   ],
+   "answer": "তাতে সমাজ জীবন অচল হয়ে পড়ে।",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: রবীন্দ্রনাথ ঠাকুর",
+   "question": "'তোমারেই যেন ভালোবাসিয়াছি শতরূপে শতবার/জনমে জনমে যুগে যুগে অনিবার।' - রবীন্দ্রনাথ ঠাকুরের কোন কবিতার অংশ?",
+   "options": [
+    "অনন্ত প্রেম",
+    "উপহার",
+    "ব্যক্ত প্রেম",
+    "শেষ উপহার"
+   ],
+   "answer": "অনন্ত প্রেম",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-010",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: প্রাচীন যুগ (চর্যাপদ)",
+   "question": "হরপ্রসাদ শাস্ত্রীর উপাধি কী?",
+   "options": [
+    "পণ্ডিত",
+    "বিদ্যাসাগর",
+    "শাস্ত্রজ্ঞ",
+    "মহামহোপাধ্যায়"
+   ],
+   "answer": "মহামহোপাধ্যায়",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ২০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-011",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "ক্ষুদ্র জাতিগোষ্ঠী নিয়ে লেখা উপন্যাস কোনটি?",
+   "options": [
+    "তেইশ নম্বর তৈলচিত্র",
+    "ক্ষুধা ও আশা",
+    "কর্ণফুলি",
+    "ধানকন্যা"
+   ],
+   "answer": "কর্ণফুলি",
+   "explanation": "আলাউদ্দিন আল আজাদের 'কর্ণফুলি' (১৯৬২) চাকমা উপজাতীয়দের জীবনচিত্র নিয়ে রচিত।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ১৬৯, ৪৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-012",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: ছদ্মনাম ও উপাধি",
+   "question": "'নীল লোহিত' কোন লেখকের ছদ্মনাম",
+   "options": [
+    "অরুণ মিত্র",
+    "সমরেশ বসু",
+    "সুনীল গঙ্গোপাধ্যায়",
+    "সমরেশ মজুমদার"
+   ],
+   "answer": "সুনীল গঙ্গোপাধ্যায়",
+   "explanation": "সুনীল গঙ্গোপাধ্যায়: নীল লোহিত/নীল উপাধ্যায়/সনাতন পাঠক; সমরেশ বসু: কালকূট।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ১৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-013",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "বাকযন্ত্রের অংশ কোনটি?",
+   "options": [
+    "স্বরযন্ত্র",
+    "ফুসফুস",
+    "দাঁত",
+    "সবগুলো"
+   ],
+   "answer": "সবগুলো",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ৫২১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-014",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: প্রাচীন যুগ (চর্যাপদ)",
+   "question": "চর্যাপদের প্রাপ্তিস্থান কোথায়?",
+   "options": [
+    "বাংলাদেশ",
+    "নেপাল",
+    "উড়িষ্যা",
+    "ভুটান"
+   ],
+   "answer": "নেপাল",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ২০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-015",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "কোনটি মুক্তিযুদ্ধ ভিত্তিক উপন্যাস?",
+   "options": [
+    "কাঁদো নদী কাঁদো",
+    "নেকড়ে অরণ্য",
+    "রাঙা প্রভাত",
+    "প্রদোষে প্রাকৃতজন"
+   ],
+   "answer": "নেকড়ে অরণ্য",
+   "explanation": "'নেকড়ে অরণ্য' (১৯৭৩) শওকত ওসমানের মুক্তিযুদ্ধ ভিত্তিক উপন্যাস।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ১৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-016",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "ধ্বনি পরিবর্তন",
+   "question": "বড় > বড্ড এটি কোন ধরনের পরিবর্তন?",
+   "options": [
+    "বিষমীভবন",
+    "সমীভবন",
+    "ব্যঞ্জনদ্বিত্ব",
+    "ব্যঞ্জন বিকৃতি"
+   ],
+   "answer": "ব্যঞ্জনদ্বিত্ব",
+   "explanation": "জোর দেওয়ার জন্য ব্যঞ্জনের দ্বিত্ব উচ্চারণ: বড় > বড্ড, পাকা > পাক্কা।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ৫৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-017",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাগধারা",
+   "question": "'সপ্তকাণ্ড রামায়ণ' বাগধার অর্থ কি?",
+   "options": [
+    "রামায়নর সাত পর্ব",
+    "রামায়নে বর্ণিত বৃক্ষ",
+    "রামায়ন বর্ণিত সাতটি সমুদ্র",
+    "বৃহৎ বিষয়"
+   ],
+   "answer": "বৃহৎ বিষয়",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ৯৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-018",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'আমার দেখা রাজনীতির পঞ্চাশ বছর' কার লেখা?",
+   "options": [
+    "এস. ওয়াজেদ আলী",
+    "আবুল হাসেম",
+    "আবুল মনসুর আহমেদ",
+    "আবুল হোসেন"
+   ],
+   "answer": "আবুল মনসুর আহমেদ",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ৩৫৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-019",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: কাজী নজরুল ইসলাম",
+   "question": "'ঐ খেপেছে পাগলী মায়ের দামাল ছেলে- কে এই দামাল ছেলে?",
+   "options": [
+    "কাজী নজরুল ইসলাম",
+    "কামাল পাশা",
+    "চিত্তরঞ্জন দাস",
+    "সুভাষ বসু"
+   ],
+   "answer": "কামাল পাশা",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-020",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "'Attested' শব্দের বাংলা পরিভাষা কি?",
+   "options": [
+    "প্রত্যায়িত",
+    "সত্যায়িত",
+    "প্রত্যয়িত",
+    "সত্যয়িত"
+   ],
+   "answer": "সত্যায়িত",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ৮৪২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-021",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "দ্বিরুক্ত শব্দ",
+   "question": "'ডেকে ডেকে হয়রান হচ্ছি - এ বাক্যে ডেকে ডেকে কোন অর্থ প্রকাশ করে?",
+   "options": [
+    "অসহায়ত্ব",
+    "বিরক্তি",
+    "কালের বিস্তার",
+    "পৌনঃপুনিকতা"
+   ],
+   "answer": "পৌনঃপুনিকতা",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ৭২৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-022",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'মুখ ঢেকে যায় বিজ্ঞাপনে' কাব্যগ্রন্থের কবি কে?",
+   "options": [
+    "রফিক আজাদ",
+    "শঙ্খ ঘোষ",
+    "শক্তি চট্টোপাধ্যায়",
+    "শামসুর রাহমান"
+   ],
+   "answer": "শঙ্খ ঘোষ",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ৪৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-023",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের উৎস",
+   "question": "'আসমান' কোন ভাষা থেকে আগত?",
+   "options": [
+    "পর্তুগিজ",
+    "ফরাসি",
+    "আরবি",
+    "ফারসি"
+   ],
+   "answer": "ফারসি",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-024",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "নিম্নবিবৃত স্বরধ্বনি কোনটি?",
+   "options": [
+    "আ",
+    "ই",
+    "এ",
+    "অ্যা"
+   ],
+   "answer": "আ",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ৫০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-025",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের অর্থ",
+   "question": "'জিজীবিষা' শব্দটির অর্থ কি?",
+   "options": [
+    "জীবননাশের ইচ্ছা",
+    "বেঁচে থাকার ইচ্ছা",
+    "জীবনকে জানার ইচ্ছা",
+    "জীবন-জীবিকার পথ"
+   ],
+   "answer": "বেঁচে থাকার ইচ্ছা",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ৯৩২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-026",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "ভুল বানান কোনটি?",
+   "options": [
+    "ভূবন",
+    "অন্তঃসার",
+    "মুহূর্ত",
+    "অদ্ভুত"
+   ],
+   "answer": "ভূবন",
+   "explanation": "শুদ্ধ: ভুবন।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ৮১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-027",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাক্য",
+   "question": "'যিনি বিদ্বান, তিনি সর্বত্র আদরণীয়।' এটি কোন ধরনের বাক্য?",
+   "options": [
+    "সরল বাক্য",
+    "জটিল বাক্য",
+    "যৌগিক বাক্য",
+    "খণ্ড বাক্য"
+   ],
+   "answer": "জটিল বাক্য",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ৭০৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-028",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমাস",
+   "question": "'চিকিৎসাশাস্ত্র' কোন সমাস?",
+   "options": [
+    "কর্মধারয়",
+    "বহুব্রীহি",
+    "অব্যয়ীভাব",
+    "তৎপুরুষ"
+   ],
+   "answer": "কর্মধারয়",
+   "explanation": "মধ্যপদলোপী কর্মধারয়: চিকিৎসা বিষয়ক শাস্ত্র।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ৬৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-029",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "ঈশ্বরচন্দ্র বিদ্যাসাগর কোথায় জন্মগ্রহণ করেন?",
+   "options": [
+    "চৌবেরিয়া গ্রাম, নদীয়া",
+    "কাঁঠালপাড়া গ্রাম, চব্বিশ পরগনা",
+    "বীরসিংহ গ্রাম, মেদিনীপুর",
+    "দেবানন্দপুর, হুগলি"
+   ],
+   "answer": "বীরসিংহ গ্রাম, মেদিনীপুর",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ২১১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-030",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'মুসলিম সাহিত্য সমাজ' - প্রতিষ্ঠিত হয়–",
+   "options": [
+    "১৯ ফেব্রুয়ারী ১৯২৬",
+    "১৯ জানুয়ারি ১৯২৬",
+    "১৯ মার্চ ১৯২৬",
+    "২৬ মার্চ ১৯২৭"
+   ],
+   "answer": "১৯ জানুয়ারি ১৯২৬",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-031",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: সাময়িকপত্র",
+   "question": "সজনীকান্ত দাস সম্পাদিত পত্রিকার নাম কী?",
+   "options": [
+    "শনিবারের চিঠি",
+    "রবিবারের ডাক",
+    "বিজলি",
+    "বঙ্গদর্শন"
+   ],
+   "answer": "শনিবারের চিঠি",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ১৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-032",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'মানুষের মৃত্যু হলে তবুও মানব থেকে যায়' - কে রচনা করেন এই কাব্যাংশ?",
+   "options": [
+    "সুধীন্দ্রনাথ দত্ত",
+    "প্রেমেন্দ্র মিত্র",
+    "সমর সেন",
+    "জীবনানন্দ দাশ"
+   ],
+   "answer": "জীবনানন্দ দাশ",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-033",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "কারক",
+   "question": "রবীন্দ্রনাথ কোন কারক বাদ দিতে চেয়েছিলেন?",
+   "options": [
+    "করণ কারক",
+    "সম্প্রদান কারক",
+    "অপাদান কারক",
+    "অধিকরণ কারক"
+   ],
+   "answer": "সম্প্রদান কারক",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-034",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা ভাষা ও ব্যাকরণ পরিচিতি",
+   "question": "কেন্তমের কোন দুটি শাখা এশিয়ার অন্তর্গত?",
+   "options": [
+    "হিত্তিক ও তুখারিক",
+    "তামিল ও দ্রাবিড়",
+    "আর্য ও অনার্য",
+    "মাগধী ও গৌড়ী"
+   ],
+   "answer": "হিত্তিক ও তুখারিক",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলা (জুন'২০২১ সংস্করণ), পৃ. ১১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-035",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: প্রাচীন যুগ (চর্যাপদ)",
+   "question": "'রুখের তেন্তুলি কুম্ভীরে খাই'-এর অর্থ কী?",
+   "options": [
+    "তেজি কুমিরকে রুখে দিই",
+    "বৃক্ষের শাখায় পাকা তেঁতুল",
+    "গাছের তেঁতুল কুমিরে খায়",
+    "ভুল থেকে শিক্ষা নিতে হয়"
+   ],
+   "answer": "গাছের তেঁতুল কুমিরে খায়",
+   "explanation": "চর্যাপদের কবি কুক্কুরীপা রচিত পদে কথাটি পাওয়া যায়।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-036",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who is not a not an Irish writer?",
+   "options": [
+    "Oscar Wilde",
+    "James Joyce",
+    "Jonathan Swift",
+    "D. H. Lawrence"
+   ],
+   "answer": "D. H. Lawrence",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 90",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-037",
+   "subject": "English Language & Literature",
+   "topic": "Noun",
+   "question": "'A <u>herd</u> of cattle is passing.' The underlined word is a",
+   "options": [
+    "adverb",
+    "adjective",
+    "collective noun",
+    "abstract noun"
+   ],
+   "answer": "collective noun",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 167",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-038",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "What is the antonym for the word 'deformation'?",
+   "options": [
+    "distortion",
+    "contortion",
+    "wholeness",
+    "disfigurement"
+   ],
+   "answer": "wholeness",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-039",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Words inscribed on a tomb is an -",
+   "options": [
+    "epitome",
+    "epithet",
+    "episode",
+    "epitaph"
+   ],
+   "answer": "epitaph",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 896",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-040",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "The phrase 'dog days' means -",
+   "options": [
+    "hot weather",
+    "cold shower",
+    "rain-soaked streets",
+    "ice storm"
+   ],
+   "answer": "hot weather",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 344",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-041",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which gender is the word 'orphan'?",
+   "options": [
+    "neuter",
+    "feminine",
+    "common",
+    "masculine"
+   ],
+   "answer": "common",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 280",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-042",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the noun form of the word 'laugh'?",
+   "options": [
+    "laughing",
+    "laughable",
+    "laughter",
+    "laughingly"
+   ],
+   "answer": "laughter",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 958, 957",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-043",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Identify the word which is spelt incorrectly:",
+   "options": [
+    "fluctuation",
+    "remission",
+    "ocassion",
+    "decision"
+   ],
+   "answer": "ocassion",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 933",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-044",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Change the voice: 'Nobody trusts a traitor.'",
+   "options": [
+    "A traitor is trusted.",
+    "A traitor should not be trusted.",
+    "Everybody hates a traitor.",
+    "A traitor is not trusted by anybody."
+   ],
+   "answer": "A traitor is not trusted by anybody.",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 694",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-045",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who wrote the play The Way of the World\"?",
+   "options": [
+    "William Shakespeare",
+    "William Congreve",
+    "Ben Jonson",
+    "Oscar Wilde"
+   ],
+   "answer": "William Congreve",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 52",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-046",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "\"Better to reign in Hell, than serve in Heav'n.\"-Who wrote this?",
+   "options": [
+    "Geoffrey Chaucer",
+    "Christopher Marlowe",
+    "John Milton",
+    "P. B. Shelley"
+   ],
+   "answer": "John Milton",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 49",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-047",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who is not a modern poet?",
+   "options": [
+    "W. B. Yeats",
+    "W. H. Auden",
+    "John Keats",
+    "T. S. Eliot"
+   ],
+   "answer": "John Keats",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 68",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-048",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who is the author of the novel 'The God of Small Things'?",
+   "options": [
+    "Thomas Hardy",
+    "Jhumpa Lahiri",
+    "R. K. Narayan",
+    "Arundhati Roy"
+   ],
+   "answer": "Arundhati Roy",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 115",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-049",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'Moby Dick', a novel, was written by",
+   "options": [
+    "Herman Melville",
+    "Nathaniel Hawthorne",
+    "Mark Twain",
+    "William Faulkner"
+   ],
+   "answer": "Herman Melville",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 106",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-050",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "\"If Winter comes, can Spring be far behind?\"-Who wrote this?",
+   "options": [
+    "William Blake",
+    "S. T. Coleridge",
+    "Lord Byron",
+    "P. B. Shelley"
+   ],
+   "answer": "P. B. Shelley",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 66",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-051",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "O' Henry was from -",
+   "options": [
+    "Canada",
+    "America",
+    "England",
+    "Ireland"
+   ],
+   "answer": "America",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 90",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-052",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Where is the setting of the play \"Hamlet\"?",
+   "options": [
+    "England",
+    "Italy",
+    "France",
+    "Denmark"
+   ],
+   "answer": "Denmark",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 30",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-053",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "question": "What is the adjective form of the word 'people'?",
+   "options": [
+    "populous",
+    "popular",
+    "popularity",
+    "popularize"
+   ],
+   "answer": "populous",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 959",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-054",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "'He contemplated marrying his cousin.' - Here 'marrying' is a/an-",
+   "options": [
+    "present participle",
+    "gerund",
+    "verb",
+    "infinitive"
+   ],
+   "answer": "gerund",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 191",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-055",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'No Second Troy' is a",
+   "options": [
+    "short story",
+    "novel",
+    "poem",
+    "drama"
+   ],
+   "answer": "poem",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 88",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-056",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "The word 'to genuflect' means",
+   "options": [
+    "to be genuine",
+    "to reflect",
+    "to bend the knee",
+    "to be flexible"
+   ],
+   "answer": "to bend the knee",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-057",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "Fill in the blank: 'She went to New Market-----.'",
+   "options": [
+    "on foot",
+    "on feet",
+    "by foot",
+    "by walking"
+   ],
+   "answer": "on foot",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 352",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-058",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "What kind of play is 'Julius Ceasar'?",
+   "options": [
+    "romantic",
+    "anti-romantic",
+    "comedy",
+    "historical"
+   ],
+   "answer": "historical",
+   "explanation": "বইয়ের উত্তর 'ঘ' (historical); অথচ বইয়ের ব্যাখ্যায় লেখা 'Julius Caesar is a play of tragedy' — অপশনে tragedy নেই। Roman/historical tragedy হিসেবে 'ঘ' রাখা হয়েছে। যাচাই করুন।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 27, 36",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs43-059",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "Fill in the gap: Birds fly ___ in the sky.",
+   "options": [
+    "random",
+    "at large",
+    "at a stitch",
+    "are long"
+   ],
+   "answer": "at large",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 340",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-060",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who is the author of 'Jane Eyre'?",
+   "options": [
+    "Charlotte Brontë",
+    "Emily Brontë",
+    "Jane Austen",
+    "Mary Shelley"
+   ],
+   "answer": "Charlotte Brontë",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 78",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-061",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Which of the following novels is not written by an English writer?",
+   "options": [
+    "A Passage to India",
+    "Sons and Lovers",
+    "One Hundred Years of Solitude",
+    "Pride and Prejudice"
+   ],
+   "answer": "One Hundred Years of Solitude",
+   "explanation": "Gabriel Garcia Marquez — Colombian novelist।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 105",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-062",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A speech full of too many words is",
+   "options": [
+    "a big speech",
+    "maiden speech",
+    "a verbose speech",
+    "an unimportant speech"
+   ],
+   "answer": "a verbose speech",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 896",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-063",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who is the poet of the poem 'Ozymandias'?",
+   "options": [
+    "P. B. Shelley",
+    "William Wordsworth",
+    "S. T. Coleridge",
+    "John Keats"
+   ],
+   "answer": "P. B. Shelley",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 66",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-064",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "The most famous romantic poet of English literature is",
+   "options": [
+    "John Dryden",
+    "Alexander Pope",
+    "William Wordsworth",
+    "T. S. Eliot"
+   ],
+   "answer": "William Wordsworth",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 60",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-065",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Identify the correct synonym for the word 'magnanimous'.",
+   "options": [
+    "unkind",
+    "generous",
+    "revengeful",
+    "friendly"
+   ],
+   "answer": "generous",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-066",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verb",
+   "question": "Choose the right form of verb: It is high time we (act) on the matter.",
+   "options": [
+    "are acting",
+    "acted",
+    "have acted",
+    "could act"
+   ],
+   "answer": "acted",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 448",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-067",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "____ was both a poet and a painter.",
+   "options": [
+    "John Keats",
+    "Spenser",
+    "William Blake",
+    "John Donne"
+   ],
+   "answer": "William Blake",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 57",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-068",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Identify the correct sentence:",
+   "options": [
+    "The girl burst out tears.",
+    "The girl burst into tears.",
+    "The girl burst with tears.",
+    "The girl bursted out tears."
+   ],
+   "answer": "The girl burst into tears.",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 385",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-069",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "question": "The phrase 'sine die' means",
+   "options": [
+    "half-heartedly",
+    "doubtfully",
+    "fixed",
+    "uncertain"
+   ],
+   "answer": "uncertain",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 354",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-070",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Do you have any money ____ you? Fill in the blank with appropriate preposition:",
+   "options": [
+    "to",
+    "over",
+    "in",
+    "on"
+   ],
+   "answer": "on",
+   "explanation": "\"On\" = on your body at this moment; \"with\" = in your possession, perhaps not on your body.",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix MP3 English Review (June 2021), p. 494",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-071",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "রাজনীতি ও শাসনব্যবস্থা",
+   "question": "প্রতিনিধিত্বমূলক গণতান্ত্রিক শাসনব্যবস্থায় 'বিকল্প সরকার' বলতে কী বোঝায়?",
+   "options": [
+    "ক্যাবিনেট",
+    "বিরোধী দল",
+    "সুশীল সমাজ",
+    "লোকপ্রশাসন বিভাগ"
+   ],
+   "answer": "বিরোধী দল",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৬১২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-072",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "স্থানীয় সরকার ও প্রশাসন",
+   "question": "ঢাকা সিটি কর্পোরেশনের প্রথম নির্বাচিত মেয়র কে ছিলেন?",
+   "options": [
+    "আনিসুল হক",
+    "সাঈদ খোকন",
+    "সাদেক হোসেন খোকা",
+    "মোহাম্মদ হানিফ"
+   ],
+   "answer": "মোহাম্মদ হানিফ",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৬৩৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-073",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "বাংলাদেশ সংবিধান হাতে লেখার দায়িত্ব কার ওপর ন্যস্ত ছিল?",
+   "options": [
+    "হাশেম খান",
+    "এ.কে.এম. আব্দুর রউফ",
+    "আবুল বারক আলভী",
+    "সমরজিৎ রায় চৌধুরী"
+   ],
+   "answer": "এ.কে.এম. আব্দুর রউফ",
+   "explanation": "হস্তলিখিত সংবিধান ৯৩ পাতার; অঙ্গসজ্জা জয়নুল আবেদীন; প্রচ্ছদ হাশেম খান ও কামরুল হাসান।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৫৪১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-074",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রাচীন জনপদ",
+   "question": "বাংলার প্রাচীন জনপদ কোনটি?",
+   "options": [
+    "পুণ্ড্র",
+    "তলিপ্ত",
+    "গৌড়",
+    "হরিকেল"
+   ],
+   "answer": "পুণ্ড্র",
+   "explanation": "বইয়ের উত্তর 'ক' (প্রাচীনতম জনপদ পুণ্ড্র)। তবে প্রশ্নে 'প্রাচীন' লেখা — চারটিই বাংলার প্রাচীন জনপদ। যাচাই করুন।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ১৭১",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs43-075",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "বাংলাদেশ সংবিধানের কোন অনুচ্ছেদে নারী-পুরুষের সমতা নিশ্চিত করা হয়েছে",
+   "options": [
+    "২৯(২)",
+    "২৮(২)",
+    "৩৯(১)",
+    "৩৯(২)"
+   ],
+   "answer": "২৮(২)",
+   "explanation": "২৮(২): রাষ্ট্র ও গণজীবনের সর্বস্তরে নারীপুরুষের সমান অধিকার।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৫৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-076",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সাম্প্রতিক বাংলাদেশ",
+   "question": "কোভিড-১৯ ভ্যাকসিন উৎপাদনে সম্প্রতি চীনের সাথে বাংলাদেশের কোন ফার্মাসিউটিক্যাল কোম্পানির চুক্তি স্বাক্ষরিত হয়?",
+   "options": [
+    "বেক্সিমকো",
+    "স্কয়ার",
+    "ইনসেপ্টা",
+    "একমি"
+   ],
+   "answer": "ইনসেপ্টা",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ১০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-077",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন",
+   "question": "বাংলাদেশ কত সালে OIC-এর সদস্যপদ লাভ করে?",
+   "options": [
+    "১৯৭৩",
+    "১৯৭৪",
+    "১৯৭৫",
+    "১৯৭৬"
+   ],
+   "answer": "১৯৭৪",
+   "explanation": "২২-২৪ ফেব্রুয়ারি ১৯৭৪, লাহোরে OIC-এর ২য় শীর্ষ সম্মেলন।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৩৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-078",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "বাংলাদেশে ভোটার হওয়ার সর্বনিম্ন বয়স কত?",
+   "options": [
+    "১৮",
+    "১৯",
+    "২০",
+    "২১"
+   ],
+   "answer": "১৮",
+   "explanation": "সংবিধানের ১২২(২) অনুচ্ছেদ।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৫৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-079",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "বাংলাদেশের প্রধান আইন কর্মকর্তা হলেন",
+   "options": [
+    "আইনমন্ত্রী",
+    "আইন সচিব",
+    "অ্যাটর্নি জেনারেল",
+    "প্রধান বিচারপতি"
+   ],
+   "answer": "অ্যাটর্নি জেনারেল",
+   "explanation": "সংবিধানের ৬৪ অনুচ্ছেদ।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৫৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-080",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "ধর্ম ও দর্শন",
+   "question": "নির্বাণ ধারণাটি কোন ধর্মবিশ্বাসের সাথে সংশ্লিষ্ট?",
+   "options": [
+    "হিন্দুধর্ম",
+    "বৌদ্ধধর্ম",
+    "খ্রিষ্টধর্ম",
+    "ইহুদী ধর্ম"
+   ],
+   "answer": "বৌদ্ধধর্ম",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix আন্তর্জাতিক (জুন'২০২১ সংস্করণ), পৃ. ২৭০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-081",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "উন্নয়ন পরিকল্পনা",
+   "question": "একনেক [ECNEC]-এর প্রধান কে?",
+   "options": [
+    "প্রধানমন্ত্রী",
+    "অর্থমন্ত্রী",
+    "বাণিজ্যমন্ত্রী",
+    "পরিকল্পনা মন্ত্রী"
+   ],
+   "answer": "প্রধানমন্ত্রী",
+   "explanation": "Executive Committee of National Economic Council; প্রতিষ্ঠা ১৯৮২।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৭৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-082",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "'বলাকা' কোন ফসলের একটি প্রকার?",
+   "options": [
+    "ধান",
+    "গম",
+    "পাট",
+    "টমেটো"
+   ],
+   "answer": "গম",
+   "explanation": "গমের উন্নত জাত: সোনালিকা, বলাকা, দোয়েল, আনন্দ, আকবর, কাঞ্চন, বরকত, শতাব্দী।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৩৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-083",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "আইন ও প্রশাসন",
+   "question": "তথ্য অধিকার আইন কোন সালে চালু হয়?",
+   "options": [
+    "২০০২",
+    "২০০৬",
+    "২০০৯",
+    "২০১১"
+   ],
+   "answer": "২০০৯",
+   "explanation": "২৯ মার্চ ২০০৯ পাস, ১ জুলাই ২০০৯ থেকে কার্যকর।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৬২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-084",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "মুজিবনগর সরকারের অর্থনীতি বিষয়ক ও পরিকল্পনা বিভাগের দায়িত্বে কে ছিলেন?",
+   "options": [
+    "তাজউদ্দিন আহমদ",
+    "সৈয়দ নজরুল ইসলাম",
+    "এম. মনসুর আলী",
+    "এ.এইচ.এম.কামরুজ্জামান"
+   ],
+   "answer": "তাজউদ্দিন আহমদ",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-085",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "'রেহেনা মরিয়ম নূর' চলচ্চিত্রটি পরিচালনা করেন",
+   "options": [
+    "জেরেমি চুয়া",
+    "আবদুল্লাহ মোহাম্মদ সাদ",
+    "রাজীব মহাজন",
+    "আজমেরী হক বাঁধন"
+   ],
+   "answer": "আবদুল্লাহ মোহাম্মদ সাদ",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ১১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-086",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "বাংলাদেশ সংবিধানের কোন অনুচ্ছেদে বার্ষিক আর্থিক বিবৃতি'-এর কথা উল্লেখ করা হয়েছে?",
+   "options": [
+    "৮১",
+    "৮৫",
+    "৮৭",
+    "৮৮"
+   ],
+   "answer": "৮৭",
+   "explanation": "৮১ অর্থবিল, ৮৫ সরকারী অর্থের নিয়ন্ত্রণ, ৮৭ বার্ষিক আর্থিক বিবৃতি, ৮৮ সংযুক্ত তহবিলের উপর দায়।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৫৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-087",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "নিপোর্ট [NIPORT] কী ধরনের গবেষণা প্রতিষ্ঠান?",
+   "options": [
+    "জনসংখ্যা গবেষণা",
+    "নদী গবেষণা",
+    "মিঠাপানি গবেষণা",
+    "বন্দর গবেষণা"
+   ],
+   "answer": "জনসংখ্যা গবেষণা",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৭৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-088",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "ধর্ম ও দর্শন",
+   "question": "আর্যদের ধর্মগ্রন্থের নাম কী ছিল?",
+   "options": [
+    "মহাভারত",
+    "রামায়ণ",
+    "গীতা",
+    "বেদ"
+   ],
+   "answer": "বেদ",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix আন্তর্জাতিক (জুন'২০২১ সংস্করণ), পৃ. ২৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-089",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রাচীন জনপদ",
+   "question": "প্রাচীন বাংলায় 'সমতট' বর্তমান কোন অঞ্চল নিয়ে গঠিত ছিল?",
+   "options": [
+    "ঢাকা ও কুমিল্লা",
+    "ময়মনসিংহ ও নেত্রকোণা",
+    "কুমিল্লা ও নোয়াখালী",
+    "ময়মনসিংহ ও জামালপুর"
+   ],
+   "answer": "কুমিল্লা ও নোয়াখালী",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ১৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-090",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "কোনটি সাংবিধানিক পদ নয়?",
+   "options": [
+    "প্রধান নির্বাচন কমিশনার",
+    "চেয়ারম্যান, পাবলিক সার্ভিস কমিশন",
+    "চেয়ারম্যান, মানবাধিকার কমিশন",
+    "কনট্রোলার ও অডিটর জেনারেল"
+   ],
+   "answer": "চেয়ারম্যান, মানবাধিকার কমিশন",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৫৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-091",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশে কোনটি ব্যাংক নোট নয়?",
+   "options": [
+    "২ টাকা",
+    "১০ টাকা",
+    "৫০ টাকা",
+    "১০০ টাকা"
+   ],
+   "answer": "২ টাকা",
+   "explanation": "১, ২ ও ৫ টাকার নোট সরকারি নোট (অর্থ সচিবের স্বাক্ষর); বাকিগুলো ব্যাংক নোট।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৫৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-092",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সামাজিক নিরাপত্তা",
+   "question": "বাংলাদেশে কোন সালে বয়স্ক ভাতা চালু হয়?",
+   "options": [
+    "১৯৯৫",
+    "১৯৯৬",
+    "১৯৯৭",
+    "১৯৯৮"
+   ],
+   "answer": "১৯৯৮",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৪৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-093",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ব্যক্তিত্ব",
+   "question": "'Untranquil Recollections: The Years of Fulfilment' শীর্ষক গ্রন্থটির লেখক কে?",
+   "options": [
+    "আনিসুর রহমান",
+    "রেহমান সোবহান",
+    "নুরুল ইসলাম",
+    "রওনক জাহান"
+   ],
+   "answer": "রেহমান সোবহান",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-094",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "ল্যান্স নায়েক নুর মোহাম্মদ শেখ কোন সেক্টরের অধীনে মুক্তিযুদ্ধে অংশগ্রহণ করেন?",
+   "options": [
+    "৬ নম্বর",
+    "৭ নম্বর",
+    "৮ নম্বর",
+    "৯ নম্বর"
+   ],
+   "answer": "৮ নম্বর",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৩২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-095",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "নিম্নোক্ত কোন সালে কৃষিশুমারী অনুষ্ঠিত হয়নি?",
+   "options": [
+    "১৯৭৭",
+    "২০০৮",
+    "২০১৫",
+    "২০১৯"
+   ],
+   "answer": "২০১৫",
+   "explanation": "কৃষিশুমারি: ১৯৭৭, ১৯৮৬, ১৯৯৭, ২০০৮, ২০১৯।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৩৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-096",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "ম্যানিলা কোন ফসলের উন্নত জাত?",
+   "options": [
+    "তুলা",
+    "তামাক",
+    "পেয়ারা",
+    "তরমুজ"
+   ],
+   "answer": "তামাক",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৩৮১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-097",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "'সেকেন্ডারি মার্কেট কিসের সাথে সংশ্লিষ্ট?",
+   "options": [
+    "শ্রম বাজার",
+    "চাকুরি বাজার",
+    "স্টক মার্কেট",
+    "কৃষি বাজার"
+   ],
+   "answer": "স্টক মার্কেট",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৫৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-098",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পার্বত্য চট্টগ্রাম ও নৃগোষ্ঠী",
+   "question": "ওরাওঁ জনগোষ্ঠী কোন অঞ্চলে বসবাস করে?",
+   "options": [
+    "রাজশাহী-দিনাজপুর",
+    "বরগুনা-পটুয়াখালী",
+    "রাঙামাটি-বান্দরবান",
+    "সিলেট-হবিগঞ্জ"
+   ],
+   "answer": "রাজশাহী-দিনাজপুর",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-099",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পাকিস্তান আমল ও স্বাধিকার আন্দোলন",
+   "question": "১৯৬৬ সালের ৬ দফার ক'টি দফা অর্থনীতি বিষয়ক ছিল?",
+   "options": [
+    "৩টি",
+    "৪টি",
+    "৫টি",
+    "৬টি"
+   ],
+   "answer": "৩টি",
+   "explanation": "৩য়, ৪র্থ ও ৫ম দফা অর্থনীতি বিষয়ক।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ২৮৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-100",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশ সরকার কোন খাত থেকে সর্বোচ্চ রাজস্ব আয় করে?",
+   "options": [
+    "আয়কর",
+    "ভূমিকর",
+    "আমদানি-রপ্তানি শুল্ক",
+    "মূল্য সংযোজন কর"
+   ],
+   "answer": "মূল্য সংযোজন কর",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুন'২০২১ সংস্করণ), পৃ. ৪৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-101",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দেশ ও অঞ্চল",
+   "question": "জিবুতি দেশটি কোথায় অবস্থিত?",
+   "options": [
+    "এডেন উপসাগরের পাশে",
+    "প্রশান্ত মহাসাগরে",
+    "দক্ষিণ আমেরিকায়",
+    "দক্ষিণ চীন সাগরে"
+   ],
+   "answer": "এডেন উপসাগরের পাশে",
+   "explanation": "জিবুতি, সোমালিয়া, ইথিওপিয়া ও ইরিত্রিয়াকে হর্ন অফ আফ্রিকা বলা হয়।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-102",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "নিম্নের কোনটি জাতিসংঘের সংস্থা নয়?",
+   "options": [
+    "আসিয়ান আঞ্চলিক ফোরাম (ARF)",
+    "আন্তর্জাতিক শ্রম সংস্থা (ILO)",
+    "আন্তর্জাতিক কৃষি উন্নয়ন তহবিল (IFAD)",
+    "খাদ্য ও কৃষি সংস্থা (FAO)"
+   ],
+   "answer": "আসিয়ান আঞ্চলিক ফোরাম (ARF)",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix আন্তর্জাতিক (জুন'২০২১ সংস্করণ), পৃ. ৭৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-103",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক দিবস",
+   "question": "আন্তর্জাতিক গণতন্ত্র দিবস কোন তারিখে পালিত হয়?",
+   "options": [
+    "১৫ সেপ্টেম্বর",
+    "১৫ অক্টোবর",
+    "১৫ নভেম্বর",
+    "১৫ ডিসেম্বর"
+   ],
+   "answer": "১৫ সেপ্টেম্বর",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix আন্তর্জাতিক (জুন'২০২১ সংস্করণ), পৃ. ৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-104",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "জাতিসংঘ শান্তিরক্ষা",
+   "question": "ইরান-ইরাক যুদ্ধবিরতির তদারকির কাজে নিয়োজিত জাতিসংঘের বাহিনী কোন নামে পরিচিত ছিল?",
+   "options": [
+    "UNIMOG",
+    "UNIIMOG",
+    "UNGOMAP",
+    "UNICEF"
+   ],
+   "answer": "UNIIMOG",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix আন্তর্জাতিক (জুন'২০২১ সংস্করণ), পৃ. ৭৬৫, ৭৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-105",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "ট্রান্সপারেন্সি ইন্টারন্যাশনাল-এর প্রধান কার্যালয় কোথায়?",
+   "options": [
+    "ফ্রান্স",
+    "জার্মানি",
+    "নেদারল্যান্ড",
+    "হাঙ্গেরি"
+   ],
+   "answer": "জার্মানি",
+   "explanation": "১৯৯৩ সালে জার্মানির বার্লিনে প্রতিষ্ঠিত।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix আন্তর্জাতিক (জুন'২০২১ সংস্করণ), পৃ. ৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-106",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিরক্ষা",
+   "question": "চীন থেকে ক্রয়কৃত বাংলাদেশ নৌবাহিনীর ডুবোজাহাজ দুটি নিম্নোক্ত কোন শ্রেণির?",
+   "options": [
+    "কিলো-ক্লাস",
+    "মিং-ক্লাস",
+    "ডলফিন-ক্লাস",
+    "শ্যাং-ক্লাস"
+   ],
+   "answer": "মিং-ক্লাস",
+   "explanation": "বিএনএস জয়যাত্রা ও বিএনএস নবযাত্রা (২০১৯)।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-107",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পরিবেশ ও জলবায়ু কূটনীতি",
+   "question": "United Nations Framework Convention on Climate Change-এর মূল আলোচ্য বিষয় –",
+   "options": [
+    "জীবাশ্ম জ্বালানীর ব্যবহার নিয়ন্ত্রণ",
+    "গ্রিন হাউস গ্যাসের নিঃসরণ ও প্রশমন",
+    "সমুদ্রের উচ্চতা বৃদ্ধি",
+    "বৈশ্বিক মরুকরণ প্রক্রিয়া এবং বনায়ন"
+   ],
+   "answer": "গ্রিন হাউস গ্যাসের নিঃসরণ ও প্রশমন",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix আন্তর্জাতিক (জুন'২০২১ সংস্করণ), পৃ. ৭০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-108",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "ভূ-রাজনীতি",
+   "question": "কোন রাষ্ট্রটি বিরোধপূর্ণ দক্ষিণ চীন সাগরের জলসীমার দাবিদার নয়?",
+   "options": [
+    "মালয়েশিয়া",
+    "ফিলিপাইন",
+    "ভিয়েতনাম",
+    "কম্বোডিয়া"
+   ],
+   "answer": "কম্বোডিয়া",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix আন্তর্জাতিক (জুন'২০২১ সংস্করণ), পৃ. ৬২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-109",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "ভূ-রাজনীতি",
+   "question": "নাথুলা পাস কোন দুটি দেশকে সংযুক্ত করেছে?",
+   "options": [
+    "ভারত-নেপাল",
+    "ভারত-পাকিস্তান",
+    "ভারত-চীন",
+    "ভারত-ভুটান"
+   ],
+   "answer": "ভারত-চীন",
+   "explanation": "ভারতের সিকিম থেকে চীনের তিব্বতে যাওয়ার পাহাড়ি পথ।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-110",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "বাংলাদেশ কোনটির সদস্য নয়?",
+   "options": [
+    "BCIM-EC",
+    "OAS",
+    "OIC",
+    "BIMSTEC"
+   ],
+   "answer": "OAS",
+   "explanation": "OAS (Organization of American States)-এ বাংলাদেশ স্থায়ী পর্যবেক্ষক।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix আন্তর্জাতিক (জুন'২০২১ সংস্করণ), পৃ. ৭৮৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-111",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "চীনের জিনজিয়াং (Xinjiang) প্রদেশের মুসলিম গোষ্ঠীর নাম -",
+   "options": [
+    "তুর্কমেন",
+    "উইঘুর",
+    "তাজিক",
+    "কাজাখ"
+   ],
+   "answer": "উইঘুর",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix আন্তর্জাতিক (জুন'২০২১ সংস্করণ), পৃ. ৩৩৩, ৪৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-112",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "টেকসই উন্নয়ন",
+   "question": "জাতিসংঘের টেকসই উন্নয়নের লক্ষ্য কয়টি?",
+   "options": [
+    "১১",
+    "১৫",
+    "১৭",
+    "২১"
+   ],
+   "answer": "১৭",
+   "explanation": "SDG: ২০১৬–২০৩০; লক্ষ্য ১৭টি, টার্গেট ১৬৯টি, সূচক ২৩০টি।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix আন্তর্জাতিক (জুন'২০২১ সংস্করণ), পৃ. ৭৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-113",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক দিবস",
+   "question": "বিশ্ব মানবাধিকার দিবস",
+   "options": [
+    "৮ ডিসেম্বর",
+    "১০ ডিসেম্বর",
+    "১১ ডিসেম্বর",
+    "১৩ ডিসেম্বর"
+   ],
+   "answer": "১০ ডিসেম্বর",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix আন্তর্জাতিক (জুন'২০২১ সংস্করণ), পৃ. ৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-114",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান",
+   "question": "World Development Report কোন সংস্থার বার্ষিক প্রকাশনা?",
+   "options": [
+    "UNDP",
+    "World Bank",
+    "IMF",
+    "BRICS"
+   ],
+   "answer": "World Bank",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix আন্তর্জাতিক (জুন'২০২১ সংস্করণ), পৃ. ৮০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-115",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "ব্যাডমিন্টন কোন দেশের জাতীয় খেলা?",
+   "options": [
+    "মালয়েশিয়া",
+    "ইন্দোনেশিয়া",
+    "চীন",
+    "ইংল্যান্ড"
+   ],
+   "answer": "মালয়েশিয়া",
+   "explanation": "বইয়ের উত্তর 'ক'; অথচ বইয়ের ব্যাখ্যাতেই মালয়েশিয়ার জাতীয় খেলা সেপাক টাকরো ও ইন্দোনেশিয়ার পেনকাক সিলাত বলা আছে। প্রশ্নটি বিতর্কিত — যাচাই করুন।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix আন্তর্জাতিক (জুন'২০২১ সংস্করণ), পৃ. ১৬১",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs43-116",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক ব্যক্তিত্ব ও গ্রন্থ",
+   "question": "'The lady with the Lamp' নামে পরিচিত",
+   "options": [
+    "হেলেন কেলার",
+    "ফ্লোরেন্স নাইটিঙ্গেল",
+    "মাদার তেরেসা",
+    "সরোজিনী নাইডু"
+   ],
+   "answer": "ফ্লোরেন্স নাইটিঙ্গেল",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-117",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "মিয়ানমারের নির্বাসিত সরকারের নাম",
+   "options": [
+    "এনএলডি সরকার",
+    "ন্যাশনাল ইউনিটি সরকার",
+    "বার্মিজ গভর্নমেন্ট ইন এক্সাইল",
+    "অং সান সু চি সরকার"
+   ],
+   "answer": "ন্যাশনাল ইউনিটি সরকার",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-118",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দেশ ও অঞ্চল",
+   "question": "আকাবা একটি –",
+   "options": [
+    "সমুদ্র বন্দর",
+    "বিমান বন্দর",
+    "স্থল বন্দর",
+    "নদী বন্দর"
+   ],
+   "answer": "সমুদ্র বন্দর",
+   "explanation": "আকাবা জর্ডানের একমাত্র সমুদ্র বন্দর।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix আন্তর্জাতিক (জুন'২০২১ সংস্করণ), পৃ. ৫১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-119",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দেশ ও অঞ্চল",
+   "question": "Trafalgar Square-এর অবস্থান",
+   "options": [
+    "রাশিয়ায়",
+    "ইংল্যান্ড",
+    "ফ্রান্সে",
+    "চীনে"
+   ],
+   "answer": "ইংল্যান্ড",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix আন্তর্জাতিক (জুন'২০২১ সংস্করণ), পৃ. ৩৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-120",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "মায়া সভ্যতাটি আবিষ্কৃত হয়–",
+   "options": [
+    "উত্তর আমেরিকায়",
+    "দক্ষিণ আমেরিকায়",
+    "মধ্য আফ্রিকায়",
+    "মধ্য আমেরিকায়"
+   ],
+   "answer": "মধ্য আমেরিকায়",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix আন্তর্জাতিক (জুন'২০২১ সংস্করণ), পৃ. ২৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-121",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "প্রাকৃতিক গ্যাসের প্রধান উপাদান হলো",
+   "options": [
+    "হাইড্রোজেন",
+    "নাইট্রোজেন",
+    "মিথেন",
+    "ইথেন"
+   ],
+   "answer": "মিথেন",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বিজ্ঞান (জুলাই'২০২১ সংস্করণ), পৃ. ৩৬২, ৩৭২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-122",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "জারণ প্রক্রিয়া সম্পন্ন হয়",
+   "options": [
+    "অ্যানোডে",
+    "ক্যাথোডে",
+    "অ্যানোড এবং ক্যাথোড উভয়টিতে",
+    "বর্ণিত কোনটিতেই নয়"
+   ],
+   "answer": "অ্যানোডে",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বিজ্ঞান (জুলাই'২০২১ সংস্করণ), পৃ. ২৯৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-123",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "¹⁷₈O আইসোটোপের নিউট্রন সংখ্যা কত?",
+   "options": [
+    "৮",
+    "১৭",
+    "৯",
+    "২৫"
+   ],
+   "answer": "৯",
+   "explanation": "নিউট্রন = ভর সংখ্যা − প্রোটন = ১৭ − ৮ = ৯।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বিজ্ঞান (জুলাই'২০২১ সংস্করণ), পৃ. ২৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-124",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "নিম্নের কোন রোগটি DNA ভাইরাসঘটিত?",
+   "options": [
+    "ডেঙ্গুজ্বর",
+    "স্মল পক্স",
+    "কোভিড-১৯",
+    "পোলিও"
+   ],
+   "answer": "স্মল পক্স",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বিজ্ঞান (জুলাই'২০২১ সংস্করণ), পৃ. ৫১২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-125",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "প্রোটিন তৈরি হয়",
+   "options": [
+    "ফ্যাটি এসিড দিয়ে",
+    "সাইট্রিক এসিড দিয়ে",
+    "অ্যামিনো এসিড দিয়ে",
+    "অক্সালিক এসিড দিয়ে"
+   ],
+   "answer": "অ্যামিনো এসিড দিয়ে",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বিজ্ঞান (জুলাই'২০২১ সংস্করণ), পৃ. ৬১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-126",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "কোভিড-১৯ যে ধরনের ভাইরাস",
+   "options": [
+    "DNA",
+    "DNA+RNA",
+    "mRNA",
+    "RNA"
+   ],
+   "answer": "RNA",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বিজ্ঞান (জুলাই'২০২১ সংস্করণ), পৃ. ৫১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-127",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "হৃদযন্ত্রের সংকোচন হওয়াকে বলা হয়?",
+   "options": [
+    "ডায়াস্টল",
+    "সিস্টল",
+    "ডায়াসিস্টল",
+    "উপরের কোনটিই নয়"
+   ],
+   "answer": "সিস্টল",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বিজ্ঞান (জুলাই'২০২১ সংস্করণ), পৃ. ৫৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-128",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "একটি আদর্শ তড়িৎ উৎসের অভ্যন্তরীণ রোধ কত?",
+   "options": [
+    "শূন্য",
+    "অসিম",
+    "অতিক্ষুদ্র",
+    "যে কোনো মান"
+   ],
+   "answer": "শূন্য",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-129",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "সালোকসংশ্লেষণে সূর্যের আলোর রাসায়নিক শক্তিতে পরিণত করার কর্মদক্ষতা হলো-",
+   "options": [
+    "০%",
+    "১০-১৫%",
+    "৩-৬ %",
+    "১০০%"
+   ],
+   "answer": "৩-৬ %",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-130",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "পানির অণু একটি",
+   "options": [
+    "প্যারাচুম্বক",
+    "ডায়াচুম্বক",
+    "ফেরোচুম্বক",
+    "অ্যান্টিফেরোচুম্বক"
+   ],
+   "answer": "ডায়াচুম্বক",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বিজ্ঞান (জুলাই'২০২১ সংস্করণ), পৃ. ৩৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-131",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "শক্তি ও খনিজ সম্পদ",
+   "question": "বাংলাদেশের কোন জেলাটি কয়লা সমৃদ্ধ?",
+   "options": [
+    "সিলেট",
+    "কুমিল্লা",
+    "রাজশাহী",
+    "দিনাজপুর"
+   ],
+   "answer": "দিনাজপুর",
+   "explanation": "দিনাজপুরে দিঘিপাড়া, বড়পুকুরিয়া, মধ্যপাড়া কয়লা খনি।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix ভূগোল (জুলাই'২০২১ সংস্করণ), পৃ. ১৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-132",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "সাম্প্রতিক সময়ে বাংলাদেশে কোন দুর্যোগটির ঝুকি বৃদ্ধি পেয়েছে?",
+   "options": [
+    "ভূমিকম্প",
+    "ভূমিধস",
+    "টর্নেডো",
+    "খরা"
+   ],
+   "answer": "ভূমিকম্প",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix ভূগোল (জুলাই'২০২১ সংস্করণ), পৃ. ২৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-134",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "বনভূমি",
+   "question": "কোন বনাঞ্চল প্রতিনিয়ত লবণাক্ত পানি দ্বারা প্লাবিত হয়?",
+   "options": [
+    "পার্বত্য বন",
+    "শালবন",
+    "মধুপুর বন",
+    "ম্যানগ্রোভ বন"
+   ],
+   "answer": "ম্যানগ্রোভ বন",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix ভূগোল (জুলাই'২০২১ সংস্করণ), পৃ. ১৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-135",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "বাংলাদেশের কোন দ্বীপটি প্রবাল দ্বীপ নামে খ্যাত?",
+   "options": [
+    "নিঝুমদ্বীপ",
+    "সেন্টমার্টিন",
+    "হাতিয়া",
+    "কুতুবদিয়া"
+   ],
+   "answer": "সেন্টমার্টিন",
+   "explanation": "স্থানীয়ভাবে নারিকেল জিঞ্জিরা।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix ভূগোল (জুলাই'২০২১ সংস্করণ), পৃ. ১০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-136",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "বাংলাদেশের কোথায় প্লায়িস্টোসিন কালের সোপান দেখা যায়?",
+   "options": [
+    "বান্দরবান",
+    "কুষ্টিয়া",
+    "কুমিল্লা",
+    "বরিশাল"
+   ],
+   "answer": "কুমিল্লা",
+   "explanation": "বরেন্দ্রভূমি, মধুপুর ও ভাওয়াল গড় এবং কুমিল্লার লালমাই পাহাড়।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix ভূগোল (জুলাই'২০২১ সংস্করণ), পৃ. ৯৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-137",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সীমানা ও ভৌগোলিক অবস্থান",
+   "question": "নিম্নের কোন দেশটির সাথে বাংলাদেশের আন্তর্জাতিক সীমানা রয়েছে?",
+   "options": [
+    "চীন",
+    "পাকিস্তান",
+    "থাইল্যান্ড",
+    "মায়ানমার"
+   ],
+   "answer": "মায়ানমার",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix ভূগোল (জুলাই'২০২১ সংস্করণ), পৃ. ৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-138",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "বাংলাদেশের কোন অঞ্চলে আকস্মিক বন্যা হয়?",
+   "options": [
+    "দক্ষিণ-পশ্চিমাঞ্চল",
+    "পশ্চিমাঞ্চল",
+    "উত্তর-পশ্চিমাঞ্চল",
+    "উত্তর-পূর্বাঞ্চল"
+   ],
+   "answer": "উত্তর-পূর্বাঞ্চল",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix ভূগোল (জুলাই'২০২১ সংস্করণ), পৃ. ২৮৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-139",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "'সোয়াচ অব নো গ্রাউন্ড' কী?",
+   "options": [
+    "একটি দেশের নাম",
+    "ম্যানগ্রোভ বন",
+    "একটি দ্বীপ",
+    "সাবমেরিন ক্যানিয়ন"
+   ],
+   "answer": "সাবমেরিন ক্যানিয়ন",
+   "explanation": "বঙ্গোপসাগরের গভীরতম খাত (গঙ্গাখাত), গভীরতা প্রায় ৯০০ মিটার।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix বাংলাদেশ (জুলাই'২০২১ সংস্করণ), পৃ. ৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-140",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "নিম্নের কোন উপজেলাটি সবচেয়ে নদীভাঙ্গন-প্রবণ?",
+   "options": [
+    "বোয়ালমারী",
+    "নড়িয়া",
+    "আলমডাঙ্গা",
+    "নিকলি"
+   ],
+   "answer": "নড়িয়া",
+   "explanation": "শরীয়তপুরের নড়িয়া পদ্মা নদীর তীরে।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-141",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "ট্রপিক্যাল সাইক্লোন সৃষ্টির জন্য সাগরপৃষ্ঠের ন্যূনতম তাপমাত্রা কত হওয়া প্রয়োজন?",
+   "options": [
+    "২৬.৫° সে.",
+    "৩৫° সে.",
+    "৩৭.৫° সে.",
+    "৪০.৫° সে."
+   ],
+   "answer": "২৬.৫° সে.",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix ভূগোল (জুলাই'২০২১ সংস্করণ), পৃ. ২৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-142",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "আধুনিক প্রযুক্তি",
+   "question": "RFID বলতে বোঝায়-",
+   "options": [
+    "Random Frequency Identification",
+    "Random Frequency Information",
+    "Radio Frequency Information",
+    "Radio Frequency Identification"
+   ],
+   "answer": "Radio Frequency Identification",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix কম্পিউটার ও তথ্য প্রযুক্তি (সেপ্টেম্বর'২০২১ সংস্করণ), পৃ. ৩৩০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-143",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "কোন মাধ্যমে আলোর পালস্‌ ব্যবহৃত হয়?",
+   "options": [
+    "তামার তার",
+    "কো-এক্সিয়াল ক্যাবল",
+    "অপটিক্যাল ফাইবার",
+    "ওয়্যারলেস মিডিয়া"
+   ],
+   "answer": "অপটিক্যাল ফাইবার",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix কম্পিউটার ও তথ্য প্রযুক্তি (সেপ্টেম্বর'২০২১ সংস্করণ), পৃ. ৩১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-144",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইন্টারনেট ও ই-কমার্স",
+   "question": "কোন চিহ্নটি ই-মেইল ঠিকানায় অবশ্যই থাকবে?",
+   "options": [
+    "$",
+    "#",
+    "&",
+    "@"
+   ],
+   "answer": "@",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix কম্পিউটার ও তথ্য প্রযুক্তি (সেপ্টেম্বর'২০২১ সংস্করণ), পৃ. ৩০২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-145",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "কম্পিউটার নিরাপত্তা",
+   "question": "নিচের কোনটি anti-virus সফটওয়্যার নয়?",
+   "options": [
+    "Oracle",
+    "McAfee",
+    "Norton",
+    "Kaspersky"
+   ],
+   "answer": "Oracle",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix কম্পিউটার ও তথ্য প্রযুক্তি (সেপ্টেম্বর'২০২১ সংস্করণ), পৃ. ২৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-146",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "নিচের কোনটি output device নয়?",
+   "options": [
+    "monitor",
+    "microphone",
+    "printer",
+    "speaker"
+   ],
+   "answer": "microphone",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix কম্পিউটার ও তথ্য প্রযুক্তি (সেপ্টেম্বর'২০২১ সংস্করণ), পৃ. ৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-147",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "নিচের কোনটি একটি প্রতিষ্ঠানের ওয়েব ঠিকানাকে নির্দেশ করে?",
+   "options": [
+    "http",
+    "www",
+    "URL",
+    "HTML"
+   ],
+   "answer": "URL",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix কম্পিউটার ও তথ্য প্রযুক্তি (সেপ্টেম্বর'২০২১ সংস্করণ), পৃ. ২৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-148",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "আধুনিক প্রযুক্তি",
+   "question": "নিচের কোন প্রযুক্তি 'Pay as You Go' সার্ভিস মডেল অনুসরণ করে?",
+   "options": [
+    "Internet of Things (IoT)",
+    "Cloud Computing",
+    "Client Server Systems",
+    "Big Data Analytics"
+   ],
+   "answer": "Cloud Computing",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix কম্পিউটার ও তথ্য প্রযুক্তি (সেপ্টেম্বর'২০২১ সংস্করণ), পৃ. ৩৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-149",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "Keyboard এবং CPU-এর মধ্যে কোন পদ্ধতিতে data transmission",
+   "options": [
+    "Simplex",
+    "Duplex",
+    "Half duplex",
+    "Triplex"
+   ],
+   "answer": "Simplex",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix কম্পিউটার ও তথ্য প্রযুক্তি (সেপ্টেম্বর'২০২১ সংস্করণ), পৃ. ৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-150",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "আধুনিক প্রযুক্তি",
+   "question": "Block chain-এর প্রতিটি block কী তথ্য বহন করে?",
+   "options": [
+    "A hash pointer to the previous block",
+    "Timestamp",
+    "List of transactions",
+    "উপরের সবগুলো"
+   ],
+   "answer": "উপরের সবগুলো",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-151",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ডেটাবেজ",
+   "question": "নিচের কোনটি Open Source DBMS?",
+   "options": [
+    "MySQL",
+    "Microsoft SQL Server",
+    "Microsoft Access",
+    "Oracle"
+   ],
+   "answer": "MySQL",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix কম্পিউটার ও তথ্য প্রযুক্তি (সেপ্টেম্বর'২০২১ সংস্করণ), পৃ. ১৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-152",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "অপারেটিং সিস্টেম",
+   "question": "নিচের Job Scheduling Policy সমূহের মধ্যে কোন Starvation থেকে মুক্ত?",
+   "options": [
+    "Priority Scheduling",
+    "Shortest Job First",
+    "Youngest Job First",
+    "Round-robin."
+   ],
+   "answer": "Round-robin.",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix কম্পিউটার ও তথ্য প্রযুক্তি (সেপ্টেম্বর'২০২১ সংস্করণ), পৃ. ১৩৩, ১৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-153",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "আধুনিক প্রযুক্তি",
+   "question": "নিচের কোন প্রযুক্তি Face Recognition System-এর সহায়ক ভূমিকা পালন করে?",
+   "options": [
+    "Applied Artificial Intelligence (AI)",
+    "Applied Internet of Things (IoT)",
+    "Virtual Reality",
+    "উপরের কোনটিই নয়"
+   ],
+   "answer": "Applied Artificial Intelligence (AI)",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-154",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "কম্পিউটার নিরাপত্তা",
+   "question": "যে সাইবার আক্রমণ সংঘটিত হলে গ্রাহকের বৈধ অনুরোধসমূহ কোন একটি web server সম্পূর্ণ করতে ব্যর্থ হয় সেটি কী নামে পরিচিত?",
+   "options": [
+    "Phishing",
+    "Man-in-the-Middle",
+    "Denial of Service",
+    "উপরের কোনটিই নয়"
+   ],
+   "answer": "Denial of Service",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-155",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "হার্ডওয়্যার ও মেমরি",
+   "question": "নিচের কোন মেমোরিটিতে Access Time সবচেয়ে কম?",
+   "options": [
+    "Registers",
+    "SSD",
+    "RAM",
+    "Cache memory"
+   ],
+   "answer": "Cache memory",
+   "explanation": "বইয়ের উত্তর 'ঘ' (Cache memory)। তবে বইয়ের ব্যাখ্যাতেই রেজিস্টার ন্যানোসেকেন্ড স্তরে দ্রুততম বলা আছে; প্রচলিত উত্তর Registers (ক)। যাচাই করুন।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix কম্পিউটার ও তথ্য প্রযুক্তি (সেপ্টেম্বর'২০২১ সংস্করণ), পৃ. ১০১",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs43-156",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "Bluetooth-এর IEEE standard?",
+   "options": [
+    "IEEE 802.15",
+    "IEEE 802.1",
+    "IEEE 802.3",
+    "IEEE 802.11"
+   ],
+   "answer": "IEEE 802.15",
+   "explanation": "Wi-fi – 802.11, Wimax – 802.16।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix কম্পিউটার ও তথ্য প্রযুক্তি (সেপ্টেম্বর'২০২১ সংস্করণ), পৃ. ২৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-157",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "সংখ্যা পদ্ধতি",
+   "question": "১০১১১০ বাইনারি নাম্বারের সমতুল্য ডেসিমাল নাম্বার কোনটি?",
+   "options": [
+    "৪৬",
+    "১৬",
+    "২৪",
+    "৫৪"
+   ],
+   "answer": "৪৬",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-158",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "DNS সার্ভারের কাজ হচ্ছে ___কে ___address-এ পরিবর্তন করা।",
+   "options": [
+    "Email, DNS",
+    "MAC Address, IP",
+    "Domain name, IP",
+    "Email, IP"
+   ],
+   "answer": "Domain name, IP",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix কম্পিউটার ও তথ্য প্রযুক্তি (সেপ্টেম্বর'২০২১ সংস্করণ), পৃ. ২৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-159",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "নিচের কোন ডিভাইসটি ডিজিটাল সিগন্যালকে অ্যানালগ সিগন্যালে পরিবর্তনে ব্যবহৃত হয়?",
+   "options": [
+    "Router",
+    "Switch",
+    "Modem",
+    "HUB"
+   ],
+   "answer": "Modem",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix কম্পিউটার ও তথ্য প্রযুক্তি (সেপ্টেম্বর'২০২১ সংস্করণ), পৃ. ২৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-160",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "অপারেটিং সিস্টেম",
+   "question": "নিচের কোনটি multi-tasking operating system নয়?",
+   "options": [
+    "Windows",
+    "Linux",
+    "Windows NT",
+    "DOS"
+   ],
+   "answer": "DOS",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix কম্পিউটার ও তথ্য প্রযুক্তি (সেপ্টেম্বর'২০২১ সংস্করণ), পৃ. ১৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-161",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "'কর্তব্যের জন্য কর্তব্য-ধারণাটির প্রবর্তক কে?",
+   "options": [
+    "ইমানুয়েল কান্ট",
+    "হার্বার্ট স্পেন্সার",
+    "বার্ট্রান্ড রাসেল",
+    "অ্যারিস্টটল"
+   ],
+   "answer": "ইমানুয়েল কান্ট",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix নৈতিকতা, মূল্যবোধ ও সুশাসন (জুন'২০২১ সংস্করণ), পৃ. ২১২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-162",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "'Human Society in Ethics and Politics' গ্রন্থের লেখক কে?",
+   "options": [
+    "প্লেটো",
+    "রুসো",
+    "বার্ট্রান্ড রাসেল",
+    "জন স্টুয়ার্ট মিল"
+   ],
+   "answer": "বার্ট্রান্ড রাসেল",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-163",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "'শাসক যদি মহৎগুণসম্পন্ন হয় তাহলে আইন নিষ্প্রয়োজন, আর শাসক যদি মহৎগুণসম্পন্ন না হয় তাহলে আইন অকার্যকর'-এটি কে বলেছেন?",
+   "options": [
+    "সক্রেটিস",
+    "প্লেটো",
+    "অ্যারিস্টটল",
+    "বেনথাম"
+   ],
+   "answer": "প্লেটো",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix নৈতিকতা, মূল্যবোধ ও সুশাসন (জুন'২০২১ সংস্করণ), পৃ. ১০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-164",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "মূল্যবোধ",
+   "question": "নৈতিক মূল্যবোধের উৎস কোনটি?",
+   "options": [
+    "সমাজ",
+    "নৈতিক চেতনা",
+    "রাষ্ট্র",
+    "ধর্ম"
+   ],
+   "answer": "ধর্ম",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix নৈতিকতা, মূল্যবোধ ও সুশাসন (জুন'২০২১ সংস্করণ), পৃ. ২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-165",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "'On Liberty' গ্রন্থের লেখক কে?",
+   "options": [
+    "ইমানুয়েল কান্ট",
+    "টমাস হবস্‌",
+    "জন স্টুয়ার্ট মিল",
+    "জেরেমি বেন্থাম"
+   ],
+   "answer": "জন স্টুয়ার্ট মিল",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-166",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "উৎপত্তিগত অর্থে governance শব্দটি কোন ভাষা থেকে এসেছে?",
+   "options": [
+    "ল্যাটিন",
+    "গ্রিক",
+    "হিব্রু",
+    "ফারসি"
+   ],
+   "answer": "ল্যাটিন",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix নৈতিকতা, মূল্যবোধ ও সুশাসন (জুন'২০২১ সংস্করণ), পৃ. ৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-167",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "সুশাসনের মূল ভিত্তি কী?",
+   "options": [
+    "মূল্যবোধ",
+    "আইনের শাসন",
+    "গণতন্ত্র",
+    "আমলাতন্ত্র"
+   ],
+   "answer": "আইনের শাসন",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix নৈতিকতা, মূল্যবোধ ও সুশাসন (জুন'২০২১ সংস্করণ), পৃ. ৫৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-168",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "কোন নৈতিক মানদণ্ডটি সর্বোচ্চ সুখের উপর গুরুত্ব প্রদান করে?",
+   "options": [
+    "আত্মস্বার্থবাদ",
+    "পরার্থবাদ",
+    "পূর্ণতাবাদ",
+    "উপযোগবাদ"
+   ],
+   "answer": "উপযোগবাদ",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix নৈতিকতা, মূল্যবোধ ও সুশাসন (জুন'২০২১ সংস্করণ), পৃ. ২০৭, ২১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-169",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "দুর্নীতি প্রতিরোধ",
+   "question": "বাংলাদেশে কত সালে 'জাতীয় শুদ্ধাচার কৌশল প্রণয়ন করা হয়?",
+   "options": [
+    "২০১০",
+    "২০১১",
+    "২০১২",
+    "২০১৩"
+   ],
+   "answer": "২০১২",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-170",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "বিশ্বব্যাংকের মতে সুশাসনের উপাদান কয়টি?",
+   "options": [
+    "৩টি",
+    "৫টি",
+    "৪টি",
+    "৬টি"
+   ],
+   "answer": "৪টি",
+   "explanation": "সরকারি প্রশাসন ব্যবস্থাপনা, দায়বদ্ধতা ও জবাবদিহিতা, উন্নয়নের বৈধ কাঠামো, স্বচ্ছতা ও অবাধ তথ্য প্রবাহ।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix নৈতিকতা, মূল্যবোধ ও সুশাসন (জুন'২০২১ সংস্করণ), পৃ. ১২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-171",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লগারিদম",
+   "question": "2^(log₂3 + log₂5) এর মান কত?",
+   "options": [
+    "৮",
+    "২",
+    "১৫",
+    "১০"
+   ],
+   "answer": "১৫",
+   "explanation": "2^(log₂3) × 2^(log₂5) = 3 × 5 = 15।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-172",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ত্রিভুজ ও কোণ",
+   "question": "একটি কোণের মান তার সম্পূরক কোণের মানের অর্ধেকের সমান। কোণটির মান কত?",
+   "options": [
+    "৩০°",
+    "৬০°",
+    "৯০°",
+    "১২০°"
+   ],
+   "answer": "৬০°",
+   "explanation": "x/2 + x = 180° ⇒ x = 120°, তাই কোণটি (সম্পূরকের অর্ধেক) = ৬০°। বইয়ের সমাধানে শেষ ধাপ গোলমেলে — যাচাই করুন।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix গাণিতিক যুক্তি (জুলাই'২০২১ সংস্করণ), পৃ. ৫৬০",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs43-173",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সেট",
+   "question": "A = {x ∈ ℕ | 2 < x ≤ 8}, B = {x ∈ ℕ | x বিজোড় এবং x ≤ 9} হলে, A∩B = কত?",
+   "options": [
+    "{3, 5, 8}",
+    "{4, 5, 7}",
+    "{3, 4, 5}",
+    "{3, 5, 7}"
+   ],
+   "answer": "{3, 5, 7}",
+   "explanation": "A = {3,4,5,6,7,8}, B = {1,3,5,7,9} ⇒ A∩B = {3,5,7}।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-174",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বিন্যাস ও সমাবেশ",
+   "question": "একটি অনুষ্ঠানে কিছু লোক উপস্থিত ছিল। তারা কেবল একজন মাত্র একজনের সাথে একবার করমর্দন করতে পারবে। যদি করমর্দনের সংখ্যা ৩০০ হয়, তাহলে ঐ অনুষ্ঠানে কতজন লোক ছিল?",
+   "options": [
+    "২৪",
+    "২৫",
+    "৩০",
+    "৬০"
+   ],
+   "answer": "২৫",
+   "explanation": "ⁿC₂ = 300 ⇒ n(n − 1) = 600 ⇒ n = 25।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix গাণিতিক যুক্তি (জুলাই'২০২১ সংস্করণ), পৃ. ৭৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-175",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ল.সা.গু ও গ.সা.গু",
+   "question": "একদল গরু প্রতিবার সমান সংখ্যায় ভাগ হয়ে তিন পথে গমন করে, সাত ঘাটে পানি পান করে, নয়টি বৃক্ষের নিচে ঘুমায় এবং বারো জন গোয়ালা সমান সংখ্যক গরুর দুধ দোয়ায়; তাহলে গরুর সংখ্যা কত?",
+   "options": [
+    "৫২২",
+    "২৫২",
+    "২২৫",
+    "১৫৫"
+   ],
+   "answer": "২৫২",
+   "explanation": "৩, ৭, ৯, ১২ এর ল.সা.গু = ২৫২।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-176",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অসমতা",
+   "question": "5x − x² − 6 > 0 হলে, নিচের কোনটি সঠিক?",
+   "options": [
+    "x > 3, x < 2",
+    "2 > x > 3",
+    "x < 2",
+    "2 < x < 3"
+   ],
+   "answer": "2 < x < 3",
+   "explanation": "(x − 2)(x − 3) < 0 ⇒ 2 < x < 3।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-177",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সূচক",
+   "question": "4ˣ + 4¹⁻ˣ = 4 হলে, x = কত?",
+   "options": [
+    "1/4",
+    "1/3",
+    "1/2",
+    "1"
+   ],
+   "answer": "1/2",
+   "explanation": "4ˣ = p ধরে (p − 2)² = 0 ⇒ 4ˣ = 2 ⇒ x = 1/2।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix গাণিতিক যুক্তি (জুলাই'২০২১ সংস্করণ), পৃ. ৪৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-178",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ধারা",
+   "question": "1/4 − 1/6 + 1/9 − 2/7 + ……… ধারাটির অসীম পদের সমষ্টি কত?",
+   "options": [
+    "S∞ = 20/3",
+    "S∞ = 3/20",
+    "S∞ = 20",
+    "S∞ = 3"
+   ],
+   "answer": "S∞ = 3/20",
+   "explanation": "বইয়ের নোট: প্রশ্নের চতুর্থ পদ −2/7 এর পরিবর্তে −2/27 হলে প্রশ্নটি যথার্থ হয়। তখন a = 1/4, r = −2/3 ⇒ S∞ = 3/20।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix গাণিতিক যুক্তি (জুলাই'২০২১ সংস্করণ), পৃ. ৫১৬",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs43-179",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "(x − 2)/(x − 1) + 1/(x − 1) − 2 = 0 এর সমাধান সেট কোনটি?",
+   "options": [
+    "{φ}",
+    "{1}",
+    "{−1}",
+    "{2}"
+   ],
+   "answer": "{φ}",
+   "explanation": "সমাধানে x = 1 আসে, কিন্তু x ≠ 1 (হর শূন্য) ⇒ সমাধান সেট ফাঁকা।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-180",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সম্ভাব্যতা",
+   "question": "A এবং B দুটি ঘটনা যেন, P(A) = 2, P(A∪B) = 3/4 এবং P(Bᶜ) = 5/8। P(Aᶜ∩Bᶜ) = কত?",
+   "options": [
+    "1/8",
+    "1/6",
+    "1/4",
+    "1/2"
+   ],
+   "answer": "1/4",
+   "explanation": "প্রশ্নে P(A) = 2 ছাপা (সম্ভাব্যতা ১-এর বেশি হতে পারে না) — বইয়ের সমাধানে P(A) = 1/2 ধরা হয়েছে। P(Aᶜ∩Bᶜ) = 1 − P(A∪B) = 1/4।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs43-181",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অসমতা",
+   "question": "বাস্তব সংখ্যায় 1/(3x − 5) < 1/3 অসমতাটির সমাধান-",
+   "options": [
+    "−∞ < x < 5/3",
+    "8/3 < x < ∞",
+    "−∞ < x < 5/2 অথবা 8/3 < x < ∞",
+    "−∞ < x < 5/2 এবং 8/3 < x < ∞"
+   ],
+   "answer": "8/3 < x < ∞",
+   "explanation": "বইয়ের উত্তর 'খ'। তবে 3x − 5 < 0 (x < 5/3) হলেও বামপক্ষ ঋণাত্মক বলে অসমতা সত্য; পূর্ণ সমাধান x < 5/3 অথবা x > 8/3 — 'গ'-এর কাছাকাছি (৫/২ সম্ভবত ছাপার ভুল)। যাচাই করুন।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs43-182",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সুদকষা",
+   "question": "২০% যৌগিক মুনাফায় মূলধন ১০০০০ টাকা ২ বছরের জন্য বিনিয়োগ করা হলো। যদি যৌগিক মুনাফা অর্ধ বছর হিসেবে ধরা হয়, তাহলে চক্রবৃদ্ধি মূলধন কত?",
+   "options": [
+    "১২⁴",
+    "১১⁴",
+    "১০⁴",
+    "৯⁴"
+   ],
+   "answer": "১১⁴",
+   "explanation": "10000 × (1.10)⁴ = 11⁴।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix গাণিতিক যুক্তি (জুলাই'২০২১ সংস্করণ), পৃ. ২৮৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-183",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "x = √4 + √3 হলে, x³ + 1/x³ এর মান কত?",
+   "options": [
+    "5√3",
+    "52",
+    "5√2",
+    "2√5"
+   ],
+   "answer": "52",
+   "explanation": "x + 1/x = 4 ⇒ x³ + 1/x³ = 64 − 12 = 52।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-184",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বৃত্ত",
+   "question": "O কেন্দ্রবিশিষ্ট বৃত্তে কেন্দ্রস্থ কোণ ∠BOC = 108° এবং D বিন্দুটি ক্ষুদ্র চাপ BC-এর উপর অবস্থিত; ∠BDC = x হলে x কোণের মান কত? (বইয়ে চিত্রসহ)",
+   "options": [
+    "54°",
+    "72°",
+    "108°",
+    "126°"
+   ],
+   "answer": "126°",
+   "explanation": "বৃত্তস্থ ∠BAC = 108°/2 = 54°; বৃত্তস্থ চতুর্ভুজে ∠BAC + ∠BDC = 180° ⇒ x = 126°।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix গাণিতিক যুক্তি (জুলাই'২০২১ সংস্করণ), পৃ. ৬৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-185",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "একটি প্রতিষ্ঠানের ৪০% কর্মচারী আন্ডারগ্রাজুয়েট, অবশিষ্ট কর্মচারীদের ৫০% গ্রাজুয়েট এবং অবশিষ্ট ১৮০ জন পোস্টগ্রাজুয়েট। প্রতিষ্ঠানটির কতজন কর্মচারী গ্রাজুয়েট?",
+   "options": [
+    "১৮০",
+    "২৪০",
+    "৩০০",
+    "৩৬০"
+   ],
+   "answer": "১৮০",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-186",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "পিথাগোরাসের উপপাদ্য",
+   "question": "একটি নৌকা পানির লেভেলে বাঁধা দড়ি দ্বারা একটি ডকের দিকে টানা হয়। নৌকাটি যখন ডক থেকে ১২ ফুট দূরে থাকে, তখন নৌকা থেকে ডক পর্যন্ত দড়ির দৈর্ঘ্য পানির উপর ডকের উচ্চতার দ্বিগুণের চেয়ে ৩ফুট লম্বা হয়। তাহলে ডকের উচ্চতা কত?",
+   "options": [
+    "৯ ফুট",
+    "৮ ফুট",
+    "৫ ফুট",
+    "৪ ফুট"
+   ],
+   "answer": "৫ ফুট",
+   "explanation": "12² + x² = (2x + 3)² ⇒ x² + 4x − 45 = 0 ⇒ x = 5।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-187",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "কোডিং-ডিকোডিং",
+   "question": "যদি ROSE কে লেখা হয় ৬৮২১, CHAIR কে লেখা হয় 73456 এবং PREACH কে লেখা হয় ৯৬১৪৭৩, তাহলে SEARCH-এর কোড কত?",
+   "options": [
+    "246173",
+    "214673",
+    "214763",
+    "216473"
+   ],
+   "answer": "214673",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix মানসিক দক্ষতা (জুন'২০২১ সংস্করণ), পৃ. ১৯৩ অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-188",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "সংখ্যা ধারা",
+   "question": "উপরের দুই সংখ্যা থেকে নিচের সংখ্যা: (৩, ২) → ১৩, (৪, ৮) → ৮০, (১, ৫) → ? প্রশ্নবোধক চিহ্নিত স্থানে কোন সংখ্যা বসবে? (বইয়ে চিত্রসহ)",
+   "options": [
+    "২০",
+    "২৬",
+    "৩০",
+    "২৫"
+   ],
+   "answer": "২৬",
+   "explanation": "উপরের দুই সংখ্যার বর্গের যোগফল: ১² + ৫² = ২৬।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix মানসিক দক্ষতা (জুন'২০২১ সংস্করণ), পৃ. ৫৩০ অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-189",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "বর্ণ ধারা",
+   "question": "DC DE FE ?? HG HI সিরিজের প্রশ্নবোধক চিহ্নের স্থানে কোন বিকল্পটি বসবে?",
+   "options": [
+    "DE",
+    "ED",
+    "FG",
+    "GF"
+   ],
+   "answer": "FG",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix মানসিক দক্ষতা (জুন'২০২১ সংস্করণ), পৃ. ৩৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-190",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "দিক নির্ণয়",
+   "question": "এক ব্যক্তি ৫ মাইল পশ্চিমে, ২ মাইল দক্ষিণে, এর পর আবার ৫ মাইল পশ্চিমে যায়। যাত্রাস্থান থেকে তার সরাসরি দূরত্ব কত?",
+   "options": [
+    "৮ মাইল",
+    "১৫ মাইল",
+    "১২ মাইল",
+    "উপরের কোনটিই নয়"
+   ],
+   "answer": "উপরের কোনটিই নয়",
+   "explanation": "মোট ১০ মাইল পশ্চিমে ও ২ মাইল দক্ষিণে ⇒ দূরত্ব √১০৪ মাইল, যা অপশনে নেই।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix মানসিক দক্ষতা (জুন'২০২১ সংস্করণ), পৃ. ৫২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-192",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "সময় ও কাজ",
+   "question": "'A' 'B'-এর চেয়ে দ্বিগুণ কাজ করতে পারে; তারা দু'জন একত্রে একটি কাজ ১৪ দিনে শেষ করতে পারে। 'A' একা কাজটি কতদিনে করতে পারবে?",
+   "options": [
+    "১২ দিনে",
+    "২৮ দিনে",
+    "২১ দিনে",
+    "১৫ দিনে"
+   ],
+   "answer": "২১ দিনে",
+   "explanation": "১৪ দিনে A কাজের ২/৩ অংশ করে ⇒ পুরো কাজ ২১ দিনে। (বইয়ে উত্তরের অক্ষর ছাপা নেই; সমাধানে ২১ দিন)",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-193",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "বর্ণ ধারা",
+   "question": "'ঙ, ঞ, ণ,...' ধারার পরবর্তী অক্ষর কী হবে?",
+   "options": [
+    "ঠ",
+    "ম",
+    "ন",
+    "র"
+   ],
+   "answer": "ন",
+   "explanation": "বর্গীয় পঞ্চম (নাসিক্য) বর্ণ: ঙ, ঞ, ণ, ন, ম।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix মানসিক দক্ষতা (জুন'২০২১ সংস্করণ), পৃ. ২২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-194",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "অ্যানালজি",
+   "question": "'DRIVE is to LICENCE as BREATHE is to ____. বক্তব্যের শূন্যস্থানে কোন বিকল্পটি বসবে?",
+   "options": [
+    "OXYGEN",
+    "ATMOSPHERE",
+    "WINDPIPE",
+    "INHALE"
+   ],
+   "answer": "OXYGEN",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix মানসিক দক্ষতা (জুন'২০২১ সংস্করণ), পৃ. ১৬৪ অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-195",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "যৌক্তিক বিশ্লেষণ",
+   "question": "'প্রতিযোগিতায় সবসময় কী থাকে?",
+   "options": [
+    "topic",
+    "examination",
+    "party",
+    "participant"
+   ],
+   "answer": "participant",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-196",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "ভিন্নধর্মী নির্ণয়",
+   "question": "নিচের কোন শব্দটি ভিন্ন ধরনের?",
+   "options": [
+    "চাঁদ",
+    "প্লুটো",
+    "মঙ্গল",
+    "পৃথিবী"
+   ],
+   "answer": "চাঁদ",
+   "explanation": "চাঁদ একমাত্র উপগ্রহ।",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix মানসিক দক্ষতা (জুন'২০২১ সংস্করণ), পৃ. ৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-198",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "ভিন্নধর্মী নির্ণয়",
+   "question": "নিচের শব্দগুলোর মধ্যে ৩টি সমগোত্রীয়। কোন শব্দটি আলাদা?",
+   "options": [
+    "Conventional",
+    "Peculiar",
+    "Conservative",
+    "Traditional"
+   ],
+   "answer": "Peculiar",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "৪৩তম বিসিএস প্রশ্ন ও সমাধান (Matrix BCS Series)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs43-199",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "রক্তের সম্পর্ক",
+   "question": "একটি ছবি দেখিয়ে তিন্নী বললো, 'সে আমার দাদার একমাত্র ছেলের ছেলে' ছবির ছেলেটির সাথে তিন্নীর সম্পর্ক কী?",
+   "options": [
+    "ভাই",
+    "চাচা",
+    "ছেলে",
+    "কোন সম্পর্ক নেই"
+   ],
+   "answer": "ভাই",
+   "explanation": "",
+   "source": "৪৩তম বিসিএস",
+   "bcs": 43,
+   "answerSource": "Matrix মানসিক দক্ষতা (জুন'২০২১ সংস্করণ), পৃ. ২০৪",
+   "confidence": "high"
+  }
+ ]
+}
