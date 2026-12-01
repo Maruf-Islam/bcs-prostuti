@@ -1,0 +1,1806 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "bcs29",
+ "questions": [
+  {
+   "id": "bcs29-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "বাংলা বর্ণমালায় স্বরবর্ণ কয়টি?",
+   "options": [
+    "১৩টি",
+    "১০টি",
+    "১২টি",
+    "১১টি"
+   ],
+   "answer": "১১টি",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: প্রাচীন যুগ (চর্যাপদ)",
+   "question": "বাংলা সাহিত্যের আদি কবি কে?",
+   "options": [
+    "কাহ্নপা",
+    "চেন্ডনপা",
+    "লুইপা",
+    "ভুসুকুপা"
+   ],
+   "answer": "লুইপা",
+   "explanation": "হরপ্রসাদ শাস্ত্রীর মতে; ড. মুহম্মদ শহীদুল্লাহ্‌র মতে শবরপা।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সাধু ও চলিত ভাষা",
+   "question": "'তৎসম' শব্দের ব্যবহার কোন রীতিতে বেশি হয়?",
+   "options": [
+    "চলিত রীতি",
+    "সাধু রীতি",
+    "মিশ্র রীতি",
+    "আঞ্চলিক রীতি"
+   ],
+   "answer": "সাধু রীতি",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "বাংলা ভাষায় প্রথম ব্যাকরণ রচনা করেন কে?",
+   "options": [
+    "অক্ষয় দত্ত",
+    "মার্শম্যান",
+    "ব্রাশি হ্যালহেড",
+    "রাজা রামমোহন"
+   ],
+   "answer": "রাজা রামমোহন",
+   "explanation": "বইয়ের উত্তর: রাজা রামমোহন রায় ('গৌড়ীয় ব্যাকরণ', বাংলা ভাষায় প্রকাশিত প্রথম বাংলা ব্যাকরণ, ১৮৩৩)।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "ফররুখ আহমদের শ্রেষ্ঠ কাব্যগ্রন্থের নাম কি?",
+   "options": [
+    "সাত সাগরের মাঝি",
+    "পাখির বাসা",
+    "হাতেমতাই",
+    "নৌফেল ও হাতেম"
+   ],
+   "answer": "সাত সাগরের মাঝি",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "প্রাচীনতম বাঙালি মুসলমান কবি কে?",
+   "options": [
+    "আলাওল",
+    "সৈয়দ সুলতান",
+    "মুহম্মদ খান",
+    "শাহ মুহম্মদ সগীর"
+   ],
+   "answer": "শাহ মুহম্মদ সগীর",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'চাচা কাহিনী'র লেখক কে?",
+   "options": [
+    "সৈয়দ শামসুল হক",
+    "শওকত ওসমান",
+    "সৈয়দ মুজতবা আলী",
+    "ফররুখ আহমদ"
+   ],
+   "answer": "সৈয়দ মুজতবা আলী",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "মুসলমান নারী জাগরণের কবি—",
+   "options": [
+    "ফজিলাতুন্নেছা",
+    "ফয়জুন্নেছা",
+    "বেগম রোকেয়া",
+    "সামসুন্নাহার"
+   ],
+   "answer": "বেগম রোকেয়া",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "'শ্রীকৃষ্ণকীর্তন'-এর রচয়িতা কে?",
+   "options": [
+    "জ্ঞানদাস",
+    "দীন চণ্ডীদাস",
+    "বড়ু চণ্ডীদাস",
+    "দীনহীন চণ্ডীদাস"
+   ],
+   "answer": "বড়ু চণ্ডীদাস",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-010",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "বাংলা কথ্য ভাষার আদি গ্রন্থ কোনটি?",
+   "options": [
+    "প্রভু যিশুর বাণী",
+    "কৃপার শাস্ত্রের অর্থভেদ",
+    "ফুলমণি ও করুণার বিবরণ",
+    "মিশনারি জীবন"
+   ],
+   "answer": "কৃপার শাস্ত্রের অর্থভেদ",
+   "explanation": "মনোএল দ্য আসসুম্পসাঁউ (১৭৪৩, লিসবন)।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-011",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "কবি আলাওলের জন্মস্থান কোনটি?",
+   "options": [
+    "ফরিদপুরের সুরেশ্বর",
+    "চট্টগ্রামের জোবরা",
+    "বার্মার আরাকান",
+    "চট্টগ্রামের পটিয়া"
+   ],
+   "answer": "চট্টগ্রামের জোবরা",
+   "explanation": "ড. মুহম্মদ এনামুল হকের মতে; ড. শহীদুল্লাহ্‌র মতে ফরিদপুরের ফতেহাবাদ।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-012",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'অনল-প্রবাহ' রচনা করেন—",
+   "options": [
+    "সৈয়দ ইসমাইল হোসেন সিরাজি",
+    "মোজাম্মেল হক",
+    "এয়াকুব আলী চৌধুরী",
+    "মুনিরুজ্জামান ইসলামাবাদী"
+   ],
+   "answer": "সৈয়দ ইসমাইল হোসেন সিরাজি",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-013",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: কাজী নজরুল ইসলাম",
+   "question": "'অগ্নিবীণা' কাব্যের প্রথম কবিতা কোনটি?",
+   "options": [
+    "ধূমকেতু",
+    "বিদ্রোহী",
+    "প্রলয়োল্লাস",
+    "অগ্রপথিক"
+   ],
+   "answer": "প্রলয়োল্লাস",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-014",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: সাময়িকপত্র",
+   "question": "বাংলা সাহিত্যে কথ্যরীতির প্রচলনে কোন পত্রিকার অবদান বেশি?",
+   "options": [
+    "কল্লোল",
+    "সবুজপত্র",
+    "বঙ্গদর্শন",
+    "কালিকলম"
+   ],
+   "answer": "সবুজপত্র",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-015",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সন্ধি",
+   "question": "'জনৈক' শব্দটির সন্ধি বিচ্ছেদ—",
+   "options": [
+    "জন + ইক",
+    "জন + এক",
+    "জনৈ + এক",
+    "জন + ঈক"
+   ],
+   "answer": "জন + এক",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-016",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাক্য",
+   "question": "বাক্যের তিনটি গুণ কি কি?",
+   "options": [
+    "আকাঙ্ক্ষা, আসক্তি ও বিধেয়",
+    "আকাঙ্ক্ষা, আসক্তি ও যোগ্যতা",
+    "যোগ্যতা, উদ্দেশ্য ও বিধেয়",
+    "কোনোটিই নয়"
+   ],
+   "answer": "আকাঙ্ক্ষা, আসক্তি ও যোগ্যতা",
+   "explanation": "বইয়ের অপশনে 'আসক্তি' ছাপা; শুদ্ধ শব্দ 'আসত্তি'।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-017",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'একাত্তরের চিঠি'— কোন জাতীয় রচনা?",
+   "options": [
+    "মুক্তিযুদ্ধের বিবরণ",
+    "মুক্তিযুদ্ধভিত্তিক উপন্যাস",
+    "মুক্তিযোদ্ধাদের পত্র সংকলন",
+    "ভিন্নধর্মী ডায়েরি"
+   ],
+   "answer": "মুক্তিযোদ্ধাদের পত্র সংকলন",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-018",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "বাংলা একাডেমি কোন বছর প্রতিষ্ঠিত হয়?",
+   "options": [
+    "১৯৫৫ খ্রি.",
+    "১৩৫৫ বঙ্গাব্দ",
+    "১৯৫২ খ্রি.",
+    "১৩৫২ বঙ্গাব্দ"
+   ],
+   "answer": "১৯৫৫ খ্রি.",
+   "explanation": "৩ ডিসেম্বর ১৯৫৫।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-019",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "সনেট কবিতার প্রবর্তক কে?",
+   "options": [
+    "দ্বিজেন্দ্র লাল রায়",
+    "রজনীকান্ত সেন",
+    "মাইকেল মধুসূদন দত্ত",
+    "অতুলপ্রসাদ সেন"
+   ],
+   "answer": "মাইকেল মধুসূদন দত্ত",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-020",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমাস",
+   "question": "সমাস ভাষাকে কি করে?",
+   "options": [
+    "সংক্ষেপ করে",
+    "বিস্তৃত করে",
+    "অর্থপূর্ণ করে",
+    "অর্থের রূপান্তর ঘটায়"
+   ],
+   "answer": "সংক্ষেপ করে",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-021",
+   "subject": "English Language & Literature",
+   "topic": "Adverb",
+   "question": "I have not heard from him—",
+   "options": [
+    "long since",
+    "for a long time",
+    "since long",
+    "for long"
+   ],
+   "answer": "for long",
+   "explanation": "বইয়ের উত্তর 'ঘ' (for long — negative বাক্যে); তবে বইয়ের ব্যাখ্যাতেই বলা 'for a long time' (খ)-ও সঠিক (Oxford)। দুটি অপশন সম্ভব।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs29-022",
+   "subject": "English Language & Literature",
+   "topic": "Adverb",
+   "question": "Honey is— sweet.",
+   "options": [
+    "very",
+    "too much",
+    "much too",
+    "excessive"
+   ],
+   "answer": "very",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-023",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Your conduct admits — no excuse.",
+   "options": [
+    "to",
+    "for",
+    "of",
+    "at"
+   ],
+   "answer": "of",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-024",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "He had a — headache.",
+   "options": [
+    "strong",
+    "acute",
+    "serious",
+    "bad"
+   ],
+   "answer": "bad",
+   "explanation": "Collocation: bad headache।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-025",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I shall not— the examination this year.",
+   "options": [
+    "give",
+    "appear at",
+    "sit",
+    "go for"
+   ],
+   "answer": "appear at",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-026",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "They travelled to Savar —",
+   "options": [
+    "on foot",
+    "by walking",
+    "on their feet",
+    "by foot"
+   ],
+   "answer": "on foot",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-027",
+   "subject": "English Language & Literature",
+   "topic": "Narration",
+   "question": "He said that he — be unable come.",
+   "options": [
+    "will",
+    "shall",
+    "should",
+    "would"
+   ],
+   "answer": "would",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-028",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "question": "Neither Rini nor Simi — qualified for the job.",
+   "options": [
+    "are",
+    "is",
+    "were",
+    "had"
+   ],
+   "answer": "is",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-029",
+   "subject": "English Language & Literature",
+   "topic": "Narration",
+   "question": "He said that he — the previous day.",
+   "options": [
+    "has come",
+    "had come",
+    "came",
+    "arrived"
+   ],
+   "answer": "had come",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-030",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "He watched the boat — down the river.",
+   "options": [
+    "to float",
+    "floating",
+    "was floating",
+    "had floated"
+   ],
+   "answer": "floating",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-031",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "অ্যানালজি",
+   "question": "'Sky' is to 'bird' as 'water' is to—",
+   "options": [
+    "feather",
+    "fish",
+    "boat",
+    "lotus"
+   ],
+   "answer": "fish",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-032",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "অ্যানালজি",
+   "question": "'Good' is to 'bad' as 'white' is to—",
+   "options": [
+    "dark",
+    "black",
+    "grey",
+    "ebony"
+   ],
+   "answer": "black",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-033",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "অ্যানালজি",
+   "question": "'Botany' is to 'plants' as 'Zoology' is to—",
+   "options": [
+    "flowers",
+    "trees",
+    "dear",
+    "animals"
+   ],
+   "answer": "animals",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-034",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "The bad news struck him like a bolt from the—",
+   "options": [
+    "sky",
+    "heavens",
+    "firmament",
+    "blue"
+   ],
+   "answer": "blue",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-035",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "When one is 'pragmatic' he is being —",
+   "options": [
+    "wasteful",
+    "productive",
+    "practical",
+    "fussy"
+   ],
+   "answer": "practical",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-036",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "\"Into the — of death rode the six hundred\".",
+   "options": [
+    "city",
+    "tunnel",
+    "road",
+    "valley"
+   ],
+   "answer": "valley",
+   "explanation": "Tennyson, 'The Charge of the Light Brigade'।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-037",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "\"To be or not to be, that is the —.\"",
+   "options": [
+    "meaning",
+    "question",
+    "answer",
+    "issue"
+   ],
+   "answer": "question",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-038",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "\"I have a — that one day this nation will live out the true meaning of its creed that all men are created equal.\"",
+   "options": [
+    "desire",
+    "hope",
+    "dream",
+    "wish"
+   ],
+   "answer": "dream",
+   "explanation": "Martin Luther King (২৮ আগস্ট ১৯৬৩)।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-039",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who wrote the two famous novels, 'David Copperfield' and 'The Tale of two Cities'?",
+   "options": [
+    "Thomas Hardy",
+    "Jane Austen",
+    "George Eliot",
+    "Charles Dickens"
+   ],
+   "answer": "Charles Dickens",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-040",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who wrote the plays, 'The Tempest' and 'The Mid Summer Night's Dream'?",
+   "options": [
+    "Ben Johnson",
+    "Christopher Marlowe",
+    "John Dryden",
+    "William Shakespeare"
+   ],
+   "answer": "William Shakespeare",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-041",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "ঢাকা বিশ্ববিদ্যালয় কত সালে প্রতিষ্ঠিত হয়েছে?",
+   "options": [
+    "১৯১১ সালে",
+    "১৯২১ সালে",
+    "১৯৩১ সালে",
+    "১৯৪১ সালে"
+   ],
+   "answer": "১৯২১ সালে",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-042",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "বাংলাদেশে কয়টি সরকারি বিশ্ববিদ্যালয় রয়েছে?",
+   "options": [
+    "১৪টি",
+    "২৪টি",
+    "৩৪টি",
+    "৫০টি"
+   ],
+   "answer": "২৪টি",
+   "explanation": "বইয়ের উত্তর 'Note': বর্তমানে একাডেমিক কার্যক্রম চলছে এমন সরকারি বিশ্ববিদ্যালয় ৪৫টি — প্রশ্নটি সময়নির্ভর; পরীক্ষার সময় (২০০৯) প্রচলিত উত্তর ২৪ টি (খ) বসানো হয়েছে। অপশন ক ও গ জলছাপে আংশিক ঢাকা। যাচাই করুন।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs29-043",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ব্রিটিশ আমল ও স্বাধীনতা আন্দোলন",
+   "question": "বঙ্গভঙ্গের সময় ভারতের গভর্নর জেনারেল কে ছিলেন?",
+   "options": [
+    "লর্ড কার্জন",
+    "লর্ড ওয়েলেসলি",
+    "লর্ড ডালহৌসি",
+    "লর্ড মাউন্টব্যাটেন"
+   ],
+   "answer": "লর্ড কার্জন",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-044",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "স্থানীয় সরকার ও প্রশাসন",
+   "question": "বাংলাদেশের ক্ষুদ্রতম ইউনিয়ন পরিষদ কোনটি?",
+   "options": [
+    "সেন্টমার্টিন",
+    "সাতগ্রাম",
+    "মুজিবনগর",
+    "চৌদ্দগ্রাম"
+   ],
+   "answer": "সেন্টমার্টিন",
+   "explanation": "বইয়ের উত্তর 'ক', কিন্তু বইয়ের ব্যাখ্যাতেই বলা: আদমশুমারি ২০১১ অনুযায়ী ক্ষুদ্রতম ইউনিয়ন ভোলার দৌলতখানের হাজীপুর — অপশনে নেই। যাচাই করুন।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs29-045",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "আইএলও-র সদর দপ্তর কোথায় অবস্থিত?",
+   "options": [
+    "লন্ডন",
+    "জেনেভা",
+    "নিউইয়র্ক",
+    "দিল্লী"
+   ],
+   "answer": "জেনেভা",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-046",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "এসকাপের সদর দপ্তর কোথায় অবস্থিত?",
+   "options": [
+    "ব্যাংকক",
+    "সিঙ্গাপুর",
+    "দিল্লী",
+    "কলম্বো"
+   ],
+   "answer": "ব্যাংকক",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-047",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "ইউরোপীয় ইউনিয়নের সদর দপ্তর কোথায় অবস্থিত?",
+   "options": [
+    "লন্ডন",
+    "ব্রাসেলস",
+    "বন",
+    "প্যারিস"
+   ],
+   "answer": "ব্রাসেলস",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-048",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "বাংলাদেশকে প্রথম স্বীকৃতিদানকারী দেশ কোনটি?",
+   "options": [
+    "ভারত",
+    "শ্রীলংকা",
+    "মায়ানমার",
+    "রাশিয়া"
+   ],
+   "answer": "ভারত",
+   "explanation": "বইয়ের উত্তর 'Note': ৬ ডিসেম্বর ১৯৭১ প্রথম স্বীকৃতি দেয় ভুটান, তার কয়েক ঘণ্টা পরে ভারত — 'ভুটান' অপশনে নেই; প্রচলিত উত্তর 'ভারত' বসানো হয়েছে। যাচাই করুন।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs29-049",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "বাংলাদেশের প্রথম রাষ্ট্রপতির নাম কি?",
+   "options": [
+    "সৈয়দ নজরুল ইসলাম",
+    "তাজউদ্দিন আহমেদ",
+    "শেখ মুজিবুর রহমান",
+    "ক্যাপ্টেন মনসুর আলী"
+   ],
+   "answer": "শেখ মুজিবুর রহমান",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-050",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মধ্যযুগের বাংলা",
+   "question": "সুলতানী আমলে বাংলার রাজধানীর নাম কি?",
+   "options": [
+    "সোনারগাঁ",
+    "জাহাঙ্গীরনগর",
+    "ঢাকা",
+    "গৌড়"
+   ],
+   "answer": "গৌড়",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-051",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "বাংলাদেশের মুক্তিযুদ্ধের প্রধান সেনাপতি কে ছিলেন?",
+   "options": [
+    "শেখ মুজিবুর রহমান",
+    "জেনারেল আতাউল গনি ওসমানি",
+    "তাজউদ্দিন আহমদ",
+    "ক্যাপ্টেন মনসুর আলী"
+   ],
+   "answer": "জেনারেল আতাউল গনি ওসমানি",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-052",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পার্বত্য চট্টগ্রাম ও নৃগোষ্ঠী",
+   "question": "পার্বত্য চট্টগ্রামে কয়টি জেলা আছে?",
+   "options": [
+    "৩টি",
+    "৫টি",
+    "৭টি",
+    "৯টি"
+   ],
+   "answer": "৩টি",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-053",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "East London কোথায় অবস্থিত?",
+   "options": [
+    "ইংল্যান্ডে",
+    "জার্মানিতে",
+    "আমেরিকায়",
+    "দক্ষিণ আফ্রিকায়"
+   ],
+   "answer": "দক্ষিণ আফ্রিকায়",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-054",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ব্রিটিশ আমল ও স্বাধীনতা আন্দোলন",
+   "question": "ব্রিটিশ ভারতের শেষ ভাইসরয় কে ছিলেন?",
+   "options": [
+    "লর্ড কার্জন",
+    "লর্ড মাউন্টব্যাটেন",
+    "লর্ড বেন্টিঙ্ক",
+    "লর্ড ওয়াভেল"
+   ],
+   "answer": "লর্ড মাউন্টব্যাটেন",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-055",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "মুক্তিযুদ্ধের সময় বাংলাদেশকে কয়টি সেক্টরে ভাগ করা হয়েছিল?",
+   "options": [
+    "৪টি",
+    "৭টি",
+    "১১টি",
+    "১৪টি"
+   ],
+   "answer": "১১টি",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-056",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "মার্কিন যুক্তরাষ্ট্রের বর্তমান পররাষ্ট্রমন্ত্রীর নাম কি?",
+   "options": [
+    "জর্জ বুশ",
+    "হিলারি ক্লিনটন",
+    "রবার্ট গেইট",
+    "কন্ডালিসা রাইস"
+   ],
+   "answer": "হিলারি ক্লিনটন",
+   "explanation": "বইয়ের উত্তর 'Note' (বই ছাপার সময়ের মন্ত্রী মাইক পম্পেও)। প্রশ্নটি সময়নির্ভর — পরীক্ষার সময় (আগস্ট ২০০৯) পররাষ্ট্রমন্ত্রী ছিলেন হিলারি ক্লিনটন (খ)।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs29-057",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "ভারতের বর্তমান প্রধানমন্ত্রীর নাম কি?",
+   "options": [
+    "সোনিয়া গান্ধী",
+    "ড. মনমোহন সিং",
+    "মমতা ব্যানার্জী",
+    "রাহুল গান্ধী"
+   ],
+   "answer": "ড. মনমোহন সিং",
+   "explanation": "বইয়ের উত্তর 'Note' (বই ছাপার সময় নরেন্দ্র মোদি)। প্রশ্নটি সময়নির্ভর — পরীক্ষার সময় (২০০৯) প্রধানমন্ত্রী ছিলেন ড. মনমোহন সিং (খ)।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs29-058",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "জাতিসংঘের সদর দপ্তর কোথায় অবস্থিত?",
+   "options": [
+    "লন্ডন",
+    "নিউইয়র্ক",
+    "প্যারিস",
+    "মস্কো"
+   ],
+   "answer": "নিউইয়র্ক",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-059",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "সার্কের সচিবালয় কোথায় অবস্থিত?",
+   "options": [
+    "দিল্লী",
+    "ইসলামাবাদ",
+    "কাঠমান্ডু",
+    "ঢাকা"
+   ],
+   "answer": "কাঠমান্ডু",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-060",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "টেকনাফ কোন নদীর তীরে অবস্থিত?",
+   "options": [
+    "পদ্মা",
+    "যমুনা",
+    "নাফ",
+    "কর্ণফুলী"
+   ],
+   "answer": "নাফ",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-061",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "হার্ডওয়্যার ও মেমরি",
+   "question": "কম্পিউটারের স্থায়ী স্মৃতিশক্তিকে কি বলে?",
+   "options": [
+    "RAM",
+    "ROM",
+    "হার্ডওয়্যার",
+    "সফটওয়্যার"
+   ],
+   "answer": "ROM",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-062",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "শক্তি ও পরিবেশ",
+   "question": "সবচেয়ে শক্তিশালী সৌরচুল্লি তৈরি করা হয়েছে কোন দেশে?",
+   "options": [
+    "যুক্তরাষ্ট্র",
+    "ভারত",
+    "জাপান",
+    "নেপাল"
+   ],
+   "answer": "যুক্তরাষ্ট্র",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-063",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "ফটোইলেকট্রিক কোষের উপর আলো পড়লে কি উৎপন্ন হয়?",
+   "options": [
+    "বিদ্যুৎ",
+    "তাপ",
+    "চুম্বক",
+    "কিছুই হয় না"
+   ],
+   "answer": "বিদ্যুৎ",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-064",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "যে সকল নিউক্লিয়াসের নিউট্রন সংখ্যা সমান কিন্তু ভর সংখ্যা সমান নয়, তাদের কি বলা হয়?",
+   "options": [
+    "আইসোটোপ",
+    "আইসোটোন",
+    "আইসোমার",
+    "আইসোবার"
+   ],
+   "answer": "আইসোটোন",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-065",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "চাঁদ দিগন্তের কাছে অনেক বড় দেখায় কেন?",
+   "options": [
+    "বায়ুমণ্ডলীয় প্রতিসরণে",
+    "আলোর বিচ্ছুরণে",
+    "অপাবর্তনে",
+    "দৃষ্টিভ্রমে"
+   ],
+   "answer": "বায়ুমণ্ডলীয় প্রতিসরণে",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-066",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "লাল আলোতে নীল রঙের বস্তু কেমন দেখায়?",
+   "options": [
+    "বেগুনী",
+    "সবুজ",
+    "হলুদ",
+    "কালো"
+   ],
+   "answer": "কালো",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-067",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "বৈদ্যুতিক বাল্বের ফিলামেন্ট কি ধাতু দিয়ে তৈরি?",
+   "options": [
+    "সংকর ধাতু",
+    "সীসা",
+    "টাংস্টেন",
+    "তামা"
+   ],
+   "answer": "টাংস্টেন",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-068",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "জারণ বিক্রিয়ায় কি ঘটে?",
+   "options": [
+    "ইলেকট্রন গ্রহণ",
+    "ইলেকট্রন আদান-প্রদান",
+    "ইলেকট্রন বর্জন",
+    "শুধু তাপ উৎপন্ন হয়"
+   ],
+   "answer": "ইলেকট্রন বর্জন",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-069",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "নিচের কোনটি ক্ষারকীয় অক্সাইড?",
+   "options": [
+    "P₄O₁₀",
+    "MgO",
+    "CO",
+    "ZnO"
+   ],
+   "answer": "MgO",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-070",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "কোন ধাতু পানি অপেক্ষা হালকা?",
+   "options": [
+    "ম্যাগনেসিয়াম",
+    "ক্যালসিয়াম",
+    "সোডিয়াম",
+    "পটাসিয়াম"
+   ],
+   "answer": "সোডিয়াম",
+   "explanation": "বইয়ের উত্তর সোডিয়াম (পটাসিয়ামও পানির চেয়ে হালকা)।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-071",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "পারমাণবিক চুল্লীতে তাপ পরিবাহক হিসেবে কোন ধাতু ব্যবহৃত হয়?",
+   "options": [
+    "সোডিয়াম",
+    "পটাসিয়াম",
+    "ম্যাগনেসিয়াম",
+    "জিংক"
+   ],
+   "answer": "সোডিয়াম",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-072",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "বিজ্ঞানী ও আবিষ্কার",
+   "question": "কোন বিজ্ঞানী রোগজীবাণু তত্ত্ব উদ্ভাবন করেন?",
+   "options": [
+    "ডারউইন",
+    "লুইপাস্তুর",
+    "প্রিস্টলী",
+    "ল্যাভয়সিয়ে"
+   ],
+   "answer": "লুইপাস্তুর",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-073",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "সুষম খাদ্যের উপাদান কয়টি?",
+   "options": [
+    "৪টি",
+    "৫টি",
+    "৬টি",
+    "৮টি"
+   ],
+   "answer": "৬টি",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-074",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "শক্তি ও পরিবেশ",
+   "question": "গ্রিন হাউজে গাছ লাগানো হয় কেন?",
+   "options": [
+    "উষ্ণতা থেকে রক্ষার জন্য",
+    "অত্যধিক ঠাণ্ডা থেকে রক্ষার জন্য",
+    "আলো থেকে রক্ষার জন্য",
+    "ঝড়-বৃষ্টি থেকে রক্ষার জন্য"
+   ],
+   "answer": "অত্যধিক ঠাণ্ডা থেকে রক্ষার জন্য",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-075",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "মহাকাশ ও প্রযুক্তি",
+   "question": "পৃথিবীর প্রথম বাণিজ্যিক যোগাযোগ কৃত্রিম উপগ্রহ কোনটি?",
+   "options": [
+    "আর্লিবার্ড হল",
+    "এস্ট্রোলার হল",
+    "ওবেরী হল",
+    "কসমস"
+   ],
+   "answer": "আর্লিবার্ড হল",
+   "explanation": "ইন্টেলসেট-১ (Early Bird), ৬ এপ্রিল ১৯৬৫।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-076",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "মহাকাশ ও প্রযুক্তি",
+   "question": "সূর্য পৃষ্ঠের উত্তাপ কত?",
+   "options": [
+    "৬০০০ ডিগ্রি সেন্টিগ্রেড",
+    "৮০০০ ডিগ্রি সেন্টিগ্রেড",
+    "১০০০০ ডিগ্রি সেন্টিগ্রেড",
+    "১২০০০ ডিগ্রি সেন্টিগ্রেড"
+   ],
+   "answer": "৬০০০ ডিগ্রি সেন্টিগ্রেড",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-077",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "সমুদ্র ও মহাসাগর",
+   "question": "জোয়ারের কত সময় পর ভাঁটার সৃষ্টি হয়?",
+   "options": [
+    "৬ ঘণ্টা ১৩ মি.",
+    "৮ ঘণ্টা",
+    "১২ ঘণ্টা",
+    "১৩ ঘণ্টা ১৫ মি."
+   ],
+   "answer": "৬ ঘণ্টা ১৩ মি.",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-078",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "কোনটি বায়ুর উপাদান নয়?",
+   "options": [
+    "নাইট্রোজেন",
+    "হাইড্রোজেন",
+    "কার্বন",
+    "ফসফরাস"
+   ],
+   "answer": "ফসফরাস",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-079",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "অ্যালিউমিনিয়াম সালফেটকে চলতি বাংলায় কি বলে?",
+   "options": [
+    "চুন",
+    "সেভিং সোপ",
+    "ফিটকিরি",
+    "কস্টিক সোডা"
+   ],
+   "answer": "ফিটকিরি",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-080",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "কোন কোন স্থানে সলিড ফিনাইল ব্যবহার করা হয়?",
+   "options": [
+    "পায়খানা, প্রস্রাবখানায়",
+    "গোসলখানায়",
+    "পুকুরে",
+    "নালায়"
+   ],
+   "answer": "পায়খানা, প্রস্রাবখানায়",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-081",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "১০ থেকে ৬০ পর্যন্ত যে সকল মৌলিক সংখ্যার একক স্থানীয় অংক ৯ তাদের সমষ্টি কত?",
+   "options": [
+    "১৪৬",
+    "৯৯",
+    "১০৫",
+    "১০৭"
+   ],
+   "answer": "১০৭",
+   "explanation": "১৯ + ২৯ + ৫৯ = ১০৭।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-082",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "৪০ সংখ্যাটি a হতে ১১ কম। গাণিতিক আকারে প্রকাশ করলে কি হবে?",
+   "options": [
+    "a + ১১ = ৪০",
+    "a + ৪০ = ১১",
+    "a = ৪০ + ১১",
+    "a = ৪০ + ১"
+   ],
+   "answer": "a = ৪০ + ১১",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-083",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "পাঁচ অঙ্কের ক্ষুদ্রতম সংখ্যা ও চার অঙ্কের বৃহত্তম সংখ্যার অন্তর কত?",
+   "options": [
+    "৯",
+    "১০",
+    "১",
+    "−১"
+   ],
+   "answer": "১",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-084",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "দশমিক ভগ্নাংশ",
+   "question": "১.১, .০১, ও .০০১১-এর সমষ্টি কত?",
+   "options": [
+    "০.০১১১১",
+    "১.১১১১",
+    "১১.১১০১",
+    "১.১০১১১"
+   ],
+   "answer": "১.১১১১",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-085",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ভগ্নাংশ",
+   "question": "১.১৬-এর সাধারণ ভগ্নাংশ কোনটি?",
+   "options": [
+    "১ ১/৬",
+    "১ ৮/৪৫",
+    "১ ১৬/৯৯",
+    "১ ৪/২৫"
+   ],
+   "answer": "১ ৪/২৫",
+   "explanation": "১৬/১০০ = ৪/২৫।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-086",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ভগ্নাংশ",
+   "question": "৪টি ১ টাকার নোট ও ৮টি ২ টাকার নোট একত্রে ৮টি ৫ টাকার নোটের কত অংশ?",
+   "options": [
+    "১/৪",
+    "১/২",
+    "১/৮",
+    "১/১৬"
+   ],
+   "answer": "১/২",
+   "explanation": "২০/৪০ = ১/২।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-087",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "পরপর তিনটি সংখ্যার গুণফল ১২০ হলে তাদের যোগফল হবে—",
+   "options": [
+    "৯",
+    "১২",
+    "১৪",
+    "১৫"
+   ],
+   "answer": "১৫",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-088",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "Which of the following integers has the most divisors?",
+   "options": [
+    "88",
+    "91",
+    "95",
+    "99"
+   ],
+   "answer": "88",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-089",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "Successive discount of 20% and 15% are equal to a single discount of—",
+   "options": [
+    "30%",
+    "32%",
+    "34%",
+    "35%"
+   ],
+   "answer": "32%",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-090",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "দিক নির্ণয়",
+   "question": "City B is 5 miles east of city A. City C is 10 miles southeast of city B. Which of the following is the closest to the distance from city A to City C?",
+   "options": [
+    "11 miles",
+    "12 miles",
+    "13 miles",
+    "14 miles"
+   ],
+   "answer": "14 miles",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-091",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'আবদুল্লাহ' উপন্যাসের রচয়িতা কে?",
+   "options": [
+    "মোহাম্মদ নজীবর রহমান",
+    "কাজী ইমদাদুল হক",
+    "শেখ ফজলুল করিম",
+    "মমতাজ উদ্দিন আহম্মেদ"
+   ],
+   "answer": "কাজী ইমদাদুল হক",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-092",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "বঙ্কিমচন্দ্রের প্রথম উপন্যাসের নাম—",
+   "options": [
+    "দুর্গেশনন্দিনী",
+    "কপালকুণ্ডলা",
+    "কৃষ্ণকান্তের উইল",
+    "রজনী"
+   ],
+   "answer": "দুর্গেশনন্দিনী",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-093",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "দক্ষিণ তালপট্টি কোন নদীর মোহনায় অবস্থিত?",
+   "options": [
+    "নাফ",
+    "তেতুলিয়া",
+    "আড়িয়াল খাঁ",
+    "হাড়িয়াভাঙ্গা"
+   ],
+   "answer": "হাড়িয়াভাঙ্গা",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-094",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "খাদ্য ও কৃষি সংস্থার প্রধান কার্যালয় কোথায় অবস্থিত?",
+   "options": [
+    "নিউইয়র্কে",
+    "রোমে",
+    "জেনেভায়",
+    "অটোয়ায়"
+   ],
+   "answer": "রোমে",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-095",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মধ্যযুগের বাংলা",
+   "question": "গৌড়ের সোনা মসজিদ কার আমলে নির্মিত হয়?",
+   "options": [
+    "ফখরুদ্দিন মোবারক শাহ",
+    "হোসেন শাহ",
+    "শায়েস্তা খাঁ",
+    "ঈশা খাঁ"
+   ],
+   "answer": "হোসেন শাহ",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-096",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "ডেভিস কাপ কোন খেলায় দেয়া হয়?",
+   "options": [
+    "ব্যাডমিন্টন",
+    "লন টেনিস",
+    "টেবিল টেনিস",
+    "ক্রিকেট"
+   ],
+   "answer": "লন টেনিস",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-097",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "পৃথিবীতে সবচেয়ে বেশি ধাতু কোনটি?",
+   "options": [
+    "লোহা",
+    "সিলিকন",
+    "পারদ",
+    "তামা"
+   ],
+   "answer": "লোহা",
+   "explanation": "অপশনের মধ্যে লোহা (মোট প্রাচুর্যে অ্যালুমিনিয়াম প্রথম)।",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-098",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "বিজ্ঞানী ও আবিষ্কার",
+   "question": "অন্ধদের জন্য লিখনরীতির উদ্ভাবন করেন—",
+   "options": [
+    "ব্রেইল",
+    "কপার্নিকাস",
+    "ডেভিটবোর",
+    "টমাস আলভা এডিসন"
+   ],
+   "answer": "ব্রেইল",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-099",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "পারমাণবিক চুল্লীতে কোন মৌল জ্বালানি হিসাবে ব্যবহৃত হয়?",
+   "options": [
+    "পেট্রোলিয়াম",
+    "ইউরেনিয়াম-২৩৫",
+    "অক্সিজেন",
+    "হাইড্রোজেন"
+   ],
+   "answer": "ইউরেনিয়াম-২৩৫",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs29-100",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "বৈদ্যুতিক হিটার ও ইস্ত্রিতে কোন ধাতুর তার ব্যবহার করা হয়?",
+   "options": [
+    "তামা",
+    "নাইক্রোম",
+    "টাংস্টেন",
+    "প্লাটিনাম"
+   ],
+   "answer": "নাইক্রোম",
+   "explanation": "",
+   "source": "২৯তম বিসিএস",
+   "bcs": 29,
+   "answerSource": "২৯তম বিসিএস প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  }
+ ]
+}
