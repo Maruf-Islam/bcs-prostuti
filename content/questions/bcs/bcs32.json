@@ -1,0 +1,1806 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "bcs32",
+ "questions": [
+  {
+   "id": "bcs32-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমার্থক শব্দ",
+   "question": "'বৃক্ষ' শব্দের সমার্থক শব্দ কোনটি?",
+   "options": [
+    "কলাপী",
+    "নীরধি",
+    "বিটপী",
+    "অবনি"
+   ],
+   "answer": "বিটপী",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "'Subconscious' শব্দটির বাংলা পারিভাষিক শব্দ হলো—",
+   "options": [
+    "অর্ধচেতন",
+    "অবচেতন",
+    "চেতনাহীন",
+    "চেতনাপ্রবাহ"
+   ],
+   "answer": "অবচেতন",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের উৎস",
+   "question": "কোনটি ইংরেজি শব্দ?",
+   "options": [
+    "ম্যাজেন্টা",
+    "পিস্তল",
+    "আলমারি",
+    "কমা"
+   ],
+   "answer": "কমা",
+   "explanation": "ম্যাজেন্টা ইতালীয়, পিস্তল ও আলমারি পর্তুগিজ।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: অন্ধকার যুগ",
+   "question": "'শূন্যপুরাণ' রচনা করেছেন—",
+   "options": [
+    "রামাই পণ্ডিত",
+    "শ্রীকর নন্দী",
+    "বিজয় গুপ্ত",
+    "লোচন দাস"
+   ],
+   "answer": "রামাই পণ্ডিত",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "উপসর্গ",
+   "question": "কোন শব্দ গঠনে বাংলা উপসর্গ ব্যবহৃত হয়েছে?",
+   "options": [
+    "পরাকাষ্ঠা",
+    "অভিব্যক্তি",
+    "পরিশ্রান্ত",
+    "অনাবৃষ্টি"
+   ],
+   "answer": "অনাবৃষ্টি",
+   "explanation": "বাংলা উপসর্গ 'অনা'।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'পালামৌ' ভ্রমণকাহিনীটি কার রচনা?",
+   "options": [
+    "শরৎচন্দ্র চট্টোপাধ্যায়",
+    "সুনীল গঙ্গোপাধ্যায়",
+    "সঞ্জীবচন্দ্র চট্টোপাধ্যায়",
+    "তারাশঙ্কর বন্দ্যোপাধ্যায়"
+   ],
+   "answer": "সঞ্জীবচন্দ্র চট্টোপাধ্যায়",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমাস",
+   "question": "'আলোছায়া' পদটি কোন সমাসের অন্তর্গত?",
+   "options": [
+    "দ্বন্দ্ব সমাস",
+    "অব্যয়ীভাব সমাস",
+    "তৎপুরুষ সমাস",
+    "কর্মধারয় সমাস"
+   ],
+   "answer": "দ্বন্দ্ব সমাস",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের প্রকারভেদ",
+   "question": "কোনটি সাধিত শব্দ নয়?",
+   "options": [
+    "পানসা",
+    "ফুলেল",
+    "গোলাপ",
+    "হাতল"
+   ],
+   "answer": "গোলাপ",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'দিবারাত্রির কাব্য' কার লেখা উপন্যাস?",
+   "options": [
+    "তারাশঙ্কর বন্দ্যোপাধ্যায়",
+    "শ্রীকুমার বন্দ্যোপাধ্যায়",
+    "ঈশানচন্দ্র বন্দ্যোপাধ্যায়",
+    "মানিক বন্দ্যোপাধ্যায়"
+   ],
+   "answer": "মানিক বন্দ্যোপাধ্যায়",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-010",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: কাজী নজরুল ইসলাম",
+   "question": "কাজী নজরুল ইসলাম রচিত গল্প কোনটি?",
+   "options": [
+    "পদ্মরাগ",
+    "পদ্মগোখরা",
+    "পদ্মাপুরাণ",
+    "পদ্মাবতী"
+   ],
+   "answer": "পদ্মগোখরা",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-011",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'আনোয়ারা' গ্রন্থটি কার রচনা?",
+   "options": [
+    "কাজী এমদাদুল হক",
+    "মীর মশাররফ হোসেন",
+    "মোহাম্মদ নজিবর রহমান",
+    "ইসমাইল হোসেন সিরাজী"
+   ],
+   "answer": "মোহাম্মদ নজিবর রহমান",
+   "explanation": "১৯১৪।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-012",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: ছদ্মনাম ও উপাধি",
+   "question": "'বীরবল' ছদ্মনামে কে লিখতেন?",
+   "options": [
+    "রবীন্দ্রনাথ ঠাকুর",
+    "মুনীর চৌধুরী",
+    "সমরেশ বসু",
+    "প্রমথ চৌধুরী"
+   ],
+   "answer": "প্রমথ চৌধুরী",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-013",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "কোনটি শুদ্ধ বানান?",
+   "options": [
+    "আকাংখা",
+    "আকাঙ্ক্ষা",
+    "আকাঙ্খা",
+    "আকাংক্ষা"
+   ],
+   "answer": "আকাঙ্ক্ষা",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-014",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমার্থক শব্দ",
+   "question": "কোনটি 'বাতাস' শব্দের সমার্থক নয়?",
+   "options": [
+    "পাবক",
+    "মারুত",
+    "পবন",
+    "অনিল"
+   ],
+   "answer": "পাবক",
+   "explanation": "পাবক = অগ্নি।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-015",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "ভাষার ক্ষুদ্রতম একক কোনটি?",
+   "options": [
+    "বর্ণ",
+    "শব্দ",
+    "অক্ষর",
+    "ধ্বনি"
+   ],
+   "answer": "ধ্বনি",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-016",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাক্য",
+   "question": "'মা ছিল না বলে কেউ তার চুল বেঁধে দেয়নি।' এটি একটি—",
+   "options": [
+    "জটিল বাক্য",
+    "যৌগিক বাক্য",
+    "সরল বাক্য",
+    "মিশ্র বাক্য"
+   ],
+   "answer": "সরল বাক্য",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-017",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাগধারা",
+   "question": "'গাছপাথর' বাগধারাটির অর্থ—",
+   "options": [
+    "ভূমিকা করা",
+    "হিসাব-নিকাশ",
+    "অসম্ভব বস্তু",
+    "বাড়াবাড়ি করা"
+   ],
+   "answer": "হিসাব-নিকাশ",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-018",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'তুমি অধম, তাই বলিয়া আমি উত্তম হইব না কেন?' এই প্রবাদটির রচয়িতা কে?",
+   "options": [
+    "মীর মশাররফ হোসেন",
+    "রোকেয়া সাখাওয়াত হোসেন",
+    "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+    "রবীন্দ্রনাথ ঠাকুর"
+   ],
+   "answer": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+   "explanation": "'কপালকুণ্ডলা'।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-019",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "ভাষা আন্দোলন বিষয়ক উপন্যাস কোনটি?",
+   "options": [
+    "আরেক ফাল্গুন",
+    "জীবন ঘষে আগুন",
+    "নন্দিত নরকে",
+    "পিঙ্গল আকাশ"
+   ],
+   "answer": "আরেক ফাল্গুন",
+   "explanation": "জহির রায়হান (১৯৬৯)।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-020",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "মুক্তিযুদ্ধনির্ভর রচনা কোনটি?",
+   "options": [
+    "এইসব দিন রাত্রি",
+    "নূরলদীনের সারা জীবন",
+    "একাত্তরের দিনগুলি",
+    "সৎ মানুষের খোঁজে"
+   ],
+   "answer": "একাত্তরের দিনগুলি",
+   "explanation": "জাহানারা ইমাম।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-021",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Choose the correct synonym for — 'Extempore'",
+   "options": [
+    "Planned",
+    "Improvise",
+    "Impromtu",
+    "Immediate"
+   ],
+   "answer": "Impromtu",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-022",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Choose the correct synonym for — 'Menacing'.",
+   "options": [
+    "Encouraging",
+    "Alarming",
+    "Promising",
+    "Auspicious"
+   ],
+   "answer": "Alarming",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-023",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "Choose the correct antonym for — 'Oblige'.",
+   "options": [
+    "Bind",
+    "Require",
+    "Bother",
+    "Censure"
+   ],
+   "answer": "Bother",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-024",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "Choose the correct antonym for — 'Cynical'.",
+   "options": [
+    "Pessimistic",
+    "Gullible",
+    "Equivocal",
+    "Liberal"
+   ],
+   "answer": "Gullible",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-025",
+   "subject": "English Language & Literature",
+   "topic": "Degree",
+   "question": "Select the alternative which best expresses the meaning of the given sentence : \"We were no more surprised than Rahman.\"",
+   "options": [
+    "We were less surprised than Rahman.",
+    "We were all surprised.",
+    "Rahman was less surprised than us.",
+    "We were as surprised as Rahman."
+   ],
+   "answer": "We were as surprised as Rahman.",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-026",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Select the alternative which best expresses the meaning of the given sentence : \"Not once has our neighbour invited us into his house.\"",
+   "options": [
+    "Our neighbour has invited us into his house not once but many times.",
+    "Our neighbour has never invited us into his house.",
+    "Occasionally our neighbour has invited us into his house.",
+    "Our neighbour has not always invited us into his house."
+   ],
+   "answer": "Our neighbour has never invited us into his house.",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-027",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "Choose a suitable word/phrase to fill in the blanks : Travellers — their reservation well in advance if they want to visit the St. Martins island.",
+   "options": [
+    "had better to get",
+    "had to better get",
+    "had better get",
+    "had better got"
+   ],
+   "answer": "had better get",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-028",
+   "subject": "English Language & Literature",
+   "topic": "Clause",
+   "question": "Choose a suitable word/phrase to fill in the blanks : After food has been dried or canned — for later consumption.",
+   "options": [
+    "it should be stored",
+    "that it should be stored",
+    "should be stored",
+    "which should be stored"
+   ],
+   "answer": "it should be stored",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-029",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "Choose the word/phrase that best retains the meaning of the underlined phrase : Despite being a brilliant scientist, he does not seem to <u>get his ideas across</u>.",
+   "options": [
+    "make his ideas understood",
+    "get his ideas down pat",
+    "summarise his ideas",
+    "put together his ideas"
+   ],
+   "answer": "make his ideas understood",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-030",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Choose the word that best retains the meaning of the underlined word : What may be considered <u>courteous</u> in one culture may be arrogant in another.",
+   "options": [
+    "flimsy",
+    "coarse",
+    "gracious",
+    "friendly"
+   ],
+   "answer": "gracious",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-031",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Identify the incorrect word/phrase : <u>Every</u> man or woman <u>should</u> vote <u>for</u> the candidate of <u>their</u> choice.",
+   "options": [
+    "Every",
+    "should",
+    "for",
+    "their"
+   ],
+   "answer": "their",
+   "explanation": "Every + singular noun ⇒ his/her।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-032",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Identify the incorrect word/phrase : A doctor may be able <u>to diagnose</u> a problem <u>perfect</u>, but he may not able to find a drug <u>to which</u> the patient <u>will respond</u>.",
+   "options": [
+    "to diagnose",
+    "perfect",
+    "to which",
+    "will respond"
+   ],
+   "answer": "perfect",
+   "explanation": "perfect → perfectly (adverb)।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-033",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Identify the incorrect word/phrase : According to experts a good way <u>to</u> <u>improve</u> listening skills is <u>by</u> <u>watch</u> television, specially news and documentaries.",
+   "options": [
+    "to",
+    "improve",
+    "by",
+    "watch"
+   ],
+   "answer": "watch",
+   "explanation": "by + gerund: watching।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-034",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "অ্যানালজি",
+   "question": "Choose the pair of words that expresses a relationship similar to that of the given pair : Words : writer",
+   "options": [
+    "Laws : policeman",
+    "Butter : baker",
+    "Chalk : black board",
+    "Joy : emotion"
+   ],
+   "answer": "Butter : baker",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-035",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "অ্যানালজি",
+   "question": "Choose the pair of words that expresses a relationship similar to that of the given pair : Patron : support",
+   "options": [
+    "spouse : divorce",
+    "Artist : imitation",
+    "Counselor : advice",
+    "Restaurant : customer"
+   ],
+   "answer": "Counselor : advice",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-036",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "অ্যানালজি",
+   "question": "Choose the pair of words that expresses a relationship similar to that of the given pair : Heart : human",
+   "options": [
+    "Wall : brick",
+    "Hand : child",
+    "Kitchen : house",
+    "Engine : car"
+   ],
+   "answer": "Engine : car",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-037",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "Choose the meaning of the given expression : \"No news is good news\"",
+   "options": [
+    "It is likely that we expect bad news.",
+    "It is likely to have bad news.",
+    "It is likely that nothing bad has happened.",
+    "It is unlikely that nothing bad has happpend."
+   ],
+   "answer": "It is likely that nothing bad has happened.",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-038",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "Choose the meaning of the given expression : A bird in hand is worth two in the bush.",
+   "options": [
+    "Take what you have got readily available rather than expecting better in the future.",
+    "The seen is better than the unseen.",
+    "Promises are better than actuals.",
+    "It is no good beating about the bush."
+   ],
+   "answer": "Take what you have got readily available rather than expecting better in the future.",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-039",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "The sentence 'Who would have thought Shylock was so unkind' expresses —",
+   "options": [
+    "hyperbole",
+    "interrogation",
+    "command",
+    "wonder"
+   ],
+   "answer": "wonder",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-040",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "To 'raise ones brows' indicate—",
+   "options": [
+    "annoyance",
+    "disapproval",
+    "indifference",
+    "surprise"
+   ],
+   "answer": "surprise",
+   "explanation": "বইয়ের উত্তর 'খ, ঘ' — raise one's brows দিয়ে disapproval ও surprise দুটোই বোঝায়; দুটি অপশন সঠিক। 'surprise' বসানো হয়েছে, প্রয়োজনে সম্পাদনা করুন।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs32-041",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "প্রথম বাংলাদেশী এভারেস্ট বিজয়ী মুসা ইব্রাহীম কোন সালে মাউন্ট এভারেস্ট শৃঙ্গে আরোহণ করেন?",
+   "options": [
+    "২০০৮",
+    "২০১১",
+    "২০০৯",
+    "২০১০"
+   ],
+   "answer": "২০১০",
+   "explanation": "২৩ মে ২০১০।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-042",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশ ও প্রতিবেশী",
+   "question": "তামাবিল সীমান্তের সাথে ভারতের কোন শহরটি অবস্থিত?",
+   "options": [
+    "করিমগঞ্জ",
+    "খোয়াই",
+    "পেট্রাপল",
+    "ডাউকি"
+   ],
+   "answer": "ডাউকি",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-043",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "BTRC-এর ইংরেজি পূর্ণরূপ কোনটি?",
+   "options": [
+    "Bangladesh Telephone Regulatory Commission",
+    "Bangladesh Telecommunication Regulatory Commission",
+    "Bangladesh Telecom Regulatory Commission",
+    "Bangladesh Telephone and Telegraph Regulatory Commission"
+   ],
+   "answer": "Bangladesh Telecommunication Regulatory Commission",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-044",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "যোগাযোগ ও অবকাঠামো",
+   "question": "বাংলাদেশ রেলওয়ের সর্ববৃহৎ কারখানা কোথায়?",
+   "options": [
+    "চট্টগ্রাম",
+    "পাকশি",
+    "সৈয়দপুর",
+    "আখাউড়া"
+   ],
+   "answer": "সৈয়দপুর",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-045",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "বাংলাদেশের White gold কোনটি?",
+   "options": [
+    "ইলিশ",
+    "পাট",
+    "রূপা",
+    "চিংড়ি"
+   ],
+   "answer": "চিংড়ি",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-046",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সীমানা ও ভৌগোলিক অবস্থান",
+   "question": "বাংলাদেশের কোন জেলাটি বাংলাদেশ-ভারত সীমান্তের মধ্যে নয়?",
+   "options": [
+    "পঞ্চগড়",
+    "সাতক্ষীরা",
+    "হবিগঞ্জ",
+    "কক্সবাজার"
+   ],
+   "answer": "কক্সবাজার",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-047",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "'সোনালিকা' ও 'আকবর' বাংলাদেশের কৃষি ক্ষেত্রে কিসের নাম?",
+   "options": [
+    "উন্নত কৃষি যন্ত্রপাতির নাম",
+    "উন্নত জাতের ধানের নাম",
+    "দুটি কৃষি বিষয়ক বেসরকারি সংস্থার নাম",
+    "উন্নত জাতের গমের নাম"
+   ],
+   "answer": "উন্নত জাতের গমের নাম",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-048",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "'আলোকিত মানুষ চাই'— এটি কোন প্রতিষ্ঠানের শ্লোগান?",
+   "options": [
+    "জাতীয় গ্রন্থ কেন্দ্র",
+    "বিশ্বসাহিত্য কেন্দ্র",
+    "সুশাসনের জন্য নাগরিক",
+    "পাবলিক লাইব্রেরী"
+   ],
+   "answer": "বিশ্বসাহিত্য কেন্দ্র",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-049",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "জাতীয় দিবস ও প্রতীক",
+   "question": "বাংলাদেশের জাতীয় পতাকার দৈর্ঘ্য-প্রস্থের অনুপাত কোনটি?",
+   "options": [
+    "৮ : ৫",
+    "১০ : ৬",
+    "১১ : ৮",
+    "১১ : ৭"
+   ],
+   "answer": "১০ : ৬",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-050",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "কোন জেলায় চা-বাগান বেশি?",
+   "options": [
+    "সিলেট",
+    "হবিগঞ্জ",
+    "মৌলভীবাজার",
+    "বান্দরবান"
+   ],
+   "answer": "মৌলভীবাজার",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-051",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "জনসংখ্যার ভিত্তিতে বৃহত্তর মুসলিম রাষ্ট্র কোনটি?",
+   "options": [
+    "পাকিস্তান",
+    "সৌদি আরব",
+    "মিশর",
+    "ইন্দোনেশিয়া"
+   ],
+   "answer": "ইন্দোনেশিয়া",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-052",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "রেডক্রসের সদর দপ্তর কোথায় অবস্থিত?",
+   "options": [
+    "প্যারিস",
+    "লন্ডন",
+    "নিউইয়র্ক",
+    "জেনেভা"
+   ],
+   "answer": "জেনেভা",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-053",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "'জুলিয়াস সীজার' কেন বিখ্যাত?",
+   "options": [
+    "রোমান সম্রাট হিসেবে",
+    "বর্ণবাদ বিরোধী হিসেবে",
+    "ব্রিটেনের রাজা হিসেবে",
+    "আমেরিকার প্রেসিডেন্ট হিসেবে"
+   ],
+   "answer": "রোমান সম্রাট হিসেবে",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-054",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "পূর্ব তিমুরের রাজধানী কোথায়?",
+   "options": [
+    "লাসা",
+    "পোর্টো নোভো",
+    "দিলি",
+    "তিয়েন আন মেন"
+   ],
+   "answer": "দিলি",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-055",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পুরস্কার ও সম্মাননা",
+   "question": "নোবেল পুরস্কার বিজয়ী 'তাওয়াক্কুল কারমান' কোন দেশের নাগরিক?",
+   "options": [
+    "ইরান",
+    "ইন্দোনেশিয়া",
+    "তুরস্ক",
+    "ইয়েমেন"
+   ],
+   "answer": "ইয়েমেন",
+   "explanation": "শান্তিতে নোবেল ২০১১।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-056",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "সাম্প্রতিক বিষয়াবলি",
+   "question": "আমেরিকার চালকবিহীন গোয়েন্দা বিমান 'টিলথ ড্রোন'টি কি?",
+   "options": [
+    "বোমারু বিমান চালিত",
+    "মিগ চালিত",
+    "হেলিকপ্টার চালিত",
+    "শক্তিশালী রকেট চালিত"
+   ],
+   "answer": "বোমারু বিমান চালিত",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-057",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "প্রণালী ও খাল",
+   "question": "আটলান্টিক ও প্রশান্ত মহাসাগরকে যুক্ত করেছে কোনটি?",
+   "options": [
+    "সুয়েজ খাল",
+    "মিসিসিপি",
+    "ভলগা",
+    "পানামা খাল"
+   ],
+   "answer": "পানামা খাল",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-058",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "'গ্রিনল্যান্ড'-এর মালিকানা কোন দেশের?",
+   "options": [
+    "সুইডেন",
+    "নেদারল্যান্ডস্‌",
+    "ডেনমার্ক",
+    "ইংল্যান্ড"
+   ],
+   "answer": "ডেনমার্ক",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-059",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "'গ্রেট হল' কোথায় অবস্থিত?",
+   "options": [
+    "ব্রিটেন",
+    "যুক্তরাষ্ট্র",
+    "চীন",
+    "রাশিয়া"
+   ],
+   "answer": "চীন",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-060",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "'তাস' কোন দেশের সংবাদ সংস্থা?",
+   "options": [
+    "রাশিয়া",
+    "চীন",
+    "ভারত",
+    "পাকিস্তান"
+   ],
+   "answer": "রাশিয়া",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-061",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "মডেম-এর মধ্যে যা থাকে তা হলো—",
+   "options": [
+    "একটি মডুলেটর",
+    "একটি মডুলেটর ও একটি ডিমডুলেটর",
+    "একটি কোডেক",
+    "একটি এনকোডার"
+   ],
+   "answer": "একটি মডুলেটর ও একটি ডিমডুলেটর",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-062",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "ডায়োড সবচেয়ে বেশি ব্যবহৃত হয়—",
+   "options": [
+    "ক্যাপাসিটর হিসেবে",
+    "ট্রান্সফরমার হিসেবে",
+    "রেজিস্টর হিসেবে",
+    "রেক্টিফায়ার হিসেবে"
+   ],
+   "answer": "রেক্টিফায়ার হিসেবে",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-063",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "বাসা বাড়িতে সরবরাহকৃত বিদ্যুতের ফ্রিকোয়েন্সি হলো—",
+   "options": [
+    "৫০ হার্জ",
+    "২২০ হার্জ",
+    "২০০ হার্জ",
+    "১০০ হার্জ"
+   ],
+   "answer": "৫০ হার্জ",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-064",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "কৃষি",
+   "question": "বাংলাদেশের কৃষিতে 'দোয়েল'—",
+   "options": [
+    "জাতীয় পাখির নাম",
+    "কৃষি সংস্থার নাম",
+    "উন্নত জাতের গমের নাম",
+    "কৃষি যন্ত্রের নাম"
+   ],
+   "answer": "উন্নত জাতের গমের নাম",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-065",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "মৌমাছির চাষ হলো—",
+   "options": [
+    "এপিকালচার",
+    "সেরিকালচার",
+    "পিসিকালচার",
+    "হর্টিকালচার"
+   ],
+   "answer": "এপিকালচার",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-066",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "দুধে থাকে—",
+   "options": [
+    "সাইট্রিক এসিড",
+    "ল্যাকটিক এসিড",
+    "নাইট্রিক এসিড",
+    "এসিটিক এসিড"
+   ],
+   "answer": "ল্যাকটিক এসিড",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-067",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "কোনটি জৈব অম্ল?",
+   "options": [
+    "নাইট্রিক এসিড",
+    "হাইড্রোক্লোরিক এসিড",
+    "এসিটিক এসিড",
+    "সালফিউরিক এসিড"
+   ],
+   "answer": "এসিটিক এসিড",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-068",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "কম্পিউটার নিরাপত্তা",
+   "question": "কম্পিউটার ভাইরাস কি?",
+   "options": [
+    "একটি ক্ষতিকারক জীবাণু",
+    "একটি ক্ষতিকারক সার্কিট",
+    "একটি ক্ষতিকারক চৌম্বক ফ্লাক্স",
+    "একটি ক্ষতিকারক প্রোগ্রাম"
+   ],
+   "answer": "একটি ক্ষতিকারক প্রোগ্রাম",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-069",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "কোনটি তারবিহীন দ্রুতগতির ইন্টারনেট সংযোগের জন্য উপযোগী?",
+   "options": [
+    "ওয়াইম্যাক্স",
+    "সি-মস",
+    "ব্লু-টুথ",
+    "ব্রডব্যান্ড"
+   ],
+   "answer": "ওয়াইম্যাক্স",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-070",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "এন্টিবায়োটিকের কাজ—",
+   "options": [
+    "রোগ প্রতিরোধের ক্ষমতা বৃদ্ধি করা",
+    "জীবাণু ধ্বংস করা",
+    "ভাইরাস ধ্বংস করা",
+    "দ্রুত রোগ নিরাময় করা"
+   ],
+   "answer": "জীবাণু ধ্বংস করা",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-071",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "মাশরুম এক ধরনের—",
+   "options": [
+    "অপুষ্পক উদ্ভিদ",
+    "পরজীবী উদ্ভিদ",
+    "ফাঙ্গাস",
+    "অর্কিড"
+   ],
+   "answer": "ফাঙ্গাস",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-072",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "অপটিক্যাল ফাইবারে আলোর কোন ঘটনাটি ঘটে?",
+   "options": [
+    "প্রতিসরণ",
+    "বিচ্ছুরণ",
+    "অপবর্তন",
+    "অভ্যন্তরীণ প্রতিফলন"
+   ],
+   "answer": "অভ্যন্তরীণ প্রতিফলন",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-073",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "যকৃতের রোগ কোনটি?",
+   "options": [
+    "জন্ডিস",
+    "টাইফয়েড",
+    "হাম",
+    "কলেরা"
+   ],
+   "answer": "জন্ডিস",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-074",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "বায়ুপ্রবাহ ও জলবায়ু",
+   "question": "যে বায়ু সর্বদাই উচ্চচাপ অঞ্চল থেকে নিম্নচাপ অঞ্চলের দিকে প্রবাহিত হয় তা হলো—",
+   "options": [
+    "অয়ন বায়ু",
+    "নিয়ত বায়ু",
+    "প্রত্যয়ন বায়ু",
+    "মৌসুমী বায়ু"
+   ],
+   "answer": "নিয়ত বায়ু",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-075",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "পিতলের উপাদান হলো—",
+   "options": [
+    "তামা ও টিন",
+    "তামা ও নিকেল",
+    "তামা ও সিসা",
+    "তামা ও দস্তা"
+   ],
+   "answer": "তামা ও দস্তা",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-076",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "বৈদ্যুতিক মিটারে এক ইউনিট বিদ্যুৎ খরচ বলতে বুঝায়—",
+   "options": [
+    "এক কিলোওয়াট-ঘণ্টা",
+    "এক ওয়াট-ঘণ্টা",
+    "এক কিলোওয়াট",
+    "এক ওয়াট"
+   ],
+   "answer": "এক কিলোওয়াট-ঘণ্টা",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-077",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "পারস্পরিক আবেশকে ব্যবহার করা হয় কোনটিতে?",
+   "options": [
+    "ডায়োড",
+    "ট্রান্সফরমার",
+    "ট্রানজিস্টার",
+    "অ্যামপ্লিফায়ার"
+   ],
+   "answer": "ট্রান্সফরমার",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-078",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "বিজ্ঞানী ও আবিষ্কার",
+   "question": "উদ্ভিদের বৃদ্ধি নির্ণায়ক যন্ত্র—",
+   "options": [
+    "ওডোমিটার",
+    "ক্রনমিটার",
+    "ট্যাকোমিটার",
+    "ক্রেসকোগ্রাফ"
+   ],
+   "answer": "ক্রেসকোগ্রাফ",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-079",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "স্বর্ণের খাদ বের করতে ব্যবহার করা হয়—",
+   "options": [
+    "সালফিউরিক এসিড",
+    "নাইট্রিক এসিড",
+    "সাইট্রিক এসিড",
+    "কার্বোলিক এসিড"
+   ],
+   "answer": "নাইট্রিক এসিড",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-080",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "অক্ষাংশ, দ্রাঘিমা ও সময়",
+   "question": "ভূপৃষ্ঠের সৌরদীপ্ত ও অন্ধকারাচ্ছন্ন অংশের সংযোগস্থলকে বলে—",
+   "options": [
+    "উষা",
+    "গোধূলি",
+    "গুরুবৃত্ত",
+    "ছায়াবৃত্ত"
+   ],
+   "answer": "ছায়াবৃত্ত",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-081",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "x এবং y উভয়ই বিজোড় সংখ্যা হলে কোনটি জোড় সংখ্যা হবে?",
+   "options": [
+    "x + y + 1",
+    "xy",
+    "xy + 2",
+    "x + y"
+   ],
+   "answer": "x + y",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-082",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বৃত্ত",
+   "question": "৭ সে.মি. ব্যাসার্ধ বিশিষ্ট বৃত্তের অন্তর্লিখিত বর্গক্ষেত্রের ক্ষেত্রফল কত?",
+   "options": [
+    "৯৮ ব. সে. মি.",
+    "৪৯ ব. সে. মি.",
+    "১৯৬ ব. সে. মি.",
+    "১৪৬ ব. সে. মি."
+   ],
+   "answer": "৯৮ ব. সে. মি.",
+   "explanation": "কর্ণ = ব্যাস = ১৪ ⇒ ক্ষেত্রফল = ১৪²/২ = ৯৮।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-083",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ত্রিভুজ ও কোণ",
+   "question": "কোনো ত্রিভুজের তিনটি বাহুকে বর্ধিত করলে উৎপন্ন বহিঃস্থকোণ তিনটির সমষ্টি কত?",
+   "options": [
+    "১৮০°",
+    "১৫০°",
+    "২৭০°",
+    "৩৬০°"
+   ],
+   "answer": "৩৬০°",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-084",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "সংখ্যা ধারা",
+   "question": "১, ৩, ৬, ১০, ১৫, ২১ .......... ধারাটির দশম পদ কত?",
+   "options": [
+    "৪৫",
+    "৫৫",
+    "৬২",
+    "৬৫"
+   ],
+   "answer": "৫৫",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-085",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বাস্তব সংখ্যা",
+   "question": "√2/(√6 + 2) = কত?",
+   "options": [
+    "√3 + √2",
+    "3 − √2",
+    "√3 − √2",
+    "√3 + 2"
+   ],
+   "answer": "√3 − √2",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-086",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "x² − 8x − 8y + 16 + y² এর সাথে কত যোগ করলে যোগফল একটি পূর্ণ বর্গ হবে?",
+   "options": [
+    "4xy",
+    "2xy",
+    "6xy",
+    "8xy"
+   ],
+   "answer": "2xy",
+   "explanation": "(x + y − 4)² = x² + y² + 16 + 2xy − 8x − 8y।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-087",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লাভ-ক্ষতি",
+   "question": "টাকায় ৩টি করে লেবু কিনে টাকায় ২টি করে বিক্রি করলে শতকরা কত লাভ হবে?",
+   "options": [
+    "৫০%",
+    "২০%",
+    "৩০%",
+    "৩৩%"
+   ],
+   "answer": "৫০%",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-088",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বৃত্ত",
+   "question": "বৃত্তের ব্যাস তিনগুণ বৃদ্ধি পেলে ক্ষেত্রফল কতগুণ বৃদ্ধি পাবে?",
+   "options": [
+    "৩ গুণ",
+    "৯ গুণ",
+    "১২ গুণ",
+    "১৬ গুণ"
+   ],
+   "answer": "৯ গুণ",
+   "explanation": "বইয়ের ব্যাখ্যা: নতুন ব্যাস ৩d ধরে ক্ষেত্রফল ৯ গুণ।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-089",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সময় ও দূরত্ব",
+   "question": "একটি গাড়ির চাকা প্রতি মিনিটে ৯০ বার ঘোরে। ১ সেকেন্ডে চাকাটি কত ডিগ্রি ঘুরবে?",
+   "options": [
+    "১৮০°",
+    "২৭০°",
+    "৩৬০°",
+    "৫৪০°"
+   ],
+   "answer": "৫৪০°",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-090",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বহুভুজ",
+   "question": "ABCD চতুর্ভুজে AB ∥ CD, AC = BD এবং ∠A = 90° হলে সঠিক চতুর্ভুজ কোনটি?",
+   "options": [
+    "সামান্তরিক",
+    "রম্বস",
+    "ট্রাপিজিয়াম",
+    "আয়তক্ষেত্র"
+   ],
+   "answer": "আয়তক্ষেত্র",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-091",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ভগ্নাংশ",
+   "question": "কোন ভগ্নাংশটি ক্ষুদ্রতম?",
+   "options": [
+    "৫/৬",
+    "১২/১৫",
+    "১১/১৪",
+    "১৭/২১"
+   ],
+   "answer": "১১/১৪",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-092",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "পরপর তিনটি সংখ্যার গুণফল ১২০ হলে তাদের যোগফল কত?",
+   "options": [
+    "৯",
+    "১২",
+    "১৪",
+    "১৫"
+   ],
+   "answer": "১৫",
+   "explanation": "৪ × ৫ × ৬ = ১২০।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-093",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "দশমিক ভগ্নাংশ",
+   "question": "০.৪৭̇ কে সাধারণ ভগ্নাংশে পরিণত করলে কত হবে?",
+   "options": [
+    "৪৭/৯০",
+    "৪৩/৯০",
+    "৪৩/৯৯",
+    "৪৭/৯৯"
+   ],
+   "answer": "৪৩/৯০",
+   "explanation": "(৪৭ − ৪)/৯০ = ৪৩/৯০।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-094",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বহুপদী ও উৎপাদক",
+   "question": "x² − y² + 2y − 1-এর একটি উৎপাদক—",
+   "options": [
+    "x + y + 1",
+    "x − y",
+    "x + y − 1",
+    "x − y − 1"
+   ],
+   "answer": "x + y − 1",
+   "explanation": "x² − (y − 1)² = (x + y − 1)(x − y + 1)।",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-095",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লগারিদম",
+   "question": "log₂8 = কত?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "answer": "3",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-096",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ল.সা.গু ও গ.সা.গু",
+   "question": "x³ + x²y, x²y + xy² এর ল. সা. গু কোনটি?",
+   "options": [
+    "xy",
+    "x + y",
+    "xy(x + y)",
+    "x²y(x + y)"
+   ],
+   "answer": "x²y(x + y)",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-097",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ক্ষেত্রফল",
+   "question": "একটি আয়তাকার ঘরের দৈর্ঘ্য প্রস্থ অপেক্ষা ৪ মিটার বেশি। ঘরটির পরিসীমা ৩২ মিটার হলে ঘরটির দৈর্ঘ্য কত?",
+   "options": [
+    "৬ মিটার",
+    "১০ মিটার",
+    "১৮ মিটার",
+    "১২ মিটার"
+   ],
+   "answer": "১০ মিটার",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-098",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ক্ষেত্রফল",
+   "question": "একটি সমবাহু ত্রিভুজের বাহুর প্রত্যেকটির দৈর্ঘ্য 2 মিটার বাড়ালে এর ক্ষেত্রফল 3√3 বর্গমিটার বেড়ে যায়। সমবাহু ত্রিভুজের বাহুর দৈর্ঘ্য কত?",
+   "options": [
+    "1 মিটার",
+    "2 মিটার",
+    "3 মিটার",
+    "4 মিটার"
+   ],
+   "answer": "2 মিটার",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-099",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "x − 1/x = 7 হলে x³ − (1/x)³ এর মান কত?",
+   "options": [
+    "334",
+    "154",
+    "364",
+    "512"
+   ],
+   "answer": "364",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs32-100",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সেট",
+   "question": "সেট A = {x ∈ N : x² > 8, x³ < 30} হলে x এর সঠিক মান কোনটি?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3",
+   "explanation": "",
+   "source": "৩২তম বিসিএস (বিশেষ)",
+   "bcs": 32,
+   "answerSource": "৩২তম বিসিএস (বিশেষ) প্রশ্ন ও সমাধান (Professor's Job Solution)",
+   "confidence": "high"
+  }
+ ]
+}
