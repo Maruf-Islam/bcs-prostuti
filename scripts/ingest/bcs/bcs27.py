@@ -31,4 +31,20 @@ Q = [
  (19, BN, MOD, "'জীবনে জ্যাঠামি ও সাহিত্যে ন্যাকামি' সহ্য করতে পারতেন না—", ["বঙ্কিমচন্দ্র", "সৈয়দ মুজতবা আলী", "প্রমথ চৌধুরী", "প্রমথনাথ বিশী"], "গ", ""),
  (20, BN, "পদ প্রকরণ", "'এ মাটি সোনার বাড়া'—এ উদ্ধৃতিতে 'সোনা' কোন অর্থে ব্যবহার করা হয়েছে?", ["বিশেষণের অতিশায়ন", "রূপবাচক বিশেষণ", "উপাদান বাচক বিশেষণ", "বিধেয় বিশেষণ"], "ক", ""),
 ]
-# RESUME: Q21 onward — next page to read: 199
+Q += [
+ (21, E, "Conditional Sentence", "What would have happened if—?", ["The bridge is broken", "The bridge would break", "The bridge had broken", "The bridge had been broken"], "গ", ""),
+ (22, E, "Idioms & Phrases", "Explain the meaning of 'Bring to pass'.", ["Cause to destroy", "Cause to happen", "Cause to carry out", "Cause to convince"], "খ", ""),
+ (23, E, "Appropriate Prepositions", "Which of the following sentences is the correct one?", ["Paper is made of wood", "Paper is made from wood", "Paper is made by wood", "Paper is made on wood"], "খ", ""),
+ (24, E, "Synonym", "The word <u>bounty</u> is closest in meaning to", ["generosity", "familiar", "dividing line", "sympathy"], "ক", ""),
+ (25, E, "Voice Change", "Give the correct passive form of 'My teacher embodies all the good qualities'.", ["All the good qualities are embodied by my teacher.", "All the good qualities are embodied in my teacher.", "All the good qualities are embodied to my teacher.", "All the good qualities are embodied on my teacher."], "খ", ""),
+ (26, E, "Narration", "Choose the correct indirect speech— She asked me, 'Are you happy in your new job?'", ["She asked me if I was happy in my new job", "She asked me if I have been happy in my new job", "She asked me whether I am happy in my new job", "She asked me if I had been happy in my new job"], "ক", ""),
+ (27, E, "Vocabulary", "The meaning of the word 'obese' is —", ["very fat", "ugly", "tardy", "obnoxious"], "ক", ""),
+ (28, E, "Substitution", "A person who writes about his own life writes—", ["a diary", "a biography", "an autobiography", "a chronicle"], "গ", ""),
+ (29, E, "WH Question", "Which of the following sentences is correct?", ["Why have you done this?", "Why you had done this?", "Why you have done this?", "Why did you done this?"], "ক", ""),
+ (30, E, "Appropriate Prepositions", "What will be the correct preposition to complete the sentence? 'I am not good— translation'", ["in", "about", "with", "at"], "ঘ", ""),
+ (31, E, "Interchange of Parts of Speech", "Which is the noun of the word 'beautiful'", ["Beauty", "Beautify", "Beauteous", "Beautifully"], "ক", ""),
+ (32, E, "Appropriate Prepositions", "Fill in the blank with appropriate perposition. 'Hurry up! we have to go — five minutes.'", ["in", "on", "by", "for"], "গ", ""),
+ (33, E, "Structural Sentences (Simple-Complex-Compound)", "Identify the imperative sentence.", ["I shall go to college", "Matin is singing a song", "Stand up", "It has been raining since morning"], "গ", ""),
+ (34, E, "Vocabulary", "Fill in the gap with the suitable word : To stay healthy, we must plan to have a balanced—", ["diet", "food", "drink", "environment"], "ক", ""),
+]
+# RESUME: Q35 onward — next page to read: 201
