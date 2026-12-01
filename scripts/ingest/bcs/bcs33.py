@@ -37,4 +37,30 @@ Q = [
  (24, E, "Group Verbs", "'Pass away' means—", ["disappear", "die", "erase", "fall"], "খ", ""),
  (25, E, "Synonym", "Pick the word that is synonymous with 'authoritarian'.", ["autocratic", "senior", "elderly", "potential"], "ক", ""),
 ]
-# RESUME: Q26 onward — next page to read: 139
+LOW[41] = (B, "বাংলাদেশের সংবিধান", "বাংলাদেশের সংবিধানে এখন পর্যন্ত কতটি সংশোধনী আনা হয়েছে?", ["১৭", "১৫", "২০", "১৯"], "খ", "",
+           "বইয়ের উত্তর 'Note': বর্তমানে ১৭টি (সপ্তদশ সংশোধনী ৮ জুলাই ২০১৮); পরীক্ষার সময় (জুন ২০১২) ছিল ১৫টি — 'খ' বসানো হয়েছে। প্রশ্নটি সময়নির্ভর, যাচাই করুন।")
+Q += [
+ (26, E, "Vocabulary", "The word 'permissive' implies —", ["humble", "law-abiding", "liberal", "submissive"], "গ", ""),
+ (27, E, "Pronoun", "Pick the correct part to fill in the gap of the following sentence : Each of the sons followed — father's trade.", ["their", "her", "whose", "his"], "ঘ", ""),
+ (28, E, "Subject-Verb Agreement", "'Subject-Verb Agreement' refers to —", ["person only", "number, person and gender", "number and person", "number only"], "গ", ""),
+ (29, E, "Sentence Correction", "The only error in the sentence \"One of the recommendation made by the committee was accepted by the authorities\" is —", ["recommendation", "was", "accepted by", "committee"], "ক", "", "One of the-এর পর plural noun: recommendations।"),
+ (30, E, "Articles", "'The French' refers to —", ["the French people", "the French language", "the French manners", "the French society"], "ক", ""),
+ (31, E, "Vocabulary", "If a person cannot stop taking drugs, he or she is —", ["attached to them", "committed to them", "addicted to them", "devoted to them"], "গ", ""),
+ (32, E, "Vocabulary", "The word 'officialese' means —", ["plural number of official", "language used in offices", "plural number of office", "vague expressions"], "খ", ""),
+ (33, E, "Vocabulary", "The verb 'succumb' means —", ["achieve", "submit", "win", "conquer"], "খ", ""),
+ (34, E, "Right Form of Verb", "Fill in the blank with the appropriate part :— We look forward — a response from you.", ["to receiving", "to receive", "in receiving", "for receiving"], "ক", ""),
+ (35, E, EL, "If a part of a speech or writing breaks the theme, it is called—", ["pomposity", "digression", "exaggeration", "anti-climax"], "খ", ""),
+ (36, E, "Idioms & Phrases", "The expression 'take into account' means —", ["count numbers", "consider", "think seriously", "asses"], "খ", ""),
+ (37, E, "Translations", "Choose the best translation of 'কর্তৃপক্ষ তাকে তিরস্কার করলো' from the alternatives below—", ["The authorities criticised him.", "The authorities took him to book.", "The authorities gave reins to him.", "The authorities took him to task."], "ঘ", ""),
+ (38, E, "Vocabulary", "\"Such claim needs to be tested empirically\" suggest that—", ["The test should be based on assumption.", "The test should be based on idea.", "The test should be based on experience.", "The test should be based on calculation."], "গ", ""),
+ (39, E, "Idioms & Phrases", "The idiom \"put up with\" means —", ["stay together", "tolerate", "keep trust", "protect"], "খ", ""),
+ (40, E, "Sentence Correction", "In many ways, riding a bicycle is similar to —", ["driving a car", "when one drives a car", "the driving of a car", "when we drive a car"], "ক", "", "বইয়ের উত্তর-কী 'ক'; ব্যাখ্যা: riding-এর সাথে মিল রেখে driving।"),
+ (42, B, "ভূপ্রকৃতি ও নদনদী", "পূর্বাশা দ্বীপের অপর নাম কি?", ["নিঝুম দ্বীপ", "সন্দ্বীপ", "দক্ষিণ তালপট্টি", "কুতুবদিয়া"], "গ", ""),
+ (43, B, "মুক্তিযুদ্ধ", "মুজিবনগর কোন জেলায় অবস্থিত?", ["যশোর", "কুষ্টিয়া", "মেহেরপুর", "চুয়াডাঙ্গা"], "গ", ""),
+ (44, B, "পর্যটন", "বাংলাদেশের সেন্টমার্টিন দ্বীপ কোন জেলায়?", ["ভোলা", "নোয়াখালী", "চট্টগ্রাম", "কক্সবাজার"], "ঘ", ""),
+ (45, B, "বাংলাদেশের অর্থনীতি", "বাংলাদেশের সর্বাধিক বৈদেশিক মুদ্রা অর্জনকারী বিষয় কি?", ["প্রবাসী শ্রমিক", "পাট", "রেডিমেড গার্মেন্টস", "চামড়া"], "গ", ""),
+ (46, B, "সংস্কৃতি ও ঐতিহ্য", "'শালবন বিহার' কোথায়?", ["গাজীপুর", "মধুপুর", "রাজবাড়ী", "কুমিল্লার ময়নামতি পাহাড়ের পাশে"], "ঘ", ""),
+ (47, B, "সংস্কৃতি ও ঐতিহ্য", "'সাবাস বাংলাদেশ' ভাস্কর্যটি কোথায় অবস্থিত?", ["টিএসসি মোড়ে", "ঢাকা বিশ্ববিদ্যালয়ে", "রেসকোর্স ময়দানে", "রাজশাহী বিশ্ববিদ্যালয়ে"], "ঘ", "", "স্থপতি নিতুন কুণ্ডু।"),
+ (48, B, "খেলাধুলা", "এশিয়া কাপ ক্রিকেট, ২০১২ কোন স্টেডিয়ামে অনুষ্ঠিত হয়?", ["বঙ্গবন্ধু জাতীয় স্টেডিয়াম", "শেরে বাংলা জাতীয় স্টেডিয়াম", "বাংলাদেশ আর্মি স্টেডিয়াম", "রাজশাহী স্টেডিয়াম"], "খ", ""),
+]
+# RESUME: Q49 onward — next page to read: 141
