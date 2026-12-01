@@ -29,4 +29,21 @@ Q = [
  (17, BN, MOD, "বাংলাদেশের ভাষা আন্দোলনভিত্তিক উপন্যাস কোনটি?", ["অগ্নিসাক্ষী", "চিলেকোঠার সেপাই", "আরেক ফাল্গুন", "অনেক সূর্যের আশা"], "গ", ""),
  (18, BN, MOD, "মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি?", ["শঙ্খনীল কারাগার", "কাঁটাতারে প্রজাপতি", "জাহান্নাম হইতে বিদায়", "আর্তনাদ"], "গ", "", "শওকত ওসমান (১৯৭১)।"),
 ]
-# RESUME: Q19 onward — next page to read: 187
+LOW[32] = (E, "Phrases", "We were waiting <u>for the bus</u>. The underlined part is —", ["a noun phrase", "an infinitive phrase", "a prepositional phrase", "a verb phrase"], "গ", "",
+           "বইয়ের উত্তর 'ক' (noun phrase); কিন্তু 'for the bus' = preposition + noun phrase, অর্থাৎ prepositional phrase (গ) — প্রচলিত উত্তর 'গ' বসানো হয়েছে। যাচাই করুন।")
+Q += [
+ (19, BN, MOD, "শওকত ওসমান কোন উপন্যাসের জন্য আদমজী পুরস্কার লাভ করেন?", ["বনী আদম", "জননী", "চৌরসন্ধি", "ক্রীতদাসের হাসি"], "ঘ", ""),
+ (20, BN, "শব্দের অর্থ", "'উপরোধ' শব্দের অর্থ কি?", ["প্রতিরোধ", "উপস্থাপন", "অনুরোধ", "উপযোগী"], "গ", ""),
+ (21, E, "Degree", "Dhaka is becoming one of the — cities in Asia.", ["more busy", "busy", "busiest", "most busiest"], "গ", ""),
+ (22, E, "Tense", "He had written the book before he —", ["retired", "had retired", "has retired", "will be retired"], "ক", ""),
+ (23, E, "Appropriate Prepositions", "Rizvi requested Rini — telephone to attend the meeting.", ["over", "through", "with", "by"], "ক", ""),
+ (24, E, "Vocabulary", "The word 'precedence' means—", ["example", "priority", "elderly", "case"], "খ", ""),
+ (25, E, "Right Form of Verb", "The prices of rice are —", ["raising", "risen", "rising", "raised"], "গ", ""),
+ (26, E, "Group Verbs", "'To get along with' means—", ["to adjust", "to accompany", "to interest", "to walk"], "ক", ""),
+ (27, E, EL, "'If winter comes, can spring be far behind?' These lines were written by—", ["Keats", "Frost", "Eliot", "Shelley"], "ঘ", "", "'Ode to the West Wind'।"),
+ (28, E, "Interchange of Parts of Speech", "The verb of the word 'short' is —", ["enshort", "shorten", "shorted", "shorting"], "খ", ""),
+ (29, MN, "অ্যানালজি", "'Light' is to 'dark' as 'cold' is to—", ["hot", "heat", "cool", "winter"], "ক", ""),
+ (30, E, "Appropriate Prepositions", "Many prefer donating money — distributing clothes.", ["than", "but", "to", "without"], "গ", ""),
+ (31, E, "Appropriate Prepositions", "Julia has been ill — three months.", ["since", "about", "in", "for"], "ঘ", ""),
+]
+# RESUME: Q33 onward — next page to read: 189
