@@ -1,0 +1,766 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "pb05_gtcl_am_2021",
+ "questions": [
+  {
+   "id": "pb05_gtcl_am_2021-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "লিঙ্গ",
+   "question": "নিচের কোন শব্দটির কোনো লিঙ্গান্তর হয় না?",
+   "options": [
+    "ঢাকী",
+    "সেবিকা",
+    "মালী",
+    "সুন্দর",
+    "কোনোটিই নয়"
+   ],
+   "answer": "ঢাকী",
+   "explanation": "কিছু শব্দ নিত্য পুরুষবাচক — স্ত্রীবাচক রূপ নেই: ঢাকী, কবিরাজ, কৃতদার, অকৃতদার। অন্যদিকে সেবক – সেবিকা, মালী – মালিনী, সুন্দর – সুন্দরী।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 42",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের অর্থ",
+   "question": "'পাঞ্জেরি' শব্দের অর্থ কী?",
+   "options": [
+    "সমুদ্র",
+    "অন্ধকার",
+    "আলোকবর্তিকা",
+    "পথিক",
+    "ভাগ্য"
+   ],
+   "answer": "আলোকবর্তিকা",
+   "explanation": "পাঞ্জেরি = আলোকবর্তিকা, জাতির পথপ্রদর্শক (জাহাজের দিকনির্দেশক)। ফররুখ আহমদের বিখ্যাত কবিতা 'পাঞ্জেরি'।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 42",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "দ্বিরুক্ত শব্দ",
+   "question": "'শিশুটি মা মা বলে কাঁদছে' — এখানে 'মা মা' দ্বিরুক্তিটি কোন অর্থে ব্যবহৃত হয়েছে?",
+   "options": [
+    "স্বল্পকাল স্থায়ী",
+    "আগ্রহ",
+    "আধিক্য",
+    "তীব্রতা",
+    "কোনোটিই নয়"
+   ],
+   "answer": "আগ্রহ",
+   "explanation": "দ্বিরুক্ত শব্দ নানা অর্থে: আগ্রহ – ও দাদা দাদা বলে কাঁদছে; আধিক্য – রাশি রাশি ধন; সামান্য – জ্বর জ্বর বোধ; ধারাবাহিকতা – দিন দিন রোগা; ক্রিয়াবিশেষণ – ধীরে ধীরে যায়; অনুরূপ কিছু – সঙ্গী সাথী।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 42",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "এককথায় প্রকাশ",
+   "question": "এক কথায় প্রকাশ করুন: 'সম্মুখে অগ্রসর হয়ে অভ্যর্থনা'।",
+   "options": [
+    "সংবর্ধনা",
+    "অভিনন্দন",
+    "সম্মাননা",
+    "প্রত্যুদ্গমন",
+    "কোনোটিই নয়"
+   ],
+   "answer": "প্রত্যুদ্গমন",
+   "explanation": "সম্মুখে অগ্রসর হয়ে অভ্যর্থনা – প্রত্যুদ্গমন। আরও: যে রমণীর অসূয়া নাই – অনসূয়া; যেখানে মাছি পর্যন্ত নাই – নির্মক্ষিক; অগ্র-পশ্চাৎ না ভেবে কাজ করে যে – অবিমৃশ্যকারী; পুনঃপুন রোদন করছে যে – রোরুদ্যমান; পরের অন্নে জীবন ধারণ করে যে – পরান্নজীবী; পরের উন্নতিতে কাতর – পরশ্রীকাতর; ঘর্ষণ বা পেষণজাত গন্ধ – পরিমল।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 42",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা ভাষা ও ব্যাকরণ পরিচিতি",
+   "question": "রাজা রামমোহন রায় প্রণীত বাংলা ব্যাকরণের নাম কী?",
+   "options": [
+    "মাগধীয় ব্যাকরণ",
+    "বাংলা ব্যাকরণ",
+    "গৌড়ীয় ব্যাকরণ",
+    "ভাষা ব্যাকরণ",
+    "কোনোটিই নয়"
+   ],
+   "answer": "গৌড়ীয় ব্যাকরণ",
+   "explanation": "গৌড়ীয় ব্যাকরণ – রাজা রামমোহন রায়; ব্যাকরণ কৌমুদী – ঈশ্বরচন্দ্র বিদ্যাসাগর; ব্যাকরণ মঞ্জরী – ড. মুহম্মদ এনামুল হক; ভাষা প্রকাশ বাঙ্গালা ব্যাকরণ – ড. সুনীতিকুমার চট্টোপাধ্যায়; বাঙ্গালা ব্যাকরণ – ড. মুহম্মদ শহীদুল্লাহ। রামমোহনের অন্য গদ্য: বেদান্তগ্রন্থ, বেদান্তসার, পথ্য প্রদান।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 42",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: রবীন্দ্রনাথ ঠাকুর",
+   "question": "'কিন্তু মঙ্গল আলোকে আমার শুভ উৎসব উজ্জ্বল হইয়া উঠিল।' — উদ্ধৃতাংশটি রবি ঠাকুরের কোন গল্প থেকে নেওয়া হয়েছে?",
+   "options": [
+    "কাবুলিওয়ালা",
+    "পোস্টমাস্টার",
+    "জন্মভূমি",
+    "হৈমন্তী",
+    "কোনোটিই নয়"
+   ],
+   "answer": "কাবুলিওয়ালা",
+   "explanation": "রবীন্দ্রনাথের সামাজিক ছোটগল্প 'কাবুলিওয়ালা' — চরিত্র রহমত ও মিনি; শেষ বাক্যের এই বিখ্যাত উক্তি।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 42",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'উদ্ভট উটের পিঠে চলেছে স্বদেশ'-এর রচয়িতা কে?",
+   "options": [
+    "আল মাহমুদ",
+    "আবুল হাসান",
+    "শামসুর রাহমান",
+    "শহীদ কাদরী",
+    "কোনোটিই নয়"
+   ],
+   "answer": "শামসুর রাহমান",
+   "explanation": "নাগরিক কবি শামসুর রাহমান (১৯২৯–২০০৬; ছদ্মনাম মজলুম আদিব)। কাব্য: প্রথম গান দ্বিতীয় মৃত্যুর আগে, রৌদ্র করোটিতে, বিধ্বস্ত নীলিমা, নিরালোকে দিব্যরথ, নিজ বাসভূমে, বন্দী শিবির থেকে, উদ্ভট উটের পিঠে চলেছে স্বদেশ, বুক তার বাংলাদেশের হৃদয়, দুঃসময়ের মুখোমুখি।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 43",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাগধারা",
+   "question": "'অরণ্যে রোদন' না বলে 'বনে ক্রন্দন' বললে বাক্যটি কী হারাবে?",
+   "options": [
+    "আকাঙ্ক্ষা",
+    "আসক্তি",
+    "যোগ্যতা",
+    "উদ্দেশ্য",
+    "কোনোটিই নয়"
+   ],
+   "answer": "যোগ্যতা",
+   "explanation": "বাগধারা ভাষার ঐতিহ্য; সঠিক রূপে না বললে শব্দ তার যোগ্যতা হারায়। 'অরণ্যে রোদন' (নিষ্ফল আবেদন)-এর স্থলে 'বনে ক্রন্দন' বললে বাক্যটি যোগ্যতা হারায়।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 43",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বিপরীতার্থক শব্দ",
+   "question": "'অনুরক্ত'-এর বিপরীত শব্দ কোনটি?",
+   "options": [
+    "উক্ত",
+    "বিরক্ত",
+    "ত্যক্ত",
+    "উপরের সবগুলো",
+    "কোনোটিই নয়"
+   ],
+   "answer": "বিরক্ত",
+   "explanation": "অনুরক্ত – বিরক্ত। আরও: খুচরা – পাইকারি, গৌণ – মুখ্য, গুরু – লঘু/শিষ্য, কৃশ – স্থূল, প্রাচ্য – প্রতীচ্য, পাপ – পুণ্য, প্রাচীন – অর্বাচীন/নবীন, প্রতিযোগী – সহযোগী, নিন্দিত – প্রশংসিত।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 43",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-010",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাগধারা",
+   "question": "বাগধারার অর্থ নির্ণয় করুন: 'চক্ষুদান করা'।",
+   "options": [
+    "উপকার করা",
+    "চুরি করা",
+    "ক্ষতি করা",
+    "দান করা",
+    "কোনোটিই নয়"
+   ],
+   "answer": "চুরি করা",
+   "explanation": "চক্ষুদান করা = চুরি করা। আরও: কাঁচা পয়সা = নগদ উপার্জন, কূপমণ্ডূক = ঘরকুনো, কান পাতলা = বিশ্বাসপ্রবণ, গোঁফ খেজুরে = নিতান্ত অলস, ছা-পোষা = অত্যন্ত গরিব, তামার বিষ = অর্থের কুপ্রভাব, বালির বাঁধ = অস্থায়ী বস্তু, শাপে বর = অনিষ্টে ইষ্ট লাভ, হরিহর আত্মা = অন্তরঙ্গ বন্ধুত্ব, কচুবনের কালাচাঁদ = অপদার্থ।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 43",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-011",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Fill in the blanks with the appropriate pair of words: The losing team made a ____ but ____ effort to catch up with its opponent.",
+   "options": [
+    "vivid … fervent",
+    "virulent … furtive",
+    "valiant … futile",
+    "valorous … fruitful",
+    "vigorous … fetid"
+   ],
+   "answer": "valiant … futile",
+   "explanation": "মাঝে but থাকায় দুটি শব্দ বিপরীত ভাবের হবে: valiant (সাহসী) কিন্তু futile (ব্যর্থ) — পরাজিত দল সাহসী কিন্তু ব্যর্থ চেষ্টা করেছিল। Vivid = স্পষ্ট, fervent = উৎসাহী, virulent = তীব্র, furtive = চুপিচুপি, valorous = বীর, fruitful = ফলপ্রসূ, vigorous = তেজী, fetid = দুর্গন্ধযুক্ত।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 43",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-012",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Fill in the blanks with the appropriate pair of words: The regulations ____ that the manufacturers have to be ____ with the safety standards.",
+   "options": [
+    "stipulate … compliant",
+    "postulate … copious",
+    "speculate … conversant",
+    "capitulate … aligned",
+    "prescribe … cogent"
+   ],
+   "answer": "stipulate … compliant",
+   "explanation": "Stipulate = শর্তারোপ করা/চুক্তিতে বলা, compliant = মেনে চলা — নিয়মে বলা আছে প্রস্তুতকারকদের নিরাপত্তা মান মানতে হবে। Postulate = মেনে নেওয়া, copious = প্রচুর, speculate = অনুমান করা, conversant = পরিচিত, capitulate = আত্মসমর্পণ করা, cogent = অকাট্য।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 44",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-013",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Fill in the blanks with the appropriate pair of words: We still follow the ____ of keeping the school closed in ____ of the death anniversary of the founder.",
+   "options": [
+    "habit … reverence",
+    "culture … honor",
+    "ordinance … celebration",
+    "practice … adherence",
+    "tradition … observance"
+   ],
+   "answer": "culture … honor",
+   "explanation": "বইয়ের উত্তর B: culture (সংস্কৃতি) ও honor (সম্মান) — প্রতিষ্ঠাতার মৃত্যুবার্ষিকীতে স্কুল বন্ধ রাখার প্রথা। — সন্দেহ: 'follow the tradition of … in observance of the death anniversary' সবচেয়ে প্রচলিত — E বেশি মানানসই; 'in culture of' অস্বাভাবিক। যাচাই করুন।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 44",
+   "confidence": "low"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-014",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Fill in the blanks with the appropriate pair of words: The instrument must be ____ and used according to the manufacturer's ____.",
+   "options": [
+    "calibrated … instructions",
+    "celebrated … manual",
+    "codified … dictation",
+    "coded … stratagem",
+    "computed … advice"
+   ],
+   "answer": "codified … dictation",
+   "explanation": "বইয়ের উত্তর C: codified (বিধিবদ্ধ) ও dictation (নির্দেশ)। — সন্দেহ: যন্ত্র 'calibrated (মাপ ঠিক করা) and used according to the manufacturer's instructions' — A-ই স্বাভাবিক সঠিক উত্তর; বইয়ের C সন্দেহজনক।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 44",
+   "confidence": "low"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-015",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Fill in the blanks with the appropriate pair of words: She ____ on the information at ____ before concluding.",
+   "options": [
+    "pondered … long",
+    "deliberated … length",
+    "abstracted … depth",
+    "delved … height",
+    "dived … large"
+   ],
+   "answer": "deliberated … length",
+   "explanation": "Deliberate on = বিবেচনা/আলোচনা করা; at length = দীর্ঘ সময় ধরে — উপসংহারের আগে তিনি তথ্যগুলো নিয়ে দীর্ঘক্ষণ ভাবলেন।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 44",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-016",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Choose the grammatically correct replacement of the underlined part: <u>Arguably one of the worse crises in living memory</u>, the present pandemic has claimed lives across the world.",
+   "options": [
+    "Arguably one of the worse crises in living memory.",
+    "Arguably one of the worse crises in living memories.",
+    "By being arguably one of the worse crises in living memory.",
+    "Arguably one of the worst crises in living memory.",
+    "Arguably in one of the worse crises in living memory."
+   ],
+   "answer": "Arguably one of the worst crises in living memory.",
+   "explanation": "'One of the'-এর পর superlative degree বসে; bad-এর comparative worse, superlative worst — তাই one of the worst crises।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 44",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-017",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Choose the grammatically correct replacement of the underlined part: Unable to reach a conclusion, <u>the negotiation between the two parties kept getting elongated.</u>",
+   "options": [
+    "the negotiation between the two parties kept getting elongated.",
+    "the negotiation among the two parties kept getting elongated.",
+    "the two parties kept elongating the negotiation.",
+    "there was a lengthy negotiation between the two parties.",
+    "the negotiating of the two parties kept getting elongated."
+   ],
+   "answer": "the two parties kept elongating the negotiation.",
+   "explanation": "'Unable to reach a conclusion' (dangling modifier) কে সিদ্ধান্তে পৌঁছাতে পারেনি তা বোঝায় — দুই পক্ষ, আলোচনা নয়। তাই modifier-এর ঠিক পরে subject 'the two parties' বসাতে হবে।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 44",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-018",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Choose the grammatically correct replacement of the underlined part: One view of the economy contends that a large drop in oil prices should eventually lead to <u>lowering interest rates, as well as lowering fears about inflation,</u> a rally in stocks and bonds, and a weakening of the dollar.",
+   "options": [
+    "lowering interest rates, as well as lowering fears about inflation,",
+    "a lowering of interest rates and of fears about inflation,",
+    "a lowering of interest rates, along with fears about inflation,",
+    "interest rates being lowered, along with fears about inflation",
+    "interest rates and fears about inflation being lowered, with"
+   ],
+   "answer": "a lowering of interest rates and of fears about inflation,",
+   "explanation": "তালিকার অন্য অংশগুলো noun phrase (a rally in stocks…, a weakening of the dollar) — parallel structure রাখতে 'a lowering of interest rates and of fears about inflation'।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 45",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-019",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Choose the grammatically correct replacement of the underlined part: <u>Presumed to be genetic or partially genetic in origin, about five in every 200 children are born with a severe disorder.</u>",
+   "options": [
+    "Presumed to be genetic or partially genetic in origin, about five in every 200 children are born with a severe disorder.",
+    "Born with a severe disorder presumed to be genetic or partially genetic in origin, are about five in every 200 children.",
+    "About five in every 200 children are born with a severe disorder presumed to be genetic or partially genetic in origin.",
+    "About five in every 200 children, presumed to be genetic or partially genetic in origin, are born with a severe disorder.",
+    "Severe disorders that are presumed to be genetic or partially genetic in origin are found in about five in every 200 children who are born."
+   ],
+   "answer": "About five in every 200 children are born with a severe disorder presumed to be genetic or partially genetic in origin.",
+   "explanation": "মূল বাক্যে modifier ভুল জায়গায় — মনে হয় শিশুরাই 'genetic in origin'। C-তে 'presumed to be genetic…' সরাসরি 'a severe disorder'-এর post-modifier — সঠিক।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 45",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-020",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Choose the grammatically correct replacement of the underlined part: Teratomas are unusual forms of cancer <u>because they are composed of tissues such as tooth and bone</u> not normally found in the organ in which the tumour appears.",
+   "options": [
+    "because they are composed of tissues such as tooth and bone.",
+    "because they are composed of tissues like tooth and bone that are",
+    "because they are composed of tissues, like tooth and bone, tissues",
+    "in that their composition, tissues such as tooth and bone, is",
+    "in that they are composed of tissues such as tooth and bone, tissues"
+   ],
+   "answer": "in that they are composed of tissues such as tooth and bone, tissues",
+   "explanation": "বইয়ের উত্তর E: 'in that they are composed of tissues such as tooth and bone, tissues not normally found in the organ…' — 'in that' কারণ ব্যাখ্যা করে এবং পুনরাবৃত্ত 'tissues' পরের বর্ণনাকে স্পষ্টভাবে যুক্ত করে।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 45",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-021",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ক্ষেত্রফল",
+   "question": "ABCD is a rectangle. If its length is decreased by 5 meter and the width is increased by 3 meter, the area decreases by 9 square meter. If its length is increased by 3 meter and the width is increased by 2 meter, the area increases by 67 square meter. What is the width of ABCD?",
+   "options": [
+    "9 meter",
+    "17 meter",
+    "18 meter",
+    "22 meter",
+    "None of these"
+   ],
+   "answer": "9 meter",
+   "explanation": "দৈর্ঘ্য x, প্রস্থ y: (x − 5)(y + 3) = xy − 9 ⇒ 3x − 5y = 6; (x + 3)(y + 2) = xy + 67 ⇒ 2x + 3y = 61। সমাধানে y = 9 মিটার (x = 17)।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 45",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-022",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সময় ও কাজ",
+   "question": "A, B and C working individually can complete a task in 30 days, 15 days and 10 days respectively. If A starts working alone and B and C help A on every 2nd and 3rd day respectively, how long will it take the task to be completed?",
+   "options": [
+    "15 days",
+    "14 days",
+    "12 days",
+    "10 days",
+    "None of these"
+   ],
+   "answer": "None of these",
+   "explanation": "প্রথম ৬ দিনে A করে 6/30, B (৩ দিন) 3/15, C (২ দিন) 2/10 = মোট 3/5; বাকি 2/5। পরের ৩ দিনে 1/30 + (1/30 + 1/15) + (1/30 + 1/10) = 4/15; বাকি 2/15। পরের ২ দিনে 1/30 + (1/30 + 1/15) = 2/15। মোট 6 + 3 + 2 = 11 দিন — অপশনে নেই, তাই None of these।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 46",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-023",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সময় ও দূরত্ব",
+   "question": "Jamil can run 1 km in 4 minutes. He has a car that has a top speed of 75 km/hour. Jamil's speed is what percentage of his car's top speed?",
+   "options": [
+    "10%",
+    "20%",
+    "25%",
+    "30%",
+    "None of these"
+   ],
+   "answer": "20%",
+   "explanation": "জামিলের বেগ = 1 km ÷ (4/60) ঘণ্টা = 15 km/hr। শতকরা = 15/75 × 100 = 20%।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 46",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-024",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সুদকষা",
+   "question": "A certain amount of money earning simple interest becomes 7/5th of the initial amount in 4 years. What is the interest rate?",
+   "options": [
+    "4%",
+    "6%",
+    "8%",
+    "10%",
+    "None of these"
+   ],
+   "answer": "10%",
+   "explanation": "আসল x হলে সুদ = 7x/5 − x = 2x/5। হার = (2x/5 × 100)/(x × 4) = 10%।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 46",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-025",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "দ্বিঘাত সমীকরণ ও রাশি",
+   "question": "For which value of P will the square root of 4x² − Px + 9 be an integer?",
+   "options": [
+    "20",
+    "9",
+    "12",
+    "16",
+    "None of these"
+   ],
+   "answer": "12",
+   "explanation": "রাশিটি পূর্ণবর্গ হতে হলে নিশ্চায়ক b² − 4ac = 0: P² − 4 × 4 × 9 = 0 ⇒ P² = 144 ⇒ P = 12 (তখন 4x² − 12x + 9 = (2x − 3)²)।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 47",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-026",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "গড়",
+   "question": "A batter scored 87 runs in her 17th innings, which increased her career average by 3 runs. What is her average runs after the 17th innings?",
+   "options": [
+    "39",
+    "35",
+    "42",
+    "40",
+    "None of these"
+   ],
+   "answer": "39",
+   "explanation": "১৭তম ইনিংসের পর গড় x হলে আগে ছিল x − 3: 17x = 16(x − 3) + 87 ⇒ x = 39।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 47",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-027",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সময় ও কাজ",
+   "question": "A boat has a crack in its hull which is leaking water into the boat and could sink the boat in 6 hours. The boat has a pump which can pump the water out in 8 hours. If the boat is 168 km away from the shore and the pump is running what is the minimum speed the boat should run at so that it can reach the shore before sinking?",
+   "options": [
+    "5 km/hour",
+    "6 km/hour",
+    "7 km/hour",
+    "8 km/hour",
+    "None of these"
+   ],
+   "answer": "7 km/hour",
+   "explanation": "ঘণ্টায় পানি ঢোকে 1/6, পাম্প বের করে 1/8 — নিট 1/6 − 1/8 = 1/24 অংশ। নৌকা ডুববে 24 ঘণ্টায়। ন্যূনতম বেগ = 168/24 = 7 km/hr।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 47",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-028",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "In a class, if 4 students sit in each bench, there are 3 empty benches, but 6 students have to stand if 3 students sit each bench. How many students are there in that class?",
+   "options": [
+    "50",
+    "60",
+    "70",
+    "80",
+    "None of these"
+   ],
+   "answer": "60",
+   "explanation": "ছাত্র x: x/4 + 3 = (x − 6)/3 ⇒ 3x + 36 = 4x − 24 ⇒ x = 60।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 47",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-029",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "If X is the difference of the squares of two consecutive even numbers. Which of the following numbers is a divisor of X?",
+   "options": [
+    "4",
+    "7",
+    "8",
+    "9",
+    "None of these"
+   ],
+   "answer": "4",
+   "explanation": "(n + 2)² − n² = 4n + 4 = 4(n + 1), n জোড় — তাই X সবসময় 4 দ্বারা বিভাজ্য (যেমন 2² − 0 = 4, 4² − 2² = 12, 6² − 4² = 20), কিন্তু 8 দ্বারা সবসময় নয়।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 47",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-030",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "Eight years back, Adil's age was 1/8th of Zaber's age. Ten years from now, Zaber's age will be double of Adil's age. How old is Adil now?",
+   "options": [
+    "23",
+    "21",
+    "17",
+    "11",
+    "None of these"
+   ],
+   "answer": "11",
+   "explanation": "A − 8 = (Z − 8)/8 ⇒ Z = 8A − 56; Z + 10 = 2(A + 10) ⇒ 8A − 46 = 2A + 20 ⇒ A = 11 বছর (Z = 32)।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 48",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-031",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "Who was the captain of Bangladesh's first test cricket team?",
+   "options": [
+    "Aminul Islam",
+    "Khaled Masud",
+    "Akram Khan",
+    "Naimul Islam",
+    "None of these"
+   ],
+   "answer": "None of these",
+   "explanation": "বাংলাদেশ ১৯৯৭ সালে ওয়ানডে স্ট্যাটাস ও ২০০০ সালে আইসিসির দশম টেস্ট খেলুড়ে দেশের মর্যাদা পায়। প্রথম টেস্ট অধিনায়ক নাইমুর রহমান দুর্জয় (অপশনে নেই — তাই None of these); ভারতের বিপক্ষে প্রথম টেস্ট উইকেটও তাঁর। ওয়ানডেতে প্রথম অধিনায়ক গাজী আশরাফ হোসেন লিপু।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 48",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-032",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "Which of the following is the result of the Maastricht Treaty?",
+   "options": [
+    "NATO",
+    "EU",
+    "G-7",
+    "COP-26",
+    "None of these"
+   ],
+   "answer": "EU",
+   "explanation": "৭ ফেব্রুয়ারি ১৯৯২ সালে স্বাক্ষরিত ম্যাস্ট্রিক্ট চুক্তির মাধ্যমে ইউরোপীয় ইউনিয়নের (EU) আত্মপ্রকাশ; সদর দপ্তর ব্রাসেলস, দাপ্তরিক ভাষা ২৪টি, সদস্য ২৭টি।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 48",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-033",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "Where is the headquarters of ESCAP situated?",
+   "options": [
+    "Bangkok",
+    "Singapore",
+    "Delhi",
+    "Dhaka",
+    "None of these"
+   ],
+   "answer": "Bangkok",
+   "explanation": "ESCAP = Economic and Social Commission for Asia and the Pacific; প্রতিষ্ঠা ১৯৪৭, সদর দপ্তর ব্যাংকক (থাইল্যান্ড), সদস্য ৫৩।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 48",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-034",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "What is the minimum number of files required to use mail merge in MS Office package?",
+   "options": [
+    "22",
+    "3",
+    "4",
+    "5",
+    "None of these"
+   ],
+   "answer": "3",
+   "explanation": "মেইল মার্জ দিয়ে অল্প সময়ে অনেকের কাছে চিঠি পাঠানো যায়; সর্বনিম্ন তিনটি ফাইল লাগে: Main document, Data source ও Merged document।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 48",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-035",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "Who is the director of the documentary 'A State Is Born'?",
+   "options": [
+    "Jahir Raihan",
+    "Tanvir Mokammel",
+    "Chashi Nazrul Islam",
+    "Alamgir Kabir",
+    "None of these"
+   ],
+   "answer": "Jahir Raihan",
+   "explanation": "জহির রায়হান পরিচালিত: কখনো আসেনি (প্রথম চলচ্চিত্র), কাঁচের দেয়াল, সঙ্গম (প্রথম রঙিন), জীবন থেকে নেয়া (ভাষা আন্দোলনভিত্তিক), বেহুলা, Stop Genocide (গণহত্যার প্রামাণ্যচিত্র), A State Is Born (মুক্তিযুদ্ধভিত্তিক প্রামাণ্যচিত্র), Let There Be Light।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 49",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-036",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "Which of the following chess players is the first grandmaster from Bangladesh?",
+   "options": [
+    "Rani Hamid",
+    "Ziaur Rahman",
+    "Niaz Morshed",
+    "Rifat Bin Sattar",
+    "None of these"
+   ],
+   "answer": "Niaz Morshed",
+   "explanation": "বাংলাদেশের গ্র্যান্ডমাস্টার ৫ জন: নিয়াজ মোরশেদ (১৯৮৭; বাংলাদেশ ও দক্ষিণ এশিয়ার প্রথম), জিয়াউর রহমান (২০০২), রিফাত বিন সাত্তার (২০০৬), আবদুল্লাহ আল রাকিব (২০০৭), এনামুল হক রাজিব (২০০৮)।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 49",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-037",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "The river Buriganga is a branch of which river?",
+   "options": [
+    "Jamuna",
+    "Padma",
+    "Turag",
+    "Dhaleshwari",
+    "None of these"
+   ],
+   "answer": "Dhaleshwari",
+   "explanation": "যমুনার শাখা নদী ধলেশ্বরী, আর ধলেশ্বরীর শাখা নদী বুড়িগঙ্গা।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 49",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-038",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "স্থানীয় সরকার ও প্রশাসন",
+   "question": "In Bangladesh, who acts as the administrative head of any ministry?",
+   "options": [
+    "Minister",
+    "Secretary",
+    "Director General",
+    "Rector",
+    "None of these"
+   ],
+   "answer": "Secretary",
+   "explanation": "মন্ত্রণালয়ের রাজনৈতিক নির্বাহী মন্ত্রী; আমলাতান্ত্রিক বা প্রশাসনিক প্রধান সচিব।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 49",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-039",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "Which one of the following is not an internet search engine?",
+   "options": [
+    "Google",
+    "MSN",
+    "Cortana",
+    "Yahoo",
+    "None of these"
+   ],
+   "answer": "Cortana",
+   "explanation": "Cortana মাইক্রোসফটের Windows 10-এর ভার্চুয়াল অ্যাসিস্ট্যান্ট। সার্চ ইঞ্জিন: Google, Bing, Yahoo, Baidu, AOL, Excite, Ask, DuckDuckGo, AltaVista, MSN, Lycos, Dogpile, Yandex, চড়কি, পিপীলিকা।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 49",
+   "confidence": "high"
+  },
+  {
+   "id": "pb05_gtcl_am_2021-040",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক চুক্তি ও সনদ",
+   "question": "Which of the following treaties was for the purpose of banning nuclear explosions?",
+   "options": [
+    "NATO",
+    "CTBT",
+    "NPT",
+    "SALT",
+    "None of these"
+   ],
+   "answer": "CTBT",
+   "explanation": "CTBT (Comprehensive Nuclear-Test-Ban Treaty) — স্বাক্ষর ১০ সেপ্টেম্বর ১৯৯৬, নিউইয়র্ক; উদ্দেশ্য সামরিক-বেসামরিক সব পারমাণবিক পরীক্ষা নিষিদ্ধ করা। NPT – পারমাণবিক অস্ত্র বিস্তার রোধ চুক্তি।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 49",
+   "confidence": "high"
+  }
+ ]
+}

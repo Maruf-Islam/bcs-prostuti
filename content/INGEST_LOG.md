@@ -77,8 +77,9 @@ Render: scratchpad pg.py (pdfimages; landscape → L/R halves ×1.25). Answer = 
 | পশ্চিমাঞ্চল গ্যাস কম্পিউটার অপারেটর ২০২৩ (১৫.১২.২০২৩) | 13–23 | petrobangla/pb02_pgcl_co_2023.json | 80 (4 low) | p. 13 scan blurry (Q3, Q4); Q68 = 43rd BCS question (merged) |
 | বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (সা.) ২০২১ (১৬.১০.২০২১) | 24–31 | petrobangla/pb03_bgdcl_am_2021.json | 30 (2 low) | Part II written (Q31+) skipped |
 | তিতাস গ্যাস সহকারী ব্যবস্থাপক (সা.) ২০২১ (০৮.১০.২০২১) | 32–41 | petrobangla/pb04_titas_am_2021.json | 60 (3 low) | Q51 = BAPEX 2023 Q41 (merged) |
+| জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০২১ (২৬.১১.২০২১) | 42–49 | petrobangla/pb05_gtcl_am_2021.json | 40 (2 low) | 5 options; Part II written skipped |
 
 Re-read 2026-12-01: all non-figure skips (answer not in options, Blank/Note keys, hidden options) are now LOW questions; only figure questions remain in SKIPPED. Watch out: Bangla ৪ looks like Latin 8 in these scans (two "wrong" answers were misreads).
 
-**RESUME HERE (Question Bank):** BCS 38th–26th DONE, 25th–10th DROPPED (user). Petrobangla (see table below): #1–4 DONE. NOW: #5 জিটিসিএল সহকারী ব্যবস্থাপক (সা.) ২০২১, book pp. 42–49 (PDF 32–35), module `pb05_gtcl_am_2021`; then #6 SGFL 2021 (50–55) … (Part A list in the book's সূচিপত্র, PDF pp. 2–4). Then BCIC QB.
+**RESUME HERE (Question Bank):** BCS 38th–26th DONE, 25th–10th DROPPED (user). Petrobangla (see table below): #1–5 DONE. User 2026-12-02: skip pages missing from the PDF, take every other question (partial exams + Part B power sector too). NOW: #6 সিলেট গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক ২০২১, book pp. 50–55 (PDF 36–38), module `pb06_sgfl_am_2021`; then #7 পশ্চিমাঞ্চল 2021 (56–67). PDF p → book 10+2(p−16) for PDF 16–61 … (Part A list in the book's সূচিপত্র, PDF pp. 2–4). Then BCIC QB.
 Whole pages at 150 dpi (scripts/ingest/halves.py … 150 1 0.03 0.97 0.03 0.97) read fine; key = 'উত্তর' margin box (header strips: pdftoppm -r 45, top 13%). Then `40-10 BCS …` (342 pp), `BCIC QB` (67 pp), Petrobangla (172 pp, 2-page spreads).
