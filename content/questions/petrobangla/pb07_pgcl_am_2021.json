@@ -1,0 +1,1526 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "pb07_pgcl_am_2021",
+ "questions": [
+  {
+   "id": "pb07_pgcl_am_2021-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সন্ধি",
+   "question": "সন্ধি বিচ্ছেদ করুন: 'প্রাতরাশ'",
+   "options": [
+    "প্রতি + রাশ",
+    "প্রাতঃ + রাশ",
+    "প্রাত + আশ",
+    "প্রাতঃ + আশ",
+    "কোনোটিই নয়"
+   ],
+   "answer": "প্রাতঃ + আশ",
+   "explanation": "অ-কারের পরস্থিত র-জাত বিসর্গের পর উপযুক্ত ধ্বনি থাকলে বিসর্গ 'র' হয়: প্রাতঃ + আশ = প্রাতরাশ। আরও: অন্তঃ + গত = অন্তর্গত, পুনঃ + আয় = পুনরায়, পুনঃ + জন্ম = পুনর্জন্ম, প্রাতঃ + উত্থান = প্রাতরুত্থান, অন্তঃ + ধান = অন্তর্ধান, অন্তঃ + ঈপ = অন্তরীপ, পুনঃ + উক্ত = পুনরুক্ত, অহঃ + অহ = অহরহ।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 56",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'কথাসাহিত্য' বলতে কোনটিকে বোঝায়?",
+   "options": [
+    "কথোপকথন নির্ভর সাহিত্য",
+    "নাটক",
+    "আবৃত্তি",
+    "ছোটগল্প ও উপন্যাস",
+    "কোনোটিই নয়"
+   ],
+   "answer": "ছোটগল্প ও উপন্যাস",
+   "explanation": "গদ্যে কাহিনী বর্ণনামূলক সাহিত্য কথাসাহিত্য — ছোটগল্প ও উপন্যাস এর দুটি মাধ্যম। এতে সংলাপ থাকে এবং প্লটের চেয়ে থিমে বেশি জোর দেওয়া হয়।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 56",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমার্থক শব্দ",
+   "question": "চোখের প্রতিশব্দ নয় কোনটি?",
+   "options": [
+    "বারি",
+    "চক্ষু",
+    "নয়ন",
+    "লোচন",
+    "কোনোটিই নয়"
+   ],
+   "answer": "বারি",
+   "explanation": "চক্ষু, নয়ন, লোচন চোখের প্রতিশব্দ। বারি = পানি; পানির প্রতিশব্দ: পানীয়, সলিল, পয়ঃ, অম্বু, নীর, উদক, জীবন, অপ, তোয়, অর্ণঃ, প্রাণদ, বারুণ।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 56",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সাধু ও চলিত ভাষা",
+   "question": "গুরুচণ্ডালী দোষ বলতে বোঝায় — ও — ভাষার মিশ্রণ?",
+   "options": [
+    "সাধু ও চলিত",
+    "সাধু ও দেশী",
+    "দেশী ও বিদেশী",
+    "বাংলা ও ইংরেজি",
+    "কোনোটিই নয়"
+   ],
+   "answer": "সাধু ও চলিত",
+   "explanation": "একই রচনায় সাধু ও চলিত ভাষার মিশ্রণ অশুদ্ধ — একে গুরুচণ্ডালী দোষ বলে। যেমন: গরুর শকট, শবপোড়া, মড়াদাহ (শুদ্ধ: গরুর গাড়ি, শবদাহ, মড়াপোড়া)।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 56",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "জহির রায়হানের 'আরেক ফাল্গুন' কোন ধরনের রচনা?",
+   "options": [
+    "উপন্যাস",
+    "নাটক",
+    "কবিতা",
+    "গল্প",
+    "কোনোটিই নয়"
+   ],
+   "answer": "উপন্যাস",
+   "explanation": "'আরেক ফাল্গুন' জহির রায়হানের ভাষা আন্দোলনভিত্তিক উপন্যাস; প্রধান চরিত্র মুনীম। আরও উপন্যাস: হাজার বছর ধরে, বরফ গলা নদী, শেষ বিকেলের মেয়ে, তৃষ্ণা।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 56",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের অর্থ",
+   "question": "'নির্বন্ধ' শব্দটির অর্থ কী?",
+   "options": [
+    "বিধান",
+    "নিকট",
+    "নিশ্চিত",
+    "আগ্রহ",
+    "কোনোটিই নয়"
+   ],
+   "answer": "বিধান",
+   "explanation": "নির্বন্ধ = বিধান, নিয়ম, বিধি, নির্দেশ। আরও: স্বাক্ষর = দস্তখত, সাক্ষর = অক্ষরজ্ঞানসম্পন্ন, প্রাকার = প্রাচীর, ঊর্ণনাভ = মাকড়সা, অপাঙ্গ = দৃষ্টিকোণ, কৃকলাস = গিরগিটি, দেউল = দেবালয়, উষ্ণীষ = পাগড়ি, তাম্বুল = পান।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 56",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বিপরীতার্থক শব্দ",
+   "question": "'অর্বাচীন' শব্দের বিপরীত শব্দ কোনটি?",
+   "options": [
+    "বাচীন",
+    "প্রাচীন",
+    "নবীন",
+    "চেনা",
+    "কোনোটিই নয়"
+   ],
+   "answer": "প্রাচীন",
+   "explanation": "অর্বাচীন (নবীন, অপরিণত) – প্রাচীন। আরও: অমরাবতী – নরক, ইদানীং – তদানীং, অর্থী – প্রত্যর্থী, খানিক – অধিক, ক্ষীণ – পুষ্ট, জ্বলন্ত – নিভন্ত, প্রফুল্ল – বিষণ্ণ, তেজী – মন্দা, দাতা – গ্রহীতা, নির্দয় – সদয়, সংশয় – প্রত্যয়।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 56",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "এককথায় প্রকাশ",
+   "question": "বাক্য সংকোচন করুন: 'মৃত্তিকা দিয়ে তৈরি'।",
+   "options": [
+    "মৃন্ময়",
+    "মেটেল",
+    "চিন্ময়",
+    "মন্ময়",
+    "কোনোটিই নয়"
+   ],
+   "answer": "মৃন্ময়",
+   "explanation": "মৃত্তিকা দিয়ে তৈরি – মৃন্ময়। আরও: বহু বিষয় জানেন যিনি – বহুদর্শী, যার দুই হাত সমান চলে – সব্যসাচী, অর্থ নাই যার – নির্ধন, যা সহজে ভেঙে যায় – ভঙ্গুর, হরেক রকম কথা বলে যে – হরবোলা, গ্রীবা সুন্দর যার – সুগ্রীব, খেয়া পার করে যে – পাটনি, হাতির বাসস্থান – পিলখানা।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 57",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "উপসর্গ",
+   "question": "'পাতিহাঁস' শব্দটিতে 'পাতি'-উপসর্গটি কী অর্থ বোঝায়?",
+   "options": [
+    "বড়",
+    "ছোট",
+    "মন্দ",
+    "বিনা",
+    "কোনোটিই নয়"
+   ],
+   "answer": "ছোট",
+   "explanation": "'পাতি' উপসর্গ ছোট অর্থে: পাতিহাঁস, পাতিশিয়াল, পাতিলেবু। 'রাম' উপসর্গ বড় অর্থে: রামছাগল, রামদা, রামবোকা।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 57",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-010",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সন্ধি",
+   "question": "খাঁটি বাংলায় কোন সন্ধি নেই?",
+   "options": [
+    "স্বরসন্ধি",
+    "ব্যঞ্জনসন্ধি",
+    "বিসর্গসন্ধি",
+    "A ও B উভয়",
+    "কোনোটিই নয়"
+   ],
+   "answer": "বিসর্গসন্ধি",
+   "explanation": "সংস্কৃত সন্ধি তিন প্রকার: স্বর, ব্যঞ্জন ও বিসর্গ। খাঁটি বাংলায় বিসর্গের (ঃ) উচ্চারণ নেই বলে বিসর্গসন্ধি হয় না — বাংলা সন্ধি কেবল স্বর ও ব্যঞ্জন; বিসর্গসন্ধি কেবল সংস্কৃত (তৎসম) শব্দে।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 57",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-011",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমার্থক শব্দ",
+   "question": "'পানি'-এর সমার্থক শব্দ কোনটি?",
+   "options": [
+    "উদক",
+    "অরুণ",
+    "পত্রগ",
+    "আরোরা",
+    "কোনোটিই নয়"
+   ],
+   "answer": "উদক",
+   "explanation": "উদক পানির সমার্থক (আরও: বারি, পানীয়, সলিল, পয়ঃ, অম্বু, নীর, জীবন, অপ, তোয়, প্রাণদ, বারুণ)। অরুণ = সূর্য, অরোরা = ঊষাকাল/মেরুজ্যোতি।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 57",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-012",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সন্ধি",
+   "question": "'নিষ্ঠুর'-এর সন্ধি বিচ্ছেদ কোনটি?",
+   "options": [
+    "নিঃ + ঠুর",
+    "নি + ঠুর",
+    "নিস + ঠুর",
+    "নিশ + ঠুর",
+    "কোনোটিই নয়"
+   ],
+   "answer": "নিঃ + ঠুর",
+   "explanation": "বিসর্গের পর ট/ঠ থাকলে বিসর্গ স্থলে মূর্ধন্য ষ: নিঃ + ঠুর = নিষ্ঠুর, ধনুঃ + টঙ্কার = ধনুষ্টঙ্কার। চ/ছ থাকলে শ: নিঃ + চয় = নিশ্চয়, শিরঃ + ছেদ = শিরশ্ছেদ। ত/থ থাকলে স: দুঃ + তর = দুস্তর, দুঃ + থ = দুস্থ।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 57",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-013",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের উৎস",
+   "question": "'ডাব' কোন ধরনের শব্দ?",
+   "options": [
+    "আরবি শব্দ",
+    "ফারসি শব্দ",
+    "দেশি শব্দ",
+    "স্পেনীয় শব্দ",
+    "কোনোটিই নয়"
+   ],
+   "answer": "দেশি শব্দ",
+   "explanation": "ডাব দেশি শব্দ (আরও: কুলা, গঞ্জ, চোঙা, টোপর, ডাগর, ঢেঁকি)। আরবি: কিয়ামত, গোসল, কিতাব, কলম, খারিজ, নগদ, বাকি, উকিল। ফরাসি: কার্তুজ, কুপন, রেস্তোরাঁ, বুর্জোয়া, রেনেসাঁস।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 57",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-014",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "এককথায় প্রকাশ",
+   "question": "এক কথায় প্রকাশ করুন: 'যে গাছে ফল ধরে কিন্তু ফুল ধরে না'।",
+   "options": [
+    "বন্ধ্যা",
+    "আগাছা",
+    "উদ্ভিজ্জ",
+    "বনস্পতি",
+    "কোনোটিই নয়"
+   ],
+   "answer": "বনস্পতি",
+   "explanation": "যে গাছে ফল ধরে কিন্তু ফুল ধরে না – বনস্পতি। ফল পাকলে যে গাছ মরে যায় – ওষধি; যে গাছ কোনো কাজে লাগে না – আগাছা; যে গাছ অন্য গাছকে আশ্রয় করে বাঁচে – পরগাছা; যাহাতে সহজে গমন করা যায় না – দুর্গম; যাহা সহজে লঙ্ঘন করা যায় না – দুর্লঙ্ঘ্য।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 57",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-015",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমার্থক শব্দ",
+   "question": "'মার্তণ্ড' শব্দটির সমার্থক শব্দ কোনটি?",
+   "options": [
+    "চন্দ্র",
+    "সূর্য",
+    "অগ্নি",
+    "পাথর",
+    "কোনোটিই নয়"
+   ],
+   "answer": "সূর্য",
+   "explanation": "মার্তণ্ড = সূর্য (আরও: দিবাকর, প্রভাকর, ভাস্কর, রবি, তপন, সবিতা, দিনেশ, দিনমণি, আদিত্য, অরুণ, অর্ক, মিহির, পুষা, মিত্র, দিনপতি)। আগুন: অগ্নি, অনল, বহ্নি, পাবক, হুতাশন, কৃশানু। চাঁদ: চন্দ্র, শশধর, সুধাংশু, শশী, ইন্দু, বিধু, হিমাংশু, নিশাকর।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 58",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-016",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাগধারা",
+   "question": "'ঝাঁকের কৈ' বাগধারাটির অর্থ কী?",
+   "options": [
+    "দল বেঁধে চলা",
+    "একই স্বভাবের লোক",
+    "দামী জিনিস",
+    "হীনতা",
+    "কোনোটিই নয়"
+   ],
+   "answer": "একই স্বভাবের লোক",
+   "explanation": "ঝাঁকের কই = একই স্বভাবের লোক। আরও: চোখের মণি = অত্যন্ত প্রিয়, চোখের নেশা = রূপের মোহ, ছকড়া নকড়া = সস্তা দর, উজানের কই = সহজলভ্য, চর্বিত চর্বণ = পুনরাবৃত্তি, ডাকাবুকো = দুরন্ত, কই মাছের প্রাণ = যা সহজে মরে না।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 58",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-017",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বিপরীতার্থক শব্দ",
+   "question": "'ব্যক্ত' শব্দের বিপরীত শব্দ কোনটি?",
+   "options": [
+    "ত্যক্ত",
+    "গূঢ়",
+    "গ্রাহ্য",
+    "অকথ্য",
+    "কোনোটিই নয়"
+   ],
+   "answer": "গূঢ়",
+   "explanation": "ব্যক্ত – গূঢ় (অব্যক্ত)। আরও: অনাবিল – আবিল, ওস্তাদ – শাগরেদ, অধিত্যকা – উপত্যকা, অনুরক্ত – বিরক্ত, ঐতিহাসিক – অনৈতিহাসিক, এঁড়ে – বকনা, আশ্লেষ – বিশ্লেষ, ঐক্য – অনৈক্য, উন্মীলন – নিমীলন।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 58",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-018",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাগধারা",
+   "question": "'যার কোনো মূল্য নেই' তাকে বাগধারা দিয়ে প্রকাশ করলে কোনটি হয়?",
+   "options": [
+    "ডাকাবুকো",
+    "তামার বিষ",
+    "তুলসী বনের বাঘ",
+    "ঢাকের বায়া",
+    "কোনোটিই নয়"
+   ],
+   "answer": "ঢাকের বায়া",
+   "explanation": "ঢাকের বাঁয়া = মূল্যহীন/অপ্রয়োজনীয়। আরও: শিরে সংক্রান্তি = আসন্ন বিপদ, মাছের মা = নির্মম, ভেড়ার পাল = অন্ধ অনুকরণ, ভাঁড়ে ভবানী = নিঃস্ব অবস্থা, ভুঁইফোড় = নতুন আগমন।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 58",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-019",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'পুতুলনাচের ইতিকথা' গ্রন্থটি কার রচনা?",
+   "options": [
+    "সত্যেন সেন",
+    "আবুল ফজল",
+    "মানিক বন্দ্যোপাধ্যায়",
+    "সৈয়দ আলী আহসান",
+    "কোনোটিই নয়"
+   ],
+   "answer": "মানিক বন্দ্যোপাধ্যায়",
+   "explanation": "মানিক বন্দ্যোপাধ্যায় (১৯০৮–১৯৫৬; প্রকৃত নাম প্রবোধকুমার, জন্ম দুমকা, পৈতৃক নিবাস বিক্রমপুর)। উপন্যাস: জননী, দিবারাত্রির কাব্য, পুতুলনাচের ইতিকথা, পদ্মা নদীর মাঝি, শহরতলী, অহিংসা, চিহ্ন। গল্পগ্রন্থ: প্রাগৈতিহাসিক, সরীসৃপ, হলুদ পোড়া, সমুদ্রের স্বাদ।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 58",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-020",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমার্থক শব্দ",
+   "question": "'নন্দিনী'-এর প্রতিশব্দ কোনটি?",
+   "options": [
+    "নারী",
+    "সুন্দরী",
+    "তনয়া",
+    "ননদিনী",
+    "কোনোটিই নয়"
+   ],
+   "answer": "তনয়া",
+   "explanation": "নন্দিনী = কন্যা → প্রতিশব্দ তনয়া (আরও: মেয়ে, কন্যা, দুহিতা, তনুজা, ঝি)। নারীর প্রতিশব্দ: রমণী, রামা, মহিলা, ললনা, কামিনী। 'ননদিনী' স্ত্রীবাচক শব্দ, পুরুষবাচক ননদাই।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 58",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-021",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "All questions must be original, that is, formulated ____ for the examination.",
+   "options": [
+    "really",
+    "exclusively",
+    "equally",
+    "commonly",
+    "None"
+   ],
+   "answer": "exclusively",
+   "explanation": "Exclusively = একমাত্র/শুধু — সব প্রশ্ন মৌলিক হতে হবে, অর্থাৎ শুধু এই পরীক্ষার জন্য প্রণীত।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 59",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-022",
+   "subject": "English Language & Literature",
+   "topic": "Conjunctions",
+   "question": "____ all his attempt to pass the driving test, Zakir failed.",
+   "options": [
+    "After",
+    "Because",
+    "Despite",
+    "Neglecting",
+    "None"
+   ],
+   "answer": "Despite",
+   "explanation": "Despite / in spite of-এর পর noun phrase বসে (subject + verb নয়); despite-এর সাথে of বসে না। দুটোই বিপরীত ধারণা দেয় — সব চেষ্টা সত্ত্বেও জাকির ব্যর্থ হলো।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 59",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-023",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "There were ____ people in the mosque than I expected.",
+   "options": [
+    "less",
+    "lesser",
+    "fewer",
+    "few get",
+    "None"
+   ],
+   "answer": "fewer",
+   "explanation": "Few/fewer বসে plural countable noun-এর আগে, little/less uncountable noun-এর আগে। People plural countable, আর than থাকায় fewer।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 59",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-024",
+   "subject": "English Language & Literature",
+   "topic": "Adverb",
+   "question": "He is ____ weak to go to office.",
+   "options": [
+    "all",
+    "too",
+    "quiet",
+    "quite",
+    "None"
+   ],
+   "answer": "too",
+   "explanation": "Sub + be verb + too + adj + to + V1 — negative অর্থ দেয়: He is too weak to go to office (সে এতই দুর্বল যে অফিসে যেতে পারে না)।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 59",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-025",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "You have to raise your voice a little when talking to him. He's a little ____.",
+   "options": [
+    "cat out of the bag",
+    "cry wolf",
+    "penny pincher",
+    "hard of hearing",
+    "None"
+   ],
+   "answer": "hard of hearing",
+   "explanation": "Hard of hearing = কানে খাটো। আরও: get one's ideas across = নিজের ধারণা বোঝানো, by fits and starts = অনিয়মিতভাবে, to end in smoke = ব্যর্থ হওয়া।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 59",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-026",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "Bed of rose",
+   "options": [
+    "bed made of roses",
+    "comfortable situation",
+    "small bed",
+    "rose garden",
+    "None"
+   ],
+   "answer": "comfortable situation",
+   "explanation": "Bed of roses = পুষ্পশয্যা অর্থাৎ আরামদায়ক অবস্থা (Life is not a bed of roses)। আরও: to read between the lines = গোপন অর্থ বোঝা, to get along with = মানিয়ে চলা, to keep one's head = শান্ত থাকা।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 59",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-027",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Summit",
+   "options": [
+    "opponent",
+    "postpone",
+    "obvious",
+    "top",
+    "None"
+   ],
+   "answer": "top",
+   "explanation": "Summit = চূড়া (top, peak)। Opponent = প্রতিপক্ষ (adversary), Postpone = স্থগিত (adjourn), Obvious = সুস্পষ্ট (manifest, evident)।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 60",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-028",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Pertinent",
+   "options": [
+    "relevant",
+    "bulky",
+    "weak",
+    "magnitude",
+    "None"
+   ],
+   "answer": "relevant",
+   "explanation": "Pertinent = প্রাসঙ্গিক (relevant, topical)। Bulky = বিশাল (cumbersome), Weak = দুর্বল, Magnitude = বিশালতা।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 60",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-029",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "Kith and kin",
+   "options": [
+    "relatives",
+    "rivers and cannels",
+    "rivalry",
+    "enrollment",
+    "None"
+   ],
+   "answer": "relatives",
+   "explanation": "Kith and kin = বন্ধু ও আত্মীয়স্বজন — অপশনে কাছাকাছি শুধু relatives। আরও: bottom line = মূল কথা, a round dozen = পুরো এক ডজন, soft soap = স্বার্থে তোষামোদ।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 60",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-030",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "White Elephant",
+   "options": [
+    "Foolish",
+    "Simple",
+    "Expensive burdensome possession",
+    "flatterer",
+    "None"
+   ],
+   "answer": "Expensive burdensome possession",
+   "explanation": "White elephant = ব্যয়বহুল কিন্তু অপ্রয়োজনীয় বোঝা। আরও: dog days = গরমের দিন, hold water = যুক্তিগ্রাহ্য হওয়া, blue blood = অভিজাত বংশ।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 60",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-031",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "If 5(3a − 7) = 20, then what is the value of (3a − 8)?",
+   "options": [
+    "11/3",
+    "14",
+    "0",
+    "3",
+    "None"
+   ],
+   "answer": "3",
+   "explanation": "5(3a − 7) = 20 ⇒ 3a − 7 = 4 ⇒ 3a − 8 = 4 − 1 = 3।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 60",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-032",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "Jui is now twice as old as Azim is, but 6 years ago, she was 5 times as old as Azim was. How old is Jui now?",
+   "options": [
+    "10 years",
+    "16 years",
+    "20 years",
+    "24 years",
+    "None"
+   ],
+   "answer": "16 years",
+   "explanation": "আজিম x, জুই 2x: 2x − 6 = 5(x − 6) ⇒ 3x = 24 ⇒ x = 8; জুই = 16 বছর।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 60",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-033",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অনুপাত ও সমানুপাত",
+   "question": "In a class, the ratio of the number of boys to girls is 6:3. What percent of the members of the club are girls?",
+   "options": [
+    "33.3%",
+    "50%",
+    "60%",
+    "62.5%",
+    "None"
+   ],
+   "answer": "33.3%",
+   "explanation": "ছেলে : মেয়ে = 6 : 3 = 2 : 1; মেয়ে = 1/3 × 100 = 33.3%।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 60",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-034",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "If 7x + 3y = 17 and 3x + 7y = 19, what is the average of x and y?",
+   "options": [
+    "1.55",
+    "2.05",
+    "1.8",
+    "3.6",
+    "None"
+   ],
+   "answer": "1.8",
+   "explanation": "যোগ করে 10x + 10y = 36 ⇒ x + y = 3.6; গড় = 3.6/2 = 1.8।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 61",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-035",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "What value of x satisfies the equation x − 1 = 1 − x?",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "−2",
+    "None"
+   ],
+   "answer": "1",
+   "explanation": "x − 1 = 1 − x ⇒ 2x = 2 ⇒ x = 1।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 61",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-036",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "গড়",
+   "question": "The average of A and B is 30, and the average of B and C is 20. What is the value of (A − C)/2?",
+   "options": [
+    "5",
+    "10",
+    "15",
+    "20",
+    "None"
+   ],
+   "answer": "10",
+   "explanation": "A + B = 60, B + C = 40 ⇒ A − C = 20 ⇒ (A − C)/2 = 10।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 61",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-037",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "A book sold at a discounted price. If it had a regular price of Tk. 300 and was sold for Tk. 276, how much discount was applied?",
+   "options": [
+    "7%",
+    "8%",
+    "9%",
+    "10%",
+    "None"
+   ],
+   "answer": "8%",
+   "explanation": "ছাড় = (300 − 276)/300 × 100 = 24/300 × 100 = 8%।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 61",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-038",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "When 9 is added to one fourth of a number, the result is 19. What is the number?",
+   "options": [
+    "10",
+    "15",
+    "40",
+    "25",
+    "None"
+   ],
+   "answer": "40",
+   "explanation": "x/4 + 9 = 19 ⇒ x/4 = 10 ⇒ x = 40।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 61",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-039",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বৃত্ত",
+   "question": "If the diameter of a circle is decreased by 100%, by what percentage is the area of the circle decreased?",
+   "options": [
+    "500%",
+    "400%",
+    "300%",
+    "200%",
+    "None"
+   ],
+   "answer": "None",
+   "explanation": "ব্যাস x% কমলে ক্ষেত্রফল কমে x + x − x²/100 = 100 + 100 − 100 = 100%। ব্যাস শূন্য হলে ক্ষেত্রফলও শূন্য — ১০০% কমে; অপশনে নেই, তাই None।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 61",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-040",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "If a = 4b, what percentage of 2a is 2b?",
+   "options": [
+    "10%",
+    "12%",
+    "20%",
+    "25%",
+    "None"
+   ],
+   "answer": "25%",
+   "explanation": "2b/2a × 100 = b/4b × 100 = 25%।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 61",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-041",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "Which of the following terms can be related with the fourth industrial revolution?",
+   "options": [
+    "Artificial intelligence",
+    "Internet of things",
+    "Robotics",
+    "A, B and C",
+    "None"
+   ],
+   "answer": "A, B and C",
+   "explanation": "চতুর্থ শিল্পবিপ্লব (ডিজিটাল বিপ্লব) স্মার্ট প্রযুক্তি দিয়ে উৎপাদন ও শিল্প ব্যবস্থার স্বয়ংক্রিয়করণ — কৃত্রিম বুদ্ধিমত্তা, ইন্টারনেট অব থিংস, রোবোটিক্স এর উপকরণ। ১ম (১৭৮৪) – বাষ্পীয় ইঞ্জিন, ২য় (১৮৭০) – বিদ্যুৎ, ৩য় (১৯৬৯) – ইন্টারনেট।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 62",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-042",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "To which sport is the name 'Michael Phelps' related?",
+   "options": [
+    "Rugby",
+    "Swimming",
+    "Baseball",
+    "Basketball",
+    "None"
+   ],
+   "answer": "Swimming",
+   "explanation": "মাইকেল ফেলপস বিখ্যাত আমেরিকান সাঁতারু ('দ্য বাল্টিমোর বুলেট', 'ফ্লাইং ফিশ') — অলিম্পিক ইতিহাসে সর্বোচ্চ ২৮টি পদক; ২০১৬ সালে অবসর।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 62",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-043",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "Which of the following cities is not a capital of a country?",
+   "options": [
+    "Washington DC",
+    "New York",
+    "Paris",
+    "London",
+    "None"
+   ],
+   "answer": "New York",
+   "explanation": "নিউইয়র্ক যুক্তরাষ্ট্রের একটি অঙ্গরাজ্য/শহর — রাজধানী নয়; যুক্তরাষ্ট্রের রাজধানী ওয়াশিংটন ডিসি। লন্ডন – যুক্তরাজ্য, প্যারিস – ফ্রান্স।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 62",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-044",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক দিবস",
+   "question": "From which year has the International Mother Language Day been observed?",
+   "options": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "None"
+   ],
+   "answer": "2000",
+   "explanation": "১৭ নভেম্বর ১৯৯৯ ইউনেস্কো একুশে ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবসের স্বীকৃতি দেয়; ২১ ফেব্রুয়ারি ২০০০ থেকে ১৮৮টি দেশে প্রথম পালিত হয়। ২০১০ সালে জাতিসংঘ সাধারণ পরিষদও প্রস্তাব গ্রহণ করে। আন্তর্জাতিক মাতৃভাষা ইনস্টিটিউট ঢাকায়।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 62",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-045",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "রাজনীতি ও শাসনব্যবস্থা",
+   "question": "Which of the following is the highest authority for approving the economic policies and development plans in Bangladesh?",
+   "options": [
+    "Planning Commission",
+    "Ministry of Finance",
+    "Ministry of Law",
+    "ECNEC",
+    "None"
+   ],
+   "answer": "ECNEC",
+   "explanation": "প্রকল্প অনুমোদনের সর্বোচ্চ সিদ্ধান্ত গ্রহণকারী পরিষদ জাতীয় অর্থনৈতিক কাউন্সিলের নির্বাহী কমিটি (ECNEC); সভাপতি প্রধানমন্ত্রী, বিকল্প সভাপতি অর্থমন্ত্রী; প্রতিষ্ঠা ১৯৮২।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 62",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-046",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "Which of the following countries does not have a written constitution?",
+   "options": [
+    "India",
+    "Bangladesh",
+    "England",
+    "The USA",
+    "None"
+   ],
+   "answer": "England",
+   "explanation": "ইংল্যান্ডের (যুক্তরাজ্যের) কোনো লিখিত সংবিধান নেই — ঐতিহ্যবাহী প্রথা, ম্যাগনাকার্টা ও কিছু লিখিত আইনের সমন্বয়ই সংবিধান।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 62",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-047",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পরিবেশ ও জলবায়ু কূটনীতি",
+   "question": "Which of the following organizations is concerned with environmental issues?",
+   "options": [
+    "OIC",
+    "MIGA",
+    "IPCC",
+    "WMO",
+    "None"
+   ],
+   "answer": "IPCC",
+   "explanation": "IPCC (Intergovernmental Panel on Climate Change) জলবায়ু পরিবর্তনবিষয়ক আন্তঃরাষ্ট্রীয় প্রতিষ্ঠান — WMO ও UNEP-এর উদ্যোগে ১৯৮৮ সালে গঠিত, ১৯৫ সদস্য, সদর দপ্তর জেনেভা।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 63",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-048",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রাচীন জনপদ",
+   "question": "Which one of the following is the ancient name of Barisal?",
+   "options": [
+    "Venice of Bengal",
+    "Islampur",
+    "Chandra Deep",
+    "Fatehabad",
+    "None"
+   ],
+   "answer": "Chandra Deep",
+   "explanation": "চন্দ্রদ্বীপ – বরিশাল, পিরোজপুর, মাদারীপুর, গোপালগঞ্জ, খুলনা। আরও: পুণ্ড্র – বগুড়া (মহাস্থানগড়), রাজশাহী, রংপুর, দিনাজপুর; বরেন্দ্র – বগুড়া, দিনাজপুর, রাজশাহী, পাবনা; বঙ্গ – ঢাকা, ফরিদপুর, বাখেরগঞ্জ, পটুয়াখালী; সমতট – কুমিল্লা ও নোয়াখালী; হরিকেল – সিলেট ও চট্টগ্রাম; তাম্রলিপ্ত – মেদিনীপুর।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 63",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-049",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "যোগাযোগ ও অবকাঠামো",
+   "question": "Which of the following is the longest marine drive in the world?",
+   "options": [
+    "Cox's Bazar-Teknaf",
+    "Mumbai",
+    "Nova-Sotia",
+    "Kochi",
+    "None"
+   ],
+   "answer": "Cox's Bazar-Teknaf",
+   "explanation": "কক্সবাজার থেকে টেকনাফ পর্যন্ত ৮০ কিমি দীর্ঘ বঙ্গোপসাগরের কূল ঘেঁষা 'কক্সবাজার-টেকনাফ মেরিন ড্রাইভ' বিশ্বের দীর্ঘতম মেরিন ড্রাইভ; উদ্বোধন ২০১৭।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 63",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-050",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "How many seats are reserved for women in the Parliament of Bangladesh?",
+   "options": [
+    "30",
+    "45",
+    "50",
+    "10",
+    "None"
+   ],
+   "answer": "50",
+   "explanation": "নির্বাচিত আসন ৩০০টি। পঞ্চদশ সংশোধনীতে (২০১১) সংরক্ষিত নারী আসন ৪৫ থেকে ৫০ করা হয়; সপ্তদশ সংশোধনীতে এর মেয়াদ ২৫ বছর বাড়ানো হয়।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 63",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-051",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "শক্তি ও খনিজ সম্পদ",
+   "question": "Which is the first sea shore gas field in Bangladesh?",
+   "options": [
+    "Bakhrabad",
+    "Sangu",
+    "Semutang",
+    "Srikail",
+    "None"
+   ],
+   "answer": "Sangu",
+   "explanation": "সাঙ্গু দেশের প্রথম সমুদ্রবক্ষ (অফশোর) গ্যাসক্ষেত্র — কেয়ার্ন এনার্জি ১৯৯৬ সালে আবিষ্কার করে; সাগরে আরেকটি কুতুবদিয়া। দেশের প্রথম গ্যাসক্ষেত্র সিলেটের হরিপুর (১৯৫৫, বার্মা অয়েল; উত্তোলন ১৯৫৭)।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 63",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-052",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "Which organization publishes Banglapedia?",
+   "options": [
+    "Bangla Academy",
+    "Asiatic Society of Bangladesh",
+    "University of Dhaka",
+    "BG Press",
+    "None"
+   ],
+   "answer": "Asiatic Society of Bangladesh",
+   "explanation": "২০০৩ সালে বাংলাদেশ এশিয়াটিক সোসাইটি 'বাংলাপিডিয়া' (জাতীয় জ্ঞানকোষ) প্রকাশ করে; সম্পাদক সিরাজুল ইসলাম; এখন ১৪ খণ্ডে। (বইয়ের ব্যাখ্যায় বিশ্বসাহিত্য কেন্দ্রের তথ্যও আছে: প্রতিষ্ঠা ১৯৭৮, উদ্যোক্তা আবদুল্লাহ আবু সায়ীদ।)",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 63",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-053",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পরিবেশ ও জলবায়ু কূটনীতি",
+   "question": "The Montreal Protocol is a multilateral environmental agreement aimed at restoring ____.",
+   "options": [
+    "Ozone layer",
+    "Wetlands",
+    "Glaciers",
+    "Soil productivity",
+    "None"
+   ],
+   "answer": "Ozone layer",
+   "explanation": "ওজোন স্তর রক্ষায় ১৬ সেপ্টেম্বর ১৯৮৭ কানাডার মন্ট্রিলে স্বাক্ষরিত চুক্তি মন্ট্রিল প্রটোকল; কার্যকর ১ জানুয়ারি ১৯৮৯। কার্টাগেনা প্রটোকল – জৈব নিরাপত্তা (২০০০); কিয়োটো প্রটোকল – বৈশ্বিক উষ্ণতা রোধ (১৯৯৭, কার্যকর ২০০৫)।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 64",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-054",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "Which is the third highest gallantry award in Bangladesh?",
+   "options": [
+    "Bir Protik",
+    "Bir Bikram",
+    "Bir Sreshtha",
+    "Bir Uttam",
+    "None"
+   ],
+   "answer": "Bir Bikram",
+   "explanation": "মর্যাদা অনুযায়ী খেতাব: বীরশ্রেষ্ঠ (৭), বীর উত্তম, বীর বিক্রম (তৃতীয়), বীর প্রতীক। ১৯৭৩ সালে ৬৭৬ জনকে খেতাব দেওয়া হয়; ২০২১ সালে বঙ্গবন্ধু হত্যা মামলায় দণ্ডিত চারজনের খেতাব বাতিল হয়।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 64",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-055",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "The Head Quarter of UNESCO is located at ____.",
+   "options": [
+    "New York",
+    "Paris",
+    "Geneva",
+    "Rome",
+    "None"
+   ],
+   "answer": "Paris",
+   "explanation": "UNESCO (United Nations Educational, Scientific and Cultural Organization) ১৬ নভেম্বর ১৯৪৫ প্রতিষ্ঠিত; সদর দপ্তর ফ্রান্সের প্যারিস।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 64",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-056",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পার্বত্য চট্টগ্রাম ও নৃগোষ্ঠী",
+   "question": "Which one is the largest tribe in Bangladesh?",
+   "options": [
+    "The Chakma",
+    "The Monipuri",
+    "The Marma",
+    "The Garo",
+    "None"
+   ],
+   "answer": "The Chakma",
+   "explanation": "বাংলাদেশের ৫০টি ক্ষুদ্র নৃগোষ্ঠীর মধ্যে বৃহত্তম চাকমা, দ্বিতীয় সাঁওতাল (বইয়ের তথ্য)। চাকমা সমাজের প্রধানকে চাকমা রাজা বলা হয়।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 64",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-057",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান",
+   "question": "The name of the central bank of India is ____.",
+   "options": [
+    "Reserve Bank of India",
+    "Central Bank of India",
+    "State Bank of India",
+    "Bank of India",
+    "None"
+   ],
+   "answer": "Reserve Bank of India",
+   "explanation": "ভারতের কেন্দ্রীয় ব্যাংক রিজার্ভ ব্যাংক অব ইন্ডিয়া। আরও: যুক্তরাজ্য – ব্যাংক অব ইংল্যান্ড, ফ্রান্স – ব্যাংক অব ফ্রান্স, জাপান – ব্যাংক অব জাপান, সুইজারল্যান্ড – সুইস ন্যাশনাল ব্যাংক, তুরস্ক – সেন্ট্রাল ব্যাংক অব রিপাবলিক অব তুর্কি, পাকিস্তান – স্টেট ব্যাংক অব পাকিস্তান, অস্ট্রেলিয়া – রিজার্ভ ব্যাংক অব অস্ট্রেলিয়া।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 64",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-058",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "Recently, in last series, Bangladesh cricket team has completed their first T20 international series win against ____.",
+   "options": [
+    "India",
+    "New Zealand",
+    "South Africa",
+    "England",
+    "None"
+   ],
+   "answer": "New Zealand",
+   "explanation": "সেপ্টেম্বর ২০২১-এ ঘরের মাঠে নিউজিল্যান্ডকে ৩–২ ব্যবধানে হারিয়ে বাংলাদেশ কিউইদের বিপক্ষে প্রথম টি-টোয়েন্টি সিরিজ জেতে (এর আগে আগস্টে অস্ট্রেলিয়ার বিপক্ষেও প্রথম সিরিজ জয়)। (বইয়ে উত্তর-অক্ষর ছাপা হয়নি; আপডেট: ৯ম টি-২০ বিশ্বকাপ ২০২৪ – ওয়েস্ট ইন্ডিজ ও যুক্তরাষ্ট্র, ১০ম ২০২৬ – ভারত।)",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 64",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-059",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "স্বাস্থ্য",
+   "question": "How many types of COVID-19 vaccines are being approved to use in Bangladesh?",
+   "options": [
+    "3",
+    "4",
+    "7",
+    "8",
+    "None"
+   ],
+   "answer": "7",
+   "explanation": "পরীক্ষার সময় (২০২১) ঔষধ প্রশাসন অধিদপ্তর সাতটি টিকার অনুমোদন দিয়েছিল: Comirnaty (ফাইজার), Janssen, Vaxzevria/Covishield, Moderna, BBIBP-CorV (সিনোফার্ম), CoronaVac (সিনোভ্যাক), Sputnik-V।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 65",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-060",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "সাম্প্রতিক বিষয়াবলি",
+   "question": "Recently, which of the following category 4 hurricanes hit USA?",
+   "options": [
+    "Maria",
+    "Irma",
+    "Ida",
+    "Dorian",
+    "None"
+   ],
+   "answer": "Ida",
+   "explanation": "২৯ আগস্ট ২০২১ যুক্তরাষ্ট্রের দক্ষিণ উপকূলে (লুইজিয়ানা) আঘাত হানে আটলান্টিকে সৃষ্ট ৪ ক্যাটাগরির হারিকেন আইডা।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 65",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-061",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "What is name of the feature of MS Office that saves the document automatically after certain interval?",
+   "options": [
+    "Save",
+    "Save as",
+    "Backup",
+    "Auto Save",
+    "None"
+   ],
+   "answer": "Auto Save",
+   "explanation": "Auto Save (AutoRecover) — নির্দিষ্ট সময় পরপর স্বয়ংক্রিয়ভাবে ডকুমেন্ট সংরক্ষণ করে।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 65",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-062",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "In MS Word, Footers are printed on ____ by default.",
+   "options": [
+    "First page",
+    "Last page",
+    "Odd pages",
+    "All pages",
+    "None"
+   ],
+   "answer": "All pages",
+   "explanation": "স্বাভাবিকভাবে MS Word-এ Header ও Footer সব পৃষ্ঠায় প্রদর্শিত ও মুদ্রিত হয়।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 65",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-063",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "In MS Word, the options Portrait and Landscape come under ____.",
+   "options": [
+    "Paper size",
+    "Paper orientation",
+    "page rotation",
+    "Page layout",
+    "None"
+   ],
+   "answer": "Paper orientation",
+   "explanation": "Layout ট্যাবের Orientation অপশন দিয়ে পৃষ্ঠা Portrait (খাড়া) বা Landscape (আড়াআড়ি) করা যায় — এগুলো paper orientation।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 65",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-064",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "Which one of the following is called the basic unit of a worksheet into which data are entered in Excel?",
+   "options": [
+    "Tab",
+    "Cell",
+    "Box",
+    "Range",
+    "None"
+   ],
+   "answer": "Cell",
+   "explanation": "Excel ওয়ার্কশিটের মৌলিক একক আয়তাকার ঘর — cell; কলাম ও সারির সংযোগস্থলে অবস্থিত (যেমন B1)। পাশাপাশি কয়েকটি সেলকে একসাথে range বলে।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 65",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-065",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "In MS Excel, if you need to compare values over categories what type of chart would you use?",
+   "options": [
+    "Line chart",
+    "Dot chart",
+    "Pie chart",
+    "Column chart",
+    "None"
+   ],
+   "answer": "Column chart",
+   "explanation": "বিভিন্ন ক্যাটাগরির মান তুলনায় column chart; শতকরা অংশ দেখাতে pie chart; সময়ের সাথে পরিবর্তন দেখাতে line chart।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 65",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-066",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "A formula in Excel always begins with an ____ sign.",
+   "options": [
+    "Equal",
+    "Colon",
+    "Comma",
+    "Semi-colon",
+    "None"
+   ],
+   "answer": "Equal",
+   "explanation": "Excel-এ সূত্র সবসময় সমান (=) চিহ্ন দিয়ে শুরু হয়, যেমন =SUM(A1:A5)।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 65",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-067",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "You want to track the progress of the stock market on a daily basis. Which type of chart should you use?",
+   "options": [
+    "Pie chart",
+    "Row chart",
+    "Line chart",
+    "Dot chart",
+    "None"
+   ],
+   "answer": "Line chart",
+   "explanation": "সময়ের সাথে উপাত্তের পরিবর্তন (দৈনিক শেয়ারবাজার) দেখাতে line chart; শতকরা অংশ দেখাতে pie chart।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 66",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-068",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "Web pages are written using ____.",
+   "options": [
+    "FTP",
+    "HTTP",
+    "HTML",
+    "URL",
+    "None"
+   ],
+   "answer": "HTML",
+   "explanation": "ওয়েবপেজ তৈরি হয় HTML (Hypertext Markup Language) দিয়ে। FTP (File Transfer Protocol) ও HTTP (Hypertext Transfer Protocol) প্রোটোকল; URL = Uniform Resource Locator।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 66",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-069",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "In MS Word, which of the following shortcut keys are used for aligning text to center?",
+   "options": [
+    "Ctrl + E",
+    "Ctrl + C",
+    "Ctrl + M",
+    "Ctrl + J",
+    "None"
+   ],
+   "answer": "Ctrl + E",
+   "explanation": "Ctrl + E = Center; Ctrl + L = Left; Ctrl + R = Right; Ctrl + J = Justify; Ctrl + N = নতুন ডকুমেন্ট; Ctrl + H = Replace; Ctrl + F = Find।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 66",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-070",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "In MS PowerPoint, which function key in the keyboard is used as a shortcut for starting slideshow?",
+   "options": [
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "None"
+   ],
+   "answer": "F5",
+   "explanation": "PowerPoint-এ F5 চাপলে প্রথম থেকে স্লাইড শো শুরু হয় (Slide Show ক্লিক করেও)। Ctrl + M = নতুন স্লাইড।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 66",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-071",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "প্রোগ্রামিং ও অ্যালগরিদম",
+   "question": "A function inside another function is known as –",
+   "options": [
+    "Round function",
+    "Sandwich function",
+    "Switch function",
+    "Nested function",
+    "None"
+   ],
+   "answer": "Nested function",
+   "explanation": "প্রোগ্রামিং-এ অন্য একটি ফাংশনের ভেতরে সংজ্ঞায়িত/ব্যবহৃত ফাংশনকে নেস্টেড (nested) ফাংশন বলে।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 66",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-072",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "In MS Excel, which of the following is an absolute cell reference?",
+   "options": [
+    "!B!1",
+    "$B$1",
+    "#b#1",
+    "B!1",
+    "None"
+   ],
+   "answer": "$B$1",
+   "explanation": "কলাম ও সারির আগে $ চিহ্ন দিলে absolute reference হয় — $B$1; সূত্র কপি করলেও ঘরটি বদলায় না। (বইয়ে $ চিহ্ন 'S' দেখায়।)",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 66",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-073",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "Long text can be broken down in many lines within a cell. This can be done using ____.",
+   "options": [
+    "Conditional formatting",
+    "Wrap text",
+    "Merge",
+    "Justify",
+    "None"
+   ],
+   "answer": "Wrap text",
+   "explanation": "Wrap Text দিয়ে একটি সেলে লম্বা লেখা একাধিক লাইনে দেখানো যায় — স্বয়ংক্রিয় বা ম্যানুয়ালি (Alt + Enter)।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 66",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-074",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "What is role of COUNTA function in Excel?",
+   "options": [
+    "Counts cells having alphabets",
+    "Counts cells meeting certain condition",
+    "Counts empty cells",
+    "Counts non-empty cells",
+    "None"
+   ],
+   "answer": "Counts non-empty cells",
+   "explanation": "COUNTA অ-ফাঁকা (যেকোনো কিছু লেখা আছে এমন) সেল গোনে; COUNT শুধু সংখ্যা থাকা সেল, COUNTBLANK ফাঁকা সেল, শর্তসাপেক্ষে গুনতে COUNTIF।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 66",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-075",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "Which of the following function is used to find the highest number in a series?",
+   "options": [
+    "HIGH(A1:A10)",
+    "MIN(A1:A10)",
+    "MAX(A1:A10)",
+    "SUM(A1:A10)",
+    "None"
+   ],
+   "answer": "MAX(A1:A10)",
+   "explanation": "সিরিজে সর্বোচ্চ সংখ্যা খুঁজতে MAX, সর্বনিম্ন MIN, যোগফল SUM।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 66",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-076",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "Which of following syntax is correct in using the SUM function in Excel?",
+   "options": [
+    "=SUM(A20:C20)",
+    "=SUM(A20, C20)",
+    "=SUM(A20 + C20)",
+    ":SUM(A20:C20)",
+    "None"
+   ],
+   "answer": "=SUM(A20:C20)",
+   "explanation": "Excel-এ সূত্র = দিয়ে শুরু; SUM লিখে বন্ধনীর মধ্যে প্রথম ও শেষ সেলের মাঝে কোলন (:) দিয়ে পরিসর: =SUM(A20:C20)।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 67",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-077",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "In MS Word, which one of the following options is used to create different formatting for different sections?",
+   "options": [
+    "Section break",
+    "Section formatting",
+    "Page break",
+    "Page section",
+    "None"
+   ],
+   "answer": "Section break",
+   "explanation": "MS Word-এ ভিন্ন ভিন্ন অংশে ভিন্ন ফরম্যাটিং (যেমন আলাদা orientation, header) দিতে Section Break ব্যবহার করা হয়।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 67",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-078",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "Which function in Excel checks whether a condition is true or not?",
+   "options": [
+    "SUM",
+    "COUNT",
+    "IF",
+    "AVERAGE",
+    "None"
+   ],
+   "answer": "IF",
+   "explanation": "IF ফাংশন শর্ত যাচাই করে: সত্য হলে এক ফলাফল, মিথ্যা হলে অন্য ফলাফল দেখায় — =IF(শর্ত, x, y)।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 67",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-079",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "In Excel, Rows are labelled as ____.",
+   "options": [
+    "A, B, C, etc",
+    "1, 2, 3 etc",
+    "A1, A2, etc",
+    "$A$1, $A$2, etc",
+    "None"
+   ],
+   "answer": "1, 2, 3 etc",
+   "explanation": "Excel-এ সারি (Row) 1, 2, 3… এবং কলাম A, B, C… দিয়ে চিহ্নিত।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 67",
+   "confidence": "high"
+  },
+  {
+   "id": "pb07_pgcl_am_2021-080",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইনপুট-আউটপুট ও সফটওয়্যার",
+   "question": "Which one is not a Function in MS Excel?",
+   "options": [
+    "SUM",
+    "AVG",
+    "MAX",
+    "MIN",
+    "None"
+   ],
+   "answer": "AVG",
+   "explanation": "Excel-এ যোগফল SUM, সর্বোচ্চ MAX, সর্বনিম্ন MIN; গড়ের ফাংশন AVERAGE — AVG নয়।",
+   "source": "পেট্রোবাংলা: পশ্চিমাঞ্চল গ্যাস সহকারী ব্যবস্থাপক (প্রশাসন) ২০২১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 67",
+   "confidence": "high"
+  }
+ ]
+}
