@@ -22,4 +22,28 @@ Q = [
  (9, BN, MOD, "'দিবারাত্রির কাব্য' কার লেখা উপন্যাস?", ["তারাশঙ্কর বন্দ্যোপাধ্যায়", "শ্রীকুমার বন্দ্যোপাধ্যায়", "ঈশানচন্দ্র বন্দ্যোপাধ্যায়", "মানিক বন্দ্যোপাধ্যায়"], "ঘ", ""),
  (10, BN, NZ, "কাজী নজরুল ইসলাম রচিত গল্প কোনটি?", ["পদ্মরাগ", "পদ্মগোখরা", "পদ্মাপুরাণ", "পদ্মাবতী"], "খ", ""),
 ]
-# RESUME: Q11 onward — next page to read: 147
+Q += [
+ (11, BN, MOD, "'আনোয়ারা' গ্রন্থটি কার রচনা?", ["কাজী এমদাদুল হক", "মীর মশাররফ হোসেন", "মোহাম্মদ নজিবর রহমান", "ইসমাইল হোসেন সিরাজী"], "গ", "", "১৯১৪।"),
+ (12, BN, "বাংলা সাহিত্য: ছদ্মনাম ও উপাধি", "'বীরবল' ছদ্মনামে কে লিখতেন?", ["রবীন্দ্রনাথ ঠাকুর", "মুনীর চৌধুরী", "সমরেশ বসু", "প্রমথ চৌধুরী"], "ঘ", ""),
+ (13, BN, "বানান শুদ্ধি", "কোনটি শুদ্ধ বানান?", ["আকাংখা", "আকাঙ্ক্ষা", "আকাঙ্খা", "আকাংক্ষা"], "খ", ""),
+ (14, BN, "সমার্থক শব্দ", "কোনটি 'বাতাস' শব্দের সমার্থক নয়?", ["পাবক", "মারুত", "পবন", "অনিল"], "ক", "", "পাবক = অগ্নি।"),
+ (15, BN, "বর্ণ ও ধ্বনি", "ভাষার ক্ষুদ্রতম একক কোনটি?", ["বর্ণ", "শব্দ", "অক্ষর", "ধ্বনি"], "ঘ", ""),
+ (16, BN, "বাক্য", "'মা ছিল না বলে কেউ তার চুল বেঁধে দেয়নি।' এটি একটি—", ["জটিল বাক্য", "যৌগিক বাক্য", "সরল বাক্য", "মিশ্র বাক্য"], "গ", ""),
+ (17, BN, "বাগধারা", "'গাছপাথর' বাগধারাটির অর্থ—", ["ভূমিকা করা", "হিসাব-নিকাশ", "অসম্ভব বস্তু", "বাড়াবাড়ি করা"], "খ", ""),
+ (18, BN, MOD, "'তুমি অধম, তাই বলিয়া আমি উত্তম হইব না কেন?' এই প্রবাদটির রচয়িতা কে?", ["মীর মশাররফ হোসেন", "রোকেয়া সাখাওয়াত হোসেন", "বঙ্কিমচন্দ্র চট্টোপাধ্যায়", "রবীন্দ্রনাথ ঠাকুর"], "গ", "", "'কপালকুণ্ডলা'।"),
+ (19, BN, MOD, "ভাষা আন্দোলন বিষয়ক উপন্যাস কোনটি?", ["আরেক ফাল্গুন", "জীবন ঘষে আগুন", "নন্দিত নরকে", "পিঙ্গল আকাশ"], "ক", "", "জহির রায়হান (১৯৬৯)।"),
+ (20, BN, MOD, "মুক্তিযুদ্ধনির্ভর রচনা কোনটি?", ["এইসব দিন রাত্রি", "নূরলদীনের সারা জীবন", "একাত্তরের দিনগুলি", "সৎ মানুষের খোঁজে"], "গ", "", "জাহানারা ইমাম।"),
+ (21, E, "Synonym", "Choose the correct synonym for — 'Extempore'", ["Planned", "Improvise", "Impromtu", "Immediate"], "গ", ""),
+ (22, E, "Synonym", "Choose the correct synonym for — 'Menacing'.", ["Encouraging", "Alarming", "Promising", "Auspicious"], "খ", ""),
+ (23, E, "Antonym", "Choose the correct antonym for — 'Oblige'.", ["Bind", "Require", "Bother", "Censure"], "গ", ""),
+ (24, E, "Antonym", "Choose the correct antonym for — 'Cynical'.", ["Pessimistic", "Gullible", "Equivocal", "Liberal"], "খ", ""),
+ (25, E, "Degree", "Select the alternative which best expresses the meaning of the given sentence : \"We were no more surprised than Rahman.\"", ["We were less surprised than Rahman.", "We were all surprised.", "Rahman was less surprised than us.", "We were as surprised as Rahman."], "ঘ", ""),
+ (26, E, "Sentence Correction", "Select the alternative which best expresses the meaning of the given sentence : \"Not once has our neighbour invited us into his house.\"", ["Our neighbour has invited us into his house not once but many times.", "Our neighbour has never invited us into his house.", "Occasionally our neighbour has invited us into his house.", "Our neighbour has not always invited us into his house."], "খ", ""),
+ (27, E, "Verb", "Choose a suitable word/phrase to fill in the blanks : Travellers — their reservation well in advance if they want to visit the St. Martins island.", ["had better to get", "had to better get", "had better get", "had better got"], "গ", ""),
+ (28, E, "Clause", "Choose a suitable word/phrase to fill in the blanks : After food has been dried or canned — for later consumption.", ["it should be stored", "that it should be stored", "should be stored", "which should be stored"], "ক", ""),
+ (29, E, "Idioms & Phrases", "Choose the word/phrase that best retains the meaning of the underlined phrase : Despite being a brilliant scientist, he does not seem to <u>get his ideas across</u>.", ["make his ideas understood", "get his ideas down pat", "summarise his ideas", "put together his ideas"], "ক", ""),
+ (30, E, "Synonym", "Choose the word that best retains the meaning of the underlined word : What may be considered <u>courteous</u> in one culture may be arrogant in another.", ["flimsy", "coarse", "gracious", "friendly"], "গ", ""),
+ (31, E, "Sentence Correction", "Identify the incorrect word/phrase : <u>Every</u> man or woman <u>should</u> vote <u>for</u> the candidate of <u>their</u> choice.", ["Every", "should", "for", "their"], "ঘ", "", "Every + singular noun ⇒ his/her।"),
+ (32, E, "Sentence Correction", "Identify the incorrect word/phrase : A doctor may be able <u>to diagnose</u> a problem <u>perfect</u>, but he may not able to find a drug <u>to which</u> the patient <u>will respond</u>.", ["to diagnose", "perfect", "to which", "will respond"], "খ", "", "perfect → perfectly (adverb)।"),
+]
+# RESUME: Q33 onward — next page to read: 149
