@@ -45,7 +45,8 @@ a typing aid) → scripts/ingest/ovizatri/<pages>.py → validate. Lists (term �
 | ৫০তম বিসিএস | BCS QB P1 pp. 1–13 (অগ্রদূত) | bcs/bcs50.json | 197 (Q80 skipped; 3 low) | |
 | ৪৯তম বিসিএস (বিশেষ) | BCS QB P1 pp. 14–25 (উত্তরণ) | bcs/bcs49.json | 98 (Q18, Q69 'Blank' skipped; 3 low) | 100-mark general part only; pp. 26–30 = Bangla subject paper Q101–200 → skipped (DECISIONS #36) |
 | ৪৮তম বিসিএস (বিশেষ) | 41-48 pp. 8–13 (অগ্রদূত) | bcs/bcs48.json | 99 (Q27 needs a figure; 2 low) | প্রশ্নপত্র-১ only; pp. 1–7, 14–19 = মেডিকেল/ডেন্টাল প্রশ্নপত্র-২ → skipped |
+| ৪৫তম বিসিএস | 41-48 pp. 33–43 (অগ্রদূত) | bcs/bcs45.json | 193 (skipped 178, 179, 181, 183, 185–187 — figures/garbled; 9 low) | |
 | ৪৬তম বিসিএস | 41-48 pp. 20–32 (অগ্রদূত) | bcs/bcs46.json | 192 (skipped 9, 22, 25, 26, 28, 30, 45 — figures / answer not in options; book has no Q200; 6 low) | |
 
-**RESUME HERE (Question Bank):** `41-48 BCS Question Bank - Porikha.com -.pdf` p. 33 (after the 46th),
-find 47th and 45th … 41st (header strips: pdftoppm -r 45, top 13%). Then `40-10 BCS …` (342 pp), `BCIC QB` (67 pp), Petrobangla (172 pp, 2-page spreads).
+**RESUME HERE (Question Bank):** `41-48 BCS Question Bank - Porikha.com -.pdf` p. 44 (after the 45th),
+find 47th, 44th … 41st (header strips: pdftoppm -r 45, top 13%). Then `40-10 BCS …` (342 pp), `BCIC QB` (67 pp), Petrobangla (172 pp, 2-page spreads).

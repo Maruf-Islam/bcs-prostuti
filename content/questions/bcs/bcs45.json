@@ -1,0 +1,3480 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "bcs45",
+ "questions": [
+  {
+   "id": "bcs45-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "'ধ্বনি' সম্পর্কে নিচের কোন বাক্যটি সঠিক নয়?",
+   "options": [
+    "ধ্বনি দৃশ্যমান",
+    "মানুষের ভাষার মূলে আছে কতগুলো ধ্বনি",
+    "ধ্বনি উচ্চারণীয় ও শ্রবণীয়",
+    "অর্থবোধক ধ্বনিগুলোই মানুষের বিভিন্ন ভাষার বাগ্‌ধ্বনি"
+   ],
+   "answer": "ধ্বনি দৃশ্যমান",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ৩০৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "স্বরান্ত অক্ষরকে কী বলে?",
+   "options": [
+    "একাক্ষর",
+    "মুক্তাক্ষর",
+    "বদ্ধাক্ষর",
+    "যুক্তাক্ষর"
+   ],
+   "answer": "মুক্তাক্ষর",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "শুদ্ধ বানানের গুচ্ছ কোনটি?",
+   "options": [
+    "শিরশ্ছেদ, দরিদ্রতা, সমীচীন",
+    "শিরোশ্ছেদ, দারিদ্র্য, সমীচিন",
+    "শিরঃশ্ছেদ, দরিদ্রতা, সমিচীন",
+    "শিরচ্ছেদ, দরিদ্রতা, সমীচীন"
+   ],
+   "answer": "শিরশ্ছেদ, দরিদ্রতা, সমীচীন",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ৩৩৬, ৩৩৮, ৩৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের উৎস",
+   "question": "আরবি 'কলম' শব্দটি 'কলমোস' শব্দ থেকে এসেছে। 'কলমোস' কোন ভাষার শব্দ?",
+   "options": [
+    "পাঞ্জাবি",
+    "ফরাসি",
+    "গ্রিক",
+    "স্পেনিশ"
+   ],
+   "answer": "গ্রিক",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা ভাষা ও ব্যাকরণ পরিচিতি",
+   "question": "'ভাষা চিন্তার শুধু বাহনই নয়, চিন্তার প্রসূতিও।' মন্তব্যটি কোন ভাষা- চিন্তকের?",
+   "options": [
+    "সুনীতিকুমার চট্টোপাধ্যায়",
+    "মুহম্মদ শহীদুল্লাহ্‌",
+    "মুহম্মদ এনামুল হক",
+    "সুকুমার সেন"
+   ],
+   "answer": "সুকুমার সেন",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা ভাষা ও ব্যাকরণ পরিচিতি",
+   "question": "সর্বপ্রথম বাংলা ভাষার ব্যাকরণ রচনা করেন কে?",
+   "options": [
+    "মনোএল দ্য আস্‌সুম্পসাঁও",
+    "রাজা রামমোহন রায়",
+    "রামেন্দ্র সুন্দর ত্রিবেদী",
+    "ন্যাথানিয়েল ব্রাসি হ্যালহেড"
+   ],
+   "answer": "মনোএল দ্য আস্‌সুম্পসাঁও",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ৩০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বর্ণ ও ধ্বনি",
+   "question": "উচ্চারণের রীতি অনুযায়ী নিচের কোনটি উচ্চমধ্য-সম্মুখ স্বরধ্বনি?",
+   "options": [
+    "অ",
+    "আ",
+    "ও",
+    "এ"
+   ],
+   "answer": "এ",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ৩১১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমার্থক শব্দ",
+   "question": "'তাম্বুলিক' শব্দের সমার্থক নয় কোনটি?",
+   "options": [
+    "পান-ব্যবসায়ী",
+    "পর্ণকার",
+    "তামসিক",
+    "বারুই"
+   ],
+   "answer": "তামসিক",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ৪৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "অব্যয়",
+   "question": "'তুমি তো ভারি সুন্দর ছবি আঁক।' বাক্যটিতে কোন প্রকারের অব্যয় পদ ব্যবহৃত হয়েছে?",
+   "options": [
+    "পদান্বয়ী অব্যয়",
+    "অনুসর্গ অব্যয়",
+    "অনন্বয়ী অব্যয়",
+    "অনুকার অব্যয়"
+   ],
+   "answer": "অনন্বয়ী অব্যয়",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ৫০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-010",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের প্রকারভেদ",
+   "question": "নিচের কোনটি যৌগিক শব্দ?",
+   "options": [
+    "প্রবীণ",
+    "জেঠামি",
+    "সরোজ",
+    "মিতালি"
+   ],
+   "answer": "মিতালি",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ৪৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-011",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাক্যশুদ্ধি",
+   "question": "'সুনামীর তান্ডবে অনেকেই সর্বশান্ত হয়েছে।' বাক্যটিতে কয়টি ভুল আছে?",
+   "options": [
+    "একটি",
+    "দুটি",
+    "তিনটি",
+    "ভুল নেই"
+   ],
+   "answer": "তিনটি",
+   "explanation": "শুদ্ধ বাক্য: সুনামির তাণ্ডবে অনেকেই সর্বস্বান্ত হয়েছে।",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-012",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "প্রত্যয়",
+   "question": "কৃদন্ত পদের পূর্ববর্তী পদকে কী বলে?",
+   "options": [
+    "উপপদ",
+    "প্রাতিপদিক",
+    "প্রপদ",
+    "পূর্বপদ"
+   ],
+   "answer": "উপপদ",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ৪০০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-013",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পদ প্রকরণ",
+   "question": "'তোমার নাম কী?'- এখানে 'কী' কোন প্রকারের পদ?",
+   "options": [
+    "প্রশ্নবাচক",
+    "অব্যয়",
+    "সর্বনাম",
+    "বিশেষণ"
+   ],
+   "answer": "সর্বনাম",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ৫০৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-014",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বিপরীতার্থক শব্দ",
+   "question": "'সরল' শব্দের বিপরীতার্থক নয় নিচের কোনটি?",
+   "options": [
+    "কুটিল",
+    "জটিল",
+    "বক্র",
+    "গরল"
+   ],
+   "answer": "গরল",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ৪৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-015",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "'Rank' শব্দের বাংলা পরিভাষা কী?",
+   "options": [
+    "পদ",
+    "পদমর্যাদা",
+    "মাত্রা",
+    "উচ্চতা"
+   ],
+   "answer": "পদমর্যাদা",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-016",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: প্রাচীন যুগ (চর্যাপদ)",
+   "question": "চর্যাপদের তিব্বতি অনুবাদ প্রকাশ করেন কে?",
+   "options": [
+    "প্রবোধচন্দ্র বাগচী",
+    "যতীন্দ্রমোহন বাগচী",
+    "প্রফুল্ল মোহন বাগচী",
+    "প্রণয়ভূষণ বাগচী"
+   ],
+   "answer": "প্রবোধচন্দ্র বাগচী",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-017",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: অন্ধকার যুগ",
+   "question": "'গীতগোবিন্দ' কাব্যের রচয়িতা জয়দেব কার সভাকবি ছিলেন?",
+   "options": [
+    "শশাঙ্কদেবের",
+    "লক্ষ্মণসেনের",
+    "যশোবর্ধনের",
+    "হর্ষবর্ধনের"
+   ],
+   "answer": "লক্ষ্মণসেনের",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-018",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "কবি যশোরাজ খান বৈষ্ণবপদ রচনা করেন কোন ভাষায়?",
+   "options": [
+    "ব্রজবুলি",
+    "বাংলা",
+    "সংস্কৃত",
+    "হিন্দি"
+   ],
+   "answer": "ব্রজবুলি",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-019",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "নিচের কোন জন যুদ্ধকাব্যের রচয়িতা নন?",
+   "options": [
+    "দৌলত উজির বাহরাম খাঁ",
+    "সাবিরিদ খাঁ",
+    "সৈয়দ সুলতান",
+    "সৈয়দ নূরুদ্দীন"
+   ],
+   "answer": "সৈয়দ নূরুদ্দীন",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-020",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: মধ্যযুগ",
+   "question": "কোনটি কবি জৈনুদ্দিনের কাব্যগ্রন্থ?",
+   "options": [
+    "রসুল বিজয়",
+    "মক্কা বিজয়",
+    "রসুলচরিত",
+    "মক্কানামা"
+   ],
+   "answer": "রসুল বিজয়",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-021",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'বিদ্যাসাগর ও বাঙালি সমাজ' গ্রন্থের রচয়িতা কে?",
+   "options": [
+    "বিনয় ঘোষ",
+    "সুবিনয় ঘোষ",
+    "বিনয় ভট্টাচার্য",
+    "বিনয় বর্মণ"
+   ],
+   "answer": "বিনয় ঘোষ",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-022",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "প্রথম সাহিত্যিক গদ্যের স্রষ্টা কে?",
+   "options": [
+    "রাজা রামমোহন রায়",
+    "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+    "মৃত্যুঞ্জয় বিদ্যালঙ্কার",
+    "বঙ্কিমচন্দ্র চট্টোপাধ্যায়"
+   ],
+   "answer": "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ১২০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-023",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "প্যারীচাঁদ মিত্রের 'আলালের ঘরের দুলাল' প্রথম গ্রন্থাকারে প্রকাশিত হয় কত সালে?",
+   "options": [
+    "১৮৫৮ সালে",
+    "১৯৭৮ সালে",
+    "১৮৪৮ সালে",
+    "১৮৬৮ সালে"
+   ],
+   "answer": "১৮৫৮ সালে",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ১১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-024",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: রবীন্দ্রনাথ ঠাকুর",
+   "question": "শচীশ, দামিনী ও শ্রীবিলাস রবীন্দ্রনাথ ঠাকুরের কোন উপন্যাসের চরিত্র?",
+   "options": [
+    "চতুরঙ্গ",
+    "চার অধ্যায়",
+    "নৌকাডুবি",
+    "ঘরে বাইরে"
+   ],
+   "answer": "চতুরঙ্গ",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত রিসেন্ট জব, জুন, ২০২২, পৃ. ২৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-025",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'তুমি মা কল্পতরু, আমরা সব পোষাগরু'- এই কবিতাংশটির রচয়িতা কে?",
+   "options": [
+    "রঙ্গলাল বন্দ্যোপাধ্যায়",
+    "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+    "হেমচন্দ্র বন্দ্যোপাধ্যায়",
+    "ঈশ্বরচন্দ্র গুপ্ত"
+   ],
+   "answer": "ঈশ্বরচন্দ্র গুপ্ত",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-026",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "মীর মশাররফ হোসেনের কোন গ্রন্থের উপজীব্য হিন্দু-মুসলমানের বিরোধ?",
+   "options": [
+    "গো-জীবন",
+    "ইসলামের জয়",
+    "এর উপায় কী",
+    "বসন্তকুমারী নাটক"
+   ],
+   "answer": "গো-জীবন",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ১৪১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-027",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: রবীন্দ্রনাথ ঠাকুর",
+   "question": "রবীন্দ্রনাথ ঠাকুর কত বয়সে ছোটগল্পকার হিসেবে আত্মপ্রকাশ করেন?",
+   "options": [
+    "১০ বছর",
+    "১২ বছর",
+    "১৪ বছর",
+    "১৬ বছর"
+   ],
+   "answer": "১৬ বছর",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ১৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-028",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "নিচের কোনটি বিভূতিভূষণ বন্দ্যোপাধ্যায়ের গল্পগ্রন্থ নয়?",
+   "options": [
+    "ইছামতি",
+    "মেঘমল্লার",
+    "মৌরিফুল",
+    "যাত্রাবদল"
+   ],
+   "answer": "ইছামতি",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ১৮১, ১৮২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-029",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: কাজী নজরুল ইসলাম",
+   "question": "'আমার পথ' প্রবন্ধটি কাজী নজরুল ইসলামের কোন গ্রন্থ থেকে সংকলিত হয়েছে?",
+   "options": [
+    "যুগ-বাণী",
+    "রুদ্র-মঙ্গল",
+    "দুর্দিনের যাত্রী",
+    "রাজবন্দির জবানবন্দি"
+   ],
+   "answer": "রুদ্র-মঙ্গল",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত রিসেন্ট জব, জানুয়ারি, ২০২৩, পৃ. ৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-030",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'জীবন ও বৃক্ষ' প্রবন্ধে মোতাহের হোসেন চৌধুরী কাকে তপোবন প্রেমিক বলেছেন?",
+   "options": [
+    "বিভূতিভূষণ বন্দ্যোপাধ্যায়কে",
+    "জসীম উদদীনকে",
+    "রবীন্দ্রনাথ ঠাকুরকে",
+    "শরৎচন্দ্র চট্টোপাধ্যায়কে"
+   ],
+   "answer": "রবীন্দ্রনাথ ঠাকুরকে",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ২১৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-031",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'আমি যখন জেলে যাই তখন ওর বয়স মাত্র কয়েক মাস।' - এখানে 'ওর' বলতে শেখ মুজিবুর রহমান কাকে বুঝিয়েছেন?",
+   "options": [
+    "শেখ নাসেরকে",
+    "শেখ কামালকে",
+    "শেখ হাসিনাকে",
+    "শেখ রেহেনাকে"
+   ],
+   "answer": "শেখ কামালকে",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-032",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "আখতারুজ্জামান ইলিয়াস জন্মগ্রহণ করেন কোথায়?",
+   "options": [
+    "গাইবান্ধায়",
+    "বগুড়ায়",
+    "ঢাকায়",
+    "সিরাজগঞ্জে"
+   ],
+   "answer": "গাইবান্ধায়",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ২৮০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-033",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "ছন্দ",
+   "question": "মাইকেল মধুসূদন দত্ত প্রবর্তিত 'অমিত্রাক্ষর ছন্দ' প্রকৃত পক্ষে বাংলা কোন ছন্দের নব-রূপায়ণ?",
+   "options": [
+    "স্বরবৃত্ত ছন্দ",
+    "অক্ষরবৃত্ত ছন্দ",
+    "মাত্রাবৃত্ত ছন্দ",
+    "গৈরিশ ছন্দ"
+   ],
+   "answer": "অক্ষরবৃত্ত ছন্দ",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-034",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'বুক তার বাংলাদেশের হৃদয়' কাব্যগ্রন্থের রচয়িতা কে?",
+   "options": [
+    "সৈয়দ শামসুল হক",
+    "শামসুর রাহমান",
+    "হাসান হাফিজুর রহমান",
+    "আহসান হাবীব"
+   ],
+   "answer": "শামসুর রাহমান",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ২৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-035",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "'দুর্দিনের দিনলিপি' স্মৃতিগ্রন্থটি কার লেখা?",
+   "options": [
+    "আবুল ফজল",
+    "আবদুল কাদির",
+    "জাহানারা ইমাম",
+    "মুশতারি শফী"
+   ],
+   "answer": "আবুল ফজল",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলা, ১২তম সংস্করণ, পৃ. ২১০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-036",
+   "subject": "English Language & Literature",
+   "topic": "Pronoun",
+   "question": "She insisted on ... leaving the house.",
+   "options": [
+    "he",
+    "him",
+    "himself",
+    "his"
+   ],
+   "answer": "his",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৭৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-037",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "The phrase \"Achilles' heel\" means-",
+   "options": [
+    "a strong point",
+    "a strong solution",
+    "a weak point",
+    "a permanent solution"
+   ],
+   "answer": "a weak point",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৬০৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-038",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "He does not adhere ... any principle.",
+   "options": [
+    "by",
+    "in",
+    "at",
+    "to"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ২১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-039",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Millennium is a period of-",
+   "options": [
+    "100 year",
+    "1000 year",
+    "1 million year",
+    "1 billion year"
+   ],
+   "answer": "1000 year",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৭৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-040",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "Identify the passive form of the following sentence: \"Who has broken this jug?\"",
+   "options": [
+    "By whom has this jug been broken?",
+    "By whom has this jug broken?",
+    "By whom this jug has been broken?",
+    "Whom has this jug been broken?"
+   ],
+   "answer": "By whom has this jug been broken?",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৪১৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-041",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who is not a Victorian poet?",
+   "options": [
+    "Alfred Tennyson",
+    "Robert Browning",
+    "William Wordsworth",
+    "Matthew Arnold"
+   ],
+   "answer": "William Wordsworth",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৮৪৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-042",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Which of the following novels was written by George Orwell?",
+   "options": [
+    "1984",
+    "Brave New World",
+    "A Clockwork Orange",
+    "For Whom the Bell Tolls"
+   ],
+   "answer": "1984",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৮৮৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-043",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Identify the correct sentence:",
+   "options": [
+    "She speaks English like English.",
+    "She speaks the English like English.",
+    "She speaks the English like the English.",
+    "She speaks English like the English."
+   ],
+   "answer": "She speaks English like the English.",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-044",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "When one makes a promise, one must not go ... on it.",
+   "options": [
+    "forward",
+    "back",
+    "by",
+    "around"
+   ],
+   "answer": "back",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ১৩৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-045",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "I can't <u>put up with</u> him any more. Here \"put up with\" means:",
+   "options": [
+    "To protect",
+    "To terminate",
+    "To tolerate",
+    "To prevent"
+   ],
+   "answer": "To tolerate",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ১৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-046",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "The poem \"To His Copy Mistress\" was written by:",
+   "options": [
+    "Andrew Marvell",
+    "John Donne",
+    "George Herbert",
+    "Henry Vaughan"
+   ],
+   "answer": "Andrew Marvell",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৮৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-047",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "The synonym of 'altitude' is-",
+   "options": [
+    "height",
+    "width",
+    "length",
+    "depth"
+   ],
+   "answer": "height",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-048",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "The character, Elizabeth Bennett, appears in the novel-",
+   "options": [
+    "Pride and Prejudice.",
+    "Tess of the D'Urberville",
+    "Wuthering Heights",
+    "Jane Eyre"
+   ],
+   "answer": "Pride and Prejudice.",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৮৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-049",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "This could have worked if I ... been more far-sighted.",
+   "options": [
+    "have",
+    "had",
+    "might",
+    "would"
+   ],
+   "answer": "had",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৪৯৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-050",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "What may be considered courteous in one culture may be <u>arrogant</u> in another. Here the underlined word 'arrogant' means-",
+   "options": [
+    "rude",
+    "gracious",
+    "coarse",
+    "pretentious"
+   ],
+   "answer": "pretentious",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-051",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Don Juan was composed by-",
+   "options": [
+    "W B Yeats",
+    "E. B. Browning",
+    "George Gordon Byron",
+    "Alexander Pope"
+   ],
+   "answer": "George Gordon Byron",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৮৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-052",
+   "subject": "English Language & Literature",
+   "topic": "English Grammar",
+   "question": "Identify the imperative sentence:",
+   "options": [
+    "Shut up!",
+    "Shahin is playing football.",
+    "I shall cook dinner now.",
+    "What is your name?"
+   ],
+   "answer": "Shut up!",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৪৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-053",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "'Black Death' is the name of a-",
+   "options": [
+    "fever",
+    "black fever",
+    "plague pandemic",
+    "death of black people"
+   ],
+   "answer": "plague pandemic",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-054",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "'Ulysses' is a poem written by-",
+   "options": [
+    "Robert Browning",
+    "Wordsworth",
+    "S. T. Coleridge",
+    "Alfred Tennyson"
+   ],
+   "answer": "Alfred Tennyson",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৮৭৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-055",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Who wrote the poem 'Ozymandias'?",
+   "options": [
+    "Thomas Hardy",
+    "Robert Frost",
+    "P. B. Shelley",
+    "Edmund Spenser"
+   ],
+   "answer": "P. B. Shelley",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৮৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-056",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Clym Yeobright is the protagonist of the novel-",
+   "options": [
+    "David Copperfield",
+    "Adam Bede",
+    "A Passage to India",
+    "The Return of the Native"
+   ],
+   "answer": "The Return of the Native",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-057",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "The train is running ... forty miles an hour.",
+   "options": [
+    "on",
+    "to",
+    "at",
+    "for"
+   ],
+   "answer": "at",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ১৯২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-058",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "He divided the money ... the two children.",
+   "options": [
+    "between",
+    "over",
+    "among",
+    "in between"
+   ],
+   "answer": "between",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ১৯৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-059",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "No one can ... that he is clever.",
+   "options": [
+    "defy",
+    "deny",
+    "admire",
+    "denounce"
+   ],
+   "answer": "deny",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৮০১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-060",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verb",
+   "question": "Choose the right form of verb: The boy (to lie) on the floor yesterday.",
+   "options": [
+    "lies",
+    "lied",
+    "lay",
+    "layed"
+   ],
+   "answer": "lay",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ১১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-061",
+   "subject": "English Language & Literature",
+   "topic": "Voice Change",
+   "question": "She played on the flute. Passive form is-",
+   "options": [
+    "The flute was played by her.",
+    "The flute was played on by her.",
+    "The flute was played to her.",
+    "The flute was being played by her."
+   ],
+   "answer": "The flute was played on by her.",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৪১০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-062",
+   "subject": "English Language & Literature",
+   "topic": "Antonym",
+   "question": "Antonym for Adieu-",
+   "options": [
+    "Farewell",
+    "Good bye",
+    "Hello",
+    "Valediction"
+   ],
+   "answer": "Hello",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-063",
+   "subject": "English Language & Literature",
+   "topic": "Structural Sentences (Simple-Complex-Compound)",
+   "question": "'Walk fast lest you should miss the train.' This is a-",
+   "options": [
+    "Simple sentence",
+    "Compound sentence",
+    "Complex sentence",
+    "Interrogative sentence"
+   ],
+   "answer": "Complex sentence",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-064",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "A number of singers in a church is called-",
+   "options": [
+    "Choir",
+    "Cast",
+    "Claque",
+    "Clump"
+   ],
+   "answer": "Choir",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-065",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Put the right word in the blank: He reached the ... of his literary career.",
+   "options": [
+    "abattoir",
+    "acme",
+    "admonish",
+    "abdicate"
+   ],
+   "answer": "acme",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-066",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Anger may be compared ... fire.",
+   "options": [
+    "to",
+    "within",
+    "against",
+    "into"
+   ],
+   "answer": "to",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ২২৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-067",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Correction",
+   "question": "Choose the correct sentence:",
+   "options": [
+    "He discussed the matter.",
+    "He discussed about the matter.",
+    "He discussed on the matter.",
+    "None of the above."
+   ],
+   "answer": "He discussed the matter.",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ১৯৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-068",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Identify the correctly spelt word:",
+   "options": [
+    "Horroscope",
+    "Pneumonia",
+    "Occassion",
+    "Embarass"
+   ],
+   "answer": "Pneumonia",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৭৪৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-069",
+   "subject": "English Language & Literature",
+   "topic": "English Literature",
+   "question": "Desdemona is a character in the following Shakespearean play:",
+   "options": [
+    "Macbeth",
+    "Othello",
+    "Hamlet",
+    "King Lear"
+   ],
+   "answer": "Othello",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৮৯৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-070",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Meteorology is related to-",
+   "options": [
+    "concrete slabs",
+    "motor vehicles",
+    "weather forecasting",
+    "motor neuron disease"
+   ],
+   "answer": "weather forecasting",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Competitive English, পৃ. ৭৬৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-071",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ব্রিটিশ আমল ও স্বাধীনতা আন্দোলন",
+   "question": "'ভারত ছাড়' আন্দোলন শুরু হয়-",
+   "options": [
+    "১৯১৭ সালে",
+    "১৯২৭ সালে",
+    "১৯৩৭ সালে",
+    "১৯৪২ সালে"
+   ],
+   "answer": "১৯৪২ সালে",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৬৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-072",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভাষা আন্দোলন",
+   "question": "'সর্বদলীয় রাষ্ট্রভাষা সংগ্রাম কমিটি' গঠিত হয়-",
+   "options": [
+    "১৯৪৮ সালে",
+    "১৯৫০ সালে",
+    "১৯৫২ সালে",
+    "১৯৫৪ সালে"
+   ],
+   "answer": "১৯৪৮ সালে",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-073",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "রাজনীতি ও শাসনব্যবস্থা",
+   "question": "বাংলাদেশের জাতীয় সংসদের অধিবেশন আহ্বান করেন কে?",
+   "options": [
+    "রাষ্ট্রপতি",
+    "স্পিকার",
+    "চীফ হুইপ",
+    "প্রধানমন্ত্রী"
+   ],
+   "answer": "রাষ্ট্রপতি",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৩৬৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-074",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পাকিস্তান আমল ও স্বাধিকার আন্দোলন",
+   "question": "'ঐতিহাসিক ছয় দফা' বঙ্গবন্ধু শেখ মুজিবুর রহমান আনুষ্ঠানিকভাবে ঘোষণা করেন-",
+   "options": [
+    "৫ ফেব্রুয়ারি, ১৯৬৬",
+    "২৩ মার্চ, ১৯৬৬",
+    "২৬ মার্চ, ১৯৬৬",
+    "৩১ মার্চ, ১৯৬৬"
+   ],
+   "answer": "২৩ মার্চ, ১৯৬৬",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ১০০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-075",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পাকিস্তান আমল ও স্বাধিকার আন্দোলন",
+   "question": "'পূর্ব পাকিস্তান আওয়ামী মুসলিম লীগ' প্রতিষ্ঠাকালীন সাধারণ সম্পাদক-",
+   "options": [
+    "শেখ মুজিবুর রহমান",
+    "শামসুল হক",
+    "আতাউর রহমান খান",
+    "আবুল হাশিম"
+   ],
+   "answer": "শামসুল হক",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৭৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-076",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "'প্রজাতন্ত্রের রাষ্ট্রভাষা বাংলা' কথাটি সংবিধানের কোন অনুচ্ছেদে বলা হয়েছে?",
+   "options": [
+    "অনুচ্ছেদ ২",
+    "অনুচ্ছেদ ৩",
+    "অনুচ্ছেদ ৪",
+    "অনুচ্ছেদ ৫"
+   ],
+   "answer": "অনুচ্ছেদ ৩",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৩৫৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-077",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "question": "ঐতিহাসিক ৭ মার্চের ভাষণ সংবিধানের কোন তফসিলে আছে?",
+   "options": [
+    "চতুর্থ তফসিল",
+    "পঞ্চম তফসিল",
+    "ষষ্ঠ তফসিল",
+    "সপ্তম তফসিল"
+   ],
+   "answer": "পঞ্চম তফসিল",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৩৭৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-078",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বিচার বিভাগ",
+   "question": "বাংলাদেশের সংবিধান অনুযায়ী 'কোর্ট অব্ রেকর্ড' হিসাবে গণ্য-",
+   "options": [
+    "লেবার কোর্ট",
+    "জজ কোর্ট",
+    "হাই কোর্ট",
+    "সুপ্রীম কোর্ট"
+   ],
+   "answer": "সুপ্রীম কোর্ট",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৩৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-079",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "উন্নয়ন পরিকল্পনা",
+   "question": "বাংলাদেশে মোট কতটি পঞ্চবার্ষিকী পরিকল্পনা গ্রহণ করা হয়েছে?",
+   "options": [
+    "৬টি",
+    "৭টি",
+    "৮টি",
+    "৯টি"
+   ],
+   "answer": "৮টি",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ২৯০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-080",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "বাংলাদেশের কয়টি জেলার সাথে 'সুন্দরবন' সংযুক্ত আছে?",
+   "options": [
+    "৪টি",
+    "৫টি",
+    "৬টি",
+    "৭টি"
+   ],
+   "answer": "৫টি",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ২৩৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-081",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "মহান মুক্তিযুদ্ধের সময় ঢাকা শহর কোন সেক্টরের অন্তর্ভুক্ত ছিল?",
+   "options": [
+    "২ নম্বর",
+    "৩ নম্বর",
+    "৪ নম্বর",
+    "৫ নম্বর"
+   ],
+   "answer": "২ নম্বর",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ১২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-082",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "জাতীয় দিবস ও প্রতীক",
+   "question": "'জয় বাংলা'-কে জাতীয় স্লোগান হিসেবে মন্ত্রিসভায় কত তারিখে অনুমোদন করা হয়?",
+   "options": [
+    "২ মার্চ, ২০২২",
+    "৩ মার্চ, ২০২২",
+    "৪ মার্চ, ২০২২",
+    "৫ মার্চ, ২০২২"
+   ],
+   "answer": "২ মার্চ, ২০২২",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত রিসেন্ট জব সলুশন; জুন-২০২২, পৃ. ৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-083",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "বাংলাদেশে সরকারি কর্ম কমিশন কবে গঠিত হয়?",
+   "options": [
+    "৬ এপ্রিল, ১৯৭২",
+    "৭ এপ্রিল, ১৯৭২",
+    "৮ এপ্রিল, ১৯৭২",
+    "৯ এপ্রিল, ১৯৭২"
+   ],
+   "answer": "৮ এপ্রিল, ১৯৭২",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৩৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-084",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের অর্থনীতি",
+   "question": "'e-TIN' চালু করা হয় কত সালে?",
+   "options": [
+    "২০১৩ সালে",
+    "২০১৪ সালে",
+    "২০১৫ সালে",
+    "২০১৬ সালে"
+   ],
+   "answer": "২০১৩ সালে",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-085",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "আইন ও প্রশাসন",
+   "question": "কত সালে মানি লন্ডারিং প্রতিরোধ আইনটি প্রবর্তন করা হয়?",
+   "options": [
+    "২০১১ সালে",
+    "২০১২ সালে",
+    "২০১৩ সালে",
+    "২০১৪ সালে"
+   ],
+   "answer": "২০১২ সালে",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-086",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "শক্তি ও খনিজ সম্পদ",
+   "question": "দেশের কোন জেলায় সর্ববৃহৎ সৌরবিদ্যুৎ কেন্দ্র অবস্থিত?",
+   "options": [
+    "চট্টগ্রাম",
+    "ফেনী",
+    "নরসিংদী",
+    "ময়মনসিংহ"
+   ],
+   "answer": "ময়মনসিংহ",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ২৪৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-087",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "বাংলাদেশে বন গবেষণা কেন্দ্র কোথায় অবস্থিত?",
+   "options": [
+    "রাজশাহী",
+    "কুমিল্লা",
+    "চট্টগ্রাম",
+    "গাজীপুর"
+   ],
+   "answer": "চট্টগ্রাম",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ২২৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-088",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "প্রতিষ্ঠান ও সংস্থা",
+   "question": "বাংলাদেশের মৎস্য প্রজাতি গবেষণাগার কোথায় অবস্থিত?",
+   "options": [
+    "চাঁদপুর",
+    "ফরিদপুর",
+    "ময়মনসিংহ",
+    "ভোলা"
+   ],
+   "answer": "ময়মনসিংহ",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ২২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-089",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "শক্তি ও খনিজ সম্পদ",
+   "question": "বাংলাদেশের প্রধান খনিজ সম্পদ কোনটি?",
+   "options": [
+    "কয়লা",
+    "প্রাকৃতিক গ্যাস",
+    "চুনাপাথর",
+    "চীনামাটি"
+   ],
+   "answer": "প্রাকৃতিক গ্যাস",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ২৪১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-090",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "ইউরিয়া সারের কাঁচামাল কী?",
+   "options": [
+    "প্রাকৃতিক গ্যাস",
+    "চুনাপাথর",
+    "মিথেন গ্যাস",
+    "ইলমেনাইট"
+   ],
+   "answer": "মিথেন গ্যাস",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বিজ্ঞান, ২য় সংস্করণ, পৃ. ৩৯৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-091",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বিচার বিভাগ",
+   "question": "কোনটি বিচার বিভাগের কাজ নয়?",
+   "options": [
+    "আইনের প্রয়োগ",
+    "আইনের ব্যাখ্যা",
+    "সংবিধানের ব্যাখ্যা",
+    "সংবিধান প্রণয়ন"
+   ],
+   "answer": "সংবিধান প্রণয়ন",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৪১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-092",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বিচার বিভাগ",
+   "question": "পারিবারিক আদালত অধ্যাদেশ কত সালে জারি হয়?",
+   "options": [
+    "১৯৮০ সালে",
+    "১৯৮১ সালে",
+    "১৯৮৫ সালে",
+    "১৯৯১ সালে"
+   ],
+   "answer": "১৯৮৫ সালে",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৪২২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-093",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "'গণহত্যা জাদুঘর' কোথায় অবস্থিত?",
+   "options": [
+    "ঢাকা",
+    "চট্টগ্রাম",
+    "কুমিল্লা",
+    "খুলনা"
+   ],
+   "answer": "খুলনা",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ১৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-094",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "নভেরা আহমেদের পরিচয় কী হিসাবে?",
+   "options": [
+    "কবি",
+    "নাট্যকার",
+    "কণ্ঠশিল্পী",
+    "ভাস্কর"
+   ],
+   "answer": "ভাস্কর",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৪৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-095",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সীমানা ও ভৌগোলিক অবস্থান",
+   "question": "আয়তনে বাংলাদেশের সবচেয়ে বড় জেলা কোনটি?",
+   "options": [
+    "রাঙামাটি",
+    "বরিশাল",
+    "চট্টগ্রাম",
+    "ময়মনসিংহ"
+   ],
+   "answer": "রাঙামাটি",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ২৫২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-096",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "কোন এলাকাকে 'Marine Protected Area' (MPA) ঘোষণা করা হয়েছে?",
+   "options": [
+    "সেন্টমার্টিন",
+    "সেন্টমার্টিন এবং এর আশেপাশের এলাকা",
+    "পটুয়াখালী ও বরগুনা",
+    "হিরণ পয়েন্ট"
+   ],
+   "answer": "সেন্টমার্টিন এবং এর আশেপাশের এলাকা",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-097",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "বাংলাদেশের ভৌগোলিক নির্দেশক পণ্য কয়টি?",
+   "options": [
+    "৯টি",
+    "১০টি",
+    "১১টি",
+    "১২টি"
+   ],
+   "answer": "১১টি",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ২২৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-098",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পার্বত্য চট্টগ্রাম ও নৃগোষ্ঠী",
+   "question": "ক্ষুদ্র নৃ-গোষ্ঠী 'মণিপুরী' বাংলাদেশের কোন জেলায় বেশি বসবাস করে?",
+   "options": [
+    "সিলেট",
+    "মৌলভীবাজার",
+    "হবিগঞ্জ",
+    "সুনামগঞ্জ"
+   ],
+   "answer": "সিলেট",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ২৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-099",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "জনসংখ্যা",
+   "question": "বাংলাদেশের ষষ্ঠ জাতীয় জনশুমারি ও গৃহ গণনা কোন সময়ে অনুষ্ঠিত হয়?",
+   "options": [
+    "১০ জুন থেকে ১৬ জুন, ২০২২",
+    "১৫ জুন থেকে ২১ জুন, ২০২২",
+    "১৫ জুলাই থেকে ২১ জুলাই, ২০২২",
+    "২০ জুলাই থেকে ২৬ জুলাই, ২০২২"
+   ],
+   "answer": "১৫ জুন থেকে ২১ জুন, ২০২২",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বাংলাদেশ বিষয়াবলি, ৫ম সংস্করণ, পৃ. ২৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-100",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সাম্প্রতিক বাংলাদেশ",
+   "question": "কূটনৈতিক ক্ষেত্রে অবদানের জন্য গত ২০২০ সালে প্রবর্তিত পুরস্কারের নাম কী?",
+   "options": [
+    "বঙ্গবন্ধু ডিপ্লোমেটিক অ্যাওয়ার্ড ফর এক্সিলেন্স",
+    "বঙ্গবন্ধু ডিপ্লোমেটিক এক্সিলেন্স অ্যাওয়ার্ড",
+    "বাংলাদেশ ডিপ্লোমেটিক অ্যাওয়ার্ড ফর এক্সলেন্স",
+    "বঙ্গবন্ধু ডিপ্লোমেটিক অ্যাওয়ার্ড"
+   ],
+   "answer": "বঙ্গবন্ধু ডিপ্লোমেটিক অ্যাওয়ার্ড ফর এক্সিলেন্স",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-101",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "বাংলাদেশ সদস্য নয়:",
+   "options": [
+    "ILO",
+    "SAARC",
+    "NATO",
+    "BIMSTEC"
+   ],
+   "answer": "NATO",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি, ৫ম সংস্করণ, পৃ. ১৯১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-102",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "ফিফা বিশ্বকাপ ফুটবল কখন প্রথম অনুষ্ঠিত হয়?",
+   "options": [
+    "১৯২৯ সালে",
+    "১৯৩০ সালে",
+    "১৯৩১ সালে",
+    "১৯৩২ সালে"
+   ],
+   "answer": "১৯৩০ সালে",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৩৬৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-103",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দেশ ও অঞ্চল",
+   "question": "কোন দেশে সমুদ্র বন্দর নাই?",
+   "options": [
+    "মালদ্বীপ",
+    "নেপাল",
+    "গ্রিস",
+    "ভেনেজুয়েলা"
+   ],
+   "answer": "নেপাল",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি, ৫ম সংস্করণ, পৃ. ১৬২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-104",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "কোথায় ঐতিহাসিক ট্রয় নগরী অবস্থিত?",
+   "options": [
+    "ইটালি",
+    "গ্রিস",
+    "তুরস্ক",
+    "ফ্রান্স"
+   ],
+   "answer": "তুরস্ক",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৩৫",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-105",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দেশ ও অঞ্চল",
+   "question": "ক্ষুদ্রতম মহাদেশ:",
+   "options": [
+    "অস্ট্রেলিয়া",
+    "ইউরোপ",
+    "আফ্রিকা",
+    "দক্ষিণ আমেরিকা"
+   ],
+   "answer": "অস্ট্রেলিয়া",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৪০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-106",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "কোথায় আন্তর্জাতিক ধান গবেষণা ইনস্টিটিউট অবস্থিত?",
+   "options": [
+    "টোকিও",
+    "ম্যানিলা",
+    "ভারত",
+    "নেপাল"
+   ],
+   "answer": "ম্যানিলা",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৩০৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-107",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান",
+   "question": "কোথায় ইউরোপীয় কেন্দ্রীয় ব্যাংক অবস্থিত?",
+   "options": [
+    "লন্ডন",
+    "প্যারিস",
+    "ব্রাসেলস",
+    "ফ্রাঙ্কফুর্ট"
+   ],
+   "answer": "ফ্রাঙ্কফুর্ট",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি, ৫ম সংস্করণ, পৃ. ২৭৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-108",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "যুক্তরাষ্ট্রের ৪৫তম প্রেসিডেন্ট কে ছিলেন?",
+   "options": [
+    "রিচার্ড নিক্সন",
+    "বিল ক্লিনটন",
+    "কেনেডি",
+    "ডোনাল্ড ট্রাম্প"
+   ],
+   "answer": "ডোনাল্ড ট্রাম্প",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি, ৫ম সংস্করণ, পৃ. ১২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-109",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক চুক্তি ও সনদ",
+   "question": "TIFA এর পূর্ণরূপ কী?",
+   "options": [
+    "Trade for International Finance Agreement.",
+    "Trade and Investment Framework Agreement.",
+    "Treaty for International Free Area.",
+    "Trade and Investment form America"
+   ],
+   "answer": "Trade and Investment Framework Agreement.",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-110",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "ভারত কর্তৃক সিকিম সংযুক্ত হয়-",
+   "options": [
+    "১৯৭০ সালে",
+    "১৯৭২ সালে",
+    "১৯৭৫ সালে",
+    "১৯৭৭ সালে"
+   ],
+   "answer": "১৯৭৫ সালে",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৪৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-111",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "২০২২ সালে G-20 শীর্ষ বৈঠক কোথায় অনুষ্ঠিত হয়?",
+   "options": [
+    "সিংগাপুর",
+    "জাকার্তা",
+    "ম্যানিলা",
+    "বালি"
+   ],
+   "answer": "বালি",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত মাসিক পরিক্রমা; ডিসেম্বর, ২০২২, পৃ. ১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-112",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "চীন-ভারত যুদ্ধ কত সালে সংঘটিত হয়?",
+   "options": [
+    "১৯৫৯ সালে",
+    "১৯৬০ সালে",
+    "১৯৬২ সালে",
+    "১৯৬৩ সালে"
+   ],
+   "answer": "১৯৬২ সালে",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত রিসেন্ট জব; জানুয়ারি-২০২৩, পৃ. ১৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-113",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "সমুদ্র ও মহাসাগর",
+   "question": "পৃথিবীর গভীরতম স্থান-",
+   "options": [
+    "ম্যারিয়ানা ট্রেঞ্চ",
+    "ডেড সী",
+    "বৈকাল হ্রদ",
+    "লোহিত সাগর"
+   ],
+   "answer": "ম্যারিয়ানা ট্রেঞ্চ",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি, ৫ম সংস্করণ, পৃ. ১৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-114",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "ভূ-রাজনীতি",
+   "question": "'বেল্ট অ্যান্ড রোড' কার্যক্রম শুরু হয়-",
+   "options": [
+    "২০০ সালে",
+    "২০০১ সাল",
+    "২০১৩ সাল",
+    "২০১৬ সাল"
+   ],
+   "answer": "২০১৩ সাল",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৩১৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-115",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দেশ ও অঞ্চল",
+   "question": "বান্দা আচেহ কোথায় অবস্থিত?",
+   "options": [
+    "ইন্দোনেশিয়া",
+    "থাইল্যান্ড",
+    "ফিলিপাইন",
+    "কম্বোডিয়া"
+   ],
+   "answer": "ইন্দোনেশিয়া",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-116",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ইন্টারনেট ও ই-কমার্স",
+   "question": "ফেসবুকের সদর দফতর-",
+   "options": [
+    "সিয়াটল",
+    "ক্যালিফোর্নিয়া",
+    "ওয়াশিংটন",
+    "নিউইয়র্ক"
+   ],
+   "answer": "ক্যালিফোর্নিয়া",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্যপ্রযুক্তি, পৃ. ২৪৩",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-117",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দেশ ও অঞ্চল",
+   "question": "'ভিক্টোরিয়া ডিজার্ট' কোথায় অবস্থিত?",
+   "options": [
+    "কানাডা",
+    "পশ্চিম আফ্রিকা",
+    "নর্থ আমেরিকা",
+    "অস্ট্রেলিয়া"
+   ],
+   "answer": "অস্ট্রেলিয়া",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি, ৫ম সংস্করণ, পৃ. ১৫৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-118",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "বিশ্ব ইতিহাস",
+   "question": "কোনটি প্রাচীন সভ্যতা?",
+   "options": [
+    "গ্রিস",
+    "মেসোপটেমিয়া",
+    "রোম",
+    "সিন্ধু"
+   ],
+   "answer": "মেসোপটেমিয়া",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি, ৫ম সংস্করণ, পৃ. ২৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-119",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "ভূমিরূপ ও পর্বত",
+   "question": "তিব্বত একটি-",
+   "options": [
+    "উপত্যকা",
+    "উপদ্বীপ",
+    "দ্বীপ",
+    "মরুভূমি"
+   ],
+   "answer": "উপত্যকা",
+   "explanation": "বইয়ের উত্তর 'ক'। তিব্বত মূলত একটি মালভূমি — অপশনে নেই। যাচাই করুন।",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs45-120",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দেশ ও অঞ্চল",
+   "question": "'Elephant Pass' অবস্থিত?",
+   "options": [
+    "থাইল্যান্ড",
+    "দক্ষিণ আফ্রিকা",
+    "শ্রীলঙ্কা",
+    "মালয়েশিয়া"
+   ],
+   "answer": "শ্রীলঙ্কা",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি, ৫ম সংস্করণ, পৃ. ১৬৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-121",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "কোন দেশটি ইউরোপীয় ইউনিয়নের সদস্য নয়?",
+   "options": [
+    "সাইপ্রাস",
+    "আলজেরিয়া",
+    "ইস্টোনিয়া",
+    "মাল্টা"
+   ],
+   "answer": "আলজেরিয়া",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি, ৫ম সংস্করণ, পৃ. ২৭১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-122",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "কোন নদীটির উৎপত্তিস্থান বাংলাদেশে?",
+   "options": [
+    "কর্ণফুলি",
+    "নাফ",
+    "মেঘনা",
+    "হালদা"
+   ],
+   "answer": "হালদা",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা, পৃ. ১৫১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-123",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "পানিতে দ্রবীভূত অক্সিজেন কোথায় অবস্থান করে?",
+   "options": [
+    "পানির উপরিভাগে",
+    "পানির মধ্যভাগে",
+    "পানির আন্তঃআণবিক স্থানে",
+    "পানির তলদেশে"
+   ],
+   "answer": "পানির আন্তঃআণবিক স্থানে",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-124",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "শক্তি ও পরিবেশ",
+   "question": "গ্রিন হাউস গ্যাসের কোন গ্যাস বর্তমানে বৃদ্ধি পাচ্ছে না?",
+   "options": [
+    "কার্বন ডাই-অক্সাইড",
+    "মিথেন",
+    "সিএফসি",
+    "নাইট্রাস অক্সাইড"
+   ],
+   "answer": "সিএফসি",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বিজ্ঞান, দ্বিতীয় সংস্করণ, পৃ. ৩৮৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-125",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "বাংলাদেশে সিডর কখন আঘাত হানে?",
+   "options": [
+    "১৫ নভেম্বর, ২০০৭",
+    "১৬ নভেম্বর, ২০০৭",
+    "১৭ নভেম্বর, ২০০৭",
+    "১৮ নভেম্বর, ২০০৭"
+   ],
+   "answer": "১৫ নভেম্বর, ২০০৭",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা, পৃ. ২৩৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-126",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সীমানা ও ভৌগোলিক অবস্থান",
+   "question": "বাংলাদেশের অর্থনৈতিক সমুদ্রসীমা কত নটিক্যাল মাইল?",
+   "options": [
+    "১৫০ নটিক্যাল মাইল",
+    "২০০ নটিক্যাল মাইল",
+    "২৫০ নটিক্যাল মাইল",
+    "৩০০ নটিক্যাল মাইল"
+   ],
+   "answer": "২০০ নটিক্যাল মাইল",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা, পৃ. ১৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-127",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "শক্তি ও খনিজ সম্পদ",
+   "question": "নিচের কোনটি বাংলাদেশের সর্ববৃহৎ গ্যাসক্ষেত্র?",
+   "options": [
+    "বাখরাবাদ",
+    "হরিপুর",
+    "তিতাস",
+    "হবিগঞ্জ"
+   ],
+   "answer": "তিতাস",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা, পৃ. ১৮৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-128",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দুর্যোগ ব্যবস্থাপনা",
+   "question": "ভূমিকম্প সংঘটন বিন্দুর সরাসরি উপরে ভূপৃষ্ঠস্থ বিন্দুকে বলে-",
+   "options": [
+    "ফোকাস",
+    "এপিসেন্টার",
+    "ফ্রাকচার",
+    "ফল্ট"
+   ],
+   "answer": "এপিসেন্টার",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা, পৃ. ২৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-129",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "শক্তি ও পরিবেশ",
+   "question": "বিশ্বব্যাপী নিচের কোন অর্থনৈতিক খাত থেকে সবচাইতে বেশি গ্রিন হাউস গ্যাস নির্গত হয়?",
+   "options": [
+    "পরিবহন",
+    "বিদ্যুৎ ও তাপ উৎপাদন",
+    "ভবন নির্মাণ",
+    "শিল্প"
+   ],
+   "answer": "শিল্প",
+   "explanation": "বইয়ের উত্তর 'ঘ' (শিল্প)। IPCC/প্রচলিত হিসাবে সর্বোচ্চ নির্গমন বিদ্যুৎ ও তাপ উৎপাদন খাতে (খ)। যাচাই করুন।",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বিজ্ঞান, দ্বিতীয় সংস্করণ, পৃ. ৩৮৪",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs45-130",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "বায়ুপ্রবাহ ও জলবায়ু",
+   "question": "উত্তর গোলার্ধে ক্রান্তীয় ঘূর্ণিঝড়ের বায়ু প্রবাহিত হয়-",
+   "options": [
+    "ঘড়ির কাটার দিকে",
+    "ঘড়ির কাটার বিপরীতে",
+    "সোজা",
+    "কোনটাই সঠিক নয়"
+   ],
+   "answer": "ঘড়ির কাটার বিপরীতে",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা, পৃ. ২১১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-131",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "নিচের কোনটি চার্লসের সূত্র?",
+   "options": [
+    "V ∝ T",
+    "PV = K",
+    "V ∝ n",
+    "P ∝ T"
+   ],
+   "answer": "V ∝ T",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-132",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "সোডিয়াম ক্লোরাইড (NaCl) কেলাসের গঠন কীরূপ?",
+   "options": [
+    "পৃষ্ঠতল কেন্দ্রিক ঘনকাকৃতির",
+    "দেহ কেন্দ্রিক ঘনকাকার",
+    "সংঘবদ্ধ ঘনকাকার",
+    "সংঘবদ্ধ ষড়কৌণিক আকার"
+   ],
+   "answer": "সংঘবদ্ধ ষড়কৌণিক আকার",
+   "explanation": "বইয়ের উত্তর 'ঘ'। NaCl কেলাস পৃষ্ঠতল-কেন্দ্রিক ঘনকাকৃতির (ক)। যাচাই করুন।",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs45-133",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "শক্তি ও পরিবেশ",
+   "question": "নিচের কোনটি প্রাইমারি দূষক?",
+   "options": [
+    "SO₃",
+    "N₂O₅",
+    "NO",
+    "HNO₃"
+   ],
+   "answer": "NO",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বিজ্ঞান, দ্বিতীয় সংস্করণ, পৃ. ৩৭৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-134",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "HPLC এর পূর্ণরূপ কী?",
+   "options": [
+    "High Pressure Liquid Chromatography.",
+    "High Power Liquid Chromatography.",
+    "High Plant Liquid Chromatography.",
+    "High Performance Liquid Chromatography."
+   ],
+   "answer": "High Performance Liquid Chromatography.",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-135",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "নিচের কোনটি সিরামিক উপাদানের প্রধান কাঁচামাল?",
+   "options": [
+    "SiO₂",
+    "Na₂CO₃",
+    "Fe₂O₃",
+    "NaNO₃"
+   ],
+   "answer": "SiO₂",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বিজ্ঞান, দ্বিতীয় সংস্করণ, পৃ. ১৬৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-136",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "আধুনিক প্রযুক্তি ও চিকিৎসা",
+   "question": "সানস্ক্রিন লোশন তৈরিতে কোন ন্যানো পার্টিকেল ব্যবহৃত হয়?",
+   "options": [
+    "Na₂O",
+    "ZnO",
+    "Al₂O₃",
+    "CuO"
+   ],
+   "answer": "ZnO",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-137",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "মানুষের দেহকোষে ক্রোমোজমের সংখ্যা-",
+   "options": [
+    "৪৪টি",
+    "৪২টি",
+    "৪৬টি",
+    "৪৮টি"
+   ],
+   "answer": "৪৪টি",
+   "explanation": "বইয়ের উত্তর 'ক' (৪৪টি)। মানুষের দেহকোষে ক্রোমোজোম ৪৬টি (২৩ জোড়া) — 'গ'; ৪৪টি অটোজোম। যাচাই করুন।",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বিজ্ঞান, দ্বিতীয় সংস্করণ, পৃ. ২১৪",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs45-138",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "সুষম খাদ্যে শর্করা, আমিষ ও চর্বিজাতীয় খাদ্যের অনুপাত?",
+   "options": [
+    "৪ : ১ : ১",
+    "৪ : ২ : ২",
+    "৪ : ২ : ৩",
+    "৪ : ৩ : ২"
+   ],
+   "answer": "৪ : ১ : ১",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বিজ্ঞান, দ্বিতীয় সংস্করণ, পৃ. ২৭৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-139",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "জীববিজ্ঞান",
+   "question": "মানুষের শরীরের রক্তের গ্রুপ কয়টি?",
+   "options": [
+    "৪টি",
+    "৫টি",
+    "৩টি",
+    "২টি"
+   ],
+   "answer": "৪টি",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বিজ্ঞান, দ্বিতীয় সংস্করণ, পৃ. ২৬১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-140",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "আর্সেনিকের পারমাণবিক সংখ্যা কত?",
+   "options": [
+    "৩৩",
+    "৩৮",
+    "৩৬",
+    "৪৪"
+   ],
+   "answer": "৩৩",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বিজ্ঞান, দ্বিতীয় সংস্করণ, পৃ. ১৩৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-141",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "উড়োজাহাজের গতি নির্ণায়ক যন্ত্রের নাম কী?",
+   "options": [
+    "ট্যাকোমিটার",
+    "অ্যালটিমিটার",
+    "ওডোমিটার",
+    "অডিওমিটার"
+   ],
+   "answer": "ট্যাকোমিটার",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বিজ্ঞান, দ্বিতীয় সংস্করণ, পৃ. ১৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-142",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "টেলিভিশনে যে তরঙ্গ ব্যবহৃত হয়-",
+   "options": [
+    "রেডিও ওয়েভ",
+    "অবলোহিত রশ্মি",
+    "আল্ট্রা ভায়োলেট",
+    "দৃশ্যমান রশ্মি"
+   ],
+   "answer": "রেডিও ওয়েভ",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বিজ্ঞান, দ্বিতীয় সংস্করণ, পৃ. ৫৯",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-143",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "বিজ্ঞানী ও আবিষ্কার",
+   "question": "অণুজীব বিজ্ঞানের জনক কে?",
+   "options": [
+    "রবার্ট কক",
+    "লুইস পাস্তুর",
+    "এডওয়ার্ড জেনার",
+    "এন্টনি ভন লিউয়েনহুক"
+   ],
+   "answer": "এন্টনি ভন লিউয়েনহুক",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বিজ্ঞান, দ্বিতীয় সংস্করণ, পৃ. ২০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-144",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "পদার্থবিজ্ঞান",
+   "question": "বাতাস একটি-",
+   "options": [
+    "ডায়াচুম্বকীয় পদার্থ",
+    "প্যারাচুম্বকীয় পদার্থ",
+    "ফেরোচুম্বকীয় পদার্থ",
+    "অ্যান্টিফেরোচুম্বকীয় পদার্থ"
+   ],
+   "answer": "অ্যান্টিফেরোচুম্বকীয় পদার্থ",
+   "explanation": "বইয়ের উত্তর 'ঘ'। বাতাস (অক্সিজেনের কারণে) প্যারাচুম্বকীয় — 'খ'। যাচাই করুন।",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs45-145",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "মহাকাশ ও প্রযুক্তি",
+   "question": "বিশ্বব্রহ্মাণ্ডের সবচেয়ে বেশি গ্যাসটি হলো-",
+   "options": [
+    "অক্সিজেন",
+    "কার্বন ডাই-অক্সাইড",
+    "নাইট্রোজেন",
+    "হাইড্রোজেন"
+   ],
+   "answer": "নাইট্রোজেন",
+   "explanation": "বইয়ের উত্তর 'গ' (নাইট্রোজেন)। মহাবিশ্বে সবচেয়ে বেশি গ্যাস হাইড্রোজেন — 'ঘ' (বায়ুমণ্ডলে নাইট্রোজেন)। যাচাই করুন।",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত বিজ্ঞান, দ্বিতীয় সংস্করণ, পৃ. ৩১৮",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs45-146",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "হার্ডওয়্যার ও মেমরি",
+   "question": "GPU এর পূর্ণরূপ কী?",
+   "options": [
+    "Graph Processing Unit.",
+    "Graphic Processing Unit.",
+    "Graphics Processing Unit.",
+    "Geographical Processing Unit."
+   ],
+   "answer": "Graphics Processing Unit.",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-147",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "হার্ডওয়্যার ও মেমরি",
+   "question": "নিচের কোনটি ALU এর আউটপুট রাখার জন্য ব্যবহৃত হয়?",
+   "options": [
+    "Register",
+    "ROM",
+    "Flags",
+    "Output Unit"
+   ],
+   "answer": "Register",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-148",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ডেটাবেজ",
+   "question": "DBMS এর পূর্ণরূপ কী?",
+   "options": [
+    "Data Backup Management System.",
+    "Database Management Service.",
+    "Database Management System.",
+    "Data of Binary Management System."
+   ],
+   "answer": "Database Management System.",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২৫৮",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-149",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "হার্ডওয়্যার ও মেমরি",
+   "question": "২ কিলোবাইট মেমোরি adress করার জন্য কতটি adress লাইন দরকার?",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "14"
+   ],
+   "answer": "11",
+   "explanation": "২ KB = ২০৪৮ = 2¹¹।",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-150",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "সংখ্যা পদ্ধতি",
+   "question": "(2FA)₁₆ এই হেক্সাডেসিমেল সংখ্যাটিকে অক্টালে রূপান্তর করুন:",
+   "options": [
+    "(762)₈",
+    "(1372)₈",
+    "(228)₈",
+    "(1482)₈"
+   ],
+   "answer": "(1372)₈",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-151",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "হার্ডওয়্যার ও মেমরি",
+   "question": "এমবেডেড সিস্টেমে সাধারণত কোন ধরনের মেমোরি ব্যবহৃত হয়?",
+   "options": [
+    "RAM",
+    "হার্ডডিস্ক ড্রাইভ",
+    "ফ্লাশ মেমোরি",
+    "অপটিক্যাল ডিস্ক ড্রাইভ"
+   ],
+   "answer": "ফ্লাশ মেমোরি",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-152",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "কম্পিউটার নিরাপত্তা",
+   "question": "নিচের কোনটি Spyware এর উদাহরণ?",
+   "options": [
+    "Key loggers",
+    "Avast",
+    "Norton",
+    "Kasparsky"
+   ],
+   "answer": "Key loggers",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২৬০",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-153",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "IPv4-এ নিচের কোনটি Google DNS Server এর IP Address?",
+   "options": [
+    "8.8.7.6",
+    "8.7.8.6",
+    "8.8.8.6",
+    "8.8.8.8"
+   ],
+   "answer": "8.8.8.8",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-154",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "কম্পিউটার নিরাপত্তা",
+   "question": "ফায়ারওয়ালের প্রাথমিক কাজ কী?",
+   "options": [
+    "সমস্ত আগত ট্রাফিক নেটওয়ার্কে ঢুকতে না দেওয়া।",
+    "সমস্ত আগত ট্রাফিক নেটওয়ার্কে ঢুকার অনুমতি দেওয়া।",
+    "আগত এবং বহির্গত নেটওয়ার্ক ট্রাফিক নিরীক্ষা এবং নিয়ন্ত্রণ করা।",
+    "সমস্ত নেটওয়ার্ক ট্রাফিক এনক্রিপ্ট করা।"
+   ],
+   "answer": "আগত এবং বহির্গত নেটওয়ার্ক ট্রাফিক নিরীক্ষা এবং নিয়ন্ত্রণ করা।",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২৩৬",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-155",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "ইন্টারনেটের মাধ্যমে তথ্য আদান-প্রদানের জন্য সর্বাধিক ব্যবহৃত প্রোটোকল কী?",
+   "options": [
+    "HTTP",
+    "FTP",
+    "DNS",
+    "TCP/IP"
+   ],
+   "answer": "TCP/IP",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২১১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-156",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "আধুনিক প্রযুক্তি",
+   "question": "নিচের কোনটি ক্লাউড কম্পিউটিং এর বৈশিষ্ট্য নয়?",
+   "options": [
+    "On-demand self service.",
+    "Broad network access.",
+    "Limited customization.",
+    "Physical ownership of servers."
+   ],
+   "answer": "Physical ownership of servers.",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২০৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-157",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "নেটওয়ার্ক ও ইন্টারনেট",
+   "question": "একটি কম্পিউটার নেটওয়ার্কে একটি LAN এর একাধিক ডিভাইসকে একটি WAN এর সাথে সংযুক্ত করে এমন ডিভাইস কোনটি?",
+   "options": [
+    "রাউটার",
+    "ওয়েব সার্ভার",
+    "ব্রীজ",
+    "হাব"
+   ],
+   "answer": "ব্রীজ",
+   "explanation": "বইয়ের উত্তর 'গ' (ব্রীজ)। সাধারণত LAN-কে WAN-এর সাথে যুক্ত করে রাউটার (ক)। যাচাই করুন।",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২০৩",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs45-158",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "কম্পিউটার নিরাপত্তা",
+   "question": "প্রতারণামূলকভাবে সংবেদনশীল তথ্য যেমন পাসওয়ার্ড ও ক্রেডিট কার্ড নম্বর অর্জন করার জন্য ইন্টারনেট ব্যবহার করার অনুশীলনকে কী বলা হয়?",
+   "options": [
+    "Phishing",
+    "Spamming",
+    "Ransom ware",
+    "Sniffing"
+   ],
+   "answer": "Phishing",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ২৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-159",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "আইসিটি পরিচিতি",
+   "question": "চিকিৎসা ক্ষেত্রে কম্পিউটার এর কাজ কোনটি?",
+   "options": [
+    "তথ্য সংরক্ষণ",
+    "ইমেজ বিশ্লেষণ",
+    "রোগী পর্যবেক্ষণ",
+    "উপরের সবগুলো"
+   ],
+   "answer": "উপরের সবগুলো",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ১৬৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-160",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "ডিজিটাল লজিক",
+   "question": "নিচের কোনটি সার্বজনীন ডিজিটাল লজিক গেইট?",
+   "options": [
+    "XOR",
+    "AND",
+    "NOR",
+    "OR"
+   ],
+   "answer": "NOR",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত কম্পিউটার ও তথ্য প্রযুক্তি, পৃ. ১২২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-161",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ল.সা.গু ও গ.সা.গু",
+   "question": "x²y + xy² এবং x² + xy রাশিদ্বয়ের ল.সা.গু এবং গ.সা.গু এর গুণফল কত?",
+   "options": [
+    "x²y²(x + y)",
+    "xy(x² + y²)",
+    "x²y(x + y)²",
+    "xy²(x² + y)"
+   ],
+   "answer": "x²y(x + y)²",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Basic Math, January 2023 Edition, পৃ. ১১২ এর ১৯১ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-162",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অনুপাত ও সমানুপাত",
+   "question": "যদি x : y = 2 : 3 এবং y : z = 5 : 7 হয়, তবে x : y : z = ?",
+   "options": [
+    "6 : 9 : 14",
+    "10 : 15 : 21",
+    "2 : 5 : 7",
+    "3 : 5 : 7"
+   ],
+   "answer": "10 : 15 : 21",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Basic Math, January 2023 Edition, পৃ. ৩৪৪ এর ৪০ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-163",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "জাহিদ সাহেবের বেতন 10% কমানোর পর হ্রাসকৃত বেতন 10% বাড়ানো হলে তার কতটুকু ক্ষতি হল?",
+   "options": [
+    "0%",
+    "1%",
+    "5%",
+    "10%"
+   ],
+   "answer": "1%",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Basic Math, January 2023 Edition, পৃ. ২০৫ এর ৩৬৬ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-164",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "(x + 5)² = x² + bx + c সমীকরণে b ও c এর মান কত হলে সমীকরণটি অভেদ হবে?",
+   "options": [
+    "3, 10",
+    "10, 15",
+    "15, 25",
+    "10, 25"
+   ],
+   "answer": "10, 25",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Basic Math, January 2023 Edition, পৃ. ৬৬৭ এর ২১৬ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-165",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "স্থানাঙ্ক জ্যামিতি",
+   "question": "নিচের কোনটি সরলরেখার সমীকরণ?",
+   "options": [
+    "x/y = y/2",
+    "x² + y = 1",
+    "x/y = 1/2",
+    "x = 1/y"
+   ],
+   "answer": "x/y = 1/2",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Basic Math, January 2023 Edition, পৃ. ৯৫১ এর ২৬ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-166",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "p + q = 5 এবং p − q = 3 হলে p² + q² এর মান কত?",
+   "options": [
+    "8",
+    "17",
+    "19",
+    "34"
+   ],
+   "answer": "17",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Basic Math, January 2023 Edition, পৃ. ৫৪৯ এর ২৩ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-167",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লগারিদম",
+   "question": "যদি log(a/b) + log(b/a) = log(a + b) হয় তবে-",
+   "options": [
+    "a + b = 1",
+    "a − b = 1",
+    "a = b",
+    "a² − b² = 1"
+   ],
+   "answer": "a + b = 1",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Basic Math, January 2023 Edition, পৃ. ৭২৬ এর ২৬৬ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-168",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সূচক",
+   "question": "2^(x+7) = 4^(x+2) হলে x এর মান কত?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": "3",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Basic Math, January 2023 Edition, পৃ. ৭০৪ এর ১১১ নম্বর",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-169",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ধারা",
+   "question": "1/√3, −1, √3 ……. ধারাটির পঞ্চম পদ কত?",
+   "options": [
+    "−√3",
+    "9",
+    "−9√3",
+    "3√3"
+   ],
+   "answer": "3√3",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Basic Math, January 2023 Edition, পৃ. ৭৮২ এর ১০৭ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-170",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ত্রিকোণমিতি",
+   "question": "যদি 1 + tan²θ = 4 এবং θ < 90° হয় θ = ?",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "0°"
+   ],
+   "answer": "60°",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Basic Math, January 2023 Edition, পৃ. ৯৬২ এর ৪৮ নম্বর",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-171",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বৃত্ত",
+   "question": "একটি বৃত্তচাপ কেন্দ্রে 60° কোণ উৎপন্ন করে। বৃত্তের ব্যাস 12 cm হলে বৃত্তচাপের দৈর্ঘ্য কত?",
+   "options": [
+    "4π",
+    "3π",
+    "2π",
+    "π"
+   ],
+   "answer": "2π",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Basic Math, January 2023 Edition, পৃ. ৯৩০ এর ২৯৪ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-172",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ত্রিভুজ ও কোণ",
+   "question": "একটি ত্রিভুজের বাহুগুলোর অনুপাত 1 : 2√2 : 3 হলে এর বৃহত্তম কোণটির মান কত?",
+   "options": [
+    "30°",
+    "60°",
+    "80°",
+    "90°"
+   ],
+   "answer": "90°",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Basic Math, January 2023 Edition, পৃ. ৮৪৯ এর ১৮২ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-173",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সম্ভাব্যতা",
+   "question": "29 থেকে 38 পর্যন্ত সংখ্যা হতে যে কোনো একটিকে ইচ্ছামত বেছে নিলে সেটি মৌলিক হওয়ার সম্ভাবনা কত?",
+   "options": [
+    "1/2",
+    "1/3",
+    "3/10",
+    "7/10"
+   ],
+   "answer": "3/10",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Basic Math, January 2023 Edition, পৃ. ৮০৫ এর ৪১ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-174",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বিন্যাস ও সমাবেশ",
+   "question": "0, 1, 2, 3, 4 অংকগুলি দ্বারা কতগুলি পাঁচ অংকের অর্থপূর্ণ সংখ্যা গঠন করা যাবে?",
+   "options": [
+    "96",
+    "120",
+    "24",
+    "144"
+   ],
+   "answer": "96",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Basic Math, January 2023 Edition, পৃ. ৭৮৫ এর ৮৪ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-175",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সেট",
+   "question": "A = {x∈ℕ : x² − 5x − 14 = 0} হলে A = ?",
+   "options": [
+    "{6, 1}",
+    "{−2, 7}",
+    "{2, 7}",
+    "{7}"
+   ],
+   "answer": "{7}",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত Basic Math, January 2023 Edition, পৃ. ৭৬৫ এর ৮৭ নম্বরের অনুরূপ",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-176",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "সংখ্যা ধারা",
+   "question": "কোন সংখ্যাটি পরে আসবে? ৮ ৪ ২ ১ ১/২ ১/৪",
+   "options": [
+    "১/৮",
+    "১/৪",
+    "১/৫",
+    "১/৬"
+   ],
+   "answer": "১/৮",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-177",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "গাণিতিক যুক্তি",
+   "question": "কাগজের প্রতি পাতা বিক্রি হয় ২১ পয়সায়। চার পাতা কত পয়সায় বিক্রি হবে?",
+   "options": [
+    "৪ পয়সা",
+    "৯৪ পয়সা",
+    "৮ পয়সা",
+    "৮৪ পয়সা"
+   ],
+   "answer": "৮৪ পয়সা",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-180",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "গাণিতিক যুক্তি",
+   "question": "যখন প্রতি ফুট দড়ি ১০ টাকায় বিক্রি হয়, তখন ৬০ টাকায় তুমি কত ফুট দড়ি ক্রয় করতে পারবে?",
+   "options": [
+    "৮ ফুট",
+    "৭ ফুট",
+    "৬ ফুট",
+    "১০ ফুট"
+   ],
+   "answer": "৬ ফুট",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-182",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "সংখ্যা ধারা",
+   "question": "নিম্নলিখিত সংখ্যা শ্রেণির সর্বশেষ সংখ্যার পরের সংখ্যাটি কত হবে? ১ ২ ৪ ৭ ১১ ?",
+   "options": [
+    "১৪",
+    "১৫",
+    "১৬",
+    "১৮"
+   ],
+   "answer": "১৬",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-184",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "পুরস্কার ও সম্মাননা",
+   "question": "নোবেল বিজয়ী নারী কয়জন?",
+   "options": [
+    "৫০ জন",
+    "৫৭ জন",
+    "০৩ জন",
+    "০৭ জন"
+   ],
+   "answer": "৫৭ জন",
+   "explanation": "পরীক্ষার সময়ের উত্তর (৫৭ জন); সংখ্যাটি প্রতি বছর বাড়ে।",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-188",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "সময় ও দূরত্ব",
+   "question": "একটি ট্রেন ১/৫ সেকেন্ডে চলে ২০ ফুট। একই দ্রুততায় ট্রেনটি ৩ সেকেন্ডে কত ফুট চলবে?",
+   "options": [
+    "১০০ ফুট",
+    "১১০ ফুট",
+    "৩০০ ফুট",
+    "কোনোটিই নয়"
+   ],
+   "answer": "৩০০ ফুট",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-189",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "সাধারণ জ্ঞান ও যুক্তি",
+   "question": "যাদের বুদ্ধ্যঙ্ক ১৪০ বা তার উর্ধ্বে তাদের বলা হয়-",
+   "options": [
+    "অতিশয় প্রতিভাশালী",
+    "প্রতিভাশালী",
+    "সাধারণ",
+    "মানসিক প্রতিবন্ধী"
+   ],
+   "answer": "অতিশয় প্রতিভাশালী",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-190",
+   "subject": "মানসিক দক্ষতা",
+   "topic": "শব্দ ও অর্থ",
+   "question": "RESENT, RESERVE- এই শব্দগুলো কী?",
+   "options": [
+    "একই অর্থে",
+    "বিপরীতধর্মী অর্থ",
+    "না এক না ভিন্ন অর্থ",
+    "কোনোটিই নয়"
+   ],
+   "answer": "বিপরীতধর্মী অর্থ",
+   "explanation": "বইয়ের উত্তর 'খ'। শব্দ দুটি সমার্থক বা বিপরীতার্থক কোনোটিই নয় — প্রশ্নটি অস্পষ্ট। যাচাই করুন।",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "৪৫তম বিসিএস প্রশ্ন ও সমাধান (অগ্রদূত Recent Job Solution)",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs45-191",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "মূল্যবোধ",
+   "question": "ভালো-মন্দ কোন ধরনের মূল্যবোধ?",
+   "options": [
+    "নৈতিক",
+    "অর্থনৈতিক",
+    "রাজনৈতিক",
+    "সামাজিক"
+   ],
+   "answer": "নৈতিক",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত নৈতিকতা, মূল্যবোধ ও সুশাসন, পৃ. ১২১",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-192",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "সুশাসনের পূর্বশর্ত কী?",
+   "options": [
+    "নিরপেক্ষ আইন ব্যবস্থা",
+    "নিরপেক্ষ বিচার ব্যবস্থা",
+    "প্রশাসনের নিরপেক্ষতা",
+    "মত প্রকাশের স্বাধীনতা"
+   ],
+   "answer": "মত প্রকাশের স্বাধীনতা",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত নৈতিকতা, মূল্যবোধ ও সুশাসন, পৃ. ১১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-193",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "'Utilitarianism' গ্রন্থের লেখক কে?",
+   "options": [
+    "জন স্টুয়ার্ট মিল",
+    "ইমানুয়েল কান্ট",
+    "বার্ট্রান্ড রাসেল",
+    "জেরেমি বেন্থাম"
+   ],
+   "answer": "জন স্টুয়ার্ট মিল",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত নৈতিকতা, মূল্যবোধ ও সুশাসন, পৃ. ৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-194",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "সুশাসন প্রত্যয়টির উদ্ভাবক কে?",
+   "options": [
+    "ইউরোপীয় ইউনিয়ন",
+    "আই, এল, ও",
+    "বিশ্বব্যাংক",
+    "জাতিসংঘ"
+   ],
+   "answer": "বিশ্বব্যাংক",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত নৈতিকতা, মূল্যবোধ ও সুশাসন, পৃ. ৩৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-195",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "সহস্রাদ উন্নয়ন লক্ষ্য অর্জনে সুশাসনের কোন দিকটির উপর গুরুত্ব দেওয়া হয়েছে?",
+   "options": [
+    "সামাজিক দিক",
+    "অর্থনৈতিক দিক",
+    "মূল্যবোধের দিক",
+    "গণতান্ত্রিক দিক"
+   ],
+   "answer": "অর্থনৈতিক দিক",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত নৈতিকতা, মূল্যবোধ ও সুশাসন, পৃ. ১১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-196",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "'জ্ঞানই হয় পুণ্য'- এই উক্তিটি কার?",
+   "options": [
+    "থেলিস",
+    "সক্রেটিস",
+    "অ্যারিস্টটল",
+    "প্লেটো"
+   ],
+   "answer": "প্লেটো",
+   "explanation": "বইয়ের উত্তর 'ঘ' (প্লেটো)। 'জ্ঞানই পুণ্য' (Knowledge is virtue) সাধারণত সক্রেটিসের উক্তি — 'খ'। যাচাই করুন।",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত আন্তর্জাতিক বিষয়াবলি, ৫ম সংস্করণ, পৃ. ৩৭",
+   "confidence": "low"
+  },
+  {
+   "id": "bcs45-197",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "দুর্নীতি প্রতিরোধ",
+   "question": "নৈতিকতা ও সততা দ্বারা প্রভাবিত আচরণগত উৎকর্ষকে কী বলে?",
+   "options": [
+    "শুদ্ধাচার",
+    "মূল্যবোধ",
+    "মানবিকতা",
+    "সফলতা"
+   ],
+   "answer": "শুদ্ধাচার",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত নৈতিকতা, মূল্যবোধ ও সুশাসন, পৃ. ১৭",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-198",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "মূল্যবোধ",
+   "question": "মূল্যবোধের উৎস কোনটি?",
+   "options": [
+    "ধর্ম",
+    "সমাজ",
+    "নৈতিক চেতনা",
+    "রাষ্ট্র"
+   ],
+   "answer": "ধর্ম",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত নৈতিকতা, মূল্যবোধ ও সুশাসন, পৃ. ১২৪",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-199",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "নৈতিকতা ও দর্শন",
+   "question": "'শর্তহীন আদেশ' ধারণাটির প্রবর্তক কে?",
+   "options": [
+    "অ্যারিস্টটল",
+    "বার্ট্রান্ড রাসেল",
+    "হার্বার্ট স্পেন্সার",
+    "ইমানুয়েল কান্ট"
+   ],
+   "answer": "ইমানুয়েল কান্ট",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত নৈতিকতা, মূল্যবোধ ও সুশাসন, পৃ. ১২",
+   "confidence": "high"
+  },
+  {
+   "id": "bcs45-200",
+   "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "সুশাসনের মূলভিত্তি-",
+   "options": [
+    "গণতন্ত্র",
+    "আমলাতন্ত্র",
+    "আইনের শাসন",
+    "মূল্যবোধ"
+   ],
+   "answer": "আইনের শাসন",
+   "explanation": "",
+   "source": "৪৫তম বিসিএস",
+   "bcs": 45,
+   "answerSource": "অগ্রদূত নৈতিকতা, মূল্যবোধ ও সুশাসন, পৃ. ৪৬",
+   "confidence": "high"
+  }
+ ]
+}
