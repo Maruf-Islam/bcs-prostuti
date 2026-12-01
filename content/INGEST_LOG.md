@@ -77,5 +77,5 @@ Render: scratchpad pg.py (pdfimages; landscape → L/R halves ×1.25). Answer = 
 
 Re-read 2026-12-01: all non-figure skips (answer not in options, Blank/Note keys, hidden options) are now LOW questions; only figure questions remain in SKIPPED. Watch out: Bangla ৪ looks like Latin 8 in these scans (two "wrong" answers were misreads).
 
-**RESUME HERE (Question Bank):** `41-48 BCS` DONE (no 47th BCS in it). 38th–26th BCS DONE (36th Q10–20 missing from the PDF). **25th–10th BCS DROPPED (user, 2026-12-02).** NOW: Petrobangla (`ilide.info-petrobangla-jobsolution-eminent-…pdf`) — every question with a full explanation; then BCIC QB.
+**RESUME HERE (Question Bank):** BCS 38th–26th DONE, 25th–10th DROPPED (user). Petrobangla (see table below): BAPEX 2023 DONE. NOW: #2 পশ্চিমাঞ্চল গ্যাস কম্পিউটার অপারেটর ২০২৩, book pp. 13–23 (PDF 17R…), module `pb02_pgcl_co_2023`; then #3 Bakhrabad 2021 (24–31) … (Part A list in the book's সূচিপত্র, PDF pp. 2–4). Then BCIC QB.
 Whole pages at 150 dpi (scripts/ingest/halves.py … 150 1 0.03 0.97 0.03 0.97) read fine; key = 'উত্তর' margin box (header strips: pdftoppm -r 45, top 13%). Then `40-10 BCS …` (342 pp), `BCIC QB` (67 pp), Petrobangla (172 pp, 2-page spreads).
