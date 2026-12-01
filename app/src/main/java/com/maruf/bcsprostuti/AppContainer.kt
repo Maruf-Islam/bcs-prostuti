@@ -30,6 +30,7 @@ class AppContainer(val app: Application) {
     val clock = DayClock(zone = { settings.knobs.value.zone() })
     val routines = RoutineRepository(db.kv())
     val quotes = com.maruf.bcsprostuti.quotes.QuoteStore(db.kv())
+    val corrections = com.maruf.bcsprostuti.bank.Corrections(db.kv(), db.content())
     val importer = ContentImporter(app, db, config, routines, quotes)
     val plan = PlanRepository(db, config, settings, clock, routines)
     val exams = ExamRepository(db, config, settings, clock, plan, routines)

@@ -64,4 +64,13 @@ class QuizTest {
         assertEquals(1, a.spanStyles.size)
         assertEquals("with all sincerity.", a.text.substring(a.spanStyles[0].start, a.spanStyles[0].end))
     }
+
+    @Test
+    fun doubtfulQuestionsAreListedForCorrection() {
+        val cfg = com.maruf.bcsprostuti.content.AppConfig()
+        val low = com.maruf.bcsprostuti.data.QuestionMeta("a", "s", "t", "৪৬তম বিসিএস", 46, "low")
+        val high = low.copy(id = "b", confidence = "high")
+        assertTrue(com.maruf.bcsprostuti.bank.ExamFilter.matches(low, com.maruf.bcsprostuti.bank.ExamFilter.FIX, cfg))
+        assertTrue(!com.maruf.bcsprostuti.bank.ExamFilter.matches(high, com.maruf.bcsprostuti.bank.ExamFilter.FIX, cfg))
+    }
 }

@@ -35,6 +35,7 @@ The original full spec is `BCS_Prostuti_App_Prompt.md` (phases 1–9). Decisions
 | `scripts/push-content.sh [group…]` | validate, merge `content/<group>/*.json` into `build/packs/pack-<group>-<date>.json`, `adb push` to `/sdcard/Download/bcs-packs/` |
 | `scripts/validate.py [FILE…] [--fix-nfc]` | schema + sanity checks of all content (exit 1 on error) |
 | `scripts/wifi.sh pair IP:PORT CODE` / `connect IP:PORT` | wireless debugging; the address is saved in `scripts/.adb-wifi` |
+| `scripts/apply_corrections.py BACKUP` | fold the answers verified in the app ("সংশোধন প্রয়োজন") into `content/questions/**` + `scripts/ingest/user_corrections.json` (build.py re-applies) |
 | `scripts/bump_version.py` | used by update.sh (versionCode+1, versionName X.Y+1, CHANGELOG section) |
 
 - JDK: scripts use `/usr/lib/jvm/java-21-openjdk` (system default is 27 — too new for AGP). Don't run bare `./gradlew`
@@ -100,6 +101,10 @@ is absolute, day = `cursor % 112`, and from round 2 the subtitle says "রাউ
   Every MCQ (bank + ভুল প্রশ্ন list) is a `McqCard`: answers hidden by default ("সব উত্তর দেখুন" toggles all),
   options are buttons — a tap shows right/wrong, the correct option and the explanation. Taps go through
   `ExamRepository.recordTap` (same rules as a quiz: wrong → mistake bank; a mistake answered → SRS step).
+- **সংশোধন প্রয়োজন** (`bank/Corrections.kt`): low-confidence questions show an orange banner (book's answer + doubt
+  note); tapping an option saves it as the answer: kv["corrections"] {id: {answer, at}} + `ContentDao.correctAnswer`
+  (answer, confidence 'high' → joins quizzes). `ContentImporter` re-applies corrections after every question upsert.
+  Exam hub button "সংশোধন প্রয়োজন" (`ExamFilter.FIX`) lists them. Fold into content: `scripts/apply_corrections.py`.
 - **Quotes** (`quotes/`): kv `quotes`; a random one on the start splash.
 
 ## How a day is built in rotation mode (Section 3 of the spec)

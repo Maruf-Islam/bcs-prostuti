@@ -85,19 +85,38 @@ fun McqCard(
     footer: String = "",
     revealAll: Boolean = false,
     note: (@Composable () -> Unit)? = null,
+    /** Doubtful question: the user verifies it by tapping the right option ([onCorrect]). */
+    needsCorrection: Boolean = false,
+    /** Already verified by the user. */
+    corrected: Boolean = false,
+    onCorrect: ((answer: String) -> Unit)? = null,
     onAnswer: ((chosen: String, right: Boolean) -> Unit)? = null,
 ) {
     val colors = BcsTheme.colors
     var chosen by rememberSaveable(question) { mutableStateOf<String?>(null) }
     var shown by rememberSaveable(question) { mutableStateOf(false) }
-    val reveal = revealAll || chosen != null || shown
+    var editing by rememberSaveable(question) { mutableStateOf(false) }
+    val fixMode = onCorrect != null && (needsCorrection || editing)
+    val reveal = !fixMode && (revealAll || chosen != null || shown)
     StitchCard(modifier.padding(vertical = 6.dp)) {
         if (header.isNotBlank()) Text(Bn.show(header), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.secondary)
+        if (fixMode) {
+            Surface(shape = RoundedCornerShape(10.dp), color = colors.orange.copy(alpha = 0.14f), modifier = Modifier.fillMaxWidth().padding(bottom = 6.dp)) {
+                Column(Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
+                    Text(if (editing) "উত্তর বদলান" else "সংশোধন প্রয়োজন", style = MaterialTheme.typography.titleSmall, color = colors.orange)
+                    MarkedText("বইয়ের/বর্তমান উত্তর: $answer", MaterialTheme.typography.bodySmall)
+                    if (explanation.isNotBlank()) MarkedText(explanation, MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text("যাচাই করে সঠিক অপশনে চাপ দিন — সেটিই উত্তর হিসেবে সংরক্ষিত হবে।", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+            }
+        }
         MarkedText(question, MaterialTheme.typography.titleSmall)
         options.forEachIndexed { i, opt ->
-            val isChosen = chosen == opt
+            val isChosen = !fixMode && chosen == opt
             val right = reveal && opt == answer
+            val current = fixMode && opt == answer
             val border = when {
+                current -> colors.orange
                 right -> colors.success
                 isChosen -> colors.red
                 else -> MaterialTheme.colorScheme.outlineVariant
@@ -110,14 +129,19 @@ fun McqCard(
             Surface(
                 shape = RoundedCornerShape(12.dp),
                 color = bg,
-                border = BorderStroke(if (right || isChosen) 2.dp else 1.dp, border),
+                border = BorderStroke(if (right || isChosen || current) 2.dp else 1.dp, border),
                 modifier = Modifier
                     .fillMaxWidth()
                     .padding(top = 6.dp)
                     .heightIn(min = 46.dp)
-                    .clickable(role = Role.Button, enabled = !reveal) {
-                        chosen = opt
-                        onAnswer?.invoke(opt, opt == answer)
+                    .clickable(role = Role.Button, enabled = fixMode || !reveal) {
+                        if (fixMode) {
+                            editing = false
+                            onCorrect?.invoke(opt)
+                        } else {
+                            chosen = opt
+                            onAnswer?.invoke(opt, opt == answer)
+                        }
                     },
             ) {
                 Row(Modifier.padding(horizontal = 12.dp, vertical = 9.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -128,7 +152,9 @@ fun McqCard(
                 }
             }
         }
-        if (!reveal) {
+        if (fixMode) {
+            if (editing) TextButton(onClick = { editing = false }, modifier = Modifier.align(Alignment.End)) { Text("বাতিল") }
+        } else if (!reveal) {
             TextButton(onClick = { shown = true }, modifier = Modifier.align(Alignment.End)) {
                 Text(if (options.isEmpty()) "উত্তর দেখুন" else "উত্তর না দিয়ে দেখুন")
             }
@@ -145,6 +171,12 @@ fun McqCard(
                 if (footer.isNotBlank()) {
                     Text(Bn.show(footer), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
+            }
+        }
+        if (corrected && !fixMode) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("✓ আপনার যাচাই করা উত্তর", style = MaterialTheme.typography.labelSmall, color = colors.success, modifier = Modifier.weight(1f))
+                if (onCorrect != null) TextButton(onClick = { editing = true }) { Text("বদলান") }
             }
         }
         note?.invoke()

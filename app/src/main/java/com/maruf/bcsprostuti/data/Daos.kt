@@ -54,6 +54,10 @@ interface ContentDao {
 
     @Query("SELECT * FROM question WHERE id IN (:ids)") suspend fun questionsByIds(ids: List<String>): List<Question>
 
+    /** The user's verified answer for a doubtful question (bank/Corrections). */
+    @Query("UPDATE question SET answer = :answer, confidence = 'high' WHERE id = :id")
+    suspend fun correctAnswer(id: String, answer: String)
+
     @Query("SELECT subject AS `key`, COUNT(*) AS n FROM question GROUP BY subject")
     fun observeQuestionCounts(): Flow<List<CountRow>>
 

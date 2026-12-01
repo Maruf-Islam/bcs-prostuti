@@ -27,6 +27,14 @@ def main(modname):
                     "options": [n(o) for o in opts], "answer": n(opts[L.index(ans)]), "explanation": n(expl),
                     "source": m.EXAM, "bcs": m.BCS, "answerSource": n(ref) if ref else f"{m.EXAM} প্রশ্ন ও সমাধান ({book})",
                     "confidence": conf})
+    # answers Maruf verified in the app (scripts/apply_corrections.py)
+    uc_path = os.path.join(ROOT, "scripts/ingest/user_corrections.json")
+    uc = json.load(open(uc_path)) if os.path.exists(uc_path) else {}
+    for q in out:
+        a = uc.get(q["id"])
+        if a and a in q["options"]:
+            q["answer"], q["confidence"] = a, "high"
+            q["explanation"] = (q["explanation"] + " (উত্তর অ্যাপে যাচাই করে সংশোধিত)").strip()
     os.makedirs(os.path.join(ROOT, "content/questions/bcs"), exist_ok=True)
     path = os.path.join(ROOT, f"content/questions/bcs/{modname}.json")
     json.dump({"schema": "bcs-content/1", "pack": modname, "questions": out}, open(path, "w"), ensure_ascii=False, indent=1)

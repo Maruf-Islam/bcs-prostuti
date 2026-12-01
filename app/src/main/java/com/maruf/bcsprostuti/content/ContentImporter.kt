@@ -103,7 +103,11 @@ class ContentImporter(
                     if (parsed.chapters.isNotEmpty()) c.upsertChapters(parsed.chapters)
                     if (parsed.memo.isNotEmpty()) c.upsertMemo(parsed.memo)
                     if (parsed.vocab.isNotEmpty()) c.upsertVocab(parsed.vocab)
-                    if (parsed.questions.isNotEmpty()) c.upsertQuestions(parsed.questions)
+                    if (parsed.questions.isNotEmpty()) {
+                        c.upsertQuestions(parsed.questions)
+                        // the user's corrections of doubtful questions survive content updates
+                        com.maruf.bcsprostuti.bank.Corrections(db.kv(), c).applyTo(parsed.questions.map { it.id })
+                    }
                 }
                 Report(
                     files = 1, chapters = parsed.chapters.size, memo = parsed.memo.size, vocab = parsed.vocab.size,

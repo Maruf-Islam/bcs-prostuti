@@ -67,9 +67,9 @@ class ExamViewModel(private val c: AppContainer) : ViewModel() {
             banks = run {
                 val cfg = c.config.config.value
                 val metas = c.db.content().questionMeta()
-                listOf("all", "bcs", "petrobangla", "bcic").map { id ->
+                listOf("all", "bcs", "petrobangla", "bcic", com.maruf.bcsprostuti.bank.ExamFilter.FIX).map { id ->
                     Triple(id, com.maruf.bcsprostuti.bank.ExamFilter.label(id, cfg), metas.count { com.maruf.bcsprostuti.bank.ExamFilter.matches(it, id, cfg) })
-                }
+                }.filter { it.first != com.maruf.bcsprostuti.bank.ExamFilter.FIX || it.third > 0 }
             },
             quotes = quotes.size,
         )

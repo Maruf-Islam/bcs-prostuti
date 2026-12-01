@@ -58,15 +58,18 @@ import kotlinx.coroutines.launch
 /** Which exam a question belongs to, for the বিসিএস / পেট্রোবাংলা / বিসিআইসি buttons ("all" = everything). */
 object ExamFilter {
     const val ALL = "all"
+    /** Doubtful questions waiting for the user's verification ("সংশোধন প্রয়োজন"). */
+    const val FIX = "fix"
 
     fun matches(m: QuestionMeta, exam: String, cfg: AppConfig): Boolean = when (exam) {
         ALL -> true
+        FIX -> m.confidence == "low"
         "bcs" -> m.bcs != null || cfg.examBodyOf(m.source)?.id == "bcs"
         else -> cfg.examBodyOf(m.source)?.id == exam
     }
 
     fun label(exam: String, cfg: AppConfig): String =
-        if (exam == ALL) "সব প্রশ্ন" else cfg.examBodies.firstOrNull { it.id == exam }?.name ?: exam
+        if (exam == ALL) "সব প্রশ্ন" else if (exam == FIX) "সংশোধন প্রয়োজন" else cfg.examBodies.firstOrNull { it.id == exam }?.name ?: exam
 }
 
 data class BankUi(
@@ -76,6 +79,8 @@ data class BankUi(
     val groups: List<Pair<String, Int>> = emptyList(),
     val questions: List<Question> = emptyList(),
     val bcsNumbers: List<Int> = emptyList(),
+    /** Questions the user has verified (shown with "আপনার যাচাই করা উত্তর"). */
+    val corrected: Set<String> = emptySet(),
 )
 
 /** One VM for all three levels: exam → subject → topic → questions. */
@@ -90,6 +95,17 @@ class BankViewModel(
     val bcsFilter = MutableStateFlow<Int?>(null)
     /** Taps on this screen: (right, wrong). */
     val tally = MutableStateFlow(0 to 0)
+
+    /** "সংশোধন প্রয়োজন": the user picked the right answer — saved and used from now on. */
+    fun correct(q: Question, answer: String) {
+        _ui.value = _ui.value.let { u ->
+            u.copy(
+                questions = u.questions.map { if (it.id == q.id) it.copy(answer = answer, confidence = "high") else it },
+                corrected = u.corrected + q.id,
+            )
+        }
+        viewModelScope.launch(Dispatchers.IO) { c.corrections.set(q.id, answer) }
+    }
 
     /** Tapped an option: wrong answers go to the mistake bank, like in a quiz. */
     fun answer(q: Question, chosen: String, right: Boolean) {
@@ -120,7 +136,8 @@ class BankViewModel(
                 else -> {
                     val qs = inTopic.map { it.id }.chunked(500).flatMap { c.db.content().questionsByIds(it) }
                         .sortedWith(compareByDescending<Question> { it.bcs ?: 0 }.thenBy { it.id })
-                    BankUi(false, title, questions = qs, bcsNumbers = qs.mapNotNull { it.bcs }.distinct().sortedDescending())
+                    val fixed = c.corrections.all().keys
+                    BankUi(false, title, questions = qs, bcsNumbers = qs.mapNotNull { it.bcs }.distinct().sortedDescending(), corrected = fixed.intersect(qs.map { it.id }.toSet()))
                 }
             }
         }
@@ -198,9 +215,9 @@ fun BankScreen(
                 com.maruf.bcsprostuti.ui.components.McqCard(
                     question = q.question, options = q.options, answer = q.answer, explanation = q.explanation,
                     header = q.source, footer = q.answerSource, revealAll = showAll,
-                    note = if (q.confidence == "low") {
-                        { Text("যাচাই করুন (বইয়ের উত্তর নিয়ে সন্দেহ)", style = MaterialTheme.typography.labelSmall, color = BcsTheme.colors.orange) }
-                    } else null,
+                    needsCorrection = q.confidence == "low",
+                    corrected = q.id in ui.corrected,
+                    onCorrect = { vm.correct(q, it) },
                     onAnswer = { chosen, right -> vm.answer(q, chosen, right) },
                 )
             }
