@@ -1,0 +1,94 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "toc-en-lit",
+ "chapters": [
+  {
+   "id": "toc-en-lit-01",
+   "subject": "english",
+   "order": 1,
+   "title": "Periods of English Literature",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — English Literature",
+   "pageStart": 345,
+   "pageEnd": 345,
+   "topicId": "toc:en-lit"
+  },
+  {
+   "id": "toc-en-lit-02",
+   "subject": "english",
+   "order": 2,
+   "title": "The Old English, Middle English & Renaissance Period",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — English Literature",
+   "pageStart": 346,
+   "pageEnd": 356,
+   "topicId": "toc:en-lit"
+  },
+  {
+   "id": "toc-en-lit-03",
+   "subject": "english",
+   "order": 3,
+   "title": "The Neoclassical Period",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — English Literature",
+   "pageStart": 357,
+   "pageEnd": 362,
+   "topicId": "toc:en-lit"
+  },
+  {
+   "id": "toc-en-lit-04",
+   "subject": "english",
+   "order": 4,
+   "title": "The Romantic Period",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — English Literature",
+   "pageStart": 363,
+   "pageEnd": 370,
+   "topicId": "toc:en-lit"
+  },
+  {
+   "id": "toc-en-lit-05",
+   "subject": "english",
+   "order": 5,
+   "title": "The Victorian Period",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — English Literature",
+   "pageStart": 371,
+   "pageEnd": 380,
+   "topicId": "toc:en-lit"
+  },
+  {
+   "id": "toc-en-lit-06",
+   "subject": "english",
+   "order": 6,
+   "title": "The Modern & Postmodern Period",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — English Literature",
+   "pageStart": 380,
+   "pageEnd": 390,
+   "topicId": "toc:en-lit"
+  },
+  {
+   "id": "toc-en-lit-07",
+   "subject": "english",
+   "order": 7,
+   "title": "Other Writers from Around the World",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — English Literature",
+   "pageStart": 391,
+   "pageEnd": 396,
+   "topicId": "toc:en-lit"
+  },
+  {
+   "id": "toc-en-lit-08",
+   "subject": "english",
+   "order": 8,
+   "title": "English Literary Terms",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — English Literature",
+   "pageStart": 396,
+   "pageEnd": 400,
+   "topicId": "toc:en-lit"
+  }
+ ]
+}

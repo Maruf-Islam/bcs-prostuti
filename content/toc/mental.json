@@ -1,0 +1,94 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "toc-mental",
+ "chapters": [
+  {
+   "id": "toc-mental-01",
+   "subject": "mental",
+   "order": 1,
+   "title": "ভাষাগত যৌক্তিক বিচার",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — মানসিক দক্ষতা",
+   "pageStart": 987,
+   "pageEnd": 993,
+   "topicId": "toc:mental"
+  },
+  {
+   "id": "toc-mental-02",
+   "subject": "mental",
+   "order": 2,
+   "title": "সমস্যা সমাধান",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — মানসিক দক্ষতা",
+   "pageStart": 994,
+   "pageEnd": 1001,
+   "topicId": "toc:mental"
+  },
+  {
+   "id": "toc-mental-03",
+   "subject": "mental",
+   "order": 3,
+   "title": "বানান ও ভাষা",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — মানসিক দক্ষতা",
+   "pageStart": 1001,
+   "pageEnd": 1005,
+   "topicId": "toc:mental"
+  },
+  {
+   "id": "toc-mental-04",
+   "subject": "mental",
+   "order": 4,
+   "title": "যান্ত্রিক দক্ষতা",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — মানসিক দক্ষতা",
+   "pageStart": 1006,
+   "pageEnd": 1010,
+   "topicId": "toc:mental"
+  },
+  {
+   "id": "toc-mental-05",
+   "subject": "mental",
+   "order": 5,
+   "title": "স্থানাঙ্ক সম্পর্ক",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — মানসিক দক্ষতা",
+   "pageStart": 1010,
+   "pageEnd": 1016,
+   "topicId": "toc:mental"
+  },
+  {
+   "id": "toc-mental-06",
+   "subject": "mental",
+   "order": 6,
+   "title": "সংখ্যাগত ক্ষমতা",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — মানসিক দক্ষতা",
+   "pageStart": 1016,
+   "pageEnd": 1020,
+   "topicId": "toc:mental"
+  },
+  {
+   "id": "toc-mental-07",
+   "subject": "mental",
+   "order": 7,
+   "title": "বিমূর্ত যুক্তি",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — মানসিক দক্ষতা",
+   "pageStart": 1020,
+   "pageEnd": 1023,
+   "topicId": "toc:mental"
+  },
+  {
+   "id": "toc-mental-08",
+   "subject": "mental",
+   "order": 8,
+   "title": "বিবিধ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — মানসিক দক্ষতা",
+   "pageStart": 1023,
+   "pageEnd": 1024,
+   "topicId": "toc:mental"
+  }
+ ]
+}

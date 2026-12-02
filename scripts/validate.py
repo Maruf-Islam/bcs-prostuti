@@ -13,6 +13,7 @@ import csv
 import io
 import json
 import pathlib
+import re
 import sys
 import unicodedata
 
@@ -114,9 +115,11 @@ def check_config(f, c):
 
 
 def check_topic_id(f, where, topic_id, cfg):
-    # grammar:<id> | lit:bn:<id> | lit:en:<id> | memo:<id>
+    # grammar:<id> | lit:bn:<id> | lit:en:<id> | memo:<id> | toc:<stream> (weekly routine reading streams)
     parts = topic_id.split(":")
     ok = (
+        (parts[0] == "toc" and len(parts) == 2 and bool(re.fullmatch(r"[a-z-]+", parts[1])))
+        or
         (parts[0] == "grammar" and len(parts) == 2 and parts[1] in cfg["grammar_topics"])
         or (parts[0] == "memo" and len(parts) == 2 and parts[1] in cfg["memo_topics"])
         or (parts[0] == "lit" and len(parts) == 3 and parts[1] == "bn" and parts[2] in cfg["lit"]["bangla"])

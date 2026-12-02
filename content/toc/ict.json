@@ -1,0 +1,138 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "toc-ict",
+ "chapters": [
+  {
+   "id": "toc-ict-01",
+   "subject": "ict",
+   "order": 1,
+   "title": "কম্পিউটারের অঙ্গসংগঠন ও পেরিফেরালস",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "pageStart": 831,
+   "pageEnd": 838,
+   "topicId": "toc:ict"
+  },
+  {
+   "id": "toc-ict-02",
+   "subject": "ict",
+   "order": 2,
+   "title": "কম্পিউটার প্রোগ্রাম, প্রোগ্রামিং ল্যাঙ্গুয়েজ ও পারঙ্গমতা",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "pageStart": 838,
+   "pageEnd": 844,
+   "topicId": "toc:ict"
+  },
+  {
+   "id": "toc-ict-03",
+   "subject": "ict",
+   "order": 3,
+   "title": "কম্পিউটার অপারেটিং সিস্টেম",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "pageStart": 845,
+   "pageEnd": 848,
+   "topicId": "toc:ict"
+  },
+  {
+   "id": "toc-ict-04",
+   "subject": "ict",
+   "order": 4,
+   "title": "কম্পিউটারের ইতিহাস, প্রকারভেদ ও দৈনন্দিন জীবনে কম্পিউটার",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "pageStart": 848,
+   "pageEnd": 850,
+   "topicId": "toc:ict"
+  },
+  {
+   "id": "toc-ict-05",
+   "subject": "ict",
+   "order": 5,
+   "title": "কম্পিউটার নম্বর সিস্টেম ও লজিক গেইটসমূহ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "pageStart": 851,
+   "pageEnd": 856,
+   "topicId": "toc:ict"
+  },
+  {
+   "id": "toc-ict-06",
+   "subject": "ict",
+   "order": 6,
+   "title": "ডেটাবেজ সিস্টেম",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "pageStart": 856,
+   "pageEnd": 859,
+   "topicId": "toc:ict"
+  },
+  {
+   "id": "toc-ict-07",
+   "subject": "ict",
+   "order": 7,
+   "title": "ইন্টারনেট সংক্রান্ত বিষয়",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "pageStart": 860,
+   "pageEnd": 863,
+   "topicId": "toc:ict"
+  },
+  {
+   "id": "toc-ict-08",
+   "subject": "ict",
+   "order": 8,
+   "title": "কম্পিউটার ও সেলুলার নেটওয়ার্কিং সিস্টেম ও ডেটা কমিউনিকেশন",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "pageStart": 864,
+   "pageEnd": 871,
+   "topicId": "toc:ict"
+  },
+  {
+   "id": "toc-ict-09",
+   "subject": "ict",
+   "order": 9,
+   "title": "দৈনন্দিন জীবনে তথ্য-প্রযুক্তি (ইমেইল, স্মার্টফোন ইত্যাদি)",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "pageStart": 872,
+   "pageEnd": 875,
+   "topicId": "toc:ict"
+  },
+  {
+   "id": "toc-ict-10",
+   "subject": "ict",
+   "order": 10,
+   "title": "ক্লায়েন্ট সার্ভার ম্যানেজমেন্ট ও ক্লাউড কম্পিউটিং",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "pageStart": 875,
+   "pageEnd": 878,
+   "topicId": "toc:ict"
+  },
+  {
+   "id": "toc-ict-11",
+   "subject": "ict",
+   "order": 11,
+   "title": "মোবাইল প্রযুক্তি ও এর বৈশিষ্ট্য, রোবটিক্স ও সাইবার অপরাধ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "pageStart": 879,
+   "pageEnd": 882,
+   "topicId": "toc:ict"
+  },
+  {
+   "id": "toc-ict-12",
+   "subject": "ict",
+   "order": 12,
+   "title": "সোশ্যাল নেটওয়ার্কিং ও তথ্য প্রযুক্তির বড় প্রতিষ্ঠান",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "pageStart": 882,
+   "pageEnd": 884,
+   "topicId": "toc:ict"
+  }
+ ]
+}

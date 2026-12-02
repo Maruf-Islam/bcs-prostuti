@@ -1,0 +1,248 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "toc-bn-grammar",
+ "chapters": [
+  {
+   "id": "toc-bn-grammar-01",
+   "subject": "bangla",
+   "order": 1,
+   "title": "ভাষা ও বাংলা ভাষারীতি",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 1,
+   "pageEnd": 5,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-02",
+   "subject": "bangla",
+   "order": 2,
+   "title": "ধ্বনি ও বর্ণ-প্রকরণ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 5,
+   "pageEnd": 9,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-03",
+   "subject": "bangla",
+   "order": 3,
+   "title": "ধ্বনির উচ্চারণ ও ধ্বনি পরিবর্তন",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 10,
+   "pageEnd": 12,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-04",
+   "subject": "bangla",
+   "order": 4,
+   "title": "ণ-ত্ব ও ষ-ত্ব বিধান",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 13,
+   "pageEnd": 13,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-05",
+   "subject": "bangla",
+   "order": 5,
+   "title": "সন্ধি",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 14,
+   "pageEnd": 16,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-06",
+   "subject": "bangla",
+   "order": 6,
+   "title": "শব্দের শ্রেণিবিভাগ ও শব্দের উৎসমূল",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 17,
+   "pageEnd": 21,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-07",
+   "subject": "bangla",
+   "order": 7,
+   "title": "ধাতু ও প্রত্যয়",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 21,
+   "pageEnd": 25,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-08",
+   "subject": "bangla",
+   "order": 8,
+   "title": "লিঙ্গ/পুরুষবাচক শব্দ, দ্বিরুক্ত শব্দ/শব্দ দ্বিত্ব, পদাশ্রিত নির্দেশক ও বচন",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 25,
+   "pageEnd": 28,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-09",
+   "subject": "bangla",
+   "order": 9,
+   "title": "সমাস",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 28,
+   "pageEnd": 32,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-10",
+   "subject": "bangla",
+   "order": 10,
+   "title": "উপসর্গ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 33,
+   "pageEnd": 35,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-11",
+   "subject": "bangla",
+   "order": 11,
+   "title": "পদ ও পদের শ্রেণিবিভাগ: বিশেষ্য, বিশেষণ, সর্বনাম, অব্যয় ও ক্রিয়া পদ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 36,
+   "pageEnd": 40,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-12",
+   "subject": "bangla",
+   "order": 12,
+   "title": "বাক্য (সংজ্ঞা, গুণ ইত্যাদি), বাক্যের প্রকারভেদ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 40,
+   "pageEnd": 44,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-13",
+   "subject": "bangla",
+   "order": 13,
+   "title": "বাক্য ও উক্তির পরিবর্তন, বাচ্য ও বাচ্যের পরিবর্তন",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 45,
+   "pageEnd": 46,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-14",
+   "subject": "bangla",
+   "order": 14,
+   "title": "কারক ও বিভক্তি",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 46,
+   "pageEnd": 48,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-15",
+   "subject": "bangla",
+   "order": 15,
+   "title": "যতিচিহ্ন ও যতিচিহ্নের ব্যবহার",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 48,
+   "pageEnd": 49,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-16",
+   "subject": "bangla",
+   "order": 16,
+   "title": "বাগধারা ও প্রবাদ প্রবচন",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 49,
+   "pageEnd": 52,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-17",
+   "subject": "bangla",
+   "order": 17,
+   "title": "সমার্থক শব্দ/প্রতিশব্দ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 53,
+   "pageEnd": 56,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-18",
+   "subject": "bangla",
+   "order": 18,
+   "title": "বিপরীতার্থক শব্দ, শব্দজোড় ও প্রায় সমোচ্চারিত শব্দ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 57,
+   "pageEnd": 59,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-19",
+   "subject": "bangla",
+   "order": 19,
+   "title": "এক কথায় প্রকাশ/বাক্য সংক্ষেপ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 59,
+   "pageEnd": 61,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-20",
+   "subject": "bangla",
+   "order": 20,
+   "title": "পরিভাষা ও পারিভাষিক শব্দ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 61,
+   "pageEnd": 63,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-21",
+   "subject": "bangla",
+   "order": 21,
+   "title": "বানান ও বাক্যশুদ্ধি, প্রয়োগ ও অপপ্রয়োগ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 64,
+   "pageEnd": 70,
+   "topicId": "toc:bn-grammar"
+  },
+  {
+   "id": "toc-bn-grammar-22",
+   "subject": "bangla",
+   "order": 22,
+   "title": "ছন্দ ও অলংকার",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — বাংলা ব্যাকরণ",
+   "pageStart": 70,
+   "pageEnd": 72,
+   "topicId": "toc:bn-grammar"
+  }
+ ]
+}

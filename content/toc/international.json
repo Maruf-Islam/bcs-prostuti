@@ -1,0 +1,237 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "toc-international",
+ "chapters": [
+  {
+   "id": "toc-international-01",
+   "subject": "international",
+   "order": 1,
+   "title": "বৈশ্বিক ইতিহাস (সভ্যতা, প্রাচীন ও মধ্যযুগ ইত্যাদি)",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 565,
+   "pageEnd": 567,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-02",
+   "subject": "international",
+   "order": 2,
+   "title": "আঞ্চলিক ও আন্তর্জাতিক ব্যবস্থা, ভূ-রাজনীতি",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 568,
+   "pageEnd": 572,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-03",
+   "subject": "international",
+   "order": 3,
+   "title": "গুরুত্বপূর্ণ মহাদেশ, দেশ (রাজধানী, মুদ্রা), স্থান, বন্দর ইত্যাদি",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 572,
+   "pageEnd": 600,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-04",
+   "subject": "international",
+   "order": 4,
+   "title": "যুদ্ধ ও বিপ্লবসমূহ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 600,
+   "pageEnd": 605,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-05",
+   "subject": "international",
+   "order": 5,
+   "title": "ইতিহাসের গুরুত্বপূর্ণ ব্যক্তি, ধর্মের ইতিহাস ও অন্যান্য",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 605,
+   "pageEnd": 610,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-06",
+   "subject": "international",
+   "order": 6,
+   "title": "বৈশ্বিক দ্বন্দ্ব ও গুরুত্বপূর্ণ অঞ্চল",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 611,
+   "pageEnd": 622,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-07",
+   "subject": "international",
+   "order": 7,
+   "title": "ন্যাটো ও অন্যান্য নিরাপত্তা জোট বাহিনী",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 622,
+   "pageEnd": 624,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-08",
+   "subject": "international",
+   "order": 8,
+   "title": "বিভিন্ন গেরিলা ও জঙ্গি সংস্থা, বিদ্রোহী জোট এবং গোয়েন্দা",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 625,
+   "pageEnd": 628,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-09",
+   "subject": "international",
+   "order": 9,
+   "title": "নিরাপত্তা ও অন্যান্য চুক্তি এবং চুক্তি সংক্রান্ত সনদ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 628,
+   "pageEnd": 634,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-10",
+   "subject": "international",
+   "order": 10,
+   "title": "পরিবেশগত বিভিন্ন ইস্যু",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 635,
+   "pageEnd": 636,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-11",
+   "subject": "international",
+   "order": 11,
+   "title": "পরিবেশ বিষয়ক সংস্থা ও জোট",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 637,
+   "pageEnd": 638,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-12",
+   "subject": "international",
+   "order": 12,
+   "title": "পরিবেশগত বিষয়ক চুক্তি ও সম্মেলন",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 639,
+   "pageEnd": 645,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-13",
+   "subject": "international",
+   "order": 13,
+   "title": "আন্তর্জাতিক রাজনৈতিক সংগঠন ও জোট",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 646,
+   "pageEnd": 649,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-14",
+   "subject": "international",
+   "order": 14,
+   "title": "জাতিসংঘ ও জাতিসংঘ বিষয়ক তথ্য",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 650,
+   "pageEnd": 664,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-15",
+   "subject": "international",
+   "order": 15,
+   "title": "আন্তর্জাতিক স্বেচ্ছাসেবী, মানবাধিকার ও দুর্নীতি বিরোধী সংস্থা",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 665,
+   "pageEnd": 668,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-16",
+   "subject": "international",
+   "order": 16,
+   "title": "আন্তর্জাতিক সহযোগিতা সংগঠন ও জোট",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 668,
+   "pageEnd": 673,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-17",
+   "subject": "international",
+   "order": 17,
+   "title": "বিশ্বব্যাংক ও IMF",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 674,
+   "pageEnd": 677,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-18",
+   "subject": "international",
+   "order": 18,
+   "title": "অন্যান্য অর্থনৈতিক সংস্থা",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 678,
+   "pageEnd": 687,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-19",
+   "subject": "international",
+   "order": 19,
+   "title": "গুরুত্বপূর্ণ জরিপ, সমীক্ষা ও সূচক সম্পর্কিত",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 688,
+   "pageEnd": 690,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-20",
+   "subject": "international",
+   "order": 20,
+   "title": "আন্তর্জাতিক বিভিন্ন পুরস্কার ও খেলাধুলা সম্পর্কিত",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 691,
+   "pageEnd": 696,
+   "topicId": "toc:international"
+  },
+  {
+   "id": "toc-international-21",
+   "subject": "international",
+   "order": 21,
+   "title": "সাম্প্রতিক আন্তর্জাতিক সম্মেলন",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — আন্তর্জাতিক বিষয়াবলি",
+   "pageStart": 697,
+   "pageEnd": 698,
+   "topicId": "toc:international"
+  }
+ ]
+}

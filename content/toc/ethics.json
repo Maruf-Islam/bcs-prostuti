@@ -1,0 +1,50 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "toc-ethics",
+ "chapters": [
+  {
+   "id": "toc-ethics-01",
+   "subject": "ethics",
+   "order": 1,
+   "title": "নৈতিকতা",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "pageStart": 1024,
+   "pageEnd": 1030,
+   "topicId": "toc:ethics"
+  },
+  {
+   "id": "toc-ethics-02",
+   "subject": "ethics",
+   "order": 2,
+   "title": "মূল্যবোধ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "pageStart": 1031,
+   "pageEnd": 1037,
+   "topicId": "toc:ethics"
+  },
+  {
+   "id": "toc-ethics-03",
+   "subject": "ethics",
+   "order": 3,
+   "title": "সুশাসন",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "pageStart": 1038,
+   "pageEnd": 1050,
+   "topicId": "toc:ethics"
+  },
+  {
+   "id": "toc-ethics-04",
+   "subject": "ethics",
+   "order": 4,
+   "title": "নৈতিকতা, মূল্যবোধ ও সুশাসন সম্পর্কিত উক্তি, বই ও লেখক",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — নৈতিকতা, মূল্যবোধ ও সুশাসন",
+   "pageStart": 1051,
+   "pageEnd": 1054,
+   "topicId": "toc:ethics"
+  }
+ ]
+}

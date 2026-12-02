@@ -1,0 +1,61 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "toc-geography",
+ "chapters": [
+  {
+   "id": "toc-geography-01",
+   "subject": "geography",
+   "order": 1,
+   "title": "বাংলাদেশ ও বৈশ্বিক ভৌগোলিক অঞ্চল, সীমানা, পারিবেশিক ও আর্থ-সামাজিক ও ভূ-রাজনৈতিক গুরুত্ব",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "pageStart": 699,
+   "pageEnd": 708,
+   "topicId": "toc:geography"
+  },
+  {
+   "id": "toc-geography-02",
+   "subject": "geography",
+   "order": 2,
+   "title": "অঞ্চলভিত্তিক ভৌত পরিবেশ, সম্পদের বণ্টন ও গুরুত্ব",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "pageStart": 708,
+   "pageEnd": 715,
+   "topicId": "toc:geography"
+  },
+  {
+   "id": "toc-geography-03",
+   "subject": "geography",
+   "order": 3,
+   "title": "বাংলাদেশ ও বৈশ্বিক পরিবেশ: প্রকৃতি ও সম্পদের প্রধান চ্যালেঞ্জসমূহ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "pageStart": 716,
+   "pageEnd": 717,
+   "topicId": "toc:geography"
+  },
+  {
+   "id": "toc-geography-04",
+   "subject": "geography",
+   "order": 4,
+   "title": "বাংলাদেশ ও বৈশ্বিক পরিবেশ পরিবর্তন: আবহাওয়া ও জলবায়ু নিয়ামকসমূহ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "pageStart": 717,
+   "pageEnd": 722,
+   "topicId": "toc:geography"
+  },
+  {
+   "id": "toc-geography-05",
+   "subject": "geography",
+   "order": 5,
+   "title": "প্রাকৃতিক দুর্যোগ ও ব্যবস্থাপনা: দুর্যোগের ধরন, প্রকৃতি ও ব্যবস্থাপনা",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "pageStart": 723,
+   "pageEnd": 734,
+   "topicId": "toc:geography"
+  }
+ ]
+}

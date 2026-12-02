@@ -1,0 +1,248 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "toc-math",
+ "chapters": [
+  {
+   "id": "toc-math-01",
+   "subject": "math",
+   "order": 1,
+   "title": "বাস্তব সংখ্যা, গড়, ভগ্নাংশ, ল.সা.গু ও গ.সা.গু",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 885,
+   "pageEnd": 895,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-02",
+   "subject": "math",
+   "order": 2,
+   "title": "শতকরা, সরল ও যৌগিক মুনাফা, লাভ-ক্ষতি",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 895,
+   "pageEnd": 906,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-03",
+   "subject": "math",
+   "order": 3,
+   "title": "অংশীদারী হিসাব, অনুপাত ও সমানুপাত",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 907,
+   "pageEnd": 910,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-04",
+   "subject": "math",
+   "order": 4,
+   "title": "ঐকিক নিয়ম",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 910,
+   "pageEnd": 911,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-05",
+   "subject": "math",
+   "order": 5,
+   "title": "বয়স ও পরিমাপ সংক্রান্ত সমস্যা",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 911,
+   "pageEnd": 912,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-06",
+   "subject": "math",
+   "order": 6,
+   "title": "নৌকা, ট্রেন, সময় ও গতিবেগ সংক্রান্ত সমস্যা",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 913,
+   "pageEnd": 916,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-07",
+   "subject": "math",
+   "order": 7,
+   "title": "কাজ, নল ও চৌবাচ্চা সংক্রান্ত সমস্যা",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 916,
+   "pageEnd": 918,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-08",
+   "subject": "math",
+   "order": 8,
+   "title": "বীজগাণিতিক সূত্রাবলি ও এর প্রয়োগ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 919,
+   "pageEnd": 927,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-09",
+   "subject": "math",
+   "order": 9,
+   "title": "বহুপদী উৎপাদক ও এর বিশ্লেষণ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 927,
+   "pageEnd": 928,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-10",
+   "subject": "math",
+   "order": 10,
+   "title": "সরল ও দ্বিপদী সমীকরণ এবং সরল সহসমীকরণ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 928,
+   "pageEnd": 936,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-11",
+   "subject": "math",
+   "order": 11,
+   "title": "সরল ও দ্বিপদী অসমতা",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 936,
+   "pageEnd": 939,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-12",
+   "subject": "math",
+   "order": 12,
+   "title": "সূচক ও লগারিদম",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 940,
+   "pageEnd": 945,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-13",
+   "subject": "math",
+   "order": 13,
+   "title": "ধারা",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 946,
+   "pageEnd": 951,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-14",
+   "subject": "math",
+   "order": 14,
+   "title": "সেট, ফাংশন ও ভেনচিত্র",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 952,
+   "pageEnd": 956,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-15",
+   "subject": "math",
+   "order": 15,
+   "title": "বিন্যাস ও সমাবেশ",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 955,
+   "pageEnd": 958,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-16",
+   "subject": "math",
+   "order": 16,
+   "title": "পরিসংখ্যান ও সম্ভাব্যতা",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 959,
+   "pageEnd": 961,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-17",
+   "subject": "math",
+   "order": 17,
+   "title": "রেখা, কোণ ও বৃত্ত সম্পর্কিত সমস্যা ও সমাধান",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 962,
+   "pageEnd": 969,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-18",
+   "subject": "math",
+   "order": 18,
+   "title": "ত্রিভুজ সংক্রান্ত সমস্যা ও সমাধান",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 970,
+   "pageEnd": 975,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-19",
+   "subject": "math",
+   "order": 19,
+   "title": "চতুর্ভুজ সংক্রান্ত সমস্যা ও সমাধান",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 975,
+   "pageEnd": 979,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-20",
+   "subject": "math",
+   "order": 20,
+   "title": "পিথাগোরাসের উপপাদ্য এবং অন্যান্য বহুভুজ সংক্রান্ত সমস্যা",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 980,
+   "pageEnd": 981,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-21",
+   "subject": "math",
+   "order": 21,
+   "title": "ত্রিকোণমিতি",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 982,
+   "pageEnd": 984,
+   "topicId": "toc:math"
+  },
+  {
+   "id": "toc-math-22",
+   "subject": "math",
+   "order": 22,
+   "title": "পরিমিতি",
+   "notes": "",
+   "sourceBook": "প্রিলিমিনারি গাইড (Topic of each chapters) — গাণিতিক যুক্তি",
+   "pageStart": 984,
+   "pageEnd": 986,
+   "topicId": "toc:math"
+  }
+ ]
+}
