@@ -14,6 +14,12 @@ enum class AlarmKind(val action: String, val requestCode: Int) {
     MORNING("com.maruf.bcsprostuti.alarm.MORNING", 101),
     AFTERNOON("com.maruf.bcsprostuti.alarm.AFTERNOON", 102),
     EVENING("com.maruf.bcsprostuti.alarm.EVENING", 103),
+    /** Weekly routine: today's 5 wrong-question recall prompts, one per alarm. */
+    PROMPT1("com.maruf.bcsprostuti.alarm.PROMPT1", 110),
+    PROMPT2("com.maruf.bcsprostuti.alarm.PROMPT2", 111),
+    PROMPT3("com.maruf.bcsprostuti.alarm.PROMPT3", 112),
+    PROMPT4("com.maruf.bcsprostuti.alarm.PROMPT4", 113),
+    PROMPT5("com.maruf.bcsprostuti.alarm.PROMPT5", 114),
     ;
 
     companion object {
@@ -35,6 +41,13 @@ class AlarmScheduler(private val context: Context) {
             schedule(AlarmKind.AFTERNOON, DayClock.nextTrigger(nowMillis, k.afternoon, zone))
         } else cancel(AlarmKind.AFTERNOON)
         schedule(AlarmKind.EVENING, DayClock.nextTrigger(nowMillis, k.evening, zone))
+        PROMPTS.forEachIndexed { i, kind -> schedule(kind, DayClock.nextTrigger(nowMillis, PROMPT_TIMES[i], zone)) }
+    }
+
+    companion object {
+        val PROMPTS = listOf(AlarmKind.PROMPT1, AlarmKind.PROMPT2, AlarmKind.PROMPT3, AlarmKind.PROMPT4, AlarmKind.PROMPT5)
+        /** Spread over the waking day (outside the default quiet hours 00:00–06:00). */
+        val PROMPT_TIMES: List<LocalTime> = listOf(LocalTime.of(9, 0), LocalTime.of(11, 30), LocalTime.of(14, 30), LocalTime.of(17, 30), LocalTime.of(20, 30))
     }
 
     private fun schedule(kind: AlarmKind, atMillis: Long) {

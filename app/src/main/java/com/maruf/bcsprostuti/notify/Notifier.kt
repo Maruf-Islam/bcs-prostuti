@@ -26,6 +26,11 @@ class Notifier(private val context: Context) {
             },
         )
         nm.createNotificationChannel(
+            NotificationChannel(CH_RECALL, "ভুল প্রশ্ন রিকল", NotificationManager.IMPORTANCE_DEFAULT).apply {
+                description = "প্রতিদিন আগের ভুল করা ৫টি প্রশ্ন, দিনে ৫ বার"
+            },
+        )
+        nm.createNotificationChannel(
             NotificationChannel(CH_OVERDUE, "বকেয়া সতর্কতা", NotificationManager.IMPORTANCE_LOW).apply {
                 description = "৩+ দিনের বকেয়া কাজের স্থায়ী নোটিফিকেশন"
             },
@@ -40,7 +45,7 @@ class Notifier(private val context: Context) {
     }
 
     @SuppressLint("MissingPermission")
-    fun show(id: Int, channel: String, title: String, body: String, ongoing: Boolean = false) {
+    fun show(id: Int, channel: String, title: String, body: String, ongoing: Boolean = false, openPrompts: Boolean = false) {
         if (!canPost()) return
         val n = NotificationCompat.Builder(context, channel)
             .setSmallIcon(R.drawable.ic_stat_alpana)
@@ -48,7 +53,7 @@ class Notifier(private val context: Context) {
             .setContentTitle(title)
             .setContentText(body)
             .setStyle(NotificationCompat.BigTextStyle().bigText(body))
-            .setContentIntent(openTodayIntent())
+            .setContentIntent(openTodayIntent(openPrompts))
             .setAutoCancel(!ongoing)
             .setOngoing(ongoing)
             .setOnlyAlertOnce(ongoing)
@@ -59,17 +64,21 @@ class Notifier(private val context: Context) {
 
     fun cancel(id: Int) = NotificationManagerCompat.from(context).cancel(id)
 
-    private fun openTodayIntent(): PendingIntent {
+    private fun openTodayIntent(openPrompts: Boolean = false): PendingIntent {
         val intent = Intent(context, MainActivity::class.java).apply {
             flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP
             putExtra(MainActivity.EXTRA_OPEN_TODAY, true)
+            putExtra(MainActivity.EXTRA_OPEN_PROMPTS, openPrompts)
         }
-        return PendingIntent.getActivity(context, 0, intent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+        return PendingIntent.getActivity(context, if (openPrompts) 1 else 0, intent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
     }
 
     companion object {
         const val CH_ROUTINE = "routine"
         const val CH_OVERDUE = "overdue"
+        const val CH_RECALL = "recall"
+        /** 10..14: the 5 recall prompts */
+        const val ID_PROMPT_BASE = 10
         const val ID_MORNING = 1
         const val ID_AFTERNOON = 2
         const val ID_EVENING = 3

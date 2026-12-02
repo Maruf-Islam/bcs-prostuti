@@ -19,20 +19,20 @@ import com.maruf.bcsprostuti.R
 
 // ---- Palette (Section 7) ----
 object Palette {
-    val Khadi = Color(0xFFF7F2E8)
-    val KhadiDeep = Color(0xFFEFE7D6)
-    val Ink = Color(0xFF2B2118)
-    val Neel = Color(0xFF2E3F7F)
-    val Terracotta = Color(0xFFB5532F)
-    val Mustard = Color(0xFFD9A33A)
-    val Leaf = Color(0xFF3F7D4E)
+    val Khadi = Color(0xFFF6F3EC)
+    val KhadiDeep = Color(0xFFECE6DA)
+    val Ink = Color(0xFF26241F)
+    val Neel = Color(0xFF34506B)
+    val Terracotta = Color(0xFF9C6B4E)
+    val Mustard = Color(0xFFB8913F)
+    val Leaf = Color(0xFF4A7A5A)
 
     // Dark: deep indigo-charcoal
     val Night = Color(0xFF161A2B)
     val NightSurface = Color(0xFF1F2438)
     val NightHigh = Color(0xFF2A3049)
     val NightInk = Color(0xFFEDE6D6)
-    val NeelLight = Color(0xFFA9B6F2)
+    val NeelLight = Color(0xFFA8C0D8)
     val TerracottaLight = Color(0xFFE59573)
     val MustardLight = Color(0xFFEBC56E)
     val LeafLight = Color(0xFF8BC79A)
@@ -55,7 +55,7 @@ private val LightBcs = BcsColors(
     amber = Palette.Mustard,
     orange = Color(0xFFD9752B),
     red = Color(0xFFB3261E),
-    stitch = Palette.Terracotta.copy(alpha = 0.45f),
+    stitch = Palette.Terracotta.copy(alpha = 0.30f),
     ornament = Palette.Terracotta,
     ornamentAccent = Palette.Mustard,
 )
@@ -75,37 +75,37 @@ val LocalBcsColors = staticCompositionLocalOf { LightBcs }
 private val LightScheme = lightColorScheme(
     primary = Palette.Neel,
     onPrimary = Palette.Khadi,
-    primaryContainer = Color(0xFFDCE1F6),
-    onPrimaryContainer = Color(0xFF16214A),
+    primaryContainer = Color(0xFFDDE6EE),
+    onPrimaryContainer = Color(0xFF182B3D),
     secondary = Palette.Terracotta,
     onSecondary = Palette.Khadi,
-    secondaryContainer = Color(0xFFF6DED3),
-    onSecondaryContainer = Color(0xFF4A1E0E),
+    secondaryContainer = Color(0xFFF1E4DA),
+    onSecondaryContainer = Color(0xFF3E2618),
     tertiary = Palette.Mustard,
     onTertiary = Palette.Ink,
-    tertiaryContainer = Color(0xFFF6E6BF),
-    onTertiaryContainer = Color(0xFF3F2E05),
+    tertiaryContainer = Color(0xFFF2E8CF),
+    onTertiaryContainer = Color(0xFF3A2C0A),
     background = Palette.Khadi,
     onBackground = Palette.Ink,
     surface = Palette.Khadi,
     onSurface = Palette.Ink,
     surfaceVariant = Palette.KhadiDeep,
-    onSurfaceVariant = Color(0xFF5C5044),
-    surfaceContainerLowest = Color(0xFFFFFCF6),
-    surfaceContainerLow = Color(0xFFFBF6EC),
-    surfaceContainer = Color(0xFFF3EDE1),
-    surfaceContainerHigh = Color(0xFFEEE7D9),
-    surfaceContainerHighest = Color(0xFFE8E0D0),
-    outline = Color(0xFF8C7F70),
-    outlineVariant = Color(0xFFD8CDBB),
+    onSurfaceVariant = Color(0xFF5E584E),
+    surfaceContainerLowest = Color(0xFFFDFCF8),
+    surfaceContainerLow = Color(0xFFF9F6F0),
+    surfaceContainer = Color(0xFFF1EDE4),
+    surfaceContainerHigh = Color(0xFFEBE6DB),
+    surfaceContainerHighest = Color(0xFFE5DFD3),
+    outline = Color(0xFF8D867A),
+    outlineVariant = Color(0xFFDCD5C8),
     error = Color(0xFFB3261E),
 )
 
 private val DarkScheme = darkColorScheme(
     primary = Palette.NeelLight,
     onPrimary = Color(0xFF14204A),
-    primaryContainer = Color(0xFF34457F),
-    onPrimaryContainer = Color(0xFFDCE1F6),
+    primaryContainer = Color(0xFF2F4A63),
+    onPrimaryContainer = Color(0xFFDDE6EE),
     secondary = Palette.TerracottaLight,
     onSecondary = Color(0xFF4A1E0E),
     secondaryContainer = Color(0xFF6B3320),

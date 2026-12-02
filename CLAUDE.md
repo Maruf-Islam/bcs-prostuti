@@ -70,6 +70,32 @@ backups/              phone backups (gitignored)
 Book/source folders in the repo root (`Bangla/`, `English/`, …, `Question Bank/`, `Topic of each chapters.pdf`) are
 **local only** (gitignored, possibly copyrighted).
 
+## Weekly-stack routine (default since v1.17) — `weekly/`
+`settings.routineId = "weekly-stack"` (config default). Started from the আজ start card ("আজ থেকে" / "শনিবার থেকে", sets
+`routineStart`); mode string `weekly` in kv `plan.mode`. Plan + checklist: `REDESIGN_PLAN.md`.
+- **Calendar** (`Week.kt`, pure): week = Saturday→Friday. Sat–Wed STUDY ("স্ট্যাকিং দিন" 1–5), Thu REVISION, Fri FRIDAY.
+- **Tracks** (`WeeklyEngine`, pure; one open task per track, assigned at most once per day via `lastAssignedDay`):
+  `w:vocab` 5 Word Smart words/day (content/vocab/wordsmart.json, alphabetical; cursor moves at assignment),
+  `w:idiom` 20/day (memo topic `idioms`, content/memo/idioms-vm.json), `w:in:<kind>` typed entries (prep 10, ows 10 + 3 of the
+  7 Bangla বিরচন kinds via `EntryKind.banglaFor(studyIndex, Week.number)` — all 7 covered every week; "বদলান" swaps one),
+  reading `w:read:<stream>` (content/toc/*.json = "Topic of each chapters.pdf"; cursor moves on tick) — rotating group
+  (`Reading.GROUPS`, cursor `w:group`) + daily Math/Mental (alternating, `w:mathmental`) + English Grammar;
+  Thu `w:revision` (W_REVISION, ref = weekStart), Fri `w:exam` (W_EXAM, ref = weekStart, opens 18:00).
+- **অসমাপ্ত queue**: open mandatory parents with createdDay < today (`PlanRepository.backlog`). While non-empty, today's tasks
+  are shown locked; ticking a backlog task runs `assignWeekly` again (top-up) so its track gets today's task. Saturday is
+  locked until Friday's exam is done.
+- **Typed entries**: Room table `entry` (DB v2; kind, term, answer, note, day, weekStart = Saturday of the task's day,
+  taskId). Input sheet requires ≥1 entry to finish (confirm if below the daily target). Backed up.
+- **Memorizing exam** (`QuizMode.MEMORIZE`, exam-style, −0.5/wrong): `WeeklyRepository.buildExam` → `MemoQuiz.build`: one
+  MCQ per item memorized that week; a matching bank question (same subject, kind's bank topics, term contained) else a
+  generated one (distractors from the same kind; বানান শুদ্ধি uses spelling look-alikes). Wrong answers → mistake bank.
+- **Thursday Revision Hub** (`revision/{week}`): week items grouped subject → kind, each group with "MCQ" practice.
+- **"প্রশ্ন" button**: memorizing tasks → practice for the stack; reading tasks → bank topics matched to the chapter title.
+- **5 daily recall prompts**: `WeeklyRepository.dailyPrompts` (kv `weekly.prompts.<day>`, due first then most-missed;
+  answered in `weekly.prompts.done.<day>`); alarms PROMPT1–5 at 09:00/11:30/14:30/17:30/20:30 (channel `recall`); tap opens
+  the prompts drawer (`AppContainer.openPrompts`); bell badge on আজ.
+- Content batches (ahead of the user's pace): see INGEST_LOG "RESUME HERE (Weekly content)".
+
 ## Routine mode (active since v1.1) — `content/routine/batch-precision-v4.json`
 The **Batch Precision রুটিন, সংস্করণ ৪** (BCS Daily, 51st BCS prelims, 16 weeks × 7 days) is the default routine
 (`settings.routineId`). `config.json → routineStart` is **null**: nobody starts automatically — the "প্রতিদিনের রুটিন"
@@ -176,7 +202,7 @@ Defaults = `config.json → settings`; the user's in-app changes are stored as *
 | mistakeReviewPerDay | 20 | daily review cap |
 | features | {mock, flashcards, currentAffairs, studyTimer, weeklyReport, restDay, writtenNotebook: false} | flags |
 
-## Database (Room, `bcs.db`, version 1) — exact schemas
+## Database (Room, `bcs.db`, version 2) — exact schemas
 CONTENT tables (upserted from content/, may be overwritten):
 - `subject(id PK, name, shortName, marks, sortOrder, kind)` — synced from config.json.
 - `chapter(id PK, subjectId, sortOrder, title, notes(markdown), sourceBook?, pageStart?, pageEnd?, topicId?)`
@@ -195,6 +221,9 @@ PROGRESS tables (user data — only the app writes them):
 - `mistake(id PK, subject, topic, question, options[json], answer, myAnswer, explanation, source, answerSource, addedAt,
   streak, reviews, wrongCount, lastReviewed?, normKey)` (Phase 4; same fields as the web mistake bank)
 - `kv(key PK, value)` — settings overrides, imported config, lastPlannedDay, closeOutDay, whatsnew, content stamp…
+- `entry(id PK auto, kind, term, answer, note, day, weekStart, taskId?, createdAt)` (v2, weekly routine typed items)
+- `vocab_word` v2 adds `definition, example, pronunciation, source` (Word Smart)
+- Migration tests: `MigrationTest` (Robolectric + MigrationTestHelper; schemas are added to the debug assets for it)
 
 ### Schema changes (checklist)
 1. Change the entity; bump `AppDatabase.VERSION` to N.

@@ -1,0 +1,210 @@
+package com.maruf.bcsprostuti.weekly
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.maruf.bcsprostuti.AppContainer
+import com.maruf.bcsprostuti.data.DayPlan
+import com.maruf.bcsprostuti.data.EntryItem
+import com.maruf.bcsprostuti.data.MistakeItem
+import com.maruf.bcsprostuti.data.TaskEntity
+import com.maruf.bcsprostuti.data.TaskStatus
+import com.maruf.bcsprostuti.exam.QuizQuestion
+import com.maruf.bcsprostuti.plan.PlanRepository
+import com.maruf.bcsprostuti.plan.TaskType
+import com.maruf.bcsprostuti.settings.Knobs
+import com.maruf.bcsprostuti.stats.DayRecord
+import com.maruf.bcsprostuti.stats.Stats
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.filterNotNull
+import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.isActive
+import kotlinx.coroutines.launch
+import java.time.Instant
+import java.time.LocalDate
+import java.time.LocalTime
+
+data class WRow(
+    val task: TaskEntity,
+    /** Today's task while the অসমাপ্ত queue isn't empty: can't be started yet. */
+    val locked: Boolean,
+    /** Typed entries so far (W_INPUT). */
+    val entries: Int = 0,
+    /** How many days late (backlog rows). */
+    val age: Int = 0,
+) {
+    val done: Boolean get() = task.status == TaskStatus.DONE
+    val target: Int get() = if (task.type == WType.INPUT) EntryKind.def(task.ref).perDay else task.items.size
+}
+
+data class WeeklyUi(
+    val day: Long,
+    val date: LocalDate,
+    val phase: Phase,
+    val waiting: Boolean,
+    val backlog: List<WRow>,
+    val memorize: List<WRow>,
+    val reading: List<WRow>,
+    /** Thursday's revision hub / Friday's exam (today's), if any. */
+    val hero: WRow?,
+    val others: List<WRow>,
+    val total: Int,
+    val done: Int,
+    val counters: Counters,
+    val promptsTotal: Int,
+    val promptsOpen: Int,
+    val examDaysLeft: Long?,
+    val examOpen: Boolean,
+    val consistency: Pair<Int, Int>,
+) {
+    val weekStart: Long get() = Week.start(day)
+    val allDone: Boolean get() = total > 0 && done >= total && backlog.isEmpty()
+}
+
+/** Sheets/drawers that slide up over আজ. */
+sealed interface WSheet {
+    data class Input(val task: TaskEntity) : WSheet
+    data class Stack(val task: TaskEntity, val days: List<StackDay>) : WSheet
+    data class Questions(val title: String, val questions: List<QuizQuestion>) : WSheet
+    data class Prompts(val items: List<MistakeItem>, val answered: Set<String>) : WSheet
+}
+
+@OptIn(ExperimentalCoroutinesApi::class)
+class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
+    private val today = MutableStateFlow<Long?>(null)
+    private val refresh = MutableStateFlow(0)
+    val sheet = MutableStateFlow<WSheet?>(null)
+    val message = MutableStateFlow<String?>(null)
+    private val clockTick = flow {
+        while (true) { emit(c.clock.millis()); delay(60_000) }
+    }
+
+    init {
+        // opened from a recall notification → show today's 5 prompts
+        viewModelScope.launch { c.openPrompts.collect { if (it) { c.openPrompts.value = false; openPrompts() } } }
+        viewModelScope.launch(Dispatchers.IO) {
+            while (isActive) {
+                val t = c.plan.today()
+                if (today.value != t) {
+                    c.routineTick()
+                    today.value = c.plan.today()
+                }
+                delay(30_000)
+            }
+        }
+    }
+
+    val ui: StateFlow<WeeklyUi?> = today.filterNotNull().flatMapLatest { day ->
+        combine(
+            c.db.tasks().observeDay(day),
+            c.db.dayPlans().observeAll(),
+            c.db.entries().observeWeek(Week.start(day)),
+            c.weekly.observePromptsAnswered(day),
+            combine(c.settings.knobs, clockTick, refresh) { k, now, _ -> k to now },
+        ) { tasks, plans, entries, _, kn -> build(day, tasks, plans, entries, kn.first, kn.second) }
+    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+
+    private suspend fun build(day: Long, all: List<TaskEntity>, plans: List<DayPlan>, entries: List<EntryItem>, k: Knobs, now: Long): WeeklyUi {
+        // entries for backlog tasks of earlier weeks aren't in this week's flow: count them directly
+        val byTask = entries.groupingBy { it.taskId }.eachCount().toMutableMap()
+        val parents = all.filter { it.parentId == null && it.status != TaskStatus.ARCHIVED }
+        val backlogTasks = parents.filter { it.createdDay < day && it.status == TaskStatus.OPEN && it.mandatory }
+        for (t in backlogTasks) if (t.type == WType.INPUT && t.id !in byTask) byTask[t.id] = c.db.entries().forTask(t.id).size
+        val locked = backlogTasks.isNotEmpty()
+        fun row(t: TaskEntity, lock: Boolean) = WRow(t, lock && t.status == TaskStatus.OPEN, byTask[t.id] ?: 0, (day - t.createdDay).toInt())
+        val todays = parents.filter { it.createdDay >= day }
+        val order = compareBy<WRow> { it.done }.thenBy { it.task.sortOrder }
+        val memorize = todays.filter { it.type in setOf(WType.VOCAB, WType.IDIOM, WType.INPUT) }.map { row(it, locked) }.sortedWith(order)
+        val reading = todays.filter { it.type == WType.READ }.map { row(it, locked) }.sortedWith(order)
+        val hero = todays.firstOrNull { it.type == WType.REVISION || it.type == WType.EXAM }?.let { row(it, locked) }
+        val others = todays.filter { it.type !in WType.ALL }.map { row(it, false) }.sortedWith(order)
+        val backlog = backlogTasks.sortedWith(compareBy<TaskEntity> { it.type != WType.EXAM }.thenBy { it.createdDay }.thenBy { it.sortOrder })
+            .map { row(it, false) }
+
+        val record = PlanRepository.recordOf(day, parents)
+        val records = HashMap<Long, DayRecord>()
+        plans.filter { it.finalized }.forEach { records[it.day] = DayRecord(it.day, it.total, it.done, it.mandatoryTotal, it.mandatoryDone) }
+        records[day] = record
+        val firstDay = plans.minOfOrNull { it.day } ?: day
+        val streak = Stats.streak(records, day, firstDay)
+
+        val prompts = c.weekly.dailyPrompts(day)
+        val answered = c.weekly.promptsAnswered(day)
+        val localNow = Instant.ofEpochMilli(now).atZone(k.zone()).toLocalTime()
+        val examTask = (backlog + listOfNotNull(hero)).firstOrNull { it.task.type == WType.EXAM }
+        val examOpen = examTask != null && (examTask.task.createdDay < day || !localNow.isBefore(EXAM_OPENS))
+        return WeeklyUi(
+            day = day, date = LocalDate.ofEpochDay(day), phase = Week.phase(day), waiting = c.plan.routineWaiting(),
+            backlog = backlog, memorize = memorize, reading = reading, hero = hero, others = others,
+            total = record.total, done = record.done, counters = c.weekly.counters(streak),
+            promptsTotal = prompts.size, promptsOpen = prompts.count { it.id !in answered },
+            examDaysLeft = k.exam()?.let { it.toEpochDay() - day }, examOpen = examOpen,
+            consistency = Stats.consistency(records, day, firstDay),
+        )
+    }
+
+    private fun act(block: suspend () -> Unit) {
+        viewModelScope.launch(Dispatchers.IO) { block(); refresh.value++ }
+    }
+
+    fun toggle(row: WRow) = act {
+        when {
+            row.locked -> message.value = "আগে অসমাপ্ত কাজগুলো শেষ করুন — তারপর আজকের কাজ খুলবে।"
+            row.task.type == WType.INPUT && !row.done && row.entries == 0 -> sheet.value = WSheet.Input(row.task)
+            row.task.type == WType.EXAM && !row.done -> message.value = "পরীক্ষাটি দিলে নিজেই টিক হবে।"
+            else -> c.plan.setDone(row.task.id, !row.done)
+        }
+    }
+
+    fun complete(taskId: Long) = act { c.plan.setDone(taskId, true); sheet.value = null }
+
+    fun openInput(t: TaskEntity) { sheet.value = WSheet.Input(t) }
+    fun openStack(t: TaskEntity) = act { sheet.value = WSheet.Stack(t, c.weekly.stack(t.id)) }
+    fun openQuestions(t: TaskEntity) = act {
+        val qs = c.weekly.questionsFor(t.id)
+        if (qs.isEmpty()) message.value = "এই কাজের সাথে মেলে এমন প্রশ্ন প্রশ্নব্যাংকে এখনো নেই।"
+        else sheet.value = WSheet.Questions(com.maruf.bcsprostuti.core.Bn.show(t.title), qs)
+    }
+    fun openPrompts() = act {
+        val p = c.weekly.dailyPrompts()
+        if (p.isEmpty()) message.value = "ভুল প্রশ্নের তালিকা এখনো ফাঁকা।"
+        else sheet.value = WSheet.Prompts(p, c.weekly.promptsAnswered())
+    }
+    fun closeSheet() { sheet.value = null }
+
+    fun entries(taskId: Long) = c.weekly.observeEntries(taskId)
+    fun addEntry(taskId: Long, term: String, answer: String, note: String) = act { c.weekly.addEntry(taskId, term, answer, note) }
+    fun deleteEntry(id: Long) = act { c.weekly.deleteEntry(id) }
+    fun swap(task: TaskEntity, kind: String) = act {
+        if (c.weekly.swapBangla(task.id, kind)) sheet.value = null
+        else message.value = "বদলানো গেল না — আগে লেখা আছে, বা ঐ টপিক অসমাপ্ত তালিকায়।"
+    }
+
+    fun answer(q: QuizQuestion, chosen: String) = act { c.exams.recordTap(q, chosen, "আজকের কাজের প্রশ্ন") }
+    fun answerPrompt(m: MistakeItem, chosen: String) = act {
+        c.exams.recordTap(com.maruf.bcsprostuti.exam.QuizBuilder.fromMistake(m), chosen, "আজকের ৫টি ভুল প্রশ্ন")
+        c.weekly.markPromptAnswered(m.id)
+    }
+
+    fun start(inDays: Int) = act {
+        val today = c.plan.today()
+        val day = if (inDays < 0) today + ((Week.start(today) + 7) - today) else today + inDays
+        c.plan.startRoutine(day)
+    }
+
+    fun messageShown() { message.value = null }
+
+    companion object {
+        /** "Friday night": the memorizing exam opens at this local time on Friday. */
+        val EXAM_OPENS: LocalTime = LocalTime.of(18, 0)
+        val MEMO_TYPES = setOf(WType.VOCAB, WType.IDIOM, WType.INPUT)
+        @Suppress("unused") val REVIEW = TaskType.REVIEW
+    }
+}

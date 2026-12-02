@@ -28,13 +28,13 @@ build app first, transcribe vocab/idioms in batches ahead of pace · Android onl
 - Theme: paper/neutral palette, crisp cards, drawers (bottom sheets) for input/stack/questions.
 
 ## Checklist
-- [ ] content: toc (Topic of each chapters.pdf) → `content/toc/*.json`
-- [ ] content: vocab Word Smart 1+2 merged alphabetical (English from text layer, Bangla from images) — batch 1
-- [ ] content: idioms from Idioms/ — batch 1 (weeks 1–2)
-- [ ] DB v2 (entry table, vocab_word definition/example/pronunciation) + migration + test + backup
-- [ ] Week.kt + WeeklyEngine (pure) + tests
-- [ ] PlanRepository weekly mode, top-up, lock, exam/revision tasks
-- [ ] Memorizing exam builder + Revision Hub data
-- [ ] UI: theme, Today dashboard, task cards, input sheet, stack drawer, Questions button, Revision Hub, exam card
-- [ ] Notifications: 5 wrong-question prompts + recall screen
+- [x] content: toc (Topic of each chapters.pdf) → `content/toc/*.json`
+- [x] content: vocab Word Smart 1+2 merged alphabetical (English from text layer, Bangla from images) — batch 1
+- [x] content: idioms from Idioms/ — batch 1 (weeks 1–2)
+- [x] DB v2 (entry table, vocab_word definition/example/pronunciation) + migration + test + backup
+- [x] Week.kt + WeeklyEngine (pure) + tests
+- [x] PlanRepository weekly mode, top-up, lock, exam/revision tasks
+- [x] Memorizing exam builder + Revision Hub data
+- [x] UI: theme, Today dashboard, task cards, input sheet, stack drawer, Questions button, Revision Hub, exam card
+- [x] Notifications: 5 wrong-question prompts + recall screen
 - [ ] CLAUDE.md / DECISIONS / CHANGELOG, tests, release

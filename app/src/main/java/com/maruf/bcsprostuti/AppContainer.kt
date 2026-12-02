@@ -74,7 +74,26 @@ class AppContainer(val app: Application) {
             AlarmKind.AFTERNOON -> reminders.afternoon()
             AlarmKind.EVENING -> reminders.evening()
             AlarmKind.ROLLOVER, null -> Unit
+            else -> AlarmScheduler.PROMPTS.indexOf(kind).takeIf { it >= 0 }?.let { promptNotification(it) }
         }
+    }
+
+    /** Set by a recall notification's tap: আজ opens the "আজকের ৫টি ভুল প্রশ্ন" drawer. */
+    val openPrompts = kotlinx.coroutines.flow.MutableStateFlow(false)
+
+    /** One of today's 5 wrong-question prompts as a notification (skipped if already answered today). */
+    private suspend fun promptNotification(i: Int) {
+        val prompts = weekly.dailyPrompts()
+        val m = prompts.getOrNull(i) ?: return
+        if (m.id in weekly.promptsAnswered()) return
+        val letters = com.maruf.bcsprostuti.mistakes.Srs.LETTERS
+        val body = com.maruf.bcsprostuti.core.Bn.show(
+            m.question.replace(Regex("</?u>"), "") + "\n" + m.options.mapIndexed { j, o -> "${letters.getOrElse(j) { "${j + 1}" }}) ${o.replace(Regex("</?u>"), "")}" }.joinToString("\n"),
+        )
+        notifier.show(
+            Notifier.ID_PROMPT_BASE + i, Notifier.CH_RECALL,
+            com.maruf.bcsprostuti.core.Bn.show("ভুল প্রশ্ন ${i + 1}/${prompts.size} — মনে আছে?"), body, openPrompts = true,
+        )
     }
 
     /** After any tick/untick: keep the persistent বকেয়া notification honest. */

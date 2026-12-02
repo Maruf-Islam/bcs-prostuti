@@ -22,6 +22,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
         val container = (application as BcsApp).container
+        if (intent?.getBooleanExtra(EXTRA_OPEN_PROMPTS, false) == true) container.openPrompts.value = true
         setContent {
             val knobs by container.settings.knobs.collectAsStateWithLifecycle()
             com.maruf.bcsprostuti.core.Bn.latin = knobs.latinDigits
@@ -34,6 +35,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
+        if (intent.getBooleanExtra(EXTRA_OPEN_PROMPTS, false)) (application as BcsApp).container.openPrompts.value = true
         openToday.tryEmit(Unit)
     }
 
@@ -45,5 +47,6 @@ class MainActivity : ComponentActivity() {
 
     companion object {
         const val EXTRA_OPEN_TODAY = "open_today"
+        const val EXTRA_OPEN_PROMPTS = "open_prompts"
     }
 }

@@ -25,6 +25,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -143,8 +144,29 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
     ) { padding ->
         NavHost(nav, startDestination = "today", modifier = Modifier.padding(padding)) {
             composable("today") {
-                val vm: TodayViewModel = viewModel(factory = viewModelFactory { initializer { TodayViewModel(c) } })
-                TodayScreen(vm, onOpenTask = { nav.navigate("task/$it") }, setupCard = { SetupChecklist(compact = true) })
+                val knobs by c.settings.knobs.collectAsState()
+                if (knobs.routineId == com.maruf.bcsprostuti.weekly.Week.ROUTINE_ID) {
+                    val vm: com.maruf.bcsprostuti.weekly.WeeklyTodayViewModel =
+                        viewModel(factory = viewModelFactory { initializer { com.maruf.bcsprostuti.weekly.WeeklyTodayViewModel(c) } })
+                    com.maruf.bcsprostuti.weekly.WeeklyTodayScreen(
+                        vm,
+                        onOpenRevision = { week -> nav.navigate("revision/$week") },
+                        onStartExam = { id -> nav.navigate("quiz/${QuizMode.MEMORIZE}?taskId=$id") },
+                        onStartReview = { id -> nav.navigate("quiz/${QuizMode.REVIEW}?taskId=$id") },
+                        setupCard = { SetupChecklist(compact = true) },
+                    )
+                } else {
+                    val vm: TodayViewModel = viewModel(factory = viewModelFactory { initializer { TodayViewModel(c) } })
+                    TodayScreen(vm, onOpenTask = { nav.navigate("task/$it") }, setupCard = { SetupChecklist(compact = true) })
+                }
+            }
+            composable("revision/{week}", arguments = listOf(navArgument("week") { type = NavType.LongType })) { e ->
+                val week = e.arguments?.getLong("week") ?: 0L
+                val vm: com.maruf.bcsprostuti.weekly.RevisionViewModel = viewModel(
+                    key = "revision-$week",
+                    factory = viewModelFactory { initializer { com.maruf.bcsprostuti.weekly.RevisionViewModel(c, week) } },
+                )
+                com.maruf.bcsprostuti.weekly.RevisionHubScreen(vm, onBack = { nav.popBackStack() })
             }
             composable("task/{id}", arguments = listOf(navArgument("id") { type = NavType.LongType })) { e ->
                 val id = e.arguments?.getLong("id") ?: 0L
