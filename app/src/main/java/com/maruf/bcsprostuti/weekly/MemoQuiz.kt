@@ -1,0 +1,138 @@
+package com.maruf.bcsprostuti.weekly
+
+import com.maruf.bcsprostuti.data.Question
+import com.maruf.bcsprostuti.exam.QuizQuestion
+import java.text.Normalizer
+import kotlin.random.Random
+
+/** One memorized item of the week (a Word Smart word, an idiom or a typed entry). */
+data class MemoEntry(
+    /** "vocab", "idiom" or an EntryKind */
+    val kind: String,
+    val term: String,
+    val answer: String,
+    val extra: String = "",
+    val day: Long = 0,
+)
+
+/**
+ * MCQs for memorized items (pure). Each item gets exactly one question: a real exam question from the bank that contains
+ * the item (BCS / Petrobangla / BCIC … patterns) when there is one in a matching topic, otherwise a generated one whose
+ * distractors come from the same kind of items.
+ */
+object MemoQuiz {
+    const val ENGLISH = "English Language & Literature"
+    const val BANGLA = "বাংলা ভাষা ও সাহিত্য"
+    private val PREPOSITIONS = listOf("at", "by", "for", "from", "in", "into", "of", "on", "to", "with", "about", "against", "upon", "over", "among", "off", "up", "after")
+    private val VOCAB_TOPICS = setOf("Vocabulary", "Synonym", "Antonym")
+    private val IDIOM_TOPICS = setOf("Idioms & Phrases")
+
+    fun subjectOf(kind: String): String = when (kind) {
+        "vocab", "idiom", EntryKind.PREP, EntryKind.OWS -> ENGLISH
+        else -> BANGLA
+    }
+
+    fun topicOf(kind: String): String = when (kind) {
+        "vocab" -> "Vocabulary"
+        "idiom" -> "Idioms & Phrases"
+        else -> EntryKind.def(kind).bankTopics.firstOrNull() ?: EntryKind.def(kind).name
+    }
+
+    /** Group label used in the Thursday revision hub. */
+    fun groupOf(kind: String): String = when (kind) {
+        "vocab" -> "English Vocabulary"
+        "idiom" -> "Idioms & Phrases"
+        else -> EntryKind.def(kind).name
+    }
+
+    private fun bankTopics(kind: String): Set<String> = when (kind) {
+        "vocab" -> VOCAB_TOPICS
+        "idiom" -> IDIOM_TOPICS
+        else -> EntryKind.def(kind).bankTopics.toSet()
+    }
+
+    fun norm(s: String): String =
+        Normalizer.normalize(s.replace(Regex("</?u>"), ""), Normalizer.Form.NFC).lowercase()
+            .replace(Regex("[\\s\\p{Punct}‘’“”।—–]+"), " ").trim()
+
+    /** A bank question in a matching topic whose text or options contain the term (as a whole word/phrase). */
+    fun match(item: MemoEntry, bank: List<Question>, used: Set<String> = emptySet()): Question? {
+        val t = norm(item.term)
+        if (t.length < 3) return null
+        val topics = bankTopics(item.kind)
+        val subject = subjectOf(item.kind)
+        val needle = " $t "
+        return bank.firstOrNull { q ->
+            q.id !in used && q.subject == subject && q.topic in topics && q.options.size >= 2 &&
+                (" ${norm(q.question)} ".contains(needle) || q.options.any { " ${norm(it)} ".contains(needle) })
+        }
+    }
+
+    fun stem(item: MemoEntry): String = when (item.kind) {
+        "vocab" -> "'${item.term}' শব্দের অর্থ কী?"
+        "idiom" -> "'${item.term}' — অর্থ কী?"
+        else -> EntryKind.def(item.kind).ask.format(item.term)
+    }
+
+    /** Bangla spelling look-alikes (ি/ী, ু/ূ, ন/ণ, শ/ষ/স, জ/য …) for বানান শুদ্ধি distractors. */
+    fun spellingVariants(word: String): List<String> {
+        val swaps = listOf("ি" to "ী", "ী" to "ি", "ু" to "ূ", "ূ" to "ু", "ন" to "ণ", "ণ" to "ন", "শ" to "ষ", "ষ" to "শ", "স" to "শ", "জ" to "য", "য" to "জ", "ত্ত" to "ত্ব", "ত্ব" to "ত্ত")
+        val out = LinkedHashSet<String>()
+        for ((a, b) in swaps) {
+            var i = word.indexOf(a)
+            while (i >= 0) {
+                out += word.substring(0, i) + b + word.substring(i + a.length)
+                i = word.indexOf(a, i + 1)
+            }
+        }
+        out.remove(word)
+        return out.toList()
+    }
+
+    /** A generated question, or null if there aren't enough distinct distractors. */
+    fun generated(item: MemoEntry, pool: List<String>, rnd: Random): QuizQuestion? {
+        val right = item.answer.trim()
+        if (right.isBlank()) return null
+        val candidates: List<String> = when (item.kind) {
+            EntryKind.PREP -> PREPOSITIONS.shuffled(rnd)
+            EntryKind.BN_SHUDDHI -> {
+                val one = spellingVariants(right).shuffled(rnd)
+                listOf(item.term) + one + one.flatMap { spellingVariants(it) }.shuffled(rnd) + pool.shuffled(rnd)
+            }
+            else -> pool.shuffled(rnd)
+        }
+        val wrong = candidates.map { it.trim() }.filter { it.isNotBlank() && norm(it) != norm(right) }.distinctBy { norm(it) }.take(3)
+        if (wrong.size < 3) return null
+        val explanation = listOf("${item.term} → ${item.answer}", item.extra).filter { it.isNotBlank() }.joinToString(" · ")
+        return QuizQuestion(
+            key = "g:${item.kind}:${norm(item.term).hashCode()}", subject = subjectOf(item.kind), topic = topicOf(item.kind),
+            question = stem(item), options = (wrong + right).shuffled(rnd), answer = right, explanation = explanation,
+            source = "নিজের মুখস্থ (${groupOf(item.kind)})",
+        )
+    }
+
+    fun fromBank(q: Question, rnd: Random) = QuizQuestion(
+        "q:${q.id}", q.subject, q.topic, q.question, q.options.shuffled(rnd), q.answer, q.explanation, q.source, q.answerSource,
+    )
+
+    /**
+     * One MCQ per item (the memorizing exam: count = number of memorized items; items without enough distractors still get
+     * a bank question or are skipped). [pools]: kind → answers of all items of that kind (distractors).
+     */
+    fun build(items: List<MemoEntry>, bank: List<Question>, pools: Map<String, List<String>>, rnd: Random, preferBank: Boolean = true): List<QuizQuestion> {
+        val used = HashSet<String>()
+        val out = ArrayList<QuizQuestion>(items.size)
+        for (item in items) {
+            val b = if (preferBank) match(item, bank, used) else null
+            if (b != null) {
+                used += b.id
+                out += fromBank(b, rnd)
+                continue
+            }
+            val sameSubject = pools.filterKeys { subjectOf(it) == subjectOf(item.kind) && it != item.kind }.values.flatten()
+            val pool = (pools[item.kind].orEmpty() + if ((pools[item.kind]?.size ?: 0) < 6) sameSubject else emptyList())
+            generated(item, pool, rnd)?.let { out += it }
+        }
+        return out.distinctBy { it.key }
+    }
+}

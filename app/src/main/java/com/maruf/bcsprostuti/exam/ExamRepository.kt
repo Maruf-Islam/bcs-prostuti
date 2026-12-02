@@ -26,6 +26,7 @@ class ExamRepository(
     private val clock: DayClock,
     private val plan: PlanRepository,
     private val routines: RoutineRepository,
+    private val weekly: com.maruf.bcsprostuti.weekly.WeeklyRepository? = null,
 ) {
     /** Subject names read in the last 7 days (routine main slot, or rotation chapter/memo/grammar/literature). */
     suspend fun weeklySubjects(today: Long): Set<String> {
@@ -55,6 +56,7 @@ class ExamRepository(
                 val subjects = weeklySubjects(plan.today())
                 QuizBuilder.weekly(db.content().allMcq(), db.mistakes().all(), subjects, k.weeklyExamQuestions, rnd)
             }
+            QuizMode.MEMORIZE -> weekly?.buildExam().orEmpty()
             QuizMode.REVIEW -> QuizBuilder.review(db.mistakes().all().filter { Srs.isDue(it, now) }, k.mistakeReviewPerDay.coerceAtLeast(5), rnd)
             else -> {
                 val cfg = configRepo.config.value

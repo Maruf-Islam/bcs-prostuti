@@ -35,16 +35,19 @@ object QuizMode {
     const val REVIEW = "review"
     const val PRACTICE = "practice"
     const val CUSTOM = "custom"
+    /** Weekly-stack routine: memorizing-only exam (one MCQ per item memorized this week). */
+    const val MEMORIZE = "memorize"
 
     fun label(mode: String) = when (mode) {
         WEEKLY -> "সাপ্তাহিক পরীক্ষা"
         CUSTOM -> "নিজের পছন্দের পরীক্ষা"
+        MEMORIZE -> "সাপ্তাহিক মুখস্থ পরীক্ষা"
         REVIEW -> "ভুল প্রশ্ন রিভিশন"
         else -> "অনুশীলন"
     }
 
     /** Exam-style (answers hidden until submit) vs. practice-style (feedback after each answer). */
-    fun examStyle(mode: String) = mode == WEEKLY || mode == CUSTOM
+    fun examStyle(mode: String) = mode == WEEKLY || mode == CUSTOM || mode == MEMORIZE
 }
 
 /** What the user picked in "নিজের পছন্দের পরীক্ষা": exam source, size, and subject -> topics (empty = all topics). */
