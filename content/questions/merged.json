@@ -2207,6 +2207,24 @@
    "into": "expert-bcs-1116-01"
   },
   {
+   "id": "expert-ch04-0051-52",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "There were --- guests <u>than</u> I expected.",
+   "options": [
+    "less",
+    "lesser",
+    "fewer",
+    "few"
+   ],
+   "answer": "fewer",
+   "explanation": "বাক্যগুলোতে than থাকায় comparative রূপ c) fewer/ b) lesser বসতে পারবে। এখন plural",
+   "source": "শিক্ষা মন্ত্রণালয়ের শিক্ষা প্রকৌশল অধিদপ্তরের সহকারী প্রকৌশলী (পু) ১৯, মহাহিসাব নিরীক্ষা ও নিয়ন্ত্রকের কার্যালয়ের অধীনে (অডিটর) -১৫ · IFIC Bank Ltd. Trainee Assistant Officer (TAO)১৮ · পরিবার পরিকল্পনা অধি. পরিবার কল্যাণ পরিদর্শিকা ১৮, সমাজসেবা অধি. ফিল্ড সুপারভা. ২০১৭, মহা হিসাব নিরীক্ষাক ও নিয়স্ত্রকের কার্যালয়ে অডিটর ২০১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৪৩",
+   "confidence": "high",
+   "into": "pb12_bgdcl_am_2017-017"
+  },
+  {
    "id": "expert-ch04-0054-76",
    "subject": "English Language & Literature",
    "topic": "Determiners & their usages with Nouns",
@@ -3031,6 +3049,24 @@
    "confidence": "high",
    "bcs": 41,
    "into": "bcs41-144"
+  },
+  {
+   "id": "expert-ch08-0147-273",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "My uncle considered --- his business , when it was running really low.",
+   "options": [
+    "sell",
+    "selling",
+    "to sell",
+    "to be selling"
+   ],
+   "answer": "selling",
+   "explanation": "",
+   "source": "বাখরাবাদ গ্যাস ডিসট্রিবিউশন কোম্পানি লি. (সহকারী ম্যানেজার, জেনারেল) -১৭, বাংলাদেশ টু্যরিজম বোর্ড (হিসাবরক্ষক)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৯",
+   "confidence": "high",
+   "into": "pb12_bgdcl_am_2017-011"
   },
   {
    "id": "expert-ch08-0148-290",
@@ -3901,6 +3937,24 @@
    "into": "bcs28-089"
   },
   {
+   "id": "expert-ch15-0227-03",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "Never --- heard of such a thing.",
+   "options": [
+    "I have",
+    "did I",
+    "I did",
+    "have I"
+   ],
+   "answer": "have I",
+   "explanation": "Never, hardly, seldom ইত্যাদি adverbial word গুলো বাক্যের শুরুতে বসলে বাক্যে structure হবে adverbial + auxiliary sub + verb. আর বাক্যে heard অর্থাৎ Verb এর p.p থাকাতে সটিক expression টি হবে have. তাহলে বাক্যটি Present perfect tense structure follow করবে।",
+   "source": "গ্যাস ট্রান্সমিশন কোম্পানি লিমিটেডের সহকারী ব্যবস্থাপক - ১৮",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২১৯",
+   "confidence": "high",
+   "into": "pb11_gtcl_am_2018-021"
+  },
+  {
    "id": "expert-ch15-0229-15",
    "subject": "English Language & Literature",
    "topic": "Inversion of Verb & Adverb",
@@ -3935,7 +3989,7 @@
    "source": "IFIC Bank Ltd. Trainee Assistant Officer (TAO)১৮",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৪৫",
    "confidence": "high",
-   "into": "expert-ch04-0051-52"
+   "into": "pb12_bgdcl_am_2017-017"
   },
   {
    "id": "expert-ch17-0255-35",
@@ -3971,7 +4025,7 @@
    "source": "পরিবার পরিকল্পনা অধি. পরিবার কল্যাণ পরিদর্শিকা ১৮, সমাজসেবা অধি. ফিল্ড সুপারভা. ২০১৭, মহা হিসাব নিরীক্ষাক ও নিয়স্ত্রকের কার্যালয়ে অডিটর ২০১৫",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২৫০",
    "confidence": "high",
-   "into": "expert-ch04-0051-52"
+   "into": "pb12_bgdcl_am_2017-017"
   },
   {
    "id": "expert-ch17-0260-83",
@@ -5139,6 +5193,24 @@
    "into": "expert-ch38-0528-03"
   },
   {
+   "id": "expert-ch38-0538-77",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "I would have lent you my laptop if you - -- me.",
+   "options": [
+    "could ask",
+    "would have asked",
+    "could of asked",
+    "had asked"
+   ],
+   "answer": "had asked",
+   "explanation": "",
+   "source": "বাখরাবাদ গ্যাস ডিসট্রিবিউশন কোম্পানি ম্যানেজার (জেনারেল)-১৭",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৩০",
+   "confidence": "high",
+   "into": "pb12_bgdcl_am_2017-012"
+  },
+  {
    "id": "expert-ch38-0540-94",
    "subject": "English Language & Literature",
    "topic": "Conditional Sentence",
@@ -5322,7 +5394,7 @@
    "source": "বাখরাবাদ গ্যাস ডিসট্রিবিউশন কোম্পানি লি. (সহকারী ম্যানেজার, জেনারেল) -১৭, বাংলাদেশ টু্যরিজম বোর্ড (হিসাবরক্ষক)-১৭",
    "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৫৪৭",
    "confidence": "high",
-   "into": "expert-ch08-0147-273"
+   "into": "pb12_bgdcl_am_2017-011"
   },
   {
    "id": "expert-ch39-0556-98",
@@ -8033,6 +8105,44 @@
    "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 40",
    "confidence": "high",
    "into": "pb01_bapex_am_2023-041"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "এককথায় প্রকাশ",
+   "question": "এক কথায় প্রকাশ করুন: 'যে ভূমিতে ফসল জন্মায় না'",
+   "options": [
+    "পতিত",
+    "অনুর্বর",
+    "ঊষর",
+    "বন্ধ্যা"
+   ],
+   "answer": "ঊষর",
+   "explanation": "যে ভূমিতে ফসল জন্মায় না – ঊষর; পতিত = অনাবাদি জমি; অনুর্বর = শস্য উৎপাদনে অনুপযুক্ত; সন্তান ধারণে অক্ষম নারী – বন্ধ্যা। আরও: শত্রুকে দমন করে যে – অরিন্দম, যা নিন্দার যোগ্য নয় – অনিন্দ্য, ক্ষমার যোগ্য – ক্ষমার্হ, অক্ষির সমীপে – সমক্ষ।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 92",
+   "confidence": "high",
+   "into": "pb10_sgcl_co_2020-007"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের অর্থ",
+   "question": "'চয়ন' শব্দের অর্থ কী?",
+   "options": [
+    "কঠিন",
+    "স্বপ্ন",
+    "সুন্দর",
+    "সম্ভার"
+   ],
+   "answer": "সম্ভার",
+   "explanation": "চয়ন = সংগ্রহ/সম্ভার। আরও: কুক্কুট = মোরগ, ক্রোশ = তিন কিলোমিটার (প্রায়), দৌবারিক = দারোয়ান, বাতুল = উন্মাদ, মৃগয়া = হরিণ শিকার।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 99",
+   "confidence": "high",
+   "into": "pb01_bapex_am_2023-008"
   }
  ]
 }

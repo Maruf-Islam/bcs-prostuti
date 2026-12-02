@@ -3394,23 +3394,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch08-0147-273",
-   "subject": "English Language & Literature",
-   "topic": "Verb",
-   "question": "My uncle considered --- his business , when it was running really low.",
-   "options": [
-    "sell",
-    "selling",
-    "to sell",
-    "to be selling"
-   ],
-   "answer": "selling",
-   "explanation": "",
-   "source": "বাখরাবাদ গ্যাস ডিসট্রিবিউশন কোম্পানি লি. (সহকারী ম্যানেজার, জেনারেল) -১৭, বাংলাদেশ টু্যরিজম বোর্ড (হিসাবরক্ষক)-১৭",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১৩৯",
-   "confidence": "high"
-  },
-  {
    "id": "expert-ch08-0147-275",
    "subject": "English Language & Literature",
    "topic": "Verb",

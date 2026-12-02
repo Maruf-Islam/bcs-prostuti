@@ -1,0 +1,474 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "pb12_bgdcl_am_2017",
+ "questions": [
+  {
+   "id": "pb12_bgdcl_am_2017-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমার্থক শব্দ",
+   "question": "'নৃপতি' শব্দের অর্থ কী?",
+   "options": [
+    "রাজা",
+    "স্বামী",
+    "নাপিত",
+    "মাতবর"
+   ],
+   "answer": "রাজা",
+   "explanation": "নৃপতি = রাজা (আরও: রাজ্যপাল, নরপাল, দণ্ডপাল, নরেশ, ভূপ, ভূপতি, নরপতি, ভূপাল, মহীপাল, নরেন্দ্র, ক্ষিতিপ, প্রজাধিপ, নৃপ, সম্রাট, মহীপতি, ক্ষিতীশ)।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 99",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "কোন বানানটি শুদ্ধ?",
+   "options": [
+    "নিরত",
+    "নিরাস",
+    "নিবিড়",
+    "সবগুলোই"
+   ],
+   "answer": "সবগুলোই",
+   "explanation": "তিনটিই শুদ্ধ: নিরত = বিরত/নিযুক্ত, নিরাস = প্রত্যাখ্যান, নিবিড় = ঘন।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 99",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "এককথায় প্রকাশ",
+   "question": "এক কথায় প্রকাশ করুন: 'যে নারীর হিংসা নেই'",
+   "options": [
+    "অহিংস",
+    "অবলা",
+    "প্রিয়ংবদা",
+    "অনসূয়া"
+   ],
+   "answer": "অনসূয়া",
+   "explanation": "যে নারীর অসূয়া (হিংসা) নেই – অনসূয়া। আরও: অন্য কারও প্রতি আসক্ত হয় না যে নারী – অনন্যা; পতি-পুত্র নেই যার – অবীরা; স্বামী বিদেশে থাকে যার – প্রোষিতভর্তৃকা; নিজে বর বরণ করে – স্বয়ংবরা; স্বামী ও পুত্র জীবিত – বীরা; হাসি সুন্দর – সুস্মিতা; প্রিয় কথা বলে – প্রিয়ংবদা; সন্তান বাঁচে না – মৃতবৎসা।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 99",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "শুদ্ধ বানান কোনটি?",
+   "options": [
+    "মাধ্যাকর্ষণ",
+    "মধ্যাকর্ষণ",
+    "মাধ্যাকর্ষন",
+    "মধ্যাকর্ষন"
+   ],
+   "answer": "মাধ্যাকর্ষণ",
+   "explanation": "শুদ্ধ বানান 'মাধ্যাকর্ষণ' (মাধ্যা, মূর্ধন্য ণ)। আরও: প্রাণপণ, আহ্নিক, নিষ্প্রাণ, বন্দ্যোপাধ্যায়, মধ্যাহ্ন, বীণাপাণি, ক্ষুৎপিপাসা।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 99",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "কোন বানানটি শুদ্ধ?",
+   "options": [
+    "শ্মশাণ",
+    "শ্মশান",
+    "শ্মাশান",
+    "শশ্মান"
+   ],
+   "answer": "শ্মশান",
+   "explanation": "শুদ্ধ বানান 'শ্মশান' (দন্ত্য ন)। আরও: শাশ্বত, আহ্নিক, জ্যেষ্ঠ, স্বতঃস্ফূর্ত, পার্শ্ব, ধ্বংস, বৈশিষ্ট্য।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 99",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-007",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "কোন বানানটি শুদ্ধ?",
+   "options": [
+    "গোধূলী",
+    "গোধুলি",
+    "গোধূলি",
+    "গোধুলি (বইয়ে B-এর মতোই ছাপা)"
+   ],
+   "answer": "গোধূলি",
+   "explanation": "শুদ্ধ বানান 'গোধূলি' (ধূ-তে দীর্ঘ ঊ, লি-তে হ্রস্ব ই)। আরও: অনিষ্ট, তিতিক্ষা, স্ফুটনাঙ্ক, সাফল্য, মনোযোগ, যক্ষ্মা, মরীচিকা।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 99",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের অর্থ",
+   "question": "'প্রসূন' শব্দের অর্থ কী?",
+   "options": [
+    "বন",
+    "বৃক্ষ",
+    "পুষ্প",
+    "ফল"
+   ],
+   "answer": "পুষ্প",
+   "explanation": "বইয়ের উত্তর 'C & D': প্রসূন অর্থ ফুল, মুকুল, ফল (বাংলা একাডেমি আধুনিক বাংলা অভিধান) — তাই পুষ্প ও ফল দুটিই। — সন্দেহ: দুটি সঠিক অপশন (C ও D) — একটি বেছে নিন বা 'প্রশ্ন/অপশন সম্পাদনা' করুন।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 99",
+   "confidence": "low"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের অর্থ",
+   "question": "'শকট' শব্দের অর্থ কী?",
+   "options": [
+    "গাড়ি",
+    "মাছ",
+    "ময়ূর",
+    "গরু"
+   ],
+   "answer": "গাড়ি",
+   "explanation": "শকট = গাড়ি। আরও: স্বাক্ষর = দস্তখত, সাক্ষর = অক্ষরজ্ঞানসম্পন্ন, আদ্যোপান্ত = আগাগোড়া, প্রাকার = প্রাচীর, দেউল = দেবালয়, ঊর্ণনাভ = মাকড়সা, উষ্ণীষ = পাগড়ি, অপাঙ্গ = দৃষ্টিকোণ, তাম্বুল = পান।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 100",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-010",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাগধারা",
+   "question": "নিরর্থক অপব্যয় প্রকাশ করে কোনটি?",
+   "options": [
+    "মশা মারতে কামান দাগা",
+    "ভস্মে ঘি ঢালা",
+    "অধিক সন্ন্যাসিতে গাজন নষ্ট",
+    "গরু মেরে জুতা দান"
+   ],
+   "answer": "ভস্মে ঘি ঢালা",
+   "explanation": "ভস্মে ঘি ঢালা = নিরর্থক অপব্যয়। আরও: নবমী দশা = মূর্ছা, ডাকে ওঠা = নষ্ট হওয়া, কোলাব্যাঙ = বাকসর্বস্ব, ভেড়াকান্ত = শ্রেষ্ঠ বোকা, ডাকাবুকো = নির্ভীক।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 100",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-011",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "My uncle considered ____ his business, when it was running really low.",
+   "options": [
+    "sell",
+    "selling",
+    "to sell",
+    "to be selling"
+   ],
+   "answer": "selling",
+   "explanation": "Consider-এর পর verb + ing (gerund): considered selling। এমন আরও: admit, appreciate, discuss, delay, deny, finish, miss, keep, mention, mind, enjoy, avoid, complete, stop, postpone।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭ · বাখরাবাদ গ্যাস ডিসট্রিবিউশন কোম্পানি লি. (সহকারী ম্যানেজার, জেনারেল) -১৭, বাংলাদেশ টু্যরিজম বোর্ড (হিসাবরক্ষক)-১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 100",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-012",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "I would have lent you my laptop if you ____ me.",
+   "options": [
+    "Could ask",
+    "would have asked",
+    "Could of asked",
+    "had asked"
+   ],
+   "answer": "had asked",
+   "explanation": "Third conditional: If + S + past perfect (had + V3), S + would/could/might + have + V3 → if you had asked me।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭ · বাখরাবাদ গ্যাস ডিসট্রিবিউশন কোম্পানি ম্যানেজার (জেনারেল)-১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 100",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-013",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "The low calorie version of the Coca Cola was developed at the ____ of weight conscious individuals.",
+   "options": [
+    "awareness",
+    "opinion",
+    "caprice",
+    "behest"
+   ],
+   "answer": "caprice",
+   "explanation": "বইয়ের উত্তর C (caprice = খেয়াল/আবদার): ওজন-সচেতন মানুষের আবদারের প্রেক্ষিতে কম ক্যালরির কোকাকোলা তৈরি। Awareness = সচেতনতা, Opinion = মত, Behest = কারও নির্দেশ/অনুরোধ। — সন্দেহ: 'at the behest of' (কারও অনুরোধে) প্রচলিত ইডিয়ম — D বেশি সঠিক মনে হয়; যাচাই করুন।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 100",
+   "confidence": "low"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-014",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Although Asif is not a/an ____, he cannot keep a regular job and relocates quite often.",
+   "options": [
+    "vagrant",
+    "stupid",
+    "imbecile",
+    "arrogant"
+   ],
+   "answer": "vagrant",
+   "explanation": "Although দিয়ে যুক্ত দুই অংশ বিপরীত ধারণা দেয়: সে ভবঘুরে (vagrant) না হলেও নিয়মিত চাকরি ধরে রাখতে পারে না, প্রায়ই স্থান বদলায়। Stupid = নির্বোধ, Imbecile = জড়বুদ্ধি, Arrogant = উদ্ধত।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 100",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-015",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "If you don't know what the word means, look it ____ ____ a dictionary.",
+   "options": [
+    "up; from",
+    "in; from",
+    "up; in",
+    "for; in"
+   ],
+   "answer": "up; in",
+   "explanation": "Dictionary-তে শব্দ খোঁজা = look up; কোনো কিছুর মধ্যে বোঝাতে in → look it up in a dictionary।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 100",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-016",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "The speaker failed to ____ the crowd.",
+   "options": [
+    "collaborate",
+    "stimulate",
+    "speculate",
+    "articulate"
+   ],
+   "answer": "stimulate",
+   "explanation": "Stimulate = উদ্দীপ্ত করা — বক্তা জনতাকে উদ্দীপ্ত করতে ব্যর্থ হয়েছিলেন।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 100",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-017",
+   "subject": "English Language & Literature",
+   "topic": "Determiners & their usages with Nouns",
+   "question": "There were ____ guests than I expected.",
+   "options": [
+    "less",
+    "lesser",
+    "fewer",
+    "few"
+   ],
+   "answer": "fewer",
+   "explanation": "Few/fewer বসে plural countable noun-এর আগে, little/less uncountable noun-এর আগে; guests ও than থাকায় fewer। (বইয়ে 'The were' ছাপা।)",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭ · শিক্ষা মন্ত্রণালয়ের শিক্ষা প্রকৌশল অধিদপ্তরের সহকারী প্রকৌশলী (পু) ১৯, মহাহিসাব নিরীক্ষা ও নিয়ন্ত্রকের কার্যালয়ের অধীনে (অডিটর) -১৫ · IFIC Bank Ltd. Trainee Assistant Officer (TAO)১৮ · পরিবার পরিকল্পনা অধি. পরিবার কল্যাণ পরিদর্শিকা ১৮, সমাজসেবা অধি. ফিল্ড সুপারভা. ২০১৭, মহা হিসাব নিরীক্ষাক ও নিয়স্ত্রকের কার্যালয়ে অডিটর ২০১৫",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 101",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-018",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Even though she appeared ____, my teacher was a very kind woman.",
+   "options": [
+    "livid",
+    "lucid",
+    "austere",
+    "allure"
+   ],
+   "answer": "austere",
+   "explanation": "Austere = কঠোর — শিক্ষিকাকে কঠোর মনে হলেও তিনি কোমল প্রকৃতির ছিলেন। Livid = নীল-ধূসর/অতি রাগান্বিত, Lucid = স্পষ্ট, Allure = প্রলুব্ধ করা।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 101",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-019",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "The missile launch is sure to ____ the relationship between the two countries.",
+   "options": [
+    "end",
+    "rupture",
+    "rift",
+    "subjugate"
+   ],
+   "answer": "rupture",
+   "explanation": "Rupture = সম্পর্কচ্ছেদ করা/ফাটল ধরানো (verb)। End = শেষ করা, Rift = ফাটল (noun), Subjugate = দমন করা।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 101",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-020",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "He ____ so hard that there is no way he can fail.",
+   "options": [
+    "pleaded",
+    "toiled",
+    "swayed",
+    "persuaded"
+   ],
+   "answer": "toiled",
+   "explanation": "Toil = কঠোর পরিশ্রম করা। Plead = ওকালতি করা, Sway = দোলানো, Persuade = প্ররোচিত করা।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 101",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-021",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Choose the word that is closest in meaning with the word underlined: <u>Burgeon</u>",
+   "options": [
+    "Concise",
+    "Flourish",
+    "Unanimous",
+    "Beautiful"
+   ],
+   "answer": "Flourish",
+   "explanation": "Burgeon = বিকশিত হওয়া → Flourish (বেড়ে ওঠা)। Concise = সংক্ষিপ্ত, Unanimous = একমত।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 101",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-022",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Choose the word that is closest in meaning with the word underlined: <u>Semblance</u>",
+   "options": [
+    "Impression",
+    "Dismantle",
+    "Concise",
+    "Disparate"
+   ],
+   "answer": "Impression",
+   "explanation": "Semblance = সাদৃশ্য/আভাস → Impression (ছাপ/আভাস)। Dismantle = টুকরো টুকরো করা, Disparate = অসম।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 101",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-023",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Choose the word that is closest in meaning with the word underlined: <u>Inundate</u>",
+   "options": [
+    "Inconsistent",
+    "Unpleasant",
+    "Submerge",
+    "Obtrusive"
+   ],
+   "answer": "Submerge",
+   "explanation": "Inundate = প্লাবিত করা/ডুবানো → Submerge। Inconsistent = সামঞ্জস্যহীন, Obtrusive = অনধিকার চর্চাপ্রবণ।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 101",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-024",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Choose the word that is closest in meaning with the word underlined: <u>Inexplicable</u>",
+   "options": [
+    "Massive",
+    "Conducing",
+    "Excess",
+    "Perplexing"
+   ],
+   "answer": "Perplexing",
+   "explanation": "Inexplicable = ব্যাখ্যাতীত, জটিল → Perplexing (হতবুদ্ধিকর)। Massive = বিশাল, Conducing = সহায়ক। (বইয়ে 'Preplexing' ছাপা।)",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 101",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-025",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "question": "Choose the word that is closest in meaning with the word underlined: <u>Humility</u>",
+   "options": [
+    "Bravery",
+    "Modesty",
+    "Insult",
+    "Severe"
+   ],
+   "answer": "Modesty",
+   "explanation": "Humility = বিনয় → Modesty। Bravery = সাহস, Insult = অপমান, Severe = কঠোর।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 101",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-026",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ভগ্নাংশ",
+   "question": "Which fraction has the smallest value?",
+   "options": [
+    "8/(3⁴×7³)",
+    "27/(3⁵×7³)",
+    "12/(3³×7³)",
+    "2/(3³×7²)"
+   ],
+   "answer": "8/(3⁴×7³)",
+   "explanation": "সব ভগ্নাংশকে হর 3⁵ × 7³ করে লবগুলো তুলনা: A = 8 × 3 = 24, B = 27, C = 12 × 9 = 108, D = 2 × 9 × 7 = 126 → সবচেয়ে ছোট A।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 101",
+   "confidence": "high"
+  },
+  {
+   "id": "pb12_bgdcl_am_2017-027",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "Mina has 3 Taka more than Babu has, but 5 Taka less than Shelly has. If Mina has x taka, how much money Shelly and Babu have altogether?",
+   "options": [
+    "2x − 8",
+    "2x − 5",
+    "2x − 2",
+    "2x + 2"
+   ],
+   "answer": "2x + 2",
+   "explanation": "বাবু = x − 3, শেলি = x + 5; একত্রে (x − 3) + (x + 5) = 2x + 2 টাকা।",
+   "source": "পেট্রোবাংলা: বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (জেনারেল) ২০১৭",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 101",
+   "confidence": "high"
+  }
+ ]
+}

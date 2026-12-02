@@ -1,0 +1,888 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "pb11_gtcl_am_2018",
+ "questions": [
+  {
+   "id": "pb11_gtcl_am_2018-001",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমার্থক শব্দ",
+   "question": "'শতদল' শব্দের অর্থ:",
+   "options": [
+    "বিরাট",
+    "পদ্ম",
+    "নদী",
+    "জল"
+   ],
+   "answer": "পদ্ম",
+   "explanation": "শতদল = পদ্ম (কমল, উৎপল, পঙ্কজ, কুমুদ, রাজীব, সরোজ, নলিন)। নদী: তটিনী, প্রবাহিণী, তরঙ্গিণী, স্রোতস্বিনী, সরিৎ। জল: উদক, সলিল, বারি, অম্বু, নীর। বিরাট = বিশাল, প্রকাণ্ড।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 91",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-002",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: ছদ্মনাম ও উপাধি",
+   "question": "'নাগরিক কবি' কার উপাধি?",
+   "options": [
+    "সুনীল গঙ্গোপাধ্যায়",
+    "শামসুর রাহমান",
+    "বেগম রোকেয়া",
+    "গোলাম মোস্তফা"
+   ],
+   "answer": "শামসুর রাহমান",
+   "explanation": "শামসুর রাহমান 'নাগরিক কবি'; ছদ্মনাম 'মৈনাক' ও 'মজলুম আদিব'। সুনীল গঙ্গোপাধ্যায়ের ছদ্মনাম 'নীল উপাধ্যায়', 'নীললোহিত', 'সনাতন পাঠক'। রোকেয়া 'মুসলিম নারী জাগরণের অগ্রদূত'; গোলাম মোস্তফা 'কাব্যসুধাকর'।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 91",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-003",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "নিচের কোনটি সৈয়দ শামসুল হকের রচনা?",
+   "options": [
+    "নিষিদ্ধ লোবান",
+    "বিধ্বস্ত নীলিমা",
+    "খোয়াবনামা",
+    "আরেক ফাল্গুন"
+   ],
+   "answer": "নিষিদ্ধ লোবান",
+   "explanation": "সৈয়দ শামসুল হক — কাব্য: পরানের গহীন ভিতর; উপন্যাস: নিষিদ্ধ লোবান, নীলদংশন, সীমানা ছাড়িয়ে, খেলারাম খেলে যা; নাটক: পায়ের আওয়াজ পাওয়া যায়, গণনায়ক, ঈর্ষা। 'খোয়াবনামা' – আখতারুজ্জামান ইলিয়াস, 'আরেক ফাল্গুন' – জহির রায়হান, 'বিধ্বস্ত নীলিমা' – শামসুর রাহমান।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 91",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-004",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাগধারা",
+   "question": "'আটকপালে' বাগধারাটির অর্থ কী?",
+   "options": [
+    "অলক্ষীর দৃশ্য",
+    "অগ্নিপরীক্ষা",
+    "অদৃষ্টের পরিহাস",
+    "হতভাগ্য"
+   ],
+   "answer": "হতভাগ্য",
+   "explanation": "আটকপালে = হতভাগ্য। আরও: উজানের কই = সহজলভ্য, কানি খাওয়া = পক্ষপাতিত্ব, আমড়াগাছি করা = তোষামোদ করা, বিড়াল তপস্বী = ভণ্ড সাধু, জগদ্দল পাথর = গুরুভার, চক্ষুদান করা = চুরি করা।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 91",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-005",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমার্থক শব্দ",
+   "question": "'শম্পা' শব্দটির অর্থ কী?",
+   "options": [
+    "মেঘ",
+    "বৃষ্টি",
+    "বিদ্যুৎ",
+    "ঢেউ"
+   ],
+   "answer": "বিদ্যুৎ",
+   "explanation": "শম্পা = বিদ্যুৎ (তড়িৎ, চপলা, সৌদামিনী, দামিনী, বিজলি)। মেঘ: জলদ, বারিদ, জলধর, নীরদ, পয়োদ। ঢেউ: ঊর্মি, বীচি, তরঙ্গ, কল্লোল, হিল্লোল, লহর।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 91",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-006",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "এককথায় প্রকাশ",
+   "question": "এক কথায় প্রকাশ করুন: 'কর দান করে যে'।",
+   "options": [
+    "করদ",
+    "প্রজা",
+    "অধীন",
+    "আশ্রিত"
+   ],
+   "answer": "করদ",
+   "explanation": "কর দান করে যে – করদ। আরও: বহু বিষয় জানেন যিনি – বহুদর্শী, যা সহজেই ভেঙে যায় – ভঙ্গুর, যার দুই হাত সমানে চলে – সব্যসাচী, হরেক রকম কথা বলে যে – হরবোলা, হাতির বাসস্থান – পিলখানা, খেয়া পার করে যে – পাটনি।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 91",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-008",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বানান শুদ্ধি",
+   "question": "কোনটি সঠিক বানান নয়?",
+   "options": [
+    "ব্যর্থ",
+    "ব্যবহার",
+    "ব্যকরণ",
+    "সব শুদ্ধ"
+   ],
+   "answer": "ব্যকরণ",
+   "explanation": "শুদ্ধ বানান ব্যাকরণ (ব্যা)। আরও শুদ্ধ: প্রাণপণ, আহ্নিক, বন্দ্যোপাধ্যায়, মধ্যাহ্ন, বীণাপাণি, মরূদ্যান, ব্রাহ্মণ, মুমূর্ষু, ক্ষুৎপিপাসা, মনোযোগ, যক্ষ্মা, মরীচিকা, আত্মসাৎ, সমীচীন, পথিকৃৎ।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 92",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-009",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাগধারা",
+   "question": "'শকুনি মামা' অর্থ কী?",
+   "options": [
+    "কুৎসিত মামা",
+    "সৎ মামা",
+    "পাতানো মা",
+    "কুচক্রী লোক"
+   ],
+   "answer": "কুচক্রী লোক",
+   "explanation": "শকুনি মামা = কুচক্রী লোক/মামা। আরও: শিবরাত্রির সলতে = একমাত্র বংশধর, কেঁচো গণ্ডূষ = পুনরায় আরম্ভ, গড্ডলিকা প্রবাহ = অন্ধ অনুকরণ, কান পাতলা = সহজেই বিশ্বাসপ্রবণ।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 92",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-010",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "শওকত ওসমানের লেখা উপন্যাস কোনটি?",
+   "options": [
+    "নেকড়ে অরণ্য",
+    "জন্ম যদি হয় বঙ্গে",
+    "ক্রীতদাসের হাসি",
+    "অপরাজিত"
+   ],
+   "answer": "ক্রীতদাসের হাসি",
+   "explanation": "শওকত ওসমান (প্রকৃত নাম শেখ আজিজুর রহমান) — উপন্যাস: ক্রীতদাসের হাসি, জননী, বনি আদম, রাজা উপাখ্যান, চৌরসন্ধি; মুক্তিযুদ্ধভিত্তিক: জাহান্নাম হইতে বিদায়, দুই সৈনিক, নেকড়ে অরণ্য, জলাংগী; নাটক: আমলার মামলা, তস্কর ও লস্কর, কাঁকরমণি; প্রবন্ধ: সংস্কৃতির চড়াই উৎরাই। — সন্দেহ: বইয়ের উত্তর C, কিন্তু বইয়ের নিজের তালিকাতেই 'নেকড়ে অরণ্য' (A) শওকত ওসমানের মুক্তিযুদ্ধভিত্তিক উপন্যাস — দুটি সঠিক অপশন। 'প্রশ্ন/অপশন সম্পাদনা' দিয়ে ঠিক করুন।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 92",
+   "confidence": "low"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-011",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Select the appropriate meaning of the word: Reprimand",
+   "options": [
+    "Warn",
+    "Encourage",
+    "Remind",
+    "Abolish"
+   ],
+   "answer": "Warn",
+   "explanation": "Reprimand = কঠোর তিরস্কার করা, সতর্ক করা → কাছাকাছি warn। Encourage = উৎসাহিত করা, Remind = মনে করিয়ে দেওয়া, Abolish = বিলোপ করা।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 92",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-012",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Select the appropriate meaning of the word: Appealing",
+   "options": [
+    "Clear",
+    "Interesting",
+    "Pleasing",
+    "Irrational"
+   ],
+   "answer": "Pleasing",
+   "explanation": "Appealing = মর্মস্পর্শী, আকর্ষণীয় → pleasing (সুখদায়ক)। Clear = পরিষ্কার, Interesting = মজার, Irrational = অযৌক্তিক।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 92",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-013",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Select the appropriate meaning of the word: Filthy",
+   "options": [
+    "Super",
+    "Massive",
+    "Dirty",
+    "Fake"
+   ],
+   "answer": "Dirty",
+   "explanation": "Filthy = অতি নোংরা → dirty (অপরিষ্কার, ময়লা)।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 92",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-014",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Select the appropriate meaning of the word: Uproar",
+   "options": [
+    "Abnormal",
+    "Emotion",
+    "Illogical",
+    "Turmoil"
+   ],
+   "answer": "Turmoil",
+   "explanation": "Uproar = হৈ-হুল্লোড়, গোলমাল → turmoil। Abnormal = অস্বাভাবিক, Emotion = আবেগ, Illogical = অযৌক্তিক।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 92",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-015",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Select the appropriate meaning of the word: Upheaval",
+   "options": [
+    "Difficult",
+    "Disorder",
+    "Disaster",
+    "Deprive"
+   ],
+   "answer": "Disorder",
+   "explanation": "Upheaval = আকস্মিক বিরাট পরিবর্তন, চরম বিশৃঙ্খলা → disorder। Disaster = বিপর্যয়, Deprive = বঞ্চিত করা।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 93",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-016",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Select the appropriate meaning of the word: Recourse",
+   "options": [
+    "Choice",
+    "Action",
+    "Rebut",
+    "Study"
+   ],
+   "answer": "Choice",
+   "explanation": "Recourse = আশ্রয়, অবলম্বন → choice (অবলম্বন, মনোনয়ন)। Rebut = খণ্ডন করা।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 93",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-017",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "question": "Select the appropriate meaning of the word: Sordid",
+   "options": [
+    "Pale",
+    "Disgusting",
+    "Unhappy",
+    "Long"
+   ],
+   "answer": "Disgusting",
+   "explanation": "Sordid = শোচনীয়, জঘন্য, নোংরা → disgusting। Pale = মলিন, Unhappy = অসুখী।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 93",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-018",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "Secrecy was a ____ factor in the success of winning the deal.",
+   "options": [
+    "decisive",
+    "coherent",
+    "conspicuous",
+    "delicate"
+   ],
+   "answer": "decisive",
+   "explanation": "Decisive = নির্ণায়ক, চূড়ান্ত — চুক্তিতে সাফল্যের ক্ষেত্রে গোপনীয়তা ছিল চূড়ান্ত বিষয়। Coherent = সঙ্গতিপূর্ণ, Conspicuous = দৃষ্টি-আকর্ষক, Delicate = সুকুমার।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 93",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-019",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "It was a/an ____ advice but the scientists did not pay attention to it.",
+   "options": [
+    "interesting",
+    "rudimentary",
+    "sound",
+    "radical"
+   ],
+   "answer": "sound",
+   "explanation": "Sound advice = যুক্তিসম্মত উপদেশ। Rudimentary = প্রাথমিক, Radical = মৌলিক/আমূল। (বইয়ে 'rudimenttaryy' ছাপা।)",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 93",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-020",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "There wasn't enough ____ to prove his involvement with the crime.",
+   "options": [
+    "clue",
+    "data",
+    "evidence",
+    "information"
+   ],
+   "answer": "evidence",
+   "explanation": "অপরাধে সম্পৃক্ততা প্রমাণে লাগে evidence (সাক্ষ্যপ্রমাণ)।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 93",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-021",
+   "subject": "English Language & Literature",
+   "topic": "Inversion of Verb & Adverb",
+   "question": "Never ____ heard of such a thing.",
+   "options": [
+    "I have",
+    "did I",
+    "I did",
+    "have I"
+   ],
+   "answer": "have I",
+   "explanation": "Never, hardly, seldom ইত্যাদি adverbial word গুলো বাক্যের শুরুতে বসলে বাক্যে structure হবে adverbial + auxiliary sub + verb. আর বাক্যে heard অর্থাৎ Verb এর p.p থাকাতে সটিক expression টি হবে have. তাহলে বাক্যটি Present perfect tense structure follow করবে।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮ · গ্যাস ট্রান্সমিশন কোম্পানি লিমিটেডের সহকারী ব্যবস্থাপক - ১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 93",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-022",
+   "subject": "English Language & Literature",
+   "topic": "Verb",
+   "question": "It is no good ____ angry at once.",
+   "options": [
+    "getting",
+    "to get",
+    "for getting",
+    "to be"
+   ],
+   "answer": "getting",
+   "explanation": "It is no good doing something = কিছু করে লাভ নেই — gerund: It is no good getting angry at once।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 93",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-023",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "We opted ____ a reconciliation ____ the dispute.",
+   "options": [
+    "with, for",
+    "for, to",
+    "on, with",
+    "on, for"
+   ],
+   "answer": "for, to",
+   "explanation": "Opt for = বেছে নেওয়া; reconciliation to = মীমাংসা/সামঞ্জস্যবিধান → opted for a reconciliation to the dispute।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 93",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-024",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Every man differs ____ opinion from each other.",
+   "options": [
+    "on",
+    "with",
+    "in",
+    "to"
+   ],
+   "answer": "on",
+   "explanation": "বইয়ের উত্তর: differ on something = কোনো বিষয়ে ভিন্নমত প্রকাশ করা। (differ in opinion-ও প্রচলিত।)",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 94",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-025",
+   "subject": "English Language & Literature",
+   "topic": "Tense with Conjunctions",
+   "question": "Ratul ____ before I came.",
+   "options": [
+    "left",
+    "will leave",
+    "would leave",
+    "had left"
+   ],
+   "answer": "had left",
+   "explanation": "অতীতের দুটি ঘটনার মধ্যে আগেরটি past perfect, পরেরটি past indefinite: Past perfect + before + past indefinite → Ratul had left before I came।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 94",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-026",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অনুপাত ও সমানুপাত",
+   "question": "A 60 litre mixture of sugar and water contains sugar and water in the ratio 2:3. How many litres of the mixture should be replaced by sugar so that the ratio of sugar and water becomes 1:1?",
+   "options": [
+    "6",
+    "10",
+    "15",
+    "None"
+   ],
+   "answer": "10",
+   "explanation": "চিনি 24 L, পানি 36 L। y লিটার মিশ্রণ সরিয়ে চিনি দিলে: (24 − 2y/5 + y) : (36 − 3y/5) = 1 : 1 ⇒ 120 + 3y = 180 − 3y ⇒ y = 10।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 94",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-027",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "Arif bought 17 pens of three colors- black, green and red. They cost Tk. 5, Tk. 10 and Tk. 25 each respectively. The total amount that Arif paid was Tk. 205. If Arif bought twice as many green pens as red pens, how many black pens did he buy?",
+   "options": [
+    "4",
+    "5",
+    "7",
+    "None"
+   ],
+   "answer": "5",
+   "explanation": "লাল x, সবুজ 2x, কালো 17 − 3x: 5(17 − 3x) + 10(2x) + 25x = 205 ⇒ 85 + 30x = 205 ⇒ x = 4; কালো = 17 − 12 = 5টি।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 94",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-028",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সময় ও কাজ",
+   "question": "Alam starts working on a job and works on it for 12 days and completes 40% of the work. Then Babu joins Alam and together they complete the rest of the work in 12 days. How long (in days) will it take Babu to complete the job if he works alone?",
+   "options": [
+    "30",
+    "45",
+    "60",
+    "None"
+   ],
+   "answer": "60",
+   "explanation": "আলম একা 40% করে 12 দিনে ⇒ পুরো কাজ 30 দিনে। একত্রে 60% করে 12 দিনে ⇒ পুরো কাজ 20 দিনে। বাবু একদিনে 1/20 − 1/30 = 1/60 ⇒ 60 দিন।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 94",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-029",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অসমতা",
+   "question": "If 7 > x > 2 and 3 < x < 8, which of the following best describes x?",
+   "options": [
+    "2 < x < 8",
+    "7 < x < 8",
+    "7 < x < 3",
+    "all of these"
+   ],
+   "answer": "2 < x < 8",
+   "explanation": "দুটি শর্ত একসাথে সত্য হলে 3 < x < 7। অপশনগুলোর মধ্যে সবসময় সত্য শুধু 2 < x < 8 (B ও C অসম্ভব) — বইয়ের উত্তর A।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 95",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-030",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "When x is divided by 7, the remainder is 6. Which of the following must be an even number?",
+   "options": [
+    "x + 6",
+    "x² + x",
+    "x − 4",
+    "None"
+   ],
+   "answer": "x² + x",
+   "explanation": "x হতে পারে 6, 13, 20, 27 … — জোড় বা বিজোড় দুটিই। কিন্তু x² + x = x(x + 1) দুটি ক্রমিক সংখ্যার গুণফল, তাই সবসময় জোড়।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 95",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-031",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "অসমতা",
+   "question": "If −3 ≤ x ≤ 5 and −5 ≤ y ≤ 3, what is the smallest value of (2x − y)?",
+   "options": [
+    "−16",
+    "−9",
+    "−1",
+    "None"
+   ],
+   "answer": "−9",
+   "explanation": "2x − y সবচেয়ে ছোট হবে x সর্বনিম্ন (−3) ও y সর্বোচ্চ (3) হলে: 2(−3) − 3 = −9।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 95",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-032",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লাভ-ক্ষতি",
+   "question": "A businessman has 1000 Kg of rice, part of which he sells at 8% profit and the rest at 18% profit. He gains 14% on the whole. How much Kg of rice did he sell at 18% profit?",
+   "options": [
+    "600",
+    "620",
+    "640",
+    "None"
+   ],
+   "answer": "600",
+   "explanation": "18%-এ x কেজি: 1.18x + 1.08(1000 − x) = 1140 ⇒ 0.10x = 60 ⇒ x = 600 কেজি।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 95",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-033",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "The sum of three consecutive odd integers is 40 more than the first of the numbers. What is the middle number?",
+   "options": [
+    "19",
+    "21",
+    "23",
+    "None"
+   ],
+   "answer": "19",
+   "explanation": "সংখ্যা x − 2, x, x + 2: 3x = (x − 2) + 40 ⇒ 2x = 38 ⇒ x = 19।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 95",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-034",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সময় ও দূরত্ব",
+   "question": "If Rahim walks at 14 km/hr instead of 10 km/hr for a certain time, he would have walked 20 km more. If Rahim walks at a speed of 10 km/hr, the distance travelled by him within that time is –",
+   "options": [
+    "50 km",
+    "55 km",
+    "60 km",
+    "None"
+   ],
+   "answer": "50 km",
+   "explanation": "14t − 10t = 20 ⇒ t = 5 ঘণ্টা; 10 km/hr-এ দূরত্ব = 50 km।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 96",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-035",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "Pens that used to cost Tk. 150 for a package of 3 now cost Tk. 300 for a package of 5. What is the percent increase in the price of these pens?",
+   "options": [
+    "15%",
+    "20%",
+    "25%",
+    "None"
+   ],
+   "answer": "20%",
+   "explanation": "আগে প্রতিটি 150/3 = 50 টাকা, এখন 300/5 = 60 টাকা; বৃদ্ধি 10/50 × 100 = 20%।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 96",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-036",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "A year ago the price of a toothbrush and the price of a comb were both Tk. 50. The price of the toothbrush was increased by 20% while the price of the comb was decreased by 10%. What is the difference in Taka between the current price of the toothbrush and the comb?",
+   "options": [
+    "5",
+    "10",
+    "15",
+    "20"
+   ],
+   "answer": "15",
+   "explanation": "টুথব্রাশ = 50 × 1.2 = 60 টাকা, চিরুনি = 50 × 0.9 = 45 টাকা; পার্থক্য 15 টাকা।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 96",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-037",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সংখ্যা",
+   "question": "When the positive integer n is divided by 5, the remainder is 2. Which of the following must be true?",
+   "options": [
+    "n is odd",
+    "n is even",
+    "n − 1 is divisible by 3",
+    "None"
+   ],
+   "answer": "None",
+   "explanation": "n হতে পারে 2, 7, 12, 17 … — জোড়-বিজোড় দুটিই, আর n − 1 (1, 6, 11 …) সবসময় 3 দ্বারা বিভাজ্য নয়। তাই কোনোটিই অবশ্যই সত্য নয়।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 96",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-038",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "If x/z is 1 more than y/z, then y = ?",
+   "options": [
+    "x − z",
+    "zx − 1",
+    "x − 1",
+    "(x − 1)/z"
+   ],
+   "answer": "x − z",
+   "explanation": "x/z = y/z + 1 ⇒ (x − z)/z = y/z ⇒ y = x − z।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 96",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-039",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ভগ্নাংশ",
+   "question": "Apu took 3/5 of the marbles kept in a box. His younger brother took another 3/5 of remaining marbles. Then his sister took another 3/5 of the remaining marbles. What fractions of the marbles are left in the box?",
+   "options": [
+    "8/125",
+    "11/125",
+    "13/125",
+    "None"
+   ],
+   "answer": "8/125",
+   "explanation": "প্রতিবার 2/5 অংশ থাকে: (2/5)³ = 8/125।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 96",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-040",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "গড়",
+   "question": "The average daily wages of female workers in a factory is Tk. 30 and that of male workers is Tk. 42. If the average wages of all the workers is Tk. 37, what is the ratio of male to female workers?",
+   "options": [
+    "3:2",
+    "4:3",
+    "7:5",
+    "None"
+   ],
+   "answer": "7:5",
+   "explanation": "পুরুষ x, মহিলা y: 42x + 30y = 37(x + y) ⇒ 5x = 7y ⇒ x : y = 7 : 5।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 97",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-041",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "Which country did not participate in the recent bombing in Syria?",
+   "options": [
+    "France",
+    "UK",
+    "Germany",
+    "All participated"
+   ],
+   "answer": "Germany",
+   "explanation": "১৪ এপ্রিল ২০১৮ সিরিয়ার সরকার নিয়ন্ত্রিত বিভিন্ন স্থাপনায় ক্ষেপণাস্ত্র হামলা চালায় যুক্তরাষ্ট্র, যুক্তরাজ্য ও ফ্রান্স — জার্মানি অংশ নেয়নি।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 97",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-042",
+   "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+   "topic": "আধুনিক প্রযুক্তি",
+   "question": "ERP stands for",
+   "options": [
+    "Enterprise Resource Planning",
+    "Efficient Resource Planning",
+    "Enterprise Resource Planner",
+    "Enterprise Recruitment Planning"
+   ],
+   "answer": "Enterprise Resource Planning",
+   "explanation": "ERP = Enterprise Resource Planning — প্রতিষ্ঠানের মৌলিক ব্যবসায়িক প্রক্রিয়াগুলোর সমন্বিত ব্যবস্থাপনা সফটওয়্যার।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 97",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-043",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "পর্যটন",
+   "question": "Parki beach is situated in ____.",
+   "options": [
+    "Chittagong",
+    "Khulna",
+    "Cox's Bazar",
+    "Potuakhali"
+   ],
+   "answer": "Chittagong",
+   "explanation": "চট্টগ্রাম শহর থেকে প্রায় ২০ কিমি দক্ষিণে আনোয়ারা উপজেলায় ১৩ কিমি দীর্ঘ পারকি সমুদ্রসৈকত। আরও: কক্সবাজার (১২০ কিমি), কুয়াকাটা – পটুয়াখালী (১৮ কিমি), পতেঙ্গা – চট্টগ্রাম, ইনানী – কক্সবাজার।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 97",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-044",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সংস্কৃতি ও ঐতিহ্য",
+   "question": "Which of the following historical place contains the tomb of 'Pari Bibi'?",
+   "options": [
+    "Star Mosque",
+    "Sixty Dome Mosque",
+    "Lalbagh Fort",
+    "Ahsan Manzil"
+   ],
+   "answer": "Lalbagh Fort",
+   "explanation": "বুড়িগঙ্গার তীরে মুঘল আমলের লালবাগ কেল্লায় (পূর্বনাম আওরঙ্গবাদ দুর্গ) পরীবিবির (প্রকৃত নাম ইরান দুখত) সমাধি। নির্মাণ শুরু করেন শাহজাদা মুহাম্মদ আজম, শায়েস্তা খাঁর আমলে কাজ অসমাপ্ত থাকে।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 97",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-045",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "Gatwick Airport is located in ____.",
+   "options": [
+    "London",
+    "New York",
+    "Dubai",
+    "Perth"
+   ],
+   "answer": "London",
+   "explanation": "লন্ডনের হিথ্রো ও গ্যাটউইক বিমানবন্দর (ব্রিটেন)। আরও: ফ্রাঙ্কফুর্ট/মিউনিখ – জার্মানি, আমস্টারডাম – নেদারল্যান্ডস, নারিতা – জাপান, সুবর্ণভূমি – থাইল্যান্ড, বারাজাস – স্পেন, ডাবলিন – আয়ারল্যান্ড, জুরিখ – সুইজারল্যান্ড।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 97",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-046",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক রাজনীতি",
+   "question": "The organization 'Boko Haram' is based in:",
+   "options": [
+    "Nigeria",
+    "Iraq",
+    "South Sudan",
+    "Lebanon"
+   ],
+   "answer": "Nigeria",
+   "explanation": "বোকো হারাম নাইজেরিয়াভিত্তিক জঙ্গি সংগঠন। আরও: হামাস, ফাতাহ – ফিলিস্তিন; হিজবুল্লাহ – লেবানন; শাইনিং পাথ – পেরু; উলফা – আসাম; কন্ট্রা – নিকারাগুয়া; আবু সায়াফ – ফিলিপাইন; রেড আর্মি – জাপান; ফার্ক – কলম্বিয়া; LTTE – শ্রীলঙ্কা; ISIS – ইরাক, সিরিয়া।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 98",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-047",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "দেশ পরিচিতি",
+   "question": "Which is the second largest oil exporting country in the world?",
+   "options": [
+    "China",
+    "Russia",
+    "Iran",
+    "Saudi Arabia"
+   ],
+   "answer": "Russia",
+   "explanation": "তেল রপ্তানিতে প্রথম সৌদি আরব, দ্বিতীয় রাশিয়া (২০২৩: সৌদি আরব $১৩৮B, রাশিয়া $১১৩B, কানাডা $৮১.২B, ইরাক $৭২B, যুক্তরাষ্ট্র $৬৭.৬B)। আমদানিতে শীর্ষ চীন।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 98",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-048",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "সাম্প্রতিক বিষয়াবলি",
+   "question": "Who is the present Vice President of US?",
+   "options": [
+    "Joe Biden",
+    "Dick Cheney",
+    "Mike Pence",
+    "Al Gore"
+   ],
+   "answer": "Mike Pence",
+   "explanation": "পরীক্ষার সময় (এপ্রিল ২০১৮) যুক্তরাষ্ট্রের ভাইস প্রেসিডেন্ট মাইক পেন্স (২০১৭–২০২১)। জো বাইডেন – ২০০৯–২০১৭, ডিক চেনি – ২০০১–২০০৯, আল গোর – ১৯৯৩–২০০১। বইয়ের আপডেট উত্তর কমলা হ্যারিস (২০২১–২০২৫)। — সন্দেহ: সময়নির্ভর — বই উত্তর দিয়েছে 'কমলা হ্যারিস' (অপশনে নেই); পরীক্ষার তারিখ অনুযায়ী C। ২০২৫ থেকে ভাইস প্রেসিডেন্ট জে ডি ভান্স — প্রয়োজনে বদলান।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 98",
+   "confidence": "low"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-049",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মধ্যযুগের বাংলা",
+   "question": "Which Mughal emperor is laid in rest in Yangoon?",
+   "options": [
+    "Bahadur Shah",
+    "Sher Shah",
+    "Jafar Shah",
+    "Elias Shah"
+   ],
+   "answer": "Bahadur Shah",
+   "explanation": "মুঘল সাম্রাজ্যের শেষ সম্রাট দ্বিতীয় বাহাদুর শাহকে সিপাহি বিদ্রোহের পর ১৮৫৮ সালে ব্রিটিশরা ক্ষমতাচ্যুত করে রেঙ্গুনে (ইয়াঙ্গুন) নির্বাসনে পাঠায়; সেখানে ৭ নভেম্বর ১৮৬২ তাঁর মৃত্যু হয়।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 98",
+   "confidence": "high"
+  },
+  {
+   "id": "pb11_gtcl_am_2018-050",
+   "subject": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+   "topic": "দেশ ও অঞ্চল",
+   "question": "In which country can you see 'Adam's Peak'?",
+   "options": [
+    "Nepal",
+    "India",
+    "Bhutan",
+    "Sri Lanka"
+   ],
+   "answer": "Sri Lanka",
+   "explanation": "আদম চূড়া (শ্রী পদ) শ্রীলঙ্কার দক্ষিণ-পশ্চিমের পর্বতচূড়া — খ্রিস্টান, হিন্দু, বৌদ্ধ ও মুসলিম চার ধর্মের অনুসারীদের কাছে পবিত্র স্থান।",
+   "source": "পেট্রোবাংলা: জিটিসিএল সহকারী ব্যবস্থাপক (জেনারেল) ২০১৮",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 98",
+   "confidence": "high"
+  }
+ ]
+}

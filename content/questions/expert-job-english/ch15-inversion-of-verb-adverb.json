@@ -37,23 +37,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch15-0227-03",
-   "subject": "English Language & Literature",
-   "topic": "Inversion of Verb & Adverb",
-   "question": "Never --- heard of such a thing.",
-   "options": [
-    "I have",
-    "did I",
-    "I did",
-    "have I"
-   ],
-   "answer": "have I",
-   "explanation": "Never, hardly, seldom ইত্যাদি adverbial word গুলো বাক্যের শুরুতে বসলে বাক্যে structure হবে adverbial + auxiliary sub + verb. আর বাক্যে heard অর্থাৎ Verb এর p.p থাকাতে সটিক expression টি হবে have. তাহলে বাক্যটি Present perfect tense structure follow করবে।",
-   "source": "গ্যাস ট্রান্সমিশন কোম্পানি লিমিটেডের সহকারী ব্যবস্থাপক - ১৮",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ২১৯",
-   "confidence": "high"
-  },
-  {
    "id": "expert-ch15-0227-04",
    "subject": "English Language & Literature",
    "topic": "Inversion of Verb & Adverb",
