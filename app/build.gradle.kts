@@ -45,7 +45,11 @@ android {
 
     testOptions {
         unitTests.isReturnDefaultValues = true
+        // Robolectric migration tests (MigrationTestHelper reads the exported schemas from the debug assets)
+        unitTests.isIncludeAndroidResources = true
     }
+
+
 }
 
 room {
@@ -90,6 +94,8 @@ val bundleContent = tasks.register<BundleContentTask>("bundleContent") {
 androidComponents {
     onVariants { variant ->
         variant.sources.assets?.addGeneratedSourceDirectory(bundleContent, BundleContentTask::outputDir)
+        // Room schemas for the Robolectric MigrationTest (unit tests only see the variant's merged assets); debug only
+        if (variant.buildType == "debug") variant.sources.assets?.addStaticSourceDirectory("$projectDir/schemas")
     }
 }
 
@@ -118,4 +124,7 @@ dependencies {
 
     testImplementation(libs.junit)
     testImplementation(libs.kotlinx.coroutines.test)
+    testImplementation(libs.room.testing)
+    testImplementation(libs.robolectric)
+    testImplementation(libs.androidx.test.core)
 }

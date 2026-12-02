@@ -70,6 +70,10 @@ data class VocabJson(
     val antonyms: List<String> = emptyList(),
     val order: Int? = null,
     val sample: Boolean = false,
+    val definition: String = "",
+    val example: String = "",
+    val pronunciation: String = "",
+    val source: String = "",
 )
 
 @Serializable
@@ -272,7 +276,8 @@ object ContentParser {
             VocabWord(
                 id = id, listId = listId, sortOrder = v.order ?: i, word = word, meaningBn = nfc(v.meaningBn),
                 synonyms = v.synonyms.map(::nfc).filter { it.isNotEmpty() }, antonyms = v.antonyms.map(::nfc).filter { it.isNotEmpty() },
-                sample = v.sample,
+                sample = v.sample, definition = nfc(v.definition), example = nfc(v.example),
+                pronunciation = nfc(v.pronunciation), source = nfc(v.source),
             )
         }
         return ParsedFile.Content(vocab = words, problems = problems)

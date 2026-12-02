@@ -1,5 +1,6 @@
 package com.maruf.bcsprostuti.data
 
+import androidx.room.ColumnInfo
 import androidx.room.Entity
 import androidx.room.Index
 import androidx.room.PrimaryKey
@@ -76,6 +77,30 @@ data class VocabWord(
     val synonyms: List<String> = emptyList(),
     val antonyms: List<String> = emptyList(),
     val sample: Boolean = false,
+    /** English definition, example sentence, pronunciation and book (Word Smart, DB v2). */
+    @ColumnInfo(defaultValue = "") val definition: String = "",
+    @ColumnInfo(defaultValue = "") val example: String = "",
+    @ColumnInfo(defaultValue = "") val pronunciation: String = "",
+    @ColumnInfo(defaultValue = "") val source: String = "",
+)
+
+/**
+ * Something the user memorized and typed in (weekly routine, DB v2): a preposition, a one-word substitution or a Bangla
+ * বিরচন item. [kind] = see weekly.EntryKind; [term] → [answer] (e.g. "সৌম্য" → "উগ্র"); [weekStart] = Saturday of the week.
+ * User data (backed up); the Thursday revision and the weekly memorizing exam are built from it.
+ */
+@Serializable
+@Entity(tableName = "entry", indices = [Index("weekStart"), Index("kind")])
+data class EntryItem(
+    @PrimaryKey(autoGenerate = true) val id: Long = 0,
+    val kind: String,
+    val term: String,
+    val answer: String,
+    val note: String = "",
+    val day: Long,
+    val weekStart: Long,
+    val taskId: Long? = null,
+    val createdAt: Long,
 )
 
 @Serializable

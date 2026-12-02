@@ -7,6 +7,7 @@ import com.maruf.bcsprostuti.data.AppDatabase
 import com.maruf.bcsprostuti.data.Chapter
 import com.maruf.bcsprostuti.data.DayPlan
 import com.maruf.bcsprostuti.data.ExamAttempt
+import com.maruf.bcsprostuti.data.EntryItem
 import com.maruf.bcsprostuti.data.KvEntry
 import com.maruf.bcsprostuti.data.MemoItem
 import com.maruf.bcsprostuti.data.MistakeItem
@@ -35,6 +36,8 @@ data class BackupFile(
     val exams: List<ExamAttempt> = emptyList(),
     val mistakes: List<MistakeItem> = emptyList(),
     val kv: List<KvEntry> = emptyList(),
+    /** Typed memorizing entries (DB v2). */
+    val entries: List<EntryItem> = emptyList(),
     val subjects: List<Subject> = emptyList(),
     val chapters: List<Chapter> = emptyList(),
     val memoItems: List<MemoItem> = emptyList(),
@@ -59,6 +62,7 @@ class BackupManager(private val context: Context, private val db: AppDatabase) {
                 exams = db.exams().all(),
                 mistakes = db.mistakes().all(),
                 kv = db.kv().all(),
+                entries = db.entries().all(),
                 subjects = c.allSubjects(),
                 chapters = c.allChapters(),
                 memoItems = c.allMemo(),
@@ -76,14 +80,14 @@ class BackupManager(private val context: Context, private val db: AppDatabase) {
         val c = db.content()
         db.withTransaction {
             db.tasks().clear(); db.dayPlans().clear(); db.tracks().clear(); db.vocabProgress().clear()
-            db.exams().clear(); db.mistakes().clear(); db.kv().clear()
+            db.exams().clear(); db.mistakes().clear(); db.kv().clear(); db.entries().clear()
             c.clearSubjects(); c.clearChapters(); c.clearMemo(); c.clearVocab(); c.clearQuestions()
 
             c.upsertSubjects(b.subjects); c.upsertChapters(b.chapters); c.upsertMemo(b.memoItems)
             c.upsertVocab(b.vocab); c.upsertQuestions(b.questions)
             db.tasks().insertAll(b.tasks); db.dayPlans().upsertAll(b.dayPlans); db.tracks().upsertAll(b.tracks)
             db.vocabProgress().upsertAll(b.vocabProgress); db.exams().insertAll(b.exams)
-            db.mistakes().upsertAll(b.mistakes); db.kv().putAll(b.kv)
+            db.mistakes().upsertAll(b.mistakes); db.kv().putAll(b.kv); db.entries().upsertAll(b.entries)
         }
         return b
     }

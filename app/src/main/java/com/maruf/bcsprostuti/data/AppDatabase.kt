@@ -7,6 +7,7 @@ import androidx.room.RoomDatabase
 import androidx.room.TypeConverter
 import androidx.room.TypeConverters
 import androidx.room.migration.Migration
+import androidx.sqlite.db.SupportSQLiteDatabase
 import kotlinx.serialization.builtins.ListSerializer
 import kotlinx.serialization.builtins.serializer
 import kotlinx.serialization.json.Json
@@ -26,7 +27,7 @@ class Converters {
     entities = [
         Subject::class, Chapter::class, MemoItem::class, VocabWord::class, Question::class,
         DayPlan::class, TaskEntity::class, TrackState::class, VocabProgress::class,
-        ExamAttempt::class, MistakeItem::class, KvEntry::class,
+        ExamAttempt::class, MistakeItem::class, KvEntry::class, EntryItem::class,
     ],
     version = AppDatabase.VERSION,
     exportSchema = true,
@@ -41,10 +42,11 @@ abstract class AppDatabase : RoomDatabase() {
     abstract fun vocabProgress(): VocabProgressDao
     abstract fun exams(): ExamDao
     abstract fun mistakes(): MistakeDao
+    abstract fun entries(): EntryDao
 
     companion object {
         /** Bump together with a new entry in [Migrations.ALL] and a migration test. Never use destructive fallback. */
-        const val VERSION = 1
+        const val VERSION = 2
 
         fun build(context: Context): AppDatabase =
             Room.databaseBuilder(context, AppDatabase::class.java, "bcs.db")
@@ -58,5 +60,21 @@ abstract class AppDatabase : RoomDatabase() {
  * unit tests if an exported schema version has no migration path from version 1.
  */
 object Migrations {
-    val ALL: Array<Migration> = arrayOf()
+    /** v2 (weekly routine): Word Smart fields on vocab_word + the user's typed memorizing entries. */
+    val M1_2 = object : Migration(1, 2) {
+        override fun migrate(db: SupportSQLiteDatabase) {
+            for (col in listOf("definition", "example", "pronunciation", "source")) {
+                db.execSQL("ALTER TABLE `vocab_word` ADD COLUMN `$col` TEXT NOT NULL DEFAULT ''")
+            }
+            db.execSQL(
+                "CREATE TABLE IF NOT EXISTS `entry` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `kind` TEXT NOT NULL, " +
+                    "`term` TEXT NOT NULL, `answer` TEXT NOT NULL, `note` TEXT NOT NULL, `day` INTEGER NOT NULL, " +
+                    "`weekStart` INTEGER NOT NULL, `taskId` INTEGER, `createdAt` INTEGER NOT NULL)",
+            )
+            db.execSQL("CREATE INDEX IF NOT EXISTS `index_entry_weekStart` ON `entry` (`weekStart`)")
+            db.execSQL("CREATE INDEX IF NOT EXISTS `index_entry_kind` ON `entry` (`kind`)")
+        }
+    }
+
+    val ALL: Array<Migration> = arrayOf(M1_2)
 }

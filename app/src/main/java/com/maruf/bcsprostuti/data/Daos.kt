@@ -203,3 +203,19 @@ interface MistakeDao {
     @Query("DELETE FROM mistake WHERE id = :id") suspend fun delete(id: String)
     @Query("DELETE FROM mistake") suspend fun clear()
 }
+
+@Dao
+interface EntryDao {
+    @Insert suspend fun insert(e: EntryItem): Long
+    @Update suspend fun update(e: EntryItem)
+    @Query("DELETE FROM entry WHERE id = :id") suspend fun delete(id: Long)
+    @Query("SELECT * FROM entry WHERE weekStart = :weekStart ORDER BY day, id") suspend fun week(weekStart: Long): List<EntryItem>
+    @Query("SELECT * FROM entry WHERE weekStart = :weekStart ORDER BY day, id") fun observeWeek(weekStart: Long): Flow<List<EntryItem>>
+    @Query("SELECT * FROM entry WHERE taskId = :taskId ORDER BY id") fun observeTask(taskId: Long): Flow<List<EntryItem>>
+    @Query("SELECT * FROM entry WHERE taskId = :taskId ORDER BY id") suspend fun forTask(taskId: Long): List<EntryItem>
+    @Query("SELECT * FROM entry WHERE kind = :kind ORDER BY day, id") suspend fun ofKind(kind: String): List<EntryItem>
+    @Query("SELECT * FROM entry ORDER BY day, id") suspend fun all(): List<EntryItem>
+    @Query("SELECT kind AS `key`, COUNT(*) AS n FROM entry GROUP BY kind") fun observeCounts(): Flow<List<CountRow>>
+    @Upsert suspend fun upsertAll(items: List<EntryItem>)
+    @Query("DELETE FROM entry") suspend fun clear()
+}
