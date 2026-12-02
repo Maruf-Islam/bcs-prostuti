@@ -23,7 +23,7 @@ object TaskType {
     const val REVIEW = "REVIEW"
 
     /** Types whose track cursor advances only when the task is ticked. */
-    val CURSOR_ON_TICK = setOf(GRAMMAR, LITERATURE, CHAPTER, ROUTINE)
+    val CURSOR_ON_TICK = setOf(GRAMMAR, LITERATURE, CHAPTER, ROUTINE, com.maruf.bcsprostuti.weekly.WType.READ)
     val ROTATION_TYPES = listOf(VOCAB, MEMO, GRAMMAR, LITERATURE, CHAPTER)
     val ROUTINE_TYPES = listOf(ROUTINE)
 }

@@ -46,6 +46,17 @@ interface ContentDao {
 
     @Query("SELECT * FROM vocab_word WHERE id IN (:ids)") suspend fun vocabWords(ids: List<String>): List<VocabWord>
 
+    // ---- weekly-stack routine ----
+    @Query("SELECT id, word, sample FROM vocab_word WHERE listId = :listId ORDER BY sortOrder")
+    suspend fun vocabList(listId: String): List<VocabIndexRow>
+
+    @Query("SELECT * FROM vocab_word WHERE listId = :listId ORDER BY sortOrder") suspend fun vocabListFull(listId: String): List<VocabWord>
+
+    @Query("SELECT * FROM memo_item WHERE topicId = :topicId AND sample = 0 ORDER BY sortOrder")
+    suspend fun memoForTopic(topicId: String): List<MemoItem>
+
+    @Query("SELECT * FROM chapter WHERE topicId LIKE 'toc:%' ORDER BY topicId, sortOrder") suspend fun tocChapters(): List<Chapter>
+
     @Query("SELECT * FROM question WHERE subject IN (:subjects) AND options != '[]' AND confidence = 'high'")
     suspend fun mcqForSubjects(subjects: List<String>): List<Question>
 

@@ -102,10 +102,10 @@ Whole pages at 150 dpi (scripts/ingest/halves.py … 150 1 0.03 0.97 0.03 0.97) 
 `content/_work/vocab/wordsmart_en.json`; Bangla meanings typed from page images into `bn_meanings.py`; `build_vocab.py` exports
 the prefix that has Bangla). Done through **amenity (84 words)**; next = **Amiable (WS1 p3)**.
 Idioms = `Idioms/` Routine 1–8 (Vocabulary Mastery Batch 29; skip spelling sections) → `scripts/ingest/idioms/idioms_data.py`
-→ `build_idioms.py` → content/memo/idioms-vm.json. Done: Routine 1 + 2 = idioms **1–100** (112 items incl. VS/Syn);
+→ `build_idioms.py` → content/memo/idioms-vm.json. Done: Routine 1 + 2 = idioms **1–100** (108 items incl. VS/Syn);
 next = **Routine 3** (idioms 101–).
 | part | source | file | items |
 |---|---|---|---|
 | reading streams | Topic of each chapters.pdf (8 pp) | content/toc/*.json | 12 streams, 225 chapters |
 | vocabulary | Word Smart I p1–3, II p2 | content/vocab/wordsmart.json | 84 |
-| idioms | Routine 1 pp 24–40, Routine 2 pp 15–31 | content/memo/idioms-vm.json | 112 |
+| idioms | Routine 1 pp 24–40, Routine 2 pp 15–31 | content/memo/idioms-vm.json | 108 |

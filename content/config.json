@@ -1,6 +1,6 @@
 {
   "schema": "bcs-config/1",
-  "version": 4,
+  "version": 5,
   "settings": {
     "examDate": null,
     "timezone": "Asia/Dhaka",
@@ -23,7 +23,7 @@
     "weakScoreThreshold": 0.6,
     "theme": "system",
     "latinDigits": true,
-    "routineId": "batch-precision-v4",
+    "routineId": "weekly-stack",
     "routineStart": null,
     "weeklyExam": true,
     "weeklyExamDay": 5,

@@ -7,6 +7,9 @@ import com.maruf.bcsprostuti.content.RoutineRepository
 import com.maruf.bcsprostuti.data.TrackState
 import com.maruf.bcsprostuti.mistakes.Srs
 import com.maruf.bcsprostuti.settings.Knobs
+import com.maruf.bcsprostuti.weekly.Week
+import com.maruf.bcsprostuti.weekly.WeeklyEngine
+import com.maruf.bcsprostuti.weekly.WeeklyInput
 import java.time.Instant
 import com.maruf.bcsprostuti.core.DayClock
 import com.maruf.bcsprostuti.data.AppDatabase
@@ -71,6 +74,7 @@ class PlanRepository(
 
     private suspend fun generate(today: Long) {
         val knobs = settings.current()
+        if (knobs.routineId == Week.ROUTINE_ID) { generateWeekly(today, knobs); return }
         val cfg = configRepo.config.value
         val c = db.content()
         val tracks = db.tracks().all().associateBy { it.trackKey }
@@ -130,6 +134,58 @@ class PlanRepository(
         }
         db.dayPlans().upsert(DayPlan(day = today, generatedAt = clock.millis()))
     }
+
+    // ---------------- Weekly-stack routine ----------------
+
+    /** Weekly mode: switch modes if needed, then assign today's tracks + the mistake review. */
+    private suspend fun generateWeekly(today: Long, knobs: Knobs) {
+        val started = knobs.routineStartDay()?.let { today >= it } ?: false
+        val mode = if (started) MODE_WEEKLY else MODE_WAITING
+        val prevMode = kv.get(KEY_MODE)?.value ?: MODE_ROTATION
+        if (prevMode != mode) {
+            if (prevMode != MODE_WAITING && prevMode != MODE_WEEKLY) tasks.archiveOpen(TaskType.ROTATION_TYPES + TaskType.ROUTINE_TYPES)
+            kv.put(KvEntry(KEY_MODE, mode))
+        }
+        if (started) assignWeekly(today)
+        val open = tasks.openParents().map { it.trackKey }.toSet()
+        val now = Instant.ofEpochMilli(clock.millis())
+        val due = db.mistakes().all().count { it.options.isNotEmpty() && Srs.isDue(it, now) }
+        if (due > 0 && knobs.mistakeReviewPerDay > 0 && Tracks.REVIEW !in open) {
+            val n = minOf(due, knobs.mistakeReviewPerDay)
+            insertPlanned(today, listOf(PlannedTask(
+                TaskType.REVIEW, Tracks.REVIEW, "", emptyList(), "ভুল প্রশ্ন রিভিশন: ${com.maruf.bcsprostuti.core.Bn.bnCount(n)}",
+                "আগের ভুলগুলো আবার — ঠিক হলে পরের রিভিশন পিছিয়ে যায়", mandatory = false, cursorValue = null,
+            )), startOrder = 900)
+        }
+        db.dayPlans().upsert(DayPlan(day = today, generatedAt = clock.millis()))
+    }
+
+    /** Assign every weekly track that is free today (idempotent; also used to top up after the queue is cleared). */
+    private suspend fun assignWeekly(today: Long) {
+        val c = db.content()
+        val vocab = c.vocabList(WEEKLY_VOCAB_LIST).filter { !it.sample }
+        val idioms = c.memoForTopic(WEEKLY_IDIOM_TOPIC)
+        val streams = c.tocChapters().groupBy { it.topicId!!.removePrefix("toc:") }
+            .mapValues { (_, list) -> list.map { ChapterRef(it.id, it.title, it.pageStart, it.pageEnd) } }
+        val out = WeeklyEngine.plan(
+            WeeklyInput(
+                today = today, openTrackKeys = tasks.openParents().map { it.trackKey }.toSet(),
+                tracks = db.tracks().all().associateBy { it.trackKey },
+                vocabIds = vocab.map { it.id }, vocabWords = vocab.associate { it.id to it.word },
+                idiomIds = idioms.map { it.id }, idiomTexts = idioms.associate { it.id to it.item }, streams = streams,
+            ),
+        )
+        if (out.tasks.isNotEmpty()) insertPlanned(today, out.tasks, startOrder = tasks.parentsOnDay(today).size)
+        db.tracks().upsertAll(out.trackUpdates)
+    }
+
+    suspend fun weeklyMode(): Boolean = kv.get(KEY_MODE)?.value == MODE_WEEKLY
+
+    /**
+     * অসমাপ্ত queue: mandatory tasks from earlier days that are still open. While it isn't empty, today's new tasks are
+     * locked (user rule: clear the backlog first). Saturday: Friday's memorizing exam sits here until it's taken.
+     */
+    suspend fun backlog(today: Long): List<TaskEntity> = tasks.openParents().filter { it.createdDay < today && it.mandatory }
 
     private suspend fun insertPlanned(day: Long, planned: List<PlannedTask>, startOrder: Int) {
         planned.forEachIndexed { i, p ->
@@ -216,6 +272,15 @@ class PlanRepository(
     // ---------------- Ticking ----------------
 
     suspend fun setDone(taskId: Long, done: Boolean) = mutex.withLock {
+        setDoneLocked(taskId, done)
+        // Weekly mode: a cleared backlog task frees its track → give it today's task now.
+        if (done && kv.get(KEY_MODE)?.value == MODE_WEEKLY) {
+            val today = today()
+            if (db.dayPlans().get(today) != null) db.withTransaction { assignWeekly(today) }
+        }
+    }
+
+    private suspend fun setDoneLocked(taskId: Long, done: Boolean) {
         db.withTransaction {
             val today = today()
             val now = clock.millis()
@@ -348,6 +413,9 @@ class PlanRepository(
         const val KEY_ROUTINE_DONE = "plan.routineFinished"
         const val MODE_ROTATION = "rotation"
         const val MODE_WAITING = "waiting"
+        const val MODE_WEEKLY = "weekly"
+        const val WEEKLY_VOCAB_LIST = "wordsmart"
+        const val WEEKLY_IDIOM_TOPIC = "idioms"
         const val KEY_CLOSEOUT_DAY = "plan.closeOutDay"
         const val KEY_LOAD_DISMISSED_UNTIL = "plan.loadSuggestionDismissedUntil"
 
