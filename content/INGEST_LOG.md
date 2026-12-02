@@ -95,3 +95,17 @@ Re-read 2026-12-01: all non-figure skips (answer not in options, Blank/Note keys
 
 **RESUME HERE (Question Bank):** BCS 38th–26th DONE, 25th–10th DROPPED (user). Petrobangla (see table below): #1–5 DONE. User 2026-12-02: skip pages missing from the PDF, take every other question (partial exams + Part B power sector too). #6–12 DONE (v1.14 has up to #9). #13–17 not in PDF (pp. 102–149). #18–19 DONE (Part A সাধারণ finished; v1.15). Finance: #20 not in PDF, #21 DONE. #22 DONE. NOW: #23 কর্ণফুলী অর্থ ২০২১ (197–205, PDF 79R–) — find the general part; then #24 সিলেট (206–210) … #28. PDF p → book 10+2(p−16) for PDF 16–61 … (Part A list in the book's সূচিপত্র, PDF pp. 2–4). Then BCIC QB.
 Whole pages at 150 dpi (scripts/ingest/halves.py … 150 1 0.03 0.97 0.03 0.97) read fine; key = 'উত্তর' margin box (header strips: pdftoppm -r 45, top 13%). Then `40-10 BCS …` (342 pp), `BCIC QB` (67 pp), Petrobangla (172 pp, 2-page spreads).
+
+
+## Weekly routine content (Dec 2026 redesign — see REDESIGN_PLAN.md)
+**RESUME HERE (Weekly content):** vocab = Word Smart I+II merged alphabetical (`scripts/ingest/vocab/parse_wordsmart.py` →
+`content/_work/vocab/wordsmart_en.json`; Bangla meanings typed from page images into `bn_meanings.py`; `build_vocab.py` exports
+the prefix that has Bangla). Done through **amenity (84 words)**; next = **Amiable (WS1 p3)**.
+Idioms = `Idioms/` Routine 1–8 (Vocabulary Mastery Batch 29; skip spelling sections) → `scripts/ingest/idioms/idioms_data.py`
+→ `build_idioms.py` → content/memo/idioms-vm.json. Done: Routine 1 + 2 = idioms **1–100** (112 items incl. VS/Syn);
+next = **Routine 3** (idioms 101–).
+| part | source | file | items |
+|---|---|---|---|
+| reading streams | Topic of each chapters.pdf (8 pp) | content/toc/*.json | 12 streams, 225 chapters |
+| vocabulary | Word Smart I p1–3, II p2 | content/vocab/wordsmart.json | 84 |
+| idioms | Routine 1 pp 24–40, Routine 2 pp 15–31 | content/memo/idioms-vm.json | 112 |
