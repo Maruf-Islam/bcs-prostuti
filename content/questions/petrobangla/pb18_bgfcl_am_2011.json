@@ -1,0 +1,861 @@
+{
+ "schema": "bcs-content/1",
+ "pack": "pb18_bgfcl_am_2011",
+ "questions": [
+  {
+   "id": "pb18_bgfcl_am_2011-016",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "question": "নিচের কোনটি একটি মহাকাব্য?",
+   "options": [
+    "কপালকুণ্ডলা",
+    "নীলদর্পণ",
+    "মরুশিখা",
+    "মেঘনাদবধ",
+    "কোনোটিই নয়"
+   ],
+   "answer": "মেঘনাদবধ",
+   "explanation": "বাংলা মহাকাব্য: মেঘনাদবধ কাব্য (১৮৬১) – মাইকেল মধুসূদন দত্ত; বৃত্রসংহার – হেমচন্দ্র বন্দ্যোপাধ্যায়; রৈবতক, কুরুক্ষেত্র, প্রভাস – নবীনচন্দ্র সেন; মহাশ্মশান (১৯০৪) – কায়কোবাদ; স্পেনবিজয় কাব্য – সৈয়দ ইসমাইল হোসেন সিরাজী; কারবালা কাব্য – হামিদ আলী; পৃথ্বীরাজ, শিবাজী – যোগীন্দ্রনাথ বসু। কপালকুণ্ডলা উপন্যাস (বঙ্কিম), নীলদর্পণ নাটক (দীনবন্ধু মিত্র)।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 150",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-017",
+   "subject": "English Language & Literature",
+   "topic": "Group Verbs",
+   "question": "Fill in the missing word: Fahim was looking to the authority for the confirmation of his status.",
+   "options": [
+    "forward",
+    "in",
+    "onto",
+    "around",
+    "None of these"
+   ],
+   "answer": "forward",
+   "explanation": "Look forward to = আশা নিয়ে অপেক্ষা করা — Fahim was looking forward to the authority for the confirmation of his status।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 150",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-018",
+   "subject": "English Language & Literature",
+   "topic": "Conditional Sentence",
+   "question": "Fill in the missing word: But for your timely help, I would failed and I am forever indebted to you.",
+   "options": [
+    "of",
+    "have",
+    "without",
+    "since",
+    "None of these"
+   ],
+   "answer": "have",
+   "explanation": "But for (= if it were not for) অতীত ঘটনায়: would + have + V3 → I would have failed।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 150",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-019",
+   "subject": "English Language & Literature",
+   "topic": "Articles",
+   "question": "Fill in the missing word: Currently the banking sector is one of largest job providers in Bangladesh.",
+   "options": [
+    "the",
+    "credit",
+    "financial",
+    "remuneration",
+    "None of these"
+   ],
+   "answer": "the",
+   "explanation": "One of the + superlative + plural noun → one of the largest job providers।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 150",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-020",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "Fill in the missing word: You should avail yourself this opportunity.",
+   "options": [
+    "of",
+    "to",
+    "in",
+    "from",
+    "None of these"
+   ],
+   "answer": "of",
+   "explanation": "Avail oneself of = সুযোগ গ্রহণ করা → avail yourself of this opportunity।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 150",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-021",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "These flowers are not ____ to Bangladesh because these are not found here.",
+   "options": [
+    "indigenous",
+    "ingenuous",
+    "fluent",
+    "exigent",
+    "None of these"
+   ],
+   "answer": "indigenous",
+   "explanation": "Indigenous to = (কোনো দেশের) স্থানীয়/দেশজ — ফুলগুলো এখানে পাওয়া যায় না বলে বাংলাদেশের দেশজ নয়। Ingenuous = সরল, Fluent = সাবলীল, Exigent = জরুরি।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 150",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-022",
+   "subject": "English Language & Literature",
+   "topic": "Appropriate Prepositions",
+   "question": "I put the camera ____ a tripod so I can take a steady picture.",
+   "options": [
+    "by",
+    "above",
+    "in",
+    "on",
+    "None of these"
+   ],
+   "answer": "on",
+   "explanation": "কোনো কিছুর উপরে রাখা (স্পর্শ করে) বোঝাতে on — put the camera on a tripod।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 150",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-023",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "It is not difficult to ____ an alarm clock.",
+   "options": [
+    "soothe",
+    "disassemble",
+    "fort",
+    "manual",
+    "None of these"
+   ],
+   "answer": "soothe",
+   "explanation": "বইয়ের উত্তর A (soothe = প্রশমিত করা)। Disassemble = খুলে আলাদা করা, Fort = দুর্গ, Manual = হাতে চালিত/নির্দেশিকা। — সন্দেহ: অর্থ অনুযায়ী 'It is not difficult to disassemble an alarm clock' (B) সঠিক মনে হয়; বইয়ের A সন্দেহজনক — যাচাই করুন।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 150",
+   "confidence": "low"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-024",
+   "subject": "English Language & Literature",
+   "topic": "Sentence Completion",
+   "question": "The committee chairperson became so forceful, so ____ in his expression of opinions that the committee members began to leave the meeting.",
+   "options": [
+    "dormant",
+    "credible",
+    "dogmatic",
+    "lucid",
+    "None of these"
+   ],
+   "answer": "dogmatic",
+   "explanation": "Dogmatic = মতান্ধ, নিজের মত চাপিয়ে দেওয়া — তাই সদস্যরা সভা ছেড়ে যেতে লাগলেন। Dormant = সুপ্ত, Credible = বিশ্বাসযোগ্য, Lucid = স্পষ্ট।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 150",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-025",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Select the word that best matches the definition: A dwarfed ornamental tree or shrub grown in a tray or shallow pot –",
+   "options": [
+    "Topiary",
+    "Fabrication",
+    "Gardening",
+    "Bonsai",
+    "None of these"
+   ],
+   "answer": "Bonsai",
+   "explanation": "ট্রে বা অগভীর পাত্রে জন্মানো অতি ছোট আকারের শোভাবর্ধক গাছ — Bonsai। Topiary = গাছ ছেঁটে নকশা করা।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 151",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-026",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Select the word that best matches the definition: A composition that imitates or misrepresents somebody's style, usually in a humorous way –",
+   "options": [
+    "Charade",
+    "Idyll",
+    "Theocracy",
+    "Prototyping",
+    "None of these"
+   ],
+   "answer": "Charade",
+   "explanation": "বইয়ের উত্তর Charade — কারো স্টাইল/বেশভূষাকে হাস্যরসাত্মকভাবে নকল বা ভুলভাবে উপস্থাপন (সাধারণভাবে এ অর্থে parody শব্দটিই বেশি প্রচলিত)। Theocracy = ধর্মতন্ত্র, Prototyping = প্রাথমিক মডেল তৈরি, Idyll = নির্দোষ সারল্যের কাহিনি/কবিতা।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 151",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-027",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Select the word that best matches the definition: A remedy for all diseases –",
+   "options": [
+    "Cure",
+    "Panacea",
+    "Panorama",
+    "Polyglot",
+    "None of these"
+   ],
+   "answer": "Panacea",
+   "explanation": "Panacea = সর্বরোগের ঔষধ। Panorama = কোনো বিষয়ের পূর্ণাঙ্গ দৃশ্য/উপস্থাপন, Polyglot = বহু ভাষায় পণ্ডিত।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 151",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-028",
+   "subject": "English Language & Literature",
+   "topic": "Substitution",
+   "question": "Select the word that best matches the definition: Something given or done as an expression of esteem –",
+   "options": [
+    "Verbatim",
+    "Stampede",
+    "Tribute",
+    "Lullaby",
+    "None of these"
+   ],
+   "answer": "Tribute",
+   "explanation": "কারো প্রতি শ্রদ্ধা প্রকাশের জন্য কোনো অভিব্যক্তি – Tribute। Verbatim = হুবহু শব্দে শব্দে, Stampede = ছত্রভঙ্গ হয়ে ছোটা, Lullaby = ঘুমপাড়ানি গান।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 151",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-029",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Identify the correct spelling:",
+   "options": [
+    "Dilapedated",
+    "Dellpidated",
+    "Dilapidated",
+    "Delapidated",
+    "Dillapidated"
+   ],
+   "answer": "Dilapidated",
+   "explanation": "শুদ্ধ বানান Dilapidated — জরাজীর্ণ, ভগ্নদশাগ্রস্ত।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 151",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-030",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Identify the correct spelling:",
+   "options": [
+    "Conspicuous",
+    "Conspecious",
+    "Conscpicious",
+    "Conspequous",
+    "Conspecuous"
+   ],
+   "answer": "Conspecious",
+   "explanation": "বইয়ের উত্তর-অক্ষর B ('Conspecious')। — সন্দেহ: শুদ্ধ বানান 'Conspicuous' (দৃষ্টিগোচর, সুস্পষ্ট) — অপশন A; বইয়ের উত্তর-অক্ষর ভুল। যাচাই করে A-তে চাপ দিন।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 151",
+   "confidence": "low"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-031",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Identify the correct spelling:",
+   "options": [
+    "Voolaptuous",
+    "Voleptious",
+    "Volaptuous",
+    "Voluptuous",
+    "Volaptuous (বইয়ে একই অপশন দুবার)"
+   ],
+   "answer": "Voluptuous",
+   "explanation": "শুদ্ধ বানান Voluptuous — ইন্দ্রিয়সুখপূর্ণ, বিলাসী।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 151",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-032",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "question": "Identify the correct spelling:",
+   "options": [
+    "Kindargarten",
+    "Kindergerten",
+    "Kindergarden",
+    "Kindergarten",
+    "None"
+   ],
+   "answer": "Kindergarten",
+   "explanation": "শুদ্ধ বানান Kindergarten (শিশুদের প্রাক-প্রাথমিক বিদ্যালয়; জার্মান শব্দ)।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 151",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-033",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ঘনবস্তু",
+   "question": "২.৫ মিটার বর্গাকার একটি খোলা চৌবাচ্চায় ২৮,৯০০ লিটার পানি ধরে। এর ভিতরে এলুমিনিয়ামের পাত লাগাতে প্রতি বর্গমিটারে ৫ টাকা হিসাবে মোট কত খরচ পড়বে?",
+   "options": [
+    "২২৯.৬০ টাকা",
+    "১২৯.২৯ টাকা",
+    "২২৭.৮০ টাকা",
+    "৬০০ টাকা",
+    "কোনোটিই নয়"
+   ],
+   "answer": "কোনোটিই নয়",
+   "explanation": "28,900 লিটার = 28.9 ঘনমিটার ⇒ গভীরতা = 28.9 ÷ (2.5)² = 4.624 মি। তলা + চার দেয়াল = 6.25 + 4 × 2.5 × 4.624 = 52.49 বর্গমিটার; খরচ = 52.49 × 5 = 262.45 টাকা — অপশনে নেই, তাই কোনোটিই নয়।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 151",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-034",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "পিথাগোরাসের উপপাদ্য",
+   "question": "একটি মইয়ের এক প্রান্ত ভূমি থেকে ১৫ মিটার উঁচু ঘরের জানালা বরাবর পৌঁছায়। অপর প্রান্ত ঘর থেকে ৮ মিটার দূরে থাকলে মইয়ের দৈর্ঘ্য কত মিটার?",
+   "options": [
+    "১৭ মিটার",
+    "১৮ মিটার",
+    "১৯ মিটার",
+    "২০ মিটার",
+    "কোনোটিই নয়"
+   ],
+   "answer": "১৭ মিটার",
+   "explanation": "মইয়ের দৈর্ঘ্য = √(15² + 8²) = √(225 + 64) = √289 = 17 মিটার।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 152",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-035",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "দ্বিঘাত সমীকরণ ও রাশি",
+   "question": "4a² + 11a + 6 = 0 হলে a = ?",
+   "options": [
+    "−2",
+    "−0.75",
+    "2",
+    "A ও B উভয়ই",
+    "কোনোটিই নয়"
+   ],
+   "answer": "A ও B উভয়ই",
+   "explanation": "4a² + 8a + 3a + 6 = 0 ⇒ (a + 2)(4a + 3) = 0 ⇒ a = −2 বা a = −3/4 = −0.75।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 152",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-036",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ল.সা.গু ও গ.সা.গু",
+   "question": "পাঁচটি ঘণ্টা একত্রে বেজে পরে যথাক্রমে ৩, ৫, ৭, ৮ এবং ১০ সেকেন্ড অন্তর অন্তর বাজতে লাগল। কতক্ষণ পর ঘণ্টাগুলো আবার একত্রে বাজবে?",
+   "options": [
+    "১০ মিনিট",
+    "১৪ মিনিট",
+    "১৮ মিনিট",
+    "২৩ মিনিট",
+    "কোনোটিই নয়"
+   ],
+   "answer": "১৪ মিনিট",
+   "explanation": "3, 5, 7, 8, 10-এর ল.সা.গু = 2 × 5 × 3 × 7 × 4 = 840 সেকেন্ড = 14 মিনিট।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 152",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-037",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লাভ-ক্ষতি",
+   "question": "টাকায় ১২টি লেবু বিক্রি করায় ৪% ক্ষতি হয়। ৪৪% লাভ করতে হলে টাকায় কয়টি লেবু বিক্রি করতে হবে?",
+   "options": [
+    "৮",
+    "৯",
+    "১০",
+    "১১",
+    "কোনোটিই নয়"
+   ],
+   "answer": "৮",
+   "explanation": "৪% ক্ষতিতে ১২টির বিক্রয়মূল্য ১ টাকা ⇒ ক্রয়মূল্য 100/96 = 25/24 টাকা। ৪৪% লাভে বিক্রয়মূল্য = 25/24 × 1.44 = 1.5 টাকা — অর্থাৎ ১.৫ টাকায় ১২টি, ১ টাকায় ৮টি।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 152",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-038",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সুদকষা",
+   "question": "শতকরা বার্ষিক ৬ টাকা হার সুদে ৯৫০ টাকার ৮ বছরে যত সুদ হয়, বার্ষিক ৭.৫% হার সুদে কত টাকার ১৯ বছরে তত সুদ হবে?",
+   "options": [
+    "২৮০ টাকা",
+    "৩২০ টাকা",
+    "৩৮০ টাকা",
+    "৪৯০ টাকা",
+    "কোনোটিই নয়"
+   ],
+   "answer": "৩২০ টাকা",
+   "explanation": "সুদ = 950 × 8 × 6/100 = 456 টাকা। P × 19 × 7.5/100 = 456 ⇒ P = 320 টাকা।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 152",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-039",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বীজগাণিতিক সূত্রাবলি",
+   "question": "a + b = 9m এবং ab = 18m² হলে, a − b = ?",
+   "options": [
+    "3m",
+    "−3m",
+    "6m",
+    "8m",
+    "A এবং B উভয়ই"
+   ],
+   "answer": "A এবং B উভয়ই",
+   "explanation": "(a − b)² = (a + b)² − 4ab = 81m² − 72m² = 9m² ⇒ a − b = ±3m — তাই A ও B উভয়ই।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 152",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-040",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "একটি স্কুলে মোট ৫৪০ জন ছাত্রের মধ্যে কোন এক বুধবারে ২৭ জন অনুপস্থিত ছিল। ঐদিন শতকরা কত জন ছাত্র উপস্থিত ছিল?",
+   "options": [
+    "৯৫%",
+    "৫%",
+    "৯৩.৯২%",
+    "৫০%",
+    "কোনোটিই নয়"
+   ],
+   "answer": "৯৫%",
+   "explanation": "উপস্থিত = 540 − 27 = 513; শতকরা = 513/540 × 100 = 95%।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 152",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-041",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "আজাদ সাহেবের মাসিক বেতন ১৫,০০০ টাকা। এক বছর পর তার বেতন ৭% বৃদ্ধি পেল। বর্তমানে আজাদ সাহেবের মাসিক বেতন কত?",
+   "options": [
+    "১৬,০৭৫ টাকা",
+    "১৬,০৫০ টাকা",
+    "১৬,০০০ টাকা",
+    "১৭,০০০ টাকা",
+    "কোনোটিই নয়"
+   ],
+   "answer": "১৬,০৫০ টাকা",
+   "explanation": "15,000 + 15,000 × 7/100 = 15,000 + 1,050 = 16,050 টাকা।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 153",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-042",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "একটি তেল কোম্পানি তাদের তেলের দাম ২৫% বৃদ্ধি করল। তেলের ব্যবহার শতকরা কত কমালে তেল বাবদ খরচের কোনো পরিবর্তন হবে না?",
+   "options": [
+    "১৫%",
+    "২৫%",
+    "২০%",
+    "১০%",
+    "কোনোটিই নয়"
+   ],
+   "answer": "২০%",
+   "explanation": "দাম 100 থেকে 125 হলে ব্যবহার কমাতে হবে 25/125 × 100 = 20%।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 153",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-043",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "একজন টেলিভিশন বিক্রেতাকে বিক্রয়মূল্যের উপর ১২% হারে কর দিতে হয়। বিক্রয়মূল্য ১৯,৪০০ টাকা, তার জন্য কত টাকা কর দিতে হবে?",
+   "options": [
+    "১৬৭৫ টাকা",
+    "২৩২৮ টাকা",
+    "২৬০০ টাকা",
+    "২৭০০ টাকা",
+    "কোনোটিই নয়"
+   ],
+   "answer": "২৩২৮ টাকা",
+   "explanation": "কর = 19,400 × 12/100 = 2,328 টাকা।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 153",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-044",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "আখের নমুনায় ১২.৫% চিনি রয়েছে। ৫০ কেজি চিনি উৎপাদনের জন্য কত কেজি আখ প্রয়োজন?",
+   "options": [
+    "৫০০ কেজি",
+    "২৫০ কেজি",
+    "৪০০ কেজি",
+    "৬০০ কেজি",
+    "কোনোটিই নয়"
+   ],
+   "answer": "৪০০ কেজি",
+   "explanation": "12.5 কেজি চিনিতে আখ লাগে 100 কেজি ⇒ 50 কেজিতে 50 × 100/12.5 = 400 কেজি।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 153",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-045",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লাভ-ক্ষতি",
+   "question": "একটি পুতুল ২৫% লাভে ৩৭৫ টাকায় বিক্রয় করা হলো। পুতুলটির ক্রয়মূল্য কত ছিল?",
+   "options": [
+    "২৭৫ টাকা",
+    "৩০০ টাকা",
+    "২৬০ টাকা",
+    "২৯০ টাকা",
+    "কোনোটিই নয়"
+   ],
+   "answer": "৩০০ টাকা",
+   "explanation": "ক্রয়মূল্য = 375 × 100/125 = 300 টাকা।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 153",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-046",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সুদকষা",
+   "question": "আবু ব্যাংকে ৯০০০ টাকা রেখে ২ বছরে ১৮০০ টাকা মুনাফা পেল। বার্ষিক সুদের হার কত ছিল?",
+   "options": [
+    "১৫%",
+    "২৫%",
+    "২০%",
+    "১০%",
+    "কোনোটিই নয়"
+   ],
+   "answer": "১০%",
+   "explanation": "হার = 1800 × 100/(9000 × 2) = 10%।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 153",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-047",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সমীকরণ",
+   "question": "রহিমের আয়ের দ্বিগুণের সাথে ১১০ টাকা যোগ করলে মোট ৭০০০ টাকা হয়। রহিমের আয় কত?",
+   "options": [
+    "৩২৭৫ টাকা",
+    "৩৪৪৫ টাকা",
+    "৩২৬০ টাকা",
+    "৪২৭০ টাকা",
+    "কোনোটিই নয়"
+   ],
+   "answer": "৩৪৪৫ টাকা",
+   "explanation": "2x + 110 = 7000 ⇒ 2x = 6890 ⇒ x = 3445 টাকা।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 153",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-048",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সুদকষা",
+   "question": "আরিফ বার্ষিক ৬.৫% হার সুদে ৯০০০ টাকা ব্যাংকে জমা রাখল। সুদের হার বেড়ে ১২% হলে আরিফ বছরে সুদ হিসেবে কত টাকা বেশি পাবে?",
+   "options": [
+    "৫৮৫ টাকা",
+    "৪৯৫ টাকা",
+    "৫০০ টাকা",
+    "১৮০০ টাকা",
+    "কোনোটিই নয়"
+   ],
+   "answer": "৪৯৫ টাকা",
+   "explanation": "আগে সুদ 9000 × 6.5% = 585, এখন 9000 × 12% = 1080; বেশি পাবে 1080 − 585 = 495 টাকা।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 154",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-049",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ঘনবস্তু",
+   "question": "একটি বালতির ভেতরের আয়তন ১.৫ লিটার হলে ৪৫০ লিটারে কত বালতি পানি হবে?",
+   "options": [
+    "৩০০ বালতি",
+    "৪৫০ বালতি",
+    "৫০০ বালতি",
+    "৬৭৫ বালতি",
+    "কোনোটিই নয়"
+   ],
+   "answer": "৩০০ বালতি",
+   "explanation": "বালতির সংখ্যা = 450 ÷ 1.5 = 300।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 154",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-050",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "চা পাতার উপর কর ১০% কমালে ২৫০০ টাকায় পূর্বাপেক্ষা ৫০ কেজি চা পাতার কর বেশি দেয়া যায়। চা পাতার কর কত টাকা কমেছে?",
+   "options": [
+    "১৮৫ টাকা",
+    "২৫০ টাকা",
+    "১৫০ টাকা",
+    "১০০ টাকা",
+    "কোনোটিই নয়"
+   ],
+   "answer": "২৫০ টাকা",
+   "explanation": "বইয়ের হিসাব: ১০০ টাকায় কমে ১০ টাকা ⇒ ২৫০০ টাকায় কমে ২৫০ টাকা। — সন্দেহ: প্রশ্নের ভাষা অস্পষ্ট — বইয়ের হিসাবে '৫০ কেজি' তথ্যটি ব্যবহারই হয়নি। প্রতি কেজিতে কত কমেছে জানতে চাইলে উত্তর ভিন্ন হতো। যাচাই করুন।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 154",
+   "confidence": "low"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-051",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "হেলালের মাসিক আয় ৪,২০০ টাকা এবং ব্যয় ২,৯৪০ টাকা। তার মাসিক ব্যয় মাসিক আয়ের শতকরা কত টাকা?",
+   "options": [
+    "৭৫%",
+    "৬৫%",
+    "৮০%",
+    "৭০%",
+    "কোনোটিই নয়"
+   ],
+   "answer": "৭০%",
+   "explanation": "2940/4200 × 100 = 70%।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 154",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-052",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "শতকরা",
+   "question": "কলার দাম ১৬.৬৭% কমে যাওয়ায় ৭৫ টাকায় আগের চেয়ে ৫টি কলা বেশি পাওয়া যায়। প্রতি ডজন কলার বর্তমান দাম কত?",
+   "options": [
+    "৪৫ টাকা",
+    "৫০ টাকা",
+    "৩০ টাকা",
+    "৬০ টাকা",
+    "কোনোটিই নয়"
+   ],
+   "answer": "৩০ টাকা",
+   "explanation": "দাম কমায় ৭৫ টাকায় সাশ্রয় 75 × 16.67% = 12.5 টাকা — এতে ৫টি বেশি কলা ⇒ বর্তমানে ৫টির দাম 12.5 টাকা ⇒ ১২টির দাম 12.5 × 12/5 = 30 টাকা।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 154",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-053",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "ভূপ্রকৃতি ও নদনদী",
+   "question": "নিচের কোন নদীটিতে জোয়ার ভাঁটা হয় না?",
+   "options": [
+    "পদ্মা",
+    "কর্ণফুলী",
+    "নাফ",
+    "গোমতী",
+    "কোনোটিই নয়"
+   ],
+   "answer": "গোমতী",
+   "explanation": "গোমতী কুমিল্লার নদী — আকস্মিক বন্যা এর বৈশিষ্ট্য, একে 'কুমিল্লার দুঃখ' বলে; এ নদীতে জোয়ার-ভাঁটা হয় না। কর্ণফুলী দেশের সবচেয়ে খরস্রোতা নদী; নাফ নদী মিয়ানমারের আরাকান ও বাংলাদেশের কক্সবাজারকে পৃথক করেছে।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 154",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-054",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সীমানা ও ভৌগোলিক অবস্থান",
+   "question": "নিচের কোন জেলাটির সাথে মিয়ানমারের সীমান্ত আছে?",
+   "options": [
+    "কুমিল্লা",
+    "চট্টগ্রাম",
+    "বান্দরবান",
+    "ফেনী",
+    "কোনোটিই নয়"
+   ],
+   "answer": "বান্দরবান",
+   "explanation": "মিয়ানমারের সাথে সীমান্ত তিন জেলার: রাঙামাটি, বান্দরবান, কক্সবাজার। সীমান্ত দৈর্ঘ্য: ভারত ৩৭১৫ কিমি, মিয়ানমার ২৮০ কিমি (মাধ্যমিক ভূগোল); ভারতের সাথে সীমান্ত ৩০ জেলার, মোট সীমান্তবর্তী জেলা ৩২টি।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 154",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-055",
+   "subject": "সাধারণ বিজ্ঞান",
+   "topic": "রসায়ন",
+   "question": "বাংলাদেশে প্রাপ্ত প্রাকৃতিক গ্যাসের প্রধান উপাদান কোনটি?",
+   "options": [
+    "মিথেন",
+    "ইথেন",
+    "ইউরিয়া",
+    "অক্সিজেন",
+    "কোনোটিই নয়"
+   ],
+   "answer": "মিথেন",
+   "explanation": "প্রাকৃতিক গ্যাসের প্রধান উপাদান মিথেন (প্রায় ৮০%); এছাড়া ইথেন, প্রোপেন, বিউটেন থাকে। বাংলাদেশের গ্যাসে মিথেন প্রায় ৯৫–৯৯% (বইয়ে ৯৯.৯৯%)।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 155",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-056",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "মুক্তিযুদ্ধ",
+   "question": "বাংলাদেশকে স্বাধীন রাষ্ট্র হিসাবে প্রথম স্বীকৃতি দান করে কোন দেশ?",
+   "options": [
+    "ভারত",
+    "ভুটান",
+    "নেপাল",
+    "রাশিয়া",
+    "কোনোটিই নয়"
+   ],
+   "answer": "ভুটান",
+   "explanation": "ভুটান ও ভারত একই দিনে — ৬ ডিসেম্বর ১৯৭১ — স্বীকৃতি দেয়; ভুটানের স্বীকৃতি কিছু সময় আগে আসে বলে ভুটানকেই প্রথম স্বীকৃতিদাতা ধরা হয়।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 155",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-057",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "খেলাধুলা",
+   "question": "বিশ্বকাপ ক্রিকেট ২০১১-এর মাস্কটের নাম কী?",
+   "options": [
+    "গুগলি",
+    "স্টাম্পি",
+    "দুসরা",
+    "উইক",
+    "কোনোটিই নয়"
+   ],
+   "answer": "স্টাম্পি",
+   "explanation": "২০১১ বিশ্বকাপ ক্রিকেটের (বাংলাদেশ-ভারত-শ্রীলঙ্কা) মাস্কট হাতির ছানা 'স্টাম্পি'। (বইয়ে উত্তর-অক্ষর ছাপা হয়নি; আপডেট: ২০২৩ সালে ভারতে ১৩তম আসরে ১০ দল, চ্যাম্পিয়ন অস্ট্রেলিয়া।)",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 155",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-058",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "সাম্প্রতিক বিষয়াবলি",
+   "question": "সম্প্রতি কোন দেশ ইউরো মুদ্রা চালু করে?",
+   "options": [
+    "ইংল্যান্ড",
+    "নরওয়ে",
+    "এস্তোনিয়া",
+    "লিবিয়া",
+    "কোনোটিই নয়"
+   ],
+   "answer": "এস্তোনিয়া",
+   "explanation": "পরীক্ষার সময় (২০১১) সর্বশেষ ইউরো গ্রহণকারী দেশ এস্তোনিয়া (১ জানুয়ারি ২০১১)। ইউরো ১ জানুয়ারি ১৯৯৯ আর্থিক বাজারে, ১ জানুয়ারি ২০০২ নোট-মুদ্রা হিসেবে চালু; জনক রবার্ট মুন্ডেল। বইয়ের আপডেট: এখন ২০টি দেশে ইউরো, সর্বশেষ ক্রোয়েশিয়া (১ জানুয়ারি ২০২৩)। — সন্দেহ: বই উত্তর দিয়েছে 'ক্রোয়েশিয়া' (অপশনে নেই); পরীক্ষার তারিখ অনুযায়ী C। সময়নির্ভর — প্রয়োজনে বদলান।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 155",
+   "confidence": "low"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-059",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "আন্তর্জাতিক সংগঠন",
+   "question": "২০১১ সালের সার্ক শীর্ষ সম্মেলন কোন দেশে অনুষ্ঠিত হবে?",
+   "options": [
+    "ভারত",
+    "নেপাল",
+    "বাংলাদেশ",
+    "মালদ্বীপ",
+    "কোনোটিই নয়"
+   ],
+   "answer": "মালদ্বীপ",
+   "explanation": "১৭তম সার্ক শীর্ষ সম্মেলন মালদ্বীপের আদ্দু সিটিতে, ১০–১১ নভেম্বর ২০১১। ১৮তম সম্মেলন নেপালের কাঠমান্ডুতে, ২৬–২৭ নভেম্বর ২০১৪।",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 155",
+   "confidence": "high"
+  },
+  {
+   "id": "pb18_bgfcl_am_2011-060",
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "topic": "সাম্প্রতিক বিষয়াবলি",
+   "question": "সম্প্রতি ভূমিকম্পের ফলে জাপানের কোন পারমাণবিক কেন্দ্র থেকে তেজস্ক্রিয়তা ছড়িয়ে পড়েছে?",
+   "options": [
+    "সেন্দাই",
+    "তিয়ানজিং",
+    "সুনিক",
+    "ফুকুশিমা",
+    "কোনোটিই নয়"
+   ],
+   "answer": "ফুকুশিমা",
+   "explanation": "১১ মার্চ ২০১১ জাপানের তোহোকু ভূমিকম্প ও সুনামিতে ফুকুশিমা দাইইচি পারমাণবিক বিদ্যুৎকেন্দ্র থেকে তেজস্ক্রিয়তা ছড়ায় — চেরনোবিলের পর সবচেয়ে বড় পারমাণবিক দুর্ঘটনা। (বইয়ে উত্তর-অক্ষর ছাপা হয়নি।)",
+   "source": "পেট্রোবাংলা: বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (সাধারণ) ২০১১",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 155",
+   "confidence": "high"
+  }
+ ]
+}
