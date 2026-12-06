@@ -19,6 +19,8 @@ Run with the ingest venv:  .venv-ingest/bin/python scripts/ingest/gemini_extract
   same --first/--last for a pack or the numbers shift), low items get "সন্দেহ: … —" at the start of explanation.
 - --exam-map FILE (with --source map): {"exams":[{"pages":[225,233],"source":"পেট্রোবাংলা: …"}]} — each question's
   source comes from the book page Gemini reads off the page (field book_page); unreadable → the previous question's.
+  --source heading: each exam's title box → a short exam name (format like --heading-example), carried forward to
+  the following pages until the next title box (books where exams follow one another, e.g. Eminent BCIC).
   An entry with "skip": true (already transcribed exams) drops its questions; so does an unmapped page before any hit.
 - Unless --no-log: low items → content/REVIEW.md, one summary row → content/INGEST_LOG.md.
 Afterwards ALWAYS: scripts/validate.py --fix-nfc <out> && scripts/dedupe.py, and spot-check against the page images.
@@ -99,6 +101,7 @@ def schema_models():
         page: int = Field(description="PDF page number printed in the image label, e.g. 'PDF page 12'")
         number: str = Field(description="question number as printed, '' if none")
         book_page: str = Field(description="the book's own page number printed on this page/half (header or footer), '' if not visible")
+        exam_heading: str = Field(description="short Bangla exam name from an exam title box printed ABOVE this question on these pages, '' if none")
         exam_tag: str = Field(description="exam name printed next to this question (e.g. '৪৪তম বিসিএস', 'ঢা.বি. ২০১৯'), '' if none")
         question: str
         options: list[str] = Field(description="option texts in printed order, WITHOUT the letter labels")
@@ -144,7 +147,7 @@ def system_prompt(a):
     return f"""You transcribe multiple-choice questions (MCQs) from scanned Bangladeshi job-exam question banks into JSON
 for a study app. Accuracy matters more than anything: the user studies from what you write.
 
-Source book: {a.book}. Exam: {a.source if a.source not in ('auto', 'map') else '(printed in the page headings / next to each question)'}.
+Source book: {a.book}. Exam: {a.source if a.source not in ('auto', 'map', 'heading') else '(printed in the page headings / next to each question)'}.
 Every image is labelled with its PDF page number; put that number in `page`.
 
 TRANSCRIPTION RULES
@@ -167,6 +170,9 @@ TRANSCRIPTION RULES
   you are unsure of.
 - `subject`: exactly one of the 10 names in the schema. `topic`: reuse one of the existing topics below whenever one
   fits (same spelling); create a new short topic only if none fits.
+- `exam_heading`: when an exam's title box (organisation, post, exam date) is printed on these pages ABOVE the question,
+  write a short Bangla exam name for every question under it: organisation short name + post + year, e.g.
+  "{a.heading_example}". Questions with no title box above them on these pages: ''.
 - `book_page`: the book's own page number printed on that page or half (usually in a corner of the header/footer).
 - `exam_tag`: an exam name printed beside an individual question (e.g. [৪৪তম বিসিএস], [জবি ক ২০১৮]), else ''.
 
@@ -422,7 +428,12 @@ def postprocess(a, raw):
         counters[sid] = counters.get(sid, 0) + 1
         qid = f"{a.id_prefix}-{sid}-{counters[sid]:03d}"
         tag = q.get("exam_tag", "").strip()
-        if a.source == "map":
+        if a.source == "heading":
+            h = (q.get("exam_heading") or "").strip()
+            if h:
+                a.last_heading = h
+            source, bcs = getattr(a, "last_heading", None) or a.book, a.bcs
+        elif a.source == "map":
             source, bcs = map_source(a, q), a.bcs
             if source is None:
                 skipped.append({"page": q.get("page"), "number": q.get("number", ""), "reason": "exam-map: বাদ দেওয়া পরীক্ষা / অজানা পৃষ্ঠা"})
@@ -509,6 +520,8 @@ def main():
     ap.add_argument("--max-px", type=int, default=3000)
     ap.add_argument("--list-models", action="store_true")
     ap.add_argument("--no-log", action="store_true", help="don't touch content/REVIEW.md or content/INGEST_LOG.md")
+    ap.add_argument("--heading-example", default="বিসিআইসি সহকারী ব্যবস্থাপক (প্রশাসন) ২০২২",
+                    help="--source heading: example of the short exam name Gemini writes from each exam's title box")
     ap.add_argument("--exam-map", help='JSON {"exams":[{"pages":[first,last],"source":"…"}]} (book pages), use with --source map')
     a = ap.parse_args()
     a.exam_map = json.loads(pathlib.Path(a.exam_map).read_text(encoding="utf-8"))["exams"] if a.exam_map else []
