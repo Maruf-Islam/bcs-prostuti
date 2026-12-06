@@ -4,6 +4,8 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+
+## v1.23 — ২০২৬-১২-০৭
 - Community library is live: notes you import, quotes you add and MCQs you import from JSON are shared with everyone; the same one is never stored twice (Settings → Updates & Sync to turn off).
 
 ## v1.22 — ২০২৬-১২-০৭
