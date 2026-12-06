@@ -17,7 +17,7 @@ import kotlinx.coroutines.withContext
 import java.time.Instant
 
 /**
- * Notes and quotes everyone adds, shared through the community library (CommunityClient):
+ * Notes, quotes and imported MCQs everyone adds, shared through the community library (CommunityClient):
  *  - add a note/quote → it's uploaded right away (setting "shareMine", per-note "keep private"); offline → next sync;
  *  - the same note (same content fingerprint) or quote (same words) is stored once: a second upload is refused by the
  *    server (409) and the app says "already shared"; a local duplicate is refused before anything is sent;
@@ -30,6 +30,8 @@ class Community(
     private val settings: SettingsRepository,
     private val notes: NoteStore,
     private val quotes: QuoteStore,
+    private val content: com.maruf.bcsprostuti.data.ContentDao,
+    private val importer: com.maruf.bcsprostuti.content.ContentImporter,
 ) {
     private val lock = Mutex()
 
@@ -101,6 +103,67 @@ class Community(
         }
     }
 
+    // ---------------- imported MCQs ----------------
+
+    private suspend fun sentQuestions(): MutableSet<String> =
+        kv.get(KEY_Q_SENT)?.value?.split("\n")?.filter { it.isNotEmpty() }?.toHashSet() ?: HashSet()
+
+    private suspend fun saveSent(ids: Set<String>) = kv.put(KvEntry(KEY_Q_SENT, ids.joinToString("\n")))
+
+    /**
+     * Upload the MCQs imported on this phone (ids "imp-…") that weren't sent yet. The library keeps one copy per
+     * question + option set; returns (new, already there) or null when nothing was pending / sharing is off.
+     */
+    private suspend fun uploadQuestions(c: CommunityClient): Pair<Int, Int>? {
+        if (!settings.current().shareMine) return null
+        val sent = sentQuestions()
+        val pending = content.importedQuestions().filter { it.id !in sent && it.options.size in 2..6 && it.answer.isNotBlank() }
+        if (pending.isEmpty()) return null
+        val rows = pending.map {
+            RemoteQuestion(
+                CommunityKeys.questionKey(it.question, it.options), it.subject, it.topic, it.question, it.options, it.answer,
+                it.explanation, it.source, it.bcs, it.confidence,
+            )
+        }
+        val fresh = c.addQuestions(rows)
+        saveSent(sent + pending.map { it.id })
+        return fresh.size to (rows.map { it.key }.toSet().size - fresh.size)
+    }
+
+    /** After an import on the Exams tab: share the new questions now. A line for the import message, or null. */
+    suspend fun shareQuestions(): String? = withContext(Dispatchers.IO) {
+        val c = client()
+        if (!c.configured) return@withContext null
+        runCatching { uploadQuestions(c) }.fold(
+            { r -> r?.let { (new, dup) -> "Shared with everyone: $new new" + if (dup > 0) " · $dup were already shared by someone (not stored twice)" else "" } },
+            { "Saved here; will be shared at the next sync (${it.message?.take(60)})" },
+        )
+    }
+
+    /** MCQs others imported since the last sync → the bank (a question already here only gets its exam added). */
+    private suspend fun downloadQuestions(c: CommunityClient): Int {
+        // a few minutes of overlap: rows committed late with an earlier timestamp aren't missed (re-import is idempotent)
+        val since = kv.get(KEY_Q_AT)?.value?.let { runCatching { Instant.parse(it).minusSeconds(600).toString() }.getOrNull() }
+        val rows = c.questionsSince(since)
+        if (rows.isEmpty()) return 0
+        val items = rows.filter { it.options.size >= 2 && it.answer in it.options }.map {
+            com.maruf.bcsprostuti.data.Question(
+                id = com.maruf.bcsprostuti.content.SimpleQuestions.idFor(it.question), subject = it.subject, topic = it.topic,
+                question = it.question, options = it.options, answer = it.answer, explanation = it.explanation, source = it.source,
+                bcs = it.bcs, answerSource = "Shared by a BCS Prostuti user", confidence = if (it.confidence == "low") "low" else "high",
+            )
+        }
+        val r = importer.importQuestions("community", items)
+        // downloaded ones are not "mine to upload"
+        saveSent(sentQuestions() + items.map { it.id })
+        rows.mapNotNull { r -> r.created_at?.let(::instant) }.maxOrNull()?.let { kv.put(KvEntry(KEY_Q_AT, it.toString())) }
+        return r.questions
+    }
+
+    /** PostgREST timestamps: "2026-12-07T01:30:12.123456+00:00". */
+    private fun instant(s: String): Instant? = runCatching { java.time.OffsetDateTime.parse(s.replace(' ', 'T')).toInstant() }
+        .recoverCatching { Instant.parse(s) }.getOrNull()
+
     data class SyncResult(val ok: Boolean, val summary: String)
 
     /** Upload what's pending, then download what others added. Safe to call often. */
@@ -118,6 +181,8 @@ class Community(
                         if (shareQuote(q).shared) up++
                     }
                 }
+                val upQ = uploadQuestions(c)?.first ?: 0
+                val newQ = downloadQuestions(c)
                 // download: notes whose fingerprint isn't here (mine, bundled or earlier downloads, hidden included)
                 val known = notes.withKeys().flatMap { listOfNotNull(it.key, it.shareKey) }.toHashSet()
                 var newNotes = 0
@@ -133,7 +198,8 @@ class Community(
                 val parts = listOfNotNull(
                     if (newNotes > 0) "$newNotes new notes" else null,
                     if (newQuotes > 0) "$newQuotes new quotes" else null,
-                    if (up > 0) "$up of yours shared" else null,
+                    if (newQ > 0) "$newQ new questions" else null,
+                    if (up + upQ > 0) "${up + upQ} of yours shared" else null,
                 )
                 SyncResult(true, if (parts.isEmpty()) "Community: up to date" else "Community: " + parts.joinToString(", "))
             }.getOrElse { SyncResult(false, "Community sync failed: ${it.message ?: it.javaClass.simpleName}") }
@@ -147,5 +213,7 @@ class Community(
 
     companion object {
         const val KEY_LAST = "community.lastAt"
+        const val KEY_Q_SENT = "community.questions.sent"
+        const val KEY_Q_AT = "community.questions.at"
     }
 }

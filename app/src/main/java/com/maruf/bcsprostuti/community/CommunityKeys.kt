@@ -20,6 +20,16 @@ object CommunityKeys {
 
     fun quoteKey(text: String): String = Normalizer.normalize(text, Normalizer.Form.NFC).lowercase().replace(QUOTE_JUNK, "")
 
+    /**
+     * An imported MCQ = SHA-256 of its question text + its option set, each without case/spaces/punctuation/<u> tags
+     * (Srs.normKey), options sorted — so the same MCQ with options in another order is still one question, while two
+     * different MCQs with the same stem ("Which one is correct?") stay apart.
+     */
+    fun questionKey(question: String, options: List<String>): String {
+        val n = com.maruf.bcsprostuti.mistakes.Srs::normKey
+        return sha256((listOf(n(question)) + options.map(n).sorted()).joinToString("\u0001").toByteArray(Charsets.UTF_8))
+    }
+
     /** Local ids of things that came from the community library. */
     fun noteId(sha: String) = "c-" + sha.take(12)
     fun quoteId(norm: String) = "cq-" + sha256(norm.toByteArray(Charsets.UTF_8)).take(12)

@@ -281,7 +281,7 @@ Phase 4 adds the 24 hourly MCQs (quiet hours `quietStart`–`quietEnd`, already 
   `${applicationId}.files`, `REQUEST_INSTALL_PACKAGES`) or "Release page". APKs must keep the same signing key.
 - Manifest permissions: INTERNET, ACCESS_NETWORK_STATE, REQUEST_INSTALL_PACKAGES; FileProvider paths `res/xml/file_paths.xml`.
 
-## Community library (v1.22, `community/`) — notes + quotes everyone adds
+## Community library (v1.22, `community/`) — notes, quotes and imported MCQs everyone adds
 - Backend: a free **Supabase** project; `config.json → community {url, key}` (project URL + public anon/publishable key;
   empty = feature hidden/off). One-time setup: `scripts/community/supabase.sql` in the SQL editor. Tables `notes(sha PK, title,
   subject, html, size, created_at)` and `quotes(norm PK, text, meaning, author, topic, created_at)`, row-level security:
@@ -293,7 +293,13 @@ Phase 4 adds the 24 hourly MCQs (quiet hours `quietStart`–`quietEnd`, already 
   exists"; in the library → theirs is added here instead), `shareQuote(q)`, `syncNow()` = upload pending (user notes
   without shareKey, quotes not `shared`) + download missing notes (`putCommunity`, source "community") and quotes
   (`mergeCommunity`, origin "community"; deleted ones remembered in kv `quotes.dismissed`). kv `community.lastAt`.
-- When: right after adding, on opening Notes / Quotes, Settings → "Sync Content Now", `SyncWorker` (daily) and
+- **Imported MCQs** (table `questions`, `scripts/community/supabase_questions.sql`, also appended to supabase.sql):
+  key = `CommunityKeys.questionKey` (SHA-256 of Srs.normKey(question) + sorted normKey(options)); upload = questions with
+  id `imp-…` not in kv `community.questions.sent`, bulk POST `on_conflict=key` + `resolution=ignore-duplicates` (the
+  same MCQ from two people is stored once; the import message says how many were already shared). Download = rows with
+  `created_at >= kv community.questions.at − 10 min` → `ContentImporter.importQuestions` (same rules as an own file:
+  a question already in the bank only gets its exam added to `source`); downloaded ids are marked sent.
+- When: right after adding (Exams → Import questions also shares), on opening Notes / Quotes, Settings → "Sync Content Now", `SyncWorker` (daily) and
   `CommunityWorker` (every 6 h, any network, if autoSync). Settings switch "Share notes & quotes I add" = `shareMine`.
 
 ## Settings (`settings/Knobs.kt`)
@@ -325,7 +331,7 @@ Defaults = `config.json → settings`; the user's in-app changes are stored as *
 | features | {mock, flashcards, currentAffairs, studyTimer, weeklyReport, restDay, writtenNotebook: false} | flags (unbuilt ones are hidden) |
 | bedtimeRecall / bedtimeTime | true / "22:30" | 3-minute bedtime recall notification |
 | autoSync | true | daily background content sync + update check (unmetered); community sync every 6 h |
-| shareMine | true | upload the notes and quotes I add to the community library |
+| shareMine | true | upload the notes, quotes and imported MCQs I add to the community library |
 
 ## Database (Room, `bcs.db`, version 3) — exact schemas
 CONTENT tables (upserted from content/, may be overwritten):

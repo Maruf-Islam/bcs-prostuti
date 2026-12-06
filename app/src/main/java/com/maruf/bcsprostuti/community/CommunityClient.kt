@@ -25,6 +25,16 @@ private data class NewQuote(val norm: String, val text: String, val meaning: Str
 @Serializable
 private data class NoteHtmlRow(val html: String = "")
 
+@Serializable
+data class RemoteQuestion(
+    val key: String = "", val subject: String = "", val topic: String = "", val question: String = "",
+    val options: List<String> = emptyList(), val answer: String = "", val explanation: String = "", val source: String = "",
+    val bcs: Int? = null, val confidence: String = "high", val created_at: String? = null,
+)
+
+@Serializable
+private data class KeyRow(val key: String = "")
+
 /**
  * The community library: a free Supabase project (config.json → community {url, key}) with two insert-only tables,
  * `notes` and `quotes` (scripts/community/supabase.sql). Talks to its REST API (PostgREST) with the public key only;
@@ -87,6 +97,28 @@ class CommunityClient(private val url: String, private val key: String) {
     fun addQuote(q: RemoteQuote): Added = added(
         call("POST", "/quotes", json.encodeToString(NewQuote.serializer(), NewQuote(q.norm, q.text, q.meaning, q.author, q.topic)), "return=minimal"),
     ) { q.norm }
+
+    /**
+     * Upload many MCQs at once; ones the library already has are skipped by the server (ON CONFLICT DO NOTHING).
+     * Returns the keys that were new.
+     */
+    fun addQuestions(items: List<RemoteQuestion>): Set<String> {
+        val out = HashSet<String>()
+        for (chunk in items.chunked(200)) {
+            val body = json.encodeToString(ListSerializer(RemoteQuestion.serializer()), chunk.map { it.copy(created_at = null) })
+                .replace(",\"created_at\":null", "")
+            val r = call("POST", "/questions?on_conflict=key&select=key", body, "resolution=ignore-duplicates,return=representation")
+            if (r.code !in 200..299) throw java.io.IOException("HTTP ${r.code} ${r.body.take(160)}")
+            out += json.decodeFromString(ListSerializer(KeyRow.serializer()), r.body).map { it.key }
+        }
+        return out
+    }
+
+    /** MCQs added since [since] (ISO time, null = all), oldest first. */
+    fun questionsSince(since: String?): List<RemoteQuestion> = paged { from ->
+        "/questions?select=key,subject,topic,question,options,answer,explanation,source,bcs,confidence,created_at" +
+            (since?.let { "&created_at=gte.${enc(it)}" } ?: "") + "&order=created_at.asc,key.asc&limit=$PAGE&offset=$from"
+    }.flatMap { json.decodeFromString(ListSerializer(RemoteQuestion.serializer()), it) }
 
     /** Metadata of every shared note (small rows; pages of 1000). */
     fun notes(): List<RemoteNote> = paged { from ->

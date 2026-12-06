@@ -4,7 +4,7 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
-- Community library is live: notes you import and quotes you add are shared with everyone (Settings → Updates & Sync to turn off).
+- Community library is live: notes you import, quotes you add and MCQs you import from JSON are shared with everyone; the same one is never stored twice (Settings → Updates & Sync to turn off).
 
 ## v1.22 — ২০২৬-১২-০৭
 - New vocabulary: all 833 Word Smart I words with Bangla meanings, synonyms, antonyms, Word Smart notes, examples and dictionary lines (tap a word for everything).

@@ -83,10 +83,11 @@ The app can update itself and its shared content from a **public** GitHub repo (
 3. On any phone: Settings → Updates & Sync → "Sync Content Now" / "Download & Update". Each user's mistakes, entries,
    progress, note answers and settings stay on their phone.
 
-## Community library: notes + quotes everyone adds (English)
+## Community library: notes, quotes and imported MCQs everyone adds (English)
 Uploads need a small free database (GitHub can't take uploads without a secret token inside the app):
 1. Sign in at https://supabase.com (GitHub login works) → New project (free plan, any region near Bangladesh, e.g. Singapore).
-2. SQL Editor → New query → paste `scripts/community/supabase.sql` → Run.
+2. SQL Editor → New query → paste `scripts/community/supabase.sql` → Run (projects set up before the MCQ table also run
+   `scripts/community/supabase_questions.sql`).
 3. Project Settings → API Keys → copy the **Project URL** and the **publishable** (or legacy `anon`) key — both are public
    by design; the SQL only allows reading and adding rows.
 4. Put them in `content/config.json` → `"community": {"url": "https://<ref>.supabase.co", "key": "<key>"}`, raise `"version"`,

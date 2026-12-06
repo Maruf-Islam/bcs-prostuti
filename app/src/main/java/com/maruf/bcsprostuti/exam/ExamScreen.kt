@@ -73,7 +73,8 @@ class ExamViewModel(private val c: AppContainer) : ViewModel() {
                     "$name: ${r.summary}" + if (r.problems.isNotEmpty()) "\n${r.problems.size} problems — " + r.problems.take(3).joinToString("; ") { it.substringAfter(": ") } else ""
                 }.getOrElse { "Import failed: ${it.message}" }
             }
-            importMessage.value = Bn.show(lines.joinToString("\n"))
+            val shared = c.community.shareQuestions()
+            importMessage.value = Bn.show((lines + listOfNotNull(shared)).joinToString("\n"))
             importing.value = false
         }
     }

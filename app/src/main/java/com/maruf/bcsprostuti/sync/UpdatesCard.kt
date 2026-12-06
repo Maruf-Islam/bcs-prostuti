@@ -95,7 +95,7 @@ fun UpdatesCard(c: AppContainer) {
         }
         Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(top = 4.dp)) {
             Column(Modifier.weight(1f)) {
-                Text("Share notes & quotes I add", style = MaterialTheme.typography.bodyLarge)
+                Text("Share notes, quotes & questions I add", style = MaterialTheme.typography.bodyLarge)
                 Text(
                     if (!c.community.configured) "Community library not set up yet (config.json → community)"
                     else "Everyone gets them; the same note or quote is never stored twice · last " +

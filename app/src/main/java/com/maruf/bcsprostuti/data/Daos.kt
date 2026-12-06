@@ -71,6 +71,9 @@ interface ContentDao {
 
     @Query("SELECT * FROM question WHERE id IN (:ids)") suspend fun questionsByIds(ids: List<String>): List<Question>
 
+    /** Questions the user imported from their own JSON files (SimpleQuestions ids). */
+    @Query("SELECT * FROM question WHERE id LIKE 'imp-%'") suspend fun importedQuestions(): List<Question>
+
     /** Bank search: the term anywhere in question / options / explanation (LIKE; case-insensitive for Latin). */
     @Query(
         "SELECT * FROM question WHERE question LIKE '%' || :q || '%' OR options LIKE '%' || :q || '%' " +

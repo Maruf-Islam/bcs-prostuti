@@ -33,4 +33,14 @@ class CommunityKeysTest {
         assertEquals(CommunityKeys.quoteId("abc"), CommunityKeys.quoteId("abc"))
         assertTrue(CommunityKeys.quoteId("abc").startsWith("cq-"))
     }
+
+    @Test
+    fun questionKeyIgnoresOptionOrderAndFormattingButNotOptions() {
+        val a = CommunityKeys.questionKey("Which one is correct?", listOf("Abide by", "Abide with", "Abide in", "Abide on"))
+        val b = CommunityKeys.questionKey("which one is <u>correct</u>", listOf("Abide on", "abide in", "Abide with", "Abide by."))
+        val c = CommunityKeys.questionKey("Which one is correct?", listOf("Comply with", "Comply to", "Comply by", "Comply on"))
+        assertEquals(a, b)
+        assertNotEquals(a, c)
+        assertTrue(Regex("^[0-9a-f]{64}$").matches(a))
+    }
 }

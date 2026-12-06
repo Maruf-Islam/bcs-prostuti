@@ -153,6 +153,10 @@ class ContentImporter(
      * The user's own MCQ file: a question the bank already has (same normalised text) is not added again — its exam is
      * appended to `source` (repeated questions are stored once); the rest are inserted under their sorted subject/topic.
      */
+    /** Questions from the community library: same rules as the user's own file (repeats only add their exam). */
+    suspend fun importQuestions(name: String, items: List<com.maruf.bcsprostuti.data.Question>): Report =
+        importOwnQuestions(name, ParsedFile.Questions(items))
+
     private suspend fun importOwnQuestions(fileName: String, parsed: ParsedFile.Questions): Report {
         var added = 0
         var repeated = 0
