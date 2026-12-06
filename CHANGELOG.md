@@ -4,6 +4,8 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+
+## v1.20 — ২০২৬-১২-০৬
 - The app is now in English (study content stays in its own language), with a new "Poster Light" / "Dark Blue" look.
 - Today: week strip (tap a day to preview it, tap the month for a calendar), a one-line weekly-stack strip, and a Notes button.
 - Flashcards for words, idioms, prepositions, one-word and Bangla decks (Again / Hard / Easy), plus a 3-minute bedtime recall.
