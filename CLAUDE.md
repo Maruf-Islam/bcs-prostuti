@@ -96,6 +96,9 @@ Book/source folders in the repo root (`Bangla/`, `English/`, …, `Question Bank
   (word, meaning_bn, synonyms, antonyms) and idioms (item, answer, extra) go through `weekly/UserEdits`: kv
   `edits.vocab` / `edits.memo` (id → fields, backed up) + the content row; `ContentImporter` re-applies them after every
   vocab/memo upsert. Delete: typed entry → row deleted; word/idiom → removed from that day's task (`task.items`/subtitle).
+- **আমার লেখা** (`weekly/MyEntriesScreen.kt`, route `my-entries`; button on আজ beside "মুখস্থ" and in the Revision Hub):
+  every typed entry of every week, newest first, grouped by week, search + kind filter, ✏️ edit/delete any time.
+  The Revision Hub items have ✏️ too.
 - **Memorizing exam** (`QuizMode.MEMORIZE`, exam-style, −0.5/wrong): `WeeklyRepository.buildExam` → `MemoQuiz.build`: one
   MCQ per item memorized that week; a matching bank question (same subject, kind's bank topics, term contained) else a
   generated one (distractors from the same kind; বানান শুদ্ধি uses spelling look-alikes). Wrong answers → mistake bank.

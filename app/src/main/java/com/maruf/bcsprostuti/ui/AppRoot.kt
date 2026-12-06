@@ -151,6 +151,7 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
                     com.maruf.bcsprostuti.weekly.WeeklyTodayScreen(
                         vm,
                         onOpenRevision = { week -> nav.navigate("revision/$week") },
+                        onOpenEntries = { nav.navigate("my-entries") },
                         onStartExam = { id -> nav.navigate("quiz/${QuizMode.MEMORIZE}?taskId=$id") },
                         onStartReview = { id -> nav.navigate("quiz/${QuizMode.REVIEW}?taskId=$id") },
                         setupCard = { SetupChecklist(compact = true) },
@@ -166,7 +167,12 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
                     key = "revision-$week",
                     factory = viewModelFactory { initializer { com.maruf.bcsprostuti.weekly.RevisionViewModel(c, week) } },
                 )
-                com.maruf.bcsprostuti.weekly.RevisionHubScreen(vm, onBack = { nav.popBackStack() })
+                com.maruf.bcsprostuti.weekly.RevisionHubScreen(vm, onBack = { nav.popBackStack() }, onOpenEntries = { nav.navigate("my-entries") })
+            }
+            composable("my-entries") {
+                val vm: com.maruf.bcsprostuti.weekly.MyEntriesViewModel =
+                    viewModel(factory = viewModelFactory { initializer { com.maruf.bcsprostuti.weekly.MyEntriesViewModel(c) } })
+                com.maruf.bcsprostuti.weekly.MyEntriesScreen(vm, onBack = { nav.popBackStack() })
             }
             composable("task/{id}", arguments = listOf(navArgument("id") { type = NavType.LongType })) { e ->
                 val id = e.arguments?.getLong("id") ?: 0L

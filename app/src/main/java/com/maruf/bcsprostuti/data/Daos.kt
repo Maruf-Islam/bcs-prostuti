@@ -232,6 +232,7 @@ interface EntryDao {
     @Query("SELECT * FROM entry WHERE taskId = :taskId ORDER BY id") suspend fun forTask(taskId: Long): List<EntryItem>
     @Query("SELECT * FROM entry WHERE kind = :kind ORDER BY day, id") suspend fun ofKind(kind: String): List<EntryItem>
     @Query("SELECT * FROM entry ORDER BY day, id") suspend fun all(): List<EntryItem>
+    @Query("SELECT * FROM entry ORDER BY day DESC, id DESC") fun observeAll(): Flow<List<EntryItem>>
     @Query("SELECT kind AS `key`, COUNT(*) AS n FROM entry GROUP BY kind") fun observeCounts(): Flow<List<CountRow>>
     @Upsert suspend fun upsertAll(items: List<EntryItem>)
     @Query("DELETE FROM entry") suspend fun clear()

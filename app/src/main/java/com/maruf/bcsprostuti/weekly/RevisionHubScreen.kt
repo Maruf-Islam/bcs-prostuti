@@ -43,7 +43,19 @@ class RevisionViewModel(private val c: AppContainer, val weekStart: Long) : View
     val practice = MutableStateFlow<Pair<String, List<QuizQuestion>>?>(null)
     val loading = MutableStateFlow(false)
 
-    init { viewModelScope.launch(Dispatchers.IO) { groups.value = c.weekly.revision(weekStart) } }
+    val editing = MutableStateFlow<EditTarget?>(null)
+
+    init { reload() }
+    private fun reload() { viewModelScope.launch(Dispatchers.IO) { groups.value = c.weekly.revision(weekStart) } }
+
+    fun openEdit(ref: String) = viewModelScope.launch(Dispatchers.IO) { editing.value = c.weekly.editTarget(ref) }
+    fun closeEdit() { editing.value = null }
+    fun saveEdit(ref: String, v: Map<String, String>) = viewModelScope.launch(Dispatchers.IO) {
+        if (c.weekly.saveEdit(ref, v)) { editing.value = null; groups.value = c.weekly.revision(weekStart) }
+    }
+    fun deleteItem(ref: String) = viewModelScope.launch(Dispatchers.IO) {
+        c.weekly.deleteItem(ref); editing.value = null; groups.value = c.weekly.revision(weekStart)
+    }
 
     fun practise(title: String, items: List<MemoEntry>) = viewModelScope.launch(Dispatchers.IO) {
         loading.value = true
@@ -58,7 +70,9 @@ class RevisionViewModel(private val c: AppContainer, val weekStart: Long) : View
 /** Thursday Revision Hub: everything memorized this week grouped subject → topic, each group with matching MCQs. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun RevisionHubScreen(vm: RevisionViewModel, onBack: () -> Unit) {
+fun RevisionHubScreen(vm: RevisionViewModel, onBack: () -> Unit, onOpenEntries: () -> Unit = {}) {
+    val editing by vm.editing.collectAsStateWithLifecycle()
+    editing?.let { t -> EditItemDialog(t, onSave = { vm.saveEdit(t.ref, it) }, onDelete = { vm.deleteItem(t.ref) }, onDismiss = vm::closeEdit) }
     val groups by vm.groups.collectAsStateWithLifecycle()
     val practice by vm.practice.collectAsStateWithLifecycle()
     val loading by vm.loading.collectAsStateWithLifecycle()
@@ -68,10 +82,11 @@ fun RevisionHubScreen(vm: RevisionViewModel, onBack: () -> Unit) {
         item {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "ফিরে যান") }
-                Column {
+                Column(Modifier.weight(1f)) {
                     Text("রিভিশন হাব", style = MaterialTheme.typography.headlineSmall)
                     Text("সপ্তাহ: ${Bn.show(Bn.date(LocalDate.ofEpochDay(vm.weekStart)))} থেকে", style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant)
                 }
+                SmallAction("আমার লেখা", onOpenEntries)
             }
         }
         val g = groups
@@ -94,7 +109,8 @@ fun RevisionHubScreen(vm: RevisionViewModel, onBack: () -> Unit) {
                             }
                             val shown = if (open) items else items.take(6)
                             shown.forEach { m ->
-                                MemoItemView(if (open || m.kind == EntryKind.PREP) m else m.copy(extra = ""), Modifier.padding(top = 8.dp))
+                                MemoItemView(if (open || m.kind == EntryKind.PREP) m else m.copy(extra = ""), Modifier.padding(top = 8.dp),
+                                    onEdit = m.ref.takeIf { it.isNotBlank() }?.let { r -> { vm.openEdit(r) } })
                             }
                             if (items.size > 6) TextButton(onClick = { expanded[key] = !open }, contentPadding = PaddingValues(0.dp)) {
                                 Text(if (open) "কম দেখান" else "সব ${Bn.num(items.size)}টি দেখুন")

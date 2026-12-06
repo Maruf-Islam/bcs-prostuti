@@ -57,6 +57,7 @@ import com.maruf.bcsprostuti.ui.theme.BcsTheme
 fun WeeklyTodayScreen(
     vm: WeeklyTodayViewModel,
     onOpenRevision: (Long) -> Unit,
+    onOpenEntries: () -> Unit = {},
     onStartExam: (Long) -> Unit,
     onStartReview: (Long) -> Unit,
     setupCard: @Composable () -> Unit = {},
@@ -81,7 +82,12 @@ fun WeeklyTodayScreen(
             }
             item { PhaseCard(u, vm, onOpenRevision, onStartExam) }
             if (u.memorize.isNotEmpty()) {
-                item { SectionTitle("মুখস্থ", "আজকের নতুন — বুধবার পর্যন্ত আগের দিনগুলোর সাথে জমা হয়") }
+                item {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Column(Modifier.weight(1f)) { SectionTitle("মুখস্থ", "আজকের নতুন — বুধবার পর্যন্ত আগের দিনগুলোর সাথে জমা হয়") }
+                        SmallAction("আমার লেখা ✏️", onOpenEntries)
+                    }
+                }
                 u.memorize.forEach { r -> item(key = r.task.id) { TaskCard(r, vm, onOpenRevision, onStartExam, onStartReview) } }
             }
             if (u.reading.isNotEmpty()) {

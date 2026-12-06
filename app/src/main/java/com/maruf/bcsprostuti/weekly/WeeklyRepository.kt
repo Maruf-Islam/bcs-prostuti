@@ -41,6 +41,7 @@ class WeeklyRepository(
     // ---------------- typed entries ----------------
 
     fun observeEntries(taskId: Long): Flow<List<EntryItem>> = db.entries().observeTask(taskId)
+    fun observeAllEntries(): Flow<List<EntryItem>> = db.entries().observeAll()
 
     suspend fun addEntry(taskId: Long, term: String, answer: String, note: String = "") {
         val t = db.tasks().get(taskId) ?: return
