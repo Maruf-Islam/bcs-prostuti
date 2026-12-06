@@ -77,7 +77,7 @@ abstract class BundleContentTask : DefaultTask() {
         out.deleteRecursively()
         val src = contentDir.get().asFile
         src.walkTopDown()
-            .filter { it.isFile && (it.extension == "json" || it.extension == "csv") }
+            .filter { it.isFile && (it.extension == "json" || it.extension == "csv" || it.extension == "html") }
             .filterNot { it.relativeTo(src).path.startsWith("_") }
             // personal data stays out of the APK (it lives in the phone's database; shared builds stay clean)
             .filterNot { it.relativeTo(src).path.startsWith("mistakes") }

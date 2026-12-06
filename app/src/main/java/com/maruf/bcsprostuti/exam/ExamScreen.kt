@@ -111,6 +111,7 @@ fun ExamScreen(
     onStartQuiz: (mode: String, taskId: Long, subject: String?) -> Unit,
     onOpenBank: (exam: String) -> Unit = {},
     onOpenQuotes: () -> Unit = {},
+    onOpenNotes: () -> Unit = {},
     onCustomExam: () -> Unit = {},
 ) {
     val state by vm.ui.collectAsStateWithLifecycle()
@@ -147,6 +148,17 @@ fun ExamScreen(
             }
         }
         item { ImportQuestionsCard(vm) }
+        item {
+            StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    androidx.compose.foundation.layout.Column(Modifier.weight(1f)) {
+                        Text("Study Notes (HTML)", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+                        Text("Interactive notes — flip-cards, quizzes, timelines; progress is remembered", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                    Button(onClick = onOpenNotes) { Text("Open") }
+                }
+            }
+        }
         item {
             StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {

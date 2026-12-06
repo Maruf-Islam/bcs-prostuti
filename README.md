@@ -74,3 +74,12 @@ scripts/wifi.sh connect 192.168.0.105:41234         # Wireless debugging স্�
 - `CHANGELOG.md` — প্রতিটি সংস্করণে কী বদলেছে
 - `content/INGEST_LOG.md`, `content/REVIEW.md` — কনটেন্ট যোগের খাতা ও যাচাইয়ের তালিকা
 - ফন্ট: Tiro Bangla ও Hind Siliguri (SIL Open Font License, `docs/fonts/`)
+
+## Updates for friends (English)
+The app can update itself and its shared content from a **public** GitHub repo (the code repo stays private).
+1. One-time: `gh repo create Maruf-Islam/bcs-prostuti-updates --public --description "BCS Prostuti shared content and app releases" --add-readme`
+2. After `scripts/update.sh`: `scripts/publish_public.sh` — mirrors the shareable `content/` (never `content/mistakes/`), writes
+   `manifest.json` with SHA-256 hashes, pushes, and attaches the APK to a release.
+3. On any phone: Settings → Updates & Sync → "Sync Content Now" / "Download & Update". Each user's mistakes, entries,
+   progress, own notes and settings stay on their phone.
+

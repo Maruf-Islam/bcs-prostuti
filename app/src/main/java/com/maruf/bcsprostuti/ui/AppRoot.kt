@@ -120,6 +120,7 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
         ) permission.launch(Manifest.permission.POST_NOTIFICATIONS)
     }
 
+    val updateAvailable = c.updater.observeAvailable().collectAsState(initial = null).value != null
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
         bottomBar = {
@@ -136,7 +137,10 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
                                     restoreState = true
                                 }
                             },
-                            icon = { Icon(tab.icon, contentDescription = null) },
+                            icon = {
+                                if (tab.route == "settings" && updateAvailable) androidx.compose.material3.BadgedBox(badge = { androidx.compose.material3.Badge() }) { Icon(tab.icon, contentDescription = null) }
+                                else Icon(tab.icon, contentDescription = null)
+                            },
                             label = { Text(tab.label, style = MaterialTheme.typography.labelSmall) },
                             colors = NavigationBarItemDefaults.colors(indicatorColor = MaterialTheme.colorScheme.primaryContainer),
                         )
@@ -156,6 +160,7 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
                         vm,
                         onOpenRevision = { week -> nav.navigate("revision/$week") },
                         onOpenEntries = { nav.navigate("my-entries") },
+                        onOpenNotes = { nav.navigate("notes") },
                         onStartExam = { id -> nav.navigate("quiz/${QuizMode.MEMORIZE}?taskId=$id") },
                         onStartReview = { id -> nav.navigate("quiz/${QuizMode.REVIEW}?taskId=$id") },
                         setupCard = { SetupChecklist(compact = true) },
@@ -172,6 +177,14 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
                     factory = viewModelFactory { initializer { com.maruf.bcsprostuti.weekly.RevisionViewModel(c, week) } },
                 )
                 com.maruf.bcsprostuti.weekly.RevisionHubScreen(vm, onBack = { nav.popBackStack() }, onOpenEntries = { nav.navigate("my-entries") })
+            }
+            composable("notes") {
+                val vm: com.maruf.bcsprostuti.notes.NotesViewModel =
+                    viewModel(factory = viewModelFactory { initializer { com.maruf.bcsprostuti.notes.NotesViewModel(c) } })
+                com.maruf.bcsprostuti.notes.NotesScreen(vm, onBack = { nav.popBackStack() }, onOpen = { id -> nav.navigate("note/$id") })
+            }
+            composable("note/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { e ->
+                com.maruf.bcsprostuti.notes.NoteViewerScreen(c, e.arguments?.getString("id").orEmpty(), onBack = { nav.popBackStack() })
             }
             composable("my-entries") {
                 val vm: com.maruf.bcsprostuti.weekly.MyEntriesViewModel =
@@ -192,6 +205,7 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
                     },
                     onOpenBank = { exam -> nav.navigate("bank/$exam") },
                     onOpenQuotes = { nav.navigate("quotes") },
+                    onOpenNotes = { nav.navigate("notes") },
                     onCustomExam = { nav.navigate("custom-exam") },
                 )
             }
@@ -263,7 +277,7 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
                 val vm: SettingsViewModel = viewModel(factory = viewModelFactory { initializer { SettingsViewModel(c) } })
                 SettingsScreen(vm, onShowWhatsNew = {
                     scope.launch { whatsNew = withContext(Dispatchers.IO) { WhatsNew.current(c) } }
-                })
+                }, updatesCard = { com.maruf.bcsprostuti.sync.UpdatesCard(c) })
             }
         }
     }

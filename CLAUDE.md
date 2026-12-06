@@ -6,15 +6,19 @@ daily checklist faster to open, clearer to read and harder to ignore. **Goal #2:
 The original full spec is `BCS_Prostuti_App_Prompt.md` (phases 1–9). Decisions taken on ambiguities: `DECISIONS.md`.
 
 ## Ground rules for every change
-- UI text in **Bangla**; every number shown via `core/Bn.kt`. Digits follow the setting `latinDigits` (default **on** = 0-9,
-  user's choice since v1.7 — Bangla ১ looked odd). Text the planner stores (task titles) always uses Bangla digits
-  (`Bn.bnNum`); screens pass stored/content text and literals containing digits through `Bn.show()`.
-  English content stays English.
+- **UI text in English** (since v1.20, user request): tabs Today / Exams / Mistakes / Progress / Settings, headings,
+  buttons, dialogs, notifications, settings, planner task titles. **Study content keeps its language**: Bangla questions,
+  explanations, meanings, বিরচন items and Bangla MCQ stems stay Bangla. Numbers always 0-9 and dates "Sunday · Dec 6, 2026"
+  via `core/Bn.kt` (`Bn.show()` turns Bangla digits in older stored text into 0-9; the `latinDigits` setting is ignored).
+- **Never rename stored subject strings**: `question.subject` / `mistake.subject` stay the exact Bangla config `name`
+  (dedupe, mistake imports, 9k rows depend on it). Screens show `SubjectNames.en(name)` / `SubjectDef.label`
+  (config `subjects[].nameEn`); exam bodies show `ExamBody.label` (`nameEn`).
 - **Content lives in `content/`**, never in Kotlin. Routine rules/defaults live in `content/config.json`.
 - **Never lose data**: every Room schema change = bump `AppDatabase.VERSION` + add a `Migration` to `Migrations.ALL`
   + a migration test. Never `fallbackToDestructiveMigration`. Imports are upserts and never touch progress tables.
 - Every change that adds a setting, schema field, content type or script **updates this file in the same commit**.
-- Add one Bangla line under `## অপ্রকাশিত` in `CHANGELOG.md`, commit, then run `scripts/update.sh`.
+- Add one line (English since v1.20 — it is shown in the app's "What's new") under `## অপ্রকাশিত` in `CHANGELOG.md`,
+  commit, then run `scripts/update.sh`. Shared content/APK for friends: `scripts/publish_public.sh` (see "Updates & sync").
 - Phases 6–9 features hide behind feature flags (`config.json → features` + `settings.features`).
 - Commit messages: clear, in English or Bangla. Never commit books/PDFs/photos, `backups/`, keystores, `local.properties`.
 - Kotlin gotcha: never write a slash followed by a star (e.g. a glob like `content/` + `*.json`) inside a `/* … */`
@@ -37,6 +41,7 @@ The original full spec is `BCS_Prostuti_App_Prompt.md` (phases 1–9). Decisions
 | `scripts/wifi.sh pair IP:PORT CODE` / `connect IP:PORT` | wireless debugging; the address is saved in `scripts/.adb-wifi` |
 | `scripts/apply_corrections.py BACKUP` | fold the answers verified in the app ("সংশোধন প্রয়োজন") into `content/questions/**` + `scripts/ingest/user_corrections.json` (build.py re-applies) |
 | `scripts/bump_version.py` | used by update.sh (versionCode+1, versionName X.Y+1, CHANGELOG section) |
+| `scripts/publish_public.sh [--no-apk]` | validate + dedupe → mirror shareable `content/` into the public updates repo clone (`../bcs-prostuti-updates`, env `UPDATES_DIR`) with `scripts/build_manifest.py` → commit + push → GitHub release there with `release-apks/bcs-prostuti-vX.Y.apk` |
 | `.venv-ingest/bin/python scripts/ingest/gemini_extract.py "<pdf>" --first N --last M --out … --pack … --source "…" --book "…"` | scanned PDF pages → Gemini → `bcs-content/1` questions (see "Scanned PDF ingestion" below). `--list-models` = auth check |
 
 - JDK: scripts use `/usr/lib/jvm/java-21-openjdk` (system default is 27 — too new for AGP). Don't run bare `./gradlew`
@@ -71,6 +76,19 @@ backups/              phone backups (gitignored)
 Book/source folders in the repo root (`Bangla/`, `English/`, …, `Question Bank/`, `Topic of each chapters.pdf`) are
 **local only** (gitignored, possibly copyrighted).
 
+## Look & feel (v1.20): "Poster Riso" (light) / "Dark Blue" (dark) — `ui/theme/Theme.kt`, `ui/components/Ornaments.kt`
+Settings → Theme: System / Poster Light (`"light"`) / Dark Blue (`"dark"`). Tokens (Material scheme + `BcsColors`):
+Poster: background #F4EFE2 (+ halftone `Modifier.dotCanvas`), cards #FCFAF3, surface #EAE2CF, highlight #FFF3B0, ink #14213D /
+#3B4764, outline #14213D / #C6BEA9, primary crimson #B81D24, primaryContainer gold #E8A825, secondary navy #1B4965, tertiary
+#D95D18, success #1B6B3A (#DFF3E6), error #A61920 (#FBE2E3). Dark Blue: background #0D1526, cards #152238, surface #1B2C47,
+high #1F3557, text #F4F7FB / #B8C7E0, outline #5B8DEF / #2C436B, primary sky #4DA3FF, gold #F5C451, secondary coral #FF6B6B,
+tertiary amber #FF9F43, success #5CE096 (#133827), error #FF6B6B (#3E1920).
+Components: `PosterCard` (1.5 dp ink border, radius 10, hard zero-blur offset shadow `Modifier.hardShadow`; `StitchCard` is
+an alias), `Stamp` (radius-6 bold pill with thin border: counts, dates, tags, small buttons). Type: Hind Siliguri everywhere
+(bold display titles; its Latin is a clean sans and Bangla never clips).
+Lists of memorized items: no per-row pencil — one **Edit / Done** toggle (`EditToggle`) per screen/sheet; in edit mode rows
+highlight and a tap opens the dialog; long-press always does (`MemoItemView(editing, onEdit)`).
+
 ## Weekly-stack routine (default since v1.17) — `weekly/`
 `settings.routineId = "weekly-stack"` (config default). Started from the আজ start card ("আজ থেকে" / "শনিবার থেকে", sets
 `routineStart`); mode string `weekly` in kv `plan.mode`. Plan + checklist: `REDESIGN_PLAN.md`.
@@ -96,6 +114,16 @@ Book/source folders in the repo root (`Bangla/`, `English/`, …, `Question Bank
   (word, meaning_bn, synonyms, antonyms) and idioms (item, answer, extra) go through `weekly/UserEdits`: kv
   `edits.vocab` / `edits.memo` (id → fields, backed up) + the content row; `ContentImporter` re-applies them after every
   vocab/memo upsert. Delete: typed entry → row deleted; word/idiom → removed from that day's task (`task.items`/subtitle).
+- **Today screen**: header (day, date, Notes stamp, bell), stamps (phase, exam countdown, streak, counters), progress bar,
+  **week strip** Sat–Fri with status dots (done / partial / missed / today; `WeeklyUi.week`) — tap a day → `DayPreview` (that
+  day's tasks, or the planned routine for a future day) with "Back to Today"; the month label opens a calendar to jump to any
+  date. One-line **stack strip** ("Weekly Stack (Day 2/5) · View all → · ?" — `?` = cycle info sheet) replaces the old
+  explainer card; the phase card shows only for Thursday's hub / the Friday exam.
+- **Flashcards** (`weekly/Flashcards.kt`): `FlashcardSession` (pure: Again → 3 cards later, Hard → end once, Easy → done) +
+  `FlashcardDialog`. Opened from task cards ("Cards"), the stack drawer and every Revision Hub group (beside MCQ).
+- **Bedtime recall**: settings `bedtimeRecall` (default on) / `bedtimeTime` ("22:30"); alarm `BEDTIME` → notification
+  (only if `WeeklyRepository.bedtimeDeck()` is non-empty: today's misses first, then today's words/idioms/entries, 10 cards)
+  → tap opens the deck on Today (`AppContainer.openRecall`).
 - **আমার লেখা** (`weekly/MyEntriesScreen.kt`, route `my-entries`; button on আজ beside "মুখস্থ" and in the Revision Hub):
   every typed entry of every week, newest first, grouped by week, search + kind filter, ✏️ edit/delete any time.
   The Revision Hub items have ✏️ too.
@@ -140,6 +168,8 @@ is absolute, day = `cursor % 112`, and from round 2 the subtitle says "রাউ
   mistakeId, subject, at} → "আয়ত্তে (পরীক্ষায় যুক্ত): Nটি". Bundled/imported mistake exports skip graduated normKeys;
   a content import that brings the same question drops the `grad-` copy (`dedupeAgainst`). Mastered mistakes from before
   are swept once per app start. A later wrong tap re-adds it to ভুল প্রশ্ন with streak 0.
+- **Question bank search**: top level of প্রশ্নব্যাংক — debounced (300 ms) `ContentDao.searchQuestions` (LIKE on question /
+  options / explanation, 200 max) on IO, limited to the chosen exam filter.
 - **QuestionIndex** (`bank/QuestionIndex.kt`, `AppContainer.questionIndex`): cached question metadata with exam bodies
   precomputed (loaded once on IO); used by পরীক্ষা (5 bank counts in one pass, `flowOn(IO)`), প্রশ্নব্যাংক, custom exam
   and `ExamRepository`. **Call `invalidate()` after anything that changes `question` rows** — wired into ContentImporter
@@ -199,6 +229,40 @@ Re-armed after every fire, on boot/package-replaced/time-change (`BootReceiver`)
 Texts are templates in `config.json → texts` (`{total}`, `{overdue}`, `{left}`, `{names}`, `{count}`, `{days}`).
 Phase 4 adds the 24 hourly MCQs (quiet hours `quietStart`–`quietEnd`, already in settings).
 
+## HTML study notes (`notes/`, v1.20, no Room migration)
+- Files: `filesDir/notes/user/<id>.html` (imported on this phone, private, id `u-<sha256 prefix>`) and
+  `filesDir/notes/shared/<id>.html` (bundled `content/notes/**/*.html` — BundleContentTask copies .html too — or synced;
+  id `s-<path slug>`). Metadata: kv `notes.index` = JSON list `{id, title, subject, tags[], fileName, source user|shared,
+  addedAt, lastOpenedAt, hidden}`. Title from `<title>` (else `<h1>`), editable with the subject (10 subjects or "General").
+  User notes can be deleted; shared notes only hidden/restored (a sync would bring them back).
+- `NotesScreen` (search, subject chips, "+ Import HTML" via OpenDocument, Edit toggle → rename/subject/delete|hide);
+  entry points: "Notes" stamp on Today, "Study Notes (HTML)" card on Exams. Routes `notes`, `note/{id}`.
+- `NoteViewerScreen`: WebView in `AndroidView`; JS + DOM storage on, file/content access off, zoom on; loaded with
+  `loadDataWithBaseURL("https://<id>.local.bcsnotes/", …)` — **one origin per note** so localStorage never mixes between
+  notes; external http(s) links open the browser; CDN sub-resources load when online. Reset (clears kv state + the origin's
+  web storage), Reload, Browser (FileProvider copy in cache/shared).
+- **State bridge**: `NoteHtml.BRIDGE_JS` is injected at the top of `<head>` → `window.notebookAppApi = {getAppState(),
+  setAppState(obj), notifyAppReady()}` backed by `@JavascriptInterface BcsNoteBridge` → kv `note.state.<noteId>` (user data,
+  in backups). NotebookLM/Gemini interactive notes then remember answers, flipped cards, open sections, language, theme.
+
+## Updates & sync (v1.20, `sync/`) — free, no server
+- Public repo `config.json → updateRepo` (default `Maruf-Islam/bcs-prostuti-updates`; the code repo stays private).
+  One-time: `gh repo create Maruf-Islam/bcs-prostuti-updates --public --description "BCS Prostuti shared content and app releases" --add-readme`.
+- `manifest.json` (`bcs-manifest/1`): `{schema, updatedAt, files:[{path, sha256, size, title?, subject?}]}`, paths relative to
+  `content/` (written by `scripts/build_manifest.py`, run by `scripts/publish_public.sh`).
+- **Shared** (synced): config.json, routines, question banks (+ merged.json), vocab/memo/toc packs, quotes packs, HTML notes,
+  APK releases. **Private, never overwritten or uploaded**: mistake table, typed entries, own notes (`notes/user`), note
+  state, tasks/day plans/tracks/vocab progress/exam attempts, quotes kv, corrections, settings overrides. Rule in code:
+  `SyncPlan.isShareable` (json/csv/html, no `mistakes/`, no `_`/`.` folders, no `..`) — same in build_manifest.py.
+- `ContentSync.syncNow()`: GET raw manifest → `SyncPlan.changed` vs kv `sync.hashes` → download each file, verify SHA-256,
+  JSON/CSV → `ContentImporter.importText` (caches invalidated there), HTML → `NoteStore.putShared`; kv `sync.hashes` saved
+  after every file, `sync.lastAt` at the end. Settings → "Updates & Sync" card ("Sync Content Now", daily background
+  `SyncWorker` on unmetered network when setting `autoSync`).
+- `AppUpdater`: GitHub `releases/latest` of updateRepo (no token) → newer tag than `BuildConfig.VERSION_NAME`
+  (`SyncPlan.isNewer`) → banner in Settings + badge on the Settings tab → "Download & Update" (cache/updates, FileProvider
+  `${applicationId}.files`, `REQUEST_INSTALL_PACKAGES`) or "Release page". APKs must keep the same signing key.
+- Manifest permissions: INTERNET, ACCESS_NETWORK_STATE, REQUEST_INSTALL_PACKAGES; FileProvider paths `res/xml/file_paths.xml`.
+
 ## Settings (`settings/Knobs.kt`)
 Defaults = `config.json → settings`; the user's in-app changes are stored as **overrides** (only changed keys) in
 `kv["settings.overrides"]`, so editing a default in config.json changes it unless the user overrode that key.
@@ -225,7 +289,9 @@ Defaults = `config.json → settings`; the user's in-app changes are stored as *
 | routineStart | 2026-12-01 | routine Day 1 (changing it restarts the routine) |
 | weeklyExam / weeklyExamDay / weeklyExamQuestions | true / 5 (Fri) / 25 | Friday exam |
 | mistakeReviewPerDay | 20 | daily review cap |
-| features | {mock, flashcards, currentAffairs, studyTimer, weeklyReport, restDay, writtenNotebook: false} | flags |
+| features | {mock, flashcards, currentAffairs, studyTimer, weeklyReport, restDay, writtenNotebook: false} | flags (unbuilt ones are hidden) |
+| bedtimeRecall / bedtimeTime | true / "22:30" | 3-minute bedtime recall notification |
+| autoSync | true | daily background content sync + update check (unmetered) |
 
 ## Database (Room, `bcs.db`, version 2) — exact schemas
 CONTENT tables (upserted from content/, may be overwritten):

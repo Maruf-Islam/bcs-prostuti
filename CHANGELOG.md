@@ -4,6 +4,12 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+- The app is now in English (study content stays in its own language), with a new "Poster Light" / "Dark Blue" look.
+- Today: week strip (tap a day to preview it, tap the month for a calendar), a one-line weekly-stack strip, and a Notes button.
+- Flashcards for words, idioms, prepositions, one-word and Bangla decks (Again / Hard / Easy), plus a 3-minute bedtime recall.
+- One Edit button per list instead of a pencil on every row (long-press still edits).
+- Study Notes: import interactive HTML notes (NotebookLM / Gemini); quizzes and progress inside them are remembered.
+- Search the whole question bank; Settings → Updates & Sync for shared content and in-app updates.
 
 ## v1.19 — ২০২৬-১২-০৬
 - মুখস্থ আইটেম এখন এক লাইনে: শব্দ : অর্থ, সমার্থক (Syn) …

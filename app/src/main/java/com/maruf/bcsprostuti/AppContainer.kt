@@ -35,7 +35,9 @@ class AppContainer(val app: Application) {
     val questionIndex = com.maruf.bcsprostuti.bank.QuestionIndex(db.content()) { config.config.value }
     val corrections = com.maruf.bcsprostuti.bank.Corrections(db.kv(), db.content(), onChange = questionIndex::invalidate)
     val graduation = com.maruf.bcsprostuti.mistakes.Graduation(db, onQuestionsChanged = questionIndex::invalidate)
-    val importer = ContentImporter(app, db, config, routines, quotes, onContentChanged = questionIndex::invalidate)
+    /** Interactive HTML study notes (notes/). */
+    val notes = com.maruf.bcsprostuti.notes.NoteStore(app, db.kv())
+    val importer = ContentImporter(app, db, config, routines, quotes, onContentChanged = questionIndex::invalidate, notes = notes)
     val plan = PlanRepository(db, config, settings, clock, routines)
     val weekly = com.maruf.bcsprostuti.weekly.WeeklyRepository(db, plan, clock)
     val exams = ExamRepository(db, config, settings, clock, plan, routines, weekly, questionIndex, graduation)
@@ -43,6 +45,9 @@ class AppContainer(val app: Application) {
     val alarms = AlarmScheduler(app)
     val reminders = Reminders(db, plan, config, settings, notifier)
     val backup = BackupManager(app, db, onRestored = questionIndex::invalidate)
+    /** Over-the-air shared content + APK updates from the public updates repo (sync/). */
+    val sync = com.maruf.bcsprostuti.sync.ContentSync(app, db.kv(), config, importer, notes)
+    val updater = com.maruf.bcsprostuti.sync.AppUpdater(app, db.kv(), config)
 
     init {
         // digit style for everything (also notifications built in receivers)
@@ -71,6 +76,7 @@ class AppContainer(val app: Application) {
         startupOnce()
         plan.ensureToday()
         alarms.scheduleAll(settings.current(), clock.millis())
+        runCatching { com.maruf.bcsprostuti.sync.SyncWorker.schedule(app, settings.current().autoSync) }
         reminders.refreshOverdue()
     }
 
@@ -82,7 +88,6 @@ class AppContainer(val app: Application) {
             AlarmKind.EVENING -> reminders.evening()
             AlarmKind.ROLLOVER, null -> Unit
             AlarmKind.BEDTIME -> bedtimeNotification()
-            AlarmKind.SYNC -> Unit
             else -> AlarmScheduler.PROMPTS.indexOf(kind).takeIf { it >= 0 }?.let { promptNotification(it) }
         }
     }

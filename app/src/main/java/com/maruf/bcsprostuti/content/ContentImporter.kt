@@ -20,6 +20,7 @@ class ContentImporter(
     private val quotes: com.maruf.bcsprostuti.quotes.QuoteStore,
     /** Called after anything that changes `question` rows or exam bodies (QuestionIndex.invalidate). */
     private val onContentChanged: () -> Unit = {},
+    private val notes: com.maruf.bcsprostuti.notes.NoteStore? = null,
 ) {
     data class Report(
         val files: Int = 0,
@@ -72,6 +73,12 @@ class ContentImporter(
         val files = listAssets("content").sortedWith(compareBy({ !it.endsWith("config.json") }, { it }))
         var report = Report()
         for (path in files) {
+            if (path.endsWith(".html")) {
+                // shared HTML notes (content/notes/**) → filesDir/notes/shared + notes.index
+                notes?.putShared(path.removePrefix("content/"), context.assets.open(path).use { it.readBytes() })
+                report += Report(files = 1)
+                continue
+            }
             val text = context.assets.open(path).bufferedReader().use { it.readText() }
             report += importText(path.removePrefix("content/"), text)
         }
@@ -175,7 +182,7 @@ class ContentImporter(
         val names = context.assets.list(dir) ?: return emptyList()
         return names.flatMap { name ->
             val path = "$dir/$name"
-            if (name.endsWith(".json") || name.endsWith(".csv")) listOf(path) else listAssets(path)
+            if (name.endsWith(".json") || name.endsWith(".csv") || name.endsWith(".html")) listOf(path) else listAssets(path)
         }
     }
 
