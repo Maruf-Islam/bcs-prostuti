@@ -5,19 +5,21 @@
 #   scripts/update.sh              normal update (bumps 1.4 -> 1.5)
 #   scripts/update.sh --major      bumps 1.4 -> 2.0 (e.g. when a phase is finished)
 #   scripts/update.sh --no-bump    re-release the current version (first install)
-#   scripts/update.sh --no-push    skip GitHub
+#   scripts/update.sh --no-push    skip GitHub (private repo release + public app-update publish)
+#   scripts/update.sh --no-publish skip only the public app-update publish (friends' phones won't see this version)
 # Before running: commit your code change, and write one line under "## অপ্রকাশিত" in CHANGELOG.md.
 set -euo pipefail
 source "$(dirname "$0")/env.sh"
 require_jdk
 cd "$ROOT"
 
-BUMP="minor"; PUSH=1
+BUMP="minor"; PUSH=1; PUBLISH=1
 for a in "$@"; do
   case "$a" in
     --major) BUMP="major" ;;
     --no-bump) BUMP="none" ;;
     --no-push) PUSH=0 ;;
+    --no-publish) PUBLISH=0 ;;
     *) c_err "অজানা অপশন: $a"; exit 1 ;;
   esac
 done
@@ -75,4 +77,8 @@ c_ok "কমিট ও ট্যাগ: $V"
 if [ "$PUSH" = 1 ]; then
   step "GitHub"
   "$ROOT/scripts/release.sh"
+  if [ "$PUBLISH" = 1 ]; then
+    step "Public app update (friends)"
+    "$ROOT/scripts/publish_public.sh" || c_err "publish_public.sh failed — run it again by hand"
+  fi
 fi

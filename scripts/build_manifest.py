@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """Mirror the SHAREABLE part of content/ into the public updates repo clone and write manifest.json.
 
-Usage: scripts/build_manifest.py <updates-repo-dir>
+Usage: scripts/build_manifest.py <updates-repo-dir> [--only config.json,routine/x.json]
+
+--only: publish just these paths (relative to content/); everything else is removed from the mirror. publish_public.sh
+uses `--only config.json` by default (app updates only — no book-derived content in the public repo, user decision
+2026-12-07).
 
 Shareable (same rules as the app's sync/Manifest.kt SyncPlan.isShareable): .json / .csv / .html under content/, never
 content/mistakes/ (personal), never folders starting with "_" or "." (content/_work/ …). Files that disappeared from content/
@@ -33,9 +37,15 @@ def title_of(text: str):
 
 
 def main():
-    if len(sys.argv) != 2:
+    args = sys.argv[1:]
+    only = None
+    if "--only" in args:
+        i = args.index("--only")
+        only = {p.strip() for p in args[i + 1].split(",") if p.strip()}
+        del args[i:i + 2]
+    if len(args) != 1:
         sys.exit(__doc__)
-    out = pathlib.Path(sys.argv[1]).resolve()
+    out = pathlib.Path(args[0]).resolve()
     if not (out / ".git").exists():
         sys.exit(f"{out} is not a git clone of the updates repo")
     subjects = {s["id"]: s["name"] for s in json.loads((CONTENT / "config.json").read_text(encoding="utf-8"))["subjects"]}
@@ -44,7 +54,7 @@ def main():
         if not f.is_file():
             continue
         rel = pathlib.PurePosixPath(f.relative_to(CONTENT).as_posix())
-        if not shareable(rel):
+        if not shareable(rel) or (only is not None and str(rel) not in only):
             continue
         data = f.read_bytes()
         entry = {"path": str(rel), "sha256": hashlib.sha256(data).hexdigest(), "size": len(data)}
@@ -62,7 +72,7 @@ def main():
     # remove mirrored files that are no longer shared
     for f in out.rglob("*"):
         rel = f.relative_to(out).as_posix()
-        if f.is_file() and not rel.startswith(".git/") and rel not in keep and rel not in ("manifest.json", "README.md"):
+        if f.is_file() and not rel.startswith(".git/") and rel not in keep and rel not in ("manifest.json", "README.md", "latest.json"):
             if pathlib.PurePosixPath(rel).suffix.lower() in EXT:
                 f.unlink()
     manifest = {"schema": "bcs-manifest/1", "updatedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "files": files}

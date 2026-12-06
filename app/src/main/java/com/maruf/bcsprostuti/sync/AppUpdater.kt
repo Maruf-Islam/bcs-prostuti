@@ -32,7 +32,8 @@ data class Release(
 data class ReleaseAsset(val name: String = "", val browser_download_url: String = "", val size: Long = 0)
 
 /**
- * Self-update without a server: GitHub's public releases API of config.json → updateRepo (no token). A newer tag than
+ * Self-update without a server: latest.json in config.json → updateRepo (raw file, written by publish_public.sh; the
+ * GitHub releases API as fallback, no token). A newer tag than
  * BuildConfig.VERSION_NAME shows a banner in Settings (+ badge on the Settings tab); "Download & Update" saves the APK
  * in cache/updates and hands it to the package installer through the FileProvider. The APK must be signed with the
  * same key as the installed app (scripts/publish_public.sh uploads the one update.sh built).
@@ -50,8 +51,15 @@ class AppUpdater(private val context: Context, private val kv: KvDao, private va
         runCatching {
             val repo = config.config.value.updateRepo.trim()
             require(repo.isNotEmpty()) { "No update repo set" }
-            val text = String(Http.get("https://api.github.com/repos/$repo/releases/latest", accept = "application/vnd.github+json"), Charsets.UTF_8)
-            val r = json.decodeFromString(Release.serializer(), text)
+            // latest.json (written by publish_public.sh) is a plain file: no API rate limit (60/h per IP, shared by
+            // everyone behind the same ISP address); the releases API is only the fallback
+            val r = runCatching {
+                json.decodeFromString(Release.serializer(), String(Http.get("https://raw.githubusercontent.com/$repo/main/latest.json"), Charsets.UTF_8))
+                    .also { require(it.tag_name.isNotBlank()) }
+            }.getOrElse {
+                val text = String(Http.get("https://api.github.com/repos/$repo/releases/latest", accept = "application/vnd.github+json"), Charsets.UTF_8)
+                json.decodeFromString(Release.serializer(), text)
+            }
             kv.put(KvEntry(KEY_LATEST, json.encodeToString(Release.serializer(), r)))
             kv.put(KvEntry(KEY_CHECKED, java.time.Instant.now().toString()))
             r.takeIf { SyncPlan.isNewer(it.tag_name, BuildConfig.VERSION_NAME) }

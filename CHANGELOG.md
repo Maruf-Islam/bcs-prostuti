@@ -4,6 +4,7 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+- App updates for everyone: Settings → "Check app update" now finds new versions reliably (no more GitHub limit errors), and the content sync no longer fails.
 
 ## v1.23 — ২০২৬-১২-০৭
 - Community library is live: notes you import, quotes you add and MCQs you import from JSON are shared with everyone; the same one is never stored twice (Settings → Updates & Sync to turn off).
