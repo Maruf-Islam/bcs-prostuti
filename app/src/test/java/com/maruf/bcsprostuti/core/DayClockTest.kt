@@ -81,3 +81,13 @@ class DayClockTest {
         assertEquals("50তম", Bn.show("৫০তম"))
     }
 }
+
+class LegacyTitleTest {
+    @org.junit.Test
+    fun oldBanglaTaskTitlesShowInEnglish() {
+        org.junit.Assert.assertEquals("Prepositions: 10", Bn.task("Prepositions: ১০টি"))
+        org.junit.Assert.assertEquals("English Vocabulary: 5 new words", Bn.task("English Vocabulary: ৫টি নতুন শব্দ"))
+        org.junit.Assert.assertEquals("Bangla: সমার্থক শব্দ (10)", Bn.task("বাংলা বিরচন: সমার্থক শব্দ (১০টি)"))
+        org.junit.Assert.assertEquals("Read from the book and write them down", Bn.task("বই থেকে পড়ে নিজে লিখে রাখুন"))
+    }
+}

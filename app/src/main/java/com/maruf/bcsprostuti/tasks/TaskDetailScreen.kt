@@ -188,7 +188,7 @@ fun TaskDetailScreen(vm: TaskDetailViewModel, onBack: () -> Unit, onStartQuiz: (
 private fun androidx.compose.foundation.lazy.LazyListScope.notes(list: List<Chapter>) {
     items(list, key = { "n-${it.id}" }) { ch ->
         StitchCard(Modifier.padding(vertical = 8.dp)) {
-            Text(Bn.show(ch.title), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
+            Text(Bn.task(ch.title), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
             ch.sourceBook?.let { Text(it, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
             Spacer(Modifier.size(6.dp))
             MarkdownText(ch.notes)
@@ -260,7 +260,7 @@ private fun StatusCard(t: TaskEntity, today: Long?, vm: TaskDetailViewModel) {
             }
         }
         if (t.subtitle.isNotBlank()) {
-            Text(Bn.show(t.subtitle), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(Bn.task(t.subtitle), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
     }
 }
@@ -302,7 +302,7 @@ private fun StepsCard(task: TaskEntity, kids: List<TaskEntity>, onToggle: (Long,
                     colors = CheckboxDefaults.colors(checkedColor = BcsTheme.colors.success),
                 )
                 Text(
-                    Bn.show(k.title),
+                    Bn.task(k.title),
                     style = MaterialTheme.typography.bodyLarge,
                     textDecoration = if (d) TextDecoration.LineThrough else null,
                 )

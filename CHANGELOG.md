@@ -4,6 +4,7 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+- Tasks created before the English update now show English titles too.
 
 ## v1.20 — ২০২৬-১২-০৬
 - The app is now in English (study content stays in its own language), with a new "Poster Light" / "Dark Blue" look.

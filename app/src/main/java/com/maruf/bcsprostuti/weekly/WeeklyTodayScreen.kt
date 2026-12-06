@@ -263,8 +263,8 @@ private fun DayPreviewCard(pv: DayPreview, onBack: () -> Unit) {
                 Text(if (t.status == com.maruf.bcsprostuti.data.TaskStatus.DONE) "✓ " else "○ ",
                     color = if (t.status == com.maruf.bcsprostuti.data.TaskStatus.DONE) BcsTheme.colors.success else cs.outline)
                 Column {
-                    Text(Bn.show(t.title), style = MaterialTheme.typography.bodyMedium)
-                    if (t.subtitle.isNotBlank()) Text(Bn.show(t.subtitle), style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant, maxLines = 2)
+                    Text(Bn.task(t.title), style = MaterialTheme.typography.bodyMedium)
+                    if (t.subtitle.isNotBlank()) Text(Bn.task(t.subtitle), style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant, maxLines = 2)
                 }
             }
         } else {
@@ -399,8 +399,8 @@ private fun TaskCard(
             CheckDot(r) { vm.toggle(r) }
             Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Text(Bn.show(t.title), style = MaterialTheme.typography.titleSmall, color = if (r.done) cs.onSurfaceVariant else cs.onSurface)
-                if (t.subtitle.isNotBlank()) Text(Bn.show(t.subtitle), style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant, maxLines = 3, overflow = TextOverflow.Ellipsis)
+                Text(Bn.task(t.title), style = MaterialTheme.typography.titleSmall, color = if (r.done) cs.onSurfaceVariant else cs.onSurface)
+                if (t.subtitle.isNotBlank()) Text(Bn.task(t.subtitle), style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant, maxLines = 3, overflow = TextOverflow.Ellipsis)
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     if (late) Tag("${Bn.num(r.age)}d late", BcsTheme.colors.orange)
                     if (t.type == WType.INPUT) Tag("Written ${Bn.num(r.entries)}/${Bn.num(r.target)}", if (r.entries >= r.target) BcsTheme.colors.success else cs.primary)

@@ -192,7 +192,7 @@ private fun InputSheet(s: WSheet.Input, vm: WeeklyTodayViewModel) {
     )
     LazyColumn(Modifier.imePadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
-            SheetHeader(Bn.show(t.title), "Write down what you memorized — Thursday's revision and Friday's exam are built from these.") {
+            SheetHeader(Bn.task(t.title), "Write down what you memorized — Thursday's revision and Friday's exam are built from these.") {
                 if (entries.isNotEmpty()) EditToggle(editing) { editing = !editing }
             }
         }

@@ -193,7 +193,7 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
     fun openQuestions(t: TaskEntity) = act {
         val qs = c.weekly.questionsFor(t.id)
         if (qs.isEmpty()) message.value = "No matching questions in the bank yet."
-        else sheet.value = WSheet.Questions(com.maruf.bcsprostuti.core.Bn.show(t.title), qs)
+        else sheet.value = WSheet.Questions(com.maruf.bcsprostuti.core.Bn.task(t.title), qs)
     }
     fun openPrompts() = act {
         val p = c.weekly.dailyPrompts()
@@ -206,7 +206,7 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
     val cards = MutableStateFlow<Pair<String, List<MemoEntry>>?>(null)
     fun openCards(t: TaskEntity) = act {
         val items = c.weekly.stack(t.id).flatMap { it.items }
-        if (items.isEmpty()) message.value = "Nothing to review yet — write some items first." else cards.value = com.maruf.bcsprostuti.core.Bn.show(t.title) to items
+        if (items.isEmpty()) message.value = "Nothing to review yet — write some items first." else cards.value = com.maruf.bcsprostuti.core.Bn.task(t.title) to items
     }
     fun openRecall() = act {
         val deck = c.weekly.bedtimeDeck()

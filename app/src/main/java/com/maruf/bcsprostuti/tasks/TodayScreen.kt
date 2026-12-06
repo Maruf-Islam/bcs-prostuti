@@ -251,7 +251,7 @@ private fun TaskRowItem(row: TaskRow, redDays: Int, onToggle: () -> Unit, onOpen
                 .padding(start = 4.dp),
         ) {
             Text(
-                Bn.show(t.title),
+                Bn.task(t.title),
                 style = MaterialTheme.typography.titleSmall,
                 color = MaterialTheme.colorScheme.onSurface.copy(alpha = faded),
                 textDecoration = if (row.done) TextDecoration.LineThrough else null,
@@ -260,7 +260,7 @@ private fun TaskRowItem(row: TaskRow, redDays: Int, onToggle: () -> Unit, onOpen
             )
             if (t.subtitle.isNotBlank()) {
                 Text(
-                    Bn.show(t.subtitle),
+                    Bn.task(t.subtitle),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = faded),
                     maxLines = 1,

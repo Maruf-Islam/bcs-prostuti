@@ -30,6 +30,24 @@ object Bn {
 
     fun digits(s: String): String = latinDigits(s)
 
+    /** Planner titles stored before v1.20 were Bangla: shown in English (new titles are English already). */
+    private val LEGACY = listOf(
+        Regex("([0-9০-৯]+)টি নতুন শব্দ") to "$1 new words",
+        Regex("বই থেকে পড়ে নিজে লিখে রাখুন") to "Read from the book and write them down",
+        Regex("^বাংলা বিরচন: ") to "Bangla: ",
+        Regex("অধ্যায় ([0-9০-৯]+)/([0-9০-৯]+)") to "Chapter $1/$2",
+        Regex("বৃহস্পতিবার রিভিশন হাব") to "Thursday Revision Hub",
+        Regex("এই সপ্তাহের সব মুখস্থ — বিষয় ও টপিক ধরে, সাথে মিলিয়ে MCQ") to "All of this week's items by subject and topic, with matching MCQs",
+        Regex("সাপ্তাহিক মুখস্থ পরীক্ষা") to "Weekly memorizing exam",
+        Regex("ভুল প্রশ্ন রিভিশন: ") to "Mistake review: ",
+        Regex("আগের ভুলগুলো আবার — ঠিক হলে পরের রিভিশন পিছিয়ে যায়") to "Earlier mistakes again — a right answer pushes the next review back",
+        Regex(" · পৃ\\. ") to " · p. ",
+        Regex("([0-9০-৯]+)টি") to "$1",
+    )
+
+    /** Display form of a stored task title/subtitle. */
+    fun task(s: String): String = latinDigits(LEGACY.fold(s) { acc, (re, to) -> re.replace(acc, to) })
+
     fun num(n: Int): String = n.toString()
     fun num(n: Long): String = n.toString()
     /** Number inside text the planner stores (task titles). */
