@@ -4,6 +4,8 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+
+## v1.24 — ২০২৬-১২-০৭
 - App updates for everyone: Settings → "Check app update" now finds new versions reliably (no more GitHub limit errors), and the content sync no longer fails.
 
 ## v1.23 — ২০২৬-১২-০৭
