@@ -27,6 +27,8 @@ class ContentImporter(
         val memo: Int = 0,
         val vocab: Int = 0,
         val questions: Int = 0,
+        /** Imported questions that were already in the bank (their exam was added to `source`). */
+        val repeated: Int = 0,
         val mistakes: Int = 0,
         val quotes: Int = 0,
         val routine: Boolean = false,
@@ -34,7 +36,7 @@ class ContentImporter(
         val problems: List<String> = emptyList(),
     ) {
         operator fun plus(o: Report) = Report(
-            files + o.files, chapters + o.chapters, memo + o.memo, vocab + o.vocab, questions + o.questions,
+            files + o.files, chapters + o.chapters, memo + o.memo, vocab + o.vocab, questions + o.questions, repeated + o.repeated,
             mistakes + o.mistakes, quotes + o.quotes, routine || o.routine, config || o.config, problems + o.problems,
         )
 
@@ -47,7 +49,8 @@ class ContentImporter(
                 if (chapters > 0) add("অধ্যায় $chapters")
                 if (memo > 0) add("মুখস্থ আইটেম $memo")
                 if (vocab > 0) add("শব্দ $vocab")
-                if (questions > 0) add("প্রশ্ন $questions")
+                if (questions > 0) add("নতুন প্রশ্ন $questions")
+                if (repeated > 0) add("আগে থেকেই ছিল $repeated (পরীক্ষার নাম যোগ হলো)")
             }.joinToString(", ").ifEmpty { "নতুন কিছু নেই" }
     }
 
@@ -86,6 +89,7 @@ class ContentImporter(
                 Report(files = 1, config = true)
             }
             is ParsedFile.Unsupported -> Report(files = 1, problems = listOf("$fileName: ${parsed.reason}"))
+            is ParsedFile.Questions -> importOwnQuestions(fileName, parsed)
             is ParsedFile.Quotes -> Report(files = 1, quotes = quotes.merge(parsed.items))
             is ParsedFile.Routine -> {
                 db.kv().put(KvEntry(ROUTINE_PREFIX + parsed.doc.id, parsed.text))
@@ -134,6 +138,37 @@ class ContentImporter(
                 )
             }
         }
+    }
+
+    /**
+     * The user's own MCQ file: a question the bank already has (same normalised text) is not added again — its exam is
+     * appended to `source` (repeated questions are stored once); the rest are inserted under their sorted subject/topic.
+     */
+    private suspend fun importOwnQuestions(fileName: String, parsed: ParsedFile.Questions): Report {
+        var added = 0
+        var repeated = 0
+        db.withTransaction {
+            val c = db.content()
+            val existingByKey = HashMap<String, String>()
+            for (row in c.questionTexts("")) existingByKey.putIfAbsent(com.maruf.bcsprostuti.mistakes.Srs.normKey(row.key), row.id)
+            val upserts = ArrayList<com.maruf.bcsprostuti.data.Question>()
+            for (q in parsed.items) {
+                val oldId = existingByKey[com.maruf.bcsprostuti.mistakes.Srs.normKey(q.question)]
+                val old = oldId?.let { c.questionsByIds(listOf(it)).firstOrNull() }
+                if (old != null) {
+                    repeated++
+                    upserts += SimpleQuestions.mergeInto(old, q)
+                } else {
+                    added++
+                    upserts += q
+                }
+            }
+            upserts.chunked(500).forEach { c.upsertQuestions(it) }
+            com.maruf.bcsprostuti.bank.Corrections(db.kv(), c).applyTo(upserts.map { it.id })
+            com.maruf.bcsprostuti.mistakes.Graduation(db).dedupeAgainst(upserts)
+        }
+        onContentChanged()
+        return Report(files = 1, questions = added, repeated = repeated, problems = parsed.problems.map { "$fileName: $it" })
     }
 
     private fun listAssets(dir: String): List<String> {

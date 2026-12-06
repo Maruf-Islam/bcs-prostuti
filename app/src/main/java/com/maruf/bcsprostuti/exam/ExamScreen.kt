@@ -17,6 +17,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
@@ -34,6 +35,7 @@ import com.maruf.bcsprostuti.ui.components.StitchCard
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
@@ -53,6 +55,29 @@ data class ExamUi(
 )
 
 class ExamViewModel(private val c: AppContainer) : ViewModel() {
+    /** Result of the last "প্রশ্ন ইমপোর্ট" (null = none / shown). */
+    val importMessage = kotlinx.coroutines.flow.MutableStateFlow<String?>(null)
+    val importing = kotlinx.coroutines.flow.MutableStateFlow(false)
+
+    /** The user's own MCQ JSON files: sorted by subject/topic, repeated questions get the new exam added (ContentImporter). */
+    fun importQuestions(uris: List<android.net.Uri>) {
+        if (uris.isEmpty()) return
+        importing.value = true
+        viewModelScope.launch(Dispatchers.IO) {
+            val lines = uris.map { uri ->
+                runCatching {
+                    val name = c.app.contentResolver.query(uri, arrayOf(android.provider.OpenableColumns.DISPLAY_NAME), null, null, null)
+                        ?.use { cur -> if (cur.moveToFirst()) cur.getString(0) else null } ?: "questions.json"
+                    val text = c.app.contentResolver.openInputStream(uri)!!.bufferedReader().use { it.readText() }
+                    val r = c.importer.importText(name, text)
+                    "$name: ${r.summary}" + if (r.problems.isNotEmpty()) "\nসমস্যা ${r.problems.size}টি — " + r.problems.take(3).joinToString("; ") { it.substringAfter(": ") } else ""
+                }.getOrElse { "ইমপোর্ট ব্যর্থ: ${it.message}" }
+            }
+            importMessage.value = Bn.show(lines.joinToString("\n"))
+            importing.value = false
+        }
+    }
+
     val ui: StateFlow<ExamUi?> = combine(
         c.db.content().observeQuestionCounts(),
         c.db.exams().observeFinished(),
@@ -121,6 +146,7 @@ fun ExamScreen(
                 }
             }
         }
+        item { ImportQuestionsCard(vm) }
         item {
             StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
@@ -172,6 +198,58 @@ fun ExamScreen(
         }
     }
 }
+
+/** "প্রশ্ন ইমপোর্ট": pick one or more JSON files; shows the accepted format and the result. */
+@Composable
+private fun ImportQuestionsCard(vm: ExamViewModel) {
+    val msg by vm.importMessage.collectAsStateWithLifecycle()
+    val busy by vm.importing.collectAsStateWithLifecycle()
+    var showFormat by androidx.compose.runtime.saveable.rememberSaveable { androidx.compose.runtime.mutableStateOf(false) }
+    val picker = androidx.activity.compose.rememberLauncherForActivityResult(
+        androidx.activity.result.contract.ActivityResultContracts.OpenMultipleDocuments(),
+    ) { vm.importQuestions(it) }
+    StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            androidx.compose.foundation.layout.Column(Modifier.weight(1f)) {
+                Text("প্রশ্ন ইমপোর্ট (JSON)", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+                Text("নিজের MCQ ফাইল যোগ করুন — বিষয় ও টপিক অনুযায়ী নিজে থেকেই প্রশ্নব্যাংকে সাজানো হবে; আগে থেকে থাকা প্রশ্নে শুধু পরীক্ষার নাম যোগ হবে",
+                    style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+            Button(onClick = { picker.launch(arrayOf("application/json", "text/plain", "*/*")) }, enabled = !busy) { Text(if (busy) "চলছে…" else "ফাইল বাছুন") }
+        }
+        androidx.compose.material3.TextButton(onClick = { showFormat = !showFormat }, contentPadding = PaddingValues(0.dp)) {
+            Text(if (showFormat) "ফরম্যাট লুকান" else "JSON ফরম্যাট দেখুন")
+        }
+        if (showFormat) Text(
+            IMPORT_FORMAT, style = MaterialTheme.typography.bodySmall.copy(fontFamily = androidx.compose.ui.text.font.FontFamily.Monospace),
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        msg?.let { m ->
+            Row(verticalAlignment = Alignment.Top, modifier = Modifier.padding(top = 6.dp)) {
+                Text(m, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
+                androidx.compose.material3.TextButton(onClick = { vm.importMessage.value = null }) { Text("ঠিক আছে") }
+            }
+        }
+    }
+}
+
+private const val IMPORT_FORMAT = """[
+  {
+    "question": "'মহানবী' কোন সমাস?",
+    "options": ["কর্মধারয়", "তৎপুরুষ", "বহুব্রীহি", "দ্বিগু"],
+    "answer": "কর্মধারয়",
+    "exam": "৪৪তম বিসিএস",
+    "year": "2022",
+    "explanation": "মহান যে নবী = মহানবী (কর্মধারয়)।",
+    "subject": "Bangla",
+    "topic": "সমাস"
+  }
+]
+• answer: অপশনের লেখা, অথবা "B" / "খ" / 2
+• options: ["…"] অথবা {"A": "…", "B": "…"}
+• subject, topic, explanation, year: না দিলেও চলবে —
+  বিষয়/টপিক প্রশ্ন দেখে নিজে বসানো হবে
+• {"questions": [ … ]} আকারেও দেওয়া যায়"""
 
 @Composable
 private fun Column2(a: ExamAttempt) {

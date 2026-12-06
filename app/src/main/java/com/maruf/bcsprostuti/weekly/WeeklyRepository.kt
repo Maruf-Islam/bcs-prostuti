@@ -169,7 +169,8 @@ class WeeklyRepository(
         return idList.mapNotNull { words[it] }.map { w ->
             val syn = w.synonyms.takeIf { it.isNotEmpty() }?.let { "Syn: " + it.joinToString(", ") }
             val ant = w.antonyms.takeIf { it.isNotEmpty() }?.let { "Ant: " + it.joinToString(", ") }
-            MemoEntry("vocab", w.word, w.meaningBn, listOf(w.pronunciation, w.definition, w.example.takeIf { it.isNotBlank() }?.let { "Ex: $it" }, syn, ant)
+            // shown as "word : meaning, Syn …" — synonyms/antonyms first, then the English definition and example
+            MemoEntry("vocab", w.word, w.meaningBn, listOf(syn, ant, w.definition, w.example.takeIf { it.isNotBlank() }?.let { "Ex: $it" })
                 .filter { !it.isNullOrBlank() }.joinToString(" · "), day, "vocab:${w.id}@$taskId")
         }
     }

@@ -99,6 +99,7 @@ Book/source folders in the repo root (`Bangla/`, `English/`, …, `Question Bank
 - **আমার লেখা** (`weekly/MyEntriesScreen.kt`, route `my-entries`; button on আজ beside "মুখস্থ" and in the Revision Hub):
   every typed entry of every week, newest first, grouped by week, search + kind filter, ✏️ edit/delete any time.
   The Revision Hub items have ✏️ too.
+- Items render on one line as **term** : meaning, extra (`MemoItemView`); vocab extra = Syn, Ant, definition, example.
 - **Memorizing exam** (`QuizMode.MEMORIZE`, exam-style, −0.5/wrong): `WeeklyRepository.buildExam` → `MemoQuiz.build`: one
   MCQ per item memorized that week; a matching bank question (same subject, kind's bank topics, term contained) else a
   generated one (distractors from the same kind; বানান শুদ্ধি uses spelling look-alikes). Wrong answers → mistake bank.
@@ -302,6 +303,12 @@ Every content JSON is an envelope: `{"schema":"bcs-content/1","pack":"<name>", <
   subject names (English/Eng/ইংরেজি, Bangla/বাংলা, Math/গণিত, ICT, GK → বাংলাদেশ or আন্তর্জাতিক by the question text …) →
   the exact config name; a blank/generic topic ("", General, বিবিধ, অন্যান্য, the subject name) → the first keyword rule that
   hits the question (then its options), else "অন্যান্য". Real topics are never changed. Add rules there, using bank topic names.
+- **Own question files** (পরীক্ষা → "প্রশ্ন ইমপোর্ট (JSON)", several files at once; also Settings → ইমপোর্ট): `content/SimpleQuestions.kt`
+  — a bare array or `{"questions":[…]}` without schema/ids: question|q, options|choices (array or {"A":…}), answer (text,
+  letter A–E/ক–ঙ, "B) text", 1-based number; answer_index 0-based), exam + year → source ("44th BCS" → "৪৪তম বিসিএস", bcs
+  parsed), explanation, optional subject/topic (no subject → `QuestionSorter.guessSubject`, fallback "বিবিধ (ইমপোর্ট)").
+  id = `imp-<sha1(normKey)>`. `ContentImporter.importOwnQuestions`: a question already in the bank (same normKey) is not
+  added — its exam is appended to `source`; answer not found → LOW. Mistake-bank exports (myAnswer/wrongCount) still import as mistakes.
 - `config.json` (`bcs-config/1`): raise `"version"` when changing it. Subject ids: bangla, english, bangladesh,
   international, geography, science, ict, math, mental, ethics.
 - Backup file (`bcs-backup/1`): all tables as arrays (see `BackupManager.BackupFile`).

@@ -194,6 +194,26 @@ object QuestionSorter {
         ),
     )
 
+    const val UNKNOWN_SUBJECT = "বিবিধ (ইমপোর্ট)"
+
+    /**
+     * No subject in the file: the subject whose topic keywords hit the question (then the options) most; an English-only
+     * question with no hit → English; digits/operators → গাণিতিক যুক্তি; else [UNKNOWN_SUBJECT] (its own group in the bank).
+     */
+    fun guessSubject(question: String, options: List<String>, subjectIdByName: Map<String, String>): String {
+        if (subjectIdByName.isEmpty()) return UNKNOWN_SUBJECT
+        val nameById = subjectIdByName.entries.associate { (n, id) -> id to n }
+        for (text in listOf(question, options.joinToString(" ")).map { Normalizer.normalize(it, Normalizer.Form.NFC).lowercase() }) {
+            val scores = RULES.mapValues { (_, rules) -> rules.sumOf { (kws, _) -> kws.count { hit(text, it) } } }.filterValues { it > 0 }
+            val best = scores.maxByOrNull { it.value }
+            if (best != null && scores.count { it.value == best.value } == 1) return nameById[best.key] ?: UNKNOWN_SUBJECT
+        }
+        val letters = question.filter { it.isLetter() }
+        if (letters.isNotEmpty() && letters.count { it in 'a'..'z' || it in 'A'..'Z' } > letters.length * 0.8) return nameById["english"] ?: UNKNOWN_SUBJECT
+        if (question.count { it.isDigit() || it in "+-×÷=%/" } >= 3) return nameById["math"] ?: UNKNOWN_SUBJECT
+        return UNKNOWN_SUBJECT
+    }
+
     private fun hit(text: String, kw: String): Boolean =
         if (kw.all { it in 'a'..'z' || it == ' ' }) Regex("\\b" + Regex.escape(kw)).containsMatchIn(text) else text.contains(kw)
 

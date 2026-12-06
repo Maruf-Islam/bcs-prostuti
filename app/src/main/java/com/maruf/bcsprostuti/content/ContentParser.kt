@@ -128,6 +128,8 @@ sealed interface ParsedFile {
     data class Quotes(val items: List<com.maruf.bcsprostuti.quotes.Quote>) : ParsedFile
     data class Mistakes(val items: List<MistakeItem>, val skipped: Int = 0, val problems: List<String> = emptyList()) : ParsedFile
     data class Unsupported(val reason: String) : ParsedFile
+    /** The user's own MCQ file (no schema/ids) — see SimpleQuestions; merged with existing bank questions on import. */
+    data class Questions(val items: List<Question>, val problems: List<String> = emptyList()) : ParsedFile
 }
 
 /**
@@ -162,6 +164,7 @@ object ContentParser {
                 first == null -> ParsedFile.Content()
                 "myAnswer" in first || "wrongCount" in first -> mistakes(root)
                 "word" in first -> vocabFromJson(listIdFor(fileName), root.map { json.decodeFromJsonElement(VocabJson.serializer(), it) })
+                SimpleQuestions.looksLike(root) -> SimpleQuestions.parse(fileName, root, subjectIdByName).let { ParsedFile.Questions(it.questions, it.problems) }
                 else -> ParsedFile.Unsupported("অজানা ফরম্যাট (array)")
             }
         }
@@ -177,6 +180,8 @@ object ContentParser {
             }.getOrElse { ParsedFile.Unsupported("উক্তির ফাইল পড়া যায়নি") }
             schema.startsWith("bcs-toc") -> ParsedFile.Content() // a book's table of contents: ingestion bookkeeping only
             schema.startsWith("bcs-backup") -> ParsedFile.Unsupported("এটি ব্যাকআপ ফাইল — সেটিংস → রিস্টোর ব্যবহার করুন")
+            schema.isEmpty() && SimpleQuestions.listIn(obj) != null ->
+                SimpleQuestions.parse(fileName, SimpleQuestions.listIn(obj)!!, subjectIdByName).let { ParsedFile.Questions(it.questions, it.problems) }
             listOf("questions", "mistakes", "items").any { k -> isMistakeArray(obj[k]) } ->
                 mistakes(listOf("questions", "mistakes", "items").firstNotNullOf { k -> obj[k]?.takeIf(::isMistakeArray) } as JsonArray)
             else -> ParsedFile.Unsupported("\"schema\" ফিল্ড নেই বা অজানা: '$schema'")

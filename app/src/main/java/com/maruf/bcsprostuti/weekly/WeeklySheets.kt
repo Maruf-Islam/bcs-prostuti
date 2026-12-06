@@ -44,6 +44,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import com.maruf.bcsprostuti.core.Bn
 import com.maruf.bcsprostuti.data.TaskStatus
@@ -69,22 +70,26 @@ fun WeeklySheet(sheet: WSheet, vm: WeeklyTodayViewModel) {
 }
 
 /**
- * One memorized item: term on top, meaning below, the third field (example sentence for prepositions, English meaning /
- * synonyms …) under it; ✏️ opens the edit dialog when [onEdit] is given.
+ * One memorized item on one line: **term** : meaning, extra (synonyms / English meaning / "উদাহরণ: …" for prepositions);
+ * ✏️ opens the edit dialog when [onEdit] is given.
  */
 @Composable
 fun MemoItemView(m: MemoEntry, modifier: Modifier = Modifier, onEdit: (() -> Unit)? = null) {
     val cs = MaterialTheme.colorScheme
     val d = EntryKind.def(m.kind)
-    Row(modifier, verticalAlignment = Alignment.Top) {
-        Column(Modifier.weight(1f)) {
-            Text(m.term, style = MaterialTheme.typography.titleSmall)
-            Text(m.answer, style = MaterialTheme.typography.bodyMedium, color = cs.primary)
-            if (m.extra.isNotBlank()) Text(
-                d.notePrefix + m.extra, style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant,
+    val text = androidx.compose.ui.text.buildAnnotatedString {
+        withStyle(androidx.compose.ui.text.SpanStyle(fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold, color = cs.onSurface)) { append(m.term) }
+        withStyle(androidx.compose.ui.text.SpanStyle(color = cs.outline)) { append(" : ") }
+        withStyle(androidx.compose.ui.text.SpanStyle(color = cs.primary)) { append(m.answer) }
+        if (m.extra.isNotBlank()) withStyle(
+            androidx.compose.ui.text.SpanStyle(
+                color = cs.onSurfaceVariant,
                 fontStyle = if (m.kind == EntryKind.PREP) androidx.compose.ui.text.font.FontStyle.Italic else null,
-            )
-        }
+            ),
+        ) { append(", " + d.notePrefix + m.extra) }
+    }
+    Row(modifier, verticalAlignment = Alignment.CenterVertically) {
+        Text(text, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f).padding(vertical = 4.dp))
         if (onEdit != null) IconButton(onClick = onEdit) { Icon(Icons.Filled.Edit, "সম্পাদনা", tint = cs.outline) }
     }
 }
