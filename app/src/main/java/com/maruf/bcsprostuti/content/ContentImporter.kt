@@ -42,16 +42,16 @@ class ContentImporter(
 
         val summary: String
             get() = buildList {
-                if (config) add("কনফিগ")
-                if (routine) add("রুটিন")
-                if (mistakes > 0) add("ভুল প্রশ্ন $mistakes")
-                if (quotes > 0) add("উক্তি $quotes")
-                if (chapters > 0) add("অধ্যায় $chapters")
-                if (memo > 0) add("মুখস্থ আইটেম $memo")
-                if (vocab > 0) add("শব্দ $vocab")
-                if (questions > 0) add("নতুন প্রশ্ন $questions")
-                if (repeated > 0) add("আগে থেকেই ছিল $repeated (পরীক্ষার নাম যোগ হলো)")
-            }.joinToString(", ").ifEmpty { "নতুন কিছু নেই" }
+                if (config) add("config")
+                if (routine) add("routine")
+                if (mistakes > 0) add("mistakes $mistakes")
+                if (quotes > 0) add("quotes $quotes")
+                if (chapters > 0) add("chapters $chapters")
+                if (memo > 0) add("memo items $memo")
+                if (vocab > 0) add("words $vocab")
+                if (questions > 0) add("new questions $questions")
+                if (repeated > 0) add("already in the bank $repeated (exam name added)")
+            }.joinToString(", ").ifEmpty { "nothing new" }
     }
 
     /** Upserts subjects from config.json so names/marks stay in sync. */

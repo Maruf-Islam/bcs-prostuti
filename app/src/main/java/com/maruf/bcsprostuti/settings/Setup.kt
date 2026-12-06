@@ -70,12 +70,12 @@ fun SetupChecklist(compact: Boolean, modifier: Modifier = Modifier) {
 
     StitchCard(modifier.padding(horizontal = if (compact) 16.dp else 0.dp, vertical = 8.dp)) {
         Text(
-            if (compact) "রিমাইন্ডার চালু রাখতে ঠিক করুন" else "সেটআপ চেকলিস্ট",
+            if (compact) "Fix these so reminders keep working" else "Setup checklist",
             style = MaterialTheme.typography.titleMedium,
             color = MaterialTheme.colorScheme.primary,
         )
         Spacer(Modifier.width(4.dp))
-        SetupLine("নোটিফিকেশন অনুমতি", status.notifications) {
+        SetupLine("Notification permission", status.notifications) {
             if (Build.VERSION.SDK_INT >= 33 &&
                 ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
             ) {
@@ -86,18 +86,18 @@ fun SetupChecklist(compact: Boolean, modifier: Modifier = Modifier) {
                 )
             }
         }
-        SetupLine("সঠিক সময়ে অ্যালার্ম", status.exactAlarms) {
+        SetupLine("Exact alarms", status.exactAlarms) {
             if (Build.VERSION.SDK_INT >= 31) {
                 context.startActivity(Intent(Settings.ACTION_REQUEST_SCHEDULE_EXACT_ALARM, Uri.parse("package:${context.packageName}")))
             }
         }
-        SetupLine("ব্যাটারি অপ্টিমাইজেশন বন্ধ", status.battery) {
+        SetupLine("Battery optimisation off", status.battery) {
             context.startActivity(Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, Uri.parse("package:${context.packageName}")))
         }
         if (!compact) {
             Text(
-                "Xiaomi/Redmi/Realme/Oppo: অ্যাপ ইনফো → Autostart চালু করুন, আর ব্যাটারি → \"No restrictions\" দিন। " +
-                    "Samsung: সেটিংস → ব্যাটারি → Background usage limits → \"Never sleeping apps\"-এ এই অ্যাপ যোগ করুন।",
+                "Xiaomi/Redmi/Realme/Oppo: App info → turn on Autostart, and Battery → \"No restrictions\". " +
+                    "Samsung: Settings → Battery → Background usage limits → add this app to \"Never sleeping apps\".",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(top = 8.dp),
@@ -121,6 +121,6 @@ private fun SetupLine(label: String, ok: Boolean, onFix: () -> Unit) {
             modifier = Modifier.width(28.dp),
         )
         Column(Modifier.weight(1f)) { Text(label, style = MaterialTheme.typography.bodyLarge) }
-        if (!ok) FilledTonalButton(onClick = onFix) { Text("ঠিক করুন") }
+        if (!ok) FilledTonalButton(onClick = onFix) { Text("Fix") }
     }
 }

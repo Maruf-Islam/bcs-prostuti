@@ -27,6 +27,8 @@ data class AppConfig(
     val texts: Map<String, String> = emptyMap(),
     /** Exam bodies for grouping questions by where they appeared ("পেট্রোবাংলা", "বিসিআইসি" …), matched in `source`. */
     val examBodies: List<ExamBody> = emptyList(),
+    /** Public GitHub repo ("owner/name") with manifest.json + APK releases for over-the-air updates (sync/). */
+    val updateRepo: String = "",
 ) {
     fun subject(id: String): SubjectDef? = subjects.firstOrNull { it.id == id }
     fun subjectByName(name: String): SubjectDef? = subjects.firstOrNull { it.name == name }
@@ -50,14 +52,14 @@ data class AppConfig(
         fun parse(text: String): AppConfig = json.decodeFromString(serializer(), text)
 
         val DEFAULT_TEXTS = mapOf(
-            "morningTitle" to "আজকের টাস্ক: {total}টি",
-            "morningBody" to "বকেয়া {overdue}টি। আবশ্যিক দিয়ে শুরু করুন।",
-            "afternoonTitle" to "এখনও {left}টি বাকি",
+            "morningTitle" to "Today's tasks: {total} ({overdue} overdue)",
+            "morningBody" to "Start with the must-dos. Small steps still add up by tonight.",
+            "afternoonTitle" to "{left} still left",
             "afternoonBody" to "{names}",
-            "eveningTitle" to "আবশ্যিক {left}টি বাকি",
+            "eveningTitle" to "{left} must-do tasks left",
             "eveningBody" to "{names}",
-            "eveningAllMandatoryDone" to "আবশ্যিক শেষ! আরও {left}টি বাকি",
-            "overdueTitle" to "{count}টি কাজ {days}+ দিন ধরে বকেয়া",
+            "eveningAllMandatoryDone" to "Must-dos done! {left} more left",
+            "overdueTitle" to "{count} tasks overdue for {days}+ days",
             "overdueBody" to "{names}",
         )
     }
@@ -72,7 +74,11 @@ data class SubjectDef(
     val marks: Int = 0,
     /** "language" | "bangladesh" | "flexible" */
     val kind: String = "flexible",
-)
+    /** English display name (UI only — `name` stays the stored/matching key). */
+    val nameEn: String = "",
+) {
+    val label: String get() = nameEn.ifBlank { name }
+}
 
 @Serializable
 data class TopicDef(
@@ -91,13 +97,48 @@ data class LiteratureDef(
 )
 
 @Serializable
-data class ExamBody(val id: String, val name: String, val match: List<String> = emptyList())
+data class ExamBody(val id: String, val name: String, val match: List<String> = emptyList(), val nameEn: String = "") {
+    val label: String get() = nameEn.ifBlank { name }
+}
 
 @Serializable
 data class FeatureDef(
     val id: String,
     val name: String,
     val phase: Int = 0,
-    /** false = not implemented yet; the switch is shown disabled. */
+    /** false = not implemented yet; hidden in Settings. */
     val built: Boolean = false,
+    val nameEn: String = "",
 )
+
+/**
+ * English display names for subjects (UI only). Questions, mistakes and content keep the exact Bangla subject `name`
+ * (DB rows, JSON, dedupe and mistake imports depend on it); screens show [en] of it. Filled by ConfigRepository.
+ */
+object SubjectNames {
+    val DEFAULTS = mapOf(
+        "বাংলা ভাষা ও সাহিত্য" to "Bangla Language & Literature",
+        "English Language & Literature" to "English Language & Literature",
+        "বাংলাদেশ বিষয়াবলি" to "Bangladesh Affairs",
+        "আন্তর্জাতিক বিষয়াবলি" to "International Affairs",
+        "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা" to "Geography, Environment & Disaster Management",
+        "সাধারণ বিজ্ঞান" to "General Science",
+        "কম্পিউটার ও তথ্যপ্রযুক্তি" to "Computer & ICT",
+        "গাণিতিক যুক্তি" to "Mathematical Reasoning",
+        "মানসিক দক্ষতা" to "Mental Ability",
+        "নৈতিকতা, মূল্যবোধ ও সুশাসন" to "Ethics, Values & Good Governance",
+        "বিবিধ (ইমপোর্ট)" to "Miscellaneous (imported)",
+    )
+
+    @Volatile
+    private var map: Map<String, String> = DEFAULTS
+
+    fun set(cfg: AppConfig) {
+        map = DEFAULTS + cfg.subjects.filter { it.nameEn.isNotBlank() }.associate { it.name to it.nameEn } +
+            cfg.subjects.filter { it.nameEn.isNotBlank() }.associate { it.id to it.nameEn }
+    }
+
+    /** English name for a stored subject name (or id); unknown names are returned unchanged. */
+    fun en(name: String): String = map[name] ?: name
+
+}

@@ -70,8 +70,8 @@ class ExamViewModel(private val c: AppContainer) : ViewModel() {
                         ?.use { cur -> if (cur.moveToFirst()) cur.getString(0) else null } ?: "questions.json"
                     val text = c.app.contentResolver.openInputStream(uri)!!.bufferedReader().use { it.readText() }
                     val r = c.importer.importText(name, text)
-                    "$name: ${r.summary}" + if (r.problems.isNotEmpty()) "\nসমস্যা ${r.problems.size}টি — " + r.problems.take(3).joinToString("; ") { it.substringAfter(": ") } else ""
-                }.getOrElse { "ইমপোর্ট ব্যর্থ: ${it.message}" }
+                    "$name: ${r.summary}" + if (r.problems.isNotEmpty()) "\n${r.problems.size} problems — " + r.problems.take(3).joinToString("; ") { it.substringAfter(": ") } else ""
+                }.getOrElse { "Import failed: ${it.message}" }
             }
             importMessage.value = Bn.show(lines.joinToString("\n"))
             importing.value = false
@@ -116,29 +116,29 @@ fun ExamScreen(
     val state by vm.ui.collectAsStateWithLifecycle()
     val ui = state ?: return
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 32.dp)) {
-        item { ScreenHeader("পরীক্ষা", "প্রশ্নব্যাংক, সাপ্তাহিক পরীক্ষা ও উক্তি") }
+        item { ScreenHeader("Exams", "Question bank, weekly exam and quotes") }
         item {
             StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     androidx.compose.foundation.layout.Column(Modifier.weight(1f)) {
-                        Text("নিজের পছন্দের পরীক্ষা", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
-                        Text("প্রশ্ন সংখ্যা, বিষয় ও টপিক বেছে নিন", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text("Custom exam", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+                        Text("Pick the number of questions, subjects and topics", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
-                    Button(onClick = onCustomExam) { Text("শুরু") }
+                    Button(onClick = onCustomExam) { Text("Start") }
                 }
             }
         }
         item {
             StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
-                Text("প্রশ্নব্যাংক", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
-                Text("পরীক্ষা → বিষয় → টপিক ধরে সব প্রশ্ন, উত্তর ও ব্যাখ্যাসহ", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text("Question Bank", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+                Text("Exam → subject → topic, with answers and explanations", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 ui.banks.chunked(2).forEach { row ->
                     Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         row.forEach { (id, label, n) ->
                             FilledTonalButton(onClick = { onOpenBank(id) }, modifier = Modifier.weight(1f).heightIn(min = 56.dp)) {
                                 androidx.compose.foundation.layout.Column(horizontalAlignment = Alignment.CenterHorizontally) {
                                     Text(label, style = MaterialTheme.typography.titleSmall)
-                                    Text("${Bn.num(n)}টি", style = MaterialTheme.typography.labelSmall)
+                                    Text("${Bn.num(n)}", style = MaterialTheme.typography.labelSmall)
                                 }
                             }
                         }
@@ -151,25 +151,25 @@ fun ExamScreen(
             StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     androidx.compose.foundation.layout.Column(Modifier.weight(1f)) {
-                        Text("উক্তি", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
-                        Text("লিখিত পরীক্ষার জন্য উক্তি ও অর্থ · ${Bn.num(ui.quotes)}টি", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text("Quotes", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+                        Text("Quotes and meanings for the written exam · ${Bn.num(ui.quotes)}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
-                    Button(onClick = onOpenQuotes) { Text("খুলুন") }
+                    Button(onClick = onOpenQuotes) { Text("Open") }
                 }
             }
         }
         item {
             StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
-                Text("সাপ্তাহিক পরীক্ষা", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+                Text("Weekly exam", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
                 if (ui.openWeekly != null) {
-                    Text(Bn.show("এই সপ্তাহে যা পড়েছেন তা থেকে প্রশ্ন · প্রতি ভুলে −০.৫"), style = MaterialTheme.typography.bodyMedium)
+                    Text(Bn.show("Questions from what you read this week · −0.5 per wrong"), style = MaterialTheme.typography.bodyMedium)
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
-                        Button(onClick = { onStartQuiz(QuizMode.WEEKLY, ui.openWeekly.id, null) }) { Text("এখন পরীক্ষা দিন") }
+                        Button(onClick = { onStartQuiz(QuizMode.WEEKLY, ui.openWeekly.id, null) }) { Text("Take it now") }
                     }
                 } else {
-                    Text("পরের পরীক্ষা: ${Bn.dateWithDay(ui.nextWeekly)}", style = MaterialTheme.typography.bodyMedium)
+                    Text("Next exam: ${Bn.dateWithDay(ui.nextWeekly)}", style = MaterialTheme.typography.bodyMedium)
                     Text(
-                        "শুক্রবার আজকের তালিকায় 'সাপ্তাহিক পরীক্ষা' টাস্ক আসবে।",
+                        "A 'Weekly exam' task appears on Today on Friday.",
                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                 }
@@ -178,7 +178,7 @@ fun ExamScreen(
         if (ui.attempts.isNotEmpty()) {
             item {
                 StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
-                    Text("স্কোরের রেখা", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
+                    Text("Score trend", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
                     val pts = ui.attempts.takeLast(20)
                     LineChart(
                         values = pts.map { if (it.total == 0) 0f else (it.score.toFloat() / it.total * 100f).coerceAtLeast(0f) },
@@ -189,7 +189,7 @@ fun ExamScreen(
             }
         }
         if (ui.attempts.isNotEmpty()) {
-            item { Text("আগের পরীক্ষাগুলো", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(start = 24.dp, top = 16.dp, bottom = 4.dp)) }
+            item { Text("Past exams", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(start = 24.dp, top = 16.dp, bottom = 4.dp)) }
             items(ui.attempts.reversed().take(30), key = { it.id }) { a ->
                 Row(Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 6.dp)) {
                     Column2(a)
@@ -211,14 +211,14 @@ private fun ImportQuestionsCard(vm: ExamViewModel) {
     StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             androidx.compose.foundation.layout.Column(Modifier.weight(1f)) {
-                Text("প্রশ্ন ইমপোর্ট (JSON)", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
-                Text("নিজের MCQ ফাইল যোগ করুন — বিষয় ও টপিক অনুযায়ী নিজে থেকেই প্রশ্নব্যাংকে সাজানো হবে; আগে থেকে থাকা প্রশ্নে শুধু পরীক্ষার নাম যোগ হবে",
+                Text("Import questions (JSON)", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+                Text("Add your own MCQ files — sorted into the bank by subject and topic; repeats only get the exam name added",
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
-            Button(onClick = { picker.launch(arrayOf("application/json", "text/plain", "*/*")) }, enabled = !busy) { Text(if (busy) "চলছে…" else "ফাইল বাছুন") }
+            Button(onClick = { picker.launch(arrayOf("application/json", "text/plain", "*/*")) }, enabled = !busy) { Text(if (busy) "Working…" else "Choose files") }
         }
         androidx.compose.material3.TextButton(onClick = { showFormat = !showFormat }, contentPadding = PaddingValues(0.dp)) {
-            Text(if (showFormat) "ফরম্যাট লুকান" else "JSON ফরম্যাট দেখুন")
+            Text(if (showFormat) "Hide format" else "Show JSON format")
         }
         if (showFormat) Text(
             IMPORT_FORMAT, style = MaterialTheme.typography.bodySmall.copy(fontFamily = androidx.compose.ui.text.font.FontFamily.Monospace),
@@ -227,7 +227,7 @@ private fun ImportQuestionsCard(vm: ExamViewModel) {
         msg?.let { m ->
             Row(verticalAlignment = Alignment.Top, modifier = Modifier.padding(top = 6.dp)) {
                 Text(m, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
-                androidx.compose.material3.TextButton(onClick = { vm.importMessage.value = null }) { Text("ঠিক আছে") }
+                androidx.compose.material3.TextButton(onClick = { vm.importMessage.value = null }) { Text("OK") }
             }
         }
     }
@@ -245,11 +245,11 @@ private const val IMPORT_FORMAT = """[
     "topic": "সমাস"
   }
 ]
-• answer: অপশনের লেখা, অথবা "B" / "খ" / 2
-• options: ["…"] অথবা {"A": "…", "B": "…"}
-• subject, topic, explanation, year: না দিলেও চলবে —
-  বিষয়/টপিক প্রশ্ন দেখে নিজে বসানো হবে
-• {"questions": [ … ]} আকারেও দেওয়া যায়"""
+• answer: the option text, or "B" / "খ" / 2
+• options: ["…"] or {"A": "…", "B": "…"}
+• subject, topic, explanation, year are optional —
+  subject/topic are worked out from the question
+• {"questions": [ … ]} works too"""
 
 @Composable
 private fun Column2(a: ExamAttempt) {
@@ -260,7 +260,7 @@ private fun Column2(a: ExamAttempt) {
         )
         val net = if (a.score == a.score.toLong().toDouble()) a.score.toLong().toString() else "%.1f".format(java.util.Locale.ROOT, a.score)
         Text(
-            "${Bn.digits(net)}/${Bn.num(a.total)} · সঠিক ${Bn.num(a.correct)} · ভুল ${Bn.num(a.wrong)} · বাদ ${Bn.num(a.skipped)}",
+            "${Bn.digits(net)}/${Bn.num(a.total)} · right ${Bn.num(a.correct)} · wrong ${Bn.num(a.wrong)} · skipped ${Bn.num(a.skipped)}",
             style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
     }

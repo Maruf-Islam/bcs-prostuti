@@ -153,8 +153,8 @@ class PlanRepository(
         if (due > 0 && knobs.mistakeReviewPerDay > 0 && Tracks.REVIEW !in open) {
             val n = minOf(due, knobs.mistakeReviewPerDay)
             insertPlanned(today, listOf(PlannedTask(
-                TaskType.REVIEW, Tracks.REVIEW, "", emptyList(), "ভুল প্রশ্ন রিভিশন: ${com.maruf.bcsprostuti.core.Bn.bnCount(n)}",
-                "আগের ভুলগুলো আবার — ঠিক হলে পরের রিভিশন পিছিয়ে যায়", mandatory = false, cursorValue = null,
+                TaskType.REVIEW, Tracks.REVIEW, "", emptyList(), "Mistake review: ${com.maruf.bcsprostuti.core.Bn.bnCount(n)}",
+                "Earlier mistakes again — a right answer pushes the next review back", mandatory = false, cursorValue = null,
             )), startOrder = 900)
         }
         db.dayPlans().upsert(DayPlan(day = today, generatedAt = clock.millis()))

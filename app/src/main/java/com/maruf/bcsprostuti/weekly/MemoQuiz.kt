@@ -96,8 +96,8 @@ object MemoQuiz {
     }
 
     fun stem(item: MemoEntry): String = when (item.kind) {
-        "vocab" -> "'${item.term}' শব্দের অর্থ কী?"
-        "idiom" -> "'${item.term}' — অর্থ কী?"
+        "vocab" -> "What does '${item.term}' mean?"
+        "idiom" -> "'${item.term}' — meaning?"
         else -> EntryKind.def(item.kind).ask.format(item.term)
     }
 
@@ -136,7 +136,7 @@ object MemoQuiz {
         return QuizQuestion(
             key = "g:${item.kind}:${norm(item.term).hashCode()}", subject = subjectOf(item.kind), topic = topicOf(item.kind),
             question = prepQ?.first ?: stem(item), options = (wrong + right).shuffled(rnd), answer = right, explanation = explanation,
-            source = "নিজের মুখস্থ (${groupOf(item.kind)})",
+            source = "My memorized items (${groupOf(item.kind)})",
         )
     }
 

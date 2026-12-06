@@ -5,13 +5,15 @@ import java.time.LocalDate
 import java.time.LocalTime
 
 /**
- * Numbers and date/time text. Every number shown to the user goes through here.
- * [latin] (setting `latinDigits`, default on) shows 0-9 instead of ০-৯. Text stored in the DB (task titles made
- * by the planner) is always written with Bangla digits ([bnNum]); screens pass stored/content text through [show].
+ * Numbers and date/time text for the (English) UI. Every number shown to the user goes through here, always as 0-9.
+ * [show] turns Bangla digits in stored/content text (older task titles, mistake labels) into 0-9; Bangla words stay.
+ * The object keeps its old name so call sites didn't change; [bnNum]/[bnCount] now also write Latin digits
+ * (planner titles are English since v1.20).
  */
 object Bn {
     private const val DIGITS = "০১২৩৪৫৬৭৮৯"
 
+    /** Kept for the old `latinDigits` setting; digits are always 0-9 now. */
     @Volatile
     var latin: Boolean = true
 
@@ -24,49 +26,41 @@ object Bn {
     }
 
     /** Display form of any text (content, stored titles, literals with digits). */
-    fun show(s: String): String = if (latin) latinDigits(s) else s
+    fun show(s: String): String = latinDigits(s)
 
-    fun digits(s: String): String = if (latin) latinDigits(s) else bnDigits(s)
+    fun digits(s: String): String = latinDigits(s)
 
-    fun num(n: Int): String = digits(n.toString())
-    fun num(n: Long): String = digits(n.toString())
-    /** Storage form: always Bangla digits (used by the planner for task titles). */
-    fun bnNum(n: Int): String = bnDigits(n.toString())
+    fun num(n: Int): String = n.toString()
+    fun num(n: Long): String = n.toString()
+    /** Number inside text the planner stores (task titles). */
+    fun bnNum(n: Int): String = n.toString()
 
-    /** "৫টি" */
-    fun count(n: Int): String = "${num(n)}টি"
-    fun bnCount(n: Int): String = "${bnNum(n)}টি"
+    /** "5" — the old "৫টি" counter; callers add their own noun. */
+    fun count(n: Int): String = n.toString()
+    fun bnCount(n: Int): String = n.toString()
 
-    val MONTHS = listOf(
-        "জানুয়ারি", "ফেব্রুয়ারি", "মার্চ", "এপ্রিল", "মে", "জুন",
-        "জুলাই", "আগস্ট", "সেপ্টেম্বর", "অক্টোবর", "নভেম্বর", "ডিসেম্বর",
-    )
-    private val WEEKDAYS = listOf("সোমবার", "মঙ্গলবার", "বুধবার", "বৃহস্পতিবার", "শুক্রবার", "শনিবার", "রবিবার")
-    private val WEEKDAYS_SHORT = listOf("সোম", "মঙ্গল", "বুধ", "বৃহ", "শুক্র", "শনি", "রবি")
+    val MONTHS = listOf("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+    private val WEEKDAYS = listOf("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
+    private val WEEKDAYS_SHORT = listOf("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")
 
     fun weekday(d: DayOfWeek): String = WEEKDAYS[d.value - 1]
     fun weekdayShort(d: DayOfWeek): String = WEEKDAYS_SHORT[d.value - 1]
-    fun date(d: LocalDate): String = "${num(d.dayOfMonth)} ${MONTHS[d.monthValue - 1]} ${num(d.year)}"
-    fun dateShort(d: LocalDate): String = "${num(d.dayOfMonth)} ${MONTHS[d.monthValue - 1]}"
-    fun dateWithDay(d: LocalDate): String = "${weekday(d.dayOfWeek)}, ${date(d)}"
-    fun monthYear(d: LocalDate): String = "${MONTHS[d.monthValue - 1]} ${num(d.year)}"
+    /** "Dec 6, 2026" */
+    fun date(d: LocalDate): String = "${MONTHS[d.monthValue - 1]} ${d.dayOfMonth}, ${d.year}"
+    /** "Dec 6" */
+    fun dateShort(d: LocalDate): String = "${MONTHS[d.monthValue - 1]} ${d.dayOfMonth}"
+    /** "Sunday · Dec 6, 2026" */
+    fun dateWithDay(d: LocalDate): String = "${weekday(d.dayOfWeek)} · ${date(d)}"
+    fun monthYear(d: LocalDate): String = "${java.time.Month.of(d.monthValue).getDisplayName(java.time.format.TextStyle.FULL, java.util.Locale.ENGLISH)} ${d.year}"
 
-    /** "সকাল ৭:০০" */
+    /** "7:00 AM" */
     fun time(t: LocalTime): String {
         val h = t.hour
-        val part = when (h) {
-            in 4..5 -> "ভোর"
-            in 6..11 -> "সকাল"
-            in 12..14 -> "দুপুর"
-            in 15..17 -> "বিকেল"
-            in 18..19 -> "সন্ধ্যা"
-            else -> "রাত"
-        }
         val h12 = when {
             h == 0 -> 12
             h > 12 -> h - 12
             else -> h
         }
-        return "$part ${num(h12)}:${digits(t.minute.toString().padStart(2, '0'))}"
+        return "$h12:${t.minute.toString().padStart(2, '0')} ${if (h < 12) "AM" else "PM"}"
     }
 }

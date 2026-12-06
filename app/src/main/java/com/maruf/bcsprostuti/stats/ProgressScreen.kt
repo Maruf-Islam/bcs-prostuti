@@ -111,21 +111,21 @@ fun ProgressScreen(vm: ProgressViewModel) {
     val state by vm.ui.collectAsStateWithLifecycle()
     val ui = state ?: return
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 32.dp)) {
-        item { ScreenHeader("অগ্রগতি", "একটা খারাপ দিন মানে হার নয়") }
+        item { ScreenHeader("Progress", "One bad day isn't a lost streak") }
         item {
             StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
-                Text("ধারাবাহিকতা", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+                Text("Consistency", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
                 Spacer(Modifier.height(6.dp))
-                ConsistencyLine(Bn.show("শেষ ৭ দিন"), ui.week)
-                ConsistencyLine(Bn.show("শেষ ৩০ দিন"), ui.month)
+                ConsistencyLine(Bn.show("Last 7 days"), ui.week)
+                ConsistencyLine(Bn.show("Last 30 days"), ui.month)
                 Spacer(Modifier.height(8.dp))
                 Text(
-                    "চলতি ধারা: ${Bn.num(ui.streak)} দিন   ·   সেরা: ${Bn.num(ui.best)} দিন",
+                    "Current streak: ${Bn.num(ui.streak)} days   ·   best: ${Bn.num(ui.best)} days",
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.secondary,
                 )
                 Text(
-                    "এক দিন বাদ পড়লে ধারা ভাঙে না; টানা দুই দিন বাদ পড়লে নতুন করে শুরু।",
+                    "Missing one day keeps the streak; two in a row restart it.",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
@@ -133,18 +133,18 @@ fun ProgressScreen(vm: ProgressViewModel) {
         }
         item {
             StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
-                Text("অগ্রগতির রেখা", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
-                Text(Bn.show("প্রতিদিন কত % কাজ শেষ হয়েছে (শেষ ৩০ দিন)"), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text("Progress trend", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+                Text(Bn.show("Share of tasks done each day (last 30 days)"), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 com.maruf.bcsprostuti.ui.components.LineChart(
                     values = ui.daily,
                     labels = ui.dailyLabels,
                     average = com.maruf.bcsprostuti.ui.components.movingAverage(ui.daily, 7),
-                    legend = "দৈনিক %" to Bn.show("৭ দিনের গড়"),
+                    legend = "Daily %" to Bn.show("7-day average"),
                     modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
                 )
                 ui.routine?.let { (name, done, total) ->
                     Spacer(Modifier.height(12.dp))
-                    Text("রুটিন: রাউন্ড ${Bn.num(done / total + 1)} · Day ${Bn.num(done % total + 1)}", style = MaterialTheme.typography.titleSmall)
+                    Text("Routine: round ${Bn.num(done / total + 1)} · Day ${Bn.num(done % total + 1)}", style = MaterialTheme.typography.titleSmall)
                     LinearProgressIndicator(progress = { (done % total).toFloat() / total }, modifier = Modifier.fillMaxWidth().padding(top = 4.dp))
                 }
             }
@@ -152,7 +152,7 @@ fun ProgressScreen(vm: ProgressViewModel) {
         item { CalendarCard(ui) }
         item {
             Text(
-                "বিষয়ভিত্তিক অধ্যায়",
+                "Chapters by subject",
                 style = MaterialTheme.typography.titleLarge,
                 modifier = Modifier.padding(start = 24.dp, top = 20.dp, bottom = 4.dp),
             )
@@ -167,7 +167,7 @@ private fun ConsistencyLine(label: String, v: Pair<Int, Int>) {
     Row(Modifier.fillMaxWidth().padding(vertical = 2.dp), verticalAlignment = Alignment.CenterVertically) {
         Text(label, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
         Text(
-            if (n == 0) "—" else "${Bn.num(n)} দিনের মধ্যে ${Bn.num(c)} দিন",
+            if (n == 0) "—" else "${Bn.num(c)} of ${Bn.num(n)} days",
             style = MaterialTheme.typography.titleSmall,
         )
     }
@@ -181,7 +181,7 @@ private fun CalendarCard(ui: ProgressUi) {
     StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             IconButton(onClick = { month = month.minusMonths(1) }) {
-                Icon(Icons.AutoMirrored.Filled.KeyboardArrowLeft, contentDescription = "আগের মাস")
+                Icon(Icons.AutoMirrored.Filled.KeyboardArrowLeft, contentDescription = "Previous month")
             }
             Text(
                 Bn.monthYear(month),
@@ -190,7 +190,7 @@ private fun CalendarCard(ui: ProgressUi) {
                 modifier = Modifier.weight(1f),
             )
             IconButton(onClick = { month = month.plusMonths(1) }) {
-                Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = "পরের মাস")
+                Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = "Next month")
             }
         }
         // Week starts on Saturday (Bangladesh)
@@ -233,11 +233,11 @@ private fun CalendarCard(ui: ProgressUi) {
         selected?.let { day ->
             val rec = ui.records[day]
             val text = when {
-                rec != null -> "${Bn.date(LocalDate.ofEpochDay(day))}: ${Bn.num(rec.total)}টির মধ্যে ${Bn.num(rec.done)}টি (${Bn.num(rec.percent)}%)" +
-                    if (rec.complete) " · সম্পূর্ণ" else ""
-                day > ui.today -> "${Bn.date(LocalDate.ofEpochDay(day))}: এখনো আসেনি"
-                day < ui.firstDay -> "${Bn.date(LocalDate.ofEpochDay(day))}: অ্যাপ তখনো শুরু হয়নি"
-                else -> "${Bn.date(LocalDate.ofEpochDay(day))}: অ্যাপ খোলা হয়নি"
+                rec != null -> "${Bn.date(LocalDate.ofEpochDay(day))}: ${Bn.num(rec.done)} of ${Bn.num(rec.total)} (${Bn.num(rec.percent)}%)" +
+                    if (rec.complete) " · complete" else ""
+                day > ui.today -> "${Bn.date(LocalDate.ofEpochDay(day))}: not yet"
+                day < ui.firstDay -> "${Bn.date(LocalDate.ofEpochDay(day))}: before the app started"
+                else -> "${Bn.date(LocalDate.ofEpochDay(day))}: app not opened"
             }
             Text(text, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 8.dp))
         }
@@ -279,8 +279,8 @@ private fun DayCell(date: LocalDate, ui: ProgressUi, isSelected: Boolean, onClic
 private fun SubjectRow(s: SubjectProgress) {
     Column(Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 8.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Text(s.name, style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
-            Text("${Bn.num(s.marks)} নম্বর", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary)
+            Text(com.maruf.bcsprostuti.content.SubjectNames.en(s.name), style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
+            Text("${Bn.num(s.marks)} marks", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary)
         }
         if (s.totalChapters > 0) {
             val doneCh = minOf(s.nextChapter, s.totalChapters)
@@ -289,13 +289,13 @@ private fun SubjectRow(s: SubjectProgress) {
                 modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp),
             )
             Text(
-                "${Bn.num(doneCh)}/${Bn.num(s.totalChapters)} অধ্যায় শেষ" + if (s.nextChapter >= s.totalChapters) " · রিভিশন চলছে" else "",
+                "${Bn.num(doneCh)}/${Bn.num(s.totalChapters)} chapters done" + if (s.nextChapter >= s.totalChapters) " · revising" else "",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         } else {
             Text(
-                "${Bn.num(s.nextChapter)}টি অধ্যায় শেষ (অধ্যায়ের তালিকা এখনো যোগ হয়নি)",
+                "${Bn.num(s.nextChapter)} chapters done (no chapter list yet)",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )

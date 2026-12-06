@@ -20,6 +20,8 @@ enum class AlarmKind(val action: String, val requestCode: Int) {
     PROMPT3("com.maruf.bcsprostuti.alarm.PROMPT3", 112),
     PROMPT4("com.maruf.bcsprostuti.alarm.PROMPT4", 113),
     PROMPT5("com.maruf.bcsprostuti.alarm.PROMPT5", 114),
+    BEDTIME("com.maruf.bcsprostuti.alarm.BEDTIME", 120),
+    SYNC("com.maruf.bcsprostuti.alarm.SYNC", 121),
     ;
 
     companion object {
@@ -42,6 +44,7 @@ class AlarmScheduler(private val context: Context) {
         } else cancel(AlarmKind.AFTERNOON)
         schedule(AlarmKind.EVENING, DayClock.nextTrigger(nowMillis, k.evening, zone))
         PROMPTS.forEachIndexed { i, kind -> schedule(kind, DayClock.nextTrigger(nowMillis, PROMPT_TIMES[i], zone)) }
+        if (k.bedtimeRecall) schedule(AlarmKind.BEDTIME, DayClock.nextTrigger(nowMillis, k.bedtime, zone)) else cancel(AlarmKind.BEDTIME)
     }
 
     companion object {

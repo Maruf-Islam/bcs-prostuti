@@ -1,6 +1,6 @@
 {
   "schema": "bcs-config/1",
-  "version": 5,
+  "version": 6,
   "settings": {
     "examDate": null,
     "timezone": "Asia/Dhaka",
@@ -37,7 +37,10 @@
       "weeklyReport": false,
       "restDay": false,
       "writtenNotebook": false
-    }
+    },
+    "bedtimeRecall": true,
+    "bedtimeTime": "22:30",
+    "autoSync": true
   },
   "subjects": [
     {
@@ -45,70 +48,80 @@
       "name": "বাংলা ভাষা ও সাহিত্য",
       "short": "বাংলা",
       "marks": 30,
-      "kind": "language"
+      "kind": "language",
+      "nameEn": "Bangla Language & Literature"
     },
     {
       "id": "english",
       "name": "English Language & Literature",
       "short": "English",
       "marks": 30,
-      "kind": "language"
+      "kind": "language",
+      "nameEn": "English Language & Literature"
     },
     {
       "id": "bangladesh",
       "name": "বাংলাদেশ বিষয়াবলি",
       "short": "বাংলাদেশ",
       "marks": 25,
-      "kind": "bangladesh"
+      "kind": "bangladesh",
+      "nameEn": "Bangladesh Affairs"
     },
     {
       "id": "international",
       "name": "আন্তর্জাতিক বিষয়াবলি",
       "short": "আন্তর্জাতিক",
       "marks": 25,
-      "kind": "flexible"
+      "kind": "flexible",
+      "nameEn": "International Affairs"
     },
     {
       "id": "geography",
       "name": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
       "short": "ভূগোল",
       "marks": 10,
-      "kind": "flexible"
+      "kind": "flexible",
+      "nameEn": "Geography, Environment & Disaster Management"
     },
     {
       "id": "science",
       "name": "সাধারণ বিজ্ঞান",
       "short": "বিজ্ঞান",
       "marks": 15,
-      "kind": "flexible"
+      "kind": "flexible",
+      "nameEn": "General Science"
     },
     {
       "id": "ict",
       "name": "কম্পিউটার ও তথ্যপ্রযুক্তি",
       "short": "আইসিটি",
       "marks": 15,
-      "kind": "flexible"
+      "kind": "flexible",
+      "nameEn": "Computer & ICT"
     },
     {
       "id": "math",
       "name": "গাণিতিক যুক্তি",
       "short": "গণিত",
       "marks": 20,
-      "kind": "flexible"
+      "kind": "flexible",
+      "nameEn": "Mathematical Reasoning"
     },
     {
       "id": "mental",
       "name": "মানসিক দক্ষতা",
       "short": "মানসিক দক্ষতা",
       "marks": 15,
-      "kind": "flexible"
+      "kind": "flexible",
+      "nameEn": "Mental Ability"
     },
     {
       "id": "ethics",
       "name": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
       "short": "নৈতিকতা",
       "marks": 15,
-      "kind": "flexible"
+      "kind": "flexible",
+      "nameEn": "Ethics, Values & Good Governance"
     }
   ],
   "bangladeshSubject": "bangladesh",
@@ -522,54 +535,61 @@
       "id": "mock",
       "name": "সাপ্তাহিক/মাসিক মডেল টেস্ট",
       "phase": 6,
-      "built": false
+      "built": false,
+      "nameEn": "Weekly / monthly model tests"
     },
     {
       "id": "flashcards",
       "name": "ফ্ল্যাশকার্ড",
       "phase": 7,
-      "built": false
+      "built": false,
+      "nameEn": "Flashcards"
     },
     {
       "id": "currentAffairs",
       "name": "সাম্প্রতিক বিষয়াবলি নোটবুক",
       "phase": 8,
-      "built": false
+      "built": false,
+      "nameEn": "Current affairs notebook"
     },
     {
       "id": "studyTimer",
       "name": "স্টাডি টাইমার",
       "phase": 9,
-      "built": false
+      "built": false,
+      "nameEn": "Study timer"
     },
     {
       "id": "weeklyReport",
       "name": "সাপ্তাহিক রিপোর্ট",
       "phase": 9,
-      "built": false
+      "built": false,
+      "nameEn": "Weekly report"
     },
     {
       "id": "restDay",
       "name": "সাপ্তাহিক ক্যাচ-আপ দিন",
       "phase": 9,
-      "built": false
+      "built": false,
+      "nameEn": "Weekly catch-up day"
     },
     {
       "id": "writtenNotebook",
       "name": "লিখিত পরীক্ষার নোটবুক",
       "phase": 9,
-      "built": false
+      "built": false,
+      "nameEn": "Written-exam notebook"
     }
   ],
   "texts": {
-    "morningTitle": "আজকের টাস্ক: {total}টি (বকেয়া {overdue}টি)",
-    "morningBody": "আবশ্যিক দিয়ে শুরু করুন। ছোট ধাপে এগোলেও দিন শেষে হিসাব মিলবে।",
-    "afternoonTitle": "এখনও {left}টি বাকি",
+    "morningTitle": "Today's tasks: {total} ({overdue} overdue)",
+    "morningBody": "Start with the must-dos. Small steps still add up by tonight.",
+    "afternoonTitle": "{left} still left",
     "afternoonBody": "{names}",
-    "eveningTitle": "আবশ্যিক {left}টি বাকি",
+    "eveningTitle": "{left} must-do tasks left",
     "eveningBody": "{names}",
-    "eveningAllMandatoryDone": "আবশ্যিক শেষ! আর {left}টি বাকি",
-    "overdueTitle": "{count}টি কাজ {days}+ দিন ধরে বকেয়া",
+    "eveningAllMandatoryDone": "Must-dos done! {left} more left",
+    "overdueTitle": "{count} tasks overdue for {days}+ days",
     "overdueBody": "{names}"
   },
   "examBodies": [
@@ -583,7 +603,8 @@
         "ডায়াগনস্টিক",
         "Live MCQ",
         "সাপ্তাহিক পরীক্ষা"
-      ]
+      ],
+      "nameEn": "Model Tests"
     },
     {
       "id": "bcs",
@@ -591,7 +612,8 @@
       "match": [
         "বিসিএস",
         "BCS"
-      ]
+      ],
+      "nameEn": "BCS"
     },
     {
       "id": "petrobangla",
@@ -600,7 +622,8 @@
         "পেট্রোবাংলা",
         "Petrobangla",
         "পেট্রোবাংলা"
-      ]
+      ],
+      "nameEn": "Petrobangla"
     },
     {
       "id": "bcic",
@@ -608,7 +631,8 @@
       "match": [
         "বিসিআইসি",
         "BCIC"
-      ]
+      ],
+      "nameEn": "BCIC"
     },
     {
       "id": "subregistrar",
@@ -619,7 +643,8 @@
         "Sub-Registrar",
         "Sub Registrar",
         "Sub-Register"
-      ]
+      ],
+      "nameEn": "Sub-Registrar"
     },
     {
       "id": "bank",
@@ -627,7 +652,8 @@
       "match": [
         "ব্যাংক",
         "Bank"
-      ]
+      ],
+      "nameEn": "Bank"
     },
     {
       "id": "primary",
@@ -635,7 +661,8 @@
       "match": [
         "প্রাথমিক",
         "Primary"
-      ]
+      ],
+      "nameEn": "Primary Teacher"
     },
     {
       "id": "ntrca",
@@ -643,7 +670,8 @@
       "match": [
         "শিক্ষক নিবন্ধন",
         "NTRCA"
-      ]
+      ],
+      "nameEn": "NTRCA"
     },
     {
       "id": "ministry",
@@ -653,7 +681,8 @@
         "অধিদপ্তর",
         "অধিদফতর",
         "কর্মকর্তা"
-      ]
+      ],
+      "nameEn": "Ministry / Directorate"
     },
     {
       "id": "university",
@@ -665,7 +694,9 @@
         "চবি",
         "IBA",
         "ইউনিট"
-      ]
+      ],
+      "nameEn": "University Admission"
     }
-  ]
+  ],
+  "updateRepo": "maruf-islam/bcs-prostuti-updates"
 }

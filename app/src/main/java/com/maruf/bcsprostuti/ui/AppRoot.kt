@@ -66,6 +66,8 @@ import com.maruf.bcsprostuti.tasks.TaskDetailViewModel
 import com.maruf.bcsprostuti.tasks.TodayScreen
 import com.maruf.bcsprostuti.tasks.TodayViewModel
 import kotlinx.coroutines.Dispatchers
+import com.maruf.bcsprostuti.ui.components.dotCanvas
+import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -73,11 +75,11 @@ import kotlinx.coroutines.withContext
 private data class Tab(val route: String, val label: String, val icon: ImageVector)
 
 private val TABS = listOf(
-    Tab("today", "আজ", Icons.Filled.Home),
-    Tab("exams", "পরীক্ষা", Icons.Filled.Edit),
-    Tab("mistakes", "ভুল প্রশ্ন", Icons.Filled.Warning),
-    Tab("progress", "অগ্রগতি", Icons.Filled.DateRange),
-    Tab("settings", "সেটিংস", Icons.Filled.Settings),
+    Tab("today", "Today", Icons.Filled.Home),
+    Tab("exams", "Exams", Icons.Filled.Edit),
+    Tab("mistakes", "Mistakes", Icons.Filled.Warning),
+    Tab("progress", "Progress", Icons.Filled.DateRange),
+    Tab("settings", "Settings", Icons.Filled.Settings),
 )
 
 @Composable
@@ -121,7 +123,8 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
         bottomBar = {
-            if (TABS.any { it.route == route }) {
+            if (TABS.any { it.route == route }) androidx.compose.foundation.layout.Column {
+                androidx.compose.material3.HorizontalDivider(thickness = 1.5.dp, color = com.maruf.bcsprostuti.ui.theme.BcsTheme.colors.ink)
                 NavigationBar(containerColor = MaterialTheme.colorScheme.surfaceContainerLow) {
                     TABS.forEach { tab ->
                         NavigationBarItem(
@@ -142,7 +145,8 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
             }
         },
     ) { padding ->
-        NavHost(nav, startDestination = "today", modifier = Modifier.padding(padding)) {
+        val dots = com.maruf.bcsprostuti.ui.theme.BcsTheme.colors.dots
+        NavHost(nav, startDestination = "today", modifier = Modifier.padding(padding).dotCanvas(dots)) {
             composable("today") {
                 val knobs by c.settings.knobs.collectAsState()
                 if (knobs.routineId == com.maruf.bcsprostuti.weekly.Week.ROUTINE_ID) {
@@ -273,13 +277,13 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
     whatsNew?.takeIf { splash == null && splashChecked }?.let { text ->
         AlertDialog(
             onDismissRequest = { whatsNew = null },
-            title = { Text("নতুন কী — সংস্করণ ${Bn.digits(BuildConfig.VERSION_NAME)}") },
+            title = { Text("What's new — version ${BuildConfig.VERSION_NAME}") },
             text = {
                 androidx.compose.foundation.layout.Column(Modifier.verticalScroll(rememberScrollState())) {
                     com.maruf.bcsprostuti.ui.components.MarkdownText(text)
                 }
             },
-            confirmButton = { TextButton(onClick = { whatsNew = null }) { Text("ঠিক আছে") } },
+            confirmButton = { TextButton(onClick = { whatsNew = null }) { Text("OK") } },
         )
     }
 }

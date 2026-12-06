@@ -17,120 +17,142 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 import com.maruf.bcsprostuti.R
 
-// ---- Palette (Section 7) ----
+// ---- Palettes: "Poster Riso" (light) and "Dark Blue" (dark) ----
 object Palette {
-    val Khadi = Color(0xFFF6F3EC)
-    val KhadiDeep = Color(0xFFECE6DA)
-    val Ink = Color(0xFF26241F)
-    val Neel = Color(0xFF34506B)
-    val Terracotta = Color(0xFF9C6B4E)
-    val Mustard = Color(0xFFB8913F)
-    val Leaf = Color(0xFF4A7A5A)
+    // Poster Riso (light)
+    val Cream = Color(0xFFF4EFE2)
+    val PaperLow = Color(0xFFFCFAF3)
+    val Paper = Color(0xFFEAE2CF)
+    val Highlight = Color(0xFFFFF3B0)
+    val Ink = Color(0xFF14213D)
+    val InkSoft = Color(0xFF3B4764)
+    val Rule = Color(0xFFC6BEA9)
+    val Crimson = Color(0xFFB81D24)
+    val Gold = Color(0xFFE8A825)
+    val Navy = Color(0xFF1B4965)
+    val BurntOrange = Color(0xFFD95D18)
+    val Green = Color(0xFF1B6B3A)
+    val GreenContainer = Color(0xFFDFF3E6)
+    val Red = Color(0xFFA61920)
+    val RedContainer = Color(0xFFFBE2E3)
 
-    // Dark: deep indigo-charcoal
-    val Night = Color(0xFF161A2B)
-    val NightSurface = Color(0xFF1F2438)
-    val NightHigh = Color(0xFF2A3049)
-    val NightInk = Color(0xFFEDE6D6)
-    val NeelLight = Color(0xFFA8C0D8)
-    val TerracottaLight = Color(0xFFE59573)
-    val MustardLight = Color(0xFFEBC56E)
-    val LeafLight = Color(0xFF8BC79A)
+    // Dark Blue
+    val Midnight = Color(0xFF0D1526)
+    val MidLow = Color(0xFF152238)
+    val Mid = Color(0xFF1B2C47)
+    val MidHigh = Color(0xFF1F3557)
+    val Frost = Color(0xFFF4F7FB)
+    val FrostSoft = Color(0xFFB8C7E0)
+    val BlueRule = Color(0xFF5B8DEF)
+    val BlueRuleSoft = Color(0xFF2C436B)
+    val Sky = Color(0xFF4DA3FF)
+    val SkyInk = Color(0xFF091322)
+    val GoldBright = Color(0xFFF5C451)
+    val Coral = Color(0xFFFF6B6B)
+    val Amber = Color(0xFFFF9F43)
+    val Mint = Color(0xFF5CE096)
+    val MintContainer = Color(0xFF133827)
+    val CoralContainer = Color(0xFF3E1920)
 }
 
-/** Extra semantic colours not covered by Material: success and the 3 বকেয়া warning levels. */
+/** Extra semantic colours not covered by Material: success, the 3 warning levels, poster ink/shadow and the dot canvas. */
 @Immutable
 data class BcsColors(
     val success: Color,
+    val successContainer: Color,
     val amber: Color,
     val orange: Color,
     val red: Color,
-    val stitch: Color,
-    val ornament: Color,
-    val ornamentAccent: Color,
+    /** Hard offset shadow behind poster cards / primary buttons. */
+    val shadow: Color,
+    /** Solid card border. */
+    val ink: Color,
+    /** Halftone dots on the background canvas. */
+    val dots: Color,
+    val highlight: Color,
+    // kept for older call sites
+    val stitch: Color = ink,
+    val ornament: Color = shadow,
+    val ornamentAccent: Color = amber,
 )
 
 private val LightBcs = BcsColors(
-    success = Palette.Leaf,
-    amber = Palette.Mustard,
-    orange = Color(0xFFD9752B),
-    red = Color(0xFFB3261E),
-    stitch = Palette.Terracotta.copy(alpha = 0.30f),
-    ornament = Palette.Terracotta,
-    ornamentAccent = Palette.Mustard,
+    success = Palette.Green, successContainer = Palette.GreenContainer, amber = Palette.Gold, orange = Palette.BurntOrange,
+    red = Palette.Red, shadow = Palette.Ink, ink = Palette.Ink, dots = Palette.Ink.copy(alpha = 0.045f), highlight = Palette.Highlight,
+    ornament = Palette.Crimson, ornamentAccent = Palette.Gold,
 )
 
 private val DarkBcs = BcsColors(
-    success = Palette.LeafLight,
-    amber = Palette.MustardLight,
-    orange = Color(0xFFF0A066),
-    red = Color(0xFFF2B8B5),
-    stitch = Palette.TerracottaLight.copy(alpha = 0.45f),
-    ornament = Palette.TerracottaLight,
-    ornamentAccent = Palette.MustardLight,
+    success = Palette.Mint, successContainer = Palette.MintContainer, amber = Palette.GoldBright, orange = Palette.Amber,
+    red = Palette.Coral, shadow = Palette.BlueRule.copy(alpha = 0.55f), ink = Palette.BlueRule, dots = Palette.Frost.copy(alpha = 0.05f),
+    highlight = Palette.MidHigh, ornament = Palette.Sky, ornamentAccent = Palette.GoldBright,
 )
 
 val LocalBcsColors = staticCompositionLocalOf { LightBcs }
 
 private val LightScheme = lightColorScheme(
-    primary = Palette.Neel,
-    onPrimary = Palette.Khadi,
-    primaryContainer = Color(0xFFDDE6EE),
-    onPrimaryContainer = Color(0xFF182B3D),
-    secondary = Palette.Terracotta,
-    onSecondary = Palette.Khadi,
-    secondaryContainer = Color(0xFFF1E4DA),
-    onSecondaryContainer = Color(0xFF3E2618),
-    tertiary = Palette.Mustard,
-    onTertiary = Palette.Ink,
-    tertiaryContainer = Color(0xFFF2E8CF),
-    onTertiaryContainer = Color(0xFF3A2C0A),
-    background = Palette.Khadi,
+    primary = Palette.Crimson,
+    onPrimary = Palette.PaperLow,
+    primaryContainer = Palette.Gold,
+    onPrimaryContainer = Palette.Ink,
+    secondary = Palette.Navy,
+    onSecondary = Palette.PaperLow,
+    secondaryContainer = Color(0xFFD5E2EC),
+    onSecondaryContainer = Palette.Ink,
+    tertiary = Palette.BurntOrange,
+    onTertiary = Palette.PaperLow,
+    tertiaryContainer = Color(0xFFF9DCC8),
+    onTertiaryContainer = Palette.Ink,
+    background = Palette.Cream,
     onBackground = Palette.Ink,
-    surface = Palette.Khadi,
+    surface = Palette.Cream,
     onSurface = Palette.Ink,
-    surfaceVariant = Palette.KhadiDeep,
-    onSurfaceVariant = Color(0xFF5E584E),
-    surfaceContainerLowest = Color(0xFFFDFCF8),
-    surfaceContainerLow = Color(0xFFF9F6F0),
-    surfaceContainer = Color(0xFFF1EDE4),
-    surfaceContainerHigh = Color(0xFFEBE6DB),
-    surfaceContainerHighest = Color(0xFFE5DFD3),
-    outline = Color(0xFF8D867A),
-    outlineVariant = Color(0xFFDCD5C8),
-    error = Color(0xFFB3261E),
+    surfaceVariant = Palette.Paper,
+    onSurfaceVariant = Palette.InkSoft,
+    surfaceContainerLowest = Palette.PaperLow,
+    surfaceContainerLow = Palette.PaperLow,
+    surfaceContainer = Palette.Paper,
+    surfaceContainerHigh = Palette.Highlight,
+    surfaceContainerHighest = Palette.Paper,
+    outline = Palette.Ink,
+    outlineVariant = Palette.Rule,
+    error = Palette.Red,
+    errorContainer = Palette.RedContainer,
+    onErrorContainer = Palette.Red,
 )
 
 private val DarkScheme = darkColorScheme(
-    primary = Palette.NeelLight,
-    onPrimary = Color(0xFF14204A),
-    primaryContainer = Color(0xFF2F4A63),
-    onPrimaryContainer = Color(0xFFDDE6EE),
-    secondary = Palette.TerracottaLight,
-    onSecondary = Color(0xFF4A1E0E),
-    secondaryContainer = Color(0xFF6B3320),
-    onSecondaryContainer = Color(0xFFF6DED3),
-    tertiary = Palette.MustardLight,
-    onTertiary = Color(0xFF3F2E05),
-    tertiaryContainer = Color(0xFF5C4512),
-    onTertiaryContainer = Color(0xFFF6E6BF),
-    background = Palette.Night,
-    onBackground = Palette.NightInk,
-    surface = Palette.Night,
-    onSurface = Palette.NightInk,
-    surfaceVariant = Palette.NightHigh,
-    onSurfaceVariant = Color(0xFFC9C0B0),
-    surfaceContainerLowest = Color(0xFF111423),
-    surfaceContainerLow = Color(0xFF1A1E31),
-    surfaceContainer = Palette.NightSurface,
-    surfaceContainerHigh = Color(0xFF252A40),
-    surfaceContainerHighest = Palette.NightHigh,
-    outline = Color(0xFF948A7C),
-    outlineVariant = Color(0xFF45495E),
-    error = Color(0xFFF2B8B5),
+    primary = Palette.Sky,
+    onPrimary = Palette.SkyInk,
+    primaryContainer = Palette.GoldBright,
+    onPrimaryContainer = Palette.Midnight,
+    secondary = Palette.Coral,
+    onSecondary = Palette.Midnight,
+    secondaryContainer = Palette.CoralContainer,
+    onSecondaryContainer = Palette.Frost,
+    tertiary = Palette.Amber,
+    onTertiary = Palette.Midnight,
+    tertiaryContainer = Color(0xFF3D2A12),
+    onTertiaryContainer = Palette.Frost,
+    background = Palette.Midnight,
+    onBackground = Palette.Frost,
+    surface = Palette.Midnight,
+    onSurface = Palette.Frost,
+    surfaceVariant = Palette.Mid,
+    onSurfaceVariant = Palette.FrostSoft,
+    surfaceContainerLowest = Palette.MidLow,
+    surfaceContainerLow = Palette.MidLow,
+    surfaceContainer = Palette.Mid,
+    surfaceContainerHigh = Palette.MidHigh,
+    surfaceContainerHighest = Palette.MidHigh,
+    outline = Palette.BlueRule,
+    outlineVariant = Palette.BlueRuleSoft,
+    error = Palette.Coral,
+    errorContainer = Palette.CoralContainer,
+    onErrorContainer = Palette.Coral,
 )
 
-// ---- Type: Tiro Bangla headings, Hind Siliguri body (bundled, offline) ----
+// ---- Type: Hind Siliguri everywhere (clean Latin sans + Bangla that never clips); bold display titles ----
 val TiroBangla = FontFamily(Font(R.font.tiro_bangla_regular, FontWeight.Normal))
 val HindSiliguri = FontFamily(
     Font(R.font.hind_siliguri_regular, FontWeight.Normal),
@@ -145,7 +167,8 @@ private val Untrimmed = androidx.compose.ui.text.style.LineHeightStyle(
 )
 private val Padded = androidx.compose.ui.text.PlatformTextStyle(includeFontPadding = true)
 private fun heading(size: Int, line: Int) =
-    TextStyle(fontFamily = TiroBangla, fontSize = size.sp, lineHeight = (line + 4).sp, platformStyle = Padded, lineHeightStyle = Untrimmed)
+    TextStyle(fontFamily = HindSiliguri, fontWeight = FontWeight.Bold, fontSize = size.sp, lineHeight = (line + 4).sp, platformStyle = Padded,
+        lineHeightStyle = Untrimmed, letterSpacing = (-0.2).sp)
 private fun body(size: Int, line: Int, weight: FontWeight = FontWeight.Normal) =
     TextStyle(fontFamily = HindSiliguri, fontSize = size.sp, lineHeight = (line + 3).sp, fontWeight = weight, platformStyle = Padded, lineHeightStyle = Untrimmed)
 
@@ -169,6 +192,7 @@ val BcsTypography = Typography(
 
 @Composable
 fun BcsTheme(themeSetting: String = "system", content: @Composable () -> Unit) {
+    // "light" = Poster Riso, "dark" = Dark Blue
     val dark = when (themeSetting) {
         "light" -> false
         "dark" -> true

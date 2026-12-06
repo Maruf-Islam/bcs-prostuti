@@ -156,7 +156,7 @@ object ContentParser {
         val root: JsonElement = try {
             json.parseToJsonElement(text)
         } catch (e: Exception) {
-            return ParsedFile.Unsupported("JSON পড়া যায়নি: ${e.message?.take(120)}")
+            return ParsedFile.Unsupported("Couldn't read JSON: ${e.message?.take(120)}")
         }
         if (root is JsonArray) {
             val first = root.firstOrNull() as? JsonObject
@@ -165,7 +165,7 @@ object ContentParser {
                 "myAnswer" in first || "wrongCount" in first -> mistakes(root)
                 "word" in first -> vocabFromJson(listIdFor(fileName), root.map { json.decodeFromJsonElement(VocabJson.serializer(), it) })
                 SimpleQuestions.looksLike(root) -> SimpleQuestions.parse(fileName, root, subjectIdByName).let { ParsedFile.Questions(it.questions, it.problems) }
-                else -> ParsedFile.Unsupported("অজানা ফরম্যাট (array)")
+                else -> ParsedFile.Unsupported("Unknown format (array)")
             }
         }
         val obj = root.jsonObject
@@ -174,17 +174,17 @@ object ContentParser {
             schema.startsWith("bcs-config") -> ParsedFile.Config(text)
             schema.startsWith("bcs-content") -> parseContent(listIdFor(fileName), json.decodeFromJsonElement(ContentJson.serializer(), obj), subjectIdByName)
             schema.startsWith("bcs-routine") -> runCatching { ParsedFile.Routine(text, RoutineDoc.parse(text)) }
-                .getOrElse { ParsedFile.Unsupported("রুটিন ফাইল পড়া যায়নি: ${it.message?.take(120)}") }
+                .getOrElse { ParsedFile.Unsupported("Couldn't read routine file: ${it.message?.take(120)}") }
             schema.startsWith("bcs-quotes") -> runCatching {
                 ParsedFile.Quotes(json.decodeFromJsonElement(com.maruf.bcsprostuti.quotes.QuotesFile.serializer(), obj).quotes)
-            }.getOrElse { ParsedFile.Unsupported("উক্তির ফাইল পড়া যায়নি") }
+            }.getOrElse { ParsedFile.Unsupported("Couldn't read quotes file") }
             schema.startsWith("bcs-toc") -> ParsedFile.Content() // a book's table of contents: ingestion bookkeeping only
-            schema.startsWith("bcs-backup") -> ParsedFile.Unsupported("এটি ব্যাকআপ ফাইল — সেটিংস → রিস্টোর ব্যবহার করুন")
+            schema.startsWith("bcs-backup") -> ParsedFile.Unsupported("This is a backup file — use Settings → Restore")
             schema.isEmpty() && SimpleQuestions.listIn(obj) != null ->
                 SimpleQuestions.parse(fileName, SimpleQuestions.listIn(obj)!!, subjectIdByName).let { ParsedFile.Questions(it.questions, it.problems) }
             listOf("questions", "mistakes", "items").any { k -> isMistakeArray(obj[k]) } ->
                 mistakes(listOf("questions", "mistakes", "items").firstNotNullOf { k -> obj[k]?.takeIf(::isMistakeArray) } as JsonArray)
-            else -> ParsedFile.Unsupported("\"schema\" ফিল্ড নেই বা অজানা: '$schema'")
+            else -> ParsedFile.Unsupported("Missing or unknown \"schema\": '$schema'")
         }
     }
 
@@ -201,12 +201,12 @@ object ContentParser {
         val byKey = LinkedHashMap<String, MistakeItem>()
         arr.forEachIndexed { i, el ->
             val m = runCatching { json.decodeFromJsonElement(MistakeJson.serializer(), el) }.getOrNull()
-            if (m == null || nfc(m.question).isEmpty() || nfc(m.answer).isEmpty()) { problems += "mistake #${i + 1}: question/answer ফাঁকা"; return@forEachIndexed }
+            if (m == null || nfc(m.question).isEmpty() || nfc(m.answer).isEmpty()) { problems += "mistake #${i + 1}: empty question/answer"; return@forEachIndexed }
             if (nfc(m.source).startsWith("নমুনা প্রশ্ন")) { skipped++; return@forEachIndexed }
             val key = Srs.normKey(m.question)
             val options = m.options.map(::nfc)
             val answer = nfc(m.answer)
-            if (options.isNotEmpty() && answer !in options) problems += "mistake #${i + 1}: answer অপশনের সাথে মেলে না"
+            if (options.isNotEmpty() && answer !in options) problems += "mistake #${i + 1}: answer is not one of the options"
             val item = MistakeItem(
                 id = nfcOrNull(m.id) ?: Srs.idFor(key), subject = nfc(m.subject), topic = nfc(m.topic), question = nfc(m.question),
                 options = options, answer = answer, myAnswer = nfc(m.myAnswer), explanation = nfc(m.explanation),
@@ -223,13 +223,13 @@ object ContentParser {
         val problems = mutableListOf<String>()
         val seen = HashSet<String>()
         fun dup(kind: String, id: String): Boolean {
-            if (!seen.add("$kind:$id")) { problems += "$kind '$id' দুবার আছে"; return true }
+            if (!seen.add("$kind:$id")) { problems += "$kind '$id' appears twice"; return true }
             return false
         }
 
         val chapters = c.chapters.mapNotNull { ch ->
             val id = nfc(ch.id)
-            if (id.isEmpty() || nfc(ch.title).isEmpty()) { problems += "chapter: id/title ফাঁকা"; return@mapNotNull null }
+            if (id.isEmpty() || nfc(ch.title).isEmpty()) { problems += "chapter: empty id/title"; return@mapNotNull null }
             if (dup("chapter", id)) return@mapNotNull null
             val subj = nfc(ch.subject).let { subjectIdByName[it] ?: it }
             Chapter(
@@ -240,9 +240,9 @@ object ContentParser {
 
         val memo = c.memoItems.mapIndexedNotNull { i, m ->
             val id = nfc(m.id)
-            if (id.isEmpty() || nfc(m.item).isEmpty() || nfc(m.answer).isEmpty()) { problems += "memo #$i: id/item/answer ফাঁকা"; return@mapIndexedNotNull null }
+            if (id.isEmpty() || nfc(m.item).isEmpty() || nfc(m.answer).isEmpty()) { problems += "memo #$i: empty id/item/answer"; return@mapIndexedNotNull null }
             if (dup("memo", id)) return@mapIndexedNotNull null
-            if (m.confidence !in CONFIDENCE) problems += "memo '$id': confidence '${m.confidence}' (high/low হওয়া উচিত)"
+            if (m.confidence !in CONFIDENCE) problems += "memo '$id': confidence '${m.confidence}' (should be high/low)"
             MemoItem(
                 id = id, topicId = nfc(m.topic), sortOrder = if (m.order != 0) m.order else i, item = nfc(m.item), answer = nfc(m.answer),
                 extra = nfcOrNull(m.extra), sourcePage = nfcOrNull(m.sourcePage), confidence = m.confidence.takeIf { it in CONFIDENCE } ?: "low", sample = m.sample,
@@ -254,8 +254,8 @@ object ContentParser {
             val options = q.options.map(::nfc)
             val answer = nfc(q.answer)
             when {
-                id.isEmpty() || nfc(q.question).isEmpty() || answer.isEmpty() -> { problems += "question: id/question/answer ফাঁকা"; return@mapNotNull null }
-                options.isNotEmpty() && answer !in options -> { problems += "question '$id': answer অপশনের সাথে মেলে না"; return@mapNotNull null }
+                id.isEmpty() || nfc(q.question).isEmpty() || answer.isEmpty() -> { problems += "question: empty id/question/answer"; return@mapNotNull null }
+                options.isNotEmpty() && answer !in options -> { problems += "question '$id': answer is not one of the options"; return@mapNotNull null }
                 dup("question", id) -> return@mapNotNull null
             }
             // variant subject names → the exact config name; blank/generic topics → keyword-matched bank topic
@@ -278,9 +278,9 @@ object ContentParser {
         val seen = HashSet<String>()
         val words = items.mapIndexedNotNull { i, v ->
             val word = nfc(v.word)
-            if (word.isEmpty() || nfc(v.meaningBn).isEmpty()) { problems += "vocab #${i + 1}: word/meaning_bn ফাঁকা"; return@mapIndexedNotNull null }
+            if (word.isEmpty() || nfc(v.meaningBn).isEmpty()) { problems += "vocab #${i + 1}: empty word/meaning_bn"; return@mapIndexedNotNull null }
             val id = nfcOrNull(v.id) ?: "v-${slug(word)}"
-            if (!seen.add(id)) { problems += "vocab '$word' দুবার আছে"; return@mapIndexedNotNull null }
+            if (!seen.add(id)) { problems += "vocab '$word' appears twice"; return@mapIndexedNotNull null }
             VocabWord(
                 id = id, listId = listId, sortOrder = v.order ?: i, word = word, meaningBn = nfc(v.meaningBn),
                 synonyms = v.synonyms.map(::nfc).filter { it.isNotEmpty() }, antonyms = v.antonyms.map(::nfc).filter { it.isNotEmpty() },
@@ -297,7 +297,7 @@ object ContentParser {
         val header = rows.first().map { it.trim().lowercase() }
         val iWord = header.indexOf("word")
         val iMeaning = header.indexOfFirst { it == "meaning_bn" || it == "meaning" }
-        if (iWord < 0 || iMeaning < 0) return ParsedFile.Unsupported("CSV হেডার লাগবে: word,meaning_bn,synonyms,antonyms")
+        if (iWord < 0 || iMeaning < 0) return ParsedFile.Unsupported("CSV needs the header: word,meaning_bn,synonyms,antonyms")
         val iSyn = header.indexOf("synonyms")
         val iAnt = header.indexOf("antonyms")
         fun list(row: List<String>, i: Int) =

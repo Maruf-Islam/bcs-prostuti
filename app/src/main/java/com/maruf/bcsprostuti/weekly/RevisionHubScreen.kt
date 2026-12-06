@@ -22,6 +22,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
@@ -64,7 +65,7 @@ class RevisionViewModel(private val c: AppContainer, val weekStart: Long) : View
     }
 
     fun close() { practice.value = null }
-    fun answer(q: QuizQuestion, chosen: String) = viewModelScope.launch(Dispatchers.IO) { c.exams.recordTap(q, chosen, "বৃহস্পতিবার রিভিশন") }
+    fun answer(q: QuizQuestion, chosen: String) = viewModelScope.launch(Dispatchers.IO) { c.exams.recordTap(q, chosen, "Thursday revision") }
 }
 
 /** Thursday Revision Hub: everything memorized this week grouped subject → topic, each group with matching MCQs. */
@@ -77,23 +78,29 @@ fun RevisionHubScreen(vm: RevisionViewModel, onBack: () -> Unit, onOpenEntries: 
     val practice by vm.practice.collectAsStateWithLifecycle()
     val loading by vm.loading.collectAsStateWithLifecycle()
     val expanded = remember { mutableStateMapOf<String, Boolean>() }
+    var editMode by androidx.compose.runtime.saveable.rememberSaveable { androidx.compose.runtime.mutableStateOf(false) }
+    var deck by remember { androidx.compose.runtime.mutableStateOf<Pair<String, List<MemoEntry>>?>(null) }
+    deck?.let { (title, items) -> FlashcardDialog(title, items, onClose = { deck = null }) }
     val cs = MaterialTheme.colorScheme
     LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         item {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "ফিরে যান") }
+                IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Back") }
                 Column(Modifier.weight(1f)) {
-                    Text("রিভিশন হাব", style = MaterialTheme.typography.headlineSmall)
-                    Text("সপ্তাহ: ${Bn.show(Bn.date(LocalDate.ofEpochDay(vm.weekStart)))} থেকে", style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant)
+                    Text("Revision Hub", style = MaterialTheme.typography.headlineSmall)
+                    Text("Week of ${Bn.date(LocalDate.ofEpochDay(vm.weekStart))}", style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant)
                 }
-                SmallAction("আমার লেখা", onOpenEntries)
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                    com.maruf.bcsprostuti.ui.components.Stamp("My entries", onClick = onOpenEntries)
+                    EditToggle(editMode) { editMode = !editMode }
+                }
             }
         }
         val g = groups
-        if (g == null) item { Text("লোড হচ্ছে…", color = cs.onSurfaceVariant) }
-        else if (g.isEmpty()) item { Text("এই সপ্তাহে এখনো কিছু মুখস্থ বা লেখা হয়নি।", color = cs.onSurfaceVariant) }
+        if (g == null) item { Text("Loading…", color = cs.onSurfaceVariant) }
+        else if (g.isEmpty()) item { Text("Nothing memorized or written this week yet.", color = cs.onSurfaceVariant) }
         else g.forEach { (subject, topics) ->
-            item { Text(subject, style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 8.dp)) }
+            item { Text(com.maruf.bcsprostuti.content.SubjectNames.en(subject), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 8.dp)) }
             topics.forEach { (topic, items) ->
                 item(key = "$subject/$topic") {
                     val key = "$subject/$topic"
@@ -103,24 +110,27 @@ fun RevisionHubScreen(vm: RevisionViewModel, onBack: () -> Unit, onOpenEntries: 
                             Row(verticalAlignment = Alignment.CenterVertically) {
                                 Column(Modifier.weight(1f)) {
                                     Text(topic, style = MaterialTheme.typography.titleMedium)
-                                    Text("${Bn.num(items.size)}টি", style = MaterialTheme.typography.labelMedium, color = cs.onSurfaceVariant)
+                                    Text("${Bn.num(items.size)} items", style = MaterialTheme.typography.labelMedium, color = cs.onSurfaceVariant)
                                 }
-                                SmallAction("MCQ") { vm.practise("$topic — অনুশীলন", items) }
+                                Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                                    SmallAction("Flashcards") { deck = topic to items }
+                                    SmallAction("MCQ") { vm.practise("$topic — practice", items) }
+                                }
                             }
                             val shown = if (open) items else items.take(6)
                             shown.forEach { m ->
-                                MemoItemView(if (open || m.kind == EntryKind.PREP) m else m.copy(extra = ""), Modifier.padding(top = 8.dp),
+                                MemoItemView(if (open || m.kind == EntryKind.PREP) m else m.copy(extra = ""), Modifier.padding(top = 4.dp), editing = editMode,
                                     onEdit = m.ref.takeIf { it.isNotBlank() }?.let { r -> { vm.openEdit(r) } })
                             }
                             if (items.size > 6) TextButton(onClick = { expanded[key] = !open }, contentPadding = PaddingValues(0.dp)) {
-                                Text(if (open) "কম দেখান" else "সব ${Bn.num(items.size)}টি দেখুন")
+                                Text(if (open) "Show less" else "Show all ${Bn.num(items.size)}")
                             }
                         }
                     }
                 }
             }
         }
-        if (loading) item { Text("প্রশ্ন খোঁজা হচ্ছে…", color = cs.onSurfaceVariant) }
+        if (loading) item { Text("Finding questions…", color = cs.onSurfaceVariant) }
     }
     practice?.let { (title, qs) ->
         ModalBottomSheet(onDismissRequest = vm::close, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),

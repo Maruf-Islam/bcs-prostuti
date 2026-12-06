@@ -44,6 +44,13 @@ data class WRow(
     val target: Int get() = if (task.type == WType.INPUT) EntryKind.def(task.ref).perDay else task.items.size
 }
 
+/** One day of the Sat–Fri strip on Today. */
+data class DayCell(val day: Long, val status: DayStatus)
+enum class DayStatus { DONE, PARTIAL, MISSED, TODAY, FUTURE, NONE }
+
+/** A day tapped in the week strip / month calendar (not today). */
+data class DayPreview(val day: Long, val tasks: List<TaskEntity>, val plan: List<String>)
+
 data class WeeklyUi(
     val day: Long,
     val date: LocalDate,
@@ -63,6 +70,7 @@ data class WeeklyUi(
     val examDaysLeft: Long?,
     val examOpen: Boolean,
     val consistency: Pair<Int, Int>,
+    val week: List<DayCell> = emptyList(),
 ) {
     val weekStart: Long get() = Week.start(day)
     val allDone: Boolean get() = total > 0 && done >= total && backlog.isEmpty()
@@ -91,6 +99,7 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
     init {
         // opened from a recall notification → show today's 5 prompts
         viewModelScope.launch { c.openPrompts.collect { if (it) { c.openPrompts.value = false; openPrompts() } } }
+        viewModelScope.launch { c.openRecall.collect { if (it) { c.openRecall.value = false; openRecall() } } }
         viewModelScope.launch(Dispatchers.IO) {
             while (isActive) {
                 val t = c.plan.today()
@@ -136,6 +145,17 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
         records[day] = record
         val firstDay = plans.minOfOrNull { it.day } ?: day
         val streak = Stats.streak(records, day, firstDay)
+        val week = (0L..6L).map { Week.start(day) + it }.map { d ->
+            val r = records[d]
+            DayCell(d, when {
+                d == day -> if (r != null && r.complete) DayStatus.DONE else DayStatus.TODAY
+                d > day -> DayStatus.FUTURE
+                r == null || r.total == 0 -> DayStatus.NONE
+                r.complete -> DayStatus.DONE
+                r.done > 0 -> DayStatus.PARTIAL
+                else -> DayStatus.MISSED
+            })
+        }
 
         val prompts = c.weekly.dailyPrompts(day)
         val answered = c.weekly.promptsAnswered(day)
@@ -149,6 +169,7 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
             promptsTotal = prompts.size, promptsOpen = prompts.count { it.id !in answered },
             examDaysLeft = k.exam()?.let { it.toEpochDay() - day }, examOpen = examOpen,
             consistency = Stats.consistency(records, day, firstDay),
+            week = week,
         )
     }
 
@@ -158,9 +179,9 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
 
     fun toggle(row: WRow) = act {
         when {
-            row.locked -> message.value = "আগে অসমাপ্ত কাজগুলো শেষ করুন — তারপর আজকের কাজ খুলবে।"
+            row.locked -> message.value = "Clear the unfinished tasks first — then today's tasks unlock."
             row.task.type == WType.INPUT && !row.done && row.entries == 0 -> sheet.value = WSheet.Input(row.task)
-            row.task.type == WType.EXAM && !row.done -> message.value = "পরীক্ষাটি দিলে নিজেই টিক হবে।"
+            row.task.type == WType.EXAM && !row.done -> message.value = "It ticks itself when you take the exam."
             else -> c.plan.setDone(row.task.id, !row.done)
         }
     }
@@ -171,32 +192,44 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
     fun openStack(t: TaskEntity) = act { sheet.value = WSheet.Stack(t, c.weekly.stack(t.id)) }
     fun openQuestions(t: TaskEntity) = act {
         val qs = c.weekly.questionsFor(t.id)
-        if (qs.isEmpty()) message.value = "এই কাজের সাথে মেলে এমন প্রশ্ন প্রশ্নব্যাংকে এখনো নেই।"
+        if (qs.isEmpty()) message.value = "No matching questions in the bank yet."
         else sheet.value = WSheet.Questions(com.maruf.bcsprostuti.core.Bn.show(t.title), qs)
     }
     fun openPrompts() = act {
         val p = c.weekly.dailyPrompts()
-        if (p.isEmpty()) message.value = "ভুল প্রশ্নের তালিকা এখনো ফাঁকা।"
+        if (p.isEmpty()) message.value = "No mistakes yet."
         else sheet.value = WSheet.Prompts(p, c.weekly.promptsAnswered())
     }
     fun closeSheet() { sheet.value = null }
+
+    /** Flashcard deck over আজ: a task's whole stack, or the bedtime recall deck. */
+    val cards = MutableStateFlow<Pair<String, List<MemoEntry>>?>(null)
+    fun openCards(t: TaskEntity) = act {
+        val items = c.weekly.stack(t.id).flatMap { it.items }
+        if (items.isEmpty()) message.value = "Nothing to review yet — write some items first." else cards.value = com.maruf.bcsprostuti.core.Bn.show(t.title) to items
+    }
+    fun openRecall() = act {
+        val deck = c.weekly.bedtimeDeck()
+        if (deck.isEmpty()) message.value = "Nothing studied or missed today yet." else cards.value = "3-minute bedtime recall" to deck
+    }
+    fun closeCards() { cards.value = null }
 
     fun entries(taskId: Long) = c.weekly.observeEntries(taskId)
     fun addEntry(taskId: Long, term: String, answer: String, note: String) = act { c.weekly.addEntry(taskId, term, answer, note) }
     fun addBulk(taskId: Long, lines: List<EntryParser.Line>) = act {
         val n = c.weekly.addEntries(taskId, lines)
-        message.value = com.maruf.bcsprostuti.core.Bn.show("${com.maruf.bcsprostuti.core.Bn.num(n)}টি যোগ হয়েছে")
+        message.value = com.maruf.bcsprostuti.core.Bn.show("${com.maruf.bcsprostuti.core.Bn.num(n)} added")
     }
 
     // ---- edit any item (typed entry, word, idiom) ----
     fun openEdit(ref: String) = act {
         val t = c.weekly.editTarget(ref)
-        if (t == null) message.value = "আইটেমটি আর পাওয়া যাচ্ছে না।" else editing.value = t
+        if (t == null) message.value = "That item no longer exists." else editing.value = t
     }
     fun closeEdit() { editing.value = null }
     fun saveEdit(ref: String, values: Map<String, String>) = act {
         if (c.weekly.saveEdit(ref, values)) { editing.value = null; reloadStack() }
-        else message.value = "প্রথম দুটি ঘর ফাঁকা রাখা যাবে না।"
+        else message.value = "The first two fields can't be empty."
     }
     fun deleteItem(ref: String) = act { c.weekly.deleteItem(ref); editing.value = null; reloadStack() }
 
@@ -207,12 +240,12 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
     fun deleteEntry(id: Long) = act { c.weekly.deleteEntry(id) }
     fun swap(task: TaskEntity, kind: String) = act {
         if (c.weekly.swapBangla(task.id, kind)) sheet.value = null
-        else message.value = "বদলানো গেল না — আগে লেখা আছে, বা ঐ টপিক অসমাপ্ত তালিকায়।"
+        else message.value = "Can't swap — something is written already, or that topic is in the unfinished list."
     }
 
-    fun answer(q: QuizQuestion, chosen: String) = act { c.exams.recordTap(q, chosen, "আজকের কাজের প্রশ্ন") }
+    fun answer(q: QuizQuestion, chosen: String) = act { c.exams.recordTap(q, chosen, "Task questions") }
     fun answerPrompt(m: MistakeItem, chosen: String) = act {
-        c.exams.recordTap(com.maruf.bcsprostuti.exam.QuizBuilder.fromMistake(m), chosen, "আজকের ৫টি ভুল প্রশ্ন")
+        c.exams.recordTap(com.maruf.bcsprostuti.exam.QuizBuilder.fromMistake(m), chosen, "Today's 5 mistakes")
         c.weekly.markPromptAnswered(m.id)
     }
 
@@ -223,6 +256,30 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
     }
 
     fun messageShown() { message.value = null }
+
+    // ---- week strip / month calendar preview ----
+    val preview = MutableStateFlow<DayPreview?>(null)
+
+    /** Show [day]'s routine: its tasks if it has any (past), else what the weekly routine plans for it (future). */
+    fun previewDay(day: Long) = act {
+        val today = c.plan.today()
+        if (day == today) { preview.value = null; return@act }
+        val tasks = c.db.tasks().dayList(day).filter { it.parentId == null && it.status != TaskStatus.ARCHIVED && it.createdDay <= day }
+        preview.value = DayPreview(day, if (day < today) tasks else emptyList(), planFor(day))
+    }
+    fun backToToday() { preview.value = null }
+
+    private fun planFor(day: Long): List<String> = when (Week.phase(day)) {
+        Phase.REVISION -> listOf("Thursday Revision Hub — revise the whole week with matching MCQs", "Clear any unfinished tasks")
+        Phase.FRIDAY -> listOf("Clear unfinished tasks by day", "Memorizing exam opens at 6 PM (−0.5 per wrong)")
+        Phase.STUDY -> listOf(
+            "5 new Word Smart words + stack",
+            "20 idioms & phrases + stack",
+            "10 appropriate prepositions (write them)",
+            "10 one-word substitutions (write them)",
+        ) + EntryKind.banglaFor(Week.studyIndex(day), Week.number(day)).map { "Bangla: " + EntryKind.def(it).name } +
+            listOf("Morning: Math / Mental · Night: English Grammar", "Rotating reading group (next chapters)")
+    }
 
     companion object {
         /** "Friday night": the memorizing exam opens at this local time on Friday. */

@@ -74,7 +74,7 @@ object WeeklyEngine {
                     val ids = input.vocabIds.subList(start, minOf(input.vocabIds.size, start + input.vocabPerDay))
                     if (ids.isNotEmpty()) {
                         out += PlannedTask(
-                            WType.VOCAB, WTracks.VOCAB, "", ids, "English Vocabulary: ${Bn.bnCount(ids.size)} নতুন শব্দ",
+                            WType.VOCAB, WTracks.VOCAB, "", ids, "English Vocabulary: ${Bn.bnCount(ids.size)} new words",
                             ids.mapNotNull { input.vocabWords[it] }.joinToString(", "), mandatory = true, cursorValue = null,
                         )
                         updates[WTracks.VOCAB] = st.copy(cursor = start + ids.size, lastAssignedDay = today)
@@ -100,8 +100,8 @@ object WeeklyEngine {
                     val key = WTracks.input(kind)
                     if (!free(key)) continue
                     val d = EntryKind.def(kind)
-                    val title = if (d.subject == "bangla") "বাংলা বিরচন: ${d.name} (${Bn.bnCount(d.perDay)})" else "${d.name}: ${Bn.bnCount(d.perDay)}"
-                    out += PlannedTask(WType.INPUT, key, kind, emptyList(), title, "বই থেকে পড়ে নিজে লিখে রাখুন", mandatory = true, cursorValue = null)
+                    val title = if (d.subject == "bangla") "Bangla: ${d.name} (${Bn.bnCount(d.perDay)})" else "${d.name}: ${Bn.bnCount(d.perDay)}"
+                    out += PlannedTask(WType.INPUT, key, kind, emptyList(), title, "Read from the book and write them down", mandatory = true, cursorValue = null)
                     updates[key] = state(key).copy(lastAssignedDay = today, cursor = state(key).cursor + 1)
                 }
                 // ---- Reading slots: today's rotating group + daily Math/Mental and English Grammar ----
@@ -121,25 +121,25 @@ object WeeklyEngine {
                     val st = state(key)
                     val idx = Math.floorMod(st.cursor, chapters.size)
                     val ch = chapters[idx]
-                    val pages = if (ch.pageStart != null) " · পৃ. ${Bn.bnNum(ch.pageStart)}" + (ch.pageEnd?.takeIf { it != ch.pageStart }?.let { "–${Bn.bnNum(it)}" } ?: "") else ""
+                    val pages = if (ch.pageStart != null) " · p. ${Bn.bnNum(ch.pageStart)}" + (ch.pageEnd?.takeIf { it != ch.pageStart }?.let { "–${Bn.bnNum(it)}" } ?: "") else ""
                     out += PlannedTask(
                         WType.READ, key, ch.id, emptyList(), "${slot.time}: ${Reading.STREAM_NAMES[slot.stream] ?: slot.stream}",
-                        "অধ্যায় ${Bn.bnNum(idx + 1)}/${Bn.bnNum(chapters.size)}: ${ch.title}$pages", mandatory = true, cursorValue = st.cursor,
+                        "Chapter ${Bn.bnNum(idx + 1)}/${Bn.bnNum(chapters.size)}: ${ch.title}$pages", mandatory = true, cursorValue = st.cursor,
                     )
                     updates[key] = st.copy(lastAssignedDay = today)
                 }
             }
             Phase.REVISION -> if (free(WTracks.REVISION)) {
                 out += PlannedTask(
-                    WType.REVISION, WTracks.REVISION, weekStart.toString(), emptyList(), "বৃহস্পতিবার রিভিশন হাব",
-                    "এই সপ্তাহের সব মুখস্থ — বিষয় ও টপিক ধরে, সাথে মিলিয়ে MCQ", mandatory = true, cursorValue = null,
+                    WType.REVISION, WTracks.REVISION, weekStart.toString(), emptyList(), "Thursday Revision Hub",
+                    "All of this week's items by subject and topic, with matching MCQs", mandatory = true, cursorValue = null,
                 )
                 updates[WTracks.REVISION] = state(WTracks.REVISION).copy(lastAssignedDay = today)
             }
             Phase.FRIDAY -> if (free(WTracks.EXAM)) {
                 out += PlannedTask(
-                    WType.EXAM, WTracks.EXAM, weekStart.toString(), emptyList(), "সাপ্তাহিক মুখস্থ পরীক্ষা",
-                    "শুক্রবার রাত থেকে · শুধু মুখস্থ অংশ · প্রতি ভুলে −০.৫ · শনিবারের কাজের আগে শেষ করুন", mandatory = true, cursorValue = null,
+                    WType.EXAM, WTracks.EXAM, weekStart.toString(), emptyList(), "Weekly memorizing exam",
+                    "From Friday night · memorized items only · −0.5 per wrong · finish before Saturday's tasks", mandatory = true, cursorValue = null,
                 )
                 updates[WTracks.EXAM] = state(WTracks.EXAM).copy(lastAssignedDay = today)
             }

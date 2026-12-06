@@ -81,12 +81,27 @@ class AppContainer(val app: Application) {
             AlarmKind.AFTERNOON -> reminders.afternoon()
             AlarmKind.EVENING -> reminders.evening()
             AlarmKind.ROLLOVER, null -> Unit
+            AlarmKind.BEDTIME -> bedtimeNotification()
+            AlarmKind.SYNC -> Unit
             else -> AlarmScheduler.PROMPTS.indexOf(kind).takeIf { it >= 0 }?.let { promptNotification(it) }
         }
     }
 
     /** Set by a recall notification's tap: আজ opens the "আজকের ৫টি ভুল প্রশ্ন" drawer. */
     val openPrompts = kotlinx.coroutines.flow.MutableStateFlow(false)
+    /** Set by the bedtime notification's tap: আজ opens the 10-card recall deck. */
+    val openRecall = kotlinx.coroutines.flow.MutableStateFlow(false)
+
+    /** "3-minute bedtime recall" notification (only if there is something from today to recall). */
+    private suspend fun bedtimeNotification() {
+        if (!settings.current().bedtimeRecall) return
+        val deck = weekly.bedtimeDeck()
+        if (deck.isEmpty()) return
+        notifier.show(
+            Notifier.ID_BEDTIME, Notifier.CH_RECALL, "3-minute bedtime recall",
+            "${deck.size} quick cards from what you studied or missed today. Tap to start.", openRecall = true,
+        )
+    }
 
     /** One of today's 5 wrong-question prompts as a notification (skipped if already answered today). */
     private suspend fun promptNotification(i: Int) {
@@ -99,7 +114,7 @@ class AppContainer(val app: Application) {
         )
         notifier.show(
             Notifier.ID_PROMPT_BASE + i, Notifier.CH_RECALL,
-            com.maruf.bcsprostuti.core.Bn.show("ভুল প্রশ্ন ${i + 1}/${prompts.size} — মনে আছে?"), body, openPrompts = true,
+            com.maruf.bcsprostuti.core.Bn.show("Mistake ${i + 1}/${prompts.size} — remember it?"), body, openPrompts = true,
         )
     }
 

@@ -54,6 +54,8 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.flow.debounce
+import kotlinx.coroutines.flow.collectLatest
 
 /**
  * A question that appeared in several exams is stored once (scripts/dedupe.py) with all of them in `source`,
@@ -85,7 +87,7 @@ object ExamFilter {
     }
 
     fun label(exam: String, cfg: AppConfig): String =
-        if (exam == ALL) "সব প্রশ্ন" else if (exam == FIX) "সংশোধন প্রয়োজন" else cfg.examBodies.firstOrNull { it.id == exam }?.name ?: exam
+        if (exam == ALL) "All questions" else if (exam == FIX) "Needs correction" else cfg.examBodies.firstOrNull { it.id == exam }?.label ?: exam
 }
 
 data class BankUi(
@@ -109,6 +111,22 @@ class BankViewModel(
     private val _ui = MutableStateFlow(BankUi())
     val ui: StateFlow<BankUi> = _ui
     val bcsFilter = MutableStateFlow<Int?>(null)
+    /** Global search box (top level): debounced, runs on IO, limited to this exam filter. */
+    val query = MutableStateFlow("")
+    val results = MutableStateFlow<List<Question>?>(null)
+
+    init {
+        viewModelScope.launch(Dispatchers.IO) {
+            @OptIn(kotlinx.coroutines.FlowPreview::class)
+            query.debounce(300).collectLatest { raw ->
+                val q = raw.trim()
+                if (q.length < 2) { results.value = null; return@collectLatest }
+                val allowed = if (exam == ExamFilter.ALL) null else c.questionIndex.entries().filter { it.matches(exam) }.mapTo(HashSet()) { it.meta.id }
+                results.value = c.db.content().searchQuestions(q.replace("%", "").replace("_", "")).filter { allowed == null || it.id in allowed }
+            }
+        }
+    }
+
     /** Taps on this screen: (right, wrong). */
     val tally = MutableStateFlow(0 to 0)
 
@@ -138,7 +156,7 @@ class BankViewModel(
     fun answer(q: Question, chosen: String, right: Boolean) {
         tally.value = tally.value.let { (r, w) -> if (right) (r + 1) to w else r to (w + 1) }
         viewModelScope.launch(Dispatchers.IO) {
-            c.exams.recordTap(com.maruf.bcsprostuti.exam.QuizBuilder.fromQuestion(q), chosen, "প্রশ্নব্যাংক")
+            c.exams.recordTap(com.maruf.bcsprostuti.exam.QuizBuilder.fromQuestion(q), chosen, "Question bank")
         }
     }
 
@@ -148,7 +166,7 @@ class BankViewModel(
             val metas = c.questionIndex.metas(exam)
             val inSubject = subject?.let { s -> metas.filter { it.subject == s } } ?: metas
             val inTopic = topic?.let { t -> if (t == ALL_TOPICS) inSubject else inSubject.filter { it.topic == t } } ?: inSubject
-            val title = listOfNotNull(ExamFilter.label(exam, cfg), subject, topic?.takeIf { it != ALL_TOPICS }).joinToString(" › ")
+            val title = listOfNotNull(ExamFilter.label(exam, cfg), subject?.let { com.maruf.bcsprostuti.content.SubjectNames.en(it) }, topic?.takeIf { it != ALL_TOPICS }).joinToString(" › ")
             _ui.value = when {
                 subject == null -> BankUi(
                     false, title,
@@ -171,7 +189,7 @@ class BankViewModel(
     }
 
     companion object {
-        const val ALL_TOPICS = "সব টপিক"
+        const val ALL_TOPICS = "All topics"
     }
 }
 
@@ -190,7 +208,7 @@ fun BankScreen(
     Column(Modifier.fillMaxSize()) {
         TopAppBar(
             title = { Text(Bn.show(ui.title), maxLines = 1, overflow = TextOverflow.Ellipsis) },
-            navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "ফিরে যান") } },
+            navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back") } },
             colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background),
             windowInsets = WindowInsets(0, 0, 0, 0),
         )
@@ -198,16 +216,39 @@ fun BankScreen(
             Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
             return@Column
         }
+        val query by vm.query.collectAsStateWithLifecycle()
+        val results by vm.results.collectAsStateWithLifecycle()
+        if (vm.subject == null) {
+            androidx.compose.material3.OutlinedTextField(
+                query, { vm.query.value = it }, singleLine = true, placeholder = { Text("Search all questions (Bangla or English)") },
+                trailingIcon = { if (query.isNotEmpty()) IconButton(onClick = { vm.query.value = "" }) { Text("✕") } },
+                modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp),
+            )
+            results?.let { found ->
+                Text(if (found.size >= 200) "First 200 matches" else "${found.size} matches", style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(horizontal = 20.dp, vertical = 4.dp))
+                LazyColumn(contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 40.dp)) {
+                    items(found, key = { "s-" + it.id }) { q ->
+                        com.maruf.bcsprostuti.ui.components.McqCard(
+                            question = q.question, options = q.options, answer = q.answer, explanation = q.explanation,
+                            header = com.maruf.bcsprostuti.content.SubjectNames.en(q.subject) + " · " + q.source, footer = q.answerSource,
+                            needsCorrection = q.confidence == "low", onAnswer = { chosen, right -> vm.answer(q, chosen, right) },
+                        )
+                    }
+                }
+                return@Column
+            }
+        }
         if (vm.topic == null) {
-            if (ui.groups.isEmpty()) EmptyState("এখনো প্রশ্ন নেই", "এই পরীক্ষার প্রশ্নগুলো যোগ হলে এখানে বিষয় ও টপিক অনুযায়ী দেখা যাবে।")
+            if (ui.groups.isEmpty()) EmptyState("No questions yet", "Once questions are added they show here by subject and topic.")
             LazyColumn(contentPadding = PaddingValues(bottom = 32.dp)) {
                 items(ui.groups, key = { it.first }) { (name, n) ->
                     Row(
                         Modifier.fillMaxWidth().heightIn(min = 56.dp).clickable { onOpen(name) }.padding(horizontal = 20.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
-                        Text(Bn.show(name), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
-                        Text("${Bn.num(n)}টি", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.secondary)
+                        Text(Bn.show(com.maruf.bcsprostuti.content.SubjectNames.en(name)), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+                        Text("${Bn.num(n)}", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.secondary)
                     }
                     HorizontalDivider(Modifier.padding(horizontal = 20.dp), color = MaterialTheme.colorScheme.outlineVariant)
                 }
@@ -217,23 +258,23 @@ fun BankScreen(
         val shown = ui.questions.filter { bcs == null || bcs in Sources.bcsNumbers(it.bcs, it.source) }
         Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
-                Text("${Bn.num(shown.size)}টি প্রশ্ন", style = MaterialTheme.typography.titleSmall)
+                Text("${Bn.num(shown.size)} questions", style = MaterialTheme.typography.titleSmall)
                 Text(
-                    if (tally.first + tally.second == 0) "অপশনে চাপ দিয়ে উত্তর যাচাই করুন"
-                    else "সঠিক ${Bn.num(tally.first)} · ভুল ${Bn.num(tally.second)} (ভুলগুলো ভুল প্রশ্নে জমা হয়)",
+                    if (tally.first + tally.second == 0) "Tap an option to check your answer"
+                    else "Right ${Bn.num(tally.first)} · wrong ${Bn.num(tally.second)} (wrong ones go to Mistakes)",
                     style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
             }
-            androidx.compose.material3.OutlinedButton(onClick = { showAll = !showAll }) { Text(if (showAll) "উত্তর লুকান" else "সব উত্তর দেখুন") }
+            androidx.compose.material3.OutlinedButton(onClick = { showAll = !showAll }) { Text(if (showAll) "Hide answers" else "Show all answers") }
         }
         Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp), horizontalArrangement = Arrangement.End) {
-            FilledTonalButton(onClick = onPractice, enabled = shown.isNotEmpty()) { Text("এই টপিকে অনুশীলন") }
+            FilledTonalButton(onClick = onPractice, enabled = shown.isNotEmpty()) { Text("Practise this topic") }
         }
         if (ui.bcsNumbers.size > 1) {
             LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                item { FilterChip(selected = bcs == null, onClick = { vm.bcsFilter.value = null }, label = { Text("সব") }) }
+                item { FilterChip(selected = bcs == null, onClick = { vm.bcsFilter.value = null }, label = { Text("All") }) }
                 items(ui.bcsNumbers) { n ->
-                    FilterChip(selected = bcs == n, onClick = { vm.bcsFilter.value = n }, label = { Text("${Bn.num(n)}তম") })
+                    FilterChip(selected = bcs == n, onClick = { vm.bcsFilter.value = n }, label = { Text("${Bn.num(n)}th") })
                 }
             }
         }

@@ -100,14 +100,14 @@ fun CustomExamScreen(vm: CustomExamViewModel, onBack: () -> Unit, onStart: () ->
 
     Column(Modifier.fillMaxSize()) {
         TopAppBar(
-            title = { Text("নিজের পছন্দের পরীক্ষা") },
-            navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "ফিরে যান") } },
+            title = { Text("Custom exam") },
+            navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back") } },
             colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background),
             windowInsets = WindowInsets(0, 0, 0, 0),
         )
         LazyColumn(contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 32.dp)) {
             item {
-                Text("কোন পরীক্ষার প্রশ্ন থেকে?", style = MaterialTheme.typography.titleMedium)
+                Text("Questions from which exams?", style = MaterialTheme.typography.titleMedium)
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     CustomExamViewModel.EXAMS.forEach { id ->
                         val n = chipCounts[id] ?: 0
@@ -115,7 +115,7 @@ fun CustomExamScreen(vm: CustomExamViewModel, onBack: () -> Unit, onStart: () ->
                     }
                 }
                 Row(Modifier.padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-                    Text("প্রশ্ন সংখ্যা", style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
+                    Text("Questions", style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
                     OutlinedTextField(
                         value = countText, onValueChange = { v -> countText = v.filter { it.isDigit() }.take(3) },
                         singleLine = true, modifier = Modifier.width(110.dp),
@@ -123,10 +123,10 @@ fun CustomExamScreen(vm: CustomExamViewModel, onBack: () -> Unit, onStart: () ->
                     )
                 }
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text("বিষয় বাছুন (নম্বরের অনুপাতে প্রশ্ন ভাগ হবে)", style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
+                    Text("Subjects (split by BCS marks)", style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
                     TextButton(onClick = {
                         if (picked.size == bySubject.size) picked.clear() else bySubject.keys.forEach { if (it !in picked) picked[it] = emptySet() }
-                    }) { Text(if (picked.size == bySubject.size && picked.isNotEmpty()) "সব বাদ" else "সব") }
+                    }) { Text(if (picked.size == bySubject.size && picked.isNotEmpty()) "None" else "All") }
                 }
             }
             items(cfg.subjects.filter { bySubject.containsKey(it.name) }, key = { it.id }) { s ->
@@ -136,15 +136,15 @@ fun CustomExamScreen(vm: CustomExamViewModel, onBack: () -> Unit, onStart: () ->
                     Row(Modifier.fillMaxWidth().clickable { if (on) picked.remove(s.name) else picked[s.name] = emptySet() }, verticalAlignment = Alignment.CenterVertically) {
                         Checkbox(checked = on, onCheckedChange = { if (it) picked[s.name] = emptySet() else picked.remove(s.name) })
                         Column(Modifier.weight(1f)) {
-                            Text(s.name, style = MaterialTheme.typography.titleSmall)
+                            Text(s.label, style = MaterialTheme.typography.titleSmall)
                             Text(
-                                "${Bn.num(s.marks)} নম্বর · ${Bn.num(bySubject[s.name].orEmpty().size)}টি প্রশ্ন" +
-                                    (plan[s.name]?.let { " · এই পরীক্ষায় ${Bn.num(it)}টি" } ?: ""),
+                                "${Bn.num(s.marks)} marks · ${Bn.num(bySubject[s.name].orEmpty().size)} questions" +
+                                    (plan[s.name]?.let { " · ${Bn.num(it)} in this exam" } ?: ""),
                                 style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )
                         }
                         if (on) TextButton(onClick = { openSubject = if (openSubject == s.name) null else s.name }) {
-                            Text(if (picked[s.name].isNullOrEmpty()) "সব টপিক ▾" else "${Bn.num(picked[s.name]!!.size)}টি টপিক ▾")
+                            Text(if (picked[s.name].isNullOrEmpty()) "All topics ▾" else "${Bn.num(picked[s.name]!!.size)} topics ▾")
                         }
                     }
                     if (on && openSubject == s.name) {
@@ -163,15 +163,15 @@ fun CustomExamScreen(vm: CustomExamViewModel, onBack: () -> Unit, onStart: () ->
             item {
                 val total = plan.values.sum()
                 Text(
-                    if (picked.isEmpty()) "কমপক্ষে একটি বিষয় বাছুন" else Bn.show("মোট ${Bn.num(total)}টি প্রশ্ন হবে · প্রতি ভুলে −০.৫") +
-                        if (total < count) " (বাছাই করা অংশে এর বেশি প্রশ্ন নেই)" else "",
+                    if (picked.isEmpty()) "Pick at least one subject" else Bn.show("${Bn.num(total)} questions · −0.5 per wrong") +
+                        if (total < count) " (no more questions in this selection)" else "",
                     style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 12.dp),
                 )
                 Button(
                     onClick = { vm.start(CustomExamSpec(exam, count, picked.toMap())); onStart() },
                     enabled = picked.isNotEmpty() && plan.values.sum() > 0,
                     modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
-                ) { Text("পরীক্ষা শুরু করুন") }
+                ) { Text("Start exam") }
             }
         }
     }

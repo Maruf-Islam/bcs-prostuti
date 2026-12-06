@@ -80,3 +80,21 @@ class SimpleQuestionsTest {
         assertTrue(ContentParser.parse("c.json", content, names) is ParsedFile.Content)
     }
 }
+
+class SubjectNamesTest {
+    @Test
+    fun englishLabelsDoNotChangeStoredBanglaKeys() {
+        val cfg = AppConfig.parse(java.io.File(
+            java.io.File(System.getProperty("user.dir")!!).let { if (java.io.File(it, "content").exists()) it else it.parentFile!! }, "content/config.json",
+        ).readText())
+        SubjectNames.set(cfg)
+        assertEquals("Bangladesh Affairs", SubjectNames.en("বাংলাদেশ বিষয়াবলি"))
+        assertEquals("Mathematical Reasoning", SubjectNames.en("math"))
+        assertEquals("Something else", SubjectNames.en("Something else"))
+        // the stored/matching names stay Bangla
+        assertEquals("বাংলাদেশ বিষয়াবলি", cfg.subject("bangladesh")!!.name)
+        assertEquals("Bangladesh Affairs", cfg.subject("bangladesh")!!.label)
+        assertTrue(cfg.subjects.all { it.nameEn.isNotBlank() })
+        assertEquals("BCS", cfg.examBodies.first { it.id == "bcs" }.label)
+    }
+}

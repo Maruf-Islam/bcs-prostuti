@@ -130,7 +130,7 @@ fun QuizScreen(vm: QuizViewModel, onBack: () -> Unit) {
     Column(Modifier.fillMaxSize()) {
         TopAppBar(
             title = { Text(QuizMode.label(vm.mode)) },
-            navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "ফিরে যান") } },
+            navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back") } },
             actions = { if (examStyle && s.score == null && !s.loading) ElapsedTimer(s.startedAt) },
             colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background),
             windowInsets = WindowInsets(0, 0, 0, 0),
@@ -140,12 +140,12 @@ fun QuizScreen(vm: QuizViewModel, onBack: () -> Unit) {
             s.score != null -> ResultView(s, s.score!!, onBack)
             s.questions.isEmpty() -> Column(Modifier.fillMaxWidth()) {
                 EmptyState(
-                    "এখনো প্রশ্ন নেই",
-                    if (vm.mode == QuizMode.REVIEW) "আজ রিভিশনের মতো কোনো ভুল প্রশ্ন নেই।"
-                    else "এই বিষয়গুলোর প্রশ্নব্যাংক এখনো যোগ হয়নি। বই/প্রশ্নপত্রে পরীক্ষা দিয়ে নিচের বোতামে টিক দিন।",
+                    "No questions yet",
+                    if (vm.mode == QuizMode.REVIEW) "No mistakes are due today."
+                    else "No questions for these subjects yet. Take the test on paper and tick it below.",
                 )
                 Row(Modifier.fillMaxWidth().padding(16.dp), horizontalArrangement = Arrangement.Center) {
-                    Button(onClick = { vm.completeWithoutQuiz(onBack) }) { Text("পরীক্ষা দিয়েছি — টিক দিন") }
+                    Button(onClick = { vm.completeWithoutQuiz(onBack) }) { Text("Done on paper — tick it") }
                 }
             }
             else -> QuestionView(s, vm, examStyle, onSubmit = { confirmSubmit = true })
@@ -156,10 +156,10 @@ fun QuizScreen(vm: QuizViewModel, onBack: () -> Unit) {
         val unanswered = s.questions.count { s.chosen[it.key] == null }
         AlertDialog(
             onDismissRequest = { confirmSubmit = false },
-            title = { Text("জমা দেবেন?") },
-            text = { Text(if (unanswered > 0) "${Bn.count(unanswered)} প্রশ্নের উত্তর দেননি — সেগুলো বাদ ধরা হবে (নম্বর কাটবে না)।" else "সব প্রশ্নের উত্তর দিয়েছেন।") },
-            confirmButton = { TextButton(onClick = { confirmSubmit = false; vm.submit() }) { Text("জমা দিন") } },
-            dismissButton = { TextButton(onClick = { confirmSubmit = false }) { Text("আরেকটু দেখি") } },
+            title = { Text("Submit?") },
+            text = { Text(if (unanswered > 0) "${Bn.count(unanswered)} unanswered — they count as skipped (no penalty)." else "All questions answered.") },
+            confirmButton = { TextButton(onClick = { confirmSubmit = false; vm.submit() }) { Text("Submit") } },
+            dismissButton = { TextButton(onClick = { confirmSubmit = false }) { Text("Keep going") } },
         )
     }
 }
@@ -192,11 +192,11 @@ private fun QuestionView(s: QuizUi, vm: QuizViewModel, examStyle: Boolean, onSub
             modifier = Modifier.fillMaxWidth().padding(vertical = 6.dp),
         )
         Text(
-            "প্রশ্ন ${Bn.num(s.index + 1)}/${Bn.num(s.questions.size)}" + if (examStyle) " · উত্তর দিয়েছেন ${Bn.num(s.chosen.values.count { it != null })}" else "",
+            "Question ${Bn.num(s.index + 1)}/${Bn.num(s.questions.size)}" + if (examStyle) " · answered ${Bn.num(s.chosen.values.count { it != null })}" else "",
             style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         StitchCard(Modifier.padding(vertical = 10.dp)) {
-            Text(Bn.show("${q.subject} · ${q.topic}"), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary)
+            Text(Bn.show("${com.maruf.bcsprostuti.content.SubjectNames.en(q.subject)} · ${q.topic}"), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary)
             Spacer(Modifier.size(4.dp))
             com.maruf.bcsprostuti.ui.components.MarkedText(q.question, MaterialTheme.typography.titleMedium)
             if (q.source.isNotBlank()) {
@@ -240,18 +240,18 @@ private fun QuestionView(s: QuizUi, vm: QuizViewModel, examStyle: Boolean, onSub
         Spacer(Modifier.size(12.dp))
         Row(Modifier.fillMaxWidth().padding(bottom = 24.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             if (examStyle) {
-                OutlinedButton(onClick = { vm.go(-1) }, enabled = s.index > 0) { Text("আগের") }
+                OutlinedButton(onClick = { vm.go(-1) }, enabled = s.index > 0) { Text("Previous") }
                 Spacer(Modifier.weight(1f))
                 if (s.index < s.questions.size - 1) {
-                    Button(onClick = { vm.go(1) }) { Text(if (chosen == null) "এড়িয়ে যান" else "পরের") }
+                    Button(onClick = { vm.go(1) }) { Text(if (chosen == null) "Skip" else "Next") }
                 }
-                OutlinedButton(onClick = onSubmit) { Text("জমা দিন") }
+                OutlinedButton(onClick = onSubmit) { Text("Submit") }
             } else {
                 Spacer(Modifier.weight(1f))
                 if (!s.revealed) {
-                    OutlinedButton(onClick = { vm.next() }) { Text("জানি না / পরের") }
+                    OutlinedButton(onClick = { vm.next() }) { Text("Don't know / next") }
                 } else {
-                    Button(onClick = { vm.next() }) { Text(if (s.index >= s.questions.size - 1) "শেষ করুন" else "পরের প্রশ্ন") }
+                    Button(onClick = { vm.next() }) { Text(if (s.index >= s.questions.size - 1) "Finish" else "Next question") }
                 }
             }
         }
@@ -263,13 +263,13 @@ private fun Explanation(q: QuizQuestion, chosen: String?) {
     val colors = BcsTheme.colors
     Column(Modifier.padding(top = 8.dp)) {
         com.maruf.bcsprostuti.ui.components.MarkedText(
-            if (chosen == q.answer) "সঠিক!" else "সঠিক উত্তর: ${q.answer}",
+            if (chosen == q.answer) "Correct!" else "Right answer: ${q.answer}",
             MaterialTheme.typography.titleSmall,
             color = if (chosen == q.answer) colors.success else colors.red,
         )
         if (q.explanation.isNotBlank()) com.maruf.bcsprostuti.ui.components.MarkedText(q.explanation, MaterialTheme.typography.bodyMedium)
         if (q.answerSource.isNotBlank()) {
-            Text(Bn.show("সূত্র: ${q.answerSource}"), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(Bn.show("Source: ${q.answerSource}"), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
     }
 }
@@ -280,28 +280,28 @@ private fun ResultView(s: QuizUi, score: Score, onBack: () -> Unit) {
     LazyColumn(Modifier.fillMaxSize().padding(horizontal = 16.dp)) {
         item {
             StitchCard(Modifier.padding(vertical = 10.dp)) {
-                Text("ফলাফল", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+                Text("Result", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
                 Text(
                     "${Bn.digits(formatNet(score.net))} / ${Bn.num(score.total)}  (${Bn.num(score.percent)}%)",
                     style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold,
                 )
                 Text(
-                    "সঠিক ${Bn.num(score.correct)} · ভুল ${Bn.num(score.wrong)} (−${Bn.digits(formatNet(score.wrong * 0.5))}) · বাদ ${Bn.num(score.skipped)}",
+                    "Right ${Bn.num(score.correct)} · wrong ${Bn.num(score.wrong)} (−${Bn.digits(formatNet(score.wrong * 0.5))}) · skipped ${Bn.num(score.skipped)}",
                     style = MaterialTheme.typography.bodyMedium,
                 )
                 if (score.wrong > 0) {
-                    Text("ভুলগুলো ভুল প্রশ্ন ব্যাংকে যোগ হয়েছে।", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text("Wrong answers were added to Mistakes.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) { Button(onClick = onBack) { Text("ঠিক আছে") } }
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) { Button(onClick = onBack) { Text("OK") } }
             }
         }
         val wrong = s.questions.filter { s.chosen[it.key] != null && s.chosen[it.key] != it.answer }
-        if (wrong.isNotEmpty()) item { Text("যেগুলো ভুল হয়েছে", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 8.dp)) }
+        if (wrong.isNotEmpty()) item { Text("What went wrong", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 8.dp)) }
         items(wrong, key = { it.key }) { q ->
             StitchCard(Modifier.padding(vertical = 5.dp)) {
                 com.maruf.bcsprostuti.ui.components.MarkedText(q.question, MaterialTheme.typography.titleSmall)
-                com.maruf.bcsprostuti.ui.components.MarkedText("আপনার উত্তর: ${s.chosen[q.key]}", MaterialTheme.typography.bodyMedium, color = colors.red)
-                com.maruf.bcsprostuti.ui.components.MarkedText("সঠিক: ${q.answer}", MaterialTheme.typography.bodyMedium, color = colors.success)
+                com.maruf.bcsprostuti.ui.components.MarkedText("Your answer: ${s.chosen[q.key]}", MaterialTheme.typography.bodyMedium, color = colors.red)
+                com.maruf.bcsprostuti.ui.components.MarkedText("Right: ${q.answer}", MaterialTheme.typography.bodyMedium, color = colors.success)
                 if (q.explanation.isNotBlank()) com.maruf.bcsprostuti.ui.components.MarkedText(q.explanation, MaterialTheme.typography.bodySmall)
             }
         }

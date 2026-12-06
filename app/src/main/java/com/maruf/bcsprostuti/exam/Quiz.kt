@@ -39,18 +39,18 @@ object QuizMode {
     const val MEMORIZE = "memorize"
 
     fun label(mode: String) = when (mode) {
-        WEEKLY -> "সাপ্তাহিক পরীক্ষা"
-        CUSTOM -> "নিজের পছন্দের পরীক্ষা"
-        MEMORIZE -> "সাপ্তাহিক মুখস্থ পরীক্ষা"
-        REVIEW -> "ভুল প্রশ্ন রিভিশন"
-        else -> "অনুশীলন"
+        WEEKLY -> "Weekly exam"
+        CUSTOM -> "Custom exam"
+        MEMORIZE -> "Weekly memorizing exam"
+        REVIEW -> "Mistake review"
+        else -> "Practice"
     }
 
     /** Exam-style (answers hidden until submit) vs. practice-style (feedback after each answer). */
     fun examStyle(mode: String) = mode == WEEKLY || mode == CUSTOM || mode == MEMORIZE
 }
 
-/** What the user picked in "নিজের পছন্দের পরীক্ষা": exam source, size, and subject -> topics (empty = all topics). */
+/** What the user picked in "Custom exam": exam source, size, and subject -> topics (empty = all topics). */
 data class CustomExamSpec(val exam: String, val count: Int, val subjects: Map<String, Set<String>>)
 
 object QuizBuilder {

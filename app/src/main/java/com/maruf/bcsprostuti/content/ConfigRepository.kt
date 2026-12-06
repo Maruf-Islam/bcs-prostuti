@@ -12,12 +12,13 @@ class ConfigRepository(private val context: Context, private val kv: KvDao) {
         context.assets.open("content/config.json").bufferedReader().use { AppConfig.parse(it.readText()) }
     }.getOrDefault(AppConfig())
 
-    private val _config = MutableStateFlow(bundled)
+    private val _config = MutableStateFlow(bundled).also { SubjectNames.set(bundled) }
     val config: StateFlow<AppConfig> = _config
 
     suspend fun init() {
         val imported = kv.get(KEY_IMPORTED)?.value?.let { runCatching { AppConfig.parse(it) }.getOrNull() }
         if (imported != null && imported.version > bundled.version) _config.value = imported
+        SubjectNames.set(_config.value)
     }
 
     /** Called by the importer for a config file inside a content pack. */
@@ -26,6 +27,7 @@ class ConfigRepository(private val context: Context, private val kv: KvDao) {
         if (parsed.version >= _config.value.version) {
             kv.put(KvEntry(KEY_IMPORTED, text))
             _config.value = parsed
+            SubjectNames.set(parsed)
         }
         return parsed
     }

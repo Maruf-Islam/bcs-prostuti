@@ -37,7 +37,7 @@ fun ProgressRing(
     Box(
         modifier
             .size(size)
-            .semantics { contentDescription = "${Bn.num(total)}টির মধ্যে ${Bn.num(done)}টি শেষ" },
+            .semantics { contentDescription = "${Bn.num(done)} of ${Bn.num(total)} done" },
         contentAlignment = Alignment.Center,
     ) {
         Canvas(Modifier.size(size)) {

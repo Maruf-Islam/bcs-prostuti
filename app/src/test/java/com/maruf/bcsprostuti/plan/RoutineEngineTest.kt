@@ -102,7 +102,7 @@ class RoutineEngineTest {
 
     @Test
     fun mistakeReviewTaskWhenSomethingIsDue() {
-        assertTrue(Sim(due = 3).day(start).any { it.type == TaskType.REVIEW && it.title.contains("৩") })
+        assertTrue(Sim(due = 3).day(start).any { it.type == TaskType.REVIEW && it.title.contains("3") })
         assertFalse(Sim(due = 0).day(start).any { it.type == TaskType.REVIEW })
     }
 
@@ -112,7 +112,7 @@ class RoutineEngineTest {
         for (i in 0L until 112) { sim.day(start + i); sim.tick() }
         val next = sim.day(start + 112)
         assertEquals("main:1", next.first { it.trackKey == Tracks.routine("main") }.ref)
-        assertTrue(next.first { it.trackKey == Tracks.routine("main") }.subtitle.contains("রাউন্ড ২"))
+        assertTrue(next.first { it.trackKey == Tracks.routine("main") }.subtitle.contains("round 2"))
     }
 
     @Test

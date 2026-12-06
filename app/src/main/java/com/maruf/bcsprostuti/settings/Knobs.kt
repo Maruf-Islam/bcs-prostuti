@@ -50,6 +50,11 @@ data class Knobs(
     val weeklyExamQuestions: Int = 25,
     val mistakeReviewPerDay: Int = 20,
     val features: Map<String, Boolean> = emptyMap(),
+    /** "3-minute bedtime recall": a notification at [bedtimeTime] opening 10 cards from today's items / mistakes. */
+    val bedtimeRecall: Boolean = true,
+    val bedtimeTime: String = "22:30",
+    /** Daily background content sync from the public updates repo (unmetered network only). */
+    val autoSync: Boolean = true,
 ) {
     fun routineStartDay(): Long? = routineStart?.let { runCatching { LocalDate.parse(it).toEpochDay() }.getOrNull() }
     fun zone(): ZoneId = runCatching { ZoneId.of(timezone) }.getOrDefault(ZoneId.of("Asia/Dhaka"))
@@ -59,6 +64,7 @@ data class Knobs(
     val morning: LocalTime get() = time(morningTime, LocalTime.of(7, 0))
     val afternoon: LocalTime get() = time(afternoonTime, LocalTime.of(15, 0))
     val evening: LocalTime get() = time(eveningTime, LocalTime.of(21, 0))
+    val bedtime: LocalTime get() = time(bedtimeTime, LocalTime.of(22, 30))
 
     /** Clamp values into sane ranges so a typo in config.json can't break the planner. */
     fun sanitized(): Knobs = copy(

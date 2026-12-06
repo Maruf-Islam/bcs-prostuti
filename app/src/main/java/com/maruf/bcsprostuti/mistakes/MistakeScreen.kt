@@ -106,7 +106,7 @@ class MistakeViewModel(private val c: AppContainer) : ViewModel() {
     /** Answered in the list by tapping an option: counts as a revision (SRS step), like the review quiz. */
     fun answer(m: MistakeItem, chosen: String) {
         viewModelScope.launch(Dispatchers.IO) {
-            c.exams.recordTap(com.maruf.bcsprostuti.exam.QuizBuilder.fromMistake(m), chosen, "ভুল প্রশ্ন")
+            c.exams.recordTap(com.maruf.bcsprostuti.exam.QuizBuilder.fromMistake(m), chosen, "Mistakes")
         }
     }
 
@@ -115,8 +115,8 @@ class MistakeViewModel(private val c: AppContainer) : ViewModel() {
             message.value = runCatching {
                 val text = c.app.contentResolver.openInputStream(uri)!!.bufferedReader().use { it.readText() }
                 val r = c.importer.importText("mistakes.json", text)
-                "ইমপোর্ট: ${r.summary}" + if (r.problems.isNotEmpty()) " · সমস্যা ${Bn.num(r.problems.size)}টি" else ""
-            }.getOrElse { "ইমপোর্ট ব্যর্থ: ${it.message}" }
+                "Imported: ${r.summary}" + if (r.problems.isNotEmpty()) " · ${Bn.num(r.problems.size)} problems" else ""
+            }.getOrElse { "Import failed: ${it.message}" }
         }
     }
 
@@ -130,8 +130,8 @@ class MistakeViewModel(private val c: AppContainer) : ViewModel() {
                 val json = Json { prettyPrint = true; encodeDefaults = true }
                 val text = json.encodeToString(MistakeExport.serializer(), MistakeExport(exportedAt = Instant.now().toString(), questions = items))
                 c.app.contentResolver.openOutputStream(uri, "wt")!!.bufferedWriter().use { it.write(text) }
-                "এক্সপোর্ট হয়েছে: ${Bn.num(items.size)}টি প্রশ্ন"
-            }.getOrElse { "এক্সপোর্ট ব্যর্থ: ${it.message}" }
+                "Exported ${Bn.num(items.size)} questions"
+            }.getOrElse { "Export failed: ${it.message}" }
         }
     }
 }
@@ -152,33 +152,33 @@ fun MistakeScreen(vm: MistakeViewModel, onStartReview: (taskId: Long) -> Unit) {
 
     Box(Modifier.fillMaxSize()) {
         LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 40.dp)) {
-            item { ScreenHeader("ভুল প্রশ্ন ব্যাংক", "${Bn.num(ui.all.size)}টি প্রশ্ন") }
+            item { ScreenHeader("Mistakes", "${Bn.num(ui.all.size)} questions") }
             item {
                 StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                     Text(
-                        "আজ রিভিশন: ${Bn.num(ui.due)} · নতুন ${Bn.num(ui.fresh)} · আয়ত্তে ${Bn.num(ui.mastered)}",
+                        "Due today ${Bn.num(ui.due)} · new ${Bn.num(ui.fresh)} · mastered ${Bn.num(ui.mastered)}",
                         style = MaterialTheme.typography.titleMedium,
                     )
                     Text(
-                        "আয়ত্তে (পরীক্ষায় যুক্ত): ${Bn.num(ui.graduated)}টি",
+                        "Moved to Exam Bank: ${Bn.num(ui.graduated)}",
                         style = MaterialTheme.typography.labelLarge, color = com.maruf.bcsprostuti.ui.theme.BcsTheme.colors.success,
                     )
                     Text(
-                        Bn.show("ঠিক হলে পরের রিভিশন পিছিয়ে যায় (১, ১, ৩, ৭, ২১ দিন)। ভিন্ন ৩ দিনে টানা ৩ বার ঠিক হলে প্রশ্নটি স্বয়ংক্রিয়ভাবে পরীক্ষা (প্রশ্নব্যাংক) সেকশনে চলে যাবে। একই দিনে বারবার ঠিক করলে একবারই গোনা হয়; পরে ভুল করলে আবার এখানে ফিরে আসবে।"),
+                        "Intervals: 1, 1, 3, 7, 21d · 3 right on 3 different days → moves to Exam Bank\nSame-day repeats count once; a later wrong answer brings it back.",
                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                     Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Button(onClick = { onStartReview(ui.reviewTaskId) }, enabled = ui.due > 0) { Text("রিভিশন শুরু") }
-                        OutlinedButton(onClick = { importer.launch(arrayOf("application/json", "*/*")) }) { Text("ইমপোর্ট") }
-                        OutlinedButton(onClick = { exporter.launch("mistakes-${java.time.LocalDate.now()}.json") }) { Text("এক্সপোর্ট") }
+                        Button(onClick = { onStartReview(ui.reviewTaskId) }, enabled = ui.due > 0) { Text("Start review") }
+                        OutlinedButton(onClick = { importer.launch(arrayOf("application/json", "*/*")) }) { Text("Import") }
+                        OutlinedButton(onClick = { exporter.launch("mistakes-${java.time.LocalDate.now()}.json") }) { Text("Export") }
                     }
                 }
             }
-            if (ui.all.isEmpty()) item { EmptyState("কোনো ভুল প্রশ্ন নেই", "ওয়েব ভুল প্রশ্ন ব্যাংকের JSON ইমপোর্ট করুন, বা পরীক্ষায় ভুল করলে এখানে জমা হবে।") }
+            if (ui.all.isEmpty()) item { EmptyState("No mistakes", "Import the web mistake bank JSON, or wrong answers will collect here.") }
             val now = java.time.Instant.ofEpochMilli(System.currentTimeMillis())
             when {
                 subject == null -> {
-                    item { SectionTitle("কোন বিষয়ে বেশি ভুল — এখানে বেশি মনোযোগ দিন") }
+                    item { SectionTitle("Weakest Subjects") }
                     val bySubject = ui.all.groupBy { it.subject }.toList().sortedByDescending { it.second.size }
                     val max = bySubject.maxOfOrNull { it.second.size } ?: 1
                     items(bySubject, key = { "s-" + it.first }) { (name, list) ->
@@ -186,23 +186,23 @@ fun MistakeScreen(vm: MistakeViewModel, onStartReview: (taskId: Long) -> Unit) {
                     }
                 }
                 topic == null -> {
-                    item { BackRow(subject!!) { subject = null } }
+                    item { BackRow(com.maruf.bcsprostuti.content.SubjectNames.en(subject!!)) { subject = null } }
                     val inSubject = ui.all.filter { it.subject == subject }
-                    val byTopic = inSubject.groupBy { it.topic.ifBlank { "অন্যান্য" } }.toList().sortedByDescending { it.second.size }
+                    val byTopic = inSubject.groupBy { it.topic.ifBlank { "Other" } }.toList().sortedByDescending { it.second.size }
                     val max = byTopic.maxOfOrNull { it.second.size } ?: 1
                     items(byTopic, key = { "t-" + it.first }) { (name, list) ->
                         GroupRow(name, list.size, max, list.count { it.options.size >= 2 && Srs.isDue(it, now) }) { topic = name }
                     }
                 }
                 else -> {
-                    item { BackRow("$subject › $topic") { topic = null } }
+                    item { BackRow("${com.maruf.bcsprostuti.content.SubjectNames.en(subject!!)} › $topic") { topic = null } }
                     // stable order (answering changes due/streak; the list must not jump)
-                    val shown = ui.all.filter { it.subject == subject && it.topic.ifBlank { "অন্যান্য" } == topic }.sortedByDescending { it.addedAt }
+                    val shown = ui.all.filter { it.subject == subject && it.topic.ifBlank { "Other" } == topic }.sortedByDescending { it.addedAt }
                     item {
                         Row(Modifier.fillMaxWidth().padding(horizontal = 20.dp), verticalAlignment = Alignment.CenterVertically) {
-                            Text("অপশনে চাপ দিলে রিভিশন হিসেবে গোনা হবে", style = MaterialTheme.typography.labelSmall,
+                            Text("Tapping an option counts as a review", style = MaterialTheme.typography.labelSmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.weight(1f))
-                            OutlinedButton(onClick = { showAll = !showAll }) { Text(if (showAll) "উত্তর লুকান" else "সব উত্তর দেখুন") }
+                            OutlinedButton(onClick = { showAll = !showAll }) { Text(if (showAll) "Hide answers" else "Show all answers") }
                         }
                     }
                     items(shown, key = { it.id }) { m -> MistakeRow(m, showAll) { chosen -> vm.answer(m, chosen) } }
@@ -231,14 +231,14 @@ private fun BackRow(title: String, onBack: () -> Unit) {
 private fun GroupRow(name: String, count: Int, max: Int, due: Int, onClick: () -> Unit) {
     Column(Modifier.fillMaxWidth().clickable(onClick = onClick).padding(horizontal = 20.dp, vertical = 10.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Text(name, style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
-            Text("${Bn.num(count)}টি ভুল", style = MaterialTheme.typography.labelLarge, color = BcsTheme.colors.red)
+            Text(com.maruf.bcsprostuti.content.SubjectNames.en(name), style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
+            Text("${Bn.num(count)} mistakes", style = MaterialTheme.typography.labelLarge, color = BcsTheme.colors.red)
         }
         androidx.compose.material3.LinearProgressIndicator(
             progress = { count.toFloat() / max }, color = BcsTheme.colors.red,
             modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp),
         )
-        if (due > 0) Text("আজ রিভিশন বাকি ${Bn.num(due)}টি", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        if (due > 0) Text("${Bn.num(due)} due today", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
     }
 }
 
@@ -259,9 +259,9 @@ private fun MistakeRow(m: MistakeItem, showAll: Boolean, onAnswer: (String) -> U
         note = {
             Row(Modifier.padding(top = 6.dp), verticalAlignment = Alignment.CenterVertically) {
                 StatusPill(status, statusColor)
-                if (m.wrongCount > 1) Text("  ভুল ×${Bn.num(m.wrongCount)}", style = MaterialTheme.typography.labelMedium, color = colors.red)
+                if (m.wrongCount > 1) Text("  wrong ×${Bn.num(m.wrongCount)}", style = MaterialTheme.typography.labelMedium, color = colors.red)
                 if (showAll && m.myAnswer.isNotBlank() && m.myAnswer != m.answer) {
-                    Text("  আগে দিয়েছিলেন: ${com.maruf.bcsprostuti.ui.components.unmarked(m.myAnswer)}", style = MaterialTheme.typography.labelSmall,
+                    Text("  your earlier answer: ${com.maruf.bcsprostuti.ui.components.unmarked(m.myAnswer)}", style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
             }

@@ -35,7 +35,7 @@ class SettingsViewModel(private val c: AppContainer) : ViewModel() {
         viewModelScope.launch(Dispatchers.IO) {
             c.settings.resetToDefaults()
             c.alarms.scheduleAll(c.settings.current(), c.clock.millis())
-            message.value = "ডিফল্ট সেটিংস ফিরিয়ে আনা হয়েছে"
+            message.value = "Settings reset to defaults"
         }
     }
 
@@ -44,7 +44,7 @@ class SettingsViewModel(private val c: AppContainer) : ViewModel() {
             c.settings.update { it.copy(routineStart = null) } // routine waits for "রুটিন শুরু করুন"
             c.plan.resetProgress()
             c.afterTaskChange()
-            message.value = "অগ্রগতি রিসেট হয়েছে — রুটিন শুরু করুন আজ ট্যাব থেকে"
+            message.value = "Progress reset — start the routine from Today"
         }
     }
 
@@ -55,10 +55,10 @@ class SettingsViewModel(private val c: AppContainer) : ViewModel() {
                 val text = c.app.contentResolver.openInputStream(uri)!!.bufferedReader().use { it.readText() }
                 val r = c.importer.importText(name, text)
                 buildString {
-                    append("ইমপোর্ট: ").append(r.summary)
-                    if (r.problems.isNotEmpty()) append(" · সমস্যা ${r.problems.size}টি: ").append(r.problems.take(3).joinToString("; "))
+                    append("Imported: ").append(r.summary)
+                    if (r.problems.isNotEmpty()) append(" · ${r.problems.size} problems: ").append(r.problems.take(3).joinToString("; "))
                 }
-            }.getOrElse { "ইমপোর্ট ব্যর্থ: ${it.message}" }
+            }.getOrElse { "Import failed: ${it.message}" }
         }
     }
 
@@ -67,8 +67,8 @@ class SettingsViewModel(private val c: AppContainer) : ViewModel() {
             message.value = runCatching {
                 val text = c.backup.export()
                 c.app.contentResolver.openOutputStream(uri, "wt")!!.bufferedWriter().use { it.write(text) }
-                "ব্যাকআপ সেভ হয়েছে"
-            }.getOrElse { "ব্যাকআপ ব্যর্থ: ${it.message}" }
+                "Backup saved"
+            }.getOrElse { "Backup failed: ${it.message}" }
         }
     }
 
@@ -78,8 +78,8 @@ class SettingsViewModel(private val c: AppContainer) : ViewModel() {
                 val text = c.app.contentResolver.openInputStream(uri)!!.bufferedReader().use { it.readText() }
                 val b = c.backup.restore(text)
                 c.routineTick()
-                "রিস্টোর হয়েছে (${b.exportedAt.take(10)}, ${b.tasks.size}টি টাস্ক)"
-            }.getOrElse { "রিস্টোর ব্যর্থ: ${it.message}" }
+                "Restored (${b.exportedAt.take(10)}, ${b.tasks.size} tasks)"
+            }.getOrElse { "Restore failed: ${it.message}" }
         }
     }
 

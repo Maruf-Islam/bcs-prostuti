@@ -21,18 +21,18 @@ class Notifier(private val context: Context) {
         if (Build.VERSION.SDK_INT < 26) return
         val nm = context.getSystemService(NotificationManager::class.java)
         nm.createNotificationChannel(
-            NotificationChannel(CH_ROUTINE, "রুটিন রিমাইন্ডার", NotificationManager.IMPORTANCE_DEFAULT).apply {
-                description = "সকাল, বিকেল ও রাতের রিমাইন্ডার"
+            NotificationChannel(CH_ROUTINE, "Routine reminders", NotificationManager.IMPORTANCE_DEFAULT).apply {
+                description = "Morning, afternoon and evening reminders"
             },
         )
         nm.createNotificationChannel(
-            NotificationChannel(CH_RECALL, "ভুল প্রশ্ন রিকল", NotificationManager.IMPORTANCE_DEFAULT).apply {
-                description = "প্রতিদিন আগের ভুল করা ৫টি প্রশ্ন, দিনে ৫ বার"
+            NotificationChannel(CH_RECALL, "Mistake recall", NotificationManager.IMPORTANCE_DEFAULT).apply {
+                description = "5 earlier mistakes a day, spread over the day"
             },
         )
         nm.createNotificationChannel(
-            NotificationChannel(CH_OVERDUE, "বকেয়া সতর্কতা", NotificationManager.IMPORTANCE_LOW).apply {
-                description = "৩+ দিনের বকেয়া কাজের স্থায়ী নোটিফিকেশন"
+            NotificationChannel(CH_OVERDUE, "Overdue alerts", NotificationManager.IMPORTANCE_LOW).apply {
+                description = "Persistent notice for tasks overdue 3+ days"
             },
         )
     }
@@ -45,7 +45,7 @@ class Notifier(private val context: Context) {
     }
 
     @SuppressLint("MissingPermission")
-    fun show(id: Int, channel: String, title: String, body: String, ongoing: Boolean = false, openPrompts: Boolean = false) {
+    fun show(id: Int, channel: String, title: String, body: String, ongoing: Boolean = false, openPrompts: Boolean = false, openRecall: Boolean = false) {
         if (!canPost()) return
         val n = NotificationCompat.Builder(context, channel)
             .setSmallIcon(R.drawable.ic_stat_alpana)
@@ -53,7 +53,7 @@ class Notifier(private val context: Context) {
             .setContentTitle(title)
             .setContentText(body)
             .setStyle(NotificationCompat.BigTextStyle().bigText(body))
-            .setContentIntent(openTodayIntent(openPrompts))
+            .setContentIntent(openTodayIntent(openPrompts, openRecall))
             .setAutoCancel(!ongoing)
             .setOngoing(ongoing)
             .setOnlyAlertOnce(ongoing)
@@ -64,19 +64,21 @@ class Notifier(private val context: Context) {
 
     fun cancel(id: Int) = NotificationManagerCompat.from(context).cancel(id)
 
-    private fun openTodayIntent(openPrompts: Boolean = false): PendingIntent {
+    private fun openTodayIntent(openPrompts: Boolean = false, openRecall: Boolean = false): PendingIntent {
         val intent = Intent(context, MainActivity::class.java).apply {
             flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP
             putExtra(MainActivity.EXTRA_OPEN_TODAY, true)
             putExtra(MainActivity.EXTRA_OPEN_PROMPTS, openPrompts)
+            putExtra(MainActivity.EXTRA_OPEN_RECALL, openRecall)
         }
-        return PendingIntent.getActivity(context, if (openPrompts) 1 else 0, intent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+        return PendingIntent.getActivity(context, if (openRecall) 2 else if (openPrompts) 1 else 0, intent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
     }
 
     companion object {
         const val CH_ROUTINE = "routine"
         const val CH_OVERDUE = "overdue"
         const val CH_RECALL = "recall"
+        const val ID_BEDTIME = 20
         /** 10..14: the 5 recall prompts */
         const val ID_PROMPT_BASE = 10
         const val ID_MORNING = 1

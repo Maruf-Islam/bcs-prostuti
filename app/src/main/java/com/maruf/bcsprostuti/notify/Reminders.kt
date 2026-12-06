@@ -26,7 +26,7 @@ class Reminders(
 
     private fun names(tasks: List<TaskEntity>, max: Int = 4): String {
         val shown = tasks.take(max).joinToString(", ") { shortTitle(it) }
-        return if (tasks.size > max) "$shown … আরও ${Bn.count(tasks.size - max)}" else shown
+        return if (tasks.size > max) "$shown … and ${Bn.count(tasks.size - max)} more" else shown
     }
 
     /** "English Grammar: Tense" -> "Tense", "বাংলাদেশ: সংবিধান" stays readable. */

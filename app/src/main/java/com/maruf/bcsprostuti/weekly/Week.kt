@@ -36,17 +36,17 @@ object Week {
     fun number(day: Long): Long = Math.floorDiv(start(day) - 2, 7)
 
     val DAY_NAMES = mapOf(
-        DayOfWeek.SATURDAY to "শনিবার", DayOfWeek.SUNDAY to "রবিবার", DayOfWeek.MONDAY to "সোমবার", DayOfWeek.TUESDAY to "মঙ্গলবার",
-        DayOfWeek.WEDNESDAY to "বুধবার", DayOfWeek.THURSDAY to "বৃহস্পতিবার", DayOfWeek.FRIDAY to "শুক্রবার",
+        DayOfWeek.SATURDAY to "Saturday", DayOfWeek.SUNDAY to "Sunday", DayOfWeek.MONDAY to "Monday", DayOfWeek.TUESDAY to "Tuesday",
+        DayOfWeek.WEDNESDAY to "Wednesday", DayOfWeek.THURSDAY to "Thursday", DayOfWeek.FRIDAY to "Friday",
     )
 
     fun dayName(day: Long): String = DAY_NAMES.getValue(date(day).dayOfWeek)
 
     /** Short phase label for the status bar. Digits are Bangla here; screens pass it through Bn.show(). */
     fun phaseLabel(day: Long): String = when (phase(day)) {
-        Phase.STUDY -> "স্ট্যাকিং দিন ${"০১২৩৪৫"[studyIndex(day) + 1]}/৫"
-        Phase.REVISION -> "রিভিশন দিন"
-        Phase.FRIDAY -> "মুখস্থ পরীক্ষার দিন"
+        Phase.STUDY -> "Stacking day ${studyIndex(day) + 1}/5"
+        Phase.REVISION -> "Revision day"
+        Phase.FRIDAY -> "Memorizing exam day"
     }
 }
 
@@ -64,7 +64,7 @@ data class EntryKindDef(
     /** question-bank topic names that hold matching MCQs */
     val bankTopics: List<String>,
     /** Third field (stored in EntryItem.note): label + placeholders shown in the input sheet. */
-    val noteLabel: String = "নোট / উদাহরণ (ঐচ্ছিক)",
+    val noteLabel: String = "Note / example (optional)",
     val termHint: String = "",
     val answerHint: String = "",
     val noteHint: String = "",
@@ -85,22 +85,22 @@ object EntryKind {
 
     val ALL = listOf(
         // term = the phrase with its preposition, answer = meaning, note = an example sentence
-        EntryKindDef(PREP, "Appropriate Prepositions", "english", 10, "Appropriate Preposition", "অর্থ / Meaning", "'%s' এর অর্থ কী?",
+        EntryKindDef(PREP, "Appropriate Prepositions", "english", 10, "Appropriate Preposition", "Meaning", "'%s' এর অর্থ কী?",
             listOf("Appropriate Prepositions", "Preposition", "Group Verbs"),
-            noteLabel = "উদাহরণ বাক্য / Example sentence (ঐচ্ছিক)", termHint = "যেমন: Abide by, Accused of",
-            answerHint = "যেমন: মেনে চলা", noteHint = "যেমন: We must abide by the rules.", notePrefix = "উদাহরণ: "),
+            noteLabel = "Example sentence (optional)", termHint = "e.g. Abide by, Accused of",
+            answerHint = "e.g. মেনে চলা", noteHint = "e.g. We must abide by the rules.", notePrefix = "Ex: "),
         EntryKindDef(OWS, "One-Word Substitution", "english", 10, "Description", "One word", "One word for: %s",
             listOf("Substitution")),
-        EntryKindDef(BN_SYNONYM, "সমার্থক শব্দ", "bangla", 10, "শব্দ", "সমার্থক শব্দ", "'%s' শব্দের সমার্থক কোনটি?", listOf("সমার্থক শব্দ")),
-        EntryKindDef(BN_ANTONYM, "বিপরীত শব্দ", "bangla", 20, "শব্দ", "বিপরীত শব্দ", "'%s' শব্দের বিপরীত শব্দ কোনটি?", listOf("বিপরীতার্থক শব্দ")),
-        EntryKindDef(BN_PARIBHASHIK, "পারিভাষিক শব্দ", "bangla", 10, "ইংরেজি শব্দ", "পারিভাষিক / অর্থ", "'%s' এর পারিভাষিক শব্দ কোনটি?", listOf("পারিভাষিক শব্দ")),
-        EntryKindDef(BN_BAGDHARA, "বাগধারা / প্রবাদ", "bangla", 10, "বাগধারা", "অর্থ", "'%s' বাগধারাটির অর্থ কী?", listOf("বাগধারা")),
-        EntryKindDef(BN_EKKOTHAY, "এক কথায় প্রকাশ", "bangla", 10, "বাক্যাংশ", "এক কথায়", "এক কথায় প্রকাশ করুন: '%s'", listOf("এককথায় প্রকাশ")),
-        EntryKindDef(BN_SHOBDOJOR, "শব্দজোড়", "bangla", 10, "শব্দ", "অর্থ / জোড়", "'%s' শব্দের সঠিক অর্থ/জোড় কোনটি?", listOf("সমার্থক শব্দ", "শব্দের অর্থ")),
-        EntryKindDef(BN_SHUDDHI, "বাক্যশুদ্ধি ও বানান শুদ্ধি", "bangla", 10, "অশুদ্ধ", "শুদ্ধ", "শুদ্ধ রূপ কোনটি? (অশুদ্ধ: '%s')", listOf("বানান শুদ্ধি", "বাক্যশুদ্ধি")),
+        EntryKindDef(BN_SYNONYM, "Synonyms · সমার্থক শব্দ", "bangla", 10, "Word", "Synonym", "'%s' শব্দের সমার্থক কোনটি?", listOf("সমার্থক শব্দ")),
+        EntryKindDef(BN_ANTONYM, "Antonyms · বিপরীত শব্দ", "bangla", 20, "Word", "Antonym", "'%s' শব্দের বিপরীত শব্দ কোনটি?", listOf("বিপরীতার্থক শব্দ")),
+        EntryKindDef(BN_PARIBHASHIK, "Technical terms · পারিভাষিক শব্দ", "bangla", 10, "English term", "Bangla term / meaning", "'%s' এর পারিভাষিক শব্দ কোনটি?", listOf("পারিভাষিক শব্দ")),
+        EntryKindDef(BN_BAGDHARA, "Idioms & proverbs · বাগধারা", "bangla", 10, "Idiom", "Meaning", "'%s' বাগধারাটির অর্থ কী?", listOf("বাগধারা")),
+        EntryKindDef(BN_EKKOTHAY, "One-word expression · এক কথায় প্রকাশ", "bangla", 10, "Phrase", "In one word", "এক কথায় প্রকাশ করুন: '%s'", listOf("এককথায় প্রকাশ")),
+        EntryKindDef(BN_SHOBDOJOR, "Word pairs · শব্দজোড়", "bangla", 10, "Word", "Meaning / pair", "'%s' শব্দের সঠিক অর্থ/জোড় কোনটি?", listOf("সমার্থক শব্দ", "শব্দের অর্থ")),
+        EntryKindDef(BN_SHUDDHI, "Corrections · বাক্য ও বানান শুদ্ধি", "bangla", 10, "Incorrect", "Correct", "শুদ্ধ রূপ কোনটি? (অশুদ্ধ: '%s')", listOf("বানান শুদ্ধি", "বাক্যশুদ্ধি")),
     )
     private val byKind = ALL.associateBy { it.kind }
-    fun def(kind: String): EntryKindDef = byKind[kind] ?: EntryKindDef(kind, kind, "bangla", 10, "শব্দ", "উত্তর", "'%s'?", emptyList())
+    fun def(kind: String): EntryKindDef = byKind[kind] ?: EntryKindDef(kind, kind, "bangla", 10, "Term", "Answer", "'%s'?", emptyList())
 
     /** The 7 Bangla বিরচন categories in rotation order. */
     val BANGLA = listOf(BN_SYNONYM, BN_ANTONYM, BN_PARIBHASHIK, BN_BAGDHARA, BN_EKKOTHAY, BN_SHOBDOJOR, BN_SHUDDHI)
@@ -121,17 +121,17 @@ object Reading {
     data class Slot(val stream: String, val time: String)
 
     val STREAM_NAMES = mapOf(
-        "bn-grammar" to "বাংলা ব্যাকরণ", "bn-lit" to "বাংলা সাহিত্য", "en-grammar" to "English Grammar", "en-lit" to "English Literature",
-        "bangladesh" to "বাংলাদেশ বিষয়াবলি", "international" to "আন্তর্জাতিক বিষয়াবলি", "geography" to "ভূগোল ও দুর্যোগ",
-        "science" to "সাধারণ বিজ্ঞান", "ict" to "আইসিটি", "math" to "গাণিতিক যুক্তি", "mental" to "মানসিক দক্ষতা", "ethics" to "নৈতিকতা ও সুশাসন",
+        "bn-grammar" to "Bangla Grammar", "bn-lit" to "Bangla Literature", "en-grammar" to "English Grammar", "en-lit" to "English Literature",
+        "bangladesh" to "Bangladesh Affairs", "international" to "International Affairs", "geography" to "Geography & Disaster",
+        "science" to "General Science", "ict" to "ICT", "math" to "Math", "mental" to "Mental Ability", "ethics" to "Ethics & Governance",
     )
     val STREAM_SUBJECT = mapOf(
         "bn-grammar" to "bangla", "bn-lit" to "bangla", "en-grammar" to "english", "en-lit" to "english", "bangladesh" to "bangladesh",
         "international" to "international", "geography" to "geography", "science" to "science", "ict" to "ict", "math" to "math",
         "mental" to "mental", "ethics" to "ethics",
     )
-    const val MORNING = "সকাল"
-    const val NIGHT = "রাত"
+    const val MORNING = "Morning"
+    const val NIGHT = "Night"
 
     /** Rotating subject groups, one per study day in this fixed order (continues across weeks). */
     val GROUPS: List<List<Slot>> = listOf(

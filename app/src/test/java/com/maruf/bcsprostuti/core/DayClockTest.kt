@@ -71,17 +71,13 @@ class DayClockTest {
     }
 
     @Test
-    fun banglaDigitsAndTime() {
-        Bn.latin = false
-        assertEquals("১২৩", Bn.num(123))
-        assertEquals("সকাল ৭:০৫", Bn.time(LocalTime.of(7, 5)))
-        assertEquals("রাত ৯:০০", Bn.time(LocalTime.of(21, 0)))
-        assertEquals("রাত ১২:০০", Bn.time(LocalTime.MIDNIGHT))
-        Bn.latin = true
+    fun englishDigitsDatesAndTime() {
         assertEquals("123", Bn.num(123))
-        assertEquals("সকাল 7:05", Bn.time(LocalTime.of(7, 5)))
-        // stored text keeps Bangla digits; display converts
-        assertEquals("অধ্যায় ১২", "অধ্যায় ${Bn.bnNum(12)}")
+        assertEquals("7:05 AM", Bn.time(LocalTime.of(7, 5)))
+        assertEquals("9:00 PM", Bn.time(LocalTime.of(21, 0)))
+        assertEquals("12:00 AM", Bn.time(LocalTime.MIDNIGHT))
+        assertEquals("Sunday · Dec 6, 2026", Bn.dateWithDay(java.time.LocalDate.of(2026, 12, 6)))
+        // older stored text with Bangla digits is shown with 0-9; Bangla words stay
         assertEquals("50তম", Bn.show("৫০তম"))
     }
 }

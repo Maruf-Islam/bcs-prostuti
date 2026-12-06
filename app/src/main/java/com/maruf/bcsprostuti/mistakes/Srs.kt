@@ -14,11 +14,11 @@ import java.time.ZoneId
 object Srs {
     val INTERVALS = listOf(1, 1, 3, 7, 21)
     const val MASTERED_STREAK = 3
-    val LETTERS = listOf("ক", "খ", "গ", "ঘ", "ঙ", "চ")
+    val LETTERS = listOf("A", "B", "C", "D", "E", "F")
 
-    const val STATUS_NEW = "নতুন"
-    const val STATUS_LEARNING = "রিভিশন চলছে"
-    const val STATUS_MASTERED = "আয়ত্তে"
+    const val STATUS_NEW = "New"
+    const val STATUS_LEARNING = "Learning"
+    const val STATUS_MASTERED = "Mastered"
 
     fun status(m: MistakeItem): String = when {
         m.reviews == 0 && m.lastReviewed == null -> STATUS_NEW
@@ -65,7 +65,7 @@ object Srs {
     /** The question-bank row a graduated mistake becomes. */
     fun toQuestion(m: MistakeItem): com.maruf.bcsprostuti.data.Question = com.maruf.bcsprostuti.data.Question(
         id = "grad-" + m.id.removePrefix("m-"), subject = m.subject, topic = m.topic.ifBlank { "অন্যান্য" }, question = m.question,
-        options = m.options, answer = m.answer, explanation = m.explanation, source = originalSource(m.source).ifBlank { "ভুল প্রশ্ন থেকে আয়ত্তে" },
+        options = m.options, answer = m.answer, explanation = m.explanation, source = originalSource(m.source).ifBlank { "Mastered from Mistakes" },
         answerSource = m.answerSource, confidence = "high",
     )
 

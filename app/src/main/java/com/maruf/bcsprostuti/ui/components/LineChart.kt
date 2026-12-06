@@ -45,10 +45,10 @@ fun LineChart(
     val grid = MaterialTheme.colorScheme.outlineVariant
     val labelColor = MaterialTheme.colorScheme.onSurfaceVariant
     val last = values.lastOrNull { it != null }
-    Column(modifier.semantics { contentDescription = "রেখাচিত্র, শেষ মান ${last?.toInt()?.let { Bn.num(it) } ?: "—"}%" }) {
+    Column(modifier.semantics { contentDescription = "Line chart, last value ${last?.toInt()?.let { Bn.num(it) } ?: "—"}%" }) {
         Row {
             Column(Modifier.height(height).width(30.dp), verticalArrangement = androidx.compose.foundation.layout.Arrangement.SpaceBetween) {
-                listOf("১০০", "৫০", "০").forEach { Text(Bn.show(it), style = MaterialTheme.typography.labelSmall, color = labelColor) }
+                listOf("100", "50", "0").forEach { Text(Bn.show(it), style = MaterialTheme.typography.labelSmall, color = labelColor) }
             }
             Canvas(
                 Modifier

@@ -76,7 +76,7 @@ class BackupManager(private val context: Context, private val db: AppDatabase, p
     /** Replaces everything with the backup's contents. Throws if the file is not a valid backup. */
     suspend fun restore(text: String): BackupFile {
         val b = json.decodeFromString(BackupFile.serializer(), text)
-        require(b.schema.startsWith("bcs-backup")) { "এটি ব্যাকআপ ফাইল নয়" }
+        require(b.schema.startsWith("bcs-backup")) { "Not a backup file" }
         val c = db.content()
         db.withTransaction {
             db.tasks().clear(); db.dayPlans().clear(); db.tracks().clear(); db.vocabProgress().clear()

@@ -1,6 +1,9 @@
 package com.maruf.bcsprostuti.ui.components
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
@@ -28,7 +31,9 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.maruf.bcsprostuti.ui.theme.BcsTheme
 
 /** Nakshi-kantha running stitch: a dashed rounded border drawn just inside the card edge. */
@@ -44,29 +49,78 @@ fun Modifier.stitchBorder(color: Color, corner: Dp = 18.dp, inset: Dp = 5.dp): M
     )
 }
 
-/** Card with a stitched border; the ornament stays at the edge, content stays clean. */
+/** Poster card: solid ink border + a hard, zero-blur offset shadow ([shadow] null = flat). */
+@Composable
+fun PosterCard(
+    modifier: Modifier = Modifier,
+    container: Color = MaterialTheme.colorScheme.surfaceContainerLowest,
+    border: Color = BcsTheme.colors.ink,
+    shadow: Color? = BcsTheme.colors.shadow,
+    offset: Dp = 3.dp,
+    contentPadding: PaddingValues = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
+    content: @Composable ColumnScope.() -> Unit,
+) {
+    val shape = RoundedCornerShape(10.dp)
+    Box(modifier.fillMaxWidth().padding(end = if (shadow != null) offset else 0.dp, bottom = if (shadow != null) offset else 0.dp)) {
+        Box(
+            Modifier.matchParentSize().then(
+                if (shadow != null) Modifier.hardShadow(shadow, offset, 10.dp) else Modifier,
+            ),
+        )
+        Surface(shape = shape, color = container, border = BorderStroke(1.5.dp, border), modifier = Modifier.fillMaxWidth()) {
+            Column(Modifier.padding(contentPadding), content = content)
+        }
+    }
+}
+
+/** A zero-blur shadow: the same rounded rect, offset right/down, drawn behind. */
+fun Modifier.hardShadow(color: Color, offset: Dp = 3.dp, corner: Dp = 10.dp): Modifier = drawBehind {
+    val o = offset.toPx()
+    drawRoundRect(color = color, topLeft = Offset(o, o), size = size, cornerRadius = CornerRadius(corner.toPx(), corner.toPx()))
+}
+
+/** Halftone dot canvas for screen backgrounds (very low contrast). */
+fun Modifier.dotCanvas(color: Color, step: Dp = 14.dp, radius: Dp = 1.1.dp): Modifier = drawBehind {
+    val st = step.toPx()
+    val r = radius.toPx()
+    var y = st / 2
+    var row = 0
+    while (y < size.height) {
+        var x = if (row % 2 == 0) st / 2 else st
+        while (x < size.width) { drawCircle(color, r, Offset(x, y)); x += st }
+        y += st; row++
+    }
+}
+
+/** Stamp pill: compact bold label with a thin ink border — counts, dates, streaks, tags. */
+@Composable
+fun Stamp(
+    text: String,
+    modifier: Modifier = Modifier,
+    color: Color = MaterialTheme.colorScheme.onSurface,
+    container: Color = MaterialTheme.colorScheme.surfaceContainerLowest,
+    onClick: (() -> Unit)? = null,
+) {
+    Surface(
+        shape = RoundedCornerShape(6.dp), color = container, border = BorderStroke(1.dp, color.copy(alpha = 0.85f)),
+        modifier = if (onClick != null) modifier.clickable(onClick = onClick) else modifier,
+    ) {
+        Text(
+            text, color = color, maxLines = 1,
+            style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold, letterSpacing = 0.2.sp),
+            modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp),
+        )
+    }
+}
+
+/** Older name: every card is a [PosterCard] now. */
 @Composable
 fun StitchCard(
     modifier: Modifier = Modifier,
     container: Color = MaterialTheme.colorScheme.surfaceContainerLowest,
-    stitch: Color = BcsTheme.colors.stitch,
+    @Suppress("UNUSED_PARAMETER") stitch: Color = BcsTheme.colors.ink,
     content: @Composable ColumnScope.() -> Unit,
-) {
-    Surface(
-        modifier = modifier.fillMaxWidth(),
-        shape = RoundedCornerShape(18.dp),
-        color = container,
-        tonalElevation = 0.dp,
-        shadowElevation = 0.dp,
-    ) {
-        Column(
-            modifier = Modifier
-                .stitchBorder(stitch)
-                .padding(horizontal = 18.dp, vertical = 16.dp),
-            content = content,
-        )
-    }
-}
+) = PosterCard(modifier, container = container, content = content)
 
 /** Small alpana: petals, a dotted ring and a centre bindu. Drawn in code so it scales cleanly. */
 @Composable
@@ -162,22 +216,17 @@ fun EmptyState(title: String, body: String, modifier: Modifier = Modifier) {
     }
 }
 
-/** Header used at the top of each screen: alpana ornament + title + optional subtitle. */
+/** Header at the top of each screen: bold display title + optional subtitle. */
 @Composable
 fun ScreenHeader(title: String, subtitle: String? = null, modifier: Modifier = Modifier, trailing: @Composable () -> Unit = {}) {
     Row(
         modifier = modifier
             .fillMaxWidth()
-            .padding(start = 20.dp, end = 12.dp, top = 12.dp, bottom = 4.dp),
+            .padding(start = 20.dp, end = 12.dp, top = 14.dp, bottom = 4.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Alpana(size = 34.dp)
-        Column(
-            Modifier
-                .weight(1f)
-                .padding(start = 12.dp),
-        ) {
-            Text(title, style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.primary)
+        Column(Modifier.weight(1f)) {
+            Text(title, style = MaterialTheme.typography.headlineMedium, color = MaterialTheme.colorScheme.onSurface)
             if (subtitle != null) {
                 Text(subtitle, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }

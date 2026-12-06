@@ -23,19 +23,17 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         val container = (application as BcsApp).container
         if (intent?.getBooleanExtra(EXTRA_OPEN_PROMPTS, false) == true) container.openPrompts.value = true
+        if (intent?.getBooleanExtra(EXTRA_OPEN_RECALL, false) == true) container.openRecall.value = true
         setContent {
             val knobs by container.settings.knobs.collectAsStateWithLifecycle()
-            com.maruf.bcsprostuti.core.Bn.latin = knobs.latinDigits
-            BcsTheme(themeSetting = knobs.theme) {
-                // rebuild every screen when the digit style changes (strings are made once per composition)
-                androidx.compose.runtime.key(knobs.latinDigits) { AppRoot(container, openToday) }
-            }
+            BcsTheme(themeSetting = knobs.theme) { AppRoot(container, openToday) }
         }
     }
 
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         if (intent.getBooleanExtra(EXTRA_OPEN_PROMPTS, false)) (application as BcsApp).container.openPrompts.value = true
+        if (intent.getBooleanExtra(EXTRA_OPEN_RECALL, false)) (application as BcsApp).container.openRecall.value = true
         openToday.tryEmit(Unit)
     }
 
@@ -48,5 +46,6 @@ class MainActivity : ComponentActivity() {
     companion object {
         const val EXTRA_OPEN_TODAY = "open_today"
         const val EXTRA_OPEN_PROMPTS = "open_prompts"
+        const val EXTRA_OPEN_RECALL = "open_recall"
     }
 }

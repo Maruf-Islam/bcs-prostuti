@@ -103,27 +103,27 @@ object SimpleQuestions {
         val problems = ArrayList<String>()
         val byKey = LinkedHashMap<String, Question>()
         arr.forEachIndexed { i, el ->
-            val o = el as? JsonObject ?: run { problems += "#${i + 1}: অবজেক্ট নয়"; return@forEachIndexed }
+            val o = el as? JsonObject ?: run { problems += "#${i + 1}: not an object"; return@forEachIndexed }
             val question = str(field(o, Q_KEYS))
             val opts = options(field(o, OPT_KEYS))
-            if (question.isEmpty() || opts.size < 2) { problems += "#${i + 1}: প্রশ্ন বা অন্তত ২টি অপশন নেই"; return@forEachIndexed }
+            if (question.isEmpty() || opts.size < 2) { problems += "#${i + 1}: no question or fewer than 2 options"; return@forEachIndexed }
             val answer = resolveAnswer(field(o, ANS_KEYS), field(o, IDX_KEYS), opts)
             var explanation = str(field(o, EXP_KEYS))
             val exam = str(field(o, EXAM_KEYS))
-            val src = source(exam, str(field(o, YEAR_KEYS))).ifEmpty { "ইমপোর্ট: " + fileName.substringAfterLast('/').substringBeforeLast('.') }
+            val src = source(exam, str(field(o, YEAR_KEYS))).ifEmpty { "Import: " + fileName.substringAfterLast('/').substringBeforeLast('.') }
             val rawSubject = str(o["subject"] ?: o["sub"] ?: o["বিষয়"])
             val subject = if (rawSubject.isNotEmpty()) QuestionSorter.subject(rawSubject, question, subjectIdByName)
                 else QuestionSorter.guessSubject(question, opts, subjectIdByName)
             val topic = QuestionSorter.topic(str(o["topic"] ?: o["chapter"] ?: o["টপিক"]), subject, question, opts, subjectIdByName)
             if (answer == null) {
-                problems += "#${i + 1}: উত্তর অপশনের সাথে মেলেনি — low হিসেবে নেওয়া হলো"
+                problems += "#${i + 1}: answer matches no option — imported as low"
                 explanation = "সন্দেহ: ফাইলের উত্তর (${str(field(o, ANS_KEYS))}) অপশনের সাথে মেলেনি — আপাতত প্রথম অপশন, অ্যাপে ঠিক করুন" +
                     if (explanation.isNotEmpty()) " — $explanation" else ""
             }
             val q = Question(
                 id = str(o["id"]).ifEmpty { idFor(question) }, subject = subject, topic = topic, question = question, options = opts,
                 answer = answer ?: opts[0], explanation = explanation, source = src, bcs = bcsOf(src),
-                answerSource = str(o["answerSource"] ?: o["reference"]).ifEmpty { "নিজের ইমপোর্ট (${fileName.substringAfterLast('/')})" },
+                answerSource = str(o["answerSource"] ?: o["reference"]).ifEmpty { "Own import (${fileName.substringAfterLast('/')})" },
                 confidence = if (answer == null) "low" else "high",
             )
             val key = Srs.normKey(question)

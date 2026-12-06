@@ -79,27 +79,27 @@ class WeeklyRepository(
         val (kind, id, _) = parseRef(ref)
         return when (kind) {
             "vocab" -> db.content().vocabWords(listOf(id)).firstOrNull()?.let { w ->
-                EditTarget(ref, "শব্দ সম্পাদনা", listOf(
+                EditTarget(ref, "Edit word", listOf(
                     EditField("word", "Word", w.word, required = true),
-                    EditField("meaningBn", "অর্থ (meaning_bn)", w.meaningBn, required = true),
-                    EditField("synonyms", "Synonyms (কমা দিয়ে আলাদা)", w.synonyms.joinToString(", ")),
-                    EditField("antonyms", "Antonyms (কমা দিয়ে আলাদা)", w.antonyms.joinToString(", ")),
-                ), "এই কাজ থেকে বাদ দিন")
+                    EditField("meaningBn", "Meaning (Bangla)", w.meaningBn, required = true),
+                    EditField("synonyms", "Synonyms (comma-separated)", w.synonyms.joinToString(", ")),
+                    EditField("antonyms", "Antonyms (comma-separated)", w.antonyms.joinToString(", ")),
+                ), "Remove from this task")
             }
             "memo" -> db.content().memoItems(listOf(id)).firstOrNull()?.let { m ->
-                EditTarget(ref, "আইটেম সম্পাদনা", listOf(
+                EditTarget(ref, "Edit item", listOf(
                     EditField("item", "Idiom / Phrase", m.item, required = true),
-                    EditField("answer", "অর্থ", m.answer, required = true),
-                    EditField("extra", "English meaning / উদাহরণ", m.extra.orEmpty()),
-                ), "এই কাজ থেকে বাদ দিন")
+                    EditField("answer", "Meaning", m.answer, required = true),
+                    EditField("extra", "English meaning / example", m.extra.orEmpty()),
+                ), "Remove from this task")
             }
             "entry" -> id.toLongOrNull()?.let { db.entries().get(it) }?.let { e ->
                 val d = EntryKind.def(e.kind)
-                EditTarget(ref, "${d.name} — সম্পাদনা", listOf(
+                EditTarget(ref, "Edit — ${d.name}", listOf(
                     EditField("term", d.termLabel, e.term, required = true, hint = d.termHint),
                     EditField("answer", d.answerLabel, e.answer, required = true, hint = d.answerHint),
                     EditField("note", d.noteLabel, e.note, hint = d.noteHint),
-                ), "মুছে ফেলুন")
+                ), "Delete")
             }
             else -> null
         }
@@ -156,7 +156,7 @@ class WeeklyRepository(
         if (t.type != WType.INPUT || t.status != TaskStatus.OPEN || kind !in EntryKind.BANGLA || t.ref == kind) return@withTransaction false
         if (db.entries().forTask(taskId).isNotEmpty() || db.tasks().openForTrack(WTracks.input(kind)) != null) return@withTransaction false
         val d = EntryKind.def(kind)
-        db.tasks().update(t.copy(ref = kind, trackKey = WTracks.input(kind), title = "বাংলা বিরচন: ${d.name} (${com.maruf.bcsprostuti.core.Bn.bnCount(d.perDay)})"))
+        db.tasks().update(t.copy(ref = kind, trackKey = WTracks.input(kind), title = "Bangla: ${d.name} (${com.maruf.bcsprostuti.core.Bn.bnCount(d.perDay)})"))
         val st = db.tracks().get(WTracks.input(kind)) ?: com.maruf.bcsprostuti.data.TrackState(WTracks.input(kind))
         db.tracks().upsert(st.copy(lastAssignedDay = t.createdDay))
         true
@@ -300,6 +300,25 @@ class WeeklyRepository(
     }
 
     // ---------------- 5 daily wrong-question prompts ----------------
+
+    /**
+     * "3-minute bedtime recall": up to [n] cards from what was studied or missed TODAY — mistakes added or answered wrong
+     * today first, then today's words / idioms / typed entries. Day boundary in the app's zone.
+     */
+    suspend fun bedtimeDeck(n: Int = 10, rnd: Random = Random(clock.millis())): List<MemoEntry> {
+        val today = plan.today()
+        val zone = java.time.ZoneId.of("Asia/Dhaka")
+        fun isToday(iso: String?) = Srs.parse(iso)?.atZone(zone)?.toLocalDate()?.toEpochDay() == today
+        val missed = db.mistakes().all()
+            .filter { it.options.size >= 2 && (isToday(it.addedAt) || (isToday(it.lastReviewed) && it.streak == 0)) }
+            .map { MemoEntry("mistake", it.question.replace(Regex("</?u>"), ""), it.answer, it.explanation.take(160), today) }
+        val studied = db.tasks().dayList(today)
+            .filter { it.createdDay == today && it.type in setOf(WType.VOCAB, WType.IDIOM, WType.INPUT) && it.status != TaskStatus.ARCHIVED }
+            .flatMap { itemsOf(it) }
+        return (missed.shuffled(rnd).take(n / 2 + 1) + studied.shuffled(rnd)).take(n).let { picked ->
+            if (picked.size < n) (picked + missed.shuffled(rnd)).distinct().take(n) else picked
+        }
+    }
 
     /**
      * Today's 5 recall prompts from the mistake bank: due items first, then the most-missed; fixed for the day

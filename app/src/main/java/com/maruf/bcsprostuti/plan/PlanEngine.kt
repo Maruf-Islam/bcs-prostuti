@@ -143,9 +143,9 @@ object PlanEngine {
                 val chosen = fresh + review
                 updates[key] = st.copy(cursor = start + fresh.size, lastAssignedDay = input.today)
                 val title = when {
-                    review.isEmpty() -> "শব্দভান্ডার: ${Bn.bnCount(fresh.size)} নতুন শব্দ"
-                    fresh.isEmpty() -> "শব্দভান্ডার রিভিশন: ${Bn.bnCount(review.size)} শব্দ"
-                    else -> "শব্দভান্ডার: ${Bn.bnCount(fresh.size)} নতুন + ${Bn.bnCount(review.size)} রিভিশন"
+                    review.isEmpty() -> "Vocabulary: ${Bn.bnCount(fresh.size)} new words"
+                    fresh.isEmpty() -> "Vocabulary review: ${Bn.bnCount(review.size)} words"
+                    else -> "Vocabulary: ${Bn.bnCount(fresh.size)} new + ${Bn.bnCount(review.size)} review"
                 }
                 out += PlannedTask(
                     type = TaskType.VOCAB, trackKey = Tracks.VOCAB, ref = if (useSample) "sample" else "",
@@ -183,12 +183,12 @@ object PlanEngine {
                 out += PlannedTask(
                     type = TaskType.MEMO, trackKey = Tracks.memo(topic.id), ref = topic.id, items = chosen,
                     title = topic.name,
-                    subtitle = if (chosen.isEmpty()) "কনটেন্ট এখনো যোগ হয়নি — বই থেকে ${Bn.bnCount(n)} মুখস্থ করুন"
-                    else "${Bn.bnCount(n)} আইটেম মুখস্থ + পরীক্ষা",
+                    subtitle = if (chosen.isEmpty()) "No content yet — memorize ${Bn.bnCount(n)} from the book"
+                    else "${Bn.bnCount(n)} items + self-test",
                     mandatory = true, cursorValue = null,
                     subtasks = listOf(
-                        PlannedSub("মুখস্থ করুন (${Bn.bnCount(n)})", "learn"),
-                        PlannedSub("পরীক্ষা: নিজেকে যাচাই", "exam"),
+                        PlannedSub("Memorize (${Bn.bnCount(n)})", "learn"),
+                        PlannedSub("Self-test", "exam"),
                     ),
                 )
             }
@@ -204,9 +204,9 @@ object PlanEngine {
             out += PlannedTask(
                 type = TaskType.GRAMMAR, trackKey = Tracks.GRAMMAR, ref = topic.id, items = emptyList(),
                 title = "English Grammar: ${topic.name}",
-                subtitle = "নোট পড়া + আগের বিসিএস প্রশ্নের টেস্ট" + if (revision) " · রিভিশন" else "",
+                subtitle = "Read notes + past BCS questions" + if (revision) " · review" else "",
                 mandatory = true, cursorValue = st.cursor,
-                subtasks = listOf(PlannedSub("নোট পড়ুন", "read"), PlannedSub("আগের বিসিএস প্রশ্নের টেস্ট", "exam")),
+                subtasks = listOf(PlannedSub("Read notes", "read"), PlannedSub("Past BCS questions", "exam")),
             )
         }
 
@@ -239,10 +239,10 @@ object PlanEngine {
                 updates[key] = st.copy(lastAssignedDay = input.today)
                 out += PlannedTask(
                     type = TaskType.LITERATURE, trackKey = key, ref = period.id, items = emptyList(),
-                    title = (if (side == "bn") "বাংলা সাহিত্য: " else "English Literature: ") + period.name,
-                    subtitle = "নোট পড়া + যুগের পরীক্ষা" + if (revision) " · রিভিশন" else "",
+                    title = (if (side == "bn") "Bangla literature: " else "English Literature: ") + period.name,
+                    subtitle = "Read notes + era test" + if (revision) " · review" else "",
                     mandatory = true, cursorValue = st.cursor,
-                    subtasks = listOf(PlannedSub("নোট পড়ুন", "read"), PlannedSub("যুগের পরীক্ষা", "exam")),
+                    subtasks = listOf(PlannedSub("Read notes", "read"), PlannedSub("Era test", "exam")),
                 )
             }
         }
@@ -259,8 +259,8 @@ object PlanEngine {
                 if (chs.isEmpty()) {
                     return PlannedTask(
                         type = TaskType.CHAPTER, trackKey = key, ref = "", items = emptyList(),
-                        title = "$name: অধ্যায় ${Bn.bnNum(st.cursor + 1)}",
-                        subtitle = "বই থেকে পরের অধ্যায় পড়ুন",
+                        title = "$name: chapter ${Bn.bnNum(st.cursor + 1)}",
+                        subtitle = "Read the next chapter from the book",
                         mandatory = false, cursorValue = st.cursor,
                     )
                 }
@@ -268,9 +268,9 @@ object PlanEngine {
                 val ch = chs[idx]
                 val pages = if (ch.pageStart != null && ch.pageEnd != null && ch.pageEnd >= ch.pageStart) ch.pageStart..ch.pageEnd else null
                 val subtitle = buildString {
-                    append("অধ্যায় ${Bn.bnNum(idx + 1)}/${Bn.bnNum(chs.size)}")
-                    if (pages != null) append(" · পৃ. ${Bn.bnNum(pages.first)}–${Bn.bnNum(pages.last)}")
-                    if (st.cursor >= chs.size) append(" · রিভিশন")
+                    append("Chapter ${Bn.bnNum(idx + 1)}/${Bn.bnNum(chs.size)}")
+                    if (pages != null) append(" · pp. ${Bn.bnNum(pages.first)}–${Bn.bnNum(pages.last)}")
+                    if (st.cursor >= chs.size) append(" · review")
                 }
                 return PlannedTask(
                     type = TaskType.CHAPTER, trackKey = key, ref = ch.id, items = emptyList(),
@@ -312,8 +312,8 @@ object PlanEngine {
         if (k.weeklyExam && LocalDate.ofEpochDay(input.today).dayOfWeek.value == k.weeklyExamDay && !open(Tracks.WEEKLY_EXAM)) {
             out += PlannedTask(
                 type = TaskType.EXAM, trackKey = Tracks.WEEKLY_EXAM, ref = input.today.toString(), items = emptyList(),
-                title = "সাপ্তাহিক পরীক্ষা",
-                subtitle = "এই সপ্তাহে যা পড়েছেন — ${Bn.bnCount(k.weeklyExamQuestions)} প্রশ্ন, প্রতি ভুলে −০.৫",
+                title = "Weekly exam",
+                subtitle = "What you read this week — ${Bn.bnCount(k.weeklyExamQuestions)} questions, −0.5 per wrong",
                 mandatory = true, cursorValue = null,
             )
         }
@@ -323,8 +323,8 @@ object PlanEngine {
             val n = minOf(input.dueMistakes, k.mistakeReviewPerDay)
             out += PlannedTask(
                 type = TaskType.REVIEW, trackKey = Tracks.REVIEW, ref = "", items = emptyList(),
-                title = "ভুল প্রশ্ন রিভিশন: ${Bn.bnCount(n)}",
-                subtitle = "আগের ভুলগুলো আবার — ঠিক হলে পরের রিভিশন পিছিয়ে যায়",
+                title = "Mistake review: ${Bn.bnCount(n)}",
+                subtitle = "Earlier mistakes again — a right answer pushes the next review back",
                 mandatory = false, cursorValue = null,
             )
         }
@@ -337,8 +337,8 @@ object PlanEngine {
         val idx = cursor % plan.size
         val round = cursor / plan.size + 1
         val (w, d) = plan.days[idx]
-        val where = "সপ্তাহ ${Bn.bnNum(w.week)} · Day ${Bn.bnNum(d.day)}" + if (round > 1) " · রাউন্ড ${Bn.bnNum(round)}" else ""
-        fun pg(book: String, p: String) = if (p.isBlank()) "" else " · $book পৃ. $p"
+        val where = "Week ${Bn.bnNum(w.week)} · Day ${Bn.bnNum(d.day)}" + if (round > 1) " · round ${Bn.bnNum(round)}" else ""
+        fun pg(book: String, p: String) = if (p.isBlank()) "" else " · $book p. $p"
         val key = Tracks.routine(slot)
         val ref = "$slot:${d.absDay}"
         return when (slot) {
@@ -354,7 +354,7 @@ object PlanEngine {
                 TaskType.ROUTINE, key, ref, emptyList(), d.math!!.text, where + pg("Blueprint", d.math.pages), mandatory = true, cursorValue = cursor,
             )
             RoutinePlan.SLOT_BANGLA -> PlannedTask(
-                TaskType.ROUTINE, key, ref, emptyList(), "বাংলা বিরচন: ${d.bangla!!.text}", where + pg("Blueprint", d.bangla.pages),
+                TaskType.ROUTINE, key, ref, emptyList(), "Bangla: ${d.bangla!!.text}", where + pg("Blueprint", d.bangla.pages),
                 mandatory = true, cursorValue = cursor,
             )
             RoutinePlan.SLOT_VOCAB -> {
@@ -389,13 +389,13 @@ object PlanEngine {
         if (count <= over) return emptyList()
         return (pages.first..pages.last step chunk).map { from ->
             val to = minOf(pages.last, from + chunk - 1)
-            PlannedSub("পৃ. ${Bn.bnNum(from)}–${Bn.bnNum(to)}", "pages:$from-$to")
+            PlannedSub("pp. ${Bn.bnNum(from)}–${Bn.bnNum(to)}", "pages:$from-$to")
         }
     }
 
     /** Splits a task into N equal parts (used by "ভাগ করুন" when no page range is known). */
     fun splitParts(parts: Int): List<PlannedSub> =
-        (1..parts).map { PlannedSub("অংশ ${Bn.bnNum(it)}/${Bn.bnNum(parts)}", "part:$it") }
+        (1..parts).map { PlannedSub("Part ${Bn.bnNum(it)}/${Bn.bnNum(parts)}", "part:$it") }
 
     /**
      * Cursor rule for GRAMMAR / LITERATURE / CHAPTER tasks: ticking moves the track past this task;

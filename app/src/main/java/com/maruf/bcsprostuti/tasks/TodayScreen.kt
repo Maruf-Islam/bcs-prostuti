@@ -72,7 +72,7 @@ fun TodayScreen(
     ) {
         item {
             ScreenHeader(
-                title = "আজ",
+                title = "Today",
                 subtitle = Bn.dateWithDay(ui.date),
                 trailing = { ui.examDaysLeft?.let { ExamCountdown(it) } },
             )
@@ -90,18 +90,18 @@ fun TodayScreen(
         if (ui.routineWaiting) item { StartRoutineCard(onToday = { vm.startRoutine(0) }, onTomorrow = { vm.startRoutine(1) }) }
         item { SummaryCard(ui) }
         item { setupCard() }
-        if (ui.catchUpActive) item { InfoBanner("আজ ক্যাচ-আপ দিন: নতুন ঐচ্ছিক কাজ বন্ধ। বকেয়া শেষ করুন।") }
+        if (ui.catchUpActive) item { InfoBanner("Catch-up day: no new optional tasks. Clear the overdue ones.") }
         if (ui.showCatchUpBanner) item { CatchUpBanner(ui.overdueOpen, vm::startCatchUp) }
         ui.loadSuggestion?.let { s -> item { LoadBanner(s, onAccept = { vm.acceptLoad(s) }, onDismiss = vm::dismissLoad) } }
         ui.closeOut?.let { co -> item { CloseOutCard(co, onPick = vm::pinForTomorrow) } }
 
         if (ui.isEmpty && !ui.routineWaiting) {
-            item { EmptyState("আজ কোনো কাজ নেই", "কনটেন্ট যোগ হলে এখানে প্রতিদিনের তালিকা দেখা যাবে।") }
+            item { EmptyState("Nothing for today", "Once content is added, the daily list shows up here.") }
         }
-        section("আগে করুন", ui.pinned, ui, vm, onOpenTask, accent = true)
-        section("বকেয়া", ui.overdue, ui, vm, onOpenTask)
-        section("আবশ্যিক", ui.mandatory, ui, vm, onOpenTask)
-        section("অন্যান্য", ui.others, ui, vm, onOpenTask)
+        section("Do first", ui.pinned, ui, vm, onOpenTask, accent = true)
+        section("Overdue", ui.overdue, ui, vm, onOpenTask)
+        section("Must-do", ui.mandatory, ui, vm, onOpenTask)
+        section("Other", ui.others, ui, vm, onOpenTask)
         if (!ui.isEmpty) item { LotusDivider(Modifier.padding(horizontal = 40.dp, vertical = 16.dp)) }
     }
 }
@@ -130,7 +130,7 @@ private fun LazyListScope.section(
                 modifier = Modifier.weight(1f),
             )
             Text(
-                if (left == 0) "সব শেষ" else "${Bn.count(left)} বাকি",
+                if (left == 0) "All done" else "${Bn.count(left)} left",
                 style = MaterialTheme.typography.labelLarge,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -161,22 +161,22 @@ private fun SummaryCard(ui: TodayUi) {
                     .weight(1f),
             ) {
                 Text(
-                    "আজ ${Bn.num(ui.total)}টির মধ্যে ${Bn.num(ui.done)}টি শেষ",
+                    "${Bn.num(ui.done)} of ${Bn.num(ui.total)} done today",
                     style = MaterialTheme.typography.titleMedium,
                 )
                 Text(
-                    "আবশ্যিক: ${Bn.num(ui.mandatoryDone)}/${Bn.num(ui.mandatoryTotal)}",
+                    "Must-do: ${Bn.num(ui.mandatoryDone)}/${Bn.num(ui.mandatoryTotal)}",
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
                 Spacer(Modifier.size(6.dp))
                 if (ui.complete) {
-                    StatusPill("সম্পূর্ণ ✓", BcsTheme.colors.success)
+                    StatusPill("Complete ✓", BcsTheme.colors.success)
                 } else {
                     val (c, n) = ui.consistency
                     if (n > 0) {
                         Text(
-                            "শেষ ${Bn.num(n)} দিনের মধ্যে ${Bn.num(c)} দিন সম্পূর্ণ",
+                            "${Bn.num(c)} of the last ${Bn.num(n)} days complete",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
@@ -184,7 +184,7 @@ private fun SummaryCard(ui: TodayUi) {
                 }
                 if (ui.streak > 0) {
                     Text(
-                        "ধারা: ${Bn.num(ui.streak)} দিন",
+                        "Streak: ${Bn.num(ui.streak)} days",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.secondary,
                     )
@@ -203,7 +203,7 @@ private fun ExamCountdown(daysLeft: Long) {
                 style = MaterialTheme.typography.titleLarge,
                 color = MaterialTheme.colorScheme.onTertiaryContainer,
             )
-            Text("দিন বাকি", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onTertiaryContainer)
+            Text("days left", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onTertiaryContainer)
         }
     }
 }
@@ -269,7 +269,7 @@ private fun TaskRowItem(row: TaskRow, redDays: Int, onToggle: () -> Unit, onOpen
             }
             if (row.subsTotal > 0) {
                 Text(
-                    "ধাপ ${Bn.num(row.subsDone)}/${Bn.num(row.subsTotal)}",
+                    "Steps ${Bn.num(row.subsDone)}/${Bn.num(row.subsTotal)}",
                     style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.primary.copy(alpha = faded),
                 )
@@ -284,7 +284,7 @@ private fun TaskRowItem(row: TaskRow, redDays: Int, onToggle: () -> Unit, onOpen
                         .background(color, CircleShape),
                 )
                 Spacer(Modifier.width(4.dp))
-                Text("${Bn.num(row.age)} দিন", style = MaterialTheme.typography.labelMedium, color = color)
+                Text("${Bn.num(row.age)}d", style = MaterialTheme.typography.labelMedium, color = color)
             }
         }
     }
@@ -296,14 +296,14 @@ private fun StartRoutineCard(onToday: () -> Unit, onTomorrow: () -> Unit) {
         modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
         container = MaterialTheme.colorScheme.primaryContainer,
     ) {
-        Text("প্রতিদিনের রুটিন", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.onPrimaryContainer)
+        Text("Daily routine", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.onPrimaryContainer)
         Text(
-            Bn.show("যেদিন শুরু করবেন সেদিনই Day ১, তারপর থেকে রুটিন চলতেই থাকবে। প্রতিদিন মূল পড়া, গণিত/মানসিক, বাংলা বিরচন, ৫টি শব্দ আর Extra; শুক্রবার রাতে সাপ্তাহিক পরীক্ষা।"),
+            Bn.show("The day you start is Day 1 and the routine keeps going from there: main reading, math/mental, Bangla, 5 words and Extra every day; weekly exam on Friday night."),
             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onPrimaryContainer,
         )
         Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.End) {
-            TextButton(onClick = onTomorrow) { Text("কাল থেকে") }
-            Button(onClick = onToday) { Text("আজ থেকে শুরু") }
+            TextButton(onClick = onTomorrow) { Text("From tomorrow") }
+            Button(onClick = onToday) { Text("Start today") }
         }
     }
 }
@@ -337,17 +337,17 @@ private fun CatchUpBanner(overdue: Int, onStart: () -> Unit) {
     ) {
         Column(Modifier.padding(14.dp)) {
             Text(
-                "বকেয়া ${Bn.count(overdue)} জমে গেছে",
+                "${Bn.count(overdue)} overdue tasks piled up",
                 style = MaterialTheme.typography.titleSmall,
                 color = MaterialTheme.colorScheme.onSecondaryContainer,
             )
             Text(
-                "আজ একটা ক্যাচ-আপ দিন করবেন? আজকের নতুন ঐচ্ছিক অধ্যায়গুলো কাল আসবে, আজ শুধু বকেয়া আর আবশ্যিক।",
+                "Make today a catch-up day? Today's new optional chapters move to tomorrow; today is only overdue + must-do.",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSecondaryContainer,
             )
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
-                Button(onClick = onStart) { Text("আজ ক্যাচ-আপ দিন") }
+                Button(onClick = onStart) { Text("Catch-up day") }
             }
         }
     }
@@ -364,19 +364,19 @@ private fun LoadBanner(s: LoadSuggestion, onAccept: () -> Unit, onDismiss: () ->
     ) {
         Column(Modifier.padding(14.dp)) {
             Text(
-                "কয়েক দিন ধরে কাজ বাকি থেকে যাচ্ছে",
+                "Tasks have been left over for a few days",
                 style = MaterialTheme.typography.titleSmall,
                 color = MaterialTheme.colorScheme.onTertiaryContainer,
             )
             Text(
-                "চাপ একটু কমাবেন? প্রতিদিনের বিষয় ${Bn.num(s.fromSubjects)} → ${Bn.num(s.toSubjects)}, " +
-                    "মুখস্থ আইটেম ${Bn.num(s.fromItems)} → ${Bn.num(s.toItems)}। পরে সেটিংস থেকে বদলানো যাবে।",
+                "Lighten the load? Subjects per day ${Bn.num(s.fromSubjects)} → ${Bn.num(s.toSubjects)}, " +
+                    "memo items ${Bn.num(s.fromItems)} → ${Bn.num(s.toItems)}. You can change it later in Settings.",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onTertiaryContainer,
             )
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
-                TextButton(onClick = onDismiss) { Text("এখন না") }
-                Button(onClick = onAccept) { Text("কমান") }
+                TextButton(onClick = onDismiss) { Text("Not now") }
+                Button(onClick = onAccept) { Text("Reduce") }
             }
         }
     }
@@ -391,28 +391,28 @@ private fun CloseOutCard(co: CloseOutUi, onPick: (Long?) -> Unit) {
         container = MaterialTheme.colorScheme.surfaceContainerLow,
         stitch = BcsTheme.colors.ornamentAccent.copy(alpha = 0.6f),
     ) {
-        Text("দিনের হিসাব", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+        Text("Day summary", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
         Spacer(Modifier.size(4.dp))
-        Text("শেষ হয়েছে: ${Bn.count(co.doneTitles.size)}", style = MaterialTheme.typography.bodyMedium)
+        Text("Done: ${Bn.count(co.doneTitles.size)}", style = MaterialTheme.typography.bodyMedium)
         if (co.moving.isEmpty()) {
             Text(
-                "সব কাজ শেষ — দারুণ দিন!",
+                "Everything done — great day!",
                 style = MaterialTheme.typography.bodyMedium,
                 color = BcsTheme.colors.success,
                 fontWeight = FontWeight.SemiBold,
             )
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
-                TextButton(onClick = { onPick(null) }) { Text("ঠিক আছে") }
+                TextButton(onClick = { onPick(null) }) { Text("OK") }
             }
             return@StitchCard
         }
         Text(
-            "কালকে যাবে: ${Bn.count(co.moving.size)}",
+            "Moving to tomorrow: ${Bn.count(co.moving.size)}",
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         Spacer(Modifier.size(10.dp))
-        Text("কাল কোনটা আগে করবেন?", style = MaterialTheme.typography.titleSmall)
+        Text("What comes first tomorrow?", style = MaterialTheme.typography.titleSmall)
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             co.moving.take(8).forEach { r ->
                 FilterChip(
@@ -423,8 +423,8 @@ private fun CloseOutCard(co: CloseOutUi, onPick: (Long?) -> Unit) {
             }
         }
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
-            TextButton(onClick = { onPick(null) }) { Text("এড়িয়ে যান") }
-            Button(onClick = { onPick(choice) }, enabled = choice != null) { Text("পিন করুন") }
+            TextButton(onClick = { onPick(null) }) { Text("Skip") }
+            Button(onClick = { onPick(choice) }, enabled = choice != null) { Text("Pin") }
         }
     }
 }

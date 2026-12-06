@@ -67,6 +67,13 @@ interface ContentDao {
 
     @Query("SELECT * FROM question WHERE id IN (:ids)") suspend fun questionsByIds(ids: List<String>): List<Question>
 
+    /** Bank search: the term anywhere in question / options / explanation (LIKE; case-insensitive for Latin). */
+    @Query(
+        "SELECT * FROM question WHERE question LIKE '%' || :q || '%' OR options LIKE '%' || :q || '%' " +
+            "OR explanation LIKE '%' || :q || '%' ORDER BY (question LIKE '%' || :q || '%') DESC, id LIMIT :limit",
+    )
+    suspend fun searchQuestions(q: String, limit: Int = 200): List<Question>
+
     /** Graduation dedupe: question texts of one subject ('' = all). */
     @Query("SELECT id, question AS `key` FROM question WHERE :subject = '' OR subject = :subject") suspend fun questionTexts(subject: String): List<IdText>
 
@@ -114,6 +121,9 @@ interface TaskDao {
     @Update suspend fun update(task: TaskEntity)
 
     @Query("SELECT * FROM task WHERE id = :id") suspend fun get(id: Long): TaskEntity?
+    /** Parents on day D's list (same rule as observeDay), once. */
+    @Query("SELECT * FROM task WHERE parentId IS NULL AND createdDay <= :day AND (status = 'OPEN' OR doneDay >= :day) ORDER BY sortOrder, id")
+    suspend fun dayList(day: Long): List<TaskEntity>
     @Query("SELECT * FROM task WHERE id = :id") fun observe(id: Long): Flow<TaskEntity?>
 
     @Query("SELECT * FROM task WHERE parentId = :parentId ORDER BY sortOrder, id")

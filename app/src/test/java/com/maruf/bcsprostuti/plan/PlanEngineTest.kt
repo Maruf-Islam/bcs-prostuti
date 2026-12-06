@@ -179,7 +179,7 @@ class PlanEngineTest {
         assertEquals((6..10).map { "w$it" }, d1.items)
         assertEquals(listOf("w11", "w12"), d2.items.take(2))
         assertEquals(5, d2.items.size)
-        assertTrue(d2.title.contains("রিভিশন"))
+        assertTrue(d2.title.contains("review"))
         assertEquals(12, (d0.items + d1.items + d2.items.take(2)).toSet().size)
     }
 
@@ -226,6 +226,6 @@ class PlanEngineTest {
         val t = Sim(vocab = emptyList(), memo = emptyMap()).day(0)
         assertFalse(t.any { it.type == TaskType.VOCAB })
         assertEquals(3, t.count { it.type == TaskType.MEMO })
-        assertTrue(t.first { it.type == TaskType.MEMO }.subtitle.contains("বই থেকে"))
+        assertTrue(t.first { it.type == TaskType.MEMO }.subtitle.contains("from the book"))
     }
 }

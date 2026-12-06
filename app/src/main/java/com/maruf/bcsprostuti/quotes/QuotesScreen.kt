@@ -85,8 +85,8 @@ fun QuotesScreen(vm: QuotesViewModel, onBack: () -> Unit) {
     Box(Modifier.fillMaxSize()) {
         Column(Modifier.fillMaxSize()) {
             TopAppBar(
-                title = { Text("উক্তি (লিখিত পরীক্ষার জন্য)") },
-                navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "ফিরে যান") } },
+                title = { Text("Quotes (for the written exam)") },
+                navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back") } },
                 colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background),
                 windowInsets = WindowInsets(0, 0, 0, 0),
             )
@@ -97,17 +97,17 @@ fun QuotesScreen(vm: QuotesViewModel, onBack: () -> Unit) {
             Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
                 OutlinedTextField(
                     value = query, onValueChange = { vm.query.value = it }, singleLine = true,
-                    label = { Text("খুঁজুন") }, modifier = Modifier.weight(1f),
+                    label = { Text("Search") }, modifier = Modifier.weight(1f),
                 )
             }
             Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Button(onClick = { revise = true }, enabled = list.isNotEmpty()) { Text("রিভিশন") }
-                OutlinedButton(onClick = { exporter.launch("quotes.json") }, enabled = list.isNotEmpty()) { Text("এক্সপোর্ট") }
+                Button(onClick = { revise = true }, enabled = list.isNotEmpty()) { Text("Revise") }
+                OutlinedButton(onClick = { exporter.launch("quotes.json") }, enabled = list.isNotEmpty()) { Text("Export") }
                 Spacer(Modifier.weight(1f))
-                Text("${Bn.num(list.size)}টি", style = MaterialTheme.typography.labelLarge, modifier = Modifier.align(Alignment.CenterVertically))
+                Text("${Bn.num(list.size)}", style = MaterialTheme.typography.labelLarge, modifier = Modifier.align(Alignment.CenterVertically))
             }
             if (list.isEmpty() && query.isBlank()) {
-                EmptyState("কোনো উক্তি নেই", "নিচের + বোতাম দিয়ে উক্তি, তার অর্থ ও কার উক্তি লিখে রাখুন। অ্যাপ খোলার সময় একটি করে দেখাবে।")
+                EmptyState("No quotes yet", "Use + to save a quote, its meaning and who said it. One is shown each time the app opens.")
             }
             LazyColumn(contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 96.dp)) {
                 items(list, key = { it.id }) { q ->
@@ -124,7 +124,7 @@ fun QuotesScreen(vm: QuotesViewModel, onBack: () -> Unit) {
             FloatingActionButton(
                 onClick = { editing = Quote(id = QuoteStore.newId(), text = "") },
                 modifier = Modifier.align(Alignment.BottomEnd).padding(20.dp),
-            ) { Icon(Icons.Filled.Add, contentDescription = "উক্তি যোগ করুন") }
+            ) { Icon(Icons.Filled.Add, contentDescription = "Add quote") }
         }
     }
 
@@ -136,25 +136,25 @@ fun QuotesScreen(vm: QuotesViewModel, onBack: () -> Unit) {
         val isNew = list.none { it.id == q.id }
         AlertDialog(
             onDismissRequest = { editing = null },
-            title = { Text(if (isNew) "নতুন উক্তি" else "উক্তি সম্পাদনা") },
+            title = { Text(if (isNew) "New quote" else "Edit quote") },
             text = {
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    OutlinedTextField(text, { text = it }, label = { Text("উক্তি") }, minLines = 2)
-                    OutlinedTextField(meaning, { meaning = it }, label = { Text("অর্থ / ব্যাখ্যা") }, minLines = 2)
-                    OutlinedTextField(author, { author = it }, label = { Text("কার উক্তি") }, singleLine = true)
-                    OutlinedTextField(topic, { topic = it }, label = { Text("বিষয় (যেমন: শিক্ষা, দুর্নীতি)") }, singleLine = true)
+                    OutlinedTextField(text, { text = it }, label = { Text("Quote") }, minLines = 2)
+                    OutlinedTextField(meaning, { meaning = it }, label = { Text("Meaning / explanation") }, minLines = 2)
+                    OutlinedTextField(author, { author = it }, label = { Text("Said by") }, singleLine = true)
+                    OutlinedTextField(topic, { topic = it }, label = { Text("Topic (e.g. education, corruption)") }, singleLine = true)
                 }
             },
             confirmButton = {
                 TextButton(enabled = text.isNotBlank(), onClick = {
                     vm.save(q.copy(text = text.trim(), meaning = meaning.trim(), author = author.trim(), topic = topic.trim()))
                     editing = null
-                }) { Text("সেভ") }
+                }) { Text("Save") }
             },
             dismissButton = {
                 Row {
-                    if (!isNew) TextButton(onClick = { vm.delete(q.id); editing = null }) { Text("মুছুন") }
-                    TextButton(onClick = { editing = null }) { Text("বাতিল") }
+                    if (!isNew) TextButton(onClick = { vm.delete(q.id); editing = null }) { Text("Delete") }
+                    TextButton(onClick = { editing = null }) { Text("Cancel") }
                 }
             },
         )
@@ -177,12 +177,12 @@ private fun Revision(list: List<Quote>, onDone: () -> Unit) {
                 if (q.author.isNotBlank()) Text("— ${q.author}", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.secondary)
                 if (q.meaning.isNotBlank()) Text(q.meaning, style = MaterialTheme.typography.bodyLarge)
             } else {
-                Text("কার উক্তি, অর্থ কী? মনে করে তারপর ট্যাপ করুন", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text("Who said it, and what does it mean? Recall, then tap", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            OutlinedButton(onClick = onDone) { Text("শেষ") }
-            Button(onClick = { if (i < deck.size - 1) { i++; shown = false } else onDone() }) { Text(if (i < deck.size - 1) "পরের" else "শেষ করুন") }
+            OutlinedButton(onClick = onDone) { Text("Done") }
+            Button(onClick = { if (i < deck.size - 1) { i++; shown = false } else onDone() }) { Text(if (i < deck.size - 1) "Next" else "Finish") }
         }
     }
 }
@@ -210,6 +210,6 @@ fun QuoteSplash(q: Quote, onDone: () -> Unit) {
             Text(q.meaning, style = MaterialTheme.typography.bodyLarge, textAlign = TextAlign.Center)
         }
         Spacer(Modifier.size(32.dp))
-        Text("বিসিএস প্রস্তুতি", style = MaterialTheme.typography.titleLarge)
+        Text("BCS Prostuti", style = MaterialTheme.typography.titleLarge)
     }
 }

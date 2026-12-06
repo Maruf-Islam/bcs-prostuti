@@ -110,10 +110,10 @@ fun McqCard(
         if (fixMode) {
             Surface(shape = RoundedCornerShape(10.dp), color = colors.orange.copy(alpha = 0.14f), modifier = Modifier.fillMaxWidth().padding(bottom = 6.dp)) {
                 Column(Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
-                    Text(if (editing) "উত্তর বদলান" else "সংশোধন প্রয়োজন", style = MaterialTheme.typography.titleSmall, color = colors.orange)
-                    MarkedText("বইয়ের/বর্তমান উত্তর: $answer", MaterialTheme.typography.bodySmall)
+                    Text(if (editing) "Change answer" else "Needs correction", style = MaterialTheme.typography.titleSmall, color = colors.orange)
+                    MarkedText("Book / current answer: $answer", MaterialTheme.typography.bodySmall)
                     if (explanation.isNotBlank()) MarkedText(explanation, MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    Text("যাচাই করে সঠিক অপশনে চাপ দিন — সেটিই উত্তর হিসেবে সংরক্ষিত হবে। কোনো অপশন সঠিক না হলে, দুটি সঠিক হলে বা প্রশ্নে ভুল শব্দ থাকলে 'প্রশ্ন/অপশন সম্পাদনা'।", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text("Check it and tap the right option — it is saved as the answer. If no option is right, two are, or a word is wrong, use 'Edit question/options'.", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
         }
@@ -161,19 +161,19 @@ fun McqCard(
         }
         if (fixMode) {
             Row(Modifier.align(Alignment.End)) {
-                if (onEdit != null) TextButton(onClick = { editDialog = true }) { Text("প্রশ্ন/অপশন সম্পাদনা") }
-                if (editing) TextButton(onClick = { editing = false }) { Text("বাতিল") }
+                if (onEdit != null) TextButton(onClick = { editDialog = true }) { Text("Edit question/options") }
+                if (editing) TextButton(onClick = { editing = false }) { Text("Cancel") }
             }
         } else if (!reveal) {
             TextButton(onClick = { shown = true }, modifier = Modifier.align(Alignment.End)) {
-                Text(if (options.isEmpty()) "উত্তর দেখুন" else "উত্তর না দিয়ে দেখুন")
+                Text(if (options.isEmpty()) "Show answer" else "Reveal without answering")
             }
         } else {
             Column(Modifier.padding(top = 6.dp)) {
                 when {
-                    chosen == null -> if (options.isEmpty()) MarkedText("উত্তর: $answer", MaterialTheme.typography.bodyMedium, color = colors.success)
-                    chosen == answer -> Text("সঠিক!", style = MaterialTheme.typography.titleSmall, color = colors.success)
-                    else -> MarkedText("ভুল — সঠিক উত্তর: $answer", MaterialTheme.typography.titleSmall, color = colors.red)
+                    chosen == null -> if (options.isEmpty()) MarkedText("Answer: $answer", MaterialTheme.typography.bodyMedium, color = colors.success)
+                    chosen == answer -> Text("Correct!", style = MaterialTheme.typography.titleSmall, color = colors.success)
+                    else -> MarkedText("Wrong — right answer: $answer", MaterialTheme.typography.titleSmall, color = colors.red)
                 }
                 if (explanation.isNotBlank()) {
                     MarkedText(explanation, MaterialTheme.typography.bodySmall, Modifier.padding(top = 2.dp), color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -185,8 +185,8 @@ fun McqCard(
         }
         if (corrected && !fixMode) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Text("✓ আপনার যাচাই করা উত্তর", style = MaterialTheme.typography.labelSmall, color = colors.success, modifier = Modifier.weight(1f))
-                if (onCorrect != null) TextButton(onClick = { editing = true }) { Text("বদলান") }
+                Text("✓ Your verified answer", style = MaterialTheme.typography.labelSmall, color = colors.success, modifier = Modifier.weight(1f))
+                if (onCorrect != null) TextButton(onClick = { editing = true }) { Text("Change") }
             }
         }
         note?.invoke()
@@ -209,11 +209,11 @@ private fun EditMcqDialog(
     val ok = q.isNotBlank() && clean[right].isNotBlank() && clean.filter { it.isNotBlank() }.let { it.size >= 2 && it.size == it.distinct().size }
     androidx.compose.material3.AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text("প্রশ্ন সম্পাদনা") },
+        title = { Text("Edit question") },
         text = {
             Column(Modifier.androidx_verticalScroll()) {
-                androidx.compose.material3.OutlinedTextField(q, { q = it }, label = { Text("প্রশ্ন") }, modifier = Modifier.fillMaxWidth())
-                Text("সঠিক অপশনের বাম পাশের বৃত্তে চাপ দিন। <u>…</u> লিখলে সেই অংশ দাগ দেওয়া দেখাবে।", style = MaterialTheme.typography.labelSmall,
+                androidx.compose.material3.OutlinedTextField(q, { q = it }, label = { Text("Question") }, modifier = Modifier.fillMaxWidth())
+                Text("Tap the circle left of the right option. Text inside <u>…</u> shows underlined.", style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 6.dp))
                 opts.forEachIndexed { i, o ->
                     Row(verticalAlignment = Alignment.CenterVertically) {
@@ -225,9 +225,9 @@ private fun EditMcqDialog(
             }
         },
         confirmButton = {
-            TextButton(enabled = ok, onClick = { onSave(q.trim(), clean.filter { it.isNotBlank() }, clean[right]) }) { Text("সংরক্ষণ") }
+            TextButton(enabled = ok, onClick = { onSave(q.trim(), clean.filter { it.isNotBlank() }, clean[right]) }) { Text("Save") }
         },
-        dismissButton = { TextButton(onClick = onDismiss) { Text("বাতিল") } },
+        dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } },
     )
 }
 
