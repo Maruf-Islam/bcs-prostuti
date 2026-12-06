@@ -23,7 +23,6 @@ import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -68,7 +67,11 @@ class RevisionViewModel(private val c: AppContainer, val weekStart: Long) : View
     fun answer(q: QuizQuestion, chosen: String) = viewModelScope.launch(Dispatchers.IO) { c.exams.recordTap(q, chosen, "Thursday revision") }
 }
 
-/** Thursday Revision Hub: everything memorized this week grouped subject → topic, each group with matching MCQs. */
+/**
+ * Thursday Revision Hub: everything memorized this week grouped subject → topic, each group with Flashcards + MCQs.
+ * Inside a group the items are split by the day they were learned (day tabs, swipe) instead of one long list, and
+ * "Hide meanings" turns the hub into a recall test (tap a row to check yourself).
+ */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun RevisionHubScreen(vm: RevisionViewModel, onBack: () -> Unit, onOpenEntries: () -> Unit = {}) {
@@ -77,8 +80,8 @@ fun RevisionHubScreen(vm: RevisionViewModel, onBack: () -> Unit, onOpenEntries: 
     val groups by vm.groups.collectAsStateWithLifecycle()
     val practice by vm.practice.collectAsStateWithLifecycle()
     val loading by vm.loading.collectAsStateWithLifecycle()
-    val expanded = remember { mutableStateMapOf<String, Boolean>() }
     var editMode by androidx.compose.runtime.saveable.rememberSaveable { androidx.compose.runtime.mutableStateOf(false) }
+    var covered by androidx.compose.runtime.saveable.rememberSaveable { androidx.compose.runtime.mutableStateOf(false) }
     var deck by remember { androidx.compose.runtime.mutableStateOf<Pair<String, List<MemoEntry>>?>(null) }
     deck?.let { (title, items) -> FlashcardDialog(title, items, onClose = { deck = null }) }
     val cs = MaterialTheme.colorScheme
@@ -95,6 +98,10 @@ fun RevisionHubScreen(vm: RevisionViewModel, onBack: () -> Unit, onOpenEntries: 
                     EditToggle(editMode) { editMode = !editMode }
                 }
             }
+            androidx.compose.material3.FilterChip(
+                selected = covered, onClick = { covered = !covered }, modifier = Modifier.padding(start = 8.dp),
+                label = { Text(if (covered) "Meanings hidden · tap a row to check" else "Hide meanings (test yourself)") },
+            )
         }
         val g = groups
         if (g == null) item { Text("Loading…", color = cs.onSurfaceVariant) }
@@ -103,34 +110,34 @@ fun RevisionHubScreen(vm: RevisionViewModel, onBack: () -> Unit, onOpenEntries: 
             item { Text(com.maruf.bcsprostuti.content.SubjectNames.en(subject), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 8.dp)) }
             topics.forEach { (topic, items) ->
                 item(key = "$subject/$topic") {
-                    val key = "$subject/$topic"
-                    val open = expanded[key] ?: false
+                    val days = remember(items) { items.groupBy { it.day }.toSortedMap().map { (d, xs) -> DayPage(d, xs) } }
                     Surface(shape = RoundedCornerShape(16.dp), color = cs.surfaceContainerLowest, border = BorderStroke(1.dp, cs.outlineVariant)) {
-                        Column(Modifier.padding(14.dp).fillMaxWidth()) {
-                            Row(verticalAlignment = Alignment.CenterVertically) {
+                        Column(Modifier.padding(vertical = 14.dp).fillMaxWidth()) {
+                            Row(Modifier.padding(horizontal = 14.dp), verticalAlignment = Alignment.CenterVertically) {
                                 Column(Modifier.weight(1f)) {
                                     Text(topic, style = MaterialTheme.typography.titleMedium)
-                                    Text("${Bn.num(items.size)} items", style = MaterialTheme.typography.labelMedium, color = cs.onSurfaceVariant)
+                                    Text("${Bn.num(items.size)} items · ${Bn.num(days.size)} days", style = MaterialTheme.typography.labelMedium, color = cs.onSurfaceVariant)
                                 }
                                 Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                                     SmallAction("Flashcards") { deck = topic to items }
                                     SmallAction("MCQ") { vm.practise("$topic — practice", items) }
                                 }
                             }
-                            val shown = if (open) items else items.take(6)
-                            shown.forEach { m ->
-                                MemoItemView(if (open || m.kind == EntryKind.PREP) m else m.copy(extra = ""), Modifier.padding(top = 4.dp), editing = editMode,
-                                    onEdit = m.ref.takeIf { it.isNotBlank() }?.let { r -> { vm.openEdit(r) } })
-                            }
-                            if (items.size > 6) TextButton(onClick = { expanded[key] = !open }, contentPadding = PaddingValues(0.dp)) {
-                                Text(if (open) "Show less" else "Show all ${Bn.num(items.size)}")
+                            if (days.size > 1) DayPager(
+                                days, initial = 0, covered = covered, editing = editMode, onEdit = { r -> vm.openEdit(r) },
+                                lazyPages = false, padding = 12.dp, modifier = Modifier.padding(top = 8.dp),
+                            ) else Column(Modifier.padding(horizontal = 10.dp, vertical = 4.dp)) {
+                                items.forEach { m ->
+                                    MemoItemView(m, editing = editMode, covered = covered,
+                                        onEdit = m.ref.takeIf { it.isNotBlank() }?.let { r -> { vm.openEdit(r) } })
+                                }
                             }
                         }
                     }
                 }
             }
         }
-        if (loading) item { Text("Finding questions…", color = cs.onSurfaceVariant) }
+    if (loading) item { Text("Finding questions…", color = cs.onSurfaceVariant) }
     }
     practice?.let { (title, qs) ->
         ModalBottomSheet(onDismissRequest = vm::close, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),

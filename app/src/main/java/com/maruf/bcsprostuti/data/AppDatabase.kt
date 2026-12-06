@@ -46,7 +46,7 @@ abstract class AppDatabase : RoomDatabase() {
 
     companion object {
         /** Bump together with a new entry in [Migrations.ALL] and a migration test. Never use destructive fallback. */
-        const val VERSION = 2
+        const val VERSION = 3
 
         fun build(context: Context): AppDatabase =
             Room.databaseBuilder(context, AppDatabase::class.java, "bcs.db")
@@ -76,5 +76,15 @@ object Migrations {
         }
     }
 
-    val ALL: Array<Migration> = arrayOf(M1_2)
+    /** v3 (Word Smart hub): part of speech, Word Smart notes, examples and dictionary lines on vocab_word. */
+    val M2_3 = object : Migration(2, 3) {
+        override fun migrate(db: SupportSQLiteDatabase) {
+            db.execSQL("ALTER TABLE `vocab_word` ADD COLUMN `pos` TEXT NOT NULL DEFAULT ''")
+            for (col in listOf("notes", "examples", "detail")) {
+                db.execSQL("ALTER TABLE `vocab_word` ADD COLUMN `$col` TEXT NOT NULL DEFAULT '[]'")
+            }
+        }
+    }
+
+    val ALL: Array<Migration> = arrayOf(M1_2, M2_3)
 }

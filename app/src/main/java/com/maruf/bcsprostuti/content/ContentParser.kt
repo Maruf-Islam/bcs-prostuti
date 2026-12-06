@@ -28,6 +28,8 @@ data class ContentJson(
     val questions: List<QuestionJson> = emptyList(),
     /** Duplicates folded into another question by scripts/dedupe.py: the importer deletes `id` (see [MergedJson]). */
     val mergedQuestions: List<MergedJson> = emptyList(),
+    /** true = this file is the whole vocab list: words of the same list that aren't in it are removed on import. */
+    val replace: Boolean = false,
 )
 
 /** A repeated question that now lives on as [into] (whose source lists every exam it appeared in). */
@@ -74,6 +76,10 @@ data class VocabJson(
     val example: String = "",
     val pronunciation: String = "",
     val source: String = "",
+    val pos: String = "",
+    val notes: List<String> = emptyList(),
+    val examples: List<String> = emptyList(),
+    val detail: List<String> = emptyList(),
 )
 
 @Serializable
@@ -121,6 +127,8 @@ sealed interface ParsedFile {
         val problems: List<String> = emptyList(),
         /** duplicate question id → id of the question it was merged into */
         val merged: Map<String, String> = emptyMap(),
+        /** listId whose words not in [vocab] are removed (a vocab pack with "replace": true) */
+        val replaceVocabList: String? = null,
     ) : ParsedFile
 
     data class Config(val text: String) : ParsedFile
@@ -270,7 +278,8 @@ object ContentParser {
 
         val vocab = vocabFromJson(listId, c.vocab)
         val merged = c.mergedQuestions.map { nfc(it.id) to nfc(it.into) }.filter { (a, b) -> a.isNotEmpty() && b.isNotEmpty() && a != b }.toMap()
-        return ParsedFile.Content(chapters, memo, vocab.vocab, questions, problems + vocab.problems, merged)
+        val replaceList = listId.takeIf { c.replace && vocab.vocab.isNotEmpty() && vocab.problems.isEmpty() }
+        return ParsedFile.Content(chapters, memo, vocab.vocab, questions, problems + vocab.problems, merged, replaceList)
     }
 
     private fun vocabFromJson(listId: String, items: List<VocabJson>): ParsedFile.Content {
@@ -285,7 +294,9 @@ object ContentParser {
                 id = id, listId = listId, sortOrder = v.order ?: i, word = word, meaningBn = nfc(v.meaningBn),
                 synonyms = v.synonyms.map(::nfc).filter { it.isNotEmpty() }, antonyms = v.antonyms.map(::nfc).filter { it.isNotEmpty() },
                 sample = v.sample, definition = nfc(v.definition), example = nfc(v.example),
-                pronunciation = nfc(v.pronunciation), source = nfc(v.source),
+                pronunciation = nfc(v.pronunciation), source = nfc(v.source), pos = nfc(v.pos),
+                notes = v.notes.map(::nfc).filter { it.isNotEmpty() }, examples = v.examples.map(::nfc).filter { it.isNotEmpty() },
+                detail = v.detail.map(::nfc).filter { it.isNotEmpty() },
             )
         }
         return ParsedFile.Content(vocab = words, problems = problems)

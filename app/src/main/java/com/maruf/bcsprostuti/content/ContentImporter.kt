@@ -123,6 +123,8 @@ class ContentImporter(
                     val edits = com.maruf.bcsprostuti.weekly.UserEdits(db.kv(), c)
                     if (parsed.memo.isNotEmpty()) { c.upsertMemo(parsed.memo); edits.applyMemo(parsed.memo.map { it.id }) }
                     if (parsed.vocab.isNotEmpty()) { c.upsertVocab(parsed.vocab); edits.applyVocab(parsed.vocab.map { it.id }) }
+                    // "replace": true → the file is the whole list: drop words that left it, re-point stacked vocab tasks
+                    parsed.replaceVocabList?.let { com.maruf.bcsprostuti.weekly.VocabReplace.apply(db, it, parsed.vocab.map { w -> w.id }) }
                     if (parsed.questions.isNotEmpty()) {
                         c.upsertQuestions(parsed.questions)
                         com.maruf.bcsprostuti.mistakes.Graduation(db).dedupeAgainst(parsed.questions)

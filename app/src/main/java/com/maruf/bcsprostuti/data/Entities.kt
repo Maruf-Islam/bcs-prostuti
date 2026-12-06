@@ -82,6 +82,11 @@ data class VocabWord(
     @ColumnInfo(defaultValue = "") val example: String = "",
     @ColumnInfo(defaultValue = "") val pronunciation: String = "",
     @ColumnInfo(defaultValue = "") val source: String = "",
+    /** DB v3 (Word Smart hub): part of speech ("v", "n", "adj"), Word Smart notes, example sentences, dictionary lines. */
+    @ColumnInfo(defaultValue = "") val pos: String = "",
+    @ColumnInfo(defaultValue = "[]") val notes: List<String> = emptyList(),
+    @ColumnInfo(defaultValue = "[]") val examples: List<String> = emptyList(),
+    @ColumnInfo(defaultValue = "[]") val detail: List<String> = emptyList(),
 )
 
 /**

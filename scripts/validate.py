@@ -166,7 +166,7 @@ def check_content(f, d, cfg, seen):
         w = f"vocab[{i}]"
         need(f, v, "word", where=w)
         need(f, v, "meaning_bn", where=w)
-        for k in ("synonyms", "antonyms"):
+        for k in ("synonyms", "antonyms", "notes", "examples", "detail"):
             if not isinstance(v.get(k, []), list):
                 err(f, f"{w}: {k} একটি তালিকা হওয়া উচিত")
     for i, q in enumerate(d.get("questions", [])):

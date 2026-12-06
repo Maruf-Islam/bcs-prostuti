@@ -65,7 +65,39 @@ class QuotesViewModel(private val c: AppContainer) : ViewModel() {
         if (q.isBlank()) all else all.filter { listOf(it.text, it.meaning, it.author, it.topic).any { f -> f.contains(q, ignoreCase = true) } }
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
 
-    fun save(q: Quote) = viewModelScope.launch(Dispatchers.IO) { c.quotes.upsert(q) }
+    /** "Already exists" / "Shared ✓" after a save. */
+    val notice = MutableStateFlow<String?>(null)
+    val communityOn: Boolean get() = c.community.configured
+
+    init {
+        if (c.community.configured) viewModelScope.launch(Dispatchers.IO) {
+            val r = c.community.syncNow()
+            if (r.ok && !r.summary.endsWith("up to date")) notice.value = r.summary
+        }
+    }
+
+    /**
+     * New quote or changed words: refused if the same quote (ignoring case, spaces, punctuation) is already in my list;
+     * if someone already shared it, theirs is added here instead of a second copy. Otherwise saved, then shared.
+     */
+    fun save(q: Quote, oldText: String?) = viewModelScope.launch(Dispatchers.IO) {
+        val changed = oldText == null || com.maruf.bcsprostuti.community.CommunityKeys.quoteKey(oldText) != q.key
+        if (changed) when (val r = c.community.checkQuote(q.text, exceptId = q.id)) {
+            is com.maruf.bcsprostuti.community.Community.QuoteCheck.Here -> {
+                notice.value = "This quote already exists: “${r.existing.text.take(80)}”" + (r.existing.author.takeIf { it.isNotBlank() }?.let { " — $it" } ?: "")
+                return@launch
+            }
+            is com.maruf.bcsprostuti.community.Community.QuoteCheck.Shared -> {
+                notice.value = "This quote already exists — someone shared it, so it was added to your list from there."
+                return@launch
+            }
+            com.maruf.bcsprostuti.community.Community.QuoteCheck.Ok -> Unit
+        }
+        // a changed text is a new quote for the library (the old words stay there)
+        val saved = if (changed) q.copy(shared = false) else q
+        c.quotes.upsert(saved)
+        if (changed) c.community.shareQuote(saved).message.takeIf { it.isNotBlank() }?.let { notice.value = it }
+    }
     fun delete(id: String) = viewModelScope.launch(Dispatchers.IO) { c.quotes.delete(id) }
     fun export(uri: android.net.Uri) = viewModelScope.launch(Dispatchers.IO) {
         val text = c.quotes.exportText(c.quotes.all())
@@ -78,6 +110,7 @@ class QuotesViewModel(private val c: AppContainer) : ViewModel() {
 fun QuotesScreen(vm: QuotesViewModel, onBack: () -> Unit) {
     val list by vm.quotes.collectAsStateWithLifecycle()
     val query by vm.query.collectAsStateWithLifecycle()
+    val notice by vm.notice.collectAsStateWithLifecycle()
     var editing by remember { mutableStateOf<Quote?>(null) }
     var revise by remember { mutableStateOf(false) }
     val exporter = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { it?.let(vm::export) }
@@ -106,6 +139,10 @@ fun QuotesScreen(vm: QuotesViewModel, onBack: () -> Unit) {
                 Spacer(Modifier.weight(1f))
                 Text("${Bn.num(list.size)}", style = MaterialTheme.typography.labelLarge, modifier = Modifier.align(Alignment.CenterVertically))
             }
+            notice?.let {
+                Text(it, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.secondary,
+                    modifier = Modifier.padding(horizontal = 20.dp, vertical = 4.dp).clickable { vm.notice.value = null })
+            }
             if (list.isEmpty() && query.isBlank()) {
                 EmptyState("No quotes yet", "Use + to save a quote, its meaning and who said it. One is shown each time the app opens.")
             }
@@ -116,6 +153,10 @@ fun QuotesScreen(vm: QuotesViewModel, onBack: () -> Unit) {
                         if (q.author.isNotBlank()) Text("— ${q.author}", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.secondary)
                         if (q.meaning.isNotBlank()) Text(q.meaning, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 4.dp))
                         if (q.topic.isNotBlank()) Text("#${q.topic}", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary)
+                        if (vm.communityOn) Text(
+                            when { q.origin == QuoteStore.ORIGIN_COMMUNITY -> "From the community"; q.shared -> "Shared ✓"; else -> "Not shared yet" },
+                            style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.outline,
+                        )
                     }
                 }
             }
@@ -147,7 +188,7 @@ fun QuotesScreen(vm: QuotesViewModel, onBack: () -> Unit) {
             },
             confirmButton = {
                 TextButton(enabled = text.isNotBlank(), onClick = {
-                    vm.save(q.copy(text = text.trim(), meaning = meaning.trim(), author = author.trim(), topic = topic.trim()))
+                    vm.save(q.copy(text = text.trim(), meaning = meaning.trim(), author = author.trim(), topic = topic.trim()), if (isNew) null else q.text)
                     editing = null
                 }) { Text("Save") }
             },

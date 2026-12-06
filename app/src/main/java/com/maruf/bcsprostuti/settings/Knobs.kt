@@ -55,6 +55,8 @@ data class Knobs(
     val bedtimeTime: String = "22:30",
     /** Daily background content sync from the public updates repo (unmetered network only). */
     val autoSync: Boolean = true,
+    /** Upload the notes and quotes I add to the community library so everyone gets them. */
+    val shareMine: Boolean = true,
 ) {
     fun routineStartDay(): Long? = routineStart?.let { runCatching { LocalDate.parse(it).toEpochDay() }.getOrNull() }
     fun zone(): ZoneId = runCatching { ZoneId.of(timezone) }.getOrDefault(ZoneId.of("Asia/Dhaka"))

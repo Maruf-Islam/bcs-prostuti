@@ -19,7 +19,13 @@ data class Quote(
     /** Written-exam topic / tag, e.g. "শিক্ষা", "দুর্নীতি", "মুক্তিযুদ্ধ". */
     val topic: String = "",
     val addedAt: String = "",
-)
+    /** In the community library (uploaded from here, or downloaded from there). */
+    val shared: Boolean = false,
+    /** "community" = added by another user; "" = added here / bundled. */
+    val origin: String = "",
+) {
+    val key: String get() = com.maruf.bcsprostuti.community.CommunityKeys.quoteKey(text)
+}
 
 /** Bundled/shareable quote file: content/quotes/<name>.json */
 @Serializable
@@ -47,13 +53,40 @@ class QuoteStore(private val kv: KvDao) {
         save(list + q.copy(addedAt = q.addedAt.ifBlank { Instant.now().toString() }))
     }
 
-    suspend fun delete(id: String) = save(all().filter { it.id != id })
+    /** Another quote with the same words (ignoring case, spaces and punctuation), or null. */
+    suspend fun duplicateOf(text: String, exceptId: String? = null): Quote? {
+        val k = com.maruf.bcsprostuti.community.CommunityKeys.quoteKey(text)
+        if (k.isEmpty()) return null
+        return all().firstOrNull { it.id != exceptId && it.key == k }
+    }
+
+    suspend fun setShared(ids: Collection<String>) = save(all().map { if (it.id in ids) it.copy(shared = true) else it })
+
+    /** A community quote deleted here stays deleted (the next sync doesn't bring it back). */
+    suspend fun delete(id: String) {
+        val q = all().firstOrNull { it.id == id }
+        if (q?.origin == ORIGIN_COMMUNITY) kv.put(KvEntry(KEY_DISMISSED, (dismissed() + q.key).joinToString("\n")))
+        save(all().filter { it.id != id })
+    }
+
+    suspend fun dismissed(): Set<String> = kv.get(KEY_DISMISSED)?.value?.split("\n")?.filter { it.isNotEmpty() }?.toSet() ?: emptySet()
+
+    /** Quotes from the community library whose words aren't here yet (nor deleted here); returns how many were added. */
+    suspend fun mergeCommunity(incoming: List<Quote>): Int {
+        val have = all()
+        val keys = (have.map { it.key } + dismissed()).toHashSet()
+        val add = incoming.filter { it.text.isNotBlank() && keys.add(it.key) }
+        if (add.isNotEmpty()) save(have + add)
+        return add.size
+    }
 
     /** Adds bundled quotes that aren't in the store yet; returns how many were added. */
     suspend fun merge(incoming: List<Quote>): Int {
         val have = all()
         val ids = have.map { it.id }.toSet()
-        val add = incoming.filter { it.id !in ids && it.text.isNotBlank() }
+        val keys = have.map { it.key }.toHashSet()
+        // same words already here (any id) = a duplicate, not added again
+        val add = incoming.filter { it.id !in ids && it.text.isNotBlank() && keys.add(it.key) }
         if (add.isNotEmpty()) save(have + add)
         return add.size
     }
@@ -64,6 +97,8 @@ class QuoteStore(private val kv: KvDao) {
 
     companion object {
         const val KEY = "quotes"
+        const val KEY_DISMISSED = "quotes.dismissed"
+        const val ORIGIN_COMMUNITY = "community"
         fun newId() = "q-" + System.currentTimeMillis().toString(36)
     }
 }

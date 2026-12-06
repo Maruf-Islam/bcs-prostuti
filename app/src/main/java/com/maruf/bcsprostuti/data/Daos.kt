@@ -53,6 +53,10 @@ interface ContentDao {
 
     @Query("SELECT * FROM vocab_word WHERE listId = :listId ORDER BY sortOrder") suspend fun vocabListFull(listId: String): List<VocabWord>
 
+    @Query("SELECT id FROM vocab_word WHERE listId = :listId") suspend fun vocabIdsOfList(listId: String): List<String>
+
+    @Query("DELETE FROM vocab_word WHERE id IN (:ids)") suspend fun deleteVocab(ids: List<String>)
+
     @Query("SELECT * FROM memo_item WHERE topicId = :topicId AND sample = 0 ORDER BY sortOrder")
     suspend fun memoForTopic(topicId: String): List<MemoItem>
 
@@ -206,6 +210,7 @@ interface VocabProgressDao {
     @Query("SELECT * FROM vocab_progress") suspend fun all(): List<VocabProgress>
     @Upsert suspend fun upsertAll(items: List<VocabProgress>)
     @Query("DELETE FROM vocab_progress") suspend fun clear()
+    @Query("DELETE FROM vocab_progress WHERE wordId IN (:ids)") suspend fun delete(ids: List<String>)
 }
 
 @Dao

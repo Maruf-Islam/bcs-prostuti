@@ -13,7 +13,10 @@ import java.io.File
 import java.security.MessageDigest
 import java.time.Instant
 
-/** One HTML study note. [source] "user" (imported on this phone, private) or "shared" (bundled / synced). */
+/**
+ * One HTML study note. [source] "user" (imported on this phone), "shared" (bundled / synced from the updates repo) or
+ * "community" (added by another user, downloaded from the community library).
+ */
 @Serializable
 data class NoteMeta(
     val id: String,
@@ -26,12 +29,22 @@ data class NoteMeta(
     val lastOpenedAt: String? = null,
     /** Shared notes can be hidden (not deleted — the next sync would bring them back). */
     val hidden: Boolean = false,
+    /** Duplicate fingerprint of the HTML (CommunityKeys.noteKey); filled lazily for notes from before v1.22. */
+    val key: String? = null,
+    /** The community library's id for this note once it's there (uploaded by me, or already shared by someone). */
+    val shareKey: String? = null,
+    /** "Share with everyone" switched off for this note (user notes only). */
+    val keepPrivate: Boolean = false,
 ) {
     companion object {
         const val USER = "user"
         const val SHARED = "shared"
+        const val COMMUNITY = "community"
     }
 }
+
+/** Importing a file that is already in the library (same content, any source). */
+class DuplicateNoteException(val existing: NoteMeta) : Exception("This note already exists: “${existing.title}”")
 
 /** Pure helpers for note HTML. */
 object NoteHtml {
@@ -91,10 +104,12 @@ class NoteStore(private val context: Context, private val kv: KvDao) {
         return addUser(bytes, title ?: NoteHtml.title(String(bytes, Charsets.UTF_8)) ?: name?.substringBeforeLast('.') ?: "Untitled note", subject)
     }
 
+    /** Throws [DuplicateNoteException] when the same content is already here (mine, shared or from the community). */
     suspend fun addUser(bytes: ByteArray, title: String, subject: String? = null): NoteMeta {
         val id = NoteHtml.idFor(bytes, "u")
-        all().firstOrNull { it.id == id }?.let { return it }
-        val m = NoteMeta(id, title, subject ?: NoteHtml.GENERAL, fileName = "$id.html", source = NoteMeta.USER, addedAt = Instant.now().toString())
+        val key = com.maruf.bcsprostuti.community.CommunityKeys.noteKey(bytes)
+        withKeys().firstOrNull { it.id == id || it.key == key || it.shareKey == key }?.let { throw DuplicateNoteException(it) }
+        val m = NoteMeta(id, title, subject ?: NoteHtml.GENERAL, fileName = "$id.html", source = NoteMeta.USER, addedAt = Instant.now().toString(), key = key)
         File(dir(NoteMeta.USER), m.fileName).writeBytes(bytes)
         save(all() + m)
         return m
@@ -111,6 +126,30 @@ class NoteStore(private val context: Context, private val kv: KvDao) {
         save(all().filter { it.id != id } + m)
         return m
     }
+
+    /** A note another user shared (community library), stored under notes/community/. */
+    suspend fun putCommunity(sha: String, title: String, subject: String, html: String): NoteMeta {
+        val id = com.maruf.bcsprostuti.community.CommunityKeys.noteId(sha)
+        val m = all().firstOrNull { it.id == id }
+            ?: NoteMeta(id, title.ifBlank { "Untitled note" }, subject.ifBlank { NoteHtml.GENERAL }, fileName = "$id.html",
+                source = NoteMeta.COMMUNITY, addedAt = Instant.now().toString(), key = sha, shareKey = sha)
+        File(dir(NoteMeta.COMMUNITY), m.fileName).writeText(html)
+        save(all().filter { it.id != id } + m)
+        return m
+    }
+
+    /** Every note with its fingerprint (computed once for notes saved before fingerprints existed). */
+    suspend fun withKeys(): List<NoteMeta> {
+        val list = all()
+        if (list.all { it.key != null }) return list
+        val fixed = list.map { m -> if (m.key != null) m else m.copy(key = readHtml(m)?.let { com.maruf.bcsprostuti.community.CommunityKeys.noteKey(it) }) }
+        save(fixed)
+        return fixed
+    }
+
+    suspend fun setShared(id: String, shareKey: String) = save(all().map { if (it.id == id) it.copy(shareKey = shareKey) else it })
+
+    suspend fun setKeepPrivate(id: String, keep: Boolean) = save(all().map { if (it.id == id) it.copy(keepPrivate = keep) else it })
 
     suspend fun update(id: String, title: String, subject: String) =
         save(all().map { if (it.id == id) it.copy(title = title.trim().ifEmpty { it.title }, subject = subject) else it })

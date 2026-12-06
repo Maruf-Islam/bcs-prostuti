@@ -201,20 +201,40 @@ private fun WeekStrip(u: WeeklyUi, selected: Long?, onDay: (Long) -> Unit, onMon
     }
 }
 
-/** The one-line replacement for the old stacking explainer card. */
+/**
+ * The one-line replacement for the old stacking explainer card: "Weekly Stack · Day 3 of 5" with five segments.
+ * Tapping the label explains the week (no "?" button); "View all →" opens the week's items.
+ */
 @Composable
 private fun StackStrip(u: WeeklyUi, onViewAll: () -> Unit, onInfo: () -> Unit) {
     val cs = MaterialTheme.colorScheme
+    val filled = when (u.phase) {
+        Phase.STUDY -> Week.studyIndex(u.day) + 1
+        else -> 5
+    }
     val label = when (u.phase) {
-        Phase.STUDY -> "Weekly Stack (Day ${Week.studyIndex(u.day) + 1}/5)"
-        Phase.REVISION -> "Revision day"
+        Phase.STUDY -> "Weekly Stack · Day $filled of 5"
+        Phase.REVISION -> "Revision day · whole week"
         Phase.FRIDAY -> "Friday · exam opens 6 PM"
     }
     Surface(shape = RoundedCornerShape(8.dp), color = BcsTheme.colors.highlight, border = BorderStroke(1.5.dp, BcsTheme.colors.ink)) {
-        Row(Modifier.padding(start = 12.dp, end = 4.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(label, style = MaterialTheme.typography.labelLarge, color = cs.onSurface, modifier = Modifier.weight(1f))
+        Row(Modifier.padding(end = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+            Column(
+                Modifier.weight(1f).clickable(onClick = onInfo).padding(start = 12.dp, top = 8.dp, bottom = 8.dp),
+                verticalArrangement = Arrangement.spacedBy(5.dp),
+            ) {
+                Text(label, style = MaterialTheme.typography.labelLarge, color = cs.onSurface)
+                Row(horizontalArrangement = Arrangement.spacedBy(3.dp)) {
+                    repeat(5) { i ->
+                        Surface(
+                            color = if (i < filled) cs.primary else cs.surfaceContainerLowest,
+                            border = BorderStroke(1.dp, BcsTheme.colors.ink.copy(alpha = 0.6f)), shape = RoundedCornerShape(2.dp),
+                            modifier = Modifier.size(width = 22.dp, height = 6.dp),
+                        ) {}
+                    }
+                }
+            }
             TextButton(onClick = onViewAll) { Text("View all →") }
-            IconButton(onClick = onInfo, modifier = Modifier.size(36.dp)) { Text("?", style = MaterialTheme.typography.titleMedium) }
         }
     }
 }

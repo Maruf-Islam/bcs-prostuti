@@ -47,6 +47,7 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import com.maruf.bcsprostuti.core.Bn
+import kotlinx.coroutines.launch
 import com.maruf.bcsprostuti.data.TaskStatus
 import com.maruf.bcsprostuti.exam.QuizBuilder
 import com.maruf.bcsprostuti.exam.QuizQuestion
@@ -72,15 +73,25 @@ fun WeeklySheet(sheet: WSheet, vm: WeeklyTodayViewModel) {
 /**
  * One memorized item on one line: **term** : meaning, extra (synonyms / English meaning / "Ex: …" for prepositions).
  * No per-row pencil: in [editing] mode the row is highlighted and a tap opens the editor; a long-press always does.
+ * Otherwise a tap opens the item's [MemoEntry.details] (Word Smart notes, examples …) below the line.
+ * [covered] = revision mode: the meaning is hidden behind a bar until the row is tapped (active recall, not re-reading).
  */
 @OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
 @Composable
-fun MemoItemView(m: MemoEntry, modifier: Modifier = Modifier, editing: Boolean = false, onEdit: (() -> Unit)? = null) {
+fun MemoItemView(m: MemoEntry, modifier: Modifier = Modifier, editing: Boolean = false, onEdit: (() -> Unit)? = null, covered: Boolean = false) {
     val cs = MaterialTheme.colorScheme
     val d = EntryKind.def(m.kind)
+    var revealed by remember(m.ref, m.term, covered) { mutableStateOf(false) }
+    var open by remember(m.ref, m.term) { mutableStateOf(false) }
+    val hidden = covered && !revealed
     val text = androidx.compose.ui.text.buildAnnotatedString {
         withStyle(androidx.compose.ui.text.SpanStyle(fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold, color = cs.onSurface)) { append(m.term) }
         withStyle(androidx.compose.ui.text.SpanStyle(color = cs.outline)) { append(" : ") }
+        if (hidden) {
+            // a bar as long as the meaning: you see how much there is to recall, not what it is
+            withStyle(androidx.compose.ui.text.SpanStyle(color = cs.surfaceVariant, background = cs.surfaceVariant)) { append(m.answer.take(40)) }
+            return@buildAnnotatedString
+        }
         withStyle(androidx.compose.ui.text.SpanStyle(color = cs.primary)) { append(m.answer) }
         if (m.extra.isNotBlank()) withStyle(
             androidx.compose.ui.text.SpanStyle(
@@ -88,16 +99,40 @@ fun MemoItemView(m: MemoEntry, modifier: Modifier = Modifier, editing: Boolean =
                 fontStyle = if (m.kind == EntryKind.PREP) androidx.compose.ui.text.font.FontStyle.Italic else null,
             ),
         ) { append(", " + d.notePrefix + m.extra) }
+        if (m.details.isNotEmpty()) withStyle(androidx.compose.ui.text.SpanStyle(color = cs.outline)) { append(if (open) "  ▴" else "  ▾") }
     }
     val active = editing && onEdit != null
-    val click = if (onEdit != null) Modifier.combinedClickable(onClick = { if (editing) onEdit() }, onLongClick = onEdit) else Modifier
+    val click = Modifier.combinedClickable(
+        onClick = {
+            when {
+                editing && onEdit != null -> onEdit()
+                hidden -> revealed = true
+                m.details.isNotEmpty() -> open = !open
+            }
+        },
+        onLongClick = onEdit,
+    )
     Surface(
-        color = if (active) BcsTheme.colors.highlight.copy(alpha = 0.6f) else androidx.compose.ui.graphics.Color.Transparent,
+        color = when {
+            active -> BcsTheme.colors.highlight.copy(alpha = 0.6f)
+            open -> cs.surfaceContainer
+            else -> androidx.compose.ui.graphics.Color.Transparent
+        },
         shape = RoundedCornerShape(6.dp),
         border = if (active) BorderStroke(1.dp, cs.outlineVariant) else null,
         modifier = modifier.fillMaxWidth().padding(vertical = 1.dp),
     ) {
-        Text(text, style = MaterialTheme.typography.bodyLarge, modifier = click.padding(horizontal = 6.dp, vertical = 5.dp))
+        Column(click.padding(horizontal = 6.dp, vertical = 5.dp)) {
+            Text(text, style = MaterialTheme.typography.bodyLarge)
+            if (open && !hidden) Column(Modifier.padding(top = 6.dp, start = 4.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                m.details.forEach { x ->
+                    Column {
+                        Text(x.label.uppercase(), style = MaterialTheme.typography.labelSmall, color = cs.secondary)
+                        Text(x.text, style = MaterialTheme.typography.bodyMedium, color = cs.onSurface)
+                    }
+                }
+            }
+        }
     }
 }
 
@@ -264,32 +299,120 @@ private fun InputSheet(s: WSheet.Input, vm: WeeklyTodayViewModel) {
 
 // ---------------- stack drawer ----------------
 
+/**
+ * The week's stack as one page per day (swipe, or tap a day tab): you revise in the same 5-word / 20-idiom chunks you
+ * learned them in instead of one long list. Opens on the task's own day. "Hide meanings" turns every page into a
+ * recall test (tap a row to check); "Cards" runs flashcards for the day shown or the whole stack.
+ */
+@OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
 @Composable
 private fun StackSheet(s: WSheet.Stack, vm: WeeklyTodayViewModel) {
-    val total = s.days.sumOf { it.items.size }
+    val days = s.days
+    val total = days.sumOf { it.items.size }
     var editing by rememberSaveable { mutableStateOf(false) }
-    var cards by remember { mutableStateOf(false) }
-    if (cards) FlashcardDialog(Bn.show(s.task.title), s.days.flatMap { it.items }, onClose = { cards = false })
-    LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
-        item {
-            SheetHeader(Bn.show(s.task.title), "This week's stack: ${Bn.num(total)} items — today's first, then refresh the earlier days.") {
-                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    if (total > 0) com.maruf.bcsprostuti.ui.components.Stamp("Flashcards", onClick = { cards = true })
-                    EditToggle(editing) { editing = !editing }
-                }
+    var covered by rememberSaveable { mutableStateOf(false) }
+    var deck by remember { mutableStateOf<Pair<String, List<MemoEntry>>?>(null) }
+    var info by remember { mutableStateOf(false) }
+    deck?.let { (title, items) -> FlashcardDialog(title, items, onClose = { deck = null }) }
+    if (info) AlertDialog(
+        onDismissRequest = { info = false },
+        title = { Text("How the weekly stack works") },
+        text = { Text(STACK_INFO) },
+        confirmButton = { TextButton(onClick = { info = false }) { Text("OK") } },
+    )
+    Column(Modifier.padding(bottom = 16.dp)) {
+        SheetHeader(Bn.task(s.task.title), "This week: ${Bn.num(total)} items · swipe for other days · tap a word for details") {
+            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                if (total > 0) com.maruf.bcsprostuti.ui.components.Stamp("Cards (all)", onClick = { deck = Bn.task(s.task.title) to days.flatMap { it.items } })
+                EditToggle(editing) { editing = !editing }
             }
         }
-        s.days.sortedByDescending { it.isToday }.forEach { d ->
-            item {
-                Surface(color = if (d.isToday) MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.5f) else MaterialTheme.colorScheme.surfaceContainer,
-                    modifier = Modifier.fillMaxWidth().padding(top = 8.dp)) {
-                    Text((if (d.isToday) "Today · " else "") + Week.dayName(d.day) + " · ${Bn.num(d.items.size)}", style = MaterialTheme.typography.labelLarge,
-                        modifier = Modifier.padding(horizontal = 20.dp, vertical = 6.dp))
-                }
+        if (days.isEmpty()) {
+            Text("Nothing stacked yet.", color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(20.dp))
+            return@Column
+        }
+        DayPager(
+            days = days.map { DayPage(it.day, it.items, it.isToday) },
+            initial = days.indexOfFirst { it.isToday }.coerceAtLeast(0),
+            covered = covered, onCover = { covered = it }, editing = editing,
+            onEdit = { r -> vm.openEdit(r) }, onCards = { title, items -> deck = title to items },
+            modifier = Modifier.weight(1f, fill = false),
+        )
+        TextButton(onClick = { info = true }, modifier = Modifier.padding(horizontal = 12.dp)) {
+            Text("How the weekly stack works", style = MaterialTheme.typography.labelMedium)
+        }
+    }
+}
+
+const val STACK_INFO =
+    "Saturday to Wednesday are stacking days: each day adds 5 new words, 20 idioms and the items you type. " +
+        "Every day you revise today's new items first, then the earlier days of the week — swipe between the day pages. " +
+        "Thursday is the Revision Hub for the whole week, and on Friday evening the memorizing exam covers everything " +
+        "(−0.5 per wrong answer; wrong ones go to Mistakes). A new stack starts on Saturday."
+
+data class DayPage(val day: Long, val items: List<MemoEntry>, val isToday: Boolean = false)
+
+/**
+ * Day tabs ("Day 1 · Sat · 5") + a swipeable page per day; shared by the stack drawer (scrolling pages, [lazyPages])
+ * and the Revision Hub cards (plain pages inside the hub's own list). [onCover] null = no "Hide meanings" chip here.
+ */
+@OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
+@Composable
+fun DayPager(
+    days: List<DayPage>, initial: Int, covered: Boolean, editing: Boolean, onEdit: (String) -> Unit,
+    modifier: Modifier = Modifier, onCover: ((Boolean) -> Unit)? = null, onCards: ((String, List<MemoEntry>) -> Unit)? = null,
+    lazyPages: Boolean = true, padding: androidx.compose.ui.unit.Dp = 16.dp,
+) {
+    val cs = MaterialTheme.colorScheme
+    val pager = androidx.compose.foundation.pager.rememberPagerState(initialPage = initial.coerceIn(0, (days.size - 1).coerceAtLeast(0))) { days.size }
+    val scope = androidx.compose.runtime.rememberCoroutineScope()
+    fun label(p: DayPage): String {
+        val i = Week.studyIndex(p.day)
+        return (if (i >= 0) "Day ${i + 1} · " else "") + Week.dayName(p.day).take(3)
+    }
+    Column(modifier) {
+        androidx.compose.foundation.lazy.LazyRow(
+            contentPadding = PaddingValues(horizontal = padding), horizontalArrangement = Arrangement.spacedBy(6.dp),
+            modifier = Modifier.padding(bottom = 6.dp),
+        ) {
+            items(days.size) { i ->
+                val p = days[i]
+                val sel = pager.currentPage == i
+                com.maruf.bcsprostuti.ui.components.Stamp(
+                    label(p) + " · ${Bn.num(p.items.size)}" + if (p.isToday) " ★" else "",
+                    onClick = { scope.launch { pager.animateScrollToPage(i) } },
+                    color = if (sel) cs.onPrimary else cs.onSurface,
+                    container = if (sel) cs.primary else cs.surfaceContainerLowest,
+                )
             }
-            items(d.items) { m ->
-                MemoItemView(m, Modifier.padding(horizontal = 14.dp), editing = editing,
-                    onEdit = m.ref.takeIf { it.isNotBlank() }?.let { r -> { vm.openEdit(r) } })
+        }
+        val page = days.getOrNull(pager.currentPage)
+        if (onCover != null || onCards != null) Row(Modifier.padding(horizontal = padding).fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            if (onCover != null) androidx.compose.material3.FilterChip(
+                selected = covered, onClick = { onCover(!covered) },
+                label = { Text(if (covered) "Meanings hidden · tap a row" else "Hide meanings") },
+            )
+            Spacer(Modifier.weight(1f))
+            if (onCards != null && page != null && page.items.isNotEmpty()) com.maruf.bcsprostuti.ui.components.Stamp(
+                "Cards · ${label(page).substringAfterLast("· ")}", onClick = { onCards(label(page), page.items) },
+            )
+        }
+        androidx.compose.foundation.pager.HorizontalPager(
+            state = pager, verticalAlignment = Alignment.Top,
+            // weight only inside a bounded sheet; in the hub's list (unbounded height) the page sizes itself
+            modifier = Modifier.fillMaxWidth().padding(top = 4.dp).let { if (lazyPages) it.weight(1f, fill = false) else it },
+        ) { i ->
+            val p = days[i]
+            val pad = (padding - 2.dp).coerceAtLeast(0.dp)
+            @Composable fun row(m: MemoEntry) = MemoItemView(
+                m, editing = editing, covered = covered, onEdit = m.ref.takeIf { it.isNotBlank() }?.let { r -> { onEdit(r) } },
+            )
+            when {
+                p.items.isEmpty() -> Text("Nothing on this day.", color = cs.onSurfaceVariant, modifier = Modifier.padding(20.dp))
+                lazyPages -> LazyColumn(contentPadding = PaddingValues(horizontal = pad)) {
+                    items(p.items, key = { it.ref.ifBlank { it.term } + "@" + it.day }) { m -> row(m) }
+                }
+                else -> Column(Modifier.padding(horizontal = pad)) { p.items.forEach { m -> row(m) } }
             }
         }
     }

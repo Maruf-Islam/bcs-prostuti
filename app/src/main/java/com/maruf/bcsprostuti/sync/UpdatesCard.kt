@@ -33,6 +33,7 @@ fun UpdatesCard(c: AppContainer) {
     val scope = rememberCoroutineScope()
     val available by c.updater.observeAvailable().collectAsState(initial = null)
     val lastAt by c.sync.observeLastAt().collectAsState(initial = null)
+    val communityAt by c.community.observeLastAt().collectAsState(initial = null)
     val k by c.settings.knobs.collectAsState()
     var busy by remember { mutableStateOf<String?>(null) }
     var status by remember { mutableStateOf<String?>(null) }
@@ -60,7 +61,8 @@ fun UpdatesCard(c: AppContainer) {
             }
         }
         Text(
-            "Shared questions, notes and routines come from $repo. Your mistakes, entries, progress, notes and settings stay on this phone.",
+            "Shared questions, notes and routines come from $repo. Notes and quotes you add go to the community library " +
+                "(if sharing is on). Your mistakes, entries, progress, note answers and settings stay on this phone.",
             style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant,
         )
         Row(Modifier.padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -70,7 +72,11 @@ fun UpdatesCard(c: AppContainer) {
         Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Button(enabled = busy == null, onClick = {
                 busy = "Syncing…"
-                scope.launch { status = c.sync.syncNow().summary; busy = null }
+                scope.launch {
+                    val a = c.sync.syncNow().summary
+                    val b = if (c.community.configured) c.community.syncNow().summary else null
+                    status = listOfNotNull(a, b).joinToString("\n"); busy = null
+                }
             }) { Text("Sync Content Now") }
             OutlinedButton(enabled = busy == null, onClick = {
                 busy = "Checking…"
@@ -86,6 +92,18 @@ fun UpdatesCard(c: AppContainer) {
                 Text("Wi-Fi / unmetered only, silent when offline", style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
             }
             Switch(checked = k.autoSync, onCheckedChange = { v -> scope.launch { c.settings.update { it.copy(autoSync = v) }; SyncWorker.schedule(c.app, v) } })
+        }
+        Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(top = 4.dp)) {
+            Column(Modifier.weight(1f)) {
+                Text("Share notes & quotes I add", style = MaterialTheme.typography.bodyLarge)
+                Text(
+                    if (!c.community.configured) "Community library not set up yet (config.json → community)"
+                    else "Everyone gets them; the same note or quote is never stored twice · last " +
+                        (communityAt?.let { com.maruf.bcsprostuti.mistakes.Srs.parse(it)?.atZone(java.time.ZoneId.systemDefault())?.toLocalDate()?.let(Bn::dateShort) } ?: "never"),
+                    style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant,
+                )
+            }
+            Switch(checked = k.shareMine, enabled = c.community.configured, onCheckedChange = { v -> scope.launch { c.settings.update { it.copy(shareMine = v) } } })
         }
         (busy ?: status)?.let { Text(it, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 6.dp)) }
     }

@@ -41,6 +41,8 @@ The original full spec is `BCS_Prostuti_App_Prompt.md` (phases 1–9). Decisions
 | `scripts/wifi.sh pair IP:PORT CODE` / `connect IP:PORT` | wireless debugging; the address is saved in `scripts/.adb-wifi` |
 | `scripts/apply_corrections.py BACKUP` | fold the answers verified in the app ("সংশোধন প্রয়োজন") into `content/questions/**` + `scripts/ingest/user_corrections.json` (build.py re-applies) |
 | `scripts/bump_version.py` | used by update.sh (versionCode+1, versionName X.Y+1, CHANGELOG section) |
+| `python3 scripts/vocab/wordsmart_hub.py NOTE/word_smart_bangla_vocabulary_hub.html` | Word Smart I hub HTML (`const DATA = [...]`) → `content/vocab/wordsmart.json` (833 words, hub order, `"replace": true`) |
+| `scripts/community/supabase.sql` | one-time setup of the community library (paste into the Supabase SQL editor; see "Community library") |
 | `scripts/publish_public.sh [--no-apk]` | validate + dedupe → mirror shareable `content/` into the public updates repo clone (`../bcs-prostuti-updates`, env `UPDATES_DIR`) with `scripts/build_manifest.py` → commit + push → GitHub release there with `release-apks/bcs-prostuti-vX.Y.apk` |
 | `.venv-ingest/bin/python scripts/ingest/gemini_extract.py "<pdf>" --first N --last M --out … --pack … --source "…" --book "…"` | scanned PDF pages → Gemini → `bcs-content/1` questions (see "Scanned PDF ingestion" below). `--list-models` = auth check |
 
@@ -67,13 +69,14 @@ app/src/main/java/com/maruf/bcsprostuti/
   stats/     Stats (consistency, streak with 1-day grace), ProgressScreen/VM
   backup/    BackupManager (JSON dump/restore), BackupReceiver (adb-only, DUMP permission)
   exam/      (Phase 3)   mistakes/ (Phase 4)   widget/ (Phase 5)   ui/ (theme, ornaments, AppRoot, WhatsNew)
+  notes/     HTML notes   sync/ (updates repo, APK updater, workers)   community/ (shared notes + quotes library)
 app/schemas/          exported Room schemas (commit them!)
 content/              config.json, vocab/, memo/, <subject-id>/toc.json + ch-XX.json, questions/, mistakes/,
                       INGEST_LOG.md, REVIEW.md   (folders starting with "_" e.g. content/_work/ are ignored)
 scripts/              see table above
 backups/              phone backups (gitignored)
 ```
-Book/source folders in the repo root (`Bangla/`, `English/`, …, `Question Bank/`, `Topic of each chapters.pdf`) are
+Book/source folders in the repo root (`Bangla/`, `English/`, …, `Question Bank/`, `NOTE/`, `Topic of each chapters.pdf`) are
 **local only** (gitignored, possibly copyrighted).
 
 ## Look & feel (v1.20): "Poster Riso" (light) / "Dark Blue" (dark) — `ui/theme/Theme.kt`, `ui/components/Ornaments.kt`
@@ -94,7 +97,8 @@ highlight and a tap opens the dialog; long-press always does (`MemoItemView(edit
 `routineStart`); mode string `weekly` in kv `plan.mode`. Plan + checklist: `REDESIGN_PLAN.md`.
 - **Calendar** (`Week.kt`, pure): week = Saturday→Friday. Sat–Wed STUDY ("স্ট্যাকিং দিন" 1–5), Thu REVISION, Fri FRIDAY.
 - **Tracks** (`WeeklyEngine`, pure; one open task per track, assigned at most once per day via `lastAssignedDay`):
-  `w:vocab` 5 Word Smart words/day (content/vocab/wordsmart.json, alphabetical; cursor moves at assignment),
+  `w:vocab` 5 Word Smart words/day (content/vocab/wordsmart.json = the Word Smart I hub, 833 words in the hub's order,
+  groups of 20; cursor moves at assignment),
   `w:idiom` 20/day (memo topic `idioms`, content/memo/idioms-vm.json), `w:in:<kind>` typed entries (prep 10, ows 10 + 3 of the
   7 Bangla বিরচন kinds via `EntryKind.banglaFor(studyIndex, Week.number)` — all 7 covered every week; "বদলান" swaps one),
   reading `w:read:<stream>` (content/toc/*.json = "Topic of each chapters.pdf"; cursor moves on tick) — rotating group
@@ -127,7 +131,18 @@ highlight and a tap opens the dialog; long-press always does (`MemoItemView(edit
 - **আমার লেখা** (`weekly/MyEntriesScreen.kt`, route `my-entries`; button on আজ beside "মুখস্থ" and in the Revision Hub):
   every typed entry of every week, newest first, grouped by week, search + kind filter, ✏️ edit/delete any time.
   The Revision Hub items have ✏️ too.
-- Items render on one line as **term** : meaning, extra (`MemoItemView`); vocab extra = Syn, Ant, definition, example.
+- Items render on one line as **term** : meaning, extra (`MemoItemView`). Vocab (`VocabText`): meaning = first 3 Bangla
+  meanings, extra = "(v.) English meaning · Syn: 4 · Ant: 3"; a tap opens `MemoEntry.details` under the row (pronunciation,
+  full Bangla, all synonyms/antonyms, Word Smart notes, examples, অভিধান lines, source). `covered = true` hides the
+  meaning behind a bar until tapped ("Hide meanings").
+- **Stack drawer / Revision Hub = day pages** (`DayPager` in WeeklySheets.kt): day tabs "Day 1 · Sat · 5" + HorizontalPager,
+  opens on the task's day; "Hide meanings" chip, "Cards · <day>" (flashcards of that page) and "Cards (all)". The hub
+  shows the same tabs inside each subject → kind card (plain pages, `lazyPages = false`). The Today strip has no "?":
+  "Weekly Stack · Day N of 5" + 5 segments, tap = cycle info sheet; the drawer has a "How the weekly stack works" link.
+- **Replacing a vocab list** (`weekly/VocabReplace.kt`): a vocab pack with `"replace": true` deletes the list's words not in
+  the file (+ their vocab_progress and `edits.vocab`); if a non-archived `W_VOCAB` task used a removed word, every such task
+  gets the same number of words again from word 1 of the new list in day order and `w:vocab.cursor` = words handed out.
+  A backup restore re-runs the bundled import so an old backup can't bring the old list back.
 - **Memorizing exam** (`QuizMode.MEMORIZE`, exam-style, −0.5/wrong): `WeeklyRepository.buildExam` → `MemoQuiz.build`: one
   MCQ per item memorized that week; a matching bank question (same subject, kind's bank topics, term contained) else a
   generated one (distractors from the same kind; বানান শুদ্ধি uses spelling look-alikes). Wrong answers → mistake bank.
@@ -230,10 +245,12 @@ Texts are templates in `config.json → texts` (`{total}`, `{overdue}`, `{left}`
 Phase 4 adds the 24 hourly MCQs (quiet hours `quietStart`–`quietEnd`, already in settings).
 
 ## HTML study notes (`notes/`, v1.20, no Room migration)
-- Files: `filesDir/notes/user/<id>.html` (imported on this phone, private, id `u-<sha256 prefix>`) and
+- Files: `filesDir/notes/user/<id>.html` (imported on this phone, id `u-<sha256 prefix>`; shared with everyone through the
+  community library unless sharing is off — see below), `filesDir/notes/community/c-<sha12>.html` (added by other users) and
   `filesDir/notes/shared/<id>.html` (bundled `content/notes/**/*.html` — BundleContentTask copies .html too — or synced;
   id `s-<path slug>`). Metadata: kv `notes.index` = JSON list `{id, title, subject, tags[], fileName, source user|shared,
-  addedAt, lastOpenedAt, hidden}`. Title from `<title>` (else `<h1>`), editable with the subject (10 subjects or "General").
+  addedAt, lastOpenedAt, hidden, key, shareKey, keepPrivate}` (`key` = duplicate fingerprint, `shareKey` = library id).
+  Importing a file whose fingerprint (or id) is already here — mine, shared or community — is refused ("already exists"). Title from `<title>` (else `<h1>`), editable with the subject (10 subjects or "General").
   User notes can be deleted; shared notes only hidden/restored (a sync would bring them back).
 - `NotesScreen` (search, subject chips, "+ Import HTML" via OpenDocument, Edit toggle → rename/subject/delete|hide);
   entry points: "Notes" stamp on Today, "Study Notes (HTML)" card on Exams. Routes `notes`, `note/{id}`.
@@ -251,8 +268,9 @@ Phase 4 adds the 24 hourly MCQs (quiet hours `quietStart`–`quietEnd`, already 
 - `manifest.json` (`bcs-manifest/1`): `{schema, updatedAt, files:[{path, sha256, size, title?, subject?}]}`, paths relative to
   `content/` (written by `scripts/build_manifest.py`, run by `scripts/publish_public.sh`).
 - **Shared** (synced): config.json, routines, question banks (+ merged.json), vocab/memo/toc packs, quotes packs, HTML notes,
-  APK releases. **Private, never overwritten or uploaded**: mistake table, typed entries, own notes (`notes/user`), note
-  state, tasks/day plans/tracks/vocab progress/exam attempts, quotes kv, corrections, settings overrides. Rule in code:
+  APK releases. **Private, never overwritten or uploaded**: mistake table, typed entries, note state (answers inside a note),
+  tasks/day plans/tracks/vocab progress/exam attempts, corrections, settings overrides. Notes and quotes the user adds go to
+  the community library (below) while `shareMine` is on (since v1.22, user request — DECISIONS #51). Rule in code:
   `SyncPlan.isShareable` (json/csv/html, no `mistakes/`, no `_`/`.` folders, no `..`) — same in build_manifest.py.
 - `ContentSync.syncNow()`: GET raw manifest → `SyncPlan.changed` vs kv `sync.hashes` → download each file, verify SHA-256,
   JSON/CSV → `ContentImporter.importText` (caches invalidated there), HTML → `NoteStore.putShared`; kv `sync.hashes` saved
@@ -262,6 +280,21 @@ Phase 4 adds the 24 hourly MCQs (quiet hours `quietStart`–`quietEnd`, already 
   (`SyncPlan.isNewer`) → banner in Settings + badge on the Settings tab → "Download & Update" (cache/updates, FileProvider
   `${applicationId}.files`, `REQUEST_INSTALL_PACKAGES`) or "Release page". APKs must keep the same signing key.
 - Manifest permissions: INTERNET, ACCESS_NETWORK_STATE, REQUEST_INSTALL_PACKAGES; FileProvider paths `res/xml/file_paths.xml`.
+
+## Community library (v1.22, `community/`) — notes + quotes everyone adds
+- Backend: a free **Supabase** project; `config.json → community {url, key}` (project URL + public anon/publishable key;
+  empty = feature hidden/off). One-time setup: `scripts/community/supabase.sql` in the SQL editor. Tables `notes(sha PK, title,
+  subject, html, size, created_at)` and `quotes(norm PK, text, meaning, author, topic, created_at)`, row-level security:
+  the public key can only SELECT and INSERT (owner deletes spam in the dashboard). Duplicate insert → HTTP 409.
+- Fingerprints (`CommunityKeys`, same formula in the SQL trigger): note = SHA-256 of the HTML minus ASCII whitespace
+  (server computes it, never trusts the phone); quote = NFC + lowercase text minus spaces/quotes/punctuation (`।`, `…`, dashes).
+- `Community` (AppContainer.community): `shareNote(id)` after the import dialog's Save (per-note "Share with everyone"
+  switch → `keepPrivate`), `checkQuote(text)` before saving a new/changed quote (local duplicate → "This quote already
+  exists"; in the library → theirs is added here instead), `shareQuote(q)`, `syncNow()` = upload pending (user notes
+  without shareKey, quotes not `shared`) + download missing notes (`putCommunity`, source "community") and quotes
+  (`mergeCommunity`, origin "community"; deleted ones remembered in kv `quotes.dismissed`). kv `community.lastAt`.
+- When: right after adding, on opening Notes / Quotes, Settings → "Sync Content Now", `SyncWorker` (daily) and
+  `CommunityWorker` (every 6 h, any network, if autoSync). Settings switch "Share notes & quotes I add" = `shareMine`.
 
 ## Settings (`settings/Knobs.kt`)
 Defaults = `config.json → settings`; the user's in-app changes are stored as **overrides** (only changed keys) in
@@ -291,9 +324,10 @@ Defaults = `config.json → settings`; the user's in-app changes are stored as *
 | mistakeReviewPerDay | 20 | daily review cap |
 | features | {mock, flashcards, currentAffairs, studyTimer, weeklyReport, restDay, writtenNotebook: false} | flags (unbuilt ones are hidden) |
 | bedtimeRecall / bedtimeTime | true / "22:30" | 3-minute bedtime recall notification |
-| autoSync | true | daily background content sync + update check (unmetered) |
+| autoSync | true | daily background content sync + update check (unmetered); community sync every 6 h |
+| shareMine | true | upload the notes and quotes I add to the community library |
 
-## Database (Room, `bcs.db`, version 2) — exact schemas
+## Database (Room, `bcs.db`, version 3) — exact schemas
 CONTENT tables (upserted from content/, may be overwritten):
 - `subject(id PK, name, shortName, marks, sortOrder, kind)` — synced from config.json.
 - `chapter(id PK, subjectId, sortOrder, title, notes(markdown), sourceBook?, pageStart?, pageEnd?, topicId?)`
@@ -313,7 +347,8 @@ PROGRESS tables (user data — only the app writes them):
   streak, reviews, wrongCount, lastReviewed?, normKey)` (Phase 4; same fields as the web mistake bank)
 - `kv(key PK, value)` — settings overrides, imported config, lastPlannedDay, closeOutDay, whatsnew, content stamp…
 - `entry(id PK auto, kind, term, answer, note, day, weekStart, taskId?, createdAt)` (v2, weekly routine typed items)
-- `vocab_word` v2 adds `definition, example, pronunciation, source` (Word Smart)
+- `vocab_word` v2 adds `definition, example, pronunciation, source` (Word Smart); v3 adds `pos` (v/n/adj),
+  `notes`, `examples`, `detail` (JSON lists: Word Smart notes, example sentences, dictionary lines)
 - Migration tests: `MigrationTest` (Robolectric + MigrationTestHelper; schemas are added to the debug assets for it)
 
 ### Schema changes (checklist)
@@ -340,6 +375,8 @@ Every content JSON is an envelope: `{"schema":"bcs-content/1","pack":"<name>", <
                "explanation":"২-৩ লাইনের বাংলা ব্যাখ্যা","source":"৪৪তম বিসিএস","bcs":44,
                "answerSource":"বই + পৃষ্ঠা","confidence":"high"}]
 ```
+- Vocab JSON items may also carry `pos`, `definition`, `pronunciation`, `source`, `example` and the lists `notes`,
+  `examples`, `detail`. A pack-level `"replace": true` = the file is the whole list (see "Replacing a vocab list").
 - **Vocab CSV** (`content/vocab/*.csv`): header `word,meaning_bn,synonyms,antonyms`; lists separated by `;` or `|`.
   listId = file name. Words are taken in file order; **append new words at the end** (don't insert in the middle).
   Vocab id defaults to `v-<slug(word)>`.

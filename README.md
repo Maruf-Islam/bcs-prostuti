@@ -81,5 +81,16 @@ The app can update itself and its shared content from a **public** GitHub repo (
 2. After `scripts/update.sh`: `scripts/publish_public.sh` — mirrors the shareable `content/` (never `content/mistakes/`), writes
    `manifest.json` with SHA-256 hashes, pushes, and attaches the APK to a release.
 3. On any phone: Settings → Updates & Sync → "Sync Content Now" / "Download & Update". Each user's mistakes, entries,
-   progress, own notes and settings stay on their phone.
+   progress, note answers and settings stay on their phone.
+
+## Community library: notes + quotes everyone adds (English)
+Uploads need a small free database (GitHub can't take uploads without a secret token inside the app):
+1. Sign in at https://supabase.com (GitHub login works) → New project (free plan, any region near Bangladesh, e.g. Singapore).
+2. SQL Editor → New query → paste `scripts/community/supabase.sql` → Run.
+3. Project Settings → API Keys → copy the **Project URL** and the **publishable** (or legacy `anon`) key — both are public
+   by design; the SQL only allows reading and adding rows.
+4. Put them in `content/config.json` → `"community": {"url": "https://<ref>.supabase.co", "key": "<key>"}`, raise `"version"`,
+   then `scripts/update.sh` (and `scripts/publish_public.sh` so friends' apps get the new config).
+After that, a note imported or a quote added on any phone reaches everyone within ~6 hours (or at once with "Sync Content
+Now"); the same note file or quote is refused the second time with "already exists". Delete spam in Supabase → Table Editor.
 

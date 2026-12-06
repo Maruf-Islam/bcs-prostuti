@@ -44,10 +44,16 @@ class AppContainer(val app: Application) {
     val notifier = Notifier(app)
     val alarms = AlarmScheduler(app)
     val reminders = Reminders(db, plan, config, settings, notifier)
-    val backup = BackupManager(app, db, onRestored = questionIndex::invalidate)
+    val backup = BackupManager(app, db, onRestored = {
+        questionIndex.invalidate()
+        // an older backup can bring back content a newer pack replaced (e.g. the old Word Smart list): re-apply the bundle
+        scope.launch { runCatching { importer.importBundled(); questionIndex.invalidate() } }
+    })
     /** Over-the-air shared content + APK updates from the public updates repo (sync/). */
     val sync = com.maruf.bcsprostuti.sync.ContentSync(app, db.kv(), config, importer, notes)
     val updater = com.maruf.bcsprostuti.sync.AppUpdater(app, db.kv(), config)
+    /** Notes and quotes everyone adds (community library, community/). */
+    val community = com.maruf.bcsprostuti.community.Community(db.kv(), config, settings, notes, quotes)
 
     init {
         // digit style for everything (also notifications built in receivers)

@@ -166,12 +166,9 @@ class WeeklyRepository(
 
     private suspend fun vocabItems(idList: List<String>, day: Long, taskId: Long): List<MemoEntry> {
         val words = db.content().vocabWords(idList).associateBy { it.id }
+        // one line "word : short meaning, (v.) English meaning · Syn … · Ant …"; a tap shows everything (VocabText.details)
         return idList.mapNotNull { words[it] }.map { w ->
-            val syn = w.synonyms.takeIf { it.isNotEmpty() }?.let { "Syn: " + it.joinToString(", ") }
-            val ant = w.antonyms.takeIf { it.isNotEmpty() }?.let { "Ant: " + it.joinToString(", ") }
-            // shown as "word : meaning, Syn …" — synonyms/antonyms first, then the English definition and example
-            MemoEntry("vocab", w.word, w.meaningBn, listOf(syn, ant, w.definition, w.example.takeIf { it.isNotBlank() }?.let { "Ex: $it" })
-                .filter { !it.isNullOrBlank() }.joinToString(" · "), day, "vocab:${w.id}@$taskId")
+            MemoEntry("vocab", w.word, VocabText.short(w.meaningBn), VocabText.extra(w), day, "vocab:${w.id}@$taskId", VocabText.details(w))
         }
     }
 
@@ -216,7 +213,7 @@ class WeeklyRepository(
     private suspend fun pools(): Map<String, List<String>> {
         val c = db.content()
         val out = HashMap<String, List<String>>()
-        out["vocab"] = c.vocabListFull(PlanRepository.WEEKLY_VOCAB_LIST).map { it.meaningBn }
+        out["vocab"] = c.vocabListFull(PlanRepository.WEEKLY_VOCAB_LIST).map { VocabText.short(it.meaningBn) }
         out["idiom"] = c.memoForTopic(PlanRepository.WEEKLY_IDIOM_TOPIC).map { it.answer }
         db.entries().all().groupBy { it.kind }.forEach { (k, v) -> out[k] = v.map { it.answer } }
         return out

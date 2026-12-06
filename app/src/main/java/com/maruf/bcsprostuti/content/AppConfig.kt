@@ -29,6 +29,8 @@ data class AppConfig(
     val examBodies: List<ExamBody> = emptyList(),
     /** Public GitHub repo ("owner/name") with manifest.json + APK releases for over-the-air updates (sync/). */
     val updateRepo: String = "",
+    /** Community library (notes + quotes everyone adds): a free Supabase project — see scripts/community/supabase.sql. */
+    val community: CommunityDef = CommunityDef(),
 ) {
     fun subject(id: String): SubjectDef? = subjects.firstOrNull { it.id == id }
     fun subjectByName(name: String): SubjectDef? = subjects.firstOrNull { it.name == name }
@@ -142,3 +144,7 @@ object SubjectNames {
     fun en(name: String): String = map[name] ?: name
 
 }
+
+/** Supabase project URL ("https://xxxx.supabase.co") + its public (anon / publishable) key; empty = feature off. */
+@Serializable
+data class CommunityDef(val url: String = "", val key: String = "")

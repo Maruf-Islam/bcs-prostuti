@@ -39,4 +39,23 @@ class MigrationTest {
         }
         ApplicationProvider.getApplicationContext<android.content.Context>().deleteDatabase(name)
     }
+
+    @Test
+    fun v2ToV3AddsWordSmartFields() {
+        helper.createDatabase(name, 2).use { db ->
+            db.execSQL("INSERT INTO vocab_word (id, listId, sortOrder, word, meaningBn, synonyms, antonyms, sample, definition, example, pronunciation, source) VALUES ('ws-abate','wordsmart',1,'Abate','কমানো','[\"subside\"]','[]',0,'to reduce','','uh-BAYT','Word Smart I')")
+            db.execSQL("INSERT INTO entry (kind, term, answer, note, day, weekStart, createdAt) VALUES ('prep','Abide by','মেনে চলা','',20000,19999,0)")
+            db.execSQL("INSERT INTO kv (`key`, value) VALUES ('edits.vocab', '{}')")
+        }
+        helper.runMigrationsAndValidate(name, 3, true, *Migrations.ALL).use { db ->
+            db.query("SELECT word, synonyms, pos, notes, examples, detail FROM vocab_word").use { c ->
+                c.moveToFirst()
+                assertEquals("Abate", c.getString(0)); assertEquals("[\"subside\"]", c.getString(1))
+                assertEquals("", c.getString(2)); assertEquals("[]", c.getString(3)); assertEquals("[]", c.getString(4)); assertEquals("[]", c.getString(5))
+            }
+            db.query("SELECT COUNT(*) FROM entry").use { c -> c.moveToFirst(); assertEquals(1, c.getInt(0)) }
+            db.query("SELECT COUNT(*) FROM kv").use { c -> c.moveToFirst(); assertEquals(1, c.getInt(0)) }
+        }
+        ApplicationProvider.getApplicationContext<android.content.Context>().deleteDatabase(name)
+    }
 }

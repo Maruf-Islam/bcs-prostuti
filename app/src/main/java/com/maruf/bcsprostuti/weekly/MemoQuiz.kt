@@ -15,7 +15,46 @@ data class MemoEntry(
     val day: Long = 0,
     /** What to edit: "vocab:<wordId>@<taskId>", "memo:<itemId>@<taskId>" or "entry:<entryId>" ("" = not editable). */
     val ref: String = "",
+    /** Everything else known about the item (Word Smart notes, examples, dictionary …), shown when the row is tapped. */
+    val details: List<Detail> = emptyList(),
 )
+
+data class Detail(val label: String, val text: String)
+
+/** How a Word Smart word is shown (pure): a short meaning for the one-line row / MCQs and the full details on tap. */
+object VocabText {
+    private val POS = mapOf("v" to "verb", "n" to "noun", "adj" to "adjective", "adv" to "adverb", "prep" to "preposition")
+
+    /** The first [n] Bangla meanings ("কমানো, ঝিমান, দূর করা, …" → "কমানো, ঝিমান, দূর করা"). */
+    fun short(meaning: String, n: Int = 3): String {
+        val parts = meaning.split(',', '،', ';').map { it.trim() }.filter { it.isNotEmpty() }
+        return if (parts.size <= n) meaning.trim() else parts.take(n).joinToString(", ")
+    }
+
+    fun posName(pos: String): String = POS[pos.trim().trimEnd('.').lowercase()] ?: pos.trim()
+
+    /** "(v.) to subside; to reduce · Syn: a, b, c, d · Ant: x, y, z" */
+    fun extra(w: com.maruf.bcsprostuti.data.VocabWord): String = listOfNotNull(
+        listOfNotNull(w.pos.takeIf { it.isNotBlank() }?.let { "(${it.trimEnd('.')}.)" }, w.definition.takeIf { it.isNotBlank() })
+            .joinToString(" ").takeIf { it.isNotBlank() },
+        w.synonyms.takeIf { it.isNotEmpty() }?.let { "Syn: " + it.take(4).joinToString(", ") },
+        w.antonyms.takeIf { it.isNotEmpty() }?.let { "Ant: " + it.take(3).joinToString(", ") },
+        w.example.takeIf { it.isNotBlank() && w.examples.isEmpty() }?.let { "Ex: $it" },
+    ).joinToString(" · ")
+
+    fun details(w: com.maruf.bcsprostuti.data.VocabWord): List<Detail> = listOfNotNull(
+        w.pronunciation.takeIf { it.isNotBlank() }?.let { Detail("Pronunciation", it) },
+        w.definition.takeIf { it.isNotBlank() }?.let { Detail("Meaning" + (w.pos.takeIf { p -> p.isNotBlank() }?.let { p -> " (${posName(p)})" } ?: ""), it) },
+        Detail("বাংলা অর্থ", w.meaningBn),
+        w.synonyms.takeIf { it.isNotEmpty() }?.let { Detail("Synonyms", it.joinToString(", ")) },
+        w.antonyms.takeIf { it.isNotEmpty() }?.let { Detail("Antonyms", it.joinToString(", ")) },
+        w.notes.takeIf { it.isNotEmpty() }?.let { Detail("Word Smart notes", it.joinToString("\n")) },
+        (w.examples.ifEmpty { listOfNotNull(w.example.takeIf { e -> e.isNotBlank() }) }).takeIf { it.isNotEmpty() }
+            ?.let { Detail("Examples", it.joinToString("\n") { e -> "• $e" }) },
+        w.detail.takeIf { it.isNotEmpty() }?.let { Detail("অভিধান", it.joinToString("\n")) },
+        w.source.takeIf { it.isNotBlank() }?.let { Detail("Source", it) },
+    )
+}
 
 /**
  * MCQs for memorized items (pure). Each item gets exactly one question: a real exam question from the bank that contains
