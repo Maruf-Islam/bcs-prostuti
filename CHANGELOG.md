@@ -4,6 +4,8 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+
+## v1.21 — ২০২৬-১২-০৬
 - Tasks created before the English update now show English titles too.
 
 ## v1.20 — ২০২৬-১২-০৬
