@@ -1,6 +1,6 @@
 {
   "schema": "bcs-config/1",
-  "version": 7,
+  "version": 8,
   "settings": {
     "examDate": null,
     "timezone": "Asia/Dhaka",
@@ -699,5 +699,5 @@
     }
   ],
   "updateRepo": "Maruf-Islam/bcs-prostuti-updates",
-  "community": {"url": "", "key": ""}
+  "community": {"url": "https://ndupddvtnmuyzdjydmzm.supabase.co", "key": "sb_publishable_L8czyCksb6kl8VatD4swpg_fsgXcG7Q"}
 }
