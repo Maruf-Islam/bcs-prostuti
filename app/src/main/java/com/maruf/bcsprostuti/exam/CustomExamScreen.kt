@@ -45,41 +45,56 @@ import androidx.lifecycle.viewModelScope
 import com.maruf.bcsprostuti.AppContainer
 import com.maruf.bcsprostuti.bank.ExamFilter
 import com.maruf.bcsprostuti.core.Bn
-import com.maruf.bcsprostuti.data.QuestionMeta
+import com.maruf.bcsprostuti.bank.QuestionIndex
 import com.maruf.bcsprostuti.ui.components.StitchCard
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.launch
 
 class CustomExamViewModel(private val c: AppContainer) : ViewModel() {
-    val metas = MutableStateFlow<List<QuestionMeta>>(emptyList())
+    /** High-confidence questions (cached index, exam bodies precomputed). */
+    val entries = MutableStateFlow<List<QuestionIndex.Entry>>(emptyList())
+    /** Question count per exam chip. */
+    val chipCounts = MutableStateFlow<Map<String, Int>>(emptyMap())
     val cfg get() = c.config.config.value
 
     init {
-        viewModelScope.launch(Dispatchers.IO) { metas.value = c.db.content().questionMeta().filter { it.confidence == "high" } }
+        viewModelScope.launch(Dispatchers.IO) {
+            val high = c.questionIndex.entries().filter { it.meta.confidence == "high" }
+            chipCounts.value = QuestionIndex.counts(high, EXAMS)
+            entries.value = high
+        }
     }
 
     fun start(spec: CustomExamSpec) {
         c.pendingCustomExam = spec
+    }
+
+    companion object {
+        val EXAMS = listOf("bcs", "petrobangla", "bcic", ExamFilter.ALL)
     }
 }
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 fun CustomExamScreen(vm: CustomExamViewModel, onBack: () -> Unit, onStart: () -> Unit) {
-    val all by vm.metas.collectAsStateWithLifecycle()
+    val all by vm.entries.collectAsStateWithLifecycle()
+    val chipCounts by vm.chipCounts.collectAsStateWithLifecycle()
     val cfg = vm.cfg
     var exam by remember { mutableStateOf("bcs") }
     var countText by remember { mutableStateOf("50") }
     val picked = remember { mutableStateMapOf<String, Set<String>>() } // subject -> topics (empty = all)
     var openSubject by remember { mutableStateOf<String?>(null) }
 
-    val pool = all.filter { ExamFilter.matches(it, exam, cfg) }
-    val bySubject = pool.groupBy { it.subject }
+    // the full dataset is grouped only when the exam chip changes; typing the count or ticking boxes reuses it
+    val bySubject = remember(all, exam) { all.asSequence().filter { it.matches(exam) }.map { it.meta }.groupBy { it.subject } }
+    val topicCounts = remember(bySubject) {
+        bySubject.mapValues { (_, ms) -> ms.groupingBy { it.topic }.eachCount().toList().sortedByDescending { it.second } }
+    }
     val count = countText.toIntOrNull()?.coerceIn(1, 500) ?: 0
     val available = picked.keys.associateWith { s ->
         val topics = picked[s].orEmpty()
-        bySubject[s].orEmpty().count { topics.isEmpty() || it.topic in topics }
+        if (topics.isEmpty()) bySubject[s].orEmpty().size else topicCounts[s].orEmpty().filter { it.first in topics }.sumOf { it.second }
     }
     val plan = QuizBuilder.allocate(count, picked.keys.associateWith { cfg.subjectByName(it)?.marks ?: 1 }, available)
 
@@ -94,8 +109,8 @@ fun CustomExamScreen(vm: CustomExamViewModel, onBack: () -> Unit, onStart: () ->
             item {
                 Text("কোন পরীক্ষার প্রশ্ন থেকে?", style = MaterialTheme.typography.titleMedium)
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    listOf("bcs", "petrobangla", "bcic", ExamFilter.ALL).forEach { id ->
-                        val n = all.count { ExamFilter.matches(it, id, cfg) }
+                    CustomExamViewModel.EXAMS.forEach { id ->
+                        val n = chipCounts[id] ?: 0
                         FilterChip(selected = exam == id, onClick = { exam = id }, label = { Text("${ExamFilter.label(id, cfg)} (${Bn.num(n)})") })
                     }
                 }
@@ -116,7 +131,7 @@ fun CustomExamScreen(vm: CustomExamViewModel, onBack: () -> Unit, onStart: () ->
             }
             items(cfg.subjects.filter { bySubject.containsKey(it.name) }, key = { it.id }) { s ->
                 val on = s.name in picked
-                val topics = bySubject[s.name].orEmpty().groupingBy { it.topic }.eachCount().toList().sortedByDescending { it.second }
+                val topics = topicCounts[s.name].orEmpty()
                 StitchCard(Modifier.padding(vertical = 4.dp)) {
                     Row(Modifier.fillMaxWidth().clickable { if (on) picked.remove(s.name) else picked[s.name] = emptySet() }, verticalAlignment = Alignment.CenterVertically) {
                         Checkbox(checked = on, onCheckedChange = { if (it) picked[s.name] = emptySet() else picked.remove(s.name) })

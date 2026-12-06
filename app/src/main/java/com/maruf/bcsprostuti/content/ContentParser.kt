@@ -253,8 +253,11 @@ object ContentParser {
                 options.isNotEmpty() && answer !in options -> { problems += "question '$id': answer অপশনের সাথে মেলে না"; return@mapNotNull null }
                 dup("question", id) -> return@mapNotNull null
             }
+            // variant subject names → the exact config name; blank/generic topics → keyword-matched bank topic
+            val subject = QuestionSorter.subject(nfc(q.subject), nfc(q.question), subjectIdByName)
+            val topic = if (subjectIdByName.isEmpty()) nfc(q.topic) else QuestionSorter.topic(nfc(q.topic), subject, nfc(q.question), options, subjectIdByName)
             Question(
-                id = id, subject = nfc(q.subject), topic = nfc(q.topic), chapterId = nfcOrNull(q.chapterId), question = nfc(q.question),
+                id = id, subject = subject, topic = topic, chapterId = nfcOrNull(q.chapterId), question = nfc(q.question),
                 options = options, answer = answer, explanation = nfc(q.explanation), source = nfc(q.source), bcs = q.bcs,
                 answerSource = nfc(q.answerSource), confidence = q.confidence.takeIf { it in CONFIDENCE } ?: "low",
             )

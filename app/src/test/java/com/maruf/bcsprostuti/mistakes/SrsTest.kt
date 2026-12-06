@@ -36,12 +36,72 @@ class SrsTest {
 
     @Test
     fun answeringUpdatesStreak() {
-        val right = Srs.onAnswer(item(streak = 1, reviews = 1, last = t0), true, t0)
+        val right = Srs.onAnswer(item(streak = 1, reviews = 1, last = t0.minus(Duration.ofDays(1))), true, t0)
         assertEquals(2, right.streak)
         val wrong = Srs.onAnswer(right, false, t0, "b")
         assertEquals(0, wrong.streak)
         assertEquals(2, wrong.wrongCount)
         assertEquals("b", wrong.myAnswer)
+    }
+
+    @Test
+    fun correctAnswersOnTheSameDayCountOnce() {
+        // 10:00Z = 16:00 Dhaka; a second and third right answer the same Dhaka day don't grow the streak
+        val first = Srs.onAnswer(item(streak = 0, reviews = 1, last = t0.minus(Duration.ofDays(1))), true, t0)
+        assertEquals(1, first.streak)
+        val again = Srs.onAnswer(first, true, t0.plus(Duration.ofHours(2)))
+        val third = Srs.onAnswer(again, true, t0.plus(Duration.ofHours(4)))
+        assertEquals(1, third.streak)
+        assertEquals(4, third.reviews) // reviews and lastReviewed still update
+        assertEquals(t0.plus(Duration.ofHours(4)).toString(), third.lastReviewed)
+        assertFalse(Srs.shouldGraduate(third))
+    }
+
+    @Test
+    fun dayBoundaryFollowsTheZone() {
+        // 17:30Z = 23:30 Dhaka; 18:30Z = 00:30 next day in Dhaka → a new day there, the same day in UTC
+        val late = Instant.parse("2026-11-30T17:30:00Z")
+        val m = item(streak = 1, reviews = 1, last = late)
+        assertEquals(2, Srs.onAnswer(m, true, late.plus(Duration.ofHours(1))).streak)
+        assertEquals(1, Srs.onAnswer(m, true, late.plus(Duration.ofHours(1)), zone = java.time.ZoneOffset.UTC).streak)
+    }
+
+    @Test
+    fun neverReviewedCorrectAnswerCounts() {
+        assertEquals(1, Srs.onAnswer(item(), true, t0).streak)
+    }
+
+    @Test
+    fun threeDistinctDaysGraduate() {
+        var m = item(streak = 0, reviews = 1, last = t0.minus(Duration.ofDays(1)))
+        for (d in 0L..2L) {
+            assertFalse(Srs.shouldGraduate(m))
+            m = Srs.onAnswer(m, true, t0.plus(Duration.ofDays(d)))
+        }
+        assertEquals(3, m.streak)
+        assertTrue(Srs.shouldGraduate(m))
+        // a wrong answer in between resets it
+        val reset = Srs.onAnswer(m.copy(streak = 2), false, t0.plus(Duration.ofDays(5)), "b")
+        assertEquals(0, reset.streak)
+        assertFalse(Srs.shouldGraduate(reset))
+    }
+
+    @Test
+    fun onlyRealMcqsGraduateAndBecomeBankQuestions() {
+        assertFalse(Srs.shouldGraduate(item(streak = 3).copy(options = emptyList())))
+        assertFalse(Srs.shouldGraduate(item(streak = 3).copy(answer = "z")))
+        val m = item(streak = 3).copy(
+            id = "m-abc123", subject = "বাংলাদেশ বিষয়াবলি", topic = "", explanation = "ব্যাখ্যা",
+            source = "প্রশ্নব্যাংক · ৬ ডিসেম্বর ২০২৬ (৪৪তম বিসিএস)", answerSource = "বই, পৃ. ৫",
+        )
+        val q = Srs.toQuestion(m)
+        assertEquals("grad-abc123", q.id)
+        assertEquals("অন্যান্য", q.topic)
+        assertEquals("৪৪তম বিসিএস", q.source)
+        assertEquals("high", q.confidence)
+        assertEquals(m.options, q.options)
+        assertEquals("ব্যাখ্যা", q.explanation)
+        assertEquals("মডেল টেস্ট ৩", Srs.originalSource("মডেল টেস্ট ৩"))
     }
 
     @Test

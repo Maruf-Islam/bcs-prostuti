@@ -64,6 +64,8 @@ data class MistakeUi(
     val mastered: Int,
     val fresh: Int,
     val reviewTaskId: Long,
+    /** Mistakes that moved to the question bank (3 right answers on 3 different days). */
+    val graduated: Int = 0,
 )
 
 /** Export file: same shape as the web mistake bank's export, so the two stay interchangeable. */
@@ -81,7 +83,9 @@ class MistakeViewModel(private val c: AppContainer) : ViewModel() {
     private val filter = MutableStateFlow<String?>(null)
     val message = MutableStateFlow<String?>(null)
 
-    val ui: StateFlow<MistakeUi?> = combine(c.db.mistakes().observeAll(), filter, c.db.dayPlans().observeAll()) { all, f, _ ->
+    val ui: StateFlow<MistakeUi?> = combine(
+        c.db.mistakes().observeAll(), filter, c.db.dayPlans().observeAll(), c.graduation.observeCount(),
+    ) { all, f, _, graduated ->
         val now = Instant.ofEpochMilli(c.clock.millis())
         val sorted = all.sortedWith(compareByDescending<MistakeItem> { Srs.isDue(it, now) }.thenByDescending { it.wrongCount }.thenByDescending { it.addedAt })
         MistakeUi(
@@ -93,6 +97,7 @@ class MistakeViewModel(private val c: AppContainer) : ViewModel() {
             mastered = all.count { Srs.status(it) == Srs.STATUS_MASTERED },
             fresh = all.count { Srs.status(it) == Srs.STATUS_NEW },
             reviewTaskId = c.db.tasks().openForTrack(Tracks.REVIEW)?.id ?: 0L,
+            graduated = graduated,
         )
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
 
@@ -155,7 +160,11 @@ fun MistakeScreen(vm: MistakeViewModel, onStartReview: (taskId: Long) -> Unit) {
                         style = MaterialTheme.typography.titleMedium,
                     )
                     Text(
-                        Bn.show("ঠিক হলে পরের রিভিশন পিছিয়ে যায় (১, ১, ৩, ৭, ২১ দিন); টানা ৩ বার ঠিক হলে 'আয়ত্তে'।"),
+                        "আয়ত্তে (পরীক্ষায় যুক্ত): ${Bn.num(ui.graduated)}টি",
+                        style = MaterialTheme.typography.labelLarge, color = com.maruf.bcsprostuti.ui.theme.BcsTheme.colors.success,
+                    )
+                    Text(
+                        Bn.show("ঠিক হলে পরের রিভিশন পিছিয়ে যায় (১, ১, ৩, ৭, ২১ দিন)। ভিন্ন ৩ দিনে টানা ৩ বার ঠিক হলে প্রশ্নটি স্বয়ংক্রিয়ভাবে পরীক্ষা (প্রশ্নব্যাংক) সেকশনে চলে যাবে। একই দিনে বারবার ঠিক করলে একবারই গোনা হয়; পরে ভুল করলে আবার এখানে ফিরে আসবে।"),
                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                     Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {

@@ -18,6 +18,8 @@ class ContentImporter(
     private val configRepo: ConfigRepository,
     private val routines: RoutineRepository,
     private val quotes: com.maruf.bcsprostuti.quotes.QuoteStore,
+    /** Called after anything that changes `question` rows or exam bodies (QuestionIndex.invalidate). */
+    private val onContentChanged: () -> Unit = {},
 ) {
     data class Report(
         val files: Int = 0,
@@ -80,6 +82,7 @@ class ContentImporter(
             is ParsedFile.Config -> {
                 configRepo.importConfig(parsed.text)
                 syncSubjects()
+                onContentChanged()
                 Report(files = 1, config = true)
             }
             is ParsedFile.Unsupported -> Report(files = 1, problems = listOf("$fileName: ${parsed.reason}"))
@@ -90,21 +93,28 @@ class ContentImporter(
                 Report(files = 1, routine = true)
             }
             is ParsedFile.Mistakes -> {
+                var added = 0
                 db.withTransaction {
                     val dao = db.mistakes()
-                    val existing = dao.byNormKeys(parsed.items.map { it.normKey }).associateBy { it.normKey }
-                    dao.upsertAll(parsed.items.map { com.maruf.bcsprostuti.mistakes.Srs.merge(existing[it.normKey], it) })
+                    // mistakes that already graduated to the question bank don't come back from an old export
+                    val graduated = com.maruf.bcsprostuti.mistakes.Graduation(db).keys()
+                    val items = parsed.items.filter { it.normKey !in graduated }
+                    val existing = dao.byNormKeys(items.map { it.normKey }).associateBy { it.normKey }
+                    dao.upsertAll(items.map { com.maruf.bcsprostuti.mistakes.Srs.merge(existing[it.normKey], it) })
+                    added = items.size
                 }
-                Report(files = 1, mistakes = parsed.items.size, problems = parsed.problems.map { "$fileName: $it" })
+                Report(files = 1, mistakes = added, problems = parsed.problems.map { "$fileName: $it" })
             }
             is ParsedFile.Content -> {
                 db.withTransaction {
                     val c = db.content()
                     if (parsed.chapters.isNotEmpty()) c.upsertChapters(parsed.chapters)
-                    if (parsed.memo.isNotEmpty()) c.upsertMemo(parsed.memo)
-                    if (parsed.vocab.isNotEmpty()) c.upsertVocab(parsed.vocab)
+                    val edits = com.maruf.bcsprostuti.weekly.UserEdits(db.kv(), c)
+                    if (parsed.memo.isNotEmpty()) { c.upsertMemo(parsed.memo); edits.applyMemo(parsed.memo.map { it.id }) }
+                    if (parsed.vocab.isNotEmpty()) { c.upsertVocab(parsed.vocab); edits.applyVocab(parsed.vocab.map { it.id }) }
                     if (parsed.questions.isNotEmpty()) {
                         c.upsertQuestions(parsed.questions)
+                        com.maruf.bcsprostuti.mistakes.Graduation(db).dedupeAgainst(parsed.questions)
                         // the user's corrections of doubtful questions survive content updates
                         com.maruf.bcsprostuti.bank.Corrections(db.kv(), c).applyTo(parsed.questions.map { it.id })
                     }
@@ -117,6 +127,7 @@ class ContentImporter(
                         corrections.applyTo(parsed.merged.values.toSet())
                     }
                 }
+                if (parsed.questions.isNotEmpty() || parsed.merged.isNotEmpty()) onContentChanged()
                 Report(
                     files = 1, chapters = parsed.chapters.size, memo = parsed.memo.size, vocab = parsed.vocab.size,
                     questions = parsed.questions.size, problems = parsed.problems.map { "$fileName: $it" },

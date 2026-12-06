@@ -14,6 +14,7 @@ import com.maruf.bcsprostuti.notify.Notifier
 import com.maruf.bcsprostuti.notify.Reminders
 import com.maruf.bcsprostuti.plan.PlanRepository
 import com.maruf.bcsprostuti.settings.SettingsRepository
+import androidx.room.withTransaction
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -30,15 +31,18 @@ class AppContainer(val app: Application) {
     val clock = DayClock(zone = { settings.knobs.value.zone() })
     val routines = RoutineRepository(db.kv())
     val quotes = com.maruf.bcsprostuti.quotes.QuoteStore(db.kv())
-    val corrections = com.maruf.bcsprostuti.bank.Corrections(db.kv(), db.content())
-    val importer = ContentImporter(app, db, config, routines, quotes)
+    /** Cached question-bank metadata (পরীক্ষা / প্রশ্নব্যাংক / custom exam); invalidated whenever `question` rows change. */
+    val questionIndex = com.maruf.bcsprostuti.bank.QuestionIndex(db.content()) { config.config.value }
+    val corrections = com.maruf.bcsprostuti.bank.Corrections(db.kv(), db.content(), onChange = questionIndex::invalidate)
+    val graduation = com.maruf.bcsprostuti.mistakes.Graduation(db, onQuestionsChanged = questionIndex::invalidate)
+    val importer = ContentImporter(app, db, config, routines, quotes, onContentChanged = questionIndex::invalidate)
     val plan = PlanRepository(db, config, settings, clock, routines)
     val weekly = com.maruf.bcsprostuti.weekly.WeeklyRepository(db, plan, clock)
-    val exams = ExamRepository(db, config, settings, clock, plan, routines, weekly)
+    val exams = ExamRepository(db, config, settings, clock, plan, routines, weekly, questionIndex, graduation)
     val notifier = Notifier(app)
     val alarms = AlarmScheduler(app)
     val reminders = Reminders(db, plan, config, settings, notifier)
-    val backup = BackupManager(app, db)
+    val backup = BackupManager(app, db, onRestored = questionIndex::invalidate)
 
     init {
         // digit style for everything (also notifications built in receivers)
@@ -56,6 +60,9 @@ class AppContainer(val app: Application) {
         if (started) return@withLock
         config.init()
         importer.importBundledIfNeeded()
+        // mistakes mastered before the 3-different-days rule (v1.17) move to the question bank once
+        runCatching { db.withTransaction { graduation.sweep(java.time.Instant.ofEpochMilli(clock.millis())) } }
+        questionIndex.invalidate()
         started = true
     }
 

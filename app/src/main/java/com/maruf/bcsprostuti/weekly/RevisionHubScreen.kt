@@ -94,11 +94,7 @@ fun RevisionHubScreen(vm: RevisionViewModel, onBack: () -> Unit) {
                             }
                             val shown = if (open) items else items.take(6)
                             shown.forEach { m ->
-                                Column(Modifier.padding(top = 8.dp)) {
-                                    Text(m.term, style = MaterialTheme.typography.titleSmall)
-                                    Text(m.answer, style = MaterialTheme.typography.bodyMedium, color = cs.primary)
-                                    if (m.extra.isNotBlank() && open) Text(m.extra, style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant)
-                                }
+                                MemoItemView(if (open || m.kind == EntryKind.PREP) m else m.copy(extra = ""), Modifier.padding(top = 8.dp))
                             }
                             if (items.size > 6) TextButton(onClick = { expanded[key] = !open }, contentPadding = PaddingValues(0.dp)) {
                                 Text(if (open) "কম দেখান" else "সব ${Bn.num(items.size)}টি দেখুন")

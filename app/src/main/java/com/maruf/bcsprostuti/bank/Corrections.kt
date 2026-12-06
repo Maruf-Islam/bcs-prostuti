@@ -23,7 +23,7 @@ data class Correction(val answer: String, val at: String = "", val question: Str
  * (questionId → answer; user data, backed up) and written into the question row (answer + confidence 'high'),
  * so the question joins quizzes. Content imports overwrite question rows, so [applyTo] re-applies them afterwards.
  */
-class Corrections(private val kv: KvDao, private val content: ContentDao) {
+class Corrections(private val kv: KvDao, private val content: ContentDao, private val onChange: () -> Unit = {}) {
     private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true }
     private val ser = MapSerializer(String.serializer(), Correction.serializer())
 
@@ -46,6 +46,7 @@ class Corrections(private val kv: KvDao, private val content: ContentDao) {
     private suspend fun save(id: String, c: Correction) {
         kv.put(KvEntry(KEY, json.encodeToString(ser, all() + (id to c))))
         apply(id, c)
+        onChange()
     }
 
     private suspend fun apply(id: String, c: Correction) {

@@ -81,6 +81,8 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
     private val today = MutableStateFlow<Long?>(null)
     private val refresh = MutableStateFlow(0)
     val sheet = MutableStateFlow<WSheet?>(null)
+    /** The item being edited (dialog over the sheet). */
+    val editing = MutableStateFlow<EditTarget?>(null)
     val message = MutableStateFlow<String?>(null)
     private val clockTick = flow {
         while (true) { emit(c.clock.millis()); delay(60_000) }
@@ -181,6 +183,27 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
 
     fun entries(taskId: Long) = c.weekly.observeEntries(taskId)
     fun addEntry(taskId: Long, term: String, answer: String, note: String) = act { c.weekly.addEntry(taskId, term, answer, note) }
+    fun addBulk(taskId: Long, lines: List<EntryParser.Line>) = act {
+        val n = c.weekly.addEntries(taskId, lines)
+        message.value = com.maruf.bcsprostuti.core.Bn.show("${com.maruf.bcsprostuti.core.Bn.num(n)}টি যোগ হয়েছে")
+    }
+
+    // ---- edit any item (typed entry, word, idiom) ----
+    fun openEdit(ref: String) = act {
+        val t = c.weekly.editTarget(ref)
+        if (t == null) message.value = "আইটেমটি আর পাওয়া যাচ্ছে না।" else editing.value = t
+    }
+    fun closeEdit() { editing.value = null }
+    fun saveEdit(ref: String, values: Map<String, String>) = act {
+        if (c.weekly.saveEdit(ref, values)) { editing.value = null; reloadStack() }
+        else message.value = "প্রথম দুটি ঘর ফাঁকা রাখা যাবে না।"
+    }
+    fun deleteItem(ref: String) = act { c.weekly.deleteItem(ref); editing.value = null; reloadStack() }
+
+    /** The stack drawer holds a snapshot: rebuild it after an edit so the change shows at once. */
+    private suspend fun reloadStack() {
+        (sheet.value as? WSheet.Stack)?.let { s -> sheet.value = WSheet.Stack(s.task, c.weekly.stack(s.task.id)) }
+    }
     fun deleteEntry(id: Long) = act { c.weekly.deleteEntry(id) }
     fun swap(task: TaskEntity, kind: String) = act {
         if (c.weekly.swapBangla(task.id, kind)) sheet.value = null

@@ -53,8 +53,98 @@ class WeeklyRepository(
         )
     }
 
+    /** Bulk paste ([EntryParser]): returns how many were added. */
+    suspend fun addEntries(taskId: Long, lines: List<EntryParser.Line>): Int {
+        var n = 0
+        for (l in lines) if (l.term.isNotBlank() && l.answer.isNotBlank()) { addEntry(taskId, l.term, l.answer, l.note); n++ }
+        return n
+    }
+
     suspend fun updateEntry(e: EntryItem) = db.entries().update(e)
     suspend fun deleteEntry(id: Long) = db.entries().delete(id)
+
+    // ---------------- editing any item shown in a task / stack ----------------
+
+    private val edits = UserEdits(db.kv(), db.content())
+
+    private fun parseRef(ref: String): Triple<String, String, Long?> {
+        val kind = ref.substringBefore(':')
+        val rest = ref.substringAfter(':')
+        return Triple(kind, rest.substringBefore('@'), rest.substringAfter('@', "").toLongOrNull())
+    }
+
+    /** Pre-filled fields for the edit dialog, or null if the item is gone. */
+    suspend fun editTarget(ref: String): EditTarget? {
+        val (kind, id, _) = parseRef(ref)
+        return when (kind) {
+            "vocab" -> db.content().vocabWords(listOf(id)).firstOrNull()?.let { w ->
+                EditTarget(ref, "শব্দ সম্পাদনা", listOf(
+                    EditField("word", "Word", w.word, required = true),
+                    EditField("meaningBn", "অর্থ (meaning_bn)", w.meaningBn, required = true),
+                    EditField("synonyms", "Synonyms (কমা দিয়ে আলাদা)", w.synonyms.joinToString(", ")),
+                    EditField("antonyms", "Antonyms (কমা দিয়ে আলাদা)", w.antonyms.joinToString(", ")),
+                ), "এই কাজ থেকে বাদ দিন")
+            }
+            "memo" -> db.content().memoItems(listOf(id)).firstOrNull()?.let { m ->
+                EditTarget(ref, "আইটেম সম্পাদনা", listOf(
+                    EditField("item", "Idiom / Phrase", m.item, required = true),
+                    EditField("answer", "অর্থ", m.answer, required = true),
+                    EditField("extra", "English meaning / উদাহরণ", m.extra.orEmpty()),
+                ), "এই কাজ থেকে বাদ দিন")
+            }
+            "entry" -> id.toLongOrNull()?.let { db.entries().get(it) }?.let { e ->
+                val d = EntryKind.def(e.kind)
+                EditTarget(ref, "${d.name} — সম্পাদনা", listOf(
+                    EditField("term", d.termLabel, e.term, required = true, hint = d.termHint),
+                    EditField("answer", d.answerLabel, e.answer, required = true, hint = d.answerHint),
+                    EditField("note", d.noteLabel, e.note, hint = d.noteHint),
+                ), "মুছে ফেলুন")
+            }
+            else -> null
+        }
+    }
+
+    /** Save the dialog: typed entries in place; words/idioms through [UserEdits] so content imports keep the edit. */
+    suspend fun saveEdit(ref: String, v: Map<String, String>): Boolean {
+        val (kind, id, taskId) = parseRef(ref)
+        fun f(k: String) = v[k].orEmpty().trim()
+        when (kind) {
+            "vocab" -> { if (f("word").isEmpty() || f("meaningBn").isEmpty()) return false
+                val old = db.content().vocabWords(listOf(id)).firstOrNull()?.word
+                edits.editVocab(id, VocabEdit(f("word"), f("meaningBn"), UserEdits.list(f("synonyms")), UserEdits.list(f("antonyms"))))
+                renameInSubtitle(taskId, old, f("word")) }
+            "memo" -> { if (f("item").isEmpty() || f("answer").isEmpty()) return false
+                val old = db.content().memoItems(listOf(id)).firstOrNull()?.item
+                edits.editMemo(id, MemoEdit(f("item"), f("answer"), f("extra")))
+                renameInSubtitle(taskId, old, f("item")) }
+            "entry" -> { val e = id.toLongOrNull()?.let { db.entries().get(it) } ?: return false
+                if (f("term").isEmpty() || f("answer").isEmpty()) return false
+                db.entries().update(e.copy(term = f("term"), answer = f("answer"), note = f("note"))) }
+            else -> return false
+        }
+        return true
+    }
+
+    /** The vocab/idiom card lists the words in its subtitle: keep it in step with an edit. */
+    private suspend fun renameInSubtitle(taskId: Long?, old: String?, new: String) {
+        val t = taskId?.let { db.tasks().get(it) } ?: return
+        if (old.isNullOrBlank() || old == new || !t.subtitle.contains(old)) return
+        db.tasks().update(t.copy(subtitle = t.subtitle.replace(old, new)))
+    }
+
+    /** Delete: a typed entry is removed; a word/idiom is taken out of that day's task (the content row stays). */
+    suspend fun deleteItem(ref: String) {
+        val (kind, id, taskId) = parseRef(ref)
+        when (kind) {
+            "entry" -> id.toLongOrNull()?.let { db.entries().delete(it) }
+            "vocab", "memo" -> {
+                val t = taskId?.let { db.tasks().get(it) } ?: return
+                val name = if (kind == "vocab") db.content().vocabWords(listOf(id)).firstOrNull()?.word else db.content().memoItems(listOf(id)).firstOrNull()?.item
+                val sub = if (kind == "vocab" && name != null) t.subtitle.split(", ").filter { it != name }.joinToString(", ") else t.subtitle
+                db.tasks().update(t.copy(items = t.items - id, subtitle = sub))
+            }
+        }
+    }
 
     /**
      * "বদলান": give today's Bangla বিরচন slot another category. Only while nothing was typed for it and that category's
@@ -73,24 +163,28 @@ class WeeklyRepository(
 
     // ---------------- items & stacks ----------------
 
-    private suspend fun vocabItems(idList: List<String>, day: Long): List<MemoEntry> {
+    private suspend fun vocabItems(idList: List<String>, day: Long, taskId: Long): List<MemoEntry> {
         val words = db.content().vocabWords(idList).associateBy { it.id }
         return idList.mapNotNull { words[it] }.map { w ->
-            MemoEntry("vocab", w.word, w.meaningBn, listOf(w.pronunciation, w.definition, w.example.takeIf { it.isNotBlank() }?.let { "Ex: $it" })
-                .filter { !it.isNullOrBlank() }.joinToString(" · "), day)
+            val syn = w.synonyms.takeIf { it.isNotEmpty() }?.let { "Syn: " + it.joinToString(", ") }
+            val ant = w.antonyms.takeIf { it.isNotEmpty() }?.let { "Ant: " + it.joinToString(", ") }
+            MemoEntry("vocab", w.word, w.meaningBn, listOf(w.pronunciation, w.definition, w.example.takeIf { it.isNotBlank() }?.let { "Ex: $it" }, syn, ant)
+                .filter { !it.isNullOrBlank() }.joinToString(" · "), day, "vocab:${w.id}@$taskId")
         }
     }
 
-    private suspend fun idiomItems(idList: List<String>, day: Long): List<MemoEntry> {
+    private suspend fun idiomItems(idList: List<String>, day: Long, taskId: Long): List<MemoEntry> {
         val items = db.content().memoItems(idList).associateBy { it.id }
-        return idList.mapNotNull { items[it] }.map { MemoEntry("idiom", it.item, it.answer, it.extra.orEmpty(), day) }
+        return idList.mapNotNull { items[it] }.map { MemoEntry("idiom", it.item, it.answer, it.extra.orEmpty(), day, "memo:${it.id}@$taskId") }
     }
+
+    private fun entryItem(e: EntryItem) = MemoEntry(e.kind, e.term, e.answer, e.note, e.day, "entry:${e.id}")
 
     /** The items a task covers (today's slice). */
     suspend fun itemsOf(t: TaskEntity): List<MemoEntry> = when (t.type) {
-        WType.VOCAB -> vocabItems(t.items, t.createdDay)
-        WType.IDIOM -> idiomItems(t.items, t.createdDay)
-        WType.INPUT -> db.entries().forTask(t.id).map { MemoEntry(it.kind, it.term, it.answer, it.note, it.day) }
+        WType.VOCAB -> vocabItems(t.items, t.createdDay, t.id)
+        WType.IDIOM -> idiomItems(t.items, t.createdDay, t.id)
+        WType.INPUT -> db.entries().forTask(t.id).map(::entryItem)
         else -> emptyList()
     }
 
@@ -110,9 +204,9 @@ class WeeklyRepository(
     suspend fun weekItems(weekStart: Long): List<MemoEntry> {
         val to = weekStart + 6
         val out = mutableListOf<MemoEntry>()
-        for (t in db.tasks().parentsOfTypeBetween(WType.VOCAB, weekStart, to).filter { it.status != TaskStatus.ARCHIVED }) out += vocabItems(t.items, t.createdDay)
-        for (t in db.tasks().parentsOfTypeBetween(WType.IDIOM, weekStart, to).filter { it.status != TaskStatus.ARCHIVED }) out += idiomItems(t.items, t.createdDay)
-        out += db.entries().week(weekStart).map { MemoEntry(it.kind, it.term, it.answer, it.note, it.day) }
+        for (t in db.tasks().parentsOfTypeBetween(WType.VOCAB, weekStart, to).filter { it.status != TaskStatus.ARCHIVED }) out += vocabItems(t.items, t.createdDay, t.id)
+        for (t in db.tasks().parentsOfTypeBetween(WType.IDIOM, weekStart, to).filter { it.status != TaskStatus.ARCHIVED }) out += idiomItems(t.items, t.createdDay, t.id)
+        out += db.entries().week(weekStart).map(::entryItem)
         return out.sortedBy { it.day }
     }
 

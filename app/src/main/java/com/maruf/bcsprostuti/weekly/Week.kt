@@ -63,6 +63,13 @@ data class EntryKindDef(
     val ask: String,
     /** question-bank topic names that hold matching MCQs */
     val bankTopics: List<String>,
+    /** Third field (stored in EntryItem.note): label + placeholders shown in the input sheet. */
+    val noteLabel: String = "নোট / উদাহরণ (ঐচ্ছিক)",
+    val termHint: String = "",
+    val answerHint: String = "",
+    val noteHint: String = "",
+    /** Short label put before the note when it is shown (stack, revision). */
+    val notePrefix: String = "",
 )
 
 object EntryKind {
@@ -77,8 +84,11 @@ object EntryKind {
     const val BN_SHUDDHI = "bn_shuddhi"
 
     val ALL = listOf(
-        EntryKindDef(PREP, "Prepositions", "english", 10, "Word / phrase", "Preposition", "Choose the appropriate preposition: %s ___",
-            listOf("Appropriate Prepositions", "Preposition", "Group Verbs")),
+        // term = the phrase with its preposition, answer = meaning, note = an example sentence
+        EntryKindDef(PREP, "Appropriate Prepositions", "english", 10, "Appropriate Preposition", "অর্থ / Meaning", "'%s' এর অর্থ কী?",
+            listOf("Appropriate Prepositions", "Preposition", "Group Verbs"),
+            noteLabel = "উদাহরণ বাক্য / Example sentence (ঐচ্ছিক)", termHint = "যেমন: Abide by, Accused of",
+            answerHint = "যেমন: মেনে চলা", noteHint = "যেমন: We must abide by the rules.", notePrefix = "উদাহরণ: "),
         EntryKindDef(OWS, "One-Word Substitution", "english", 10, "Description", "One word", "One word for: %s",
             listOf("Substitution")),
         EntryKindDef(BN_SYNONYM, "সমার্থক শব্দ", "bangla", 10, "শব্দ", "সমার্থক শব্দ", "'%s' শব্দের সমার্থক কোনটি?", listOf("সমার্থক শব্দ")),

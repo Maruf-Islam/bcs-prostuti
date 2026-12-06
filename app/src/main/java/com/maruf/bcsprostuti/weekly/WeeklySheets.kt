@@ -18,6 +18,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -58,11 +59,72 @@ fun WeeklySheet(sheet: WSheet, vm: WeeklyTodayViewModel) {
     ModalBottomSheet(onDismissRequest = vm::closeSheet, sheetState = state, containerColor = MaterialTheme.colorScheme.surfaceContainerLowest) {
         when (sheet) {
             is WSheet.Input -> InputSheet(sheet, vm)
-            is WSheet.Stack -> StackSheet(sheet)
+            is WSheet.Stack -> StackSheet(sheet, vm)
             is WSheet.Questions -> QuestionsList(sheet.title, sheet.questions, onAnswer = vm::answer)
             is WSheet.Prompts -> PromptsSheet(sheet, vm)
         }
     }
+    val editing by vm.editing.collectAsState()
+    editing?.let { t -> EditItemDialog(t, onSave = { vm.saveEdit(t.ref, it) }, onDelete = { vm.deleteItem(t.ref) }, onDismiss = vm::closeEdit) }
+}
+
+/**
+ * One memorized item: term on top, meaning below, the third field (example sentence for prepositions, English meaning /
+ * synonyms …) under it; ✏️ opens the edit dialog when [onEdit] is given.
+ */
+@Composable
+fun MemoItemView(m: MemoEntry, modifier: Modifier = Modifier, onEdit: (() -> Unit)? = null) {
+    val cs = MaterialTheme.colorScheme
+    val d = EntryKind.def(m.kind)
+    Row(modifier, verticalAlignment = Alignment.Top) {
+        Column(Modifier.weight(1f)) {
+            Text(m.term, style = MaterialTheme.typography.titleSmall)
+            Text(m.answer, style = MaterialTheme.typography.bodyMedium, color = cs.primary)
+            if (m.extra.isNotBlank()) Text(
+                d.notePrefix + m.extra, style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant,
+                fontStyle = if (m.kind == EntryKind.PREP) androidx.compose.ui.text.font.FontStyle.Italic else null,
+            )
+        }
+        if (onEdit != null) IconButton(onClick = onEdit) { Icon(Icons.Filled.Edit, "সম্পাদনা", tint = cs.outline) }
+    }
+}
+
+/** Edit dialog pre-filled with the item's fields; delete asks once more. */
+@Composable
+fun EditItemDialog(t: EditTarget, onSave: (Map<String, String>) -> Unit, onDelete: () -> Unit, onDismiss: () -> Unit) {
+    val values = remember(t.ref) { androidx.compose.runtime.mutableStateMapOf<String, String>().apply { t.fields.forEach { put(it.key, it.value) } } }
+    var confirmDelete by remember(t.ref) { mutableStateOf(false) }
+    if (confirmDelete) {
+        AlertDialog(
+            onDismissRequest = { confirmDelete = false },
+            title = { Text(t.deleteLabel + "?") },
+            text = { Text("“${t.fields.firstOrNull()?.value.orEmpty()}” — নিশ্চিত?") },
+            confirmButton = { TextButton(onClick = { confirmDelete = false; onDelete() }) { Text(t.deleteLabel, color = MaterialTheme.colorScheme.error) } },
+            dismissButton = { TextButton(onClick = { confirmDelete = false }) { Text("না") } },
+        )
+        return
+    }
+    val ok = t.fields.filter { it.required }.all { values[it.key].orEmpty().isNotBlank() }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(t.title) },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                t.fields.forEach { f ->
+                    OutlinedTextField(
+                        values[f.key].orEmpty(), { values[f.key] = it }, label = { Text(f.label + if (f.required) " *" else "") },
+                        placeholder = f.hint.takeIf { it.isNotBlank() }?.let { h -> { Text(h) } }, modifier = Modifier.fillMaxWidth(),
+                    )
+                }
+                TextButton(onClick = { confirmDelete = true }, contentPadding = PaddingValues(0.dp)) {
+                    Icon(Icons.Filled.Delete, null, tint = MaterialTheme.colorScheme.error)
+                    Text(" " + t.deleteLabel, color = MaterialTheme.colorScheme.error)
+                }
+            }
+        },
+        confirmButton = { TextButton(onClick = { onSave(values.toMap()) }, enabled = ok) { Text("সংরক্ষণ") } },
+        dismissButton = { TextButton(onClick = onDismiss) { Text("বাতিল") } },
+    )
 }
 
 @Composable
@@ -84,6 +146,9 @@ private fun InputSheet(s: WSheet.Input, vm: WeeklyTodayViewModel) {
     var term by rememberSaveable { mutableStateOf("") }
     var answer by rememberSaveable { mutableStateOf("") }
     var note by rememberSaveable { mutableStateOf("") }
+    var bulk by rememberSaveable { mutableStateOf(false) }
+    var bulkText by rememberSaveable { mutableStateOf("") }
+    val parsed = remember(bulkText) { EntryParser.parse(bulkText) }
     var confirmShort by remember { mutableStateOf(false) }
     val termFocus = remember { FocusRequester() }
     val open = t.status == TaskStatus.OPEN
@@ -114,26 +179,45 @@ private fun InputSheet(s: WSheet.Input, vm: WeeklyTodayViewModel) {
         }
         if (open) item {
             Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                OutlinedTextField(term, { term = it }, label = { Text(d.termLabel) }, singleLine = true,
-                    keyboardOptions = KeyboardOptions(imeAction = ImeAction.Next), modifier = Modifier.fillMaxWidth().focusRequester(termFocus))
-                OutlinedTextField(answer, { answer = it }, label = { Text(d.answerLabel) }, singleLine = true,
-                    keyboardOptions = KeyboardOptions(imeAction = ImeAction.Next), modifier = Modifier.fillMaxWidth())
-                OutlinedTextField(note, { note = it }, label = { Text("নোট / উদাহরণ (ঐচ্ছিক)") }, singleLine = true, modifier = Modifier.fillMaxWidth())
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    androidx.compose.material3.FilterChip(selected = !bulk, onClick = { bulk = false }, label = { Text("একটি করে") })
+                    androidx.compose.material3.FilterChip(selected = bulk, onClick = { bulk = true }, label = { Text("একসাথে পেস্ট") })
+                }
+                if (!bulk) {
+                    OutlinedTextField(term, { term = it }, label = { Text(d.termLabel + " *") }, singleLine = true,
+                        placeholder = d.termHint.takeIf { it.isNotBlank() }?.let { h -> { Text(h) } },
+                        keyboardOptions = KeyboardOptions(imeAction = ImeAction.Next), modifier = Modifier.fillMaxWidth().focusRequester(termFocus))
+                    OutlinedTextField(answer, { answer = it }, label = { Text(d.answerLabel + " *") }, singleLine = true,
+                        placeholder = d.answerHint.takeIf { it.isNotBlank() }?.let { h -> { Text(h) } },
+                        keyboardOptions = KeyboardOptions(imeAction = ImeAction.Next), modifier = Modifier.fillMaxWidth())
+                    OutlinedTextField(note, { note = it }, label = { Text(d.noteLabel) },
+                        placeholder = d.noteHint.takeIf { it.isNotBlank() }?.let { h -> { Text(h) } }, modifier = Modifier.fillMaxWidth())
+                } else {
+                    Text(
+                        "প্রতি লাইনে একটি: ${d.termLabel} | ${d.answerLabel} | ${d.noteLabel.substringBefore(" (")}" +
+                            (d.termHint.takeIf { it.isNotBlank() }?.let { "\n" + "যেমন: " + (if (d.kind == EntryKind.PREP) "Abide by | মেনে চলা | We must abide by the rules." else "শব্দ | উত্তর | নোট") } ?: ""),
+                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    OutlinedTextField(bulkText, { bulkText = it }, label = { Text("এখানে পেস্ট করুন") }, minLines = 4, modifier = Modifier.fillMaxWidth())
+                    if (parsed.bad.isNotEmpty()) Text("${Bn.num(parsed.bad.size)}টি লাইন বোঝা যায়নি (| দিয়ে অন্তত দুটি অংশ লাগবে): ${parsed.bad.first().take(40)}",
+                        style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.error)
+                }
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text("${Bn.num(entries.size)}/${Bn.num(d.perDay)} লেখা হয়েছে", style = MaterialTheme.typography.labelLarge,
                         color = if (entries.size >= d.perDay) BcsTheme.colors.success else MaterialTheme.colorScheme.primary, modifier = Modifier.weight(1f))
-                    Button(onClick = ::add, enabled = term.isNotBlank() && answer.isNotBlank()) { Text("যোগ করুন") }
+                    if (!bulk) Button(onClick = ::add, enabled = term.isNotBlank() && answer.isNotBlank()) { Text("যোগ করুন") }
+                    else Button(onClick = { vm.addBulk(t.id, parsed.items); bulkText = "" }, enabled = parsed.items.isNotEmpty()) {
+                        Text("যোগ করুন (${Bn.num(parsed.items.size)})")
+                    }
                 }
             }
         }
         items(entries.reversed(), key = { it.id }) { e ->
-            Row(Modifier.padding(horizontal = 20.dp, vertical = 2.dp), verticalAlignment = Alignment.CenterVertically) {
-                Column(Modifier.weight(1f)) {
-                    Text("${e.term} → ${e.answer}", style = MaterialTheme.typography.bodyLarge)
-                    if (e.note.isNotBlank()) Text(e.note, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                }
-                if (open) IconButton(onClick = { vm.deleteEntry(e.id) }) { Icon(Icons.Filled.Delete, "মুছুন", tint = MaterialTheme.colorScheme.outline) }
-            }
+            MemoItemView(
+                MemoEntry(e.kind, e.term, e.answer, e.note, e.day, "entry:${e.id}"),
+                Modifier.padding(start = 20.dp, end = 8.dp, top = 4.dp, bottom = 4.dp),
+                onEdit = { vm.openEdit("entry:${e.id}") },
+            )
         }
         if (open) item {
             Column(Modifier.padding(20.dp)) {
@@ -151,7 +235,7 @@ private fun InputSheet(s: WSheet.Input, vm: WeeklyTodayViewModel) {
 // ---------------- stack drawer ----------------
 
 @Composable
-private fun StackSheet(s: WSheet.Stack) {
+private fun StackSheet(s: WSheet.Stack, vm: WeeklyTodayViewModel) {
     val total = s.days.sumOf { it.items.size }
     LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
         item { SheetHeader(Bn.show(s.task.title), "এই সপ্তাহের স্ট্যাক: মোট ${Bn.num(total)}টি — আগে আজকেরগুলো, তারপর আগের দিনগুলো ঝালিয়ে নিন।") }
@@ -164,11 +248,8 @@ private fun StackSheet(s: WSheet.Stack) {
                 }
             }
             items(d.items) { m ->
-                Column(Modifier.padding(horizontal = 20.dp, vertical = 6.dp)) {
-                    Text(m.term, style = MaterialTheme.typography.titleSmall)
-                    Text(m.answer, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.primary)
-                    if (m.extra.isNotBlank()) Text(m.extra, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                }
+                MemoItemView(m, Modifier.padding(start = 20.dp, end = 8.dp, top = 4.dp, bottom = 4.dp),
+                    onEdit = m.ref.takeIf { it.isNotBlank() }?.let { r -> { vm.openEdit(r) } })
             }
         }
     }

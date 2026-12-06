@@ -5,6 +5,7 @@ import java.security.MessageDigest
 import java.text.Normalizer
 import java.time.Duration
 import java.time.Instant
+import java.time.ZoneId
 
 /**
  * Same rules as the web mistake bank: review intervals [1,1,3,7,21] days by streak,
@@ -35,15 +36,38 @@ object Srs {
 
     fun isDue(m: MistakeItem, now: Instant): Boolean = dueAt(m)?.let { !it.isAfter(now) } ?: true
 
-    fun onAnswer(m: MistakeItem, correct: Boolean, now: Instant, myAnswer: String? = null): MistakeItem =
+    val DHAKA: ZoneId = ZoneId.of("Asia/Dhaka")
+
+    /**
+     * One answer to a mistake. Correct: the streak grows only if the last review was on an EARLIER calendar day in [zone]
+     * (or never) — answering it three times in one sitting counts once; reviews/lastReviewed always update.
+     * Wrong: streak back to 0, wrongCount+1.
+     */
+    fun onAnswer(m: MistakeItem, correct: Boolean, now: Instant, myAnswer: String? = null, zone: ZoneId = DHAKA): MistakeItem =
         if (correct) {
-            m.copy(streak = m.streak + 1, reviews = m.reviews + 1, lastReviewed = now.toString())
+            val last = parse(m.lastReviewed)?.atZone(zone)?.toLocalDate()
+            val newDay = last == null || last.isBefore(now.atZone(zone).toLocalDate())
+            m.copy(streak = if (newDay) m.streak + 1 else m.streak, reviews = m.reviews + 1, lastReviewed = now.toString())
         } else {
             m.copy(
                 streak = 0, reviews = m.reviews + 1, wrongCount = m.wrongCount + 1, lastReviewed = now.toString(),
                 myAnswer = myAnswer ?: m.myAnswer,
             )
         }
+
+    /** Right on 3 different days in a row (and a real MCQ): moves to the question bank (পরীক্ষা) — see Graduation. */
+    fun shouldGraduate(m: MistakeItem): Boolean = m.streak >= MASTERED_STREAK && m.options.size >= 2 && m.answer in m.options
+
+    /** "<where> · <date> (<original source>)" → "<original source>"; anything else unchanged. */
+    fun originalSource(source: String): String =
+        Regex("^[^()]* · [^()]*\\((.+)\\)$").find(source.trim())?.groupValues?.get(1)?.trim() ?: source.trim()
+
+    /** The question-bank row a graduated mistake becomes. */
+    fun toQuestion(m: MistakeItem): com.maruf.bcsprostuti.data.Question = com.maruf.bcsprostuti.data.Question(
+        id = "grad-" + m.id.removePrefix("m-"), subject = m.subject, topic = m.topic.ifBlank { "অন্যান্য" }, question = m.question,
+        options = m.options, answer = m.answer, explanation = m.explanation, source = originalSource(m.source).ifBlank { "ভুল প্রশ্ন থেকে আয়ত্তে" },
+        answerSource = m.answerSource, confidence = "high",
+    )
 
     /** Normalised question text used to find duplicates (NFC, lower-case, letters and digits only). */
     fun normKey(question: String): String =

@@ -13,6 +13,8 @@ data class MemoEntry(
     val answer: String,
     val extra: String = "",
     val day: Long = 0,
+    /** What to edit: "vocab:<wordId>@<taskId>", "memo:<itemId>@<taskId>" or "entry:<entryId>" ("" = not editable). */
+    val ref: String = "",
 )
 
 /**
@@ -23,7 +25,32 @@ data class MemoEntry(
 object MemoQuiz {
     const val ENGLISH = "English Language & Literature"
     const val BANGLA = "বাংলা ভাষা ও সাহিত্য"
-    private val PREPOSITIONS = listOf("at", "by", "for", "from", "in", "into", "of", "on", "to", "with", "about", "against", "upon", "over", "among", "off", "up", "after")
+    private val PREPOSITIONS = listOf(
+        "at", "by", "for", "from", "in", "into", "of", "on", "to", "with", "about", "against", "upon", "over", "among", "off", "up",
+        "after", "between", "through", "towards", "under", "without", "within", "across", "along", "behind", "beside", "below",
+        "above", "during", "except", "out", "down", "around", "onto", "beyond",
+    )
+
+    /** The preposition a typed phrase ends with ("Abide by" → "by"), or null. */
+    fun prepositionOf(term: String): String? =
+        term.trim().split(Regex("\\s+")).lastOrNull()?.lowercase()?.trim('.', ',', ';')?.takeIf { it in PREPOSITIONS && term.trim().contains(' ') }
+
+    /**
+     * Appropriate Preposition MCQ: blank the preposition in the example sentence ("We must abide ___ the rules.") or in
+     * the phrase itself ("Abide ___"); the options are prepositions. Entries typed before v1.17's fields (answer = a
+     * bare preposition) still work.
+     */
+    fun prepositionQuestion(item: MemoEntry): Pair<String, String>? {
+        val old = item.answer.trim().lowercase().takeIf { it in PREPOSITIONS }
+        if (old != null) return "Choose the appropriate preposition: ${item.term.trim()} ___" to old
+        val prep = prepositionOf(item.term) ?: return null
+        val head = item.term.trim().split(Regex("\\s+")).dropLast(1).joinToString(" ")
+        val stemWord = head.split(' ').last().take(4)
+        val blanked = Regex("(?i)\\b(${Regex.escape(stemWord)}\\w*)\\s+${Regex.escape(prep)}\\b").find(item.extra)
+            ?.let { m -> item.extra.replaceRange(m.range, m.groupValues[1] + " ___") }
+        return if (blanked != null) "Fill in the blank with the appropriate preposition: $blanked" to prep
+        else "Choose the appropriate preposition: $head ___" to prep
+    }
     private val VOCAB_TOPICS = setOf("Vocabulary", "Synonym", "Antonym")
     private val IDIOM_TOPICS = setOf("Idioms & Phrases")
 
@@ -91,11 +118,13 @@ object MemoQuiz {
 
     /** A generated question, or null if there aren't enough distinct distractors. */
     fun generated(item: MemoEntry, pool: List<String>, rnd: Random): QuizQuestion? {
-        val right = item.answer.trim()
+        val prepQ = if (item.kind == EntryKind.PREP) prepositionQuestion(item) else null
+        val right = prepQ?.second ?: item.answer.trim()
         if (right.isBlank()) return null
-        val candidates: List<String> = when (item.kind) {
-            EntryKind.PREP -> PREPOSITIONS.shuffled(rnd)
-            EntryKind.BN_SHUDDHI -> {
+        val candidates: List<String> = when {
+            prepQ != null -> PREPOSITIONS.shuffled(rnd)
+            item.kind == EntryKind.PREP -> pool.shuffled(rnd)
+            item.kind == EntryKind.BN_SHUDDHI -> {
                 val one = spellingVariants(right).shuffled(rnd)
                 listOf(item.term) + one + one.flatMap { spellingVariants(it) }.shuffled(rnd) + pool.shuffled(rnd)
             }
@@ -106,7 +135,7 @@ object MemoQuiz {
         val explanation = listOf("${item.term} → ${item.answer}", item.extra).filter { it.isNotBlank() }.joinToString(" · ")
         return QuizQuestion(
             key = "g:${item.kind}:${norm(item.term).hashCode()}", subject = subjectOf(item.kind), topic = topicOf(item.kind),
-            question = stem(item), options = (wrong + right).shuffled(rnd), answer = right, explanation = explanation,
+            question = prepQ?.first ?: stem(item), options = (wrong + right).shuffled(rnd), answer = right, explanation = explanation,
             source = "নিজের মুখস্থ (${groupOf(item.kind)})",
         )
     }

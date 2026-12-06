@@ -31,7 +31,9 @@ import com.maruf.bcsprostuti.plan.Tracks
 import com.maruf.bcsprostuti.ui.components.LineChart
 import com.maruf.bcsprostuti.ui.components.ScreenHeader
 import com.maruf.bcsprostuti.ui.components.StitchCard
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
@@ -56,7 +58,8 @@ class ExamViewModel(private val c: AppContainer) : ViewModel() {
         c.db.exams().observeFinished(),
         c.settings.knobs,
         c.quotes.observe(),
-    ) { counts, attempts, k, quotes ->
+        c.questionIndex.version,
+    ) { counts, attempts, k, quotes, _ ->
         val today = LocalDate.ofEpochDay(c.plan.today())
         val examDay = DayOfWeek.of(k.weeklyExamDay)
         ExamUi(
@@ -66,14 +69,15 @@ class ExamViewModel(private val c: AppContainer) : ViewModel() {
             attempts = attempts,
             banks = run {
                 val cfg = c.config.config.value
-                val metas = c.db.content().questionMeta()
-                listOf("all", "bcs", "petrobangla", "bcic", com.maruf.bcsprostuti.bank.ExamFilter.FIX).map { id ->
-                    Triple(id, com.maruf.bcsprostuti.bank.ExamFilter.label(id, cfg), metas.count { com.maruf.bcsprostuti.bank.ExamFilter.matches(it, id, cfg) })
-                }.filter { it.first != com.maruf.bcsprostuti.bank.ExamFilter.FIX || it.third > 0 }
+                val ids = listOf("all", "bcs", "petrobangla", "bcic", com.maruf.bcsprostuti.bank.ExamFilter.FIX)
+                // cached index (loaded once on IO) + all five counts in a single pass
+                val n = com.maruf.bcsprostuti.bank.QuestionIndex.counts(c.questionIndex.entries(), ids)
+                ids.map { id -> Triple(id, com.maruf.bcsprostuti.bank.ExamFilter.label(id, cfg), n[id] ?: 0) }
+                    .filter { it.first != com.maruf.bcsprostuti.bank.ExamFilter.FIX || it.third > 0 }
             },
             quotes = quotes.size,
         )
-    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+    }.flowOn(Dispatchers.IO).stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
 }
 
 @Composable

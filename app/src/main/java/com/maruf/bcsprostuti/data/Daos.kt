@@ -11,6 +11,7 @@ import kotlinx.coroutines.flow.Flow
 data class MemoIndexRow(val id: String, val topicId: String, val sample: Boolean)
 data class VocabIndexRow(val id: String, val word: String, val sample: Boolean)
 data class CountRow(val key: String, val n: Int)
+data class IdText(val id: String, val key: String)
 data class QuestionMeta(val id: String, val subject: String, val topic: String, val source: String, val bcs: Int?, val confidence: String)
 
 @Dao
@@ -65,6 +66,9 @@ interface ContentDao {
     @Query("SELECT id, subject, topic, source, bcs, confidence FROM question") suspend fun questionMeta(): List<QuestionMeta>
 
     @Query("SELECT * FROM question WHERE id IN (:ids)") suspend fun questionsByIds(ids: List<String>): List<Question>
+
+    /** Graduation dedupe: question texts of one subject ('' = all). */
+    @Query("SELECT id, question AS `key` FROM question WHERE :subject = '' OR subject = :subject") suspend fun questionTexts(subject: String): List<IdText>
 
     /** The user's verified answer for a doubtful question (bank/Corrections). */
     @Query("UPDATE question SET answer = :answer, confidence = 'high' WHERE id = :id")
@@ -212,6 +216,7 @@ interface MistakeDao {
     @Query("SELECT * FROM mistake WHERE id = :id") suspend fun get(id: String): MistakeItem?
     @Query("SELECT * FROM mistake WHERE normKey IN (:keys)") suspend fun byNormKeys(keys: List<String>): List<MistakeItem>
     @Query("DELETE FROM mistake WHERE id = :id") suspend fun delete(id: String)
+    @Query("SELECT * FROM mistake WHERE streak >= :streak") suspend fun withStreakAtLeast(streak: Int): List<MistakeItem>
     @Query("DELETE FROM mistake") suspend fun clear()
 }
 
@@ -220,6 +225,7 @@ interface EntryDao {
     @Insert suspend fun insert(e: EntryItem): Long
     @Update suspend fun update(e: EntryItem)
     @Query("DELETE FROM entry WHERE id = :id") suspend fun delete(id: Long)
+    @Query("SELECT * FROM entry WHERE id = :id") suspend fun get(id: Long): EntryItem?
     @Query("SELECT * FROM entry WHERE weekStart = :weekStart ORDER BY day, id") suspend fun week(weekStart: Long): List<EntryItem>
     @Query("SELECT * FROM entry WHERE weekStart = :weekStart ORDER BY day, id") fun observeWeek(weekStart: Long): Flow<List<EntryItem>>
     @Query("SELECT * FROM entry WHERE taskId = :taskId ORDER BY id") fun observeTask(taskId: Long): Flow<List<EntryItem>>

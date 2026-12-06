@@ -45,7 +45,7 @@ data class BackupFile(
     val questions: List<Question> = emptyList(),
 )
 
-class BackupManager(private val context: Context, private val db: AppDatabase) {
+class BackupManager(private val context: Context, private val db: AppDatabase, private val onRestored: () -> Unit = {}) {
     private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true; prettyPrint = false }
 
     suspend fun export(): String {
@@ -89,6 +89,7 @@ class BackupManager(private val context: Context, private val db: AppDatabase) {
             db.vocabProgress().upsertAll(b.vocabProgress); db.exams().insertAll(b.exams)
             db.mistakes().upsertAll(b.mistakes); db.kv().putAll(b.kv); db.entries().upsertAll(b.entries)
         }
+        onRestored()
         return b
     }
 

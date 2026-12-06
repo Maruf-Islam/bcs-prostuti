@@ -37,6 +37,7 @@ The original full spec is `BCS_Prostuti_App_Prompt.md` (phases 1–9). Decisions
 | `scripts/wifi.sh pair IP:PORT CODE` / `connect IP:PORT` | wireless debugging; the address is saved in `scripts/.adb-wifi` |
 | `scripts/apply_corrections.py BACKUP` | fold the answers verified in the app ("সংশোধন প্রয়োজন") into `content/questions/**` + `scripts/ingest/user_corrections.json` (build.py re-applies) |
 | `scripts/bump_version.py` | used by update.sh (versionCode+1, versionName X.Y+1, CHANGELOG section) |
+| `.venv-ingest/bin/python scripts/ingest/gemini_extract.py "<pdf>" --first N --last M --out … --pack … --source "…" --book "…"` | scanned PDF pages → Gemini → `bcs-content/1` questions (see "Scanned PDF ingestion" below). `--list-models` = auth check |
 
 - JDK: scripts use `/usr/lib/jvm/java-21-openjdk` (system default is 27 — too new for AGP). Don't run bare `./gradlew`
   without `source scripts/env.sh` first.
@@ -85,7 +86,16 @@ Book/source folders in the repo root (`Bangla/`, `English/`, …, `Question Bank
   are shown locked; ticking a backlog task runs `assignWeekly` again (top-up) so its track gets today's task. Saturday is
   locked until Friday's exam is done.
 - **Typed entries**: Room table `entry` (DB v2; kind, term, answer, note, day, weekStart = Saturday of the task's day,
-  taskId). Input sheet requires ≥1 entry to finish (confirm if below the daily target). Backed up.
+  taskId). Input sheet requires ≥1 entry to finish (confirm if below the daily target). Backed up. Field labels/placeholders
+  come from `EntryKindDef` (termLabel/answerLabel/noteLabel + hints). **Appropriate Prepositions**: term = the phrase with
+  its preposition ("Abide by"), answer = অর্থ/meaning, note = example sentence (shown as "উদাহরণ: …"); its MCQ blanks the
+  preposition in the example (`MemoQuiz.prepositionQuestion`; old entries with answer = a bare preposition still work).
+  "একসাথে পেস্ট": `EntryParser` — one item per line, `term | answer | note` (or ` - ` / tab).
+- **Editing items** (✏️ in the input sheet and the stack drawer, `EditItemDialog`): refs in `MemoEntry.ref`
+  (`vocab:<id>@<taskId>`, `memo:<id>@<taskId>`, `entry:<id>`). Typed entries are updated in place; Word Smart words
+  (word, meaning_bn, synonyms, antonyms) and idioms (item, answer, extra) go through `weekly/UserEdits`: kv
+  `edits.vocab` / `edits.memo` (id → fields, backed up) + the content row; `ContentImporter` re-applies them after every
+  vocab/memo upsert. Delete: typed entry → row deleted; word/idiom → removed from that day's task (`task.items`/subtitle).
 - **Memorizing exam** (`QuizMode.MEMORIZE`, exam-style, −0.5/wrong): `WeeklyRepository.buildExam` → `MemoQuiz.build`: one
   MCQ per item memorized that week; a matching bank question (same subject, kind's bank topics, term contained) else a
   generated one (distractors from the same kind; বানান শুদ্ধি uses spelling look-alikes). Wrong answers → mistake bank.
@@ -119,6 +129,17 @@ is absolute, day = `cursor % 112`, and from round 2 the subtitle says "রাউ
   bank, −0.5 per wrong answer, results in `exam_attempt`, wrong answers go to the mistake bank.
 - **Mistake review**: when items are due, an optional `REVIEW` task "ভুল প্রশ্ন রিভিশন: Nটি" (cap `mistakeReviewPerDay`).
 - **ভুল প্রশ্ন tab**: subjects sorted by mistake count (bar + due today) → topics → questions; tells where to focus.
+- **Graduation** (`mistakes/Graduation.kt`, since v1.17): `Srs.onAnswer(…, zone)` grows the streak only on a correct
+  answer on a LATER calendar day (knobs timezone) than `lastReviewed`. At streak ≥ 3 with ≥ 2 options
+  (`Srs.shouldGraduate`) the mistake is upserted into `question` as `grad-<id>` (`Srs.toQuestion`; skipped if the bank
+  already has the same `normKey`) and deleted from `mistake`; kv `mistakes.graduated` = list {normKey, questionId,
+  mistakeId, subject, at} → "আয়ত্তে (পরীক্ষায় যুক্ত): Nটি". Bundled/imported mistake exports skip graduated normKeys;
+  a content import that brings the same question drops the `grad-` copy (`dedupeAgainst`). Mastered mistakes from before
+  are swept once per app start. A later wrong tap re-adds it to ভুল প্রশ্ন with streak 0.
+- **QuestionIndex** (`bank/QuestionIndex.kt`, `AppContainer.questionIndex`): cached question metadata with exam bodies
+  precomputed (loaded once on IO); used by পরীক্ষা (5 bank counts in one pass, `flowOn(IO)`), প্রশ্নব্যাংক, custom exam
+  and `ExamRepository`. **Call `invalidate()` after anything that changes `question` rows** — wired into ContentImporter
+  (`onContentChanged`), Corrections (`onChange`), Graduation, BackupManager (`onRestored`).
 - **Custom exam** (পরীক্ষা → নিজের পছন্দের পরীক্ষা, `exam/CustomExamScreen.kt`, mode `custom`): exam source
   (বিসিএস / পেট্রোবাংলা / বিসিআইসি / সব), typed question count, subjects + optional topics. `QuizBuilder.allocate`
   splits the count by each subject's BCS marks (largest remainder; a subject short of questions gives its share to
@@ -274,6 +295,10 @@ Every content JSON is an envelope: `{"schema":"bcs-content/1","pack":"<name>", <
 - Question-bank transcription: questions with no correct option, two answers, misprints or watermark-hidden options are
   imported as LOW (with a note) for the user to fix in the app; only figure-dependent questions are skipped.
 - `sample: true` = seed content (not from a book); ignored once real items exist for that topic/list.
+- **Import auto-sort** (`content/QuestionSorter.kt`, applied in `ContentParser` when config subjects are known): variant
+  subject names (English/Eng/ইংরেজি, Bangla/বাংলা, Math/গণিত, ICT, GK → বাংলাদেশ or আন্তর্জাতিক by the question text …) →
+  the exact config name; a blank/generic topic ("", General, বিবিধ, অন্যান্য, the subject name) → the first keyword rule that
+  hits the question (then its options), else "অন্যান্য". Real topics are never changed. Add rules there, using bank topic names.
 - `config.json` (`bcs-config/1`): raise `"version"` when changing it. Subject ids: bangla, english, bangladesh,
   international, geography, science, ict, math, mental, ethics.
 - Backup file (`bcs-backup/1`): all tables as arrays (see `BackupManager.BackupFile`).
@@ -304,18 +329,45 @@ Resources (local, gitignored):
 - `Bangla/148-Question-from-LalNil-Dipaboli.pdf` — 5 pp Word export, one-line Q→A (not MCQ), text layer garbled.
 - `English/Expert- Job English (E-Book).pdf` — 1129 pp, text layer OK but Bangla is **Bijoy/SutonnyMJ ANSI**
   (e.g. `Kztwet` = কু.বি., `Xvtwet` = ঢা.বি.); two columns; "Ans:a"; many university-admission questions.
-Tools: `scripts/ocr.sh "<pdf>" <first> <last>` → `content/_work/ocr/<slug>/p-NNN.txt` (+png for checking).
+Tools: **`scripts/ingest/gemini_extract.py` (mandatory for scans, see "Scanned PDF ingestion")**; older: `scripts/ocr.sh "<pdf>" <first> <last>` → `content/_work/ocr/<slug>/p-NNN.txt` (+png for checking).
 Log every chunk in `content/INGEST_LOG.md` with RESUME HERE markers.
 - `Question Bank/` (scans, exam-wise full papers with answers): `BCS QB P1` (50th BCS …), `41-48 BCS` (starts with 48th
   বিশেষ), `40-10 BCS` (Professor's Job Solution), `BCIC QB`, Petrobangla (Eminent job solution, 2-page spreads).
   Each question → its subject (exact name) + topic; `source` = exam name ("৫০তম বিসিএস", "পেট্রোবাংলা … ২০২৩"), `bcs` = number.
   **Special BCS exams: only general-subject questions; skip the special/professional-topic ones (user rule).**
 
+## Scanned PDF ingestion — Gemini (since 2026-12-06)
+**Hard rule: for ALL future scanned-PDF ingestion, ALWAYS run `scripts/ingest/gemini_extract.py` →
+`scripts/validate.py --fix-nfc <out>` → `scripts/dedupe.py` instead of reading PDF page images directly in Claude.**
+Claude only *checks* the output (spot-check against the rendered page PNGs, fix, move doubtful items to low).
+- Key: `GEMINI_API_KEY` in repo-root `.env` (gitignored; new `AQ.` auth-key format). Never print, log or commit it.
+  Only the official `google-genai` SDK (`genai.Client(api_key=…)`, sends `x-goog-api-key`), never `google-generativeai`.
+  Venv `.venv-ingest` (gitignored): `pymupdf google-genai pydantic python-dotenv`.
+- Flags: `[--bcs N] [--id-prefix P] [--split-halves] [--general-only] [--batch 2] [--delay 4] [--model gemini-3.8-flash]
+  [--max-px 3000] [--no-log]`. `--source auto` = each question's printed exam tag (`bcs` parsed from "NNতম বিসিএস").
+  `--split-halves` cuts only landscape pages (2-page spreads, Petrobangla) into L/R halves. `--general-only` skips
+  accounting/engineering/special-post questions. `--no-log` leaves `content/REVIEW.md` + `content/INGEST_LOG.md` alone.
+- `--source map --exam-map FILE` (book-wide sources): Gemini reads each page's printed book page number (`book_page`) and
+  the map `{"exams":[{"pages":[first,last],"source":"…"}]}` names the exam; `"skip": true` entries (exams already done)
+  drop their questions; answerSource becomes "<book>, পৃ. <book page> (পিডিএফ পৃ. N)". Petrobangla: `scripts/ingest/petro/exam_map.json`
+  (from the book's সূচিপত্র, PDF pp. 2–8).
+- Work files: `content/_work/gemini/<pack>/pages/p-NNN[-L|-R].png` (200 dpi) and one checkpoint per call
+  `batch_<first>_<last>.json` (raw model JSON). Re-running reuses checkpoints (no API call); delete one to redo it.
+- Output: ids `<id-prefix>-<subject-id>-NNN` (numbered per subject in page order — keep the same page range for a
+  pack, or ids shift), `answerSource` "<book>, পিডিএফ পৃ. N", topics hinted from existing `content/questions/**`,
+  low items get "সন্দেহ: … —" at the start of `explanation` and a row in REVIEW.md. Answer-key text leaking into
+  options ("উ. ক") and option labels are stripped; an answer that matches no option → low.
+- Model: `gemini-2.5-flash` returns 404 for new keys (Dec 2026); `gemini-3.8-flash` was more accurate than 3.5-flash.
+- **Known weakness (smoke test, 50th BCS pp. 3–4: 33 Qs, 32/33 answers + 33/33 subjects matched the hand
+  transcription):** Gemini standardises Bangla spelling despite the prompt (শারিরীক→শারীরিক, ধারনা→ধারণা, উচু→উঁচু)
+  and misreads small vowel signs (চৈতন→চেতন, পরম+এশ→পরম+অশ) — these can change an answer while staying "high". So
+  spelling questions (বানান, সন্ধি, বর্ণ) must be compared with the page image, plus the usual 5 random spot-checks.
+
 ## Content ingestion rules (Phase 2 — accuracy is critical)
 1. **Never ingest a whole book at once.** First build `content/<subject-id>/toc.json` (chapters with page ranges, no notes)
    from the book's table of contents and **show it to Maruf to confirm**. Then process one chapter at a time.
-2. Per chapter: `pdftotext -f <first> -l <last> -layout book.pdf -` (scanned pages: `tesseract -l ben+eng` — **ask
-   first**; `ben` traineddata is not installed yet: `sudo pacman -S tesseract-data-ben tesseract-data-eng`) → read the
+2. Per chapter: `pdftotext -f <first> -l <last> -layout book.pdf -` (scanned pages: `scripts/ingest/gemini_extract.py`,
+   see "Scanned PDF ingestion" above) → read the
    text **fully** → write `content/<subject-id>/ch-XX.json` (chapter notes + memoItems + questions) → `scripts/validate.py`
    → append a line to `content/INGEST_LOG.md` (chapter, pages, item counts, problems).
 3. **Do not invent facts.** Every item/question must come from the source text with `answerSource`/`sourcePage`

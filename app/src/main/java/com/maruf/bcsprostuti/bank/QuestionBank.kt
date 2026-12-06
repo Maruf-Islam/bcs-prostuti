@@ -145,7 +145,7 @@ class BankViewModel(
     init {
         viewModelScope.launch(Dispatchers.IO) {
             val cfg = c.config.config.value
-            val metas = c.db.content().questionMeta().filter { ExamFilter.matches(it, exam, cfg) }
+            val metas = c.questionIndex.metas(exam)
             val inSubject = subject?.let { s -> metas.filter { it.subject == s } } ?: metas
             val inTopic = topic?.let { t -> if (t == ALL_TOPICS) inSubject else inSubject.filter { it.topic == t } } ?: inSubject
             val title = listOfNotNull(ExamFilter.label(exam, cfg), subject, topic?.takeIf { it != ALL_TOPICS }).joinToString(" › ")
