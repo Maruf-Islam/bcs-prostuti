@@ -4,6 +4,8 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+
+## v1.22 — ২০২৬-১২-০৭
 - New vocabulary: all 833 Word Smart I words with Bangla meanings, synonyms, antonyms, Word Smart notes, examples and dictionary lines (tap a word for everything).
 - Stacked words and idioms are now one swipeable page per day ("Day 1 · Sat", "Day 2 · Sun" …), with "Hide meanings" for self-testing and Cards per day.
 - The weekly-stack strip on Today lost its "?" — it shows Day N of 5 with progress segments; tap it to see how the week works.
