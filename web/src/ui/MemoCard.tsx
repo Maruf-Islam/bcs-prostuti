@@ -9,7 +9,7 @@ const ROW_COLOR: Record<string, string> = { "বাংলা": "var(--primary)",
  * A tap opens the rest in a bordered panel under a divider, and the open card gets an ink border.
  * [hidden] = revision mode: values behind bars until the card is tapped.
  */
-export function MemoCard({ m, hidden }: { m: MemoEntry; hidden?: boolean }) {
+export function MemoCard({ m, hidden, status }: { m: MemoEntry; hidden?: boolean; status?: string }) {
   const [open, setOpen] = useState(false);
   const [revealed, setRevealed] = useState(false);
   const covered = !!hidden && !revealed;
@@ -20,6 +20,8 @@ export function MemoCard({ m, hidden }: { m: MemoEntry; hidden?: boolean }) {
       <div className="row">
         <b className="term">{show(m.term)}</b>
         {m.tag && <i className="tag">{m.tag}</i>}
+        {status === "learned" && <span className="badge ok" title="Learned (Easy in flashcards)">✓ learned</span>}
+        {status === "mastered" && <span className="badge gold" title="Mastered (Easy on 3 different days)">★ mastered</span>}
         <span className="grow" />
         {m.details.length > 0 && !covered && <span className="muted">{open ? "▴" : "▾"}</span>}
       </div>

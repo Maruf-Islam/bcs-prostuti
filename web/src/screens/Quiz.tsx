@@ -12,6 +12,7 @@ import { Marked } from "../ui/Mcq";
 import { back } from "../ui/router";
 import { entries as typedEntries, GROUP, idioms, idiomEntry, typedEntry, wordEntry, words } from "../data/vocab";
 import { buildMemoQuiz, short } from "../core/memo";
+import { learnedMap } from "../data/learned";
 
 /** What "Custom exam" picked: exam source, size, subject → topics (empty = all). Kept for the quiz route. */
 export interface CustomSpec { exam: string; count: number; subjects: Record<string, string[]> }
@@ -55,6 +56,12 @@ async function buildMemo(q: URLSearchParams, rnd: () => number): Promise<QuizQue
   let items;
   if (src === "words") items = w.slice(g * GROUP, g * GROUP + GROUP).map(wordEntry);
   else if (src === "idioms") items = i.slice(g * GROUP, g * GROUP + GROUP).map(idiomEntry);
+  else if (src === "learned") {
+    const L = await learnedMap();
+    const st = q.get("st");
+    items = [...w.map(wordEntry), ...i.map(idiomEntry), ...e.map(typedEntry)]
+      .filter((m) => L[m.ref] && (st ? L[m.ref].status === st : L[m.ref].status !== "learning"));
+  }
   else items = e.filter((x) => !q.get("kind") || x.kind === q.get("kind")).map(typedEntry);
   const bank = (await entries()).filter((x) => x.q.confidence === "high").map((x) => x.q);
   return shuffled(buildMemoQuiz(items, bank, pools, rnd), rnd);

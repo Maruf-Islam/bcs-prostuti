@@ -218,3 +218,6 @@ u.mark { color: var(--secondary); font-weight: 600; text-decoration-thickness: 1
 @media (hover: none) { .kbd { display: none; } }
 .update-bar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: center; gap: 12px;
   padding: 8px 16px; background: var(--highlight); border-bottom: 1.5px solid var(--ink); font-weight: 600; }
+.badge { font-size: 11px; font-weight: 700; border-radius: 6px; padding: 0 6px; line-height: 18px; border: 1px solid currentColor; }
+.badge.ok { color: var(--success); }
+.badge.gold { color: var(--on-gold); background: var(--gold); border-color: var(--gold); }

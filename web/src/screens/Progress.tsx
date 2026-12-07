@@ -18,11 +18,18 @@ export function ProgressScreen() {
   const counts = useLiveQuery(() => dayCounts(zone), [zone]);
   const totals = useLiveQuery(async () => {
     const ms = await db.mistakes.toArray();
+    const lv = (await db.kv.get("vocab.learned"))?.value;
     return {
       exams: (await db.exams.toArray()).filter((a) => a.finishedAt).length,
       entries: await db.entries.count(),
       tasks: (await db.tasks.toArray()).filter((t) => t.parentId == null && t.status === "DONE").length,
       mistakes: ms.length, due: ms.filter((m) => m.options.length >= 2 && isDue(m, Date.now())).length,
+      ...(() => {
+        let L: Record<string, { status: string }> = {};
+        try { L = JSON.parse(lv ?? "{}"); } catch { /* none */ }
+        const v = Object.values(L);
+        return { learned: v.filter((x) => x.status === "learned").length, mastered: v.filter((x) => x.status === "mastered").length };
+      })(),
     };
   }, []);
   const today = epochDay(Date.now(), zone);
@@ -43,9 +50,9 @@ export function ProgressScreen() {
         <Card>
           <h3>Totals</h3>
           <div className="stats" style={{ margin: "8px 0 0", padding: 0 }}>
-            <Stat big={totals.tasks} label="tasks done" /><Stat big={totals.exams} label="exams taken" /><Stat big={totals.entries} label="entries written" />
+            <Stat big={totals.learned} label="words & idioms learned ✓" /><Stat big={totals.mastered} label="mastered ★" /><Stat big={totals.exams} label="exams taken" />
           </div>
-          <p className="muted small" style={{ marginBottom: 0 }}>Mistakes: {totals.mistakes} ({totals.due} due today). Tasks and entries come from the phone app (import its backup in Settings).</p>
+          <p className="muted small" style={{ marginBottom: 0 }}>Mistakes: {totals.mistakes} ({totals.due} due today) · tasks done on the phone: {totals.tasks} · entries typed: {totals.entries}.</p>
         </Card>
       )}
     </>

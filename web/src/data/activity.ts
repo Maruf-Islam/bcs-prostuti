@@ -27,6 +27,10 @@ export async function dayCounts(zone = "Asia/Dhaka"): Promise<Map<number, number
   (await db.exams.toArray()).forEach((a) => { if (a.finishedAt) add(epochDay(a.finishedAt, zone), 2); });
   (await db.entries.toArray()).forEach((e) => add(e.day));
   (await db.mistakes.toArray()).forEach((m) => { const t = parse(m.lastReviewed); if (t != null && m.reviews > 0) add(epochDay(t, zone)); });
+  try {
+    const learned = JSON.parse((await kvGet("vocab.learned")) ?? "{}") as Record<string, { easyDays?: number[] }>;
+    Object.values(learned).forEach((l) => l.easyDays?.forEach((d) => add(d)));
+  } catch { /* none */ }
   return n;
 }
 

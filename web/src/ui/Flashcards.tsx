@@ -4,6 +4,7 @@ import { shuffled, rng } from "../core/quiz";
 import { show } from "../core/bn";
 import type { MemoEntry } from "../core/memo";
 import { Stamp } from "./components";
+import { recordRating } from "../data/learned";
 
 const ROW_COLOR: Record<string, string> = { "বাংলা": "var(--primary)", Synonyms: "var(--success)", Antonyms: "var(--error)", Note: "var(--ink2)" };
 
@@ -15,8 +16,15 @@ export function Flashcards({ title, items, onClose }: { title: string; items: Me
   const [session] = useState(() => new FlashcardSession(shuffled(items, rng(Date.now()))));
   const [, setTick] = useState(0);
   const [flipped, setFlipped] = useState(false);
+  const [gained, setGained] = useState({ learned: 0, mastered: 0 });
   const card = session.current;
-  const rate = (r: Rating) => { session.rate(r); setFlipped(false); setTick((t) => t + 1); };
+  const rate = (r: Rating) => {
+    const c = session.current;
+    if (c?.ref) recordRating(c.ref, r).then((l) => {
+      if (r === "easy") setGained((g) => l.status === "mastered" ? { ...g, mastered: g.mastered + 1 } : { ...g, learned: g.learned + 1 });
+    });
+    session.rate(r); setFlipped(false); setTick((t) => t + 1);
+  };
 
   useEffect(() => {
     const on = (e: KeyboardEvent) => {
@@ -54,6 +62,12 @@ export function Flashcards({ title, items, onClose }: { title: string; items: Me
           <div className="card" style={{ marginTop: 16 }}>
             <h2>{session.total === 0 ? "No cards here yet." : "Deck done!"}</h2>
             {session.total > 0 && <p className="muted">{session.total} cards · {session.again} times "Again"</p>}
+            {(gained.learned > 0 || gained.mastered > 0) && (
+              <p style={{ fontWeight: 600 }}>
+                Saved: <span className="ok">{gained.learned} learned ✓</span>{gained.mastered > 0 && <> · <span style={{ color: "var(--gold)" }}>{gained.mastered} mastered ★</span></>}
+                <br /><span className="muted small" style={{ fontWeight: 400 }}>See them in Vocab → Learned. Easy on 3 different days = mastered.</span>
+              </p>
+            )}
             <button className="btn" onClick={onClose}>Finish</button>
           </div>
         ) : (
