@@ -56,7 +56,7 @@ export function CustomExamScreen() {
           </button>
         </div>
       </div>
-      {subjects.map((s) => {
+      <div className="grid">{subjects.map((s) => {
         const on = !!picked[s.name];
         const topics = [...(bySubject.get(s.name) ?? new Map())].sort((a, b) => b[1] - a[1]);
         return (
@@ -79,7 +79,7 @@ export function CustomExamScreen() {
             )}
           </Card>
         );
-      })}
+      })}</div>
       <div className="pad" style={{ marginTop: 12 }}>
         <p>{Object.keys(picked).length === 0 ? "Pick at least one subject" : `${planned} questions · −0.5 per wrong${planned < count ? " (no more questions in this selection)" : ""}`}</p>
         <button className="btn block" disabled={planned === 0} onClick={() => { saveCustomSpec({ exam, count, subjects: picked }); go(["quiz", "custom"]); }}>Start exam</button>

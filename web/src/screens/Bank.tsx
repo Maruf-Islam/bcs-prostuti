@@ -45,13 +45,13 @@ function Subjects({ exam, title, list, all }: { exam: string; title: string; lis
       {found ? (
         <div className="pad">
           <div className="muted small" style={{ margin: "6px 4px" }}>{found.length >= 200 ? "First 200 matches" : `${found.length} matches`}</div>
-          {found.map((q) => <BankMcq key={q.id} q={q} header={`${subjectLabel(q.subject)} · ${q.source}`} />)}
+          <div className="grid wide-cells" style={{ columnGap: 16 }}>{found.map((q) => <BankMcq key={q.id} q={q} header={`${subjectLabel(q.subject)} · ${q.source}`} />)}</div>
         </div>
-      ) : groups.length === 0 ? <p className="muted pad">No questions here yet.</p> : groups.map(([name, n]) => (
+      ) : groups.length === 0 ? <p className="muted pad">No questions here yet.</p> : <div className="list-rows">{groups.map(([name, n]) => (
         <button key={name} className="list-row" onClick={() => go(["bank", exam, name])}>
           <span className="grow">{show(subjectLabel(name))}</span><span className="n">{n}</span>
         </button>
-      ))}
+      ))}</div>}
     </>
   );
 }
@@ -65,11 +65,11 @@ function Topics({ exam, subject, title, list }: { exam: string; subject: string;
   return (
     <>
       <ScreenHeader title={show(title)} onBack={back} />
-      {groups.map(([name, n]) => (
+      <div className="list-rows">{groups.map(([name, n]) => (
         <button key={name} className="list-row" onClick={() => go(["bank", exam, subject, name])}>
           <span className="grow">{show(name)}</span><span className="n">{n}</span>
         </button>
-      ))}
+      ))}</div>
     </>
   );
 }
@@ -99,7 +99,7 @@ function Questions({ exam, subject, topic, title, list }: { exam: string; subjec
           {numbers.map((n) => <button key={n} className={`chip ${bcs === n ? "on" : ""}`} onClick={() => setBcs(n)}>{n}th</button>)}
         </div>
       )}
-      <div className="pad">
+      <div className="pad grid wide-cells" style={{ columnGap: 16 }}>
         {shown.map((e) => (
           <BankMcq key={e.q.id} q={e.q} corrected={e.corrected} revealAll={showAll} header={e.q.source}
             onTally={(right) => setTally((t) => (right ? { ...t, r: t.r + 1 } : { ...t, w: t.w + 1 }))} />

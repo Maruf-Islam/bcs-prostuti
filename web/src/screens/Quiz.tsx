@@ -101,7 +101,7 @@ export function QuizScreen({ mode, query }: { mode: string; query: URLSearchPara
         {q.source && <div className="muted small">{show(q.source)}</div>}
       </Card>
       <div className="pad">
-        {q.options.map((opt, k) => {
+        <div className="opts">{q.options.map((opt, k) => {
           const cls = revealed && opt === q.answer ? "right" : revealed && pick === opt ? "wrong" : pick === opt ? "picked" : "";
           return (
             <button key={k} className={`opt ${cls}`} disabled={revealed}
@@ -109,7 +109,7 @@ export function QuizScreen({ mode, query }: { mode: string; query: URLSearchPara
               <span className="letter">{LETTERS[k] ?? k + 1}.</span><span className="grow"><Marked text={opt} /></span>
             </button>
           );
-        })}
+        })}</div>
         {revealed && (
           <div style={{ marginTop: 10 }}>
             <b className={pick === q.answer ? "ok" : "bad"}>{pick === q.answer ? "Correct!" : <Marked text={`Right answer: ${q.answer}`} />}</b>
@@ -170,14 +170,14 @@ function Result({ title, qs, chosen, s }: { title: string; qs: QuizQuestion[]; c
         <div className="row" style={{ justifyContent: "flex-end" }}><button className="btn" onClick={back}>OK</button></div>
       </Card>
       {wrong.length > 0 && <h3 style={{ padding: "8px 20px 0", margin: 0 }}>What went wrong</h3>}
-      {wrong.map((q) => (
+      <div className="grid wide-cells">{wrong.map((q) => (
         <Card key={q.key}>
           <div className="mcq-q"><Marked text={q.question} /></div>
           <div className="bad"><Marked text={`Your answer: ${chosen[q.key]}`} /></div>
           <div className="ok"><Marked text={`Right: ${q.answer}`} /></div>
           {q.explanation && <div className="small"><Marked text={q.explanation} /></div>}
         </Card>
-      ))}
+      ))}</div>
     </>
   );
 }

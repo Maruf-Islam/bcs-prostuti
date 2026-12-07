@@ -4,6 +4,7 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+- Flashcards for words and idioms now show the card rows on the back (Meaning, বাংলা, Synonyms / Note, Example).
 
 ## v1.29 — ২০২৬-১২-০৭
 - The app now remembers which days you opened it, for the streak heatmap on the web version (Progress).

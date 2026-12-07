@@ -47,14 +47,23 @@ button, input, textarea, select { font: inherit; color: inherit; }
 a { color: var(--primary); }
 
 /* app frame: a phone-width column, also comfortable on a laptop */
-.app { max-width: 760px; margin: 0 auto; min-height: 100dvh; display: flex; flex-direction: column; }
+/* full width on every screen; long lists flow into columns when there is room (.grid) */
+.app { width: 100%; min-height: 100dvh; display: flex; flex-direction: column; }
+.grid { display: grid; grid-template-columns: 1fr; align-items: start; }
+@media (min-width: 900px) {
+  .screen { padding-left: 12px; padding-right: 12px; }
+  .grid { grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); column-gap: 8px; }
+  .grid.wide-cells { grid-template-columns: repeat(auto-fit, minmax(560px, 1fr)); }
+  .opts { display: grid; grid-template-columns: 1fr 1fr; column-gap: 10px; }
+  .list-rows { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); column-gap: 16px; }
+}
 .screen { flex: 1; padding-bottom: 96px; }
 .bottom-bar {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
   background: var(--card); border-top: 1.5px solid var(--ink);
   padding-bottom: env(safe-area-inset-bottom);
 }
-.bottom-bar nav { max-width: 760px; margin: 0 auto; display: flex; }
+.bottom-bar nav { max-width: 1100px; margin: 0 auto; display: flex; }
 .tab {
   flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 0 10px;
   background: none; border: 0; cursor: pointer; color: var(--ink2); font-size: 12px; font-weight: 500;
@@ -165,6 +174,7 @@ u.mark { color: var(--secondary); font-weight: 600; text-decoration-thickness: 1
 .pager { display: flex; align-items: center; gap: 8px; padding: 0 16px; }
 .pager select { flex: 1; }
 .cards { padding: 0 12px; }
+.cards.grid { column-gap: 16px; }
 
 /* ---------- progress heatmap (GitHub greens) ---------- */
 :root { --heat0: #E6DFCD; --heat1: #9BE9A8; --heat2: #40C463; --heat3: #30A14E; --heat4: #216E39; }
@@ -175,10 +185,13 @@ u.mark { color: var(--secondary); font-weight: 600; text-decoration-thickness: 1
 .card .stat { border-width: 1px; border-color: var(--outline2); }
 .heat-wrap { overflow-x: auto; padding-bottom: 4px; }
 .heat { display: flex; gap: 3px; width: max-content; }
-.heat-days, .heat-col { display: grid; grid-template-rows: 14px repeat(7, 12px); gap: 3px; }
-.heat-days span { font-size: 10px; line-height: 12px; color: var(--ink2); padding-right: 2px; }
+/* cells grow with the screen: 12px on a phone, up to 22px on a wide laptop screen */
+.heat { --cell: clamp(12px, calc((100vw - 160px) / 58), 22px); }
+.heat-days, .heat-col { display: grid; grid-template-rows: 14px repeat(7, var(--cell)); gap: 3px; }
+.heat-days span { font-size: 10px; line-height: var(--cell); color: var(--ink2); padding-right: 2px; }
 .heat-days::before { content: ""; }
-.heat-month { font-size: 10px; line-height: 14px; color: var(--ink2); white-space: nowrap; width: 12px; overflow: visible; }
+.heat-month { font-size: 10px; line-height: 14px; color: var(--ink2); white-space: nowrap; width: var(--cell); overflow: visible; }
+.heat .cell { width: var(--cell); height: var(--cell); }
 .cell { display: inline-block; width: 12px; height: 12px; border-radius: 2.5px; background: var(--heat0); cursor: pointer; vertical-align: middle; }
 .cell.l1 { background: var(--heat1); } .cell.l2 { background: var(--heat2); } .cell.l3 { background: var(--heat3); } .cell.l4 { background: var(--heat4); }
 .cell.lx { background: transparent; cursor: default; }

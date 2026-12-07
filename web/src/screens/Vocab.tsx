@@ -69,7 +69,7 @@ function Grouped({ src, items, query, hide }: { src: "words" | "idioms"; items: 
           <span className="muted small grow">{found.length} matches</span>
           {found.length > 0 && <button className="btn outline" onClick={() => setDeck({ title: `Search: ${query.trim()}`, items: found.slice(0, 100) })}>Cards</button>}
         </div>
-        {found.slice(0, 100).map((m) => <MemoCard key={m.ref} m={m} hidden={hide} />)}
+        <div className="grid" style={{ columnGap: 16 }}>{found.slice(0, 100).map((m) => <MemoCard key={m.ref} m={m} hidden={hide} />)}</div>
         {deck && <Flashcards title={deck.title} items={deck.items} onClose={() => setDeck(null)} />}
       </div>
     );
@@ -93,7 +93,7 @@ function Grouped({ src, items, query, hide }: { src: "words" | "idioms"; items: 
         <button className="btn outline grow" onClick={() => setDeck({ title: `${src === "words" ? "Words" : "Idioms"} · Group ${page + 1}`, items: shown })}>Cards · this group</button>
         <button className="btn tonal grow" onClick={() => go(["quiz", "memo"], { src, g: String(page) })}>MCQ · this group</button>
       </div>
-      <div className="cards">{shown.map((m) => <MemoCard key={m.ref} m={m} hidden={hide} />)}</div>
+      <div className="cards grid">{shown.map((m) => <MemoCard key={m.ref} m={m} hidden={hide} />)}</div>
       <div className="pad row" style={{ marginTop: 12 }}>
         <button className="btn outline" disabled={page === 0} onClick={() => { setG(page - 1); scrollTo(0, 0); }}>‹ Previous</button>
         <span className="grow" />
@@ -122,7 +122,7 @@ function Entries({ items, query, hide }: { items: import("../data/types").EntryI
         <button className="btn outline" disabled={list.length === 0} onClick={() => setDeck(true)}>Cards</button>
         <button className="btn tonal" disabled={list.length === 0} onClick={() => go(["quiz", "memo"], { src: "entries", kind })}>MCQ · {kind ? "this kind" : "all"}</button>
       </div>
-      <div className="cards">{list.map((m) => <MemoCard key={m.ref} m={m} hidden={hide} />)}</div>
+      <div className="cards grid">{list.map((m) => <MemoCard key={m.ref} m={m} hidden={hide} />)}</div>
       {deck && <Flashcards title={kind ? entryKind(kind).name : "My entries"} items={list} onClose={() => setDeck(false)} />}
     </>
   );

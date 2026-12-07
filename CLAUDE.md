@@ -126,7 +126,7 @@ highlight and a tap opens the dialog; long-press always does (`MemoItemView(edit
   date. One-line **stack strip** ("Weekly Stack (Day 2/5) · View all → · ?" — `?` = cycle info sheet) replaces the old
   explainer card; the phase card shows only for Thursday's hub / the Friday exam.
 - **Flashcards** (`weekly/Flashcards.kt`): `FlashcardSession` (pure: Again → 3 cards later, Hard → end once, Easy → done) +
-  `FlashcardDialog`. Opened from task cards ("Cards"), the stack drawer and every Revision Hub group (beside MCQ).
+  `FlashcardDialog` (back = `MemoEntry.rows` when present — words/idioms — else answer + extra). Opened from task cards ("Cards"), the stack drawer and every Revision Hub group (beside MCQ).
 - **Bedtime recall**: settings `bedtimeRecall` (default on) / `bedtimeTime` ("22:30"); alarm `BEDTIME` → notification
   (only if `WeeklyRepository.bedtimeDeck()` is non-empty: today's misses first, then today's words/idioms/entries, 10 cards)
   → tap opens the deck on Today (`AppContainer.openRecall`).
@@ -318,7 +318,7 @@ Phase 4 adds the 24 hourly MCQs (quiet hours `quietStart`–`quietEnd`, already 
   `CommunityWorker` (every 6 h, any network, if autoSync). Settings switch "Share notes & quotes I add" = `shareMine`.
 
 ## Web version (`web/`, since 2026-12-07 — plan + stage checklist: `WEB_PLAN.md`)
-Full browser version of the app (decisions in WEB_PLAN.md): Vite + React + TypeScript + Dexie (IndexedDB), hash routes
+Full browser version of the app (decisions in WEB_PLAN.md): Vite + React + TypeScript + Dexie (IndexedDB), full-width layout (lists flow into columns ≥ 900px via `.grid` / `.list-rows`; notes fill the window), hash routes
 (`#/exams`, `#/bank/bcs?subject=…`), same Poster/Dark Blue tokens (`web/src/ui/theme.css`), bottom bar like the phone.
 - **Public site, private content**: the built site (GitHub Pages, public) contains only `content/config.json`. Questions,
   vocab, idioms/memo items and chapters are downloaded after sign-in (Supabase Auth, email + password) from the PRIVATE

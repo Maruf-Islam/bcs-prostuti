@@ -43,7 +43,7 @@ function NoteList() {
         {subjects.map((x) => <button key={x} className={`chip ${subject === x ? "on" : ""}`} onClick={() => setSubject(subject === x ? null : x)}>{subjectLabel(x)}</button>)}
       </div>
       {shown.length === 0 && <p className="muted pad">No notes{s ? " match" : " yet"}. Notes you import on the phone (with sharing on) show up here.</p>}
-      {shown.map((n) => (
+      <div className="grid">{shown.map((n) => (
         <Card key={n.sha} onClick={() => go(["note", n.sha], { t: n.title })}>
           <h3>{show(n.title)}</h3>
           <div className="row wrap" style={{ marginTop: 6 }}>
@@ -51,7 +51,7 @@ function NoteList() {
             <span className="muted small">{Math.max(1, Math.round(n.size / 1024))} KB</span>
           </div>
         </Card>
-      ))}
+      ))}</div>
     </>
   );
 }
@@ -119,14 +119,14 @@ function Quotes() {
         <button className="btn" disabled={!shown.length} onClick={() => setRevise(true)}>Revise</button>
       </div>
       <div className="muted small pad" style={{ marginTop: 6 }}>{shown.length} quotes · yours from the phone backup + the shared library</div>
-      {shown.map((x) => (
+      <div className="grid">{shown.map((x) => (
         <Card key={x.id}>
           <div style={{ fontSize: 17, fontStyle: "italic" }}>“{bare(x.text)}”</div>
           {x.author && <div style={{ textAlign: "right", fontWeight: 600 }}>— {show(x.author)}</div>}
           {x.meaning && <div className="muted" style={{ marginTop: 4 }}>{show(x.meaning)}</div>}
           {x.topic && <div className="small" style={{ marginTop: 6, color: "var(--secondary)", fontWeight: 600 }}>{show(x.topic)}</div>}
         </Card>
-      ))}
+      ))}</div>
     </>
   );
 }

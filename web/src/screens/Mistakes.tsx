@@ -37,7 +37,7 @@ export function MistakesScreen({ subject, topic }: { subject?: string; topic?: s
       )}
       {all.length === 0 && <p className="muted pad">No mistakes yet — wrong answers in the question bank and exams collect here.</p>}
       {!subject && groups.length > 0 && <h3 style={{ padding: "8px 20px 0", margin: 0 }}>Weakest subjects</h3>}
-      {groups.map(([name, list]) => {
+      <div className="list-rows">{groups.map(([name, list]) => {
         const d = list.filter((m) => m.options.length >= 2 && isDue(m, now)).length;
         return (
           <button key={name} className="list-row" style={{ display: "block", padding: "10px 20px" }}
@@ -47,7 +47,7 @@ export function MistakesScreen({ subject, topic }: { subject?: string; topic?: s
             {d > 0 && <div className="muted small">{d} due today</div>}
           </button>
         );
-      })}
+      })}</div>
     </>
   );
 }
@@ -71,7 +71,7 @@ function TopicList({ all, subject, topic }: { all: MistakeItem[]; subject: strin
         <span className="muted small grow">Tapping an option counts as a review</span>
         <button className="btn outline" onClick={() => setShowAll(!showAll)}>{showAll ? "Hide answers" : "Show all answers"}</button>
       </div>
-      <div className="pad">
+      <div className="pad grid wide-cells" style={{ columnGap: 16 }}>
         {ids.map((id) => byId.get(id)).filter((m): m is MistakeItem => !!m).map((m) => {
           const st = status(m);
           return (

@@ -16,6 +16,7 @@ export function SettingsScreen({ email }: { email: string }) {
     <>
       <ScreenHeader title="Settings" />
       <Message text={msg?.text ?? null} kind={msg?.kind} onClose={() => setMsg(null)} />
+      <div className="grid">
       <BackupCard onMsg={setMsg} />
       <ContentCard onMsg={setMsg} />
       <Card>
@@ -32,6 +33,7 @@ export function SettingsScreen({ email }: { email: string }) {
         {!DEV_CONTENT && <button className="btn outline" onClick={() => supabase.auth.signOut()}>Sign out</button>}
         <p className="muted small" style={{ marginBottom: 0 }}>Signing out keeps your progress in this browser.</p>
       </Card>
+      </div>
       <p className="muted small" style={{ textAlign: "center" }}>BCS Prostuti web · {__APP_VERSION__}</p>
     </>
   );

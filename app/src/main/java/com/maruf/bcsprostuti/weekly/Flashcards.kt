@@ -6,6 +6,9 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -130,10 +133,32 @@ fun FlashcardDeck(title: String, items: List<MemoEntry>, onClose: () -> Unit) {
                     } else {
                         Text(card.term, style = MaterialTheme.typography.titleMedium, color = cs.onSurfaceVariant, textAlign = TextAlign.Center)
                         Spacer(Modifier.height(8.dp))
-                        Text(card.answer, style = MaterialTheme.typography.headlineSmall, color = cs.primary, textAlign = TextAlign.Center)
-                        if (card.extra.isNotBlank()) {
-                            Spacer(Modifier.height(10.dp))
-                            Text(EntryKind.def(card.kind).notePrefix + card.extra, style = MaterialTheme.typography.bodyMedium, textAlign = TextAlign.Center)
+                        if (card.rows.isNotEmpty()) {
+                            // words and idioms: the same labelled rows as their cards (Meaning, বাংলা, Synonyms … / Note, Example)
+                            Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                card.rows.forEach { r ->
+                                    Row {
+                                        Text(r.label, style = MaterialTheme.typography.labelMedium, color = cs.secondary, modifier = Modifier.width(84.dp).padding(top = 2.dp))
+                                        Text(
+                                            r.text, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f),
+                                            color = when (r.label) {
+                                                "বাংলা" -> cs.primary
+                                                "Synonyms" -> com.maruf.bcsprostuti.ui.theme.BcsTheme.colors.success
+                                                "Antonyms" -> cs.error
+                                                "Note" -> cs.onSurfaceVariant
+                                                else -> cs.onSurface
+                                            },
+                                            fontStyle = if (r.label == "Example") androidx.compose.ui.text.font.FontStyle.Italic else null,
+                                        )
+                                    }
+                                }
+                            }
+                        } else {
+                            Text(card.answer, style = MaterialTheme.typography.headlineSmall, color = cs.primary, textAlign = TextAlign.Center)
+                            if (card.extra.isNotBlank()) {
+                                Spacer(Modifier.height(10.dp))
+                                Text(EntryKind.def(card.kind).notePrefix + card.extra, style = MaterialTheme.typography.bodyMedium, textAlign = TextAlign.Center)
+                            }
                         }
                     }
                 }

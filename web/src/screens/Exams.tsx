@@ -27,6 +27,7 @@ export function ExamsScreen() {
   return (
     <>
       <ScreenHeader title="Exams" sub="Question bank, mistakes, custom and weekly exams" />
+      <div className="grid">
       <Card>
         <div className="row">
           <div className="grow">
@@ -58,6 +59,7 @@ export function ExamsScreen() {
           ))}
         </div>
       </Card>
+      </div>
       {finished.length > 1 && (
         <Card>
           <h3 style={{ color: "var(--primary)" }}>Score trend</h3>
