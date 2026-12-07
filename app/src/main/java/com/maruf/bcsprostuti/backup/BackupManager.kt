@@ -46,7 +46,10 @@ data class BackupFile(
     /** Written by the web version (WEB_PLAN.md): progress only, no content rows. */
     val progressOnly: Boolean = false,
 ) {
-    /** A backup without content (the web's) must not wipe this phone's questions/vocab/notes on restore. */
+    /**
+     * A backup without content (the web's) must not wipe this phone's questions/vocab/notes on restore. A web backup's
+     * [questions] are only the user's own rows (mastered mistakes "grad-…", own imports "imp-…"): upserted, never cleared.
+     */
     val keepsContent: Boolean
         get() = progressOnly || (questions.isEmpty() && vocab.isEmpty() && memoItems.isEmpty() && chapters.isEmpty())
 
@@ -107,6 +110,8 @@ class BackupManager(private val context: Context, private val db: AppDatabase, p
                 c.clearSubjects(); c.clearChapters(); c.clearMemo(); c.clearVocab(); c.clearQuestions()
                 c.upsertSubjects(b.subjects); c.upsertChapters(b.chapters); c.upsertMemo(b.memoItems)
                 c.upsertVocab(b.vocab); c.upsertQuestions(b.questions)
+            } else if (b.questions.isNotEmpty()) {
+                c.upsertQuestions(b.questions.filter { it.id.startsWith("grad-") || it.id.startsWith("imp-") })
             }
             db.tasks().insertAll(b.tasks); db.dayPlans().upsertAll(b.dayPlans); db.tracks().upsertAll(b.tracks)
             db.vocabProgress().upsertAll(b.vocabProgress); db.exams().insertAll(b.exams)

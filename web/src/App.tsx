@@ -12,6 +12,10 @@ import { ExamsScreen } from "./screens/Exams";
 import { NotesScreen } from "./screens/Notes";
 import { ProgressScreen } from "./screens/Progress";
 import { SettingsScreen } from "./screens/Settings";
+import { BankScreen } from "./screens/Bank";
+import { QuizScreen } from "./screens/Quiz";
+import { CustomExamScreen } from "./screens/CustomExam";
+import { MistakesScreen } from "./screens/Mistakes";
 
 const TABS: { route: string; label: string; icon: IconName }[] = [
   { route: "today", label: "Today", icon: "home" },
@@ -98,6 +102,10 @@ function Shell({ email, notice, onNotice }: { email: string; notice: string | nu
     case "notes": screen = <NotesScreen />; break;
     case "progress": screen = <ProgressScreen />; break;
     case "settings": screen = <SettingsScreen email={email} />; break;
+    case "bank": screen = <BankScreen key={route.path.join("/")} exam={route.path[1] ?? "all"} subject={route.path[2]} topic={route.path[3]} />; break;
+    case "quiz": screen = <QuizScreen key={route.path.join("/") + "?" + route.query} mode={route.path[1] ?? "practice"} query={route.query} />; break;
+    case "custom": screen = <CustomExamScreen />; break;
+    case "mistakes": screen = <MistakesScreen key={route.path.join("/")} subject={route.path[1]} topic={route.path[2]} />; break;
     default: screen = <TodayScreen />;
   }
   return (

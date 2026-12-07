@@ -2,14 +2,19 @@
 // Import replaces ALL web progress with the file's progress (content rows in a phone backup are ignored — the web has
 // its own content). Export writes progress only, marked progressOnly, so the phone keeps its content on restore.
 import { db, metaGet, metaPut } from "./db";
-import type { BackupFile } from "./types";
+import { invalidateBank } from "./bank";
+import type { BackupFile, Question } from "./types";
+
+/** Question rows the user made (mastered mistakes "grad-…", own imports "imp-…"): progress, so they travel too. */
+export const USER_QUESTION = /^(grad|imp)-/;
+export const USER_FILE = "user";
 
 /** Room schema version the progress tables match (AppDatabase.VERSION on the phone). */
 export const DB_VERSION = 3;
 const SAFETY_KEY = "backup.beforeImport";
 
 export async function exportBackup(appVersion: string): Promise<BackupFile> {
-  return db.transaction("r", [db.tasks, db.dayPlans, db.tracks, db.vocabProgress, db.exams, db.mistakes, db.kv, db.entries], async () => ({
+  return db.transaction("r", [db.tasks, db.dayPlans, db.tracks, db.vocabProgress, db.exams, db.mistakes, db.kv, db.entries, db.questions], async () => ({
     schema: "bcs-backup/1",
     exportedAt: new Date().toISOString(),
     appVersion: `web ${appVersion}`,
@@ -23,7 +28,8 @@ export async function exportBackup(appVersion: string): Promise<BackupFile> {
     mistakes: await db.mistakes.toArray(),
     kv: await db.kv.toArray(),
     entries: await db.entries.toArray(),
-    subjects: [], chapters: [], memoItems: [], vocab: [], questions: [],
+    subjects: [], chapters: [], memoItems: [], vocab: [],
+    questions: (await db.questions.where("_file").equals(USER_FILE).toArray()).map(({ _file: _, ...q }) => q),
   }));
 }
 
@@ -54,7 +60,10 @@ export async function importBackup(b: BackupFile, appVersion: string): Promise<v
 }
 
 async function replaceProgress(b: BackupFile): Promise<void> {
-  await db.transaction("rw", [db.tasks, db.dayPlans, db.tracks, db.vocabProgress, db.exams, db.mistakes, db.kv, db.entries], async () => {
+  const userRows = ((b.questions ?? []) as Question[]).filter((q) => USER_QUESTION.test(q?.id ?? ""));
+  await db.transaction("rw", [db.tasks, db.dayPlans, db.tracks, db.vocabProgress, db.exams, db.mistakes, db.kv, db.entries, db.questions], async () => {
+    await db.questions.where("_file").equals(USER_FILE).delete();
+    await db.questions.bulkPut(userRows.map((q) => ({ ...q, _file: USER_FILE })));
     await Promise.all([db.tasks.clear(), db.dayPlans.clear(), db.tracks.clear(), db.vocabProgress.clear(), db.exams.clear(),
       db.mistakes.clear(), db.kv.clear(), db.entries.clear()]);
     await db.tasks.bulkPut(b.tasks ?? []);
@@ -66,6 +75,7 @@ async function replaceProgress(b: BackupFile): Promise<void> {
     await db.kv.bulkPut(b.kv ?? []);
     await db.entries.bulkPut(b.entries ?? []);
   });
+  invalidateBank(); // corrections and grad-/imp- rows may have changed
 }
 
 export async function canUndoImport(): Promise<boolean> {

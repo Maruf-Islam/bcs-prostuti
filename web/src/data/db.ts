@@ -10,7 +10,8 @@ import type {
 export interface Meta { key: string; value: string }
 
 export class BcsDb extends Dexie {
-  questions!: EntityTable<Question, "id">;
+  /** _file = the content file a row came from, or "user" (grad-/imp- rows, backed up as progress). */
+  questions!: EntityTable<Question & { _file?: string }, "id">;
   vocab!: EntityTable<VocabWord, "id">;
   memo!: EntityTable<MemoItem, "id">;
   chapters!: EntityTable<Chapter, "id">;

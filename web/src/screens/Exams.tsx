@@ -1,9 +1,93 @@
+import { useEffect, useState } from "react";
 import { useLiveQuery } from "dexie-react-hooks";
 import { db } from "../data/db";
-import { Coming } from "./Placeholder";
+import { ALL, FIX, counts, entries, examLabel, useBankVersion } from "../data/bank";
+import { isDue } from "../core/srs";
+import { date } from "../core/bn";
+import { fromEpochDay, epochDay } from "../core/day";
+import { fmtNet, modeLabel } from "../core/quiz";
+import { Card, ScreenHeader } from "../ui/components";
+import { go } from "../ui/router";
+import type { ExamAttempt } from "../data/types";
+
+const BANKS = [ALL, "bcs", "petrobangla", "bcic", FIX];
 
 export function ExamsScreen() {
-  const n = useLiveQuery(() => db.questions.count(), [], 0);
-  return <Coming title="Exams" sub={`Question bank: ${n} questions downloaded`} stage={1}
-    what="Question bank (exam → subject → topic, search, tap-to-answer), practice, custom exam, then Mistakes in stage 2." />;
+  const v = useBankVersion();
+  const [banks, setBanks] = useState<Record<string, number> | null>(null);
+  useEffect(() => { entries().then((es) => setBanks(counts(es, BANKS))); }, [v]);
+  const mistakes = useLiveQuery(async () => {
+    const all = await db.mistakes.toArray();
+    const now = Date.now();
+    return { n: all.length, due: all.filter((m) => m.options.length >= 2 && isDue(m, now)).length };
+  }, [], { n: 0, due: 0 });
+  const attempts = useLiveQuery(() => db.exams.orderBy("id").toArray(), [], [] as ExamAttempt[]);
+  const finished = attempts.filter((a) => a.finishedAt != null);
+
+  return (
+    <>
+      <ScreenHeader title="Exams" sub="Question bank, mistakes, custom and weekly exams" />
+      <Card>
+        <div className="row">
+          <div className="grow">
+            <h2>Mistakes</h2>
+            <div className="small" style={{ color: mistakes.due > 0 ? "var(--error)" : "var(--ink2)" }}>
+              {mistakes.n === 0 ? "Wrong answers are collected here for review" : `${mistakes.n} questions · ${mistakes.due} due today`}
+            </div>
+          </div>
+          <button className={`btn ${mistakes.due > 0 ? "" : "outline"}`} onClick={() => go(["mistakes"])}>{mistakes.due > 0 ? "Review" : "Open"}</button>
+        </div>
+      </Card>
+      <Card>
+        <div className="row">
+          <div className="grow">
+            <h2>Custom exam</h2>
+            <div className="muted small">Pick the number of questions, subjects and topics</div>
+          </div>
+          <button className="btn" onClick={() => go(["custom"])}>Start</button>
+        </div>
+      </Card>
+      <Card>
+        <h2>Question Bank</h2>
+        <div className="muted small">Exam → subject → topic, with answers and explanations</div>
+        <div className="bank-btns">
+          {BANKS.filter((b) => b !== FIX || (banks?.[FIX] ?? 0) > 0).map((b) => (
+            <button key={b} className="btn tonal" onClick={() => go(["bank", b])}>
+              {examLabel(b)}<small>{banks ? banks[b] : "…"}</small>
+            </button>
+          ))}
+        </div>
+      </Card>
+      {finished.length > 1 && (
+        <Card>
+          <h3 style={{ color: "var(--primary)" }}>Score trend</h3>
+          <Trend points={finished.slice(-20).map((a) => (a.total ? Math.max(0, (a.score / a.total) * 100) : 0))} />
+        </Card>
+      )}
+      {finished.length > 0 && (
+        <>
+          <h3 style={{ padding: "16px 24px 4px", margin: 0, fontSize: 20 }}>Past exams</h3>
+          {finished.slice().reverse().slice(0, 30).map((a) => (
+            <div key={a.id} style={{ padding: "6px 24px" }}>
+              <div style={{ fontWeight: 600 }}>{modeLabel(a.kind)} · {date(fromEpochDay(epochDay(a.startedAt)))}</div>
+              <div className="muted small">{fmtNet(a.score)}/{a.total} · right {a.correct} · wrong {a.wrong} · skipped {a.skipped}</div>
+            </div>
+          ))}
+        </>
+      )}
+    </>
+  );
+}
+
+/** Score % of the last attempts as a small line chart. */
+function Trend({ points }: { points: number[] }) {
+  const w = 300, h = 90, step = points.length > 1 ? w / (points.length - 1) : w;
+  const y = (p: number) => h - 6 - (p / 100) * (h - 12);
+  return (
+    <svg viewBox={`0 0 ${w} ${h}`} style={{ width: "100%", height: 110, marginTop: 6 }} role="img" aria-label="Score trend">
+      {[0, 50, 100].map((g) => <line key={g} x1={0} x2={w} y1={y(g)} y2={y(g)} stroke="var(--outline2)" strokeWidth={0.6} />)}
+      <polyline fill="none" stroke="var(--primary)" strokeWidth={2} points={points.map((p, i) => `${i * step},${y(p)}`).join(" ")} />
+      {points.map((p, i) => <circle key={i} cx={i * step} cy={y(p)} r={2.6} fill="var(--primary)" />)}
+    </svg>
+  );
 }

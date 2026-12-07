@@ -48,3 +48,9 @@ export const dateShort = (d: LocalDate) => `${MONTHS[d.month - 1]} ${d.day}`;
 /** "Sunday · Dec 6, 2026" */
 export const dateWithDay = (d: LocalDate) => `${weekday(d.dow)} · ${date(d)}`;
 export const monthYear = (d: LocalDate) => `${MONTHS_FULL[d.month - 1]} ${d.year}`;
+
+const BN_DIGITS = "০১২৩৪৫৬৭৮৯";
+/** Stored text keeps Bangla digits like the phone's DB ("Question bank · Dec ৭, ২০২৬"); screens show it via [show]. */
+export function bnDigits(s: string): string {
+  return s.replace(/[0-9]/g, (d) => BN_DIGITS[Number(d)]);
+}

@@ -11,7 +11,8 @@ const phone: BackupFile = {
   dayPlans: [], tracks: [{ trackKey: "w:vocab", cursor: 10, lastAssignedDay: 20793, cycle: 0 }], vocabProgress: [], exams: [],
   mistakes: [], kv: [{ key: "settings.overrides", value: "{\"routineId\":\"weekly-stack\"}" }],
   entries: [{ id: 7, kind: "prep", term: "Abide by", answer: "মেনে চলা", note: "", day: 20793, weekStart: 20792, createdAt: 1 }],
-  questions: [{ id: "x" }], vocab: [{ id: "y" }],
+  questions: [{ id: "x" }, { id: "grad-abc", subject: "s", topic: "t", question: "q?", options: ["a", "b"], answer: "a",
+    explanation: "", source: "", answerSource: "", confidence: "high" }], vocab: [{ id: "y" }],
 };
 
 describe("backup transfer", () => {
@@ -20,10 +21,11 @@ describe("backup transfer", () => {
   it("imports a phone backup's progress and exports it back progress-only, ids kept", async () => {
     await importBackup(parseBackup(JSON.stringify(phone)), "test");
     expect(await db.tasks.get(41)).toBeTruthy();
-    expect(await db.questions.count()).toBe(0); // content rows of the phone backup are ignored
+    // content rows of the phone backup are ignored, the user's own rows (grad-/imp-) come along
+    expect((await db.questions.toArray()).map((q) => q.id)).toEqual(["grad-abc"]);
     const out = await exportBackup("test");
     expect(out.progressOnly).toBe(true);
-    expect(out.questions).toEqual([]);
+    expect((out.questions as { id: string; _file?: string }[]).map((q) => [q.id, q._file])).toEqual([["grad-abc", undefined]]);
     expect(out.tasks.map((t) => t.id)).toEqual([41]);
     expect(out.entries[0].term).toBe("Abide by");
     expect(out.kv).toEqual(phone.kv);

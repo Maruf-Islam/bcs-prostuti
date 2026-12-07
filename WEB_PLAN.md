@@ -53,4 +53,4 @@ Decisions (Maruf, 2026-12-07):
 5. Public repo `Maruf-Islam/bcs-prostuti-web` + Pages: created by `scripts/web/publish_web.sh` (done 2026-12-07).
 
 ## Status
-- [x] 0 foundations (live: https://maruf-islam.github.io/bcs-prostuti-web/) · [ ] 1 question bank · [ ] 2 mistakes · [ ] 3 today · [ ] 4 notes + quotes · [ ] 5 deploy
+- [x] 0 foundations (live: https://maruf-islam.github.io/bcs-prostuti-web/) · [x] 1 question bank · [x] 2 mistakes (not yet: own-question JSON import, mistake-bank JSON import/export, community MCQs) · [ ] 3 today · [ ] 4 notes + quotes · [ ] 5 deploy

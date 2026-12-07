@@ -341,6 +341,14 @@ Full browser version of the app (decisions in WEB_PLAN.md): Vite + React + TypeS
   via a serve-only Vite plugin, never in `vite build`). `npm test` (Vitest) · `npm run build` (tsc + vite).
 - Ported logic lives in `web/src/core|data|…` with `*.test.ts` mirroring the Kotlin tests; keep both in sync when a rule
   changes (e.g. Srs, Week, MemoQuiz).
+- **Exams on the web** (stages 1–2): `data/bank.ts` = in-memory QuestionIndex (corrections from kv `corrections` applied
+  at read time, exam bodies precomputed, `invalidateBank()` after content sync / correction / graduation / import);
+  `data/exams.ts` = recordTap / finish / graduation (same mistake ids: `idFor(normKey)` — parity checked against a real
+  backup, all 135 mistakes identical). Screens: Exams hub (Mistakes card, Custom exam, Question Bank buttons, score
+  trend, past exams), `#/bank/<exam>/<subject>/<topic>` (search, BCS-number chips, tap-to-answer, Needs-correction fix +
+  edit), `#/quiz/<practice|review|custom>`, `#/custom`, `#/mistakes/<subject>/<topic>`.
+- **User question rows** (`grad-…` mastered mistakes, `imp-…` own imports) are progress: Dexie `_file = "user"`, exported
+  in the web backup's `questions`; the phone's progress-only restore upserts them (never clears content).
 
 ## Settings (`settings/Knobs.kt`)
 Defaults = `config.json → settings`; the user's in-app changes are stored as **overrides** (only changed keys) in

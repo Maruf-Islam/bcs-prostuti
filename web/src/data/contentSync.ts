@@ -1,6 +1,7 @@
 // Downloads the private content files (questions, vocab, idioms, chapters) listed in manifest.json and caches them in
 // IndexedDB. Only files whose sha256 changed are fetched; every download is hash-checked before it replaces anything.
 import { db, metaGet, metaPut } from "./db";
+import { invalidateBank } from "./bank";
 import { CONTENT_BUCKET, DEV_CONTENT, supabase } from "./supabase";
 import type { Chapter, MemoItem, Question, VocabWord } from "./types";
 
@@ -70,5 +71,6 @@ export async function syncContent(onProgress: (msg: string) => void = () => {}):
     }
   }
   await metaPut("content.updatedAt", manifest.updatedAt);
+  if (todo.length) invalidateBank();
   return { changed: todo.map((f) => f.path), updatedAt: manifest.updatedAt };
 }
