@@ -4,6 +4,8 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+
+## v1.32 — ২০২৬-১২-০৭
 - Interactive notes save their progress more reliably (some buttons stopped halfway because the app did not answer the way NotebookLM notes expect).
 
 ## v1.31 — ২০২৬-১২-০৭
