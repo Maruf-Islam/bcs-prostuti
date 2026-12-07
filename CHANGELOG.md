@@ -4,6 +4,8 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+
+## v1.29 — ২০২৬-১২-০৭
 - The app now remembers which days you opened it, for the streak heatmap on the web version (Progress).
 
 ## v1.28 — ২০২৬-১২-০৭
