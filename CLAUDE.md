@@ -43,6 +43,7 @@ The original full spec is `BCS_Prostuti_App_Prompt.md` (phases 1–9). Decisions
 | `scripts/bump_version.py` | used by update.sh (versionCode+1, versionName X.Y+1, CHANGELOG section) |
 | `python3 scripts/vocab/wordsmart_hub.py NOTE/word_smart_bangla_vocabulary_hub.html` | Word Smart I hub HTML (`const DATA = [...]`) → `content/vocab/wordsmart.json` (833 words, hub order, `"replace": true`) |
 | `scripts/community/supabase.sql` | one-time setup of the community library (paste into the Supabase SQL editor; see "Community library") |
+| `scripts/web/build_content.sh [--no-upload] [--dry-run]` | web version content: export with the app's parser → upload changed files to the private Supabase bucket (see "Web version") |
 | `scripts/publish_public.sh [--all-content] [--no-apk]` | public updates repo clone (`../bcs-prostuti-updates`, env `UPDATES_DIR`): manifest with **config.json only** by default (user decision 2026-12-07: no book-derived content in public; `--all-content` mirrors everything shareable) → GitHub release with `release-apks/bcs-prostuti-vX.Y.apk` → `latest.json` (what AppUpdater reads; no API rate limit) |
 | `.venv-ingest/bin/python scripts/ingest/gemini_extract.py "<pdf>" --first N --last M --out … --pack … --source "…" --book "…"` | scanned PDF pages → Gemini → `bcs-content/1` questions (see "Scanned PDF ingestion" below). `--list-models` = auth check |
 
@@ -314,6 +315,28 @@ Phase 4 adds the 24 hourly MCQs (quiet hours `quietStart`–`quietEnd`, already 
   a question already in the bank only gets its exam added to `source`); downloaded ids are marked sent.
 - When: right after adding (Exams → Import questions also shares), on opening Notes / Quotes, Settings → "Sync Content Now", `SyncWorker` (daily) and
   `CommunityWorker` (every 6 h, any network, if autoSync). Settings switch "Share notes & quotes I add" = `shareMine`.
+
+## Web version (`web/`, since 2026-12-07 — plan + stage checklist: `WEB_PLAN.md`)
+Full browser version of the app (decisions in WEB_PLAN.md): Vite + React + TypeScript + Dexie (IndexedDB), hash routes
+(`#/exams`, `#/bank/bcs?subject=…`), same Poster/Dark Blue tokens (`web/src/ui/theme.css`), bottom bar like the phone.
+- **Public site, private content**: the built site (GitHub Pages, public) contains only `content/config.json`. Questions,
+  vocab, idioms/memo items and chapters are downloaded after sign-in (Supabase Auth, email + password) from the PRIVATE
+  bucket `web-content`; the storage policy allows emails in `public.web_allowed` (`scripts/web/supabase_web.sql`).
+- **Content export**: `scripts/web/build_content.sh [--no-upload] [--dry-run]` → `WebContentExportTest` (runs only with
+  env `BCS_WEB_OUT`) parses `content/` with the app's own `ContentParser` (same ids/subjects/topics as a phone; merged
+  duplicates removed; no routine, no `mistakes/`) → `build/web-content/{questions-<group>,vocab,memo,chapters}.json` →
+  `scripts/web/upload_content.py` writes `manifest.json` (`bcs-web-content/1`, sha256 per file) and uploads changed
+  files with `SUPABASE_SECRET_KEY` from `.env` (never printed/committed). The site downloads only changed files, checks
+  each sha256, keeps question rows tagged with their file (`_file`).
+- **Progress = the phone's tables** (same names/fields as Room, `web/src/data/types.ts`); moved with the backup file:
+  web Settings → "Import phone backup" (replaces web progress, content rows ignored, one-step undo) / "Export for phone"
+  (`progressOnly: true`, empty content arrays). Phone side: `BackupFile.keepsContent` → restore keeps the content tables
+  and merges kv (`BackupFile.mergeKv`: backup wins, phone-only keys like `notes.index` stay); every restore first writes
+  a safety copy (`writeInternal`). Web settings use the same kv `settings.overrides`. Device-only web state = Dexie `meta`.
+- Dev: `cd web && npm install && npm run dev` → `http://localhost:5173/?dev` (no sign-in; serves `build/web-content`
+  via a serve-only Vite plugin, never in `vite build`). `npm test` (Vitest) · `npm run build` (tsc + vite).
+- Ported logic lives in `web/src/core|data|…` with `*.test.ts` mirroring the Kotlin tests; keep both in sync when a rule
+  changes (e.g. Srs, Week, MemoQuiz).
 
 ## Settings (`settings/Knobs.kt`)
 Defaults = `config.json → settings`; the user's in-app changes are stored as **overrides** (only changed keys) in

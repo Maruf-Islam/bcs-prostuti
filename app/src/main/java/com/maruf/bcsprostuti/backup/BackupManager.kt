@@ -43,7 +43,22 @@ data class BackupFile(
     val memoItems: List<MemoItem> = emptyList(),
     val vocab: List<VocabWord> = emptyList(),
     val questions: List<Question> = emptyList(),
-)
+    /** Written by the web version (WEB_PLAN.md): progress only, no content rows. */
+    val progressOnly: Boolean = false,
+) {
+    /** A backup without content (the web's) must not wipe this phone's questions/vocab/notes on restore. */
+    val keepsContent: Boolean
+        get() = progressOnly || (questions.isEmpty() && vocab.isEmpty() && memoItems.isEmpty() && chapters.isEmpty())
+
+    companion object {
+        /**
+         * kv after restoring a progress-only backup: the backup's keys win, keys only this phone has (notes index, sync
+         * and update state, content stamp …) are kept. A full phone backup still replaces kv entirely.
+         */
+        fun mergeKv(phone: List<KvEntry>, backup: List<KvEntry>): List<KvEntry> =
+            (phone.associateBy { it.key } + backup.associateBy { it.key }).values.toList()
+    }
+}
 
 class BackupManager(private val context: Context, private val db: AppDatabase, private val onRestored: () -> Unit = {}) {
     private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true; prettyPrint = false }
@@ -73,21 +88,29 @@ class BackupManager(private val context: Context, private val db: AppDatabase, p
         return json.encodeToString(BackupFile.serializer(), file)
     }
 
-    /** Replaces everything with the backup's contents. Throws if the file is not a valid backup. */
+    /**
+     * Replaces everything with the backup's contents. Throws if the file is not a valid backup. A web backup
+     * ([BackupFile.keepsContent]) replaces progress only: content tables stay, phone-only kv keys are kept.
+     * The current data is saved first (filesDir/backups, last 10) so a wrong restore can be undone by adb/scripts.
+     */
     suspend fun restore(text: String): BackupFile {
         val b = json.decodeFromString(BackupFile.serializer(), text)
         require(b.schema.startsWith("bcs-backup")) { "Not a backup file" }
+        require(b.dbVersion <= AppDatabase.VERSION) { "This backup is from a newer app version — update the app first" }
+        runCatching { writeInternal() }
         val c = db.content()
         db.withTransaction {
+            val kv = if (b.keepsContent) BackupFile.mergeKv(db.kv().all(), b.kv) else b.kv
             db.tasks().clear(); db.dayPlans().clear(); db.tracks().clear(); db.vocabProgress().clear()
             db.exams().clear(); db.mistakes().clear(); db.kv().clear(); db.entries().clear()
-            c.clearSubjects(); c.clearChapters(); c.clearMemo(); c.clearVocab(); c.clearQuestions()
-
-            c.upsertSubjects(b.subjects); c.upsertChapters(b.chapters); c.upsertMemo(b.memoItems)
-            c.upsertVocab(b.vocab); c.upsertQuestions(b.questions)
+            if (!b.keepsContent) {
+                c.clearSubjects(); c.clearChapters(); c.clearMemo(); c.clearVocab(); c.clearQuestions()
+                c.upsertSubjects(b.subjects); c.upsertChapters(b.chapters); c.upsertMemo(b.memoItems)
+                c.upsertVocab(b.vocab); c.upsertQuestions(b.questions)
+            }
             db.tasks().insertAll(b.tasks); db.dayPlans().upsertAll(b.dayPlans); db.tracks().upsertAll(b.tracks)
             db.vocabProgress().upsertAll(b.vocabProgress); db.exams().insertAll(b.exams)
-            db.mistakes().upsertAll(b.mistakes); db.kv().putAll(b.kv); db.entries().upsertAll(b.entries)
+            db.mistakes().upsertAll(b.mistakes); db.kv().putAll(kv); db.entries().upsertAll(b.entries)
         }
         onRestored()
         return b

@@ -4,6 +4,7 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+- Restoring a backup made by the new web version keeps your questions, notes and sync state; every restore first saves a safety copy.
 
 ## v1.26 — ২০২৬-১২-০৭
 - Idioms now use the same card as words: Meaning, বাংলা, Note and Example on separate rows.
