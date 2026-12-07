@@ -3,6 +3,7 @@
 // its own content). Export writes progress only, marked progressOnly, so the phone keeps its content on restore.
 import { db, metaGet, metaPut } from "./db";
 import { invalidateBank } from "./bank";
+import { OPENED, parseDays, unionDays } from "./activity";
 import type { BackupFile, Question } from "./types";
 
 /** Question rows the user made (mastered mistakes "grad-…", own imports "imp-…"): progress, so they travel too. */
@@ -56,7 +57,12 @@ export function summarize(b: BackupFile): BackupSummary {
 export async function importBackup(b: BackupFile, appVersion: string): Promise<void> {
   const before = await exportBackup(appVersion);
   await metaPut(SAFETY_KEY, JSON.stringify(before));
-  await replaceProgress(b);
+  // days the app was opened are merged, never replaced (the heatmap keeps both devices' days)
+  const mine = parseDays(before.kv.find((k) => k.key === OPENED)?.value);
+  const theirs = parseDays(b.kv?.find((k) => k.key === OPENED)?.value);
+  const kv = (b.kv ?? []).filter((k) => k.key !== OPENED);
+  if (mine.length || theirs.length) kv.push({ key: OPENED, value: JSON.stringify(unionDays(mine, theirs)) });
+  await replaceProgress({ ...b, kv });
 }
 
 async function replaceProgress(b: BackupFile): Promise<void> {

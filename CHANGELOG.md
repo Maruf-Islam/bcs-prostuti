@@ -4,6 +4,7 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+- The app now remembers which days you opened it, for the streak heatmap on the web version (Progress).
 
 ## v1.28 — ২০২৬-১২-০৭
 - Restoring a web backup also brings over the questions you mastered on the web.

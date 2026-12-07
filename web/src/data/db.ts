@@ -16,6 +16,8 @@ export class BcsDb extends Dexie {
   memo!: EntityTable<MemoItem, "id">;
   chapters!: EntityTable<Chapter, "id">;
   meta!: EntityTable<Meta, "key">;
+  /** Downloaded HTML of community notes (cache; re-downloadable). */
+  noteHtml!: EntityTable<{ sha: string; html: string }, "sha">;
 
   tasks!: EntityTable<TaskEntity, "id">;
   dayPlans!: EntityTable<DayPlan, "day">;
@@ -44,6 +46,7 @@ export class BcsDb extends Dexie {
       kv: "key",
       entries: "++id, weekStart, kind",
     });
+    this.version(2).stores({ noteHtml: "sha" });
   }
 }
 

@@ -31,4 +31,13 @@ class BackupFileTest {
         val merged = BackupFile.mergeKv(phone, backup).associate { it.key to it.value }
         assertEquals(mapOf("notes.index" to "[1]", "corrections" to "new", "sync.hashes" to "{}", "edits.vocab" to "{}"), merged)
     }
+
+    @Test
+    fun openedDaysAreMergedNotReplaced() {
+        val phone = listOf(KvEntry("activity.opened", "[20790,20792]"))
+        val backup = listOf(KvEntry("activity.opened", "[20791,20792,20794]"))
+        val merged = BackupFile.mergeKv(phone, backup).single { it.key == "activity.opened" }
+        assertEquals("[20790,20791,20792,20794]", merged.value)
+        assertEquals("[20794]", com.maruf.bcsprostuti.core.Activity.union(null, "[20794]"))
+    }
 }

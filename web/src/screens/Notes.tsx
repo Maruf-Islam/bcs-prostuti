@@ -1,6 +1,160 @@
-import { Coming } from "./Placeholder";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { listNotes, noteHtml, noteId, noteLocal, noteState, quotes, resetNote, saveNoteLocal, saveNoteState, withBridge, type NoteRow, type Quote } from "../data/notes";
+import { subjectLabel } from "../data/config";
+import { show } from "../core/bn";
+import { shuffled, rng } from "../core/quiz";
+import { Card, Loading, Message, ScreenHeader, Stamp } from "../ui/components";
+import { back, go } from "../ui/router";
 
+/** Notes tab: Study Notes (the community library's HTML notes) and Quotes. */
 export function NotesScreen() {
-  return <Coming title="Notes" sub="Study notes and quotes for the written exam" stage={4}
-    what="Interactive HTML notes (answers and flipped cards remembered) and the quotes list with revision." />;
+  const [tab, setTab] = useState<"notes" | "quotes">(() => (sessionStorage.getItem("notes.tab") as "quotes") ?? "notes");
+  const pick = (t: "notes" | "quotes") => { setTab(t); sessionStorage.setItem("notes.tab", t); };
+  return (
+    <>
+      <ScreenHeader title="Notes" sub="Study notes and quotes for the written exam" />
+      <div className="seg">
+        <button className={tab === "notes" ? "on" : ""} onClick={() => pick("notes")}>Study Notes</button>
+        <button className={tab === "quotes" ? "on" : ""} onClick={() => pick("quotes")}>Quotes</button>
+      </div>
+      {tab === "notes" ? <NoteList /> : <Quotes />}
+    </>
+  );
+}
+
+function NoteList() {
+  const [list, setList] = useState<NoteRow[] | null>(null);
+  const [err, setErr] = useState<string | null>(null);
+  const [q, setQ] = useState("");
+  const [subject, setSubject] = useState<string | null>(null);
+  useEffect(() => {
+    listNotes(false).then((l) => l.length && setList(l));
+    listNotes(true).then(setList).catch((e) => setErr(String(e.message ?? e)));
+  }, []);
+  const subjects = useMemo(() => [...new Set((list ?? []).map((n) => n.subject))], [list]);
+  if (!list) return err ? <Message text={`Couldn't load notes: ${err}`} kind="err" /> : <Loading />;
+  const s = q.trim().toLowerCase();
+  const shown = list.filter((n) => (!subject || n.subject === subject) && (!s || n.title.toLowerCase().includes(s))).sort((a, b) => a.title.localeCompare(b.title));
+  return (
+    <>
+      <div className="pad"><input className="field" placeholder="Search notes" value={q} onChange={(e) => setQ(e.target.value)} /></div>
+      <div className="chips" style={{ paddingTop: 8 }}>
+        <button className={`chip ${!subject ? "on" : ""}`} onClick={() => setSubject(null)}>All · {list.length}</button>
+        {subjects.map((x) => <button key={x} className={`chip ${subject === x ? "on" : ""}`} onClick={() => setSubject(subject === x ? null : x)}>{subjectLabel(x)}</button>)}
+      </div>
+      {shown.length === 0 && <p className="muted pad">No notes{s ? " match" : " yet"}. Notes you import on the phone (with sharing on) show up here.</p>}
+      {shown.map((n) => (
+        <Card key={n.sha} onClick={() => go(["note", n.sha], { t: n.title })}>
+          <h3>{show(n.title)}</h3>
+          <div className="row wrap" style={{ marginTop: 6 }}>
+            <Stamp>{subjectLabel(n.subject)}</Stamp>
+            <span className="muted small">{Math.max(1, Math.round(n.size / 1024))} KB</span>
+          </div>
+        </Card>
+      ))}
+    </>
+  );
+}
+
+/**
+ * One HTML note in a sandboxed frame (scripts run, but it can't touch this app's data or sign-in). Its saved state
+ * (answers, flipped cards …) goes to kv note.state.<same id as the phone>, so it travels with the backup.
+ */
+export function NoteViewer({ sha, title }: { sha: string; title: string }) {
+  const [doc, setDoc] = useState<string | null>(null);
+  const [err, setErr] = useState<string | null>(null);
+  const [n, setN] = useState(0);
+  const id = useRef<string>("");
+  const token = useRef(Math.random().toString(36).slice(2));
+  const frame = useRef<HTMLIFrameElement>(null);
+  useEffect(() => {
+    (async () => {
+      try {
+        id.current = await noteId(sha);
+        const [html, state, local] = await Promise.all([noteHtml(sha), noteState(id.current), noteLocal(id.current)]);
+        setDoc(withBridge(html, state, local, token.current));
+      } catch (e) { setErr(String((e as Error).message ?? e)); }
+    })();
+  }, [sha, n]);
+  useEffect(() => {
+    const on = (e: MessageEvent) => {
+      if (e.source !== frame.current?.contentWindow || e.data?.bcsNote !== token.current) return;
+      if (e.data.t === "state") saveNoteState(id.current, e.data.v);
+      else if (e.data.t === "local") saveNoteLocal(id.current, e.data.v);
+    };
+    addEventListener("message", on);
+    return () => removeEventListener("message", on);
+  }, []);
+  async function reset() {
+    if (!confirm("Reset this note? Your answers and progress inside it are cleared.")) return;
+    await resetNote(id.current); setDoc(null); setN(n + 1);
+  }
+  return (
+    <div style={{ display: "flex", flexDirection: "column", height: "calc(100dvh - 24px)" }}>
+      <ScreenHeader title={show(title || "Note")} onBack={back} trailing={<button className="btn text" onClick={reset}>Reset</button>} />
+      {err ? <Message text={err} kind="err" /> : !doc ? <Loading /> : (
+        <iframe ref={frame} title={title} srcDoc={doc} sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox allow-forms allow-modals"
+          style={{ flex: 1, width: "100%", border: 0, borderTop: "1.5px solid var(--ink)", background: "#fff" }} />
+      )}
+    </div>
+  );
+}
+
+/** The quote without its own surrounding quotation marks (the card adds them). */
+const bare = (t: string) => show(t.trim().replace(/^["'“”‘’«»]+|["'“”‘’«»]+$/g, ""));
+
+function Quotes() {
+  const [list, setList] = useState<Quote[] | null>(null);
+  const [q, setQ] = useState("");
+  const [revise, setRevise] = useState(false);
+  useEffect(() => { quotes().then(setList); }, []);
+  if (!list) return <Loading />;
+  const s = q.trim().toLowerCase();
+  const shown = list.filter((x) => !s || [x.text, x.meaning, x.author, x.topic].some((f) => f?.toLowerCase().includes(s)));
+  if (revise && shown.length) return <Revise list={shown} onDone={() => setRevise(false)} />;
+  return (
+    <>
+      <div className="pad row">
+        <input className="field grow" placeholder="Search quotes" value={q} onChange={(e) => setQ(e.target.value)} />
+        <button className="btn" disabled={!shown.length} onClick={() => setRevise(true)}>Revise</button>
+      </div>
+      <div className="muted small pad" style={{ marginTop: 6 }}>{shown.length} quotes · yours from the phone backup + the shared library</div>
+      {shown.map((x) => (
+        <Card key={x.id}>
+          <div style={{ fontSize: 17, fontStyle: "italic" }}>“{bare(x.text)}”</div>
+          {x.author && <div style={{ textAlign: "right", fontWeight: 600 }}>— {show(x.author)}</div>}
+          {x.meaning && <div className="muted" style={{ marginTop: 4 }}>{show(x.meaning)}</div>}
+          {x.topic && <div className="small" style={{ marginTop: 6, color: "var(--secondary)", fontWeight: 600 }}>{show(x.topic)}</div>}
+        </Card>
+      ))}
+    </>
+  );
+}
+
+/** Quote flashcards: see the quote, recall the meaning/author, tap to check. */
+function Revise({ list, onDone }: { list: Quote[]; onDone: () => void }) {
+  const [order] = useState(() => shuffled(list, rng(Date.now())));
+  const [i, setI] = useState(0);
+  const [open, setOpen] = useState(false);
+  const x = order[i];
+  return (
+    <div className="pad">
+      <div className="muted small">{i + 1} / {order.length}</div>
+      <Card onClick={() => setOpen(true)} style={{ margin: "8px 3px 12px 0", minHeight: 180 }}>
+        <div style={{ fontSize: 19, fontStyle: "italic" }}>“{bare(x.text)}”</div>
+        {open ? (
+          <>
+            {x.author && <div style={{ textAlign: "right", fontWeight: 600 }}>— {show(x.author)}</div>}
+            {x.meaning && <div style={{ marginTop: 6 }}>{show(x.meaning)}</div>}
+            {x.topic && <div className="muted small" style={{ marginTop: 6 }}>{show(x.topic)}</div>}
+          </>
+        ) : <div className="muted small" style={{ marginTop: 12 }}>Who said it, and what does it mean? Tap to check.</div>}
+      </Card>
+      <div className="row">
+        <button className="btn outline" onClick={onDone}>Done</button>
+        <span className="grow" />
+        <button className="btn" onClick={() => { if (i + 1 >= order.length) onDone(); else { setI(i + 1); setOpen(false); } }}>{i + 1 >= order.length ? "Finish" : "Next"}</button>
+      </div>
+    </div>
+  );
 }

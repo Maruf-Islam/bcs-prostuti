@@ -19,6 +19,7 @@ export function modeLabel(mode: string): string {
     case "custom": return "Custom exam";
     case "memorize": return "Weekly memorizing exam";
     case "review": return "Mistake review";
+    case "memo": return "Vocabulary MCQ";
     default: return "Practice";
   }
 }

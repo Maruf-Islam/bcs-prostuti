@@ -7,9 +7,10 @@ import { Icon, type IconName } from "./ui/icons";
 import { Card, Loading, Message } from "./ui/components";
 import { go, useRoute } from "./ui/router";
 import { NotAllowed, SignIn } from "./screens/SignIn";
-import { TodayScreen } from "./screens/Today";
+import { VocabScreen } from "./screens/Vocab";
+import { recordOpen } from "./data/activity";
 import { ExamsScreen } from "./screens/Exams";
-import { NotesScreen } from "./screens/Notes";
+import { NoteViewer, NotesScreen } from "./screens/Notes";
 import { ProgressScreen } from "./screens/Progress";
 import { SettingsScreen } from "./screens/Settings";
 import { BankScreen } from "./screens/Bank";
@@ -18,7 +19,7 @@ import { CustomExamScreen } from "./screens/CustomExam";
 import { MistakesScreen } from "./screens/Mistakes";
 
 const TABS: { route: string; label: string; icon: IconName }[] = [
-  { route: "today", label: "Today", icon: "home" },
+  { route: "vocab", label: "Vocab", icon: "book" },
   { route: "exams", label: "Exams", icon: "edit" },
   { route: "notes", label: "Notes", icon: "list" },
   { route: "progress", label: "Progress", icon: "date" },
@@ -94,7 +95,14 @@ function ContentGate({ email }: { email: string }) {
 
 function Shell({ email, notice, onNotice }: { email: string; notice: string | null; onNotice: () => void }) {
   const route = useRoute();
-  const top = route.path[0] ?? "today";
+  const top = route.path[0] ?? "vocab";
+  // the heatmap: every day the app is opened (also when it stays open past midnight) turns green
+  useEffect(() => {
+    recordOpen();
+    const on = () => { if (document.visibilityState === "visible") recordOpen(); };
+    document.addEventListener("visibilitychange", on);
+    return () => document.removeEventListener("visibilitychange", on);
+  }, []);
   const tab = TABS.some((t) => t.route === top) ? top : null;
   let screen;
   switch (top) {
@@ -105,13 +113,14 @@ function Shell({ email, notice, onNotice }: { email: string; notice: string | nu
     case "bank": screen = <BankScreen key={route.path.join("/")} exam={route.path[1] ?? "all"} subject={route.path[2]} topic={route.path[3]} />; break;
     case "quiz": screen = <QuizScreen key={route.path.join("/") + "?" + route.query} mode={route.path[1] ?? "practice"} query={route.query} />; break;
     case "custom": screen = <CustomExamScreen />; break;
+    case "note": screen = <NoteViewer key={route.path[1]} sha={route.path[1] ?? ""} title={route.query.get("t") ?? ""} />; break;
     case "mistakes": screen = <MistakesScreen key={route.path.join("/")} subject={route.path[1]} topic={route.path[2]} />; break;
-    default: screen = <TodayScreen />;
+    default: screen = <VocabScreen />;
   }
   return (
     <div className="app">
       <Message text={notice} kind="ok" onClose={onNotice} />
-      <main className="screen">{screen}</main>
+      <main className={`screen ${tab ? "" : "notab"}`}>{screen}</main>
       {tab && (
         <div className="bottom-bar">
           <nav>

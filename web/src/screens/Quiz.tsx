@@ -10,6 +10,8 @@ import { show } from "../core/bn";
 import { Card, Loading, ScreenHeader } from "../ui/components";
 import { Marked } from "../ui/Mcq";
 import { back } from "../ui/router";
+import { entries as typedEntries, GROUP, idioms, idiomEntry, typedEntry, wordEntry, words } from "../data/vocab";
+import { buildMemoQuiz, short } from "../core/memo";
 
 /** What "Custom exam" picked: exam source, size, subject → topics (empty = all). Kept for the quiz route. */
 export interface CustomSpec { exam: string; count: number; subjects: Record<string, string[]> }
@@ -18,6 +20,7 @@ export const saveCustomSpec = (s: CustomSpec) => sessionStorage.setItem(CUSTOM_K
 
 async function build(mode: string, q: URLSearchParams): Promise<QuizQuestion[]> {
   const rnd = rng(Date.now());
+  if (mode === "memo") return buildMemo(q, rnd);
   if (mode === "review") {
     const k = await knobs();
     const now = Date.now();
@@ -40,6 +43,21 @@ async function build(mode: string, q: URLSearchParams): Promise<QuizQuestion[]> 
   const exam = q.get("exam") ?? ALL, subject = q.get("subject"), topic = q.get("topic");
   const pool = es.filter((e) => matches(e, exam) && (!subject || e.q.subject === subject) && (!topic || topic === ALL_TOPICS || e.q.topic === topic));
   return practice(pool.map((e) => e.q), 30, rnd);
+}
+
+/** Vocab tab MCQs: one per word / idiom / entry of the chosen group (a real exam question when one matches). */
+async function buildMemo(q: URLSearchParams, rnd: () => number): Promise<QuizQuestion[]> {
+  const src = q.get("src");
+  const [w, i, e] = await Promise.all([words(), idioms(), typedEntries()]);
+  const pools: Record<string, string[]> = { vocab: w.map((x) => short(x.meaningBn)), idiom: i.map((x) => x.answer) };
+  e.forEach((x) => (pools[x.kind] ??= []).push(x.answer));
+  const g = Number(q.get("g") ?? 0);
+  let items;
+  if (src === "words") items = w.slice(g * GROUP, g * GROUP + GROUP).map(wordEntry);
+  else if (src === "idioms") items = i.slice(g * GROUP, g * GROUP + GROUP).map(idiomEntry);
+  else items = e.filter((x) => !q.get("kind") || x.kind === q.get("kind")).map(typedEntry);
+  const bank = (await entries()).filter((x) => x.q.confidence === "high").map((x) => x.q);
+  return shuffled(buildMemoQuiz(items, bank, pools, rnd), rnd);
 }
 
 export function QuizScreen({ mode, query }: { mode: string; query: URLSearchParams }) {

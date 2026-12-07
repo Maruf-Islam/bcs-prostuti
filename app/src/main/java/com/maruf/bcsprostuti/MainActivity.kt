@@ -42,7 +42,11 @@ class MainActivity : ComponentActivity() {
     override fun onResume() {
         super.onResume()
         val container = (application as BcsApp).container
-        lifecycleScope.launch(Dispatchers.IO) { container.routineTick() }
+        lifecycleScope.launch(Dispatchers.IO) {
+            container.routineTick()
+            // the web version's heatmap: every day the app is opened counts as active
+            runCatching { com.maruf.bcsprostuti.core.Activity.recordOpen(container.db.kv(), container.plan.today()) }
+        }
     }
 
     companion object {

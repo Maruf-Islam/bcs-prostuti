@@ -349,6 +349,17 @@ Full browser version of the app (decisions in WEB_PLAN.md): Vite + React + TypeS
   edit), `#/quiz/<practice|review|custom>`, `#/custom`, `#/mistakes/<subject>/<topic>`.
 - **User question rows** (`grad-…` mastered mistakes, `imp-…` own imports) are progress: Dexie `_file = "user"`, exported
   in the web backup's `questions`; the phone's progress-only restore upserts them (never clears content).
+- **Web scope** (user decision 2026-12-07): reading + practice, no daily tasks. Bottom bar Vocab · Exams · Notes ·
+  Progress · Settings (opens on Vocab). Vocab (`data/vocab.ts`, `core/memo.ts` = port of VocabText/IdiomText/EntryKind/
+  MemoQuiz): Word Smart words, idioms, typed entries as cards with kv `edits.vocab`/`edits.memo` applied, 20 per group,
+  `#/quiz/memo?src=words|idioms|entries&g=N|kind=K`. Notes (`data/notes.ts`): community `notes`/`quotes` tables (read with
+  the signed-in session), HTML cached in Dexie `noteHtml`, shown in a sandboxed iframe (`allow-scripts`, no same-origin)
+  with a postMessage bridge = `notebookAppApi` + in-memory localStorage; state in kv `note.state.<phone note id>`
+  (`notes.index` shareKey → id, else `c-<sha12>`). Quotes = kv `quotes` + library ones not in it.
+- **Activity / heatmap**: kv `activity.opened` = sorted JSON list of epoch days the app was opened; phone appends in
+  `MainActivity.onResume` (`core/Activity.kt`), web on start/visibility. Restores and web imports **union** the lists
+  (`BackupFile.mergeKv`, web `importBackup`). Web Progress = GitHub heatmap (Sat–Fri rows, 53 weeks; count = opened 1 +
+  tasks done + exams ×2 + entries + mistake reviews), current streak (today or yesterday back), longest, totals.
 
 ## Settings (`settings/Knobs.kt`)
 Defaults = `config.json → settings`; the user's in-app changes are stored as **overrides** (only changed keys) in

@@ -33,17 +33,20 @@ Decisions (Maruf, 2026-12-07):
   content tables (today a restore clears them). Plus an automatic safety backup before any restore.
 
 ## Stages
+Scope change (Maruf, 2026-12-07): the web is for **reading and practice** — all vocab, idioms, notes, MCQs — plus a
+GitHub-style progress heatmap. **No daily routine/tasks on the web** (they stay on the phone).
 0. **Foundations** — `web/` scaffold, theme, bottom bar, Supabase SQL + content upload script, sign-in screen,
    content download/cache, Dexie DB, backup import/export (+ the Android restore change).
-1. **Question bank** — exam → subject → topic, search, McqCard (tap = right/wrong + explanation), practice quiz,
-   custom exam, "Needs correction" view + local corrections.
+1. **Question bank** — exam → subject → topic, search, McqCard, practice quiz, custom exam, Needs-correction fixes.
 2. **Mistakes** — wrong taps/answers → mistake table, due-today review quiz, SRS + graduation, subject/topic view.
-3. **Today (weekly stack)** — week strip, backlog lock, tracks + assignment, vocab/idiom cards, stack drawer day pages,
-   typed entries (+ paste), flashcards, Thursday revision hub, Friday memorizing exam, recall prompts (in-app only:
-   browsers can't fire reliable scheduled notifications).
-4. **Notes + quotes** — HTML notes in a sandboxed iframe with the `notebookAppApi` state bridge (kv `note.state.*`),
-   community notes/quotes (read + add), quotes revision.
-5. **Polish + deploy** — PWA install, Progress tab, `publish_web.sh` wired into `update.sh`, CLAUDE.md section.
+3. **Vocab** — bottom bar Vocab · Exams · Notes · Progress · Settings (opens on Vocab): every Word Smart word, every
+   idiom and the user's typed entries as cards (phone edits applied), groups of 20, search, hide meanings, MCQ per group.
+4. **Notes + quotes** — community HTML notes in a sandboxed frame (state = kv `note.state.<phone id>`), quotes
+   (the user's + the library) with revision.
+5. **Progress** — heatmap (green = opened the app on phone or web, or studied), current/longest streak, totals.
+   Phone records opened days in kv `activity.opened`; backups merge them.
+Later, if wanted: own-question JSON import, mistake-bank JSON import/export, community MCQs, adding notes/quotes on the
+web, flashcards, PWA install.
 
 ## Owner setup (once)
 1. Supabase → SQL Editor → run `scripts/web/supabase_web.sql`.
@@ -53,4 +56,5 @@ Decisions (Maruf, 2026-12-07):
 5. Public repo `Maruf-Islam/bcs-prostuti-web` + Pages: created by `scripts/web/publish_web.sh` (done 2026-12-07).
 
 ## Status
-- [x] 0 foundations (live: https://maruf-islam.github.io/bcs-prostuti-web/) · [x] 1 question bank · [x] 2 mistakes (not yet: own-question JSON import, mistake-bank JSON import/export, community MCQs) · [ ] 3 today · [ ] 4 notes + quotes · [ ] 5 deploy
+- [x] 0 foundations (live: https://maruf-islam.github.io/bcs-prostuti-web/) · [x] 1 question bank · [x] 2 mistakes ·
+  [x] 3 vocab · [x] 4 notes + quotes · [x] 5 progress heatmap

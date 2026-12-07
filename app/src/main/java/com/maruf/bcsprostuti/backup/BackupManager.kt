@@ -58,8 +58,13 @@ data class BackupFile(
          * kv after restoring a progress-only backup: the backup's keys win, keys only this phone has (notes index, sync
          * and update state, content stamp …) are kept. A full phone backup still replaces kv entirely.
          */
-        fun mergeKv(phone: List<KvEntry>, backup: List<KvEntry>): List<KvEntry> =
-            (phone.associateBy { it.key } + backup.associateBy { it.key }).values.toList()
+        fun mergeKv(phone: List<KvEntry>, backup: List<KvEntry>): List<KvEntry> {
+            val merged = phone.associateBy { it.key } + backup.associateBy { it.key }
+            // days the app was opened (heatmap): both devices' days are kept
+            val opened = com.maruf.bcsprostuti.core.Activity.KEY
+            val days = com.maruf.bcsprostuti.core.Activity.union(phone.firstOrNull { it.key == opened }?.value, backup.firstOrNull { it.key == opened }?.value)
+            return (merged + if (merged.containsKey(opened)) mapOf(opened to KvEntry(opened, days)) else emptyMap()).values.toList()
+        }
     }
 }
 
@@ -103,7 +108,9 @@ class BackupManager(private val context: Context, private val db: AppDatabase, p
         runCatching { writeInternal() }
         val c = db.content()
         db.withTransaction {
-            val kv = if (b.keepsContent) BackupFile.mergeKv(db.kv().all(), b.kv) else b.kv
+            val phoneKv = db.kv().all()
+            val kv = if (b.keepsContent) BackupFile.mergeKv(phoneKv, b.kv)
+            else BackupFile.mergeKv(phoneKv.filter { it.key == com.maruf.bcsprostuti.core.Activity.KEY }, b.kv) // opened days are never lost
             db.tasks().clear(); db.dayPlans().clear(); db.tracks().clear(); db.vocabProgress().clear()
             db.exams().clear(); db.mistakes().clear(); db.kv().clear(); db.entries().clear()
             if (!b.keepsContent) {
