@@ -124,3 +124,12 @@ bangla-152 (unreadable scan) and bangla-056 (two right options) moved to low.
 ids don't collide: `gemini_extract.py "<petro pdf>" --first 139 --last 172 --out content/questions/petrobangla/pbg_c.json
 --pack petro-c --source map --exam-map scripts/ingest/petro/exam_map.json --book "Eminent পেট্রোবাংলা জব সলিউশন" --id-prefix pbgc
 --split-halves --general-only`. Then BCIC QB (see above), Ovizatri, শীকর.
+
+**RESUME HERE (Petrobangla + BCIC, 2026-12-08 00:05):** Gemini free tier = 20 requests/day per model FAMILY
+(3.7-flash counts as 3.8-flash; 3.5-flash counts as 3.6-flash); resets ~14:00 Bangladesh time. Lite models tested on BCIC
+pp. 1–2 and rejected (garbled Bangla, a wrong answer). Script now has a 5-min request timeout (a run hung 40 min).
+- Petrobangla PDF 139–172: checkpoints 139–160 in `_work/gemini/petro-c` (gemini-3.5-flash) → rerun the same command with
+  `--first 139 --last 172 --out content/questions/petrobangla/pbg_c.json --pack petro-c --id-prefix pbgc --model gemini-3.5-flash`.
+- BCIC QB (67 pp): checkpoint 001_004 in `_work/gemini/bcic-g` → `"Question Bank/BCIC QB www.exambd.net.pdf" --first 1 --last 67
+  --out content/questions/bcic/bcic_g.json --pack bcic-g --source heading --book "Eminent IBA জব সলিউশন (বিসিআইসি)"
+  --id-prefix bcicg --general-only --batch 4 --model gemini-3.8-flash` (16 requests left).
