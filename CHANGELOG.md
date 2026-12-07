@@ -4,6 +4,8 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+
+## v1.28 — ২০২৬-১২-০৭
 - Restoring a web backup also brings over the questions you mastered on the web.
 
 ## v1.27 — ২০২৬-১২-০৭
