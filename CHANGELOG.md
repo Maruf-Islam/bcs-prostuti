@@ -4,6 +4,8 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+
+## v1.30 — ২০২৬-১২-০৭
 - Flashcards for words and idioms now show the card rows on the back (Meaning, বাংলা, Synonyms / Note, Example).
 
 ## v1.29 — ২০২৬-১২-০৭
