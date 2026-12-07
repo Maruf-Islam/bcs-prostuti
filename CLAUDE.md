@@ -137,6 +137,8 @@ highlight and a tap opens the dialog; long-press always does (`MemoItemView(edit
   `VocabText.more` (only what the rows don't show: pronunciation, all Bangla meanings, all synonyms/antonyms, Word Smart
   notes, more examples, অভিধান, source) in a bordered panel under a divider, and the open card gets an ink border.
   `MemoEntry.answer`/`extra` (= `VocabText.short` / `VocabText.extra`) are still what flashcards and MCQs use.
+  **Idioms use the same card** (v1.26, `IdiomText.rows`): answer "বাংলা। (note)" + extra "English · Ex: example" →
+  Meaning / বাংলা / Note (trailing bracket of the answer, or a Bangla-only extra) / Example; nothing to expand.
   `covered = true` hides the meaning (vocab: every row value) behind a bar until tapped ("Hide meanings").
 - **Stack drawer / Revision Hub = day pages** (`DayPager` in WeeklySheets.kt): day tabs "Day 1 · Sat · 5" + HorizontalPager,
   opens on the task's day; "Hide meanings" chip, "Cards · <day>" (flashcards of that page) and "Cards (all)". The hub

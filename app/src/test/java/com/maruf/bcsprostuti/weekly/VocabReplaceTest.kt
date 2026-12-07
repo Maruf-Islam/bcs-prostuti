@@ -90,4 +90,24 @@ class VocabReplaceTest {
         assertEquals(listOf("বাংলা"), VocabText.rows(bare).map { it.label })
         assertTrue(VocabText.more(bare).isEmpty())
     }
+
+    @Test
+    fun idiomCardSplitsMeaningBanglaNoteAndExample() {
+        val r = IdiomText.rows(
+            "খুঁজে পাওয়া কঠিন এমন কিছু। (Needle – সুঁই, Haystack – খড়ের গাদা)",
+            "Extremely difficult to find out · Ex: Finding a perfect life partner is like looking for a needle in a haystack.",
+        )
+        assertEquals(listOf("Meaning", "বাংলা", "Note", "Example"), r.map { it.label })
+        assertEquals("Extremely difficult to find out", r[0].text)
+        assertEquals("খুঁজে পাওয়া কঠিন এমন কিছু।", r[1].text)
+        assertEquals("Needle – সুঁই, Haystack – খড়ের গাদা", r[2].text)
+        assertEquals("Finding a perfect life partner is like looking for a needle in a haystack.", r[3].text)
+        // no example, no note
+        assertEquals(listOf("Meaning", "বাংলা"), IdiomText.rows("কন্টকময় জীবন।", "A life full of hardships").map { it.label })
+        // a Bangla-only extra is a note, not an English meaning
+        val z = IdiomText.rows("সর্বনিম্ন বা সবচেয়ে কম তাপমাত্রা।", "-273.15 °C বা -459.67 °F (শূন্য দিলে কিন্তু ভুল হবে)")
+        assertEquals(listOf("বাংলা", "Note"), z.map { it.label })
+        // a bracket that is the whole answer stays the meaning
+        assertEquals("(আনাড়ী)", IdiomText.rows("(আনাড়ী)", "").single().text)
+    }
 }

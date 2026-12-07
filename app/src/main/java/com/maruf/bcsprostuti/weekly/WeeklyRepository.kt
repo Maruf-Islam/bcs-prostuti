@@ -178,7 +178,10 @@ class WeeklyRepository(
 
     private suspend fun idiomItems(idList: List<String>, day: Long, taskId: Long): List<MemoEntry> {
         val items = db.content().memoItems(idList).associateBy { it.id }
-        return idList.mapNotNull { items[it] }.map { MemoEntry("idiom", it.item, it.answer, it.extra.orEmpty(), day, "memo:${it.id}@$taskId") }
+        // same card as a word: Meaning / বাংলা / Note / Example rows (IdiomText)
+        return idList.mapNotNull { items[it] }.map {
+            MemoEntry("idiom", it.item, it.answer, it.extra.orEmpty(), day, "memo:${it.id}@$taskId", rows = IdiomText.rows(it.answer, it.extra.orEmpty()))
+        }
     }
 
     private fun entryItem(e: EntryItem) = MemoEntry(e.kind, e.term, e.answer, e.note, e.day, "entry:${e.id}")

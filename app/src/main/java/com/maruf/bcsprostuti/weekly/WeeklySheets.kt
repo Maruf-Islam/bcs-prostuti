@@ -149,8 +149,8 @@ fun MemoItemView(m: MemoEntry, modifier: Modifier = Modifier, editing: Boolean =
 }
 
 /**
- * A Word Smart word as a small card: the word (+ part of speech), then one labelled row each for Meaning, বাংলা,
- * Synonyms, Antonyms and Example. A tap opens the rest (pronunciation, all meanings, notes, more examples …) in a
+ * A Word Smart word or an idiom as a small card: the term (+ part of speech), then one labelled row each for Meaning,
+ * বাংলা, Synonyms, Antonyms / Note, Example. A tap opens the rest (pronunciation, all meanings, notes, more examples …) in a
  * bordered panel under a divider, and the whole open card gets an ink border so it stands apart from the next word.
  */
 @OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
@@ -219,6 +219,7 @@ private fun VocabRow(label: String, value: String, hidden: Boolean) {
             "বাংলা" -> cs.primary
             "Synonyms" -> BcsTheme.colors.success
             "Antonyms" -> cs.error
+            "Note" -> cs.onSurfaceVariant
             else -> cs.onSurface
         }
         if (hidden) Text(

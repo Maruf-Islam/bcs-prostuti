@@ -88,6 +88,31 @@ object VocabText {
 }
 
 /**
+ * An idiom as card rows (pure). Stored as answer = "বাংলা অর্থ। (note)" and extra = "English meaning · Ex: example";
+ * becomes Meaning / বাংলা / Note / Example rows. A Bangla-only extra (no "Ex:") is a note, not an English meaning.
+ */
+object IdiomText {
+    private val TRAILING_NOTE = Regex("""^(.*?)\s*\(([^()]*)\)\s*$""")
+    private val BANGLA = Regex("[\u0980-\u09FF]")
+
+    fun rows(answer: String, extra: String): List<Detail> {
+        val m = TRAILING_NOTE.find(answer.trim())?.takeIf { it.groupValues[1].isNotBlank() }
+        val bn = m?.groupValues?.get(1) ?: answer.trim()
+        val note = m?.groupValues?.get(2)?.trim().orEmpty()
+        val ex = extra.indexOf("Ex:")
+        val head = (if (ex >= 0) extra.substring(0, ex) else extra).trim().trimEnd('·').trim()
+        val example = if (ex >= 0) extra.substring(ex + 3).trim() else ""
+        val headIsNote = head.isNotEmpty() && ex < 0 && BANGLA.containsMatchIn(head)
+        return listOfNotNull(
+            head.takeIf { it.isNotEmpty() && !headIsNote }?.let { Detail("Meaning", it) },
+            bn.takeIf { it.isNotEmpty() }?.let { Detail("বাংলা", it) },
+            listOf(note, if (headIsNote) head else "").filter { it.isNotEmpty() }.joinToString("\n").takeIf { it.isNotEmpty() }?.let { Detail("Note", it) },
+            example.takeIf { it.isNotEmpty() }?.let { Detail("Example", it) },
+        )
+    }
+}
+
+/**
  * MCQs for memorized items (pure). Each item gets exactly one question: a real exam question from the bank that contains
  * the item (BCS / Petrobangla / BCIC … patterns) when there is one in a matching topic, otherwise a generated one whose
  * distractors come from the same kind of items.
