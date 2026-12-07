@@ -50,7 +50,7 @@ Decisions (Maruf, 2026-12-07):
 2. Supabase → Authentication → Providers → Email: on; "Confirm email" off (access is gated by `web_allowed` anyway).
 3. Supabase → Project Settings → API Keys → copy the **secret** key into `.env` as `SUPABASE_SECRET_KEY=…`.
 4. Add allowed emails: Table Editor → `web_allowed` → Insert row.
-5. `gh repo create Maruf-Islam/bcs-prostuti-web --public` + Pages on (done by the script after confirmation).
+5. Public repo `Maruf-Islam/bcs-prostuti-web` + Pages: created by `scripts/web/publish_web.sh` (done 2026-12-07).
 
 ## Status
-- [x] 0 foundations (site not deployed yet: needs owner setup) · [ ] 1 question bank · [ ] 2 mistakes · [ ] 3 today · [ ] 4 notes + quotes · [ ] 5 deploy
+- [x] 0 foundations (live: https://maruf-islam.github.io/bcs-prostuti-web/) · [ ] 1 question bank · [ ] 2 mistakes · [ ] 3 today · [ ] 4 notes + quotes · [ ] 5 deploy

@@ -31,7 +31,7 @@ The original full spec is `BCS_Prostuti_App_Prompt.md` (phases 1–9). Decisions
 | `scripts/build.sh` | validate content + `./gradlew assembleDebug` |
 | `scripts/test.sh` | `validate.py` + `./gradlew testDebugUnitTest` |
 | `scripts/install.sh` | backup from phone → `adb install -r` |
-| `scripts/update.sh` | **the one command**: backup → tests → bump version + CHANGELOG → build → install (USB or saved Wi-Fi) → verify launch → commit + tag `vX.Y` → GitHub push + Release with APK → `publish_public.sh` (friends' phones self-update). Flags: `--major`, `--no-bump`, `--no-push`, `--no-publish` |
+| `scripts/update.sh` | **the one command**: backup → tests → bump version + CHANGELOG → build → install (USB or saved Wi-Fi) → verify launch → commit + tag `vX.Y` → GitHub push + Release with APK → `publish_public.sh` (friends' phones self-update) → `web/publish_web.sh --content` (website + its private content). Flags: `--major`, `--no-bump`, `--no-push`, `--no-publish`, `--no-web` |
 | `scripts/backup.sh` | phone → `backups/backup-<time>-v<ver>.json` (via adb broadcast + `run-as`) |
 | `scripts/restore.sh FILE` | push a backup JSON back into the app (replaces data; asks first) |
 | `scripts/rollback.sh vX.Y` | build an older tag in a worktree and install it (handles DB downgrade via reinstall + restore) |
@@ -44,6 +44,7 @@ The original full spec is `BCS_Prostuti_App_Prompt.md` (phases 1–9). Decisions
 | `python3 scripts/vocab/wordsmart_hub.py NOTE/word_smart_bangla_vocabulary_hub.html` | Word Smart I hub HTML (`const DATA = [...]`) → `content/vocab/wordsmart.json` (833 words, hub order, `"replace": true`) |
 | `scripts/community/supabase.sql` | one-time setup of the community library (paste into the Supabase SQL editor; see "Community library") |
 | `scripts/web/build_content.sh [--no-upload] [--dry-run]` | web version content: export with the app's parser → upload changed files to the private Supabase bucket (see "Web version") |
+| `scripts/web/publish_web.sh [--content] [--no-push]` | web version: test + build `web/` → public repo `Maruf-Islam/bcs-prostuti-web` (GitHub Pages, https://maruf-islam.github.io/bcs-prostuti-web/); `--content` uploads content first. Run by `update.sh` (skip: `--no-web`) |
 | `scripts/publish_public.sh [--all-content] [--no-apk]` | public updates repo clone (`../bcs-prostuti-updates`, env `UPDATES_DIR`): manifest with **config.json only** by default (user decision 2026-12-07: no book-derived content in public; `--all-content` mirrors everything shareable) → GitHub release with `release-apks/bcs-prostuti-vX.Y.apk` → `latest.json` (what AppUpdater reads; no API rate limit) |
 | `.venv-ingest/bin/python scripts/ingest/gemini_extract.py "<pdf>" --first N --last M --out … --pack … --source "…" --book "…"` | scanned PDF pages → Gemini → `bcs-content/1` questions (see "Scanned PDF ingestion" below). `--list-models` = auth check |
 
@@ -333,6 +334,9 @@ Full browser version of the app (decisions in WEB_PLAN.md): Vite + React + TypeS
   (`progressOnly: true`, empty content arrays). Phone side: `BackupFile.keepsContent` → restore keeps the content tables
   and merges kv (`BackupFile.mergeKv`: backup wins, phone-only keys like `notes.index` stay); every restore first writes
   a safety copy (`writeInternal`). Web settings use the same kv `settings.overrides`. Device-only web state = Dexie `meta`.
+- **Live**: https://maruf-islam.github.io/bcs-prostuti-web/ (repo `Maruf-Islam/bcs-prostuti-web`, built files only, Pages
+  from `main` /). Friends: Supabase → Table Editor → `web_allowed` → insert their lower-case email; they sign up on the site.
+  The secret key in `.env` must be on a line `SUPABASE_SECRET_KEY=sb_secret_…`.
 - Dev: `cd web && npm install && npm run dev` → `http://localhost:5173/?dev` (no sign-in; serves `build/web-content`
   via a serve-only Vite plugin, never in `vite build`). `npm test` (Vitest) · `npm run build` (tsc + vite).
 - Ported logic lives in `web/src/core|data|…` with `*.test.ts` mirroring the Kotlin tests; keep both in sync when a rule

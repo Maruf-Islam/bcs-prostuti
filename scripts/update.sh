@@ -7,19 +7,21 @@
 #   scripts/update.sh --no-bump    re-release the current version (first install)
 #   scripts/update.sh --no-push    skip GitHub (private repo release + public app-update publish)
 #   scripts/update.sh --no-publish skip only the public app-update publish (friends' phones won't see this version)
+#   scripts/update.sh --no-web     skip the web version (site + its private content; scripts/web/publish_web.sh --content)
 # Before running: commit your code change, and write one line under "## অপ্রকাশিত" in CHANGELOG.md.
 set -euo pipefail
 source "$(dirname "$0")/env.sh"
 require_jdk
 cd "$ROOT"
 
-BUMP="minor"; PUSH=1; PUBLISH=1
+BUMP="minor"; PUSH=1; PUBLISH=1; WEB=1
 for a in "$@"; do
   case "$a" in
     --major) BUMP="major" ;;
     --no-bump) BUMP="none" ;;
     --no-push) PUSH=0 ;;
     --no-publish) PUBLISH=0 ;;
+    --no-web) WEB=0 ;;
     *) c_err "অজানা অপশন: $a"; exit 1 ;;
   esac
 done
@@ -80,5 +82,9 @@ if [ "$PUSH" = 1 ]; then
   if [ "$PUBLISH" = 1 ]; then
     step "Public app update (friends)"
     "$ROOT/scripts/publish_public.sh" || c_err "publish_public.sh failed — run it again by hand"
+  fi
+  if [ "$WEB" = 1 ] && [ -d "$ROOT/web" ]; then
+    step "Web version (site + private content)"
+    "$ROOT/scripts/web/publish_web.sh" --content || c_err "publish_web.sh failed — run scripts/web/publish_web.sh --content by hand"
   fi
 fi
