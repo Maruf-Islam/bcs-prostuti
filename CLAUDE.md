@@ -269,7 +269,7 @@ Phase 4 adds the 24 hourly MCQs (quiet hours `quietStart`–`quietEnd`, already 
   notes; external http(s) links open the browser; CDN sub-resources load when online. Reset (clears kv state + the origin's
   web storage), Reload, Browser (FileProvider copy in cache/shared).
 - **State bridge**: `NoteHtml.BRIDGE_JS` is injected at the top of `<head>` → `window.notebookAppApi = {getAppState(),
-  setAppState(obj), notifyAppReady()}` backed by `@JavascriptInterface BcsNoteBridge` → kv `note.state.<noteId>` (user data,
+  setAppState(obj), notifyAppReady()}` (all return Promises — notes `await` them and call `setAppState(s).catch(…)`) backed by `@JavascriptInterface BcsNoteBridge` → kv `note.state.<noteId>` (user data,
   in backups). NotebookLM/Gemini interactive notes then remember answers, flipped cards, open sections, language, theme.
 
 ## Updates & sync (v1.20, `sync/`) — free, no server
@@ -357,7 +357,7 @@ Full browser version of the app (decisions in WEB_PLAN.md): Vite + React + TypeS
   MemoQuiz): Word Smart words, idioms, typed entries as cards with kv `edits.vocab`/`edits.memo` applied, 20 per group,
   `#/quiz/memo?src=words|idioms|entries&g=N|kind=K`. Flashcards (`core/flashcards.ts` = FlashcardSession port, `ui/Flashcards.tsx`: back = the card rows; keys Space / 1 / 2 / 3) per group, search result and entry kind. **Learned** (web only, user request): every flashcard rating is saved in kv `vocab.learned` (`{ref: {status, easyDays[], at}}`, `core/learned.ts`): Easy → learned ✓, Easy on 3 different days → mastered ★, Again → learning; travels with the backup (the phone ignores it). Vocab tabs: Words · Idioms · Learned (· Phone entries only when the backup has typed entries); group shows "x/20 learned", "Cards · not learned yet"; `#/quiz/memo?src=learned&st=`; easy days count on the heatmap. Notes (`data/notes.ts`): community `notes`/`quotes` tables (read with
   the signed-in session), HTML cached in Dexie `noteHtml`, shown in a sandboxed iframe (`allow-scripts`, no same-origin)
-  with a postMessage bridge = `notebookAppApi` + in-memory localStorage; state in kv `note.state.<phone note id>`
+  with a postMessage bridge = `notebookAppApi` (Promises) + in-memory localStorage; `#section` links scroll inside the note and other relative links are ignored (a srcdoc frame resolves them against the SITE URL and loaded the whole site — sign-in page — into the note; `main.tsx` also refuses to render the app when framed); state in kv `note.state.<phone note id>`
   (`notes.index` shareKey → id, else `c-<sha12>`). Quotes = kv `quotes` + library ones not in it.
 - **Imports on the web**: Exams → "+ Import questions (JSON)" (`data/importer.ts`, `core/importParse.ts` = ports of
   SimpleQuestions + QuestionSorter + the mistake-export parser): own MCQs → Dexie `_file "user"` rows `imp-<sha1(normKey)>`

@@ -4,6 +4,7 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+- Interactive notes save their progress more reliably (some buttons stopped halfway because the app did not answer the way NotebookLM notes expect).
 
 ## v1.31 — ২০২৬-১২-০৭
 - 722 more Petrobangla / power-sector exam questions (16 exams, 2016–2024), each with an explanation; 26 questions you corrected in the app are now fixed for everyone.

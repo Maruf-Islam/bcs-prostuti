@@ -72,7 +72,9 @@ def client():
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         sys.exit("GEMINI_API_KEY নেই — repo-র .env ফাইলে GEMINI_API_KEY=… লিখুন")
-    return genai.Client(api_key=key)
+    from google.genai import types
+    # 5 minutes per request: an overloaded model sometimes never answers (a run once hung 40+ min on one page)
+    return genai.Client(api_key=key, http_options=types.HttpOptions(timeout=300_000))
 
 
 def list_models():
@@ -245,7 +247,15 @@ def call_gemini(c, a, sys_prompt, images, Extraction):
     for attempt in range(8):
         try:
             resp = c.models.generate_content(model=a.model, contents=[types.Content(role="user", parts=parts)], config=cfg)
-        except errors.APIError as e:
+        except Exception as e:
+            if not isinstance(e, errors.APIError):
+                # network timeout / dropped connection: retry like a 503
+                if attempt == 7 or not any(w in type(e).__name__.lower() + str(e).lower() for w in ("timeout", "timed out", "connect", "remoteprotocol", "readerror")):
+                    raise
+                wait = min(180, a.delay * 2 ** attempt + random.uniform(0, 3))
+                print(f"    {type(e).__name__}: {wait:.0f} সেকেন্ড পরে আবার চেষ্টা ({attempt + 1}/7)", flush=True)
+                time.sleep(wait)
+                continue
             code = getattr(e, "code", None)
             if code == 404:
                 sys.exit(f"মডেল '{a.model}' এই চাবিতে পাওয়া যাচ্ছে না — --list-models দেখে --model দিন")

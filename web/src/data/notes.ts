@@ -71,20 +71,33 @@ export const saveNoteLocal = (id: string, v: Record<string, string>) => metaPut(
 
 /**
  * The note page with the app's bridge at the top of <head>: window.notebookAppApi (getAppState / setAppState /
- * notifyAppReady, like the phone's NoteHtml.BRIDGE_JS) and an in-memory localStorage (a sandboxed frame has none),
+ * notifyAppReady, like the phone's NoteHtml.BRIDGE_JS — all return Promises, NotebookLM's API is async) and an in-memory localStorage (a sandboxed frame has none),
  * both reported to the parent with postMessage. [token] lets the parent ignore other messages.
+ * Links: http(s) → new tab; "#section" → scroll inside the note (a srcdoc frame resolves "#x" against the SITE's
+ * address, so the browser would load the whole site — and its sign-in page — into the frame); other relative links
+ * are ignored (a note has no files next to it).
  */
 export function withBridge(html: string, state: unknown, local: Record<string, string>, token: string): string {
   const j = (v: unknown) => JSON.stringify(v).replace(/</g, "\\u003c");
   const js = `<script>(function(){var T=${j(token)},S=${j(state)},M=${j(local)};
 function P(t,v){try{parent.postMessage({bcsNote:T,t:t,v:v},"*")}catch(e){}}
-window.notebookAppApi={getAppState:function(){return S},setAppState:function(o){S=o===undefined?null:o;P("state",S)},notifyAppReady:function(){}};
+window.notebookAppApi={getAppState:function(){return Promise.resolve(S)},setAppState:function(o){S=o===undefined?null:o;P("state",S);return Promise.resolve()},notifyAppReady:function(){return Promise.resolve()}};
 function mk(save){var m=save?M:{};return{getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null},
 setItem:function(k,v){m[k]=String(v);if(save)P("local",m)},removeItem:function(k){delete m[k];if(save)P("local",m)},
 clear:function(){for(var k in m)delete m[k];if(save)P("local",m)},key:function(i){return Object.keys(m)[i]||null},get length(){return Object.keys(m).length}}}
 try{Object.defineProperty(window,"localStorage",{value:mk(true),configurable:true})}catch(e){}
 try{Object.defineProperty(window,"sessionStorage",{value:mk(false),configurable:true})}catch(e){}
-document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a[href]");if(a&&/^https?:/i.test(a.getAttribute("href")||"")){a.target="_blank";a.rel="noopener"}},true);
+window.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"";
+if(/^https?:/i.test(h)){a.target="_blank";a.rel="noopener";return}
+if(/^(mailto:|tel:|javascript:|blob:|data:)/i.test(h))return;
+e.preventDefault();
+if(h.charAt(0)!=="#")return;
+var id="";try{id=decodeURIComponent(h.slice(1))}catch(x){id=h.slice(1)}
+var el=id?(document.getElementById(id)||document.getElementsByName(id)[0]):null;
+if(el&&el.scrollIntoView)el.scrollIntoView({behavior:"smooth",block:"start"});else if(!id)window.scrollTo({top:0,behavior:"smooth"});
+try{if(id&&location.hash!==h)history.replaceState(null,"",h)}catch(x){}
+try{window.dispatchEvent(new HashChangeEvent("hashchange"))}catch(x){}
+},true);
 })();</script>`;
   const head = /<head[^>]*>/i.exec(html);
   return head ? html.slice(0, head.index + head[0].length) + js + html.slice(head.index + head[0].length) : js + html;

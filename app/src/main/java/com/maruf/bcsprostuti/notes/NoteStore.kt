@@ -68,7 +68,9 @@ object NoteHtml {
         "s-" + path.removePrefix("content/").removePrefix("notes/").substringBeforeLast('.').lowercase().replace(Regex("[^a-z0-9]+"), "-").trim('-')
 
     /** The persistence bridge injected at the very top of `<head>` so it exists before the note's own scripts run. */
-    const val BRIDGE_JS = """<script>(function(){var B=window.BcsNoteBridge;if(!B)return;window.notebookAppApi={getAppState:function(){try{var s=B.getState();return s?JSON.parse(s):null}catch(e){return null}},setAppState:function(o){try{B.setState(JSON.stringify(o===undefined?null:o))}catch(e){}},notifyAppReady:function(){try{B.ready()}catch(e){}}};})();</script>"""
+    // NotebookLM's API is async: notes `await getAppState()` and call `setAppState(s).catch(…)`, so every method
+    // returns a Promise (a bare return made `.catch` throw and cut the note's button handler short).
+    const val BRIDGE_JS = """<script>(function(){var B=window.BcsNoteBridge;if(!B)return;window.notebookAppApi={getAppState:function(){try{var s=B.getState();return Promise.resolve(s?JSON.parse(s):null)}catch(e){return Promise.resolve(null)}},setAppState:function(o){try{B.setState(JSON.stringify(o===undefined?null:o))}catch(e){}return Promise.resolve()},notifyAppReady:function(){try{B.ready()}catch(e){}return Promise.resolve()}};})();</script>"""
 
     fun withBridge(html: String): String {
         val head = Regex("<head[^>]*>", RegexOption.IGNORE_CASE).find(html)
