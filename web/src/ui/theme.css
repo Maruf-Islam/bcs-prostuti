@@ -216,3 +216,5 @@ u.mark { color: var(--secondary); font-weight: 600; text-decoration-thickness: 1
 .fc-term { font-size: 32px; font-weight: 700; line-height: 1.25; }
 .kbd { opacity: .55; font-weight: 400; margin-left: 4px; }
 @media (hover: none) { .kbd { display: none; } }
+.update-bar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: center; gap: 12px;
+  padding: 8px 16px; background: var(--highlight); border-bottom: 1.5px solid var(--ink); font-weight: 600; }

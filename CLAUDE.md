@@ -337,6 +337,9 @@ Full browser version of the app (decisions in WEB_PLAN.md): Vite + React + TypeS
 - **Live**: https://maruf-islam.github.io/bcs-prostuti-web/ (repo `Maruf-Islam/bcs-prostuti-web`, built files only, Pages
   from `main` /). Friends: Supabase → Table Editor → `web_allowed` → insert their lower-case email; they sign up on the site.
   The secret key in `.env` must be on a line `SUPABASE_SECRET_KEY=sb_secret_…`.
+- **Stale cache**: GitHub Pages sends `max-age=600`, so a reload right after a deploy can show the old site. Every build
+  writes `version.json` (`{build, version}`, Vite plugin `versionFile`); `ui/update.ts` fetches it with `no-store` on
+  start (newer → `location.replace(?v=<build>)`) and when the tab is shown again (newer → "Reload" bar, never mid-quiz).
 - Dev: `cd web && npm install && npm run dev` → `http://localhost:5173/?dev` (no sign-in; serves `build/web-content`
   via a serve-only Vite plugin, never in `vite build`). `npm test` (Vitest) · `npm run build` (tsc + vite).
 - Ported logic lives in `web/src/core|data|…` with `*.test.ts` mirroring the Kotlin tests; keep both in sync when a rule

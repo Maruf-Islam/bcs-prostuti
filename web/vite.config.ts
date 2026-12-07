@@ -6,6 +6,16 @@ import { join } from "node:path";
 // App version shown in Settings = the Android app's version (version.properties), so a backup says which build wrote it.
 const props = readFileSync(new URL("../version.properties", import.meta.url), "utf-8");
 const versionName = /versionName\s*=\s*(\S+)/.exec(props)?.[1] ?? "dev";
+/** Unique per build: written to version.json, which the running app polls to notice a newer deploy (ui/update.ts). */
+const buildId = String(Date.now());
+
+function versionFile(): Plugin {
+  return {
+    name: "bcs-version-file",
+    apply: "build",
+    generateBundle() { this.emitFile({ type: "asset", fileName: "version.json", source: JSON.stringify({ build: buildId, version: versionName }) }); },
+  };
+}
 
 /**
  * `npm run dev` only: serve build/web-content (scripts/web/build_content.sh --no-upload) at /__dev-content/ so the app
@@ -32,8 +42,8 @@ function devContent(): Plugin {
 export default defineConfig({
   // GitHub Pages serves the site under /bcs-prostuti-web/ — relative asset paths work there and locally
   base: "./",
-  plugins: [react(), devContent()],
-  define: { __APP_VERSION__: JSON.stringify(versionName) },
+  plugins: [react(), devContent(), versionFile()],
+  define: { __APP_VERSION__: JSON.stringify(versionName), __BUILD_ID__: JSON.stringify(buildId) },
   server: { fs: { allow: [".."] } }, // content/config.json lives outside web/
   test: { environment: "node", include: ["src/**/*.test.ts"] },
 });

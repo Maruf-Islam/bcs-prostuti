@@ -9,6 +9,7 @@ import { go, useRoute } from "./ui/router";
 import { NotAllowed, SignIn } from "./screens/SignIn";
 import { VocabScreen } from "./screens/Vocab";
 import { recordOpen } from "./data/activity";
+import { reloadTo, useNewerBuild } from "./ui/update";
 import { ExamsScreen } from "./screens/Exams";
 import { NoteViewer, NotesScreen } from "./screens/Notes";
 import { ProgressScreen } from "./screens/Progress";
@@ -30,6 +31,7 @@ type Gate = { s: "loading" } | { s: "signedOut" } | { s: "notAllowed"; email: st
 
 export function App() {
   const knobs = useKnobs();
+  const newer = useNewerBuild();
   useEffect(() => {
     const t = knobs.theme;
     if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
@@ -59,7 +61,17 @@ export function App() {
   if (gate.s === "signedOut") return <SignIn />;
   if (gate.s === "notAllowed") return <NotAllowed email={gate.email} />;
   if (gate.s === "error") return <div className="app"><Message text={`Can't reach the server: ${gate.msg}`} kind="err" /></div>;
-  return <ContentGate email={gate.email} />;
+  return (
+    <>
+      {newer && (
+        <div className="update-bar">
+          <span>A newer version of the site is ready.</span>
+          <button className="btn" onClick={() => reloadTo(newer)}>Reload</button>
+        </div>
+      )}
+      <ContentGate email={gate.email} />
+    </>
+  );
 }
 
 /** First start downloads the content; later starts check for new content in the background. */
