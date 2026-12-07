@@ -4,6 +4,7 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+- Vocabulary cards: each word shows Meaning, বাংলা, Synonyms, Antonyms and Example on separate rows; tap a word to open the rest in a framed panel. Bottom bar: new Notes tab (Study Notes + Quotes), Mistakes moved to the top of Exams, slimmer Exams screen. You now get a notification with the GitHub link when a new app version is out.
 
 ## v1.24 — ২০২৬-১২-০৭
 - App updates for everyone: Settings → "Check app update" now finds new versions reliably (no more GitHub limit errors), and the content sync no longer fails.

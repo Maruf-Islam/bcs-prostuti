@@ -51,7 +51,7 @@ class AppContainer(val app: Application) {
     })
     /** Over-the-air shared content + APK updates from the public updates repo (sync/). */
     val sync = com.maruf.bcsprostuti.sync.ContentSync(app, db.kv(), config, importer, notes)
-    val updater = com.maruf.bcsprostuti.sync.AppUpdater(app, db.kv(), config)
+    val updater = com.maruf.bcsprostuti.sync.AppUpdater(app, db.kv(), config, notifier)
     /** Notes and quotes everyone adds (community library, community/). */
     val community = com.maruf.bcsprostuti.community.Community(db.kv(), config, settings, notes, quotes, db.content(), importer)
 

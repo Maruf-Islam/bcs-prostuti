@@ -51,7 +51,9 @@ data class ExamUi(
     val attempts: List<ExamAttempt>,
     /** (exam id, label, question count) for the প্রশ্নব্যাংক buttons. */
     val banks: List<Triple<String, String, Int>> = emptyList(),
-    val quotes: Int = 0,
+    /** Mistake bank: all questions / due for review today (the Mistakes button). */
+    val mistakes: Int = 0,
+    val mistakesDue: Int = 0,
 )
 
 class ExamViewModel(private val c: AppContainer) : ViewModel() {
@@ -83,9 +85,9 @@ class ExamViewModel(private val c: AppContainer) : ViewModel() {
         c.db.content().observeQuestionCounts(),
         c.db.exams().observeFinished(),
         c.settings.knobs,
-        c.quotes.observe(),
+        c.db.mistakes().observeAll(),
         c.questionIndex.version,
-    ) { counts, attempts, k, quotes, _ ->
+    ) { counts, attempts, k, mistakes, _ ->
         val today = LocalDate.ofEpochDay(c.plan.today())
         val examDay = DayOfWeek.of(k.weeklyExamDay)
         ExamUi(
@@ -101,7 +103,11 @@ class ExamViewModel(private val c: AppContainer) : ViewModel() {
                 ids.map { id -> Triple(id, com.maruf.bcsprostuti.bank.ExamFilter.label(id, cfg), n[id] ?: 0) }
                     .filter { it.first != com.maruf.bcsprostuti.bank.ExamFilter.FIX || it.third > 0 }
             },
-            quotes = quotes.size,
+            mistakes = mistakes.size,
+            mistakesDue = run {
+                val now = Instant.ofEpochMilli(c.clock.millis())
+                mistakes.count { it.options.size >= 2 && com.maruf.bcsprostuti.mistakes.Srs.isDue(it, now) }
+            },
         )
     }.flowOn(Dispatchers.IO).stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
 }
@@ -111,14 +117,14 @@ fun ExamScreen(
     vm: ExamViewModel,
     onStartQuiz: (mode: String, taskId: Long, subject: String?) -> Unit,
     onOpenBank: (exam: String) -> Unit = {},
-    onOpenQuotes: () -> Unit = {},
-    onOpenNotes: () -> Unit = {},
+    onOpenMistakes: () -> Unit = {},
     onCustomExam: () -> Unit = {},
 ) {
     val state by vm.ui.collectAsStateWithLifecycle()
     val ui = state ?: return
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 32.dp)) {
-        item { ScreenHeader("Exams", "Question bank, weekly exam and quotes") }
+        item { ScreenHeader("Exams", "Question bank, mistakes, custom and weekly exams") }
+        item { MistakesCard(ui, onOpenMistakes) }
         item {
             StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
@@ -146,29 +152,7 @@ fun ExamScreen(
                         }
                     }
                 }
-            }
-        }
-        item { ImportQuestionsCard(vm) }
-        item {
-            StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    androidx.compose.foundation.layout.Column(Modifier.weight(1f)) {
-                        Text("Study Notes (HTML)", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
-                        Text("Interactive notes — flip-cards, quizzes, timelines; progress is remembered", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    }
-                    Button(onClick = onOpenNotes) { Text("Open") }
-                }
-            }
-        }
-        item {
-            StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    androidx.compose.foundation.layout.Column(Modifier.weight(1f)) {
-                        Text("Quotes", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
-                        Text("Quotes and meanings for the written exam · ${Bn.num(ui.quotes)}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    }
-                    Button(onClick = onOpenQuotes) { Text("Open") }
-                }
+                ImportQuestionsRow(vm)
             }
         }
         item {
@@ -212,36 +196,55 @@ fun ExamScreen(
     }
 }
 
-/** "প্রশ্ন ইমপোর্ট": pick one or more JSON files; shows the accepted format and the result. */
+/** Mistakes (moved here from the bottom bar): one line with the count, what's due today and Open. */
 @Composable
-private fun ImportQuestionsCard(vm: ExamViewModel) {
+private fun MistakesCard(ui: ExamUi, onOpen: () -> Unit) {
+    val cs = MaterialTheme.colorScheme
+    StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            androidx.compose.foundation.layout.Column(Modifier.weight(1f)) {
+                Text("Mistakes", style = MaterialTheme.typography.titleLarge, color = cs.primary)
+                Text(
+                    if (ui.mistakes == 0) "Wrong answers are collected here for review"
+                    else "${Bn.num(ui.mistakes)} questions · ${Bn.num(ui.mistakesDue)} due today",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = if (ui.mistakesDue > 0) cs.error else cs.onSurfaceVariant,
+                )
+            }
+            if (ui.mistakesDue > 0) Button(onClick = onOpen) { Text("Review") }
+            else androidx.compose.material3.OutlinedButton(onClick = onOpen) { Text("Open") }
+        }
+    }
+}
+
+/** "Import questions (JSON)" as one slim line at the foot of the Question Bank card; format + result on demand. */
+@Composable
+private fun ImportQuestionsRow(vm: ExamViewModel) {
     val msg by vm.importMessage.collectAsStateWithLifecycle()
     val busy by vm.importing.collectAsStateWithLifecycle()
     var showFormat by androidx.compose.runtime.saveable.rememberSaveable { androidx.compose.runtime.mutableStateOf(false) }
     val picker = androidx.activity.compose.rememberLauncherForActivityResult(
         androidx.activity.result.contract.ActivityResultContracts.OpenMultipleDocuments(),
     ) { vm.importQuestions(it) }
-    StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            androidx.compose.foundation.layout.Column(Modifier.weight(1f)) {
-                Text("Import questions (JSON)", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
-                Text("Add your own MCQ files — sorted into the bank by subject and topic; repeats only get the exam name added",
-                    style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            }
-            Button(onClick = { picker.launch(arrayOf("application/json", "text/plain", "*/*")) }, enabled = !busy) { Text(if (busy) "Working…" else "Choose files") }
+    androidx.compose.material3.HorizontalDivider(Modifier.padding(top = 10.dp), color = MaterialTheme.colorScheme.outlineVariant)
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        androidx.compose.material3.TextButton(
+            onClick = { picker.launch(arrayOf("application/json", "text/plain", "*/*")) }, enabled = !busy,
+            contentPadding = PaddingValues(horizontal = 0.dp, vertical = 4.dp),
+        ) { Text(if (busy) "Importing…" else "+ Import questions (JSON)") }
+        Spacer(Modifier.weight(1f))
+        androidx.compose.material3.TextButton(onClick = { showFormat = !showFormat }, contentPadding = PaddingValues(horizontal = 4.dp, vertical = 4.dp)) {
+            Text(if (showFormat) "Hide format" else "Format", style = MaterialTheme.typography.labelMedium)
         }
-        androidx.compose.material3.TextButton(onClick = { showFormat = !showFormat }, contentPadding = PaddingValues(0.dp)) {
-            Text(if (showFormat) "Hide format" else "Show JSON format")
-        }
-        if (showFormat) Text(
-            IMPORT_FORMAT, style = MaterialTheme.typography.bodySmall.copy(fontFamily = androidx.compose.ui.text.font.FontFamily.Monospace),
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-        )
-        msg?.let { m ->
-            Row(verticalAlignment = Alignment.Top, modifier = Modifier.padding(top = 6.dp)) {
-                Text(m, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
-                androidx.compose.material3.TextButton(onClick = { vm.importMessage.value = null }) { Text("OK") }
-            }
+    }
+    if (showFormat) Text(
+        IMPORT_FORMAT, style = MaterialTheme.typography.bodySmall.copy(fontFamily = androidx.compose.ui.text.font.FontFamily.Monospace),
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+    )
+    msg?.let { m ->
+        Row(verticalAlignment = Alignment.Top) {
+            Text(m, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
+            androidx.compose.material3.TextButton(onClick = { vm.importMessage.value = null }) { Text("OK") }
         }
     }
 }

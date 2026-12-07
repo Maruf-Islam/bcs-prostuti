@@ -6,7 +6,7 @@ daily checklist faster to open, clearer to read and harder to ignore. **Goal #2:
 The original full spec is `BCS_Prostuti_App_Prompt.md` (phases 1–9). Decisions taken on ambiguities: `DECISIONS.md`.
 
 ## Ground rules for every change
-- **UI text in English** (since v1.20, user request): tabs Today / Exams / Mistakes / Progress / Settings, headings,
+- **UI text in English** (since v1.20, user request): tabs Today / Exams / Notes / Progress / Settings (v1.25: Mistakes moved into Exams), headings,
   buttons, dialogs, notifications, settings, planner task titles. **Study content keeps its language**: Bangla questions,
   explanations, meanings, বিরচন items and Bangla MCQ stems stay Bangla. Numbers always 0-9 and dates "Sunday · Dec 6, 2026"
   via `core/Bn.kt` (`Bn.show()` turns Bangla digits in older stored text into 0-9; the `latinDigits` setting is ignored).
@@ -131,10 +131,13 @@ highlight and a tap opens the dialog; long-press always does (`MemoItemView(edit
 - **আমার লেখা** (`weekly/MyEntriesScreen.kt`, route `my-entries`; button on আজ beside "মুখস্থ" and in the Revision Hub):
   every typed entry of every week, newest first, grouped by week, search + kind filter, ✏️ edit/delete any time.
   The Revision Hub items have ✏️ too.
-- Items render on one line as **term** : meaning, extra (`MemoItemView`). Vocab (`VocabText`): meaning = first 3 Bangla
-  meanings, extra = "(v.) English meaning · Syn: 4 · Ant: 3"; a tap opens `MemoEntry.details` under the row (pronunciation,
-  full Bangla, all synonyms/antonyms, Word Smart notes, examples, অভিধান lines, source). `covered = true` hides the
-  meaning behind a bar until tapped ("Hide meanings").
+- Items render on one line as **term** : meaning, extra (`MemoItemView`). **Vocab = a card** (v1.25, `VocabCard`, used when
+  `MemoEntry.rows` is non-empty): word + part of speech (`MemoEntry.tag`), then one labelled row each — Meaning (English
+  definition), বাংলা (first 3 Bangla meanings), Synonyms (5), Antonyms (4), Example (1) — from `VocabText.rows`. A tap opens
+  `VocabText.more` (only what the rows don't show: pronunciation, all Bangla meanings, all synonyms/antonyms, Word Smart
+  notes, more examples, অভিধান, source) in a bordered panel under a divider, and the open card gets an ink border.
+  `MemoEntry.answer`/`extra` (= `VocabText.short` / `VocabText.extra`) are still what flashcards and MCQs use.
+  `covered = true` hides the meaning (vocab: every row value) behind a bar until tapped ("Hide meanings").
 - **Stack drawer / Revision Hub = day pages** (`DayPager` in WeeklySheets.kt): day tabs "Day 1 · Sat · 5" + HorizontalPager,
   opens on the task's day; "Hide meanings" chip, "Cards · <day>" (flashcards of that page) and "Cards (all)". The hub
   shows the same tabs inside each subject → kind card (plain pages, `lazyPages = false`). The Today strip has no "?":
@@ -175,7 +178,7 @@ is absolute, day = `cursor % 112`, and from round 2 the subtitle says "রাউ
   built from the last 7 days' subjects (routine week subjects / rotation chapters): ~70% question bank + ~30% mistake
   bank, −0.5 per wrong answer, results in `exam_attempt`, wrong answers go to the mistake bank.
 - **Mistake review**: when items are due, an optional `REVIEW` task "ভুল প্রশ্ন রিভিশন: Nটি" (cap `mistakeReviewPerDay`).
-- **ভুল প্রশ্ন tab**: subjects sorted by mistake count (bar + due today) → topics → questions; tells where to focus.
+- **ভুল প্রশ্ন screen** (since v1.25 opened from the "Mistakes" card at the top of Exams, route `mistakes`, back arrow): subjects sorted by mistake count (bar + due today) → topics → questions; tells where to focus.
 - **Graduation** (`mistakes/Graduation.kt`, since v1.17): `Srs.onAnswer(…, zone)` grows the streak only on a correct
   answer on a LATER calendar day (knobs timezone) than `lastReviewed`. At streak ≥ 3 with ≥ 2 options
   (`Srs.shouldGraduate`) the mistake is upserted into `question` as `grad-<id>` (`Srs.toQuestion`; skipped if the bank
@@ -237,7 +240,7 @@ is absolute, day = `cursor % 112`, and from round 2 the subtitle says "রাউ
 - Close-out card after `eveningTime` (or when all done): "কাল কোনটা আগে করবেন?" → `task.pinnedDay = today+1`.
 
 ## Notifications
-Channels `routine` and `overdue`. Alarms (`AlarmScheduler`, `setExactAndAllowWhileIdle`, `USE_EXACT_ALARM`):
+Channels `routine`, `recall`, `overdue` and `updates` (new app version, see "Updates & sync"). Alarms (`AlarmScheduler`, `setExactAndAllowWhileIdle`, `USE_EXACT_ALARM`):
 ROLLOVER 00:00:30, MORNING `morningTime`, AFTERNOON `afternoonTime` (if `afternoonNudge`), EVENING `eveningTime`.
 Morning always (if anything open); afternoon/evening only if something is unticked, text names what's left.
 Re-armed after every fire, on boot/package-replaced/time-change (`BootReceiver`) and by `SafetyNetWorker` (every 3 h).
@@ -252,8 +255,11 @@ Phase 4 adds the 24 hourly MCQs (quiet hours `quietStart`–`quietEnd`, already 
   addedAt, lastOpenedAt, hidden, key, shareKey, keepPrivate}` (`key` = duplicate fingerprint, `shareKey` = library id).
   Importing a file whose fingerprint (or id) is already here — mine, shared or community — is refused ("already exists"). Title from `<title>` (else `<h1>`), editable with the subject (10 subjects or "General").
   User notes can be deleted; shared notes only hidden/restored (a sync would bring them back).
-- `NotesScreen` (search, subject chips, "+ Import HTML" via OpenDocument, Edit toggle → rename/subject/delete|hide);
-  entry points: "Notes" stamp on Today, "Study Notes (HTML)" card on Exams. Routes `notes`, `note/{id}`.
+- **Notes tab** (bottom bar, v1.25, `NotesHub` in NotesScreen.kt, route `notes`): two tabs — Study Notes (`NotesScreen`,
+  `onBack = null`) and Quotes (`QuotesScreen`, `onBack = null`; the old `quotes` route is gone). The Exams screen no longer
+  has Notes/Quotes cards; "Import questions (JSON)" is a slim line at the foot of its Question Bank card.
+- `NotesScreen` (search, subject chips, "+ Import" HTML via OpenDocument, Edit toggle → rename/subject/delete|hide);
+  entry points: the Notes tab and the "Notes" stamp on Today (switches to the tab). Routes `notes`, `note/{id}`.
 - `NoteViewerScreen`: WebView in `AndroidView`; JS + DOM storage on, file/content access off, zoom on; loaded with
   `loadDataWithBaseURL("https://<id>.local.bcsnotes/", …)` — **one origin per note** so localStorage never mixes between
   notes; external http(s) links open the browser; CDN sub-resources load when online. Reset (clears kv state + the origin's
@@ -279,6 +285,11 @@ Phase 4 adds the 24 hourly MCQs (quiet hours `quietStart`–`quietEnd`, already 
 - `AppUpdater`: GitHub `releases/latest` of updateRepo (no token) → newer tag than `BuildConfig.VERSION_NAME`
   (`SyncPlan.isNewer`) → banner in Settings + badge on the Settings tab → "Download & Update" (cache/updates, FileProvider
   `${applicationId}.files`, `REQUEST_INSTALL_PACKAGES`) or "Release page". APKs must keep the same signing key.
+- **Update notification** (v1.25): `AppUpdater.check(notify = true)` posts once per tag (kv `update.notified`) on channel
+  `updates` (`Notifier.showUpdate`): "Version vX.Y is out … Download it from GitHub: <release page>"; tap = release page in
+  the browser, actions "Download APK" (direct asset URL) and "Open app" (`MainActivity.EXTRA_OPEN_SETTINGS` → Settings tab).
+  Checked by `CommunityWorker` every 6 h (any network), `SyncWorker` daily, and on app open if the last check is > 6 h old
+  (`checkIfStale`) — all only while `autoSync` is on. The manual "Check app update" button doesn't notify.
 - Manifest permissions: INTERNET, ACCESS_NETWORK_STATE, REQUEST_INSTALL_PACKAGES; FileProvider paths `res/xml/file_paths.xml`.
 
 ## Community library (v1.22, `community/`) — notes, quotes and imported MCQs everyone adds

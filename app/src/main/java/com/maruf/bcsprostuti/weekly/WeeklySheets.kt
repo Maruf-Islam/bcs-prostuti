@@ -1,6 +1,7 @@
 package com.maruf.bcsprostuti.weekly
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -13,6 +14,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -102,6 +104,16 @@ fun MemoItemView(m: MemoEntry, modifier: Modifier = Modifier, editing: Boolean =
         if (m.details.isNotEmpty()) withStyle(androidx.compose.ui.text.SpanStyle(color = cs.outline)) { append(if (open) "  ▴" else "  ▾") }
     }
     val active = editing && onEdit != null
+    if (m.rows.isNotEmpty()) {
+        VocabCard(m, modifier, active, hidden, open, onClick = {
+            when {
+                editing && onEdit != null -> onEdit()
+                hidden -> revealed = true
+                m.details.isNotEmpty() -> open = !open
+            }
+        }, onLongClick = onEdit)
+        return
+    }
     val click = Modifier.combinedClickable(
         onClick = {
             when {
@@ -133,6 +145,89 @@ fun MemoItemView(m: MemoEntry, modifier: Modifier = Modifier, editing: Boolean =
                 }
             }
         }
+    }
+}
+
+/**
+ * A Word Smart word as a small card: the word (+ part of speech), then one labelled row each for Meaning, বাংলা,
+ * Synonyms, Antonyms and Example. A tap opens the rest (pronunciation, all meanings, notes, more examples …) in a
+ * bordered panel under a divider, and the whole open card gets an ink border so it stands apart from the next word.
+ */
+@OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
+@Composable
+private fun VocabCard(
+    m: MemoEntry, modifier: Modifier, active: Boolean, hidden: Boolean, open: Boolean,
+    onClick: () -> Unit, onLongClick: (() -> Unit)?,
+) {
+    val cs = MaterialTheme.colorScheme
+    val showMore = open && !hidden
+    Surface(
+        color = when {
+            active -> BcsTheme.colors.highlight.copy(alpha = 0.6f)
+            showMore -> cs.surfaceContainerLowest
+            else -> androidx.compose.ui.graphics.Color.Transparent
+        },
+        shape = RoundedCornerShape(10.dp),
+        border = when {
+            showMore -> BorderStroke(1.5.dp, BcsTheme.colors.ink)
+            active -> BorderStroke(1.dp, cs.outlineVariant)
+            else -> null
+        },
+        modifier = modifier.fillMaxWidth().padding(vertical = if (showMore) 6.dp else 0.dp),
+    ) {
+        Column(Modifier.combinedClickable(onClick = onClick, onLongClick = onLongClick).padding(horizontal = 10.dp, vertical = 8.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(m.term, style = MaterialTheme.typography.titleMedium, fontWeight = androidx.compose.ui.text.font.FontWeight.Bold, color = cs.onSurface)
+                if (m.tag.isNotBlank()) Text(
+                    m.tag, style = MaterialTheme.typography.labelMedium, color = cs.tertiary,
+                    fontStyle = androidx.compose.ui.text.font.FontStyle.Italic, modifier = Modifier.padding(start = 8.dp),
+                )
+                Spacer(Modifier.weight(1f))
+                if (m.details.isNotEmpty() && !hidden) Text(if (open) "▴" else "▾", color = cs.outline)
+            }
+            Column(Modifier.padding(top = 4.dp), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                m.rows.forEach { r -> VocabRow(r.label, r.text, hidden) }
+            }
+            if (showMore) {
+                HorizontalDivider(Modifier.padding(top = 10.dp, bottom = 8.dp), thickness = 1.dp, color = cs.outline)
+                Surface(
+                    color = cs.surfaceContainer, shape = RoundedCornerShape(8.dp),
+                    border = BorderStroke(1.dp, cs.outlineVariant), modifier = Modifier.fillMaxWidth(),
+                ) {
+                    Column(Modifier.padding(10.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        m.details.forEach { x ->
+                            Column {
+                                Text(x.label.uppercase(), style = MaterialTheme.typography.labelSmall, color = cs.secondary)
+                                Text(x.text, style = MaterialTheme.typography.bodyMedium, color = cs.onSurface)
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    if (!showMore) HorizontalDivider(thickness = 0.5.dp, color = cs.outlineVariant)
+}
+
+/** "Synonyms   subside, lessen, ease" — fixed-width label column, value wraps beside it; [hidden] = a bar instead. */
+@Composable
+private fun VocabRow(label: String, value: String, hidden: Boolean) {
+    val cs = MaterialTheme.colorScheme
+    Row {
+        Text(label, style = MaterialTheme.typography.labelMedium, color = cs.secondary, modifier = Modifier.width(78.dp).padding(top = 2.dp))
+        val color = when (label) {
+            "বাংলা" -> cs.primary
+            "Synonyms" -> BcsTheme.colors.success
+            "Antonyms" -> cs.error
+            else -> cs.onSurface
+        }
+        if (hidden) Text(
+            value.take(30), style = MaterialTheme.typography.bodyMedium, color = cs.surfaceVariant,
+            modifier = Modifier.weight(1f).background(cs.surfaceVariant, RoundedCornerShape(3.dp)),
+        ) else Text(
+            value, style = MaterialTheme.typography.bodyMedium, color = color, modifier = Modifier.weight(1f),
+            fontStyle = if (label == "Example") androidx.compose.ui.text.font.FontStyle.Italic else null,
+        )
     }
 }
 

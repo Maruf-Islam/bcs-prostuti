@@ -166,9 +166,13 @@ class WeeklyRepository(
 
     private suspend fun vocabItems(idList: List<String>, day: Long, taskId: Long): List<MemoEntry> {
         val words = db.content().vocabWords(idList).associateBy { it.id }
-        // one line "word : short meaning, (v.) English meaning · Syn … · Ant …"; a tap shows everything (VocabText.details)
+        // a card: word + one row each for meaning, বাংলা, synonyms, antonyms, example; a tap shows the rest (VocabText.more)
         return idList.mapNotNull { words[it] }.map { w ->
-            MemoEntry("vocab", w.word, VocabText.short(w.meaningBn), VocabText.extra(w), day, "vocab:${w.id}@$taskId", VocabText.details(w))
+            MemoEntry(
+                "vocab", w.word, VocabText.short(w.meaningBn), VocabText.extra(w), day, "vocab:${w.id}@$taskId",
+                details = VocabText.more(w), rows = VocabText.rows(w),
+                tag = w.pos.takeIf { it.isNotBlank() }?.let(VocabText::posName).orEmpty(),
+            )
         }
     }
 

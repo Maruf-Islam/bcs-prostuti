@@ -38,13 +38,16 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
 }
 
 /**
- * Community library every 6 hours on any network: upload my pending notes/quotes, download what others added
- * (small rows; a note's HTML only once). Runs only when the library is configured and auto-sync is on.
+ * Every 6 hours on any network (when auto-sync is on): the app update check (latest.json is tiny; a new version is
+ * announced by a notification with the GitHub link) and the community library — upload my pending notes/quotes,
+ * download what others added (small rows; a note's HTML only once) — when the library is configured.
  */
 class CommunityWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
     override suspend fun doWork(): Result {
         val c = (applicationContext as BcsApp).container
-        if (c.settings.current().autoSync && c.community.configured) c.community.syncNow()
+        if (!c.settings.current().autoSync) return Result.success()
+        c.updater.check()
+        if (c.community.configured) c.community.syncNow()
         return Result.success()
     }
 

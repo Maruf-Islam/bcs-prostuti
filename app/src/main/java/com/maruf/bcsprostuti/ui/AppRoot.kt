@@ -14,7 +14,7 @@ import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Settings
-import androidx.compose.material.icons.filled.Warning
+import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -77,13 +77,13 @@ private data class Tab(val route: String, val label: String, val icon: ImageVect
 private val TABS = listOf(
     Tab("today", "Today", Icons.Filled.Home),
     Tab("exams", "Exams", Icons.Filled.Edit),
-    Tab("mistakes", "Mistakes", Icons.Filled.Warning),
+    Tab("notes", "Notes", Icons.AutoMirrored.Filled.List),
     Tab("progress", "Progress", Icons.Filled.DateRange),
     Tab("settings", "Settings", Icons.Filled.Settings),
 )
 
 @Composable
-fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
+fun AppRoot(c: AppContainer, openTab: Flow<String>) {
     val nav = rememberNavController()
     val entry by nav.currentBackStackEntryAsState()
     val route = entry?.destination?.route
@@ -99,14 +99,19 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
         if (splash != null) { kotlinx.coroutines.delay(3500); splash = null }
     }
 
-    // Always come back to আজ when opened from a notification.
+    // Always come back to আজ when opened from a notification (Settings for the app-update one).
     LaunchedEffect(Unit) {
-        openToday.collect {
-            nav.navigate("today") {
+        openTab.collect { r ->
+            nav.navigate(r) {
                 popUpTo(nav.graph.findStartDestination().id) { inclusive = false }
                 launchSingleTop = true
             }
         }
+    }
+
+    // App update: re-check on open if the last check is > 6 h old (Settings badge + a notification with the GitHub link)
+    LaunchedEffect(Unit) {
+        if (c.settings.current().autoSync) withContext(Dispatchers.IO) { runCatching { c.updater.checkIfStale() } }
     }
 
     // "নতুন কী" once after an update.
@@ -121,6 +126,14 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
     }
 
     val updateAvailable = c.updater.observeAvailable().collectAsState(initial = null).value != null
+    // switch to a bottom-bar tab (also used by buttons that open a tab, e.g. Today's "Notes")
+    val goTab: (String) -> Unit = { r ->
+        nav.navigate(r) {
+            popUpTo(nav.graph.findStartDestination().id) { saveState = true }
+            launchSingleTop = true
+            restoreState = true
+        }
+    }
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
         bottomBar = {
@@ -130,13 +143,7 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
                     TABS.forEach { tab ->
                         NavigationBarItem(
                             selected = route == tab.route,
-                            onClick = {
-                                nav.navigate(tab.route) {
-                                    popUpTo(nav.graph.findStartDestination().id) { saveState = true }
-                                    launchSingleTop = true
-                                    restoreState = true
-                                }
-                            },
+                            onClick = { goTab(tab.route) },
                             icon = {
                                 if (tab.route == "settings" && updateAvailable) androidx.compose.material3.BadgedBox(badge = { androidx.compose.material3.Badge() }) { Icon(tab.icon, contentDescription = null) }
                                 else Icon(tab.icon, contentDescription = null)
@@ -160,7 +167,7 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
                         vm,
                         onOpenRevision = { week -> nav.navigate("revision/$week") },
                         onOpenEntries = { nav.navigate("my-entries") },
-                        onOpenNotes = { nav.navigate("notes") },
+                        onOpenNotes = { goTab("notes") },
                         onStartExam = { id -> nav.navigate("quiz/${QuizMode.MEMORIZE}?taskId=$id") },
                         onStartReview = { id -> nav.navigate("quiz/${QuizMode.REVIEW}?taskId=$id") },
                         setupCard = { SetupChecklist(compact = true) },
@@ -179,9 +186,12 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
                 com.maruf.bcsprostuti.weekly.RevisionHubScreen(vm, onBack = { nav.popBackStack() }, onOpenEntries = { nav.navigate("my-entries") })
             }
             composable("notes") {
-                val vm: com.maruf.bcsprostuti.notes.NotesViewModel =
+                // Notes tab: Study Notes (HTML) + Quotes
+                val notesVm: com.maruf.bcsprostuti.notes.NotesViewModel =
                     viewModel(factory = viewModelFactory { initializer { com.maruf.bcsprostuti.notes.NotesViewModel(c) } })
-                com.maruf.bcsprostuti.notes.NotesScreen(vm, onBack = { nav.popBackStack() }, onOpen = { id -> nav.navigate("note/$id") })
+                val quotesVm: com.maruf.bcsprostuti.quotes.QuotesViewModel =
+                    viewModel(factory = viewModelFactory { initializer { com.maruf.bcsprostuti.quotes.QuotesViewModel(c) } })
+                com.maruf.bcsprostuti.notes.NotesHub(notesVm, quotesVm, onOpen = { id -> nav.navigate("note/$id") })
             }
             composable("note/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { e ->
                 com.maruf.bcsprostuti.notes.NoteViewerScreen(c, e.arguments?.getString("id").orEmpty(), onBack = { nav.popBackStack() })
@@ -204,8 +214,7 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
                         nav.navigate("quiz/$mode?taskId=$taskId&subject=${android.net.Uri.encode(subject ?: "")}")
                     },
                     onOpenBank = { exam -> nav.navigate("bank/$exam") },
-                    onOpenQuotes = { nav.navigate("quotes") },
-                    onOpenNotes = { nav.navigate("notes") },
+                    onOpenMistakes = { nav.navigate("mistakes") },
                     onCustomExam = { nav.navigate("custom-exam") },
                 )
             }
@@ -213,11 +222,6 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
                 val vm: com.maruf.bcsprostuti.exam.CustomExamViewModel =
                     viewModel(factory = viewModelFactory { initializer { com.maruf.bcsprostuti.exam.CustomExamViewModel(c) } })
                 com.maruf.bcsprostuti.exam.CustomExamScreen(vm, onBack = { nav.popBackStack() }, onStart = { nav.navigate("quiz/${QuizMode.CUSTOM}") })
-            }
-            composable("quotes") {
-                val vm: com.maruf.bcsprostuti.quotes.QuotesViewModel =
-                    viewModel(factory = viewModelFactory { initializer { com.maruf.bcsprostuti.quotes.QuotesViewModel(c) } })
-                com.maruf.bcsprostuti.quotes.QuotesScreen(vm, onBack = { nav.popBackStack() })
             }
             composable(
                 "bank/{exam}?subject={subject}&topic={topic}",
@@ -249,7 +253,7 @@ fun AppRoot(c: AppContainer, openToday: Flow<Unit>) {
             }
             composable("mistakes") {
                 val vm: MistakeViewModel = viewModel(factory = viewModelFactory { initializer { MistakeViewModel(c) } })
-                MistakeScreen(vm, onStartReview = { taskId -> nav.navigate("quiz/${QuizMode.REVIEW}?taskId=$taskId") })
+                MistakeScreen(vm, onStartReview = { taskId -> nav.navigate("quiz/${QuizMode.REVIEW}?taskId=$taskId") }, onBack = { nav.popBackStack() })
             }
             composable(
                 "quiz/{mode}?taskId={taskId}&subject={subject}&topic={topic}&exam={exam}",

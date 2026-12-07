@@ -137,7 +137,7 @@ class MistakeViewModel(private val c: AppContainer) : ViewModel() {
 }
 
 @Composable
-fun MistakeScreen(vm: MistakeViewModel, onStartReview: (taskId: Long) -> Unit) {
+fun MistakeScreen(vm: MistakeViewModel, onStartReview: (taskId: Long) -> Unit, onBack: (() -> Unit)? = null) {
     val state by vm.ui.collectAsStateWithLifecycle()
     val msg by vm.message.collectAsStateWithLifecycle()
     val snackbar = remember { SnackbarHostState() }
@@ -152,7 +152,7 @@ fun MistakeScreen(vm: MistakeViewModel, onStartReview: (taskId: Long) -> Unit) {
 
     Box(Modifier.fillMaxSize()) {
         LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 40.dp)) {
-            item { ScreenHeader("Mistakes", "${Bn.num(ui.all.size)} questions") }
+            item { ScreenHeader("Mistakes", "${Bn.num(ui.all.size)} questions", onBack = onBack) }
             item {
                 StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                     Text(

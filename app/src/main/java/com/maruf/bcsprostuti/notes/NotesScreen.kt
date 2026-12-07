@@ -89,7 +89,8 @@ class NotesViewModel(private val c: AppContainer) : ViewModel() {
 
 /** Study Notes (HTML): search, subject filter, import, edit mode (rename / subject / delete or hide). */
 @Composable
-fun NotesScreen(vm: NotesViewModel, onBack: () -> Unit, onOpen: (String) -> Unit) {
+/** [onBack] null = shown inside the Notes tab ([NotesHub]): no back arrow, no big title (the tab names it). */
+fun NotesScreen(vm: NotesViewModel, onBack: (() -> Unit)?, onOpen: (String) -> Unit) {
     val all by vm.notes.collectAsStateWithLifecycle()
     val editing by vm.editing.collectAsStateWithLifecycle()
     val msg by vm.message.collectAsStateWithLifecycle()
@@ -107,14 +108,14 @@ fun NotesScreen(vm: NotesViewModel, onBack: () -> Unit, onOpen: (String) -> Unit
             .sortedWith(compareByDescending<NoteMeta> { it.lastOpenedAt ?: "" }.thenBy { it.title })
     }
     Column(Modifier.fillMaxSize()) {
-        Row(Modifier.padding(start = 4.dp, end = 12.dp, top = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-            IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Back") }
+        Row(Modifier.padding(start = if (onBack != null) 4.dp else 20.dp, end = 12.dp, top = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+            if (onBack != null) IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Back") }
             Column(Modifier.weight(1f)) {
-                Text("Study Notes", style = MaterialTheme.typography.headlineSmall)
+                if (onBack != null) Text("Study Notes", style = MaterialTheme.typography.headlineSmall)
                 Text("${list.count { !it.hidden }} interactive HTML notes", style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant)
             }
             Stamp(if (editMode) "Done" else "Edit", onClick = { editMode = !editMode }, modifier = Modifier.padding(end = 6.dp))
-            Button(onClick = { picker.launch(arrayOf("text/html", "*/*")) }) { Text("+ Import HTML") }
+            Button(onClick = { picker.launch(arrayOf("text/html", "*/*")) }) { Text("+ Import") }
         }
         OutlinedTextField(query, { query = it }, singleLine = true, placeholder = { Text("Search notes") },
             modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp))
@@ -205,4 +206,27 @@ private fun NoteEditDialog(
         confirmButton = { TextButton(onClick = { onSave(title, subject, share) }) { Text("Save") } },
         dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } },
     )
+}
+
+/**
+ * The Notes tab (bottom bar): Study Notes (HTML) and Quotes on one screen, switched by two tabs.
+ * The chosen tab is remembered while the app runs.
+ */
+@Composable
+fun NotesHub(
+    notes: NotesViewModel, quotes: com.maruf.bcsprostuti.quotes.QuotesViewModel, onOpen: (String) -> Unit,
+) {
+    var tab by rememberSaveable { mutableStateOf(0) }
+    Column(Modifier.fillMaxSize()) {
+        com.maruf.bcsprostuti.ui.components.ScreenHeader("Notes", "Study notes and quotes for the written exam")
+        androidx.compose.material3.PrimaryTabRow(
+            selectedTabIndex = tab, containerColor = androidx.compose.ui.graphics.Color.Transparent,
+            contentColor = MaterialTheme.colorScheme.primary,
+        ) {
+            androidx.compose.material3.Tab(selected = tab == 0, onClick = { tab = 0 }, text = { Text("Study Notes") })
+            androidx.compose.material3.Tab(selected = tab == 1, onClick = { tab = 1 }, text = { Text("Quotes") })
+        }
+        if (tab == 0) NotesScreen(notes, onBack = null, onOpen = onOpen)
+        else com.maruf.bcsprostuti.quotes.QuotesScreen(quotes, onBack = null)
+    }
 }

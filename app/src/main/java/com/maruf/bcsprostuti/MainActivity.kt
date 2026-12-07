@@ -14,9 +14,10 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.launch
 
-/** Always opens on আজ. */
+/** Always opens on আজ (the update notification's "Open app" opens Settings → Updates instead). */
 class MainActivity : ComponentActivity() {
-    private val openToday = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
+    /** Tab to switch to: "today" (any notification) or "settings" (update notification). replay = 1 so onCreate's survives. */
+    private val openTab = MutableSharedFlow<String>(replay = 1, extraBufferCapacity = 1)
 
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
@@ -24,9 +25,10 @@ class MainActivity : ComponentActivity() {
         val container = (application as BcsApp).container
         if (intent?.getBooleanExtra(EXTRA_OPEN_PROMPTS, false) == true) container.openPrompts.value = true
         if (intent?.getBooleanExtra(EXTRA_OPEN_RECALL, false) == true) container.openRecall.value = true
+        if (intent?.getBooleanExtra(EXTRA_OPEN_SETTINGS, false) == true) openTab.tryEmit("settings")
         setContent {
             val knobs by container.settings.knobs.collectAsStateWithLifecycle()
-            BcsTheme(themeSetting = knobs.theme) { AppRoot(container, openToday) }
+            BcsTheme(themeSetting = knobs.theme) { AppRoot(container, openTab) }
         }
     }
 
@@ -34,7 +36,7 @@ class MainActivity : ComponentActivity() {
         super.onNewIntent(intent)
         if (intent.getBooleanExtra(EXTRA_OPEN_PROMPTS, false)) (application as BcsApp).container.openPrompts.value = true
         if (intent.getBooleanExtra(EXTRA_OPEN_RECALL, false)) (application as BcsApp).container.openRecall.value = true
-        openToday.tryEmit(Unit)
+        openTab.tryEmit(if (intent.getBooleanExtra(EXTRA_OPEN_SETTINGS, false)) "settings" else "today")
     }
 
     override fun onResume() {
@@ -47,5 +49,6 @@ class MainActivity : ComponentActivity() {
         const val EXTRA_OPEN_TODAY = "open_today"
         const val EXTRA_OPEN_PROMPTS = "open_prompts"
         const val EXTRA_OPEN_RECALL = "open_recall"
+        const val EXTRA_OPEN_SETTINGS = "open_settings"
     }
 }

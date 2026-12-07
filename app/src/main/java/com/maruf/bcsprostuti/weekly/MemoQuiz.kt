@@ -17,6 +17,10 @@ data class MemoEntry(
     val ref: String = "",
     /** Everything else known about the item (Word Smart notes, examples, dictionary …), shown when the row is tapped. */
     val details: List<Detail> = emptyList(),
+    /** Labelled rows always shown under the term (Word Smart words: Meaning, বাংলা, Synonyms, Antonyms, Example). */
+    val rows: List<Detail> = emptyList(),
+    /** Small tag beside the term (a word's part of speech: "verb"). */
+    val tag: String = "",
 )
 
 data class Detail(val label: String, val text: String)
@@ -41,6 +45,33 @@ object VocabText {
         w.antonyms.takeIf { it.isNotEmpty() }?.let { "Ant: " + it.take(3).joinToString(", ") },
         w.example.takeIf { it.isNotBlank() && w.examples.isEmpty() }?.let { "Ex: $it" },
     ).joinToString(" · ")
+
+    private const val SYN_ROW = 5
+    private const val ANT_ROW = 4
+
+    private fun examplesOf(w: com.maruf.bcsprostuti.data.VocabWord): List<String> =
+        w.examples.ifEmpty { listOfNotNull(w.example.takeIf { e -> e.isNotBlank() }) }
+
+    /** The card's rows, one fact per row: English meaning, Bangla meaning, synonyms, antonyms, one example. */
+    fun rows(w: com.maruf.bcsprostuti.data.VocabWord): List<Detail> = listOfNotNull(
+        w.definition.takeIf { it.isNotBlank() }?.let { Detail("Meaning", it) },
+        w.meaningBn.takeIf { it.isNotBlank() }?.let { Detail("বাংলা", short(it)) },
+        w.synonyms.takeIf { it.isNotEmpty() }?.let { Detail("Synonyms", it.take(SYN_ROW).joinToString(", ")) },
+        w.antonyms.takeIf { it.isNotEmpty() }?.let { Detail("Antonyms", it.take(ANT_ROW).joinToString(", ")) },
+        examplesOf(w).firstOrNull()?.let { Detail("Example", it) },
+    )
+
+    /** What a tap adds below the rows (only what the rows don't already show). */
+    fun more(w: com.maruf.bcsprostuti.data.VocabWord): List<Detail> = listOfNotNull(
+        w.pronunciation.takeIf { it.isNotBlank() }?.let { Detail("Pronunciation", it) },
+        w.meaningBn.takeIf { it.isNotBlank() && short(it) != it.trim() }?.let { Detail("সব বাংলা অর্থ", it) },
+        w.synonyms.takeIf { it.size > SYN_ROW }?.let { Detail("All synonyms", it.joinToString(", ")) },
+        w.antonyms.takeIf { it.size > ANT_ROW }?.let { Detail("All antonyms", it.joinToString(", ")) },
+        w.notes.takeIf { it.isNotEmpty() }?.let { Detail("Word Smart notes", it.joinToString("\n")) },
+        examplesOf(w).drop(1).takeIf { it.isNotEmpty() }?.let { Detail("More examples", it.joinToString("\n") { e -> "• $e" }) },
+        w.detail.takeIf { it.isNotEmpty() }?.let { Detail("অভিধান", it.joinToString("\n")) },
+        w.source.takeIf { it.isNotBlank() }?.let { Detail("Source", it) },
+    )
 
     fun details(w: com.maruf.bcsprostuti.data.VocabWord): List<Detail> = listOfNotNull(
         w.pronunciation.takeIf { it.isNotBlank() }?.let { Detail("Pronunciation", it) },

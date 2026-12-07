@@ -107,7 +107,8 @@ class QuotesViewModel(private val c: AppContainer) : ViewModel() {
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun QuotesScreen(vm: QuotesViewModel, onBack: () -> Unit) {
+/** [onBack] null = shown inside the Notes tab (no top bar). */
+fun QuotesScreen(vm: QuotesViewModel, onBack: (() -> Unit)?) {
     val list by vm.quotes.collectAsStateWithLifecycle()
     val query by vm.query.collectAsStateWithLifecycle()
     val notice by vm.notice.collectAsStateWithLifecycle()
@@ -117,7 +118,7 @@ fun QuotesScreen(vm: QuotesViewModel, onBack: () -> Unit) {
 
     Box(Modifier.fillMaxSize()) {
         Column(Modifier.fillMaxSize()) {
-            TopAppBar(
+            if (onBack != null) TopAppBar(
                 title = { Text("Quotes (for the written exam)") },
                 navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back") } },
                 colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background),

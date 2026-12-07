@@ -1,5 +1,6 @@
 package com.maruf.bcsprostuti.ui.components
 
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.clickable
@@ -218,13 +219,19 @@ fun EmptyState(title: String, body: String, modifier: Modifier = Modifier) {
 
 /** Header at the top of each screen: bold display title + optional subtitle. */
 @Composable
-fun ScreenHeader(title: String, subtitle: String? = null, modifier: Modifier = Modifier, trailing: @Composable () -> Unit = {}) {
+fun ScreenHeader(
+    title: String, subtitle: String? = null, modifier: Modifier = Modifier, onBack: (() -> Unit)? = null,
+    trailing: @Composable () -> Unit = {},
+) {
     Row(
         modifier = modifier
             .fillMaxWidth()
-            .padding(start = 20.dp, end = 12.dp, top = 14.dp, bottom = 4.dp),
+            .padding(start = if (onBack != null) 4.dp else 20.dp, end = 12.dp, top = 14.dp, bottom = 4.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
+        if (onBack != null) androidx.compose.material3.IconButton(onClick = onBack) {
+            androidx.compose.material3.Icon(androidx.compose.material.icons.Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back")
+        }
         Column(Modifier.weight(1f)) {
             Text(title, style = MaterialTheme.typography.headlineMedium, color = MaterialTheme.colorScheme.onSurface)
             if (subtitle != null) {

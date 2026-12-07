@@ -38,7 +38,10 @@ data class ReleaseAsset(val name: String = "", val browser_download_url: String 
  * in cache/updates and hands it to the package installer through the FileProvider. The APK must be signed with the
  * same key as the installed app (scripts/publish_public.sh uploads the one update.sh built).
  */
-class AppUpdater(private val context: Context, private val kv: KvDao, private val config: ConfigRepository) {
+class AppUpdater(
+    private val context: Context, private val kv: KvDao, private val config: ConfigRepository,
+    private val notifier: com.maruf.bcsprostuti.notify.Notifier? = null,
+) {
     private val json = Json { ignoreUnknownKeys = true; isLenient = true; encodeDefaults = true }
 
     /** A release newer than this app, remembered from the last check (null = up to date / never checked). */
@@ -47,7 +50,11 @@ class AppUpdater(private val context: Context, private val kv: KvDao, private va
             ?.takeIf { SyncPlan.isNewer(it.tag_name, BuildConfig.VERSION_NAME) }
     }
 
-    suspend fun check(): Result<Release?> = withContext(Dispatchers.IO) {
+    /**
+     * Looks for a newer release. With [notify], a newer version is announced once per tag with a notification carrying
+     * the GitHub release link (kv `update.notified` = the last tag announced).
+     */
+    suspend fun check(notify: Boolean = true): Result<Release?> = withContext(Dispatchers.IO) {
         runCatching {
             val repo = config.config.value.updateRepo.trim()
             require(repo.isNotEmpty()) { "No update repo set" }
@@ -62,8 +69,19 @@ class AppUpdater(private val context: Context, private val kv: KvDao, private va
             }
             kv.put(KvEntry(KEY_LATEST, json.encodeToString(Release.serializer(), r)))
             kv.put(KvEntry(KEY_CHECKED, java.time.Instant.now().toString()))
-            r.takeIf { SyncPlan.isNewer(it.tag_name, BuildConfig.VERSION_NAME) }
+            r.takeIf { SyncPlan.isNewer(it.tag_name, BuildConfig.VERSION_NAME) }?.also { new ->
+                if (notify && notifier != null && kv.get(KEY_NOTIFIED)?.value != new.tag_name) {
+                    notifier.showUpdate(new.tag_name, BuildConfig.VERSION_NAME, new.html_url, apkOf(new)?.browser_download_url)
+                    kv.put(KvEntry(KEY_NOTIFIED, new.tag_name))
+                }
+            }
         }
+    }
+
+    /** On app open: check again only if the last check is older than [hours] (the badge + notification stay fresh). */
+    suspend fun checkIfStale(hours: Long = 6) {
+        val last = kv.get(KEY_CHECKED)?.value?.let { runCatching { java.time.Instant.parse(it) }.getOrNull() }
+        if (last == null || last.isBefore(java.time.Instant.now().minusSeconds(hours * 3600))) check()
     }
 
     fun apkOf(r: Release): ReleaseAsset? = r.assets.firstOrNull { it.name.endsWith(".apk") }
@@ -95,5 +113,6 @@ class AppUpdater(private val context: Context, private val kv: KvDao, private va
     companion object {
         const val KEY_LATEST = "update.latest"
         const val KEY_CHECKED = "update.checkedAt"
+        const val KEY_NOTIFIED = "update.notified"
     }
 }

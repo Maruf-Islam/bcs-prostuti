@@ -81,7 +81,7 @@ fun UpdatesCard(c: AppContainer) {
             OutlinedButton(enabled = busy == null, onClick = {
                 busy = "Checking…"
                 scope.launch {
-                    status = c.updater.check().fold({ r -> if (r == null) "You're on the latest version" else "Update ${r.tag_name} available" }, { "Check failed: ${it.message}" })
+                    status = c.updater.check(notify = false).fold({ r -> if (r == null) "You're on the latest version" else "Update ${r.tag_name} available" }, { "Check failed: ${it.message}" })
                     busy = null
                 }
             }) { Text("Check app update") }

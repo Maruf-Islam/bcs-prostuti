@@ -63,4 +63,31 @@ class VocabReplaceTest {
         assertEquals("• The storm abated.", d["Examples"])
         assertTrue(d.containsKey("Word Smart notes") && d.containsKey("Meaning (verb)"))
     }
+
+    @Test
+    fun vocabCardHasOneRowPerFactAndTheTapAddsOnlyTheRest() {
+        val w = VocabWord(
+            "ws-abate", "wordsmart", 1, "Abate", "কমানো, ঝিমান, দূর করা, ক্ষীণ করা, বাতিল করা",
+            synonyms = listOf("subside", "lessen", "ease", "decrease", "diminish", "wane"), antonyms = listOf("increase", "grow"),
+            definition = "to subside; to reduce", pos = "v", notes = listOf("George spilled coffee…"),
+            examples = listOf("The storm abated.", "Her anger abated."),
+        )
+        val rows = VocabText.rows(w)
+        assertEquals(listOf("Meaning", "বাংলা", "Synonyms", "Antonyms", "Example"), rows.map { it.label })
+        val r = rows.associate { it.label to it.text }
+        assertEquals("to subside; to reduce", r["Meaning"])
+        assertEquals("কমানো, ঝিমান, দূর করা", r["বাংলা"])
+        assertEquals("subside, lessen, ease, decrease, diminish", r["Synonyms"])
+        assertEquals("increase, grow", r["Antonyms"])
+        assertEquals("The storm abated.", r["Example"])
+        val more = VocabText.more(w).associate { it.label to it.text }
+        assertEquals(w.meaningBn, more["সব বাংলা অর্থ"])
+        assertTrue("All synonyms" in more && "All antonyms" !in more)
+        assertEquals("• Her anger abated.", more["More examples"])
+        assertTrue("Word Smart notes" in more && "Meaning" !in more)
+        // a bare word (no definition / lists) still gets its Bangla row and nothing to expand
+        val bare = VocabWord("v-x", "l", 1, "Xenial", "অতিথিপরায়ণ")
+        assertEquals(listOf("বাংলা"), VocabText.rows(bare).map { it.label })
+        assertTrue(VocabText.more(bare).isEmpty())
+    }
 }
