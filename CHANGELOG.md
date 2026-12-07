@@ -4,6 +4,8 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+
+## v1.26 — ২০২৬-১২-০৭
 - Idioms now use the same card as words: Meaning, বাংলা, Note and Example on separate rows.
 
 ## v1.25 — ২০২৬-১২-০৭
