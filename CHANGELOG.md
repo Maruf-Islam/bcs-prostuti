@@ -4,6 +4,7 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+- 722 more Petrobangla / power-sector exam questions (16 exams, 2016–2024), each with an explanation; 26 questions you corrected in the app are now fixed for everyone.
 
 ## v1.30 — ২০২৬-১২-০৭
 - Flashcards for words and idioms now show the card rows on the back (Meaning, বাংলা, Synonyms / Note, Example).

@@ -2770,6 +2770,24 @@
    "into": "expert-ch07-0106-33"
   },
   {
+   "id": "expert-ch07-0111-95",
+   "subject": "English Language & Literature",
+   "topic": "Gender",
+   "question": "Which of the following in the Masculine gender of ‘Deer’?",
+   "options": [
+    "mate",
+    "duck",
+    "doe",
+    "buck"
+   ],
+   "answer": "buck",
+   "explanation": "",
+   "source": "বাংলাদেশ ˆতল, গ্যাস ও খনিজ সম্পদ করপোরেশন পেটো্রাবাংলা’র হিসাব সহকারী - ১৯",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
+   "confidence": "high",
+   "into": "pbg-english-022"
+  },
+  {
    "id": "expert-ch08-0112-03",
    "subject": "English Language & Literature",
    "topic": "Verb",
@@ -6861,6 +6879,24 @@
    "into": "expert-ch58-0862-26"
   },
   {
+   "id": "expert-ch58-0912-312",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "question": "“Null and void” means-",
+   "options": [
+    "invalid",
+    "valid",
+    "lawful",
+    "incorrect"
+   ],
+   "answer": "invalid",
+   "explanation": "",
+   "source": "১২তম প্রভাষক নিবন্ধন ১৫",
+   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ৯০৪",
+   "confidence": "high",
+   "into": "pbg-english-145"
+  },
+  {
    "id": "expert-ch58-0914-313",
    "subject": "English Language & Literature",
    "topic": "Idioms & Phrases",
@@ -8161,6 +8197,646 @@
    "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. 99",
    "confidence": "high",
    "into": "pb01_bapex_am_2023-008"
+  },
+  {
+   "id": "pbg-bangla-081",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: কাজী নজরুল ইসলাম",
+   "chapterId": null,
+   "question": "'অগ্নিবীণা' কাব্যের প্রথম কবিতা কোনটি?",
+   "options": [
+    "ধূমকেতু",
+    "বিদ্রোহী",
+    "অগ্রপথিক",
+    "প্রলয়োল্লাস"
+   ],
+   "answer": "প্রলয়োল্লাস",
+   "explanation": "কাজী নজরুল ইসলামের প্রথম কাব্যগ্রন্থ 'অগ্নিবীণা' (১৯২২)-এর প্রথম কবিতা 'প্রলয়োল্লাস' এবং দ্বিতীয় কবিতা 'বিদ্রোহী' ছিল।",
+   "source": "পেট্রোবাংলা: সুন্দরবন গ্যাস টেকনিশিয়ান/ড্রাফটম্যান ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ২৭৩ (পিডিএফ পৃ. ১০২)",
+   "confidence": "high",
+   "into": "bcs29-013"
+  },
+  {
+   "id": "pbg-bangla-094",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমাস",
+   "chapterId": null,
+   "question": "'পুষ্পসৌরভ' কোন সমাসের উদাহরণ?",
+   "options": [
+    "তৎপুরুষ",
+    "কর্মধারয়",
+    "বহুব্রীহি",
+    "অব্যয়ীভাব"
+   ],
+   "answer": "তৎপুরুষ",
+   "explanation": "পূর্বপদের বিভক্তির লোপে যে সমাস হয় এবং পরপদের অর্থ প্রাধান্য পায় তাকে তৎপুরুষ সমাস বলে। পুষ্পের সৌরভ = পুষ্পসৌরভ (ষষ্ঠী তৎপুরুষ সমাস)।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী জে. ম্যানেজার ২০২৪",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ২৯৬ (পিডিএফ পৃ. ১০৯)",
+   "confidence": "high",
+   "into": "bcs38-009"
+  },
+  {
+   "id": "pbg-bangla-097",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "শব্দের উৎস",
+   "chapterId": null,
+   "question": "'বাবা' কোন ভাষা থেকে আগত শব্দ?",
+   "options": [
+    "সংস্কৃত",
+    "হিন্দি",
+    "অহমিয়া",
+    "তুর্কি"
+   ],
+   "answer": "তুর্কি",
+   "explanation": "বাবা, বেগম, সুলতান, বন্দুক, চাকর, চকমক, দারোগা ইত্যাদি তুর্কি ভাষার শব্দ।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী জে. ম্যানেজার ২০২৪",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ২৯৬ (পিডিএফ পৃ. ১০৯)",
+   "confidence": "high",
+   "into": "bcs38-004"
+  },
+  {
+   "id": "pbg-bangla-098",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: রবীন্দ্রনাথ ঠাকুর",
+   "chapterId": null,
+   "question": "রবীন্দ্রনাথ ঠাকুর রচিত কৌতুক নাটক হচ্ছে:",
+   "options": [
+    "বৈকুণ্ঠের খাতা",
+    "বিবাহ-বিভ্রাট",
+    "হিতে বিপরীত",
+    "জামাই বারিক"
+   ],
+   "answer": "বৈকুণ্ঠের খাতা",
+   "explanation": "'বৈকুণ্ঠের খাতা' রবীন্দ্রনাথ ঠাকুর রচিত কৌতুক নাটক। 'বিবাহ-বিভ্রাট' অমৃতলাল বসুর এবং 'জামাই বারিক' দীনবন্ধু মিত্রের প্রহসন।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী জে. ম্যানেজার ২০২৪",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ২৯৬ (পিডিএফ পৃ. ১০৯)",
+   "confidence": "high",
+   "into": "bcs39-004"
+  },
+  {
+   "id": "pbg-bangla-101",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "পারিভাষিক শব্দ",
+   "chapterId": null,
+   "question": "'Hand out'-এর শুদ্ধ বাংলা পরিভাষা হচ্ছে:",
+   "options": [
+    "জ্ঞাপনপত্র",
+    "তথ্যপত্র",
+    "প্রচারপত্র",
+    "হস্তপত্র"
+   ],
+   "answer": "জ্ঞাপনপত্র",
+   "explanation": "'Hand out'-এর পারিভাষিক অর্থ জ্ঞাপনপত্র। এছাড়া 'Hand bill' অর্থ প্রচারপত্র এবং 'Hand note' অর্থ হস্তচিঠি।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী জে. ম্যানেজার ২০২৪",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ২৯৭ (পিডিএফ পৃ. ১০৯)",
+   "confidence": "high",
+   "into": "bcs39-098"
+  },
+  {
+   "id": "pbg-bangla-102",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "chapterId": null,
+   "question": "বেগম রোকেয়া সাখাওয়াত হোসেন-রচিত গ্রন্থ কোনটি?",
+   "options": [
+    "পদ্মমণি",
+    "পদ্মাবতী",
+    "পদ্মগোখরা",
+    "পদ্মরাগ"
+   ],
+   "answer": "পদ্মরাগ",
+   "explanation": "'পদ্মরাগ' বেগম রোকেয়া সাখাওয়াত হোসেনের রচিত একটি উপন্যাস (১৯২৪)। 'পদ্মাবতী' আলাওলের কাব্য এবং 'পদ্মগোখরা' কাজী নজরুল ইসলামের গল্প।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী জে. ম্যানেজার ২০২৪",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ২৯৭ (পিডিএফ পৃ. ১০৯)",
+   "confidence": "high",
+   "into": "bcs39-065"
+  },
+  {
+   "id": "pbg-bangla-114",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সন্ধি",
+   "chapterId": null,
+   "question": "'জনৈক' শব্দটির সন্ধিবিচ্ছেদ-",
+   "options": [
+    "জন + ইক",
+    "জন + এক",
+    "জনৈ + এক",
+    "জন + ঈক"
+   ],
+   "answer": "জন + এক",
+   "explanation": "অ-কার কিংবা আ-কারের পর এ-কার কিংবা ঐ-কার থাকলে উভয় মিলে ঐ-কার হয়। সুতরাং জন + এক = জনৈক।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড লাইনক্রু লেভেল ১ ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৩২৮ (পিডিএফ পৃ. ১১৮)",
+   "confidence": "high",
+   "into": "bcs29-015"
+  },
+  {
+   "id": "pbg-bangla-117",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: রবীন্দ্রনাথ ঠাকুর",
+   "chapterId": null,
+   "question": "রবীন্দ্রনাথ ঠাকুরের অতিপ্রাকৃত গল্প কোনটি?",
+   "options": [
+    "একরাত্রি",
+    "নষ্টনীড়",
+    "ক্ষুধিত পাষাণ",
+    "মধ্যবর্তিনী"
+   ],
+   "answer": "ক্ষুধিত পাষাণ",
+   "explanation": "রবীন্দ্রনাথ ঠাকুরের বিখ্যাত অতিপ্রাকৃত গল্পগুলোর মধ্যে 'ক্ষুধিত পাষাণ', 'কঙ্কাল', 'মণিহারা', 'নিশীথে' অন্যতম।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড লাইনক্রু লেভেল ১ ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৩২৮ (পিডিএফ পৃ. ১১৮)",
+   "confidence": "high",
+   "into": "bcs28-012"
+  },
+  {
+   "id": "pbg-bangla-144",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "এককথায় প্রকাশ",
+   "chapterId": null,
+   "question": "'মৃত্তিকা দিয়ে তৈরি' কথাটি সংকোচন করলে হবে-",
+   "options": [
+    "তন্ময়",
+    "মন্ময়",
+    "মৃন্ময়",
+    "চিন্ময়"
+   ],
+   "answer": "মৃন্ময়",
+   "explanation": "মৃত্তিকা দিয়ে তৈরি যা তাকে এককথায় মৃন্ময় বলে। অনুরূপভাবে, মৃগ চলাচলের রাস্তা- মার্গ, যা বপন করা হয়েছে- উপ্ত ইত্যাদি।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী সচিব/পরিচালক ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৩৪৬ (পিডিএফ পৃ. ১২৭)",
+   "confidence": "high",
+   "into": "bcs44-039"
+  },
+  {
+   "id": "pbg-bangla-146",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "সমাস",
+   "chapterId": null,
+   "question": "'চিকিৎসাশাস্ত্র' কোন সমাস?",
+   "options": [
+    "কর্মধারয়",
+    "বহুব্রীহি",
+    "অব্যয়ীভাব",
+    "তৎপুরুষ"
+   ],
+   "answer": "কর্মধারয়",
+   "explanation": "চিকিৎসা বিষয়ক শাস্ত্র = চিকিৎসাশাস্ত্র; এটি মধ্যপদলোপী কর্মধারয় সমাসের উদাহরণ।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী সচিব/পরিচালক ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৩৪৬ (পিডিএফ পৃ. ১২৭)",
+   "confidence": "high",
+   "into": "bcs43-028"
+  },
+  {
+   "id": "pbg-bangla-147",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "উপসর্গ",
+   "chapterId": null,
+   "question": "'অভাব' অর্থে ব্যবহৃত হয়েছে কোন উপসর্গটি?",
+   "options": [
+    "অকাজ",
+    "আবছায়া",
+    "আলুনি",
+    "নিখুঁত"
+   ],
+   "answer": "আলুনি",
+   "explanation": "বাংলা 'আ' উপসর্গটি নুনের অভাব অর্থে 'আলুনি' শব্দে ব্যবহৃত হয়েছে। অন্য অভাব অর্থে ব্যবহৃত শব্দের মধ্যে রয়েছে আকাঁড়া, আধোয়া ইত্যাদি।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী সচিব/পরিচালক ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৩৪৬ (পিডিএফ পৃ. ১২৭)",
+   "confidence": "high",
+   "into": "bcs41-128"
+  },
+  {
+   "id": "pbg-bangla-151",
+   "subject": "বাংলা ভাষা ও সাহিত্য",
+   "topic": "বাংলা সাহিত্য: আধুনিক যুগ",
+   "chapterId": null,
+   "question": "বাংলা সনেটের প্রবর্তক কে?",
+   "options": [
+    "দ্বিজেন্দ্রলাল রায়",
+    "রজনীকান্ত সেন",
+    "মাইকেল মধুসূদন দত্ত",
+    "রবীন্দ্রনাথ ঠাকুর"
+   ],
+   "answer": "মাইকেল মধুসূদন দত্ত",
+   "explanation": "বাংলা সাহিত্যে সনেট বা চতুর্দশপদী কবিতার প্রবর্তক মাইকেল মধুসূদন দত্ত। তাঁর রচিত প্রথম সনেট 'বঙ্গভাষা'।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী সচিব/পরিচালক ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৩৪৭ (পিডিএফ পৃ. ১২৭)",
+   "confidence": "high",
+   "into": "pbg-bangla-116"
+  },
+  {
+   "id": "pbg-bangladesh-044",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "সীমানা ও ভৌগোলিক অবস্থান",
+   "chapterId": null,
+   "question": "বাংলাদেশের সীমান্তবর্তী ভারতের রাজ্য কয়টি?",
+   "options": [
+    "৩টি",
+    "৪টি",
+    "৫টি",
+    "৬টি"
+   ],
+   "answer": "৫টি",
+   "explanation": "বাংলাদেশের সীমান্তবর্তী ভারতের রাজ্য ৫টি—আসাম, মেঘালয়, ত্রিপুরা, মিজোরাম ও পশ্চিমবঙ্গ।",
+   "source": "পেট্রোবাংলা: সুন্দরবন গ্যাস টেকনিশিয়ান/ড্রাফটম্যান ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ২৭৬ (পিডিএফ পৃ. ১০৪)",
+   "confidence": "high",
+   "into": "bcs41-199"
+  },
+  {
+   "id": "pbg-bangladesh-092",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "বাংলাদেশের সংবিধান",
+   "chapterId": null,
+   "question": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান প্রবর্তিত হয়-",
+   "options": [
+    "১৭ এপ্রিল, ১৯৭১",
+    "১৬ ডিসেম্বর, ১৯৭২",
+    "৭ মার্চ, ১৯৭২",
+    "২৬ মার্চ, ১৯৭৩"
+   ],
+   "answer": "১৬ ডিসেম্বর, ১৯৭২",
+   "explanation": "সন্দেহ: বইয়ে প্রশ্ন নম্বর ৩৫-এর স্থলে ৫ মুদ্রিত — গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান ১৯৭২ সালের ৪ নভেম্বর গণপরিষদে গৃহীত হয় এবং একই বছরের ১৬ ডিসেম্বর (বিজয় দিবস) থেকে কার্যকর বা প্রবর্তিত হয়।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী সচিব/পরিচালক ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৩৫০ (পিডিএফ পৃ. ১২৯)",
+   "confidence": "low",
+   "into": "bcs40-091"
+  },
+  {
+   "id": "pbg-bangladesh-100",
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "topic": "আইন ও প্রশাসন",
+   "chapterId": null,
+   "question": "বাংলাদেশের প্রধান আইন কর্মকর্তা হলেন-",
+   "options": [
+    "আইনমন্ত্রী",
+    "আইন সচিব",
+    "অ্যাটর্নি জেনারেল",
+    "প্রধান বিচারপতি"
+   ],
+   "answer": "অ্যাটর্নি জেনারেল",
+   "explanation": "সংবিধানের ৬৪(১) অনুচ্ছেদ অনুসারে রাষ্ট্রপতি কর্তৃক নিযুক্ত অ্যাটর্নি জেনারেল হলেন বাংলাদেশ সরকারের প্রধান আইন কর্মকর্তা।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী সচিব/পরিচালক ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৩৫১ (পিডিএফ পৃ. ১২৯)",
+   "confidence": "high",
+   "into": "bcs43-079"
+  },
+  {
+   "id": "pbg-english-102",
+   "subject": "English Language & Literature",
+   "topic": "Interchange of Parts of Speech",
+   "chapterId": null,
+   "question": "What is the adjective form of the word 'people'?",
+   "options": [
+    "populous",
+    "popularity",
+    "popular",
+    "popularize"
+   ],
+   "answer": "populous",
+   "explanation": "'People' শব্দের adjective রূপ হলো 'Populous' (জনবহুল)। এর verb রূপ 'Populate'।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী জে. ম্যানেজার ২০২৪",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ২৯৭ (পিডিএফ পৃ. ১০৯)",
+   "confidence": "high",
+   "into": "bcs43-053"
+  },
+  {
+   "id": "pbg-english-103",
+   "subject": "English Language & Literature",
+   "topic": "Vocabulary",
+   "chapterId": null,
+   "question": "The word \"to genuflect\" means –",
+   "options": [
+    "to be genuine",
+    "to reflect",
+    "to bend the knee",
+    "to be flexible"
+   ],
+   "answer": "to bend the knee",
+   "explanation": "'Genuflect' শব্দটির অর্থ সম্ভ্রম বা আনুগত্য প্রদর্শনে নতজানু হওয়া বা হাঁটু বাঁকানো (to bend the knee)।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী জে. ম্যানেজার ২০২৪",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ২৯৮ (পিডিএফ পৃ. ১১০)",
+   "confidence": "high",
+   "into": "bcs43-056"
+  },
+  {
+   "id": "pbg-english-105",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "chapterId": null,
+   "question": "Fill in the gap: Birds fly ___ in the sky.",
+   "options": [
+    "at large",
+    "random",
+    "at a stitch",
+    "are long"
+   ],
+   "answer": "at large",
+   "explanation": "'At large' একটি idiom যার অর্থ স্বাধীনভাবে বা মুক্তভাবে (freely)। আকাশে পাখিদের মুক্তভাবে ওড়ার অর্থে 'at large' উপযুক্ত।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী জে. ম্যানেজার ২০২৪",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ২৯৮ (পিডিএফ পৃ. ১১০)",
+   "confidence": "high",
+   "into": "bcs43-059"
+  },
+  {
+   "id": "pbg-english-107",
+   "subject": "English Language & Literature",
+   "topic": "Synonym",
+   "chapterId": null,
+   "question": "Identify the correct synonym for the word magnanimous –",
+   "options": [
+    "unkind",
+    "generous",
+    "revengeful",
+    "friendly"
+   ],
+   "answer": "generous",
+   "explanation": "'Magnanimous' শব্দের অর্থ মহানুভব বা উদার। এর সঠিক synonym হলো 'generous' (উদার, দানশীল)।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী জে. ম্যানেজার ২০২৪",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ২৯৮ (পিডিএফ পৃ. ১১০)",
+   "confidence": "high",
+   "into": "bcs26-056"
+  },
+  {
+   "id": "pbg-english-109",
+   "subject": "English Language & Literature",
+   "topic": "Foreign Phrases",
+   "chapterId": null,
+   "question": "The phrase \"sine die\" means –",
+   "options": [
+    "half-heartedly",
+    "fixed",
+    "doubtfully",
+    "Uncertain"
+   ],
+   "answer": "Uncertain",
+   "explanation": "'Sine die' একটি ল্যাটিন ফ্রেজ যার অর্থ অনির্দিষ্টকালের জন্য বা নিশ্চিত কোনো তারিখ নির্ধারণ না করে (without fixing a day; uncertain)।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী জে. ম্যানেজার ২০২৪",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ২৯৮ (পিডিএফ পৃ. ১১০)",
+   "confidence": "high",
+   "into": "bcs43-069"
+  },
+  {
+   "id": "pbg-english-110",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "chapterId": null,
+   "question": "Identify the word which is spelt incorrectly:",
+   "options": [
+    "fluctuation",
+    "remission",
+    "ocassion",
+    "decision"
+   ],
+   "answer": "ocassion",
+   "explanation": "'ocassion' বানানটি ভুল; এর সঠিক বানান হলো 'Occasion' (উপলক্ষ)।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী জে. ম্যানেজার ২০২৪",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ২৯৮ (পিডিএফ পৃ. ১১০)",
+   "confidence": "high",
+   "into": "bcs43-043"
+  },
+  {
+   "id": "pbg-english-111",
+   "subject": "English Language & Literature",
+   "topic": "Correct Spelling",
+   "chapterId": null,
+   "question": "Identify the word which is spelt incorrectly:",
+   "options": [
+    "fluctuation",
+    "remission",
+    "ocassion",
+    "decision"
+   ],
+   "answer": "ocassion",
+   "explanation": "২২ ও ২৩ নং প্রশ্নে মূল প্রশ্নপত্রে একই প্রশ্ন মুদ্রিত ছিল। সঠিক বানান Occasion।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী জে. ম্যানেজার ২০২৪",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ২৯৮ (পিডিএফ পৃ. ১১০)",
+   "confidence": "high",
+   "into": "bcs43-043"
+  },
+  {
+   "id": "pbg-english-148",
+   "subject": "English Language & Literature",
+   "topic": "Subject-Verb Agreement",
+   "chapterId": null,
+   "question": "Three-fourths of the work _____ finished.",
+   "options": [
+    "have been",
+    "had",
+    "has been",
+    "were"
+   ],
+   "answer": "has been",
+   "explanation": "ভগ্নাংশের পর uncountable noun (work) থাকলে verb সর্বদাই singular হয়। তাই সঠিক উত্তর 'has been'।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী সচিব/পরিচালক ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৩৪৭ (পিডিএফ পৃ. ১২৭)",
+   "confidence": "high",
+   "into": "pb19_petrobangla_am_2011-012"
+  },
+  {
+   "id": "pbg-english-150",
+   "subject": "English Language & Literature",
+   "topic": "Idioms & Phrases",
+   "chapterId": null,
+   "question": "'By and large' means -",
+   "options": [
+    "Everywhere",
+    "very large",
+    "mostly",
+    "far away"
+   ],
+   "answer": "mostly",
+   "explanation": "'By and large' ফ্রেজটির অর্থ অধিকাংশ ক্ষেত্রে বা মোটামুটিভাবে (mostly / on the whole)।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী সচিব/পরিচালক ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৩৪৭ (পিডিএফ পৃ. ১২৭)",
+   "confidence": "high",
+   "into": "bcs44-056"
+  },
+  {
+   "id": "pbg-english-154",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "chapterId": null,
+   "question": "He gave up.......... football when he got married.",
+   "options": [
+    "to play",
+    "playing",
+    "play",
+    "of playing"
+   ],
+   "answer": "playing",
+   "explanation": "Prepositionযুক্ত phrase যেমন 'give up'-এর পর কোনো verb আসলে তার সাথে -ing যুক্ত হয় (gerund)।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী সচিব/পরিচালক ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৩৪৮ (পিডিএফ পৃ. ১২৮)",
+   "confidence": "high",
+   "into": "bcs26-079"
+  },
+  {
+   "id": "pbg-english-156",
+   "subject": "English Language & Literature",
+   "topic": "Right Form of Verbs",
+   "chapterId": null,
+   "question": "As the sun — I decided to go out.",
+   "options": [
+    "shines",
+    "has shone",
+    "shine",
+    "was shining"
+   ],
+   "answer": "was shining",
+   "explanation": "অতীতে দুটি কাজ একসাথে ঘটার ক্ষেত্রে 'As' যুক্ত ক্লজটি Past continuous tense হয় এবং অপর ক্লজটি Past indefinite tense হয়।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী সচিব/পরিচালক ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৩৪৮ (পিডিএফ পৃ. ১২৮)",
+   "confidence": "high",
+   "into": "bcs26-073"
+  },
+  {
+   "id": "pbg-math-108",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বাস্তব সংখ্যা",
+   "chapterId": null,
+   "question": "৬০ থেকে ৮০ এর মধ্যবর্তী বৃহত্তম ও ক্ষুদ্রতম মৌলিক সংখ্যার অন্তর হবে-",
+   "options": [
+    "৮",
+    "১২",
+    "১৮",
+    "১৪০"
+   ],
+   "answer": "১৮",
+   "explanation": "৬০ থেকে ৮০ এর মধ্যবর্তী ক্ষুদ্রতম মৌলিক সংখ্যা ৬১ এবং বৃহত্তম মৌলিক সংখ্যা ৭৯। এদের অন্তর = ৭৯ - ৬১ = ১৮।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড লাইনক্রু লেভেল ১ ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৩৩০ (পিডিএফ পৃ. ১১৯)",
+   "confidence": "high",
+   "into": "bcs27-050"
+  },
+  {
+   "id": "pbg-math-109",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বাস্তব সংখ্যা",
+   "chapterId": null,
+   "question": "৬০ থেকে ৮০ এর মধ্যবর্তী বৃহত্তম ও ক্ষুদ্রতম মৌলিক সংখ্যার অন্তর হবে-",
+   "options": [
+    "৮",
+    "১২",
+    "১৮",
+    "১৪০"
+   ],
+   "answer": "১৮",
+   "explanation": "৬০ থেকে ৮০-এর মধ্যে ক্ষুদ্রতম মৌলিক সংখ্যা ৬১ এবং বৃহত্তম মৌলিক সংখ্যা ৭৯। সুতরাং অন্তর = ৭৯ - ৬১ = ১৮।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী পরিচালক (অর্থ) ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৩৩৮ (পিডিএফ পৃ. ১২৩)",
+   "confidence": "high",
+   "into": "bcs27-050"
+  },
+  {
+   "id": "pbg-math-119",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "সুদকষা",
+   "chapterId": null,
+   "question": "বার্ষিক ১০% মুনাফায় ৮০০ টাকার ২ বছরের চক্রবৃদ্ধি মূলধন কত?",
+   "options": [
+    "৯৪০ টাকা",
+    "৯৬০ টাকা",
+    "৯৬৮ টাকা",
+    "৯৮০ টাকা"
+   ],
+   "answer": "৯৬৮ টাকা",
+   "explanation": "চক্রবৃদ্ধি মূলধন C = P(১ + r)^n = ৮০০(১ + ১০/১০০)^২ = ৮০০ × (১১/১০) × (১১/১০) = ৯৬৮ টাকা।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী সচিব/পরিচালক ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৩৪৮ (পিডিএফ পৃ. ১২৮)",
+   "confidence": "high",
+   "into": "bcs41-073"
+  },
+  {
+   "id": "pbg-math-127",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "লাভ-ক্ষতি",
+   "chapterId": null,
+   "question": "ক্রয় মূল্য বিক্রয় মূল্যের দ্বিগুণ হলে শতকরা লাভ বা ক্ষতির পরিমাণ কত?",
+   "options": [
+    "লাভ ২৫%",
+    "ক্ষতি ২৫%",
+    "লাভ ১০%",
+    "ক্ষতি ৫০%"
+   ],
+   "answer": "ক্ষতি ৫০%",
+   "explanation": "ধরি ক্রয়মূল্য ১০০ টাকা, তাহলে বিক্রয়মূল্য ৫০ টাকা। ক্ষতি = ১০০ - ৫০ = ৫০ টাকা, অর্থাৎ ক্ষতি ৫০%।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী সচিব/পরিচালক ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৩৪৯ (পিডিএফ পৃ. ১২৮)",
+   "confidence": "high",
+   "into": "bcs44-092"
+  },
+  {
+   "id": "pbg-math-130",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "ক্ষেত্রফল",
+   "chapterId": null,
+   "question": "একটি আয়তক্ষেত্রের দৈর্ঘ্য ৫% বৃদ্ধি করলে তার ক্ষেত্রফল শতকরা কত বৃদ্ধি পাবে?",
+   "options": [
+    "৫%",
+    "১০%",
+    "২০%",
+    "২৫%"
+   ],
+   "answer": "৫%",
+   "explanation": "প্রস্থ অপরিবর্তিত রেখে শুধুমাত্র দৈর্ঘ্য ৫% বৃদ্ধি করলে ক্ষেত্রফলও সরাসরি ৫% বৃদ্ধি পাবে।",
+   "source": "পেট্রোবাংলা: পল্লী বিদ্যুতায়ন বোর্ড সহকারী সচিব/পরিচালক ২০২৩",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৩৪৯ (পিডিএফ পৃ. ১২৮)",
+   "confidence": "high",
+   "into": "bcs41-068"
+  },
+  {
+   "id": "pbg-math-138",
+   "subject": "গাণিতিক যুক্তি",
+   "topic": "বহুভুজ",
+   "chapterId": null,
+   "question": "একটি পঞ্চভুজের সমষ্টি-",
+   "options": [
+    "৪ সমকোণ",
+    "৮ সমকোণ",
+    "৬ সমকোণ",
+    "১০ সমকোণ"
+   ],
+   "answer": "৬ সমকোণ",
+   "explanation": "n বাহুবিশিষ্ট বহুভুজের অন্তঃকোণগুলোর সমষ্টি = (2n - 4) সমকোণ। পঞ্চভুজের জন্য = (2 × 5 - 4) = 6 সমকোণ।",
+   "source": "পেট্রোবাংলা: নেসকো সাব-স্টেশন অ্যাটেনডেন্ট ২০২৪",
+   "bcs": null,
+   "answerSource": "Eminent পেট্রোবাংলা জব সলিউশন, পৃ. ৫৫৯ (পিডিএফ পৃ. ১৩৫)",
+   "confidence": "high",
+   "into": "bcs34-091"
   }
  ]
 }

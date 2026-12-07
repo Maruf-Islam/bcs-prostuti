@@ -109,3 +109,18 @@ next = **Routine 3** (idioms 101–).
 | reading streams | Topic of each chapters.pdf (8 pp) | content/toc/*.json | 12 streams, 225 chapters |
 | vocabulary | Word Smart I p1–3, II p2 | content/vocab/wordsmart.json | 84 |
 | idioms | Routine 1 pp 24–40, Routine 2 pp 15–31 | content/memo/idioms-vm.json | 108 |
+
+## Gemini extraction (scripts/ingest/gemini_extract.py)
+| date | pdf | pages | file | questions | low | skipped | model |
+|---|---|---|---|---|---|---|---|
+| 2026-12-07 | ilide.info-petrobangla-jobsolution-eminent-pr_c45e293300583d3bb3e7a7eab0dc1875.pdf | 79–138 | content/questions/petrobangla/pbg_b.json | 754 | 48 | 139 (79/1: professional/post-specific subject (Accounting/Finance); 79/2: professional/post-specific subject (Accounting/Finance); 79/3: professional/post-specific subject (Accounting/Finance); 79/4: professional/post-specific subject (Accounting/Finance); 81/10: পৃষ্ঠার শুরুতে পূর্ববর্তী পৃষ্ঠার ১০ নম্বর প্রশ্নের ব্যাখ্যার অবশিষ্টাংশ রয়েছে।; 89/61: professional / post-specific question (Accounting); 89/62: professional / post-specific question (Finance); 90/63: professional / post-specific question (Accounting)) | gemini-3.8-flash |
+
+**Petrobangla part B (2026-12-07):** PDF 79–138 → `content/questions/petrobangla/pbg_b.json` (754 extracted → 722 after dedupe,
+34 repeats merged into existing questions' `source`; every question has an explanation). Spot-check by Claude: all 39
+বানান/সন্ধি/সমাস/বর্ণ items reviewed, p.134 Q2 and p.130 Q1 compared with the page image; 5 random items verified
+(science-031, math-032, bangla-109, science-054, math-003 recomputed). Fixed: 12 options "কোনোহি নয়" → "কোনোটিই নয়" (misread);
+bangla-152 (unreadable scan) and bangla-056 (two right options) moved to low.
+**RESUME HERE (Petrobangla):** PDF pages 139–172 still to extract (Gemini 503 overload on 2026-12-07). Use a NEW pack/prefix so
+ids don't collide: `gemini_extract.py "<petro pdf>" --first 139 --last 172 --out content/questions/petrobangla/pbg_c.json
+--pack petro-c --source map --exam-map scripts/ingest/petro/exam_map.json --book "Eminent পেট্রোবাংলা জব সলিউশন" --id-prefix pbgc
+--split-halves --general-only`. Then BCIC QB (see above), Ovizatri, শীকর.

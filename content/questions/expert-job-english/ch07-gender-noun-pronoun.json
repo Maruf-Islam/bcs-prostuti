@@ -1381,23 +1381,6 @@
    "confidence": "high"
   },
   {
-   "id": "expert-ch07-0111-95",
-   "subject": "English Language & Literature",
-   "topic": "Gender",
-   "question": "Which of the following in the Masculine gender of ‘Deer’?",
-   "options": [
-    "mate",
-    "duck",
-    "doe",
-    "buck"
-   ],
-   "answer": "buck",
-   "explanation": "",
-   "source": "বাংলাদেশ ˆতল, গ্যাস ও খনিজ সম্পদ করপোরেশন পেটো্রাবাংলা’র হিসাব সহকারী - ১৯",
-   "answerSource": "Expert- Job English (মো. আব্দুল আলীম), পৃ. ১০৩",
-   "confidence": "high"
-  },
-  {
    "id": "expert-ch07-0111-96",
    "subject": "English Language & Literature",
    "topic": "Gender",
