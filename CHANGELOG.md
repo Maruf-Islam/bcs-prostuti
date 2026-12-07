@@ -4,6 +4,8 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+
+## v1.27 — ২০২৬-১২-০৭
 - Restoring a backup made by the new web version keeps your questions, notes and sync state; every restore first saves a safety copy.
 
 ## v1.26 — ২০২৬-১২-০৭
