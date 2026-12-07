@@ -1,4 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { addNote, deleteLocalNote, findDuplicate, GENERAL, localNotes, MAX_NOTE_BYTES, noteKey, titleOf } from "../data/notes";
+import { config } from "../data/config";
+import { useKnobs } from "../data/settings";
+import { useLiveQuery } from "dexie-react-hooks";
 import { listNotes, noteHtml, noteId, noteLocal, noteState, quotes, resetNote, saveNoteLocal, saveNoteState, withBridge, type NoteRow, type Quote } from "../data/notes";
 import { subjectLabel } from "../data/config";
 import { show } from "../core/bn";
@@ -22,22 +26,51 @@ export function NotesScreen() {
   );
 }
 
+type ListedNote = NoteRow & { local?: boolean };
+
 function NoteList() {
-  const [list, setList] = useState<NoteRow[] | null>(null);
+  const [lib, setLib] = useState<NoteRow[] | null>(null);
   const [err, setErr] = useState<string | null>(null);
   const [q, setQ] = useState("");
   const [subject, setSubject] = useState<string | null>(null);
+  const [msg, setMsg] = useState<string | null>(null);
+  const [pending, setPending] = useState<{ html: string; title: string } | null>(null);
+  const [refresh, setRefresh] = useState(0);
+  const input = useRef<HTMLInputElement>(null);
+  const mine = useLiveQuery(localNotes, [], []);
   useEffect(() => {
-    listNotes(false).then((l) => l.length && setList(l));
-    listNotes(true).then(setList).catch((e) => setErr(String(e.message ?? e)));
-  }, []);
-  const subjects = useMemo(() => [...new Set((list ?? []).map((n) => n.subject))], [list]);
-  if (!list) return err ? <Message text={`Couldn't load notes: ${err}`} kind="err" /> : <Loading />;
+    listNotes(false).then((l) => l.length && setLib(l));
+    // offline / library unreachable: still show private notes and the Import button
+    listNotes(true).then(setLib).catch((e) => { setErr(String(e.message ?? e)); setLib((l) => l ?? []); });
+  }, [refresh]);
+  const list: ListedNote[] | null = lib && [...mine.map((n) => ({ sha: n.sha, title: n.title, subject: n.subject, size: n.html.length, created_at: n.addedAt, local: true })), ...lib];
+  const subjects = useMemo(() => [...new Set((list ?? []).map((n) => n.subject))], [lib, mine]);
+
+  async function pick(f: File | undefined) {
+    if (input.current) input.current.value = "";
+    if (!f) return;
+    if (f.size > MAX_NOTE_BYTES) { setMsg("That file is larger than 6 MB — too big for the shared library."); return; }
+    const html = await f.text();
+    if (!/<[a-z!]/i.test(html)) { setMsg("That doesn't look like an HTML file."); return; }
+    const dup = await findDuplicate(await noteKey(html));
+    if (dup) { setMsg(`This note already exists: “${dup}”.`); return; }
+    setPending({ html, title: titleOf(html) ?? f.name.replace(/\.[^.]*$/, "") });
+  }
+
+  if (!list) return <Loading />;
   const s = q.trim().toLowerCase();
   const shown = list.filter((n) => (!subject || n.subject === subject) && (!s || n.title.toLowerCase().includes(s))).sort((a, b) => a.title.localeCompare(b.title));
   return (
     <>
-      <div className="pad"><input className="field" placeholder="Search notes" value={q} onChange={(e) => setQ(e.target.value)} /></div>
+      <div className="pad row">
+        <input className="field grow" placeholder="Search notes" value={q} onChange={(e) => setQ(e.target.value)} />
+        <button className="btn" onClick={() => input.current?.click()}>+ Import HTML</button>
+      </div>
+      <input ref={input} type="file" accept=".html,.htm,text/html" hidden onChange={(e) => pick(e.target.files?.[0])} />
+      <Message text={msg} onClose={() => setMsg(null)} />
+      {err && !lib?.length && <Message text={`Couldn't reach the shared library (${err.slice(0, 80)}) — showing notes saved in this browser.`} kind="err" />}
+      {pending && <ImportNoteDialog title={pending.title} onCancel={() => setPending(null)}
+        onSave={async (title, subj, share) => { const html = pending.html; setPending(null); setMsg("Saving…"); setMsg(await addNote(html, title, subj, share)); setRefresh((r) => r + 1); }} />}
       <div className="chips" style={{ paddingTop: 8 }}>
         <button className={`chip ${!subject ? "on" : ""}`} onClick={() => setSubject(null)}>All · {list.length}</button>
         {subjects.map((x) => <button key={x} className={`chip ${subject === x ? "on" : ""}`} onClick={() => setSubject(subject === x ? null : x)}>{subjectLabel(x)}</button>)}
@@ -48,11 +81,44 @@ function NoteList() {
           <h3>{show(n.title)}</h3>
           <div className="row wrap" style={{ marginTop: 6 }}>
             <Stamp>{subjectLabel(n.subject)}</Stamp>
-            <span className="muted small">{Math.max(1, Math.round(n.size / 1024))} KB</span>
+            {n.local && <Stamp color="var(--ink2)">Private · this browser</Stamp>}
+            <span className="muted small grow">{Math.max(1, Math.round(n.size / 1024))} KB</span>
+            {n.local && <button className="btn text small" onClick={(e) => {
+              e.stopPropagation();
+              if (confirm(`Delete “${n.title}” from this browser?`)) deleteLocalNote(n.sha);
+            }}>Delete</button>}
           </div>
         </Card>
       ))}</div>
     </>
+  );
+}
+
+/** Title + subject for a just-picked note, and whether it goes to the shared library. */
+function ImportNoteDialog({ title, onSave, onCancel }: { title: string; onSave: (t: string, s: string, share: boolean) => void; onCancel: () => void }) {
+  const knobs = useKnobs();
+  const [t, setT] = useState(title);
+  const [subj, setSubj] = useState(GENERAL);
+  const [share, setShare] = useState(knobs.shareMine !== false);
+  const subjects = [GENERAL, ...config.subjects.map((x) => x.name)];
+  return (
+    <div className="overlay" onClick={onCancel}>
+      <div className="dialog" onClick={(e) => e.stopPropagation()}>
+        <h3>Note details</h3>
+        <label className="lbl">Title</label>
+        <input className="field" value={t} onChange={(e) => setT(e.target.value)} />
+        <label className="lbl">Subject</label>
+        <div className="row wrap">{subjects.map((x) => <button key={x} className={`chip ${subj === x ? "on" : ""}`} onClick={() => setSubj(x)}>{x === GENERAL ? "General" : subjectLabel(x)}</button>)}</div>
+        <label className="row" style={{ marginTop: 14, cursor: "pointer" }}>
+          <input type="checkbox" checked={share} onChange={(e) => setShare(e.target.checked)} style={{ width: 20, height: 20 }} />
+          <span className="grow"><b>Share with everyone</b><br /><span className="muted small">Goes to the shared library — you'll also see it in the phone app. The same file is never stored twice. Off = this browser only.</span></span>
+        </label>
+        <div className="row" style={{ justifyContent: "flex-end", marginTop: 14 }}>
+          <button className="btn outline" onClick={onCancel}>Cancel</button>
+          <button className="btn" disabled={!t.trim()} onClick={() => onSave(t.trim(), subj, share)}>Save</button>
+        </div>
+      </div>
+    </div>
   );
 }
 

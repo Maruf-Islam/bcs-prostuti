@@ -1,9 +1,10 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { importFile } from "../data/importer";
 import { useLiveQuery } from "dexie-react-hooks";
 import { db } from "../data/db";
 import { ALL, FIX, counts, entries, examLabel, useBankVersion } from "../data/bank";
 import { isDue } from "../core/srs";
-import { date } from "../core/bn";
+import { date, show } from "../core/bn";
 import { fromEpochDay, epochDay } from "../core/day";
 import { fmtNet, modeLabel } from "../core/quiz";
 import { Card, ScreenHeader } from "../ui/components";
@@ -58,6 +59,7 @@ export function ExamsScreen() {
             </button>
           ))}
         </div>
+        <ImportRow />
       </Card>
       </div>
       {finished.length > 1 && (
@@ -77,6 +79,55 @@ export function ExamsScreen() {
           ))}
         </>
       )}
+    </>
+  );
+}
+
+const FORMAT = `[
+  {
+    "question": "'মহানবী' কোন সমাস?",
+    "options": ["কর্মধারয়", "তৎপুরুষ", "বহুব্রীহি", "দ্বিগু"],
+    "answer": "কর্মধারয়",
+    "exam": "৪৪তম বিসিএস",
+    "year": "2022",
+    "explanation": "মহান যে নবী = মহানবী (কর্মধারয়)।",
+    "subject": "Bangla",
+    "topic": "সমাস"
+  }
+]
+• answer: the option text, or "B" / "খ" / 2
+• options: ["…"] or {"A": "…", "B": "…"}
+• subject, topic, explanation, year are optional —
+  subject/topic are worked out from the question
+• {"questions": [ … ]} works too
+• a mistake-bank export (with myAnswer / wrongCount) goes to Mistakes`;
+
+/** "+ Import questions (JSON)": one or more files; own MCQs → the bank (and the shared library), mistake exports → Mistakes. */
+function ImportRow() {
+  const input = useRef<HTMLInputElement>(null);
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState<string | null>(null);
+  const [format, setFormat] = useState(false);
+  async function pick(files: FileList | null) {
+    if (!files?.length) return;
+    setBusy(true);
+    const lines: string[] = [];
+    for (const f of Array.from(files)) lines.push(await importFile(f.name, await f.text()).catch((e) => `${f.name}: import failed (${e.message})`));
+    setMsg(show(lines.join("\n")));
+    setBusy(false);
+    if (input.current) input.current.value = "";
+  }
+  return (
+    <>
+      <hr className="rule" />
+      <div className="row">
+        <button className="btn text" style={{ paddingLeft: 0 }} disabled={busy} onClick={() => input.current?.click()}>{busy ? "Importing…" : "+ Import questions (JSON)"}</button>
+        <span className="grow" />
+        <button className="btn text small" onClick={() => setFormat(!format)}>{format ? "Hide format" : "Format"}</button>
+      </div>
+      <input ref={input} type="file" accept="application/json,.json,text/plain" multiple hidden onChange={(e) => pick(e.target.files)} />
+      {format && <pre className="muted small" style={{ whiteSpace: "pre-wrap", margin: 0 }}>{FORMAT}</pre>}
+      {msg && <div className="msg row" style={{ marginTop: 8, whiteSpace: "pre-wrap" }}><div className="grow">{msg}</div><button className="btn text" onClick={() => setMsg(null)}>OK</button></div>}
     </>
   );
 }

@@ -45,8 +45,8 @@ GitHub-style progress heatmap. **No daily routine/tasks on the web** (they stay 
    (the user's + the library) with revision.
 5. **Progress** — heatmap (green = opened the app on phone or web, or studied), current/longest streak, totals.
    Phone records opened days in kv `activity.opened`; backups merge them.
-Later, if wanted: own-question JSON import, mistake-bank JSON import/export, community MCQs, adding notes/quotes on the
-web, PWA install.
+Done later the same day: own-question JSON import (+ mistake-bank export import), HTML note import.
+Later, if wanted: mistake-bank export, downloading community MCQs, adding quotes on the web, PWA install.
 
 ## Owner setup (once)
 1. Supabase → SQL Editor → run `scripts/web/supabase_web.sql`.

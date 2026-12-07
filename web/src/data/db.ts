@@ -6,6 +6,8 @@ import type {
   VocabProgress, VocabWord,
 } from "./types";
 
+export interface LocalNote { sha: string; title: string; subject: string; html: string; addedAt: string }
+
 /** Device-only bookkeeping (content hashes, last sync) — never exported in a backup. */
 export interface Meta { key: string; value: string }
 
@@ -18,6 +20,8 @@ export class BcsDb extends Dexie {
   meta!: EntityTable<Meta, "key">;
   /** Downloaded HTML of community notes (cache; re-downloadable). */
   noteHtml!: EntityTable<{ sha: string; html: string }, "sha">;
+  /** Notes imported on the web and kept private (not in the library): this browser only. */
+  localNotes!: EntityTable<LocalNote, "sha">;
 
   tasks!: EntityTable<TaskEntity, "id">;
   dayPlans!: EntityTable<DayPlan, "day">;
@@ -47,6 +51,7 @@ export class BcsDb extends Dexie {
       entries: "++id, weekStart, kind",
     });
     this.version(2).stores({ noteHtml: "sha" });
+    this.version(3).stores({ localNotes: "sha" });
   }
 }
 

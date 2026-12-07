@@ -359,6 +359,13 @@ Full browser version of the app (decisions in WEB_PLAN.md): Vite + React + TypeS
   the signed-in session), HTML cached in Dexie `noteHtml`, shown in a sandboxed iframe (`allow-scripts`, no same-origin)
   with a postMessage bridge = `notebookAppApi` + in-memory localStorage; state in kv `note.state.<phone note id>`
   (`notes.index` shareKey → id, else `c-<sha12>`). Quotes = kv `quotes` + library ones not in it.
+- **Imports on the web**: Exams → "+ Import questions (JSON)" (`data/importer.ts`, `core/importParse.ts` = ports of
+  SimpleQuestions + QuestionSorter + the mistake-export parser): own MCQs → Dexie `_file "user"` rows `imp-<sha1(normKey)>`
+  (a question already in the bank is not added; only user rows take the new exam name), shared to the community
+  `questions` table like the phone (same key, kv `community.questions.sent`, honours `shareMine`); mistake exports →
+  Mistakes (merged). Notes → "+ Import HTML" (title from <title>/<h1>, subject, "Share with everyone" = insert into
+  community `notes`, phone gets it too; off or offline → Dexie `localNotes`, this browser only, id `w-<sha12>`, deletable).
+  Duplicate notes (CommunityKeys.noteKey) are refused.
 - **Activity / heatmap**: kv `activity.opened` = sorted JSON list of epoch days the app was opened; phone appends in
   `MainActivity.onResume` (`core/Activity.kt`), web on start/visibility. Restores and web imports **union** the lists
   (`BackupFile.mergeKv`, web `importBackup`). Web Progress = GitHub heatmap (Sat–Fri rows, 53 weeks; count = opened 1 +

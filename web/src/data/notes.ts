@@ -15,6 +15,7 @@ async function phoneNotes(): Promise<PhoneNote[]> {
 
 /** Same id the phone uses for this note: its own copy (shared from the phone) or "c-<sha12>" (CommunityKeys.noteId). */
 export async function noteId(sha: string): Promise<string> {
+  if (await db.localNotes.get(sha)) return "w-" + sha.slice(0, 12);
   const mine = (await phoneNotes()).find((n) => n.shareKey === sha || n.key === sha);
   return mine?.id ?? "c-" + sha.slice(0, 12);
 }
@@ -42,6 +43,8 @@ export async function listNotes(refresh = true): Promise<NoteRow[]> {
 }
 
 export async function noteHtml(sha: string): Promise<string> {
+  const local = await db.localNotes.get(sha);
+  if (local) return local.html;
   const c = await db.noteHtml.get(sha);
   if (c) return c.html;
   const { data, error } = await supabase.from("notes").select("html").eq("sha", sha).single();
@@ -110,4 +113,57 @@ export async function quotes(): Promise<Quote[]> {
   }
   const have = new Set(mine.map((q) => quoteKey(q.text)));
   return [...mine, ...lib.filter((q) => !have.has(quoteKey(q.text)))];
+}
+
+// ---------- importing a note ----------
+export const GENERAL = "General";
+/** CommunityKeys.noteKey: SHA-256 of the HTML without ASCII whitespace (the server computes the same). */
+export async function noteKey(html: string): Promise<string> {
+  const h = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(html.replace(/[ \t\n\r\f\v]+/g, "")));
+  return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+/** <title>, else the first <h1>, else null (like the phone's NoteHtml.title). */
+export function titleOf(html: string): string | null {
+  const strip = (s: string) => s.replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+  const t = /<title[^>]*>([\s\S]*?)<\/title>/i.exec(html)?.[1] ?? /<h1[^>]*>([\s\S]*?)<\/h1>/i.exec(html)?.[1];
+  return t && strip(t) ? strip(t).slice(0, 200) : null;
+}
+
+export const MAX_NOTE_BYTES = 6_000_000;
+
+/** Already here? Library notes and private ones. */
+export async function findDuplicate(sha: string): Promise<string | null> {
+  const local = await db.localNotes.get(sha);
+  if (local) return local.title;
+  const lib = (await listNotes(false)).find((n) => n.sha === sha);
+  return lib?.title ?? null;
+}
+
+/**
+ * Add an imported note. share = into the community library (everyone, the phone too — a note already there is not stored
+ * twice); otherwise kept in this browser only. Returns a message.
+ */
+export async function addNote(html: string, title: string, subject: string, share: boolean): Promise<string> {
+  const sha = await noteKey(html);
+  if (!share) {
+    await db.localNotes.put({ sha, title, subject, html, addedAt: new Date().toISOString() });
+    return "Saved in this browser only (not shared).";
+  }
+  const { error } = await supabase.from("notes").insert({ title, subject, html });
+  if (error) {
+    if (error.code === "23505" || /duplicate/i.test(error.message)) return "Someone already shared this same note — it is in the list.";
+    await db.localNotes.put({ sha, title, subject, html, addedAt: new Date().toISOString() });
+    return `Couldn't share it (${error.message.slice(0, 80)}) — saved in this browser only.`;
+  }
+  await db.noteHtml.put({ sha, html });
+  await listNotes(true);
+  return "Shared with everyone ✓ — it also appears in the phone app's Notes.";
+}
+
+export const localNotes = () => db.localNotes.toArray();
+export async function deleteLocalNote(sha: string): Promise<void> {
+  const id = "w-" + sha.slice(0, 12);
+  await db.localNotes.delete(sha);
+  await resetNote(id);
 }
