@@ -352,7 +352,7 @@ Full browser version of the app (decisions in WEB_PLAN.md): Vite + React + TypeS
 - **Web scope** (user decision 2026-12-07): reading + practice, no daily tasks. Bottom bar Vocab · Exams · Notes ·
   Progress · Settings (opens on Vocab). Vocab (`data/vocab.ts`, `core/memo.ts` = port of VocabText/IdiomText/EntryKind/
   MemoQuiz): Word Smart words, idioms, typed entries as cards with kv `edits.vocab`/`edits.memo` applied, 20 per group,
-  `#/quiz/memo?src=words|idioms|entries&g=N|kind=K`. Notes (`data/notes.ts`): community `notes`/`quotes` tables (read with
+  `#/quiz/memo?src=words|idioms|entries&g=N|kind=K`. Flashcards (`core/flashcards.ts` = FlashcardSession port, `ui/Flashcards.tsx`: back = the card rows; keys Space / 1 / 2 / 3) per group, search result and entry kind. Notes (`data/notes.ts`): community `notes`/`quotes` tables (read with
   the signed-in session), HTML cached in Dexie `noteHtml`, shown in a sandboxed iframe (`allow-scripts`, no same-origin)
   with a postMessage bridge = `notebookAppApi` + in-memory localStorage; state in kv `note.state.<phone note id>`
   (`notes.index` shareKey → id, else `c-<sha12>`). Quotes = kv `quotes` + library ones not in it.

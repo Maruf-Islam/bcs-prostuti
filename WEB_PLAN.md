@@ -40,13 +40,13 @@ GitHub-style progress heatmap. **No daily routine/tasks on the web** (they stay 
 1. **Question bank** — exam → subject → topic, search, McqCard, practice quiz, custom exam, Needs-correction fixes.
 2. **Mistakes** — wrong taps/answers → mistake table, due-today review quiz, SRS + graduation, subject/topic view.
 3. **Vocab** — bottom bar Vocab · Exams · Notes · Progress · Settings (opens on Vocab): every Word Smart word, every
-   idiom and the user's typed entries as cards (phone edits applied), groups of 20, search, hide meanings, MCQ per group.
+   idiom and the user's typed entries as cards (phone edits applied), groups of 20, search, hide meanings, MCQ + flashcards per group.
 4. **Notes + quotes** — community HTML notes in a sandboxed frame (state = kv `note.state.<phone id>`), quotes
    (the user's + the library) with revision.
 5. **Progress** — heatmap (green = opened the app on phone or web, or studied), current/longest streak, totals.
    Phone records opened days in kv `activity.opened`; backups merge them.
 Later, if wanted: own-question JSON import, mistake-bank JSON import/export, community MCQs, adding notes/quotes on the
-web, flashcards, PWA install.
+web, PWA install.
 
 ## Owner setup (once)
 1. Supabase → SQL Editor → run `scripts/web/supabase_web.sql`.

@@ -5,6 +5,7 @@ import { entryKind, ENTRY_KINDS, type MemoEntry } from "../core/memo";
 import { ScreenHeader } from "../ui/components";
 import { MemoCard } from "../ui/MemoCard";
 import { go } from "../ui/router";
+import { Flashcards } from "../ui/Flashcards";
 
 type Section = "words" | "idioms" | "entries";
 
@@ -56,6 +57,7 @@ const hit = (m: MemoEntry, q: string) => {
 /** Words / idioms in book order, 20 per page (Word Smart groups); a search looks through all of them. */
 function Grouped({ src, items, query, hide }: { src: "words" | "idioms"; items: MemoEntry[]; query: string; hide: boolean }) {
   const [g, setG] = remembered<number>(`vocab.group.${src}`, 0);
+  const [deck, setDeck] = useState<{ title: string; items: MemoEntry[] } | null>(null);
   const pages = Math.max(1, Math.ceil(items.length / GROUP));
   const page = Math.min(g, pages - 1);
   if (!items.length) return <p className="muted pad">Nothing here yet.</p>;
@@ -63,8 +65,12 @@ function Grouped({ src, items, query, hide }: { src: "words" | "idioms"; items: 
     const found = items.filter((m) => hit(m, query));
     return (
       <div className="cards">
-        <div className="muted small" style={{ margin: "0 4px 6px" }}>{found.length} matches</div>
+        <div className="row" style={{ margin: "0 4px 6px" }}>
+          <span className="muted small grow">{found.length} matches</span>
+          {found.length > 0 && <button className="btn outline" onClick={() => setDeck({ title: `Search: ${query.trim()}`, items: found.slice(0, 100) })}>Cards</button>}
+        </div>
         {found.slice(0, 100).map((m) => <MemoCard key={m.ref} m={m} hidden={hide} />)}
+        {deck && <Flashcards title={deck.title} items={deck.items} onClose={() => setDeck(null)} />}
       </div>
     );
   }
@@ -82,7 +88,10 @@ function Grouped({ src, items, query, hide }: { src: "words" | "idioms"; items: 
       </div>
       <div className="pad row" style={{ margin: "8px 0" }}>
         <span className="muted small grow">{page * GROUP + 1}–{page * GROUP + shown.length} of {items.length} · tap a card for more</span>
-        <button className="btn tonal" onClick={() => go(["quiz", "memo"], { src, g: String(page) })}>MCQ · this group</button>
+      </div>
+      <div className="pad row" style={{ marginBottom: 8 }}>
+        <button className="btn outline grow" onClick={() => setDeck({ title: `${src === "words" ? "Words" : "Idioms"} · Group ${page + 1}`, items: shown })}>Cards · this group</button>
+        <button className="btn tonal grow" onClick={() => go(["quiz", "memo"], { src, g: String(page) })}>MCQ · this group</button>
       </div>
       <div className="cards">{shown.map((m) => <MemoCard key={m.ref} m={m} hidden={hide} />)}</div>
       <div className="pad row" style={{ marginTop: 12 }}>
@@ -90,6 +99,7 @@ function Grouped({ src, items, query, hide }: { src: "words" | "idioms"; items: 
         <span className="grow" />
         <button className="btn" disabled={page >= pages - 1} onClick={() => { setG(page + 1); scrollTo(0, 0); }}>Next group ›</button>
       </div>
+      {deck && <Flashcards title={deck.title} items={deck.items} onClose={() => setDeck(null)} />}
     </>
   );
 }
@@ -97,6 +107,7 @@ function Grouped({ src, items, query, hide }: { src: "words" | "idioms"; items: 
 /** The user's typed entries (prepositions, one-word substitutions, Bangla বিরচন) — they come from the phone backup. */
 function Entries({ items, query, hide }: { items: import("../data/types").EntryItem[]; query: string; hide: boolean }) {
   const [kind, setKind] = remembered<string>("vocab.kind", "");
+  const [deck, setDeck] = useState(false);
   const kinds = ENTRY_KINDS.filter((d) => items.some((e) => e.kind === d.kind));
   const list = items.filter((e) => !kind || e.kind === kind).map(typedEntry).filter((m) => hit(m, query));
   if (!items.length) return <p className="muted pad">No entries yet. The words you type on the phone (prepositions, one-word substitutions, Bangla বিরচন) appear here after you import the phone backup (Settings).</p>;
@@ -108,9 +119,11 @@ function Entries({ items, query, hide }: { items: import("../data/types").EntryI
       </div>
       <div className="pad row" style={{ marginBottom: 8 }}>
         <span className="muted small grow">{list.length} entries{kind ? ` · ${entryKind(kind).name}` : ""}</span>
+        <button className="btn outline" disabled={list.length === 0} onClick={() => setDeck(true)}>Cards</button>
         <button className="btn tonal" disabled={list.length === 0} onClick={() => go(["quiz", "memo"], { src: "entries", kind })}>MCQ · {kind ? "this kind" : "all"}</button>
       </div>
       <div className="cards">{list.map((m) => <MemoCard key={m.ref} m={m} hidden={hide} />)}</div>
+      {deck && <Flashcards title={kind ? entryKind(kind).name : "My entries"} items={list} onClose={() => setDeck(false)} />}
     </>
   );
 }

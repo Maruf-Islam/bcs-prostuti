@@ -186,3 +186,20 @@ u.mark { color: var(--secondary); font-weight: 600; text-decoration-thickness: 1
 .row .cell { margin: 0 1px; cursor: default; }
 
 .screen.notab { padding-bottom: 24px; }
+
+/* ---------- flashcards ---------- */
+.deck { position: fixed; inset: 0; z-index: 40; background: var(--bg); overflow: auto; }
+.deck-inner { max-width: 640px; margin: 0 auto; padding: 20px 16px; display: flex; flex-direction: column; gap: 10px; min-height: 100dvh; }
+.flip { position: relative; flex: 1; min-height: 300px; margin-top: 8px; perspective: 1200px; cursor: pointer; }
+.flip .face {
+  position: absolute; inset: 0; backface-visibility: hidden; transition: transform .28s ease; overflow: auto;
+  background: var(--card); border: 1.5px solid var(--outline); border-radius: 10px; box-shadow: 3px 3px 0 0 var(--shadow);
+  padding: 20px; display: flex; flex-direction: column; justify-content: center;
+}
+.flip .front { align-items: center; text-align: center; }
+.flip .back { transform: rotateY(180deg); background: var(--highlight); }
+.flip.on .front { transform: rotateY(-180deg); }
+.flip.on .back { transform: rotateY(0deg); }
+.fc-term { font-size: 32px; font-weight: 700; line-height: 1.25; }
+.kbd { opacity: .55; font-weight: 400; margin-left: 4px; }
+@media (hover: none) { .kbd { display: none; } }
