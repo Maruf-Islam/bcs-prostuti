@@ -4,6 +4,7 @@
 অ্যাপ আপডেটের পর "নতুন কী" ডায়ালগে এই অংশটাই দেখায়।
 
 ## অপ্রকাশিত
+- Web: write your own notes (rich text: headings, bold, lists, highlight, links) and edit notes — rename, change subject, edit text, share, delete, or hide library notes (Notes → + New note / Edit).
 
 ## v1.32 — ২০২৬-১২-০৭
 - Interactive notes save their progress more reliably (some buttons stopped halfway because the app did not answer the way NotebookLM notes expect).

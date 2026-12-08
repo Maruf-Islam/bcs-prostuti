@@ -4,6 +4,7 @@
 import { db, metaGet, metaPut } from "./db";
 import { invalidateBank } from "./bank";
 import { OPENED, parseDays, unionDays } from "./activity";
+import { mergeNotesKv } from "./notesKv";
 import type { BackupFile, Question } from "./types";
 
 /** Question rows the user made (mastered mistakes "grad-…", own imports "imp-…"): progress, so they travel too. */
@@ -60,7 +61,8 @@ export async function importBackup(b: BackupFile, appVersion: string): Promise<v
   // days the app was opened are merged, never replaced (the heatmap keeps both devices' days)
   const mine = parseDays(before.kv.find((k) => k.key === OPENED)?.value);
   const theirs = parseDays(b.kv?.find((k) => k.key === OPENED)?.value);
-  const kv = (b.kv ?? []).filter((k) => k.key !== OPENED);
+  // notes written / edited on the web are merged too (newest wins), so a phone backup can't wipe them
+  const kv = mergeNotesKv(before.kv, (b.kv ?? []).filter((k) => k.key !== OPENED));
   if (mine.length || theirs.length) kv.push({ key: OPENED, value: JSON.stringify(unionDays(mine, theirs)) });
   await replaceProgress({ ...b, kv });
 }

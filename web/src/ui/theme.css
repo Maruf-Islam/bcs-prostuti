@@ -221,3 +221,22 @@ u.mark { color: var(--secondary); font-weight: 600; text-decoration-thickness: 1
 .badge { font-size: 11px; font-weight: 700; border-radius: 6px; padding: 0 6px; line-height: 18px; border: 1px solid currentColor; }
 .badge.ok { color: var(--success); }
 .badge.gold { color: var(--on-gold); background: var(--gold); border-color: var(--gold); }
+
+/* Notes: edit mode + the note editor (screens/NoteEditor.tsx) */
+.card.editing { background: var(--highlight); }
+.note-meta { display: grid; grid-template-columns: 1fr minmax(160px, 260px); gap: 8px; }
+@media (max-width: 600px) { .note-meta { grid-template-columns: 1fr; } }
+.note-title { font-size: 20px; font-weight: 700; }
+.note-tools { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 16px; background: var(--bg); border-bottom: 1px solid var(--outline2); }
+.note-tools .chip { font-weight: 700; min-width: 36px; }
+.note-editor { margin: 10px 16px; min-height: 55dvh; padding: 16px 18px; background: var(--card); border: 1.5px solid var(--outline2); border-radius: 10px; font-size: 17px; line-height: 1.7; outline: none; overflow-wrap: anywhere; }
+.note-editor:focus { border-color: var(--ink); }
+.note-editor:empty::before { content: attr(data-placeholder); color: var(--ink2); opacity: .7; }
+.note-editor h2 { font-size: 1.35em; margin: 1em 0 .3em; color: var(--primary); }
+.note-editor h3 { font-size: 1.12em; margin: .9em 0 .2em; }
+.note-editor p { margin: 0 0 .6em; }
+.note-editor mark { background: #FFF3B0; color: #14213D; border-radius: 3px; padding: 0 2px; }
+.note-editor blockquote { margin: .8em 0; padding: .3em 1em; border-left: 4px solid var(--primary); color: var(--ink2); }
+.note-editor a { color: var(--primary); }
+.note-editor hr { border: 0; border-top: 1.5px solid var(--outline2); }
+.note-editor > :first-child { margin-top: 0; }

@@ -366,6 +366,16 @@ Full browser version of the app (decisions in WEB_PLAN.md): Vite + React + TypeS
   Mistakes (merged). Notes → "+ Import HTML" (title from <title>/<h1>, subject, "Share with everyone" = insert into
   community `notes`, phone gets it too; off or offline → Dexie `localNotes`, this browser only, id `w-<sha12>`, deletable).
   Duplicate notes (CommunityKeys.noteKey) are refused.
+- **Writing / editing notes on the web** (user request 2026-12-08): Notes → "+ New note" (`screens/NoteEditor.tsx`, route
+  `#/note-edit/<id|new>`): title, subject, contentEditable rich text (B/I/U, H2/H3, lists, Mark, quote, link, line;
+  `cleanHtml` keeps only plain formatting tags on paste and save). Stored in kv `notes.written` = list `{id "n-…", title,
+  subject, body, createdAt, updatedAt, shared?[library shas], deleted?}` (delete = tombstone) — travels with the web
+  backup; `importBackup` merges it (newest `updatedAt` wins, `data/notesKv.ts` = pure part). Shown via `renderWritten`
+  (standalone page; viewer has an Edit button). "Share with everyone" inserts the rendered page into community `notes`
+  (insert-only: each share adds a copy; my shared copies are not listed twice). Edit / Done toggle on the list: rename /
+  subject for every note — written ones and private imports (Dexie `localNotes`) change in place, library notes only for
+  this user via kv `notes.web` (sha → {title, subject, hidden}, merged on import, backup wins per note); delete (mine),
+  hide / restore (library, "Hidden" chip).
 - **Activity / heatmap**: kv `activity.opened` = sorted JSON list of epoch days the app was opened; phone appends in
   `MainActivity.onResume` (`core/Activity.kt`), web on start/visibility. Restores and web imports **union** the lists
   (`BackupFile.mergeKv`, web `importBackup`). Web Progress = GitHub heatmap (Sat–Fri rows, 53 weeks; count = opened 1 +

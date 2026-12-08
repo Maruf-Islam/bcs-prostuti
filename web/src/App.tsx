@@ -12,6 +12,7 @@ import { recordOpen } from "./data/activity";
 import { reloadTo, useNewerBuild } from "./ui/update";
 import { ExamsScreen } from "./screens/Exams";
 import { NoteViewer, NotesScreen } from "./screens/Notes";
+import { NoteEditor } from "./screens/NoteEditor";
 import { ProgressScreen } from "./screens/Progress";
 import { SettingsScreen } from "./screens/Settings";
 import { BankScreen } from "./screens/Bank";
@@ -125,6 +126,7 @@ function Shell({ email, notice, onNotice }: { email: string; notice: string | nu
     case "bank": screen = <BankScreen key={route.path.join("/")} exam={route.path[1] ?? "all"} subject={route.path[2]} topic={route.path[3]} />; break;
     case "quiz": screen = <QuizScreen key={route.path.join("/") + "?" + route.query} mode={route.path[1] ?? "practice"} query={route.query} />; break;
     case "custom": screen = <CustomExamScreen />; break;
+    case "note-edit": screen = <NoteEditor key={route.path[1]} id={route.path[1] ?? "new"} />; break;
     case "note": screen = <NoteViewer key={route.path[1]} sha={route.path[1] ?? ""} title={route.query.get("t") ?? ""} />; break;
     case "mistakes": screen = <MistakesScreen key={route.path.join("/")} subject={route.path[1]} topic={route.path[2]} />; break;
     default: screen = <VocabScreen />;

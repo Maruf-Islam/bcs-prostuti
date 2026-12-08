@@ -1,5 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { addNote, deleteLocalNote, findDuplicate, GENERAL, localNotes, MAX_NOTE_BYTES, noteKey, titleOf } from "../data/notes";
+import {
+  addNote, deleteLocalNote, deleteWritten, editLibraryNote, editLocalNote, findDuplicate, GENERAL, getWritten, isWritten, localNotes,
+  MAX_NOTE_BYTES, noteKey, saveWritten, shareWritten, titleOf, webEdits, writtenNotes, type NoteEdit,
+} from "../data/notes";
 import { config } from "../data/config";
 import { useKnobs } from "../data/settings";
 import { useLiveQuery } from "dexie-react-hooks";
@@ -26,25 +29,47 @@ export function NotesScreen() {
   );
 }
 
-type ListedNote = NoteRow & { local?: boolean };
+type Kind = "written" | "local" | "lib";
+type ListedNote = NoteRow & { kind: Kind; hidden?: boolean; shared?: boolean };
+
+/** A message for the Notes screens left by the editor (e.g. the share result), shown once. */
+function takeMsg(): string | null {
+  const m = sessionStorage.getItem("notes.msg");
+  sessionStorage.removeItem("notes.msg");
+  return m;
+}
 
 function NoteList() {
   const [lib, setLib] = useState<NoteRow[] | null>(null);
   const [err, setErr] = useState<string | null>(null);
   const [q, setQ] = useState("");
   const [subject, setSubject] = useState<string | null>(null);
-  const [msg, setMsg] = useState<string | null>(null);
+  const [msg, setMsg] = useState<string | null>(takeMsg);
   const [pending, setPending] = useState<{ html: string; title: string } | null>(null);
+  const [editMode, setEditMode] = useState(false);
+  const [showHidden, setShowHidden] = useState(false);
+  const [editing, setEditing] = useState<ListedNote | null>(null);
   const [refresh, setRefresh] = useState(0);
   const input = useRef<HTMLInputElement>(null);
   const mine = useLiveQuery(localNotes, [], []);
+  // kv changes (written notes, renames) re-run this through the live query
+  const written = useLiveQuery(writtenNotes, [], []);
+  const edits = useLiveQuery(webEdits, [], {} as Record<string, NoteEdit>);
   useEffect(() => {
     listNotes(false).then((l) => l.length && setLib(l));
-    // offline / library unreachable: still show private notes and the Import button
+    // offline / library unreachable: still show own notes and the buttons
     listNotes(true).then(setLib).catch((e) => { setErr(String(e.message ?? e)); setLib((l) => l ?? []); });
   }, [refresh]);
-  const list: ListedNote[] | null = lib && [...mine.map((n) => ({ sha: n.sha, title: n.title, subject: n.subject, size: n.html.length, created_at: n.addedAt, local: true })), ...lib];
-  const subjects = useMemo(() => [...new Set((list ?? []).map((n) => n.subject))], [lib, mine]);
+  const sharedShas = new Set(written.flatMap((n) => n.shared ?? []));
+  const all: ListedNote[] | null = lib && [
+    ...written.map((n) => ({ sha: n.id, title: n.title, subject: n.subject, size: n.body.length, created_at: n.createdAt, kind: "written" as const, shared: !!n.shared?.length })),
+    ...mine.map((n) => ({ sha: n.sha, title: n.title, subject: n.subject, size: n.html.length, created_at: n.addedAt, kind: "local" as const })),
+    // my own shared copies are already listed as my written note
+    ...lib.filter((n) => !sharedShas.has(n.sha)).map((n) => ({ ...n, ...pickEdit(edits[n.sha]), kind: "lib" as const })),
+  ];
+  const visible = (all ?? []).filter((n) => !n.hidden);
+  const subjects = useMemo(() => [...new Set(visible.map((n) => n.subject))], [lib, mine, written, edits]);
+  const hiddenCount = (all ?? []).length - visible.length;
 
   async function pick(f: File | undefined) {
     if (input.current) input.current.value = "";
@@ -57,40 +82,111 @@ function NoteList() {
     setPending({ html, title: titleOf(html) ?? f.name.replace(/\.[^.]*$/, "") });
   }
 
-  if (!list) return <Loading />;
+  if (!all) return <Loading />;
   const s = q.trim().toLowerCase();
-  const shown = list.filter((n) => (!subject || n.subject === subject) && (!s || n.title.toLowerCase().includes(s))).sort((a, b) => a.title.localeCompare(b.title));
+  const shown = (editMode && showHidden ? all.filter((n) => n.hidden) : visible)
+    .filter((n) => (!subject || n.subject === subject) && (!s || n.title.toLowerCase().includes(s)))
+    .sort((a, b) => (a.kind === "written" ? 0 : 1) - (b.kind === "written" ? 0 : 1) || a.title.localeCompare(b.title));
   return (
     <>
-      <div className="pad row">
-        <input className="field grow" placeholder="Search notes" value={q} onChange={(e) => setQ(e.target.value)} />
-        <button className="btn" onClick={() => input.current?.click()}>+ Import HTML</button>
+      <div className="pad row wrap">
+        <input className="field grow" style={{ minWidth: 180 }} placeholder="Search notes" value={q} onChange={(e) => setQ(e.target.value)} />
+        <button className="btn" onClick={() => go(["note-edit", "new"])}>+ New note</button>
+        <button className="btn outline" onClick={() => input.current?.click()}>+ Import HTML</button>
+        <button className={`btn ${editMode ? "" : "outline"}`} onClick={() => { setEditMode(!editMode); setShowHidden(false); }}>{editMode ? "Done" : "Edit"}</button>
       </div>
       <input ref={input} type="file" accept=".html,.htm,text/html" hidden onChange={(e) => pick(e.target.files?.[0])} />
       <Message text={msg} onClose={() => setMsg(null)} />
       {err && !lib?.length && <Message text={`Couldn't reach the shared library (${err.slice(0, 80)}) — showing notes saved in this browser.`} kind="err" />}
       {pending && <ImportNoteDialog title={pending.title} onCancel={() => setPending(null)}
         onSave={async (title, subj, share) => { const html = pending.html; setPending(null); setMsg("Saving…"); setMsg(await addNote(html, title, subj, share)); setRefresh((r) => r + 1); }} />}
+      {editing && <EditNoteDialog note={editing} onClose={() => setEditing(null)} onMsg={setMsg} />}
+      {editMode && <p className="muted small pad" style={{ margin: "6px 0 0" }}>Tap a note to rename it, change its subject, edit its text (notes you wrote) or delete / hide it.</p>}
       <div className="chips" style={{ paddingTop: 8 }}>
-        <button className={`chip ${!subject ? "on" : ""}`} onClick={() => setSubject(null)}>All · {list.length}</button>
+        <button className={`chip ${!subject && !showHidden ? "on" : ""}`} onClick={() => { setSubject(null); setShowHidden(false); }}>All · {visible.length}</button>
         {subjects.map((x) => <button key={x} className={`chip ${subject === x ? "on" : ""}`} onClick={() => setSubject(subject === x ? null : x)}>{subjectLabel(x)}</button>)}
+        {editMode && hiddenCount > 0 && <button className={`chip ${showHidden ? "on" : ""}`} onClick={() => setShowHidden(!showHidden)}>Hidden · {hiddenCount}</button>}
       </div>
-      {shown.length === 0 && <p className="muted pad">No notes{s ? " match" : " yet"}. Notes you import on the phone (with sharing on) show up here.</p>}
+      {shown.length === 0 && <p className="muted pad">No notes{s ? " match" : " yet"}. Write one with “+ New note”, or import an HTML file.</p>}
       <div className="grid">{shown.map((n) => (
-        <Card key={n.sha} onClick={() => go(["note", n.sha], { t: n.title })}>
+        <Card key={n.sha} className={editMode ? "editing" : ""} style={n.hidden ? { opacity: 0.6 } : undefined}
+          onClick={() => (editMode ? setEditing(n) : go(["note", n.sha], { t: n.title }))}>
           <h3>{show(n.title)}</h3>
           <div className="row wrap" style={{ marginTop: 6 }}>
             <Stamp>{subjectLabel(n.subject)}</Stamp>
-            {n.local && <Stamp color="var(--ink2)">Private · this browser</Stamp>}
+            {n.kind === "written" && <Stamp color="var(--secondary)">{n.shared ? "Mine · shared" : "Mine"}</Stamp>}
+            {n.kind === "local" && <Stamp color="var(--ink2)">Private · this browser</Stamp>}
+            {n.hidden && <Stamp color="var(--ink2)">Hidden</Stamp>}
             <span className="muted small grow">{Math.max(1, Math.round(n.size / 1024))} KB</span>
-            {n.local && <button className="btn text small" onClick={(e) => {
-              e.stopPropagation();
-              if (confirm(`Delete “${n.title}” from this browser?`)) deleteLocalNote(n.sha);
-            }}>Delete</button>}
+            {editMode && <span className="small" style={{ color: "var(--primary)", fontWeight: 600 }}>Edit ›</span>}
           </div>
         </Card>
       ))}</div>
     </>
+  );
+}
+
+const pickEdit = (e: NoteEdit | undefined) => (e ? {
+  ...(e.title ? { title: e.title } : {}), ...(e.subject ? { subject: e.subject } : {}), hidden: !!e.hidden,
+} : {});
+
+/** Subject choice for the note dialogs: "General" + the 10 subjects. */
+function SubjectChips({ value, onChange }: { value: string; onChange: (s: string) => void }) {
+  return (
+    <div className="row wrap">{[GENERAL, ...config.subjects.map((x) => x.name)].map((x) =>
+      <button key={x} className={`chip ${value === x ? "on" : ""}`} onClick={() => onChange(x)}>{x === GENERAL ? "General" : subjectLabel(x)}</button>)}
+    </div>
+  );
+}
+
+/**
+ * Edit mode: rename / change subject, plus — notes I wrote: edit text, share, delete; private imported notes: delete;
+ * library notes: hide or restore (the library itself can't be changed, so renames stay with this user).
+ */
+function EditNoteDialog({ note, onClose, onMsg }: { note: ListedNote; onClose: () => void; onMsg: (m: string) => void }) {
+  const knobs = useKnobs();
+  const [t, setT] = useState(note.title);
+  const [subj, setSubj] = useState(note.subject);
+  const [busy, setBusy] = useState(false);
+  async function save() {
+    if (!t.trim()) return;
+    if (note.kind === "written") await saveWritten({ id: note.sha, title: t.trim(), subject: subj });
+    else if (note.kind === "local") await editLocalNote(note.sha, t.trim(), subj);
+    else await editLibraryNote(note.sha, { title: t.trim(), subject: subj });
+    onClose();
+  }
+  async function remove() {
+    if (!confirm(`Delete “${note.title}”? This can't be undone.`)) return;
+    if (note.kind === "written") await deleteWritten(note.sha); else await deleteLocalNote(note.sha);
+    onClose();
+  }
+  async function share() {
+    setBusy(true);
+    if (t.trim() !== note.title || subj !== note.subject) await saveWritten({ id: note.sha, title: t.trim() || note.title, subject: subj });
+    onMsg(await shareWritten(note.sha));
+    setBusy(false); onClose();
+  }
+  return (
+    <div className="overlay" onClick={onClose}>
+      <div className="dialog" onClick={(e) => e.stopPropagation()}>
+        <h3>Edit note</h3>
+        <label className="lbl">Title</label>
+        <input className="field" value={t} onChange={(e) => setT(e.target.value)} onKeyDown={(e) => e.key === "Enter" && save()} />
+        <label className="lbl">Subject</label>
+        <SubjectChips value={subj} onChange={setSubj} />
+        {note.kind === "lib" && <p className="muted small">A shared library note: your title, subject and hiding apply to you only (and travel with your backup).</p>}
+        <div className="row wrap" style={{ marginTop: 14 }}>
+          {note.kind === "written" && <button className="btn outline" onClick={() => { onClose(); go(["note-edit", note.sha]); }}>Edit text</button>}
+          {note.kind === "written" && knobs.shareMine !== false && <button className="btn outline" disabled={busy} onClick={share}>{note.shared ? "Share again" : "Share with everyone"}</button>}
+          {note.kind !== "lib" && <button className="btn text" style={{ color: "var(--error)" }} onClick={remove}>Delete</button>}
+          {note.kind === "lib" && <button className="btn text" onClick={async () => { await editLibraryNote(note.sha, { hidden: !note.hidden }); onClose(); }}>{note.hidden ? "Restore (show again)" : "Hide this note"}</button>}
+        </div>
+        <div className="row" style={{ justifyContent: "flex-end", marginTop: 14 }}>
+          <button className="btn outline" onClick={onClose}>Cancel</button>
+          <button className="btn" disabled={!t.trim()} onClick={save}>Save</button>
+        </div>
+      </div>
+    </div>
   );
 }
 
@@ -100,7 +196,6 @@ function ImportNoteDialog({ title, onSave, onCancel }: { title: string; onSave: 
   const [t, setT] = useState(title);
   const [subj, setSubj] = useState(GENERAL);
   const [share, setShare] = useState(knobs.shareMine !== false);
-  const subjects = [GENERAL, ...config.subjects.map((x) => x.name)];
   return (
     <div className="overlay" onClick={onCancel}>
       <div className="dialog" onClick={(e) => e.stopPropagation()}>
@@ -108,7 +203,7 @@ function ImportNoteDialog({ title, onSave, onCancel }: { title: string; onSave: 
         <label className="lbl">Title</label>
         <input className="field" value={t} onChange={(e) => setT(e.target.value)} />
         <label className="lbl">Subject</label>
-        <div className="row wrap">{subjects.map((x) => <button key={x} className={`chip ${subj === x ? "on" : ""}`} onClick={() => setSubj(x)}>{x === GENERAL ? "General" : subjectLabel(x)}</button>)}</div>
+        <SubjectChips value={subj} onChange={setSubj} />
         <label className="row" style={{ marginTop: 14, cursor: "pointer" }}>
           <input type="checkbox" checked={share} onChange={(e) => setShare(e.target.checked)} style={{ width: 20, height: 20 }} />
           <span className="grow"><b>Share with everyone</b><br /><span className="muted small">Goes to the shared library — you'll also see it in the phone app. The same file is never stored twice. Off = this browser only.</span></span>
@@ -133,9 +228,13 @@ export function NoteViewer({ sha, title }: { sha: string; title: string }) {
   const id = useRef<string>("");
   const token = useRef(Math.random().toString(36).slice(2));
   const frame = useRef<HTMLIFrameElement>(null);
+  const [name, setName] = useState(title);
+  const [msg, setMsg] = useState<string | null>(takeMsg);
+  const mine = isWritten(sha);
   useEffect(() => {
     (async () => {
       try {
+        if (mine) { const w = await getWritten(sha); if (w) setName(w.title); }
         id.current = await noteId(sha);
         const [html, state, local] = await Promise.all([noteHtml(sha), noteState(id.current), noteLocal(id.current)]);
         setDoc(withBridge(html, state, local, token.current));
@@ -157,9 +256,12 @@ export function NoteViewer({ sha, title }: { sha: string; title: string }) {
   }
   return (
     <div style={{ display: "flex", flexDirection: "column", height: "calc(100dvh - 24px)" }}>
-      <ScreenHeader title={show(title || "Note")} onBack={back} trailing={<button className="btn text" onClick={reset}>Reset</button>} />
+      <ScreenHeader title={show(name || "Note")} onBack={back} trailing={mine
+        ? <button className="btn" onClick={() => go(["note-edit", sha])}>Edit</button>
+        : <button className="btn text" onClick={reset}>Reset</button>} />
+      <Message text={msg} onClose={() => setMsg(null)} />
       {err ? <Message text={err} kind="err" /> : !doc ? <Loading /> : (
-        <iframe ref={frame} title={title} srcDoc={doc} sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox allow-forms allow-modals"
+        <iframe ref={frame} title={name} srcDoc={doc} sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox allow-forms allow-modals"
           style={{ flex: 1, width: "100%", border: 0, borderTop: "1.5px solid var(--ink)", background: "#fff" }} />
       )}
     </div>
