@@ -5,6 +5,9 @@
 
 ## অপ্রকাশিত
 
+## v1.34 — ২০২৬-১২-১১
+- Weekly PDF export of your memorizing items, with a new card-style theme.
+
 ## v1.33 — ২০২৬-১২-০৮
 - Web: write your own notes (rich text: headings, bold, lists, highlight, links) and edit notes — rename, change subject, edit text, share, delete, or hide library notes (Notes → + New note / Edit).
 
