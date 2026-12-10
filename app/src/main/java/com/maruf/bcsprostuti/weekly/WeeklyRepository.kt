@@ -250,6 +250,27 @@ class WeeklyRepository(
     suspend fun revision(weekStart: Long): Map<String, Map<String, List<MemoEntry>>> =
         weekItems(weekStart).groupBy { MemoQuiz.subjectOf(it.kind) }.mapValues { (_, v) -> v.groupBy { MemoQuiz.groupOf(it.kind) } }
 
+    /** subject → group → typed entries only (for exporting user inputs to PDF). */
+    suspend fun typedRevision(weekStart: Long): Map<String, Map<String, List<MemoEntry>>> =
+        db.entries().week(weekStart).map(::entryItem)
+            .groupBy { MemoQuiz.subjectOf(it.kind) }
+            .mapValues { (_, v) -> v.groupBy { MemoQuiz.groupOf(it.kind) } }
+
+    suspend fun weekCounts(weekStart: Long): Pair<Int, Int> =
+        db.entries().week(weekStart).size to weekItems(weekStart).size
+
+    suspend fun exportWeekPdf(
+        context: android.content.Context,
+        uri: android.net.Uri,
+        weekStart: Long,
+        includeAll: Boolean,
+    ) {
+        val groups = if (includeAll) revision(weekStart) else typedRevision(weekStart)
+        context.contentResolver.openOutputStream(uri)?.use { out ->
+            WeeklyPdfExporter.write(context, weekStart, groups, includeAll, out)
+        } ?: error("Could not open destination file")
+    }
+
     /** Practice MCQs for a set of items: matching bank questions first (several per item if they exist), then generated ones. */
     suspend fun practiceFor(items: List<MemoEntry>): List<QuizQuestion> {
         if (items.isEmpty()) return emptyList()

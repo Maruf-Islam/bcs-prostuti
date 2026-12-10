@@ -1,7 +1,10 @@
 package com.maruf.bcsprostuti.weekly
 
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -16,12 +19,16 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
@@ -44,18 +51,34 @@ class RevisionViewModel(private val c: AppContainer, val weekStart: Long) : View
     val loading = MutableStateFlow(false)
 
     val editing = MutableStateFlow<EditTarget?>(null)
+    val message = MutableStateFlow<String?>(null)
+    val pdfCounts = MutableStateFlow<Pair<Int, Int>?>(null)
 
     init { reload() }
-    private fun reload() { viewModelScope.launch(Dispatchers.IO) { groups.value = c.weekly.revision(weekStart) } }
+    private fun reload() {
+        viewModelScope.launch(Dispatchers.IO) {
+            groups.value = c.weekly.revision(weekStart)
+            pdfCounts.value = c.weekly.weekCounts(weekStart)
+        }
+    }
 
     fun openEdit(ref: String) = viewModelScope.launch(Dispatchers.IO) { editing.value = c.weekly.editTarget(ref) }
     fun closeEdit() { editing.value = null }
     fun saveEdit(ref: String, v: Map<String, String>) = viewModelScope.launch(Dispatchers.IO) {
-        if (c.weekly.saveEdit(ref, v)) { editing.value = null; groups.value = c.weekly.revision(weekStart) }
+        if (c.weekly.saveEdit(ref, v)) { editing.value = null; reload() }
     }
     fun deleteItem(ref: String) = viewModelScope.launch(Dispatchers.IO) {
-        c.weekly.deleteItem(ref); editing.value = null; groups.value = c.weekly.revision(weekStart)
+        c.weekly.deleteItem(ref); editing.value = null; reload()
     }
+
+    fun exportPdf(context: android.content.Context, uri: android.net.Uri, includeAll: Boolean) =
+        viewModelScope.launch(Dispatchers.IO) {
+            runCatching { c.weekly.exportWeekPdf(context, uri, weekStart, includeAll) }
+                .onSuccess { message.value = "PDF saved" }
+                .onFailure { message.value = "PDF export failed: ${it.message}" }
+        }
+
+    fun messageShown() { message.value = null }
 
     fun practise(title: String, items: List<MemoEntry>) = viewModelScope.launch(Dispatchers.IO) {
         loading.value = true
@@ -80,11 +103,36 @@ fun RevisionHubScreen(vm: RevisionViewModel, onBack: () -> Unit, onOpenEntries: 
     val groups by vm.groups.collectAsStateWithLifecycle()
     val practice by vm.practice.collectAsStateWithLifecycle()
     val loading by vm.loading.collectAsStateWithLifecycle()
+    val pdfCounts by vm.pdfCounts.collectAsStateWithLifecycle()
+    val msg by vm.message.collectAsStateWithLifecycle()
+    val snack = remember { SnackbarHostState() }
+    LaunchedEffect(msg) { msg?.let { snack.showSnackbar(Bn.show(it)); vm.messageShown() } }
+    val context = androidx.compose.ui.platform.LocalContext.current
+    var showPdfChoice by remember { mutableStateOf(false) }
+    var pendingIncludeAll by remember { mutableStateOf(false) }
+    val pdfLauncher = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/pdf")) { uri ->
+        uri?.let { vm.exportPdf(context, it, pendingIncludeAll) }
+    }
+    if (showPdfChoice) {
+        val (typedCount, allCount) = pdfCounts ?: (0 to 0)
+        WeekPdfDialog(
+            weekStart = vm.weekStart,
+            typedCount = typedCount,
+            allCount = allCount,
+            onPickScope = { includeAll ->
+                showPdfChoice = false
+                pendingIncludeAll = includeAll
+                pdfLauncher.launch(WeeklyPdfExporter.defaultFileName(vm.weekStart, includeAll))
+            },
+            onDismiss = { showPdfChoice = false },
+        )
+    }
     var editMode by androidx.compose.runtime.saveable.rememberSaveable { androidx.compose.runtime.mutableStateOf(false) }
     var covered by androidx.compose.runtime.saveable.rememberSaveable { androidx.compose.runtime.mutableStateOf(false) }
     var deck by remember { androidx.compose.runtime.mutableStateOf<Pair<String, List<MemoEntry>>?>(null) }
     deck?.let { (title, items) -> FlashcardDialog(title, items, onClose = { deck = null }) }
     val cs = MaterialTheme.colorScheme
+    Box {
     LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         item {
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -94,6 +142,7 @@ fun RevisionHubScreen(vm: RevisionViewModel, onBack: () -> Unit, onOpenEntries: 
                     Text("Week of ${Bn.date(LocalDate.ofEpochDay(vm.weekStart))}", style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant)
                 }
                 Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                    com.maruf.bcsprostuti.ui.components.Stamp("PDF", onClick = { showPdfChoice = true })
                     com.maruf.bcsprostuti.ui.components.Stamp("My entries", onClick = onOpenEntries)
                     EditToggle(editMode) { editMode = !editMode }
                 }
@@ -138,6 +187,8 @@ fun RevisionHubScreen(vm: RevisionViewModel, onBack: () -> Unit, onOpenEntries: 
             }
         }
     if (loading) item { Text("Finding questions…", color = cs.onSurfaceVariant) }
+    }
+    SnackbarHost(snack, Modifier.align(Alignment.BottomCenter))
     }
     practice?.let { (title, qs) ->
         ModalBottomSheet(onDismissRequest = vm::close, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),

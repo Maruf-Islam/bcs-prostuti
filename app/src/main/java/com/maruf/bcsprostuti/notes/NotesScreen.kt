@@ -208,25 +208,168 @@ private fun NoteEditDialog(
     )
 }
 
+class SubjectNotesViewModel(private val c: AppContainer) : ViewModel() {
+    val notes = c.subjectNotes.observeAll().stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+    val subjects get() = c.config.config.value.subjects
+
+    fun save(id: String, subjectId: String, chapter: String, title: String, body: String, stream: String = "", day: Long = 0L) =
+        viewModelScope.launch(Dispatchers.IO) {
+            if (body.isBlank()) return@launch
+            val d = if (day > 0L) day else c.plan.today()
+            c.subjectNotes.save(SubjectNote(id = id, subjectId = subjectId, stream = stream, chapter = chapter, title = title, body = body, day = d))
+        }
+
+    fun delete(id: String) = viewModelScope.launch(Dispatchers.IO) { c.subjectNotes.delete(id) }
+}
+
+@OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+@Composable
+fun SubjectNotesScreen(vm: SubjectNotesViewModel) {
+    val all by vm.notes.collectAsStateWithLifecycle()
+    val subjects = vm.subjects
+    var selectedSubject by rememberSaveable { mutableStateOf<String?>(null) }
+    var query by rememberSaveable { mutableStateOf("") }
+    var editing by remember { mutableStateOf<SubjectNote?>(null) }
+    var adding by remember { mutableStateOf(false) }
+    var confirmDelete by remember { mutableStateOf<SubjectNote?>(null) }
+    val cs = MaterialTheme.colorScheme
+    val list = all.orEmpty()
+    val shown = remember(list, selectedSubject, query) {
+        val q = query.trim().lowercase()
+        list.filter { n ->
+            (selectedSubject == null || n.subjectId == selectedSubject) &&
+                (q.isEmpty() || listOf(n.title, n.chapter, n.body, SubjectNames.en(n.subjectId)).any { it.lowercase().contains(q) })
+        }
+    }
+
+    if (adding || editing != null) {
+        val cur = editing
+        var subj by remember(cur) { mutableStateOf(cur?.subjectId ?: selectedSubject ?: subjects.firstOrNull()?.id ?: "bangla") }
+        var title by remember(cur) { mutableStateOf(cur?.title.orEmpty()) }
+        var body by remember(cur) { mutableStateOf(cur?.body.orEmpty()) }
+        AlertDialog(
+            onDismissRequest = { adding = false; editing = null },
+            title = { Text(if (cur == null) "New subject note" else "Edit note") },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    if (cur == null) {
+                        Text("Subject", style = MaterialTheme.typography.labelLarge)
+                        androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                            subjects.forEach { s ->
+                                FilterChip(
+                                    selected = subj == s.id,
+                                    onClick = { subj = s.id },
+                                    label = { Text(SubjectNames.en(s.id)) },
+                                )
+                            }
+                        }
+                    } else {
+                        Text(SubjectNames.en(cur.subjectId), style = MaterialTheme.typography.labelLarge, color = cs.primary)
+                    }
+                    OutlinedTextField(title, { title = it }, label = { Text("Topic / heading (optional)") }, singleLine = true, modifier = Modifier.fillMaxWidth())
+                    OutlinedTextField(body, { body = it }, label = { Text("What I learnt / important info *") }, minLines = 3, modifier = Modifier.fillMaxWidth())
+                }
+            },
+            confirmButton = {
+                TextButton(
+                    onClick = {
+                        vm.save(
+                            id = cur?.id.orEmpty(),
+                            subjectId = cur?.subjectId ?: subj,
+                            chapter = cur?.chapter.orEmpty(),
+                            title = title,
+                            body = body,
+                            stream = cur?.stream.orEmpty(),
+                            day = cur?.day ?: 0L,
+                        )
+                        adding = false; editing = null
+                    },
+                    enabled = body.isNotBlank(),
+                ) { Text(if (cur == null) "Save" else "Update") }
+            },
+            dismissButton = { TextButton(onClick = { adding = false; editing = null }) { Text("Cancel") } },
+        )
+    }
+
+    confirmDelete?.let { target ->
+        AlertDialog(
+            onDismissRequest = { confirmDelete = null },
+            title = { Text("Delete note?") },
+            text = { Text("Remove this note from ${SubjectNames.en(target.subjectId)}?") },
+            confirmButton = {
+                TextButton(onClick = { vm.delete(target.id); confirmDelete = null }) {
+                    Text("Delete", color = cs.error)
+                }
+            },
+            dismissButton = { TextButton(onClick = { confirmDelete = null }) { Text("Cancel") } },
+        )
+    }
+
+    Column(Modifier.fillMaxSize()) {
+        Row(Modifier.padding(start = 20.dp, end = 12.dp, top = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text("${Bn.num(list.size)} subject reading notes", style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant, modifier = Modifier.weight(1f))
+            Button(onClick = { adding = true }) { Text("+ Add Note") }
+        }
+        OutlinedTextField(
+            query, { query = it }, singleLine = true, placeholder = { Text("Search subject notes") },
+            modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp),
+        )
+        LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            item { FilterChip(selected = selectedSubject == null, onClick = { selectedSubject = null }, label = { Text("All") }) }
+            items(subjects, key = { it.id }) { s ->
+                val count = list.count { it.subjectId == s.id }
+                FilterChip(
+                    selected = selectedSubject == s.id,
+                    onClick = { selectedSubject = if (selectedSubject == s.id) null else s.id },
+                    label = { Text(if (count > 0) "${SubjectNames.en(s.id)} (${Bn.num(count)})" else SubjectNames.en(s.id)) },
+                )
+            }
+        }
+        if (all != null && shown.isEmpty()) {
+            EmptyState(
+                if (list.isEmpty()) "No subject notes yet" else "No matches",
+                if (list.isEmpty()) "Tap Note on any Reading task on Today, or tap + Add Note here to record what you learnt." else "Try another search or subject.",
+            )
+        }
+        LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            items(shown, key = { it.id }) { n ->
+                com.maruf.bcsprostuti.weekly.SubjectNoteCard(
+                    note = n,
+                    showSubject = true,
+                    onEdit = { editing = n },
+                    onDelete = { confirmDelete = n },
+                )
+            }
+        }
+    }
+}
+
 /**
- * The Notes tab (bottom bar): Study Notes (HTML) and Quotes on one screen, switched by two tabs.
+ * The Notes tab (bottom bar): Study Notes (HTML), Subject Notes and Quotes on one screen, switched by tabs.
  * The chosen tab is remembered while the app runs.
  */
 @Composable
 fun NotesHub(
-    notes: NotesViewModel, quotes: com.maruf.bcsprostuti.quotes.QuotesViewModel, onOpen: (String) -> Unit,
+    notes: NotesViewModel,
+    quotes: com.maruf.bcsprostuti.quotes.QuotesViewModel,
+    subjectNotes: SubjectNotesViewModel,
+    onOpen: (String) -> Unit,
 ) {
     var tab by rememberSaveable { mutableStateOf(0) }
     Column(Modifier.fillMaxSize()) {
-        com.maruf.bcsprostuti.ui.components.ScreenHeader("Notes", "Study notes and quotes for the written exam")
+        com.maruf.bcsprostuti.ui.components.ScreenHeader("Notes", "Study notes, reading notes and quotes")
         androidx.compose.material3.PrimaryTabRow(
             selectedTabIndex = tab, containerColor = androidx.compose.ui.graphics.Color.Transparent,
             contentColor = MaterialTheme.colorScheme.primary,
         ) {
             androidx.compose.material3.Tab(selected = tab == 0, onClick = { tab = 0 }, text = { Text("Study Notes") })
-            androidx.compose.material3.Tab(selected = tab == 1, onClick = { tab = 1 }, text = { Text("Quotes") })
+            androidx.compose.material3.Tab(selected = tab == 1, onClick = { tab = 1 }, text = { Text("Subject Notes") })
+            androidx.compose.material3.Tab(selected = tab == 2, onClick = { tab = 2 }, text = { Text("Quotes") })
         }
-        if (tab == 0) NotesScreen(notes, onBack = null, onOpen = onOpen)
-        else com.maruf.bcsprostuti.quotes.QuotesScreen(quotes, onBack = null)
+        when (tab) {
+            0 -> NotesScreen(notes, onBack = null, onOpen = onOpen)
+            1 -> SubjectNotesScreen(subjectNotes)
+            else -> com.maruf.bcsprostuti.quotes.QuotesScreen(quotes, onBack = null)
+        }
     }
 }

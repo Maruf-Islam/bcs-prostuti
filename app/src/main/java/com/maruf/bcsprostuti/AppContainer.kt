@@ -37,6 +37,8 @@ class AppContainer(val app: Application) {
     val graduation = com.maruf.bcsprostuti.mistakes.Graduation(db, onQuestionsChanged = questionIndex::invalidate)
     /** Interactive HTML study notes (notes/). */
     val notes = com.maruf.bcsprostuti.notes.NoteStore(app, db.kv())
+    /** Per-subject reading notes ("what I learnt / important info"). */
+    val subjectNotes = com.maruf.bcsprostuti.notes.SubjectNoteStore(db.kv(), clock::millis)
     val importer = ContentImporter(app, db, config, routines, quotes, onContentChanged = questionIndex::invalidate, notes = notes)
     val plan = PlanRepository(db, config, settings, clock, routines)
     val weekly = com.maruf.bcsprostuti.weekly.WeeklyRepository(db, plan, clock)

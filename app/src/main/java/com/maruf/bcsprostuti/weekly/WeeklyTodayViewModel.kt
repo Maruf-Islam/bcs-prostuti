@@ -9,6 +9,7 @@ import com.maruf.bcsprostuti.data.MistakeItem
 import com.maruf.bcsprostuti.data.TaskEntity
 import com.maruf.bcsprostuti.data.TaskStatus
 import com.maruf.bcsprostuti.exam.QuizQuestion
+import com.maruf.bcsprostuti.notes.SubjectNote
 import com.maruf.bcsprostuti.plan.PlanRepository
 import com.maruf.bcsprostuti.plan.TaskType
 import com.maruf.bcsprostuti.settings.Knobs
@@ -71,9 +72,15 @@ data class WeeklyUi(
     val examOpen: Boolean,
     val consistency: Pair<Int, Int>,
     val week: List<DayCell> = emptyList(),
+    val subjectNoteCounts: Map<String, Int> = emptyMap(),
 ) {
     val weekStart: Long get() = Week.start(day)
     val allDone: Boolean get() = total > 0 && done >= total && backlog.isEmpty()
+    fun readNoteCount(task: TaskEntity): Int {
+        val stream = task.trackKey.removePrefix("w:read:")
+        val subjectId = Reading.STREAM_SUBJECT[stream] ?: stream
+        return subjectNoteCounts[subjectId] ?: 0
+    }
 }
 
 /** Sheets/drawers that slide up over আজ. */
@@ -82,6 +89,7 @@ sealed interface WSheet {
     data class Stack(val task: TaskEntity, val days: List<StackDay>) : WSheet
     data class Questions(val title: String, val questions: List<QuizQuestion>) : WSheet
     data class Prompts(val items: List<MistakeItem>, val answered: Set<String>) : WSheet
+    data class ReadNote(val task: TaskEntity, val subjectId: String, val stream: String, val chapterTitle: String) : WSheet
 }
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -112,17 +120,22 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
         }
     }
 
+    private data class Env(val knobs: Knobs, val now: Long, val notes: List<SubjectNote>)
+
     val ui: StateFlow<WeeklyUi?> = today.filterNotNull().flatMapLatest { day ->
         combine(
             c.db.tasks().observeDay(day),
             c.db.dayPlans().observeAll(),
             c.db.entries().observeWeek(Week.start(day)),
             c.weekly.observePromptsAnswered(day),
-            combine(c.settings.knobs, clockTick, refresh) { k, now, _ -> k to now },
-        ) { tasks, plans, entries, _, kn -> build(day, tasks, plans, entries, kn.first, kn.second) }
+            combine(c.settings.knobs, clockTick, c.subjectNotes.observeAll(), refresh) { k, now, notes, _ -> Env(k, now, notes) },
+        ) { tasks, plans, entries, _, env -> build(day, tasks, plans, entries, env.knobs, env.now, env.notes) }
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
 
-    private suspend fun build(day: Long, all: List<TaskEntity>, plans: List<DayPlan>, entries: List<EntryItem>, k: Knobs, now: Long): WeeklyUi {
+    private suspend fun build(
+        day: Long, all: List<TaskEntity>, plans: List<DayPlan>, entries: List<EntryItem>,
+        k: Knobs, now: Long, subjectNotes: List<SubjectNote>,
+    ): WeeklyUi {
         // entries for backlog tasks of earlier weeks aren't in this week's flow: count them directly
         val byTask = entries.groupingBy { it.taskId }.eachCount().toMutableMap()
         val parents = all.filter { it.parentId == null && it.status != TaskStatus.ARCHIVED }
@@ -170,6 +183,7 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
             examDaysLeft = k.exam()?.let { it.toEpochDay() - day }, examOpen = examOpen,
             consistency = Stats.consistency(records, day, firstDay),
             week = week,
+            subjectNoteCounts = subjectNotes.groupingBy { it.subjectId }.eachCount(),
         )
     }
 
@@ -200,6 +214,36 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
         if (p.isEmpty()) message.value = "No mistakes yet."
         else sheet.value = WSheet.Prompts(p, c.weekly.promptsAnswered())
     }
+    fun openReadNote(t: TaskEntity) = act {
+        val stream = t.trackKey.removePrefix("w:read:")
+        val subjectId = Reading.STREAM_SUBJECT[stream] ?: stream
+        val chapterTitle = c.db.content().chapter(t.ref)?.title
+            ?: t.subtitle.substringAfter(": ", "").substringBefore(" · p.").trim()
+        sheet.value = WSheet.ReadNote(t, subjectId, stream, chapterTitle)
+    }
+    fun observeSubjectNotes(subjectId: String) = c.subjectNotes.observeSubject(subjectId)
+    fun saveSubjectNote(id: String, subjectId: String, stream: String, chapter: String, title: String, body: String, day: Long) = act {
+        if (body.isBlank()) { message.value = "Write something before saving."; return@act }
+        c.subjectNotes.save(SubjectNote(id = id, subjectId = subjectId, stream = stream, chapter = chapter, title = title, body = body, day = day))
+        message.value = if (id.isBlank()) "Note saved" else "Note updated"
+    }
+    fun deleteSubjectNote(id: String) = act {
+        c.subjectNotes.delete(id)
+        message.value = "Note deleted"
+    }
+
+    val pdfCounts = MutableStateFlow<Triple<Long, Int, Int>?>(null)
+    fun requestWeekPdf(weekStart: Long) = viewModelScope.launch(Dispatchers.IO) {
+        val (typed, all) = c.weekly.weekCounts(weekStart)
+        pdfCounts.value = Triple(weekStart, typed, all)
+    }
+    fun dismissWeekPdf() { pdfCounts.value = null }
+    fun exportWeekPdf(context: android.content.Context, uri: android.net.Uri, weekStart: Long, includeAll: Boolean) =
+        viewModelScope.launch(Dispatchers.IO) {
+            runCatching { c.weekly.exportWeekPdf(context, uri, weekStart, includeAll) }
+                .onSuccess { message.value = "PDF saved" }
+                .onFailure { message.value = "PDF export failed: ${it.message}" }
+        }
     fun closeSheet() { sheet.value = null }
 
     /** Flashcard deck over আজ: a task's whole stack, or the bedtime recall deck. */

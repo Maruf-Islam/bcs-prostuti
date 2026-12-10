@@ -1,5 +1,7 @@
 package com.maruf.bcsprostuti.weekly
 
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
@@ -41,6 +43,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -65,7 +68,6 @@ fun WeeklyTodayScreen(
     onStartExam: (Long) -> Unit,
     onStartReview: (Long) -> Unit,
     setupCard: @Composable () -> Unit = {},
-    onOpenNotes: () -> Unit = {},
 ) {
     val ui by vm.ui.collectAsStateWithLifecycle()
     val preview by vm.preview.collectAsStateWithLifecycle()
@@ -75,11 +77,32 @@ fun WeeklyTodayScreen(
     val message by vm.message.collectAsStateWithLifecycle()
     val snack = remember { SnackbarHostState() }
     LaunchedEffect(message) { message?.let { snack.showSnackbar(Bn.show(it)); vm.messageShown() } }
+    val context = androidx.compose.ui.platform.LocalContext.current
+    val pdfCounts by vm.pdfCounts.collectAsStateWithLifecycle()
+    var pendingPdfWeek by remember { mutableStateOf(0L) }
+    var pendingPdfAll by remember { mutableStateOf(false) }
+    val pdfLauncher = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/pdf")) { uri ->
+        uri?.let { vm.exportWeekPdf(context, it, pendingPdfWeek, pendingPdfAll) }
+    }
+    pdfCounts?.let { (weekStart, typedCount, allCount) ->
+        WeekPdfDialog(
+            weekStart = weekStart,
+            typedCount = typedCount,
+            allCount = allCount,
+            onPickScope = { includeAll ->
+                vm.dismissWeekPdf()
+                pendingPdfWeek = weekStart
+                pendingPdfAll = includeAll
+                pdfLauncher.launch(WeeklyPdfExporter.defaultFileName(weekStart, includeAll))
+            },
+            onDismiss = vm::dismissWeekPdf,
+        )
+    }
     val u = ui ?: return
 
     Box {
         LazyColumn(contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            item { StatusBar(u, onPrompts = vm::openPrompts, onNotes = onOpenNotes) }
+            item { StatusBar(u, onPrompts = vm::openPrompts) }
             item { WeekStrip(u, preview?.day, onDay = vm::previewDay, onMonth = { calendar = true }) }
             preview?.let { pv ->
                 item { DayPreviewCard(pv, onBack = vm::backToToday) }
@@ -106,7 +129,7 @@ fun WeeklyTodayScreen(
             }
             if (u.reading.isNotEmpty()) {
                 item { SectionTitle("Reading", "Morning & night slots, chapter by chapter") }
-                u.reading.forEach { r -> item(key = r.task.id) { TaskCard(r, vm, onOpenRevision, onStartExam, onStartReview) } }
+                u.reading.forEach { r -> item(key = r.task.id) { TaskCard(r, vm, onOpenRevision, onStartExam, onStartReview, noteCount = u.readNoteCount(r.task)) } }
             }
             if (u.others.isNotEmpty()) {
                 item { SectionTitle("Optional", null) }
@@ -128,7 +151,7 @@ fun WeeklyTodayScreen(
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun StatusBar(u: WeeklyUi, onPrompts: () -> Unit, onNotes: () -> Unit) {
+private fun StatusBar(u: WeeklyUi, onPrompts: () -> Unit) {
     val cs = MaterialTheme.colorScheme
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
@@ -136,7 +159,6 @@ private fun StatusBar(u: WeeklyUi, onPrompts: () -> Unit, onNotes: () -> Unit) {
                 Text(Week.dayName(u.day), style = MaterialTheme.typography.headlineLarge, color = cs.onSurface)
                 Text(Bn.date(u.date), style = MaterialTheme.typography.bodyMedium, color = cs.onSurfaceVariant)
             }
-            Stamp("Notes", onClick = onNotes, modifier = Modifier.padding(end = 4.dp))
             BadgedBox(badge = { if (u.promptsOpen > 0) Badge { Text(Bn.num(u.promptsOpen)) } }) {
                 IconButton(onClick = onPrompts) { Icon(Icons.Filled.Notifications, contentDescription = "Today's 5 mistakes", tint = cs.primary) }
             }
@@ -318,11 +340,12 @@ private fun BacklogBanner(u: WeeklyUi, vm: WeeklyTodayViewModel, onStartExam: (L
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Text("Unfinished: ${Bn.num(u.backlog.size)}", style = MaterialTheme.typography.titleMedium, color = c.orange)
             Text("Clear these first — then today's tasks unlock.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            u.backlog.forEach { r -> TaskCard(r, vm, onOpenRevision, onStartExam, onStartReview, late = true) }
+            u.backlog.forEach { r -> TaskCard(r, vm, onOpenRevision, onStartExam, onStartReview, late = true, noteCount = if (r.task.type == WType.READ) u.readNoteCount(r.task) else 0) }
         }
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun PhaseCard(u: WeeklyUi, vm: WeeklyTodayViewModel, onOpenRevision: (Long) -> Unit, onStartExam: (Long) -> Unit) {
     val cs = MaterialTheme.colorScheme
@@ -342,8 +365,9 @@ private fun PhaseCard(u: WeeklyUi, vm: WeeklyTodayViewModel, onOpenRevision: (Lo
                 hero?.task?.type == WType.REVISION -> {
                     Text("Thursday Revision Hub", style = MaterialTheme.typography.titleLarge, color = cs.onPrimaryContainer)
                     Text("Everything memorized since Saturday, grouped by subject and topic, with matching MCQs.", style = MaterialTheme.typography.bodyMedium, color = cs.onPrimaryContainer)
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         Button(onClick = { onOpenRevision(u.weekStart) }, enabled = !hero.locked) { Text("Open Revision Hub") }
+                        OutlinedButton(onClick = { vm.requestWeekPdf(u.weekStart) }) { Text("Download PDF") }
                         if (!hero.done) OutlinedButton(onClick = { vm.toggle(hero) }) { Text("Revision done") }
                         else Text("✓ Done", color = BcsTheme.colors.success, modifier = Modifier.align(Alignment.CenterVertically))
                     }
@@ -398,6 +422,7 @@ private fun DoneCard() {
 private fun TaskCard(
     r: WRow, vm: WeeklyTodayViewModel, onOpenRevision: (Long) -> Unit, onStartExam: (Long) -> Unit, onStartReview: (Long) -> Unit,
     late: Boolean = false,
+    noteCount: Int = 0,
 ) {
     val cs = MaterialTheme.colorScheme
     val t = r.task
@@ -431,6 +456,7 @@ private fun TaskCard(
                     when (t.type) {
                         WType.INPUT -> SmallAction("Write") { vm.openInput(t) }
                         WType.VOCAB, WType.IDIOM -> SmallAction("Stack") { vm.openStack(t) }
+                        WType.READ -> SmallAction(if (noteCount > 0) "Notes (${Bn.num(noteCount)})" else "Note") { vm.openReadNote(t) }
                         else -> {}
                     }
                     if (t.type in setOf(WType.VOCAB, WType.IDIOM, WType.INPUT)) SmallAction("Cards") { vm.openCards(t) }

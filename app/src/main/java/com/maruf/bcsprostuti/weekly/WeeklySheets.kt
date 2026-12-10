@@ -66,6 +66,7 @@ fun WeeklySheet(sheet: WSheet, vm: WeeklyTodayViewModel) {
             is WSheet.Stack -> StackSheet(sheet, vm)
             is WSheet.Questions -> QuestionsList(sheet.title, sheet.questions, onAnswer = vm::answer)
             is WSheet.Prompts -> PromptsSheet(sheet, vm)
+            is WSheet.ReadNote -> ReadNoteSheet(sheet, vm)
         }
     }
     val editing by vm.editing.collectAsState()
@@ -543,5 +544,197 @@ private fun PromptsSheet(s: WSheet.Prompts, vm: WeeklyTodayViewModel) {
         }
         item { Spacer(Modifier.height(8.dp)) }
     }
+}
+
+@Composable
+private fun ReadNoteSheet(s: WSheet.ReadNote, vm: WeeklyTodayViewModel) {
+    val notes by vm.observeSubjectNotes(s.subjectId).collectAsState(initial = emptyList())
+    val subjectName = com.maruf.bcsprostuti.content.SubjectNames.en(s.subjectId)
+    val streamName = Reading.STREAM_NAMES[s.stream]
+    var editingNote by remember(s.task.id) { mutableStateOf<com.maruf.bcsprostuti.notes.SubjectNote?>(null) }
+    var title by rememberSaveable(s.task.id) { mutableStateOf("") }
+    var body by rememberSaveable(s.task.id) { mutableStateOf("") }
+    var confirmDelete by remember { mutableStateOf<com.maruf.bcsprostuti.notes.SubjectNote?>(null) }
+
+    confirmDelete?.let { target ->
+        AlertDialog(
+            onDismissRequest = { confirmDelete = null },
+            title = { Text("Delete note?") },
+            text = { Text("Remove this note from $subjectName?") },
+            confirmButton = {
+                TextButton(onClick = {
+                    val id = target.id
+                    confirmDelete = null
+                    if (editingNote?.id == id) { editingNote = null; title = ""; body = "" }
+                    vm.deleteSubjectNote(id)
+                }) { Text("Delete", color = MaterialTheme.colorScheme.error) }
+            },
+            dismissButton = { TextButton(onClick = { confirmDelete = null }) { Text("Cancel") } },
+        )
+    }
+
+    LazyColumn(Modifier.imePadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
+        item {
+            SheetHeader(
+                subjectName,
+                buildString {
+                    if (!streamName.isNullOrBlank()) append(streamName)
+                    if (s.chapterTitle.isNotBlank()) {
+                        if (isNotEmpty()) append(" · ")
+                        append(s.chapterTitle)
+                    }
+                }.ifBlank { "Write what you learnt or important information" },
+            )
+        }
+        item {
+            Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                OutlinedTextField(
+                    value = title,
+                    onValueChange = { title = it },
+                    label = { Text("Topic / heading (optional)") },
+                    placeholder = if (s.chapterTitle.isNotBlank()) { { Text(s.chapterTitle) } } else null,
+                    singleLine = true,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                OutlinedTextField(
+                    value = body,
+                    onValueChange = { body = it },
+                    label = { Text("What I learnt / important info *") },
+                    placeholder = { Text("Write key points, formulas, dates, rules or summaries…") },
+                    minLines = 3,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                    if (editingNote != null) {
+                        TextButton(onClick = { editingNote = null; title = ""; body = "" }) { Text("Cancel") }
+                    }
+                    Spacer(Modifier.weight(1f))
+                    Button(
+                        onClick = {
+                            val cur = editingNote
+                            vm.saveSubjectNote(
+                                id = cur?.id.orEmpty(),
+                                subjectId = s.subjectId,
+                                stream = cur?.stream ?: s.stream,
+                                chapter = cur?.chapter ?: s.chapterTitle,
+                                title = title,
+                                body = body,
+                                day = cur?.day ?: s.task.createdDay,
+                            )
+                            editingNote = null; title = ""; body = ""
+                        },
+                        enabled = body.isNotBlank(),
+                    ) { Text(if (editingNote == null) "Save note" else "Update note") }
+                }
+                HorizontalDivider(Modifier.padding(vertical = 6.dp))
+            }
+        }
+        if (notes.isEmpty()) {
+            item {
+                Text(
+                    "No notes for $subjectName yet.",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp),
+                )
+            }
+        } else {
+            items(notes, key = { it.id }) { n ->
+                SubjectNoteCard(
+                    note = n,
+                    onEdit = { editingNote = n; title = n.title; body = n.body },
+                    onDelete = { confirmDelete = n },
+                    modifier = Modifier.padding(horizontal = 20.dp, vertical = 5.dp),
+                )
+            }
+        }
+    }
+}
+
+@Composable
+fun SubjectNoteCard(
+    note: com.maruf.bcsprostuti.notes.SubjectNote,
+    onEdit: () -> Unit,
+    onDelete: () -> Unit,
+    modifier: Modifier = Modifier,
+    showSubject: Boolean = false,
+) {
+    val cs = MaterialTheme.colorScheme
+    Surface(
+        shape = RoundedCornerShape(12.dp),
+        color = cs.surfaceContainer,
+        border = BorderStroke(1.dp, cs.outlineVariant),
+        modifier = modifier.fillMaxWidth(),
+    ) {
+        Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    if (showSubject) {
+                        Text(
+                            com.maruf.bcsprostuti.content.SubjectNames.en(note.subjectId),
+                            style = MaterialTheme.typography.labelMedium,
+                            color = cs.primary,
+                        )
+                    }
+                    if (note.title.isNotBlank()) {
+                        Text(note.title, style = MaterialTheme.typography.titleSmall, color = cs.onSurface)
+                    } else if (note.chapter.isNotBlank()) {
+                        Text(note.chapter, style = MaterialTheme.typography.titleSmall, color = cs.onSurface)
+                    }
+                    val meta = buildList {
+                        Reading.STREAM_NAMES[note.stream]?.let { add(it) }
+                        if (note.chapter.isNotBlank() && note.title.isNotBlank()) add(note.chapter)
+                        if (note.day > 0L) add(Bn.dateShort(java.time.LocalDate.ofEpochDay(note.day)))
+                    }.joinToString(" · ")
+                    if (meta.isNotBlank()) {
+                        Text(meta, style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
+                    }
+                }
+                TextButton(onClick = onEdit, contentPadding = PaddingValues(horizontal = 8.dp)) { Text("Edit") }
+                IconButton(onClick = onDelete) { Icon(Icons.Filled.Delete, contentDescription = "Delete note", tint = cs.error) }
+            }
+            Text(note.body, style = MaterialTheme.typography.bodyMedium, color = cs.onSurface)
+        }
+    }
+}
+
+@Composable
+fun WeekPdfDialog(
+    weekStart: Long,
+    typedCount: Int,
+    allCount: Int,
+    onPickScope: (includeAll: Boolean) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    val sat = java.time.LocalDate.ofEpochDay(weekStart)
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text("Download week PDF") },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text("Week of ${Bn.date(sat)}", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+                Text("Choose what to include in the PDF:", style = MaterialTheme.typography.bodyMedium)
+                Button(
+                    onClick = { onPickScope(false) },
+                    enabled = typedCount > 0,
+                    modifier = Modifier.fillMaxWidth(),
+                ) { Text("My typed inputs (${Bn.num(typedCount)})") }
+                androidx.compose.material3.OutlinedButton(
+                    onClick = { onPickScope(true) },
+                    enabled = allCount > 0,
+                    modifier = Modifier.fillMaxWidth(),
+                ) { Text("All memorizing items (${Bn.num(allCount)})") }
+                if (typedCount == 0 && allCount == 0) {
+                    Text(
+                        "Nothing recorded for this week yet.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+        },
+        confirmButton = {},
+        dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } },
+    )
 }
 

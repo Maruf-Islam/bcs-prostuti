@@ -167,7 +167,6 @@ fun AppRoot(c: AppContainer, openTab: Flow<String>) {
                         vm,
                         onOpenRevision = { week -> nav.navigate("revision/$week") },
                         onOpenEntries = { nav.navigate("my-entries") },
-                        onOpenNotes = { goTab("notes") },
                         onStartExam = { id -> nav.navigate("quiz/${QuizMode.MEMORIZE}?taskId=$id") },
                         onStartReview = { id -> nav.navigate("quiz/${QuizMode.REVIEW}?taskId=$id") },
                         setupCard = { SetupChecklist(compact = true) },
@@ -186,12 +185,14 @@ fun AppRoot(c: AppContainer, openTab: Flow<String>) {
                 com.maruf.bcsprostuti.weekly.RevisionHubScreen(vm, onBack = { nav.popBackStack() }, onOpenEntries = { nav.navigate("my-entries") })
             }
             composable("notes") {
-                // Notes tab: Study Notes (HTML) + Quotes
+                // Notes tab: Study Notes (HTML) + Subject Notes + Quotes
                 val notesVm: com.maruf.bcsprostuti.notes.NotesViewModel =
                     viewModel(factory = viewModelFactory { initializer { com.maruf.bcsprostuti.notes.NotesViewModel(c) } })
+                val subjectNotesVm: com.maruf.bcsprostuti.notes.SubjectNotesViewModel =
+                    viewModel(factory = viewModelFactory { initializer { com.maruf.bcsprostuti.notes.SubjectNotesViewModel(c) } })
                 val quotesVm: com.maruf.bcsprostuti.quotes.QuotesViewModel =
                     viewModel(factory = viewModelFactory { initializer { com.maruf.bcsprostuti.quotes.QuotesViewModel(c) } })
-                com.maruf.bcsprostuti.notes.NotesHub(notesVm, quotesVm, onOpen = { id -> nav.navigate("note/$id") })
+                com.maruf.bcsprostuti.notes.NotesHub(notesVm, quotesVm, subjectNotesVm, onOpen = { id -> nav.navigate("note/$id") })
             }
             composable("note/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { e ->
                 com.maruf.bcsprostuti.notes.NoteViewerScreen(c, e.arguments?.getString("id").orEmpty(), onBack = { nav.popBackStack() })
