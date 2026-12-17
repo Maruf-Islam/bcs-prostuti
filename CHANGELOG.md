@@ -5,6 +5,12 @@
 
 ## অপ্রকাশিত
 
+## v2.0 — ২০২৬-১২-১৭
+- Memorizing: daily 5 words, 15 idioms, 10 prepositions, 10 one-word substitutions, 10 synonyms, 25 antonyms, 15 technical terms, plus one extra topic a day (বাগধারা, এক কথায় প্রকাশ, শব্দের উৎস, Analogy, Literary Terms, শব্দজোড়, শুদ্ধি).
+- "Add idioms": type or paste the rest of your idioms; ones that already exist are skipped. Tap any counter (Words, Idioms, Prep …) to see what you memorized.
+- Reading now follows one subject per week (Bangla Grammar, Bangla Literature, English Grammar, English Literature, Bangladesh, International, Geography, Science, ICT, Math, Mental Ability, Ethics, then again); each day lists that day's sub-indexes with their start pages.
+- Mistake review is now strictly optional and no longer stacks across days (skipped daily reviews expire the next day, never block day completion or trigger overdue alerts, and Exams → Mistakes shows today's capped optional review instead of an accumulating due backlog).
+
 ## v1.34 — ২০২৬-১২-১১
 - Weekly PDF export of your memorizing items, with a new card-style theme.
 
