@@ -150,7 +150,7 @@ object MemoQuiz {
     private val IDIOM_TOPICS = setOf("Idioms & Phrases")
 
     fun subjectOf(kind: String): String = when (kind) {
-        "vocab", "idiom", EntryKind.PREP, EntryKind.OWS -> ENGLISH
+        "vocab", "idiom", EntryKind.PREP, EntryKind.OWS, EntryKind.ANALOGY, EntryKind.LITERARY -> ENGLISH
         else -> BANGLA
     }
 
@@ -185,7 +185,7 @@ object MemoQuiz {
         val subject = subjectOf(item.kind)
         val needle = " $t "
         return bank.firstOrNull { q ->
-            q.id !in used && q.subject == subject && q.topic in topics && q.options.size >= 2 &&
+            q.id !in used && (q.subject == subject || item.kind == EntryKind.ANALOGY) && q.topic in topics && q.options.size >= 2 &&
                 (" ${norm(q.question)} ".contains(needle) || q.options.any { " ${norm(it)} ".contains(needle) })
         }
     }
@@ -211,13 +211,19 @@ object MemoQuiz {
         return out.toList()
     }
 
+    /** "কলম, কিতাব; দুনিয়া" → [কলম, কিতাব, দুনিয়া] */
+    fun wordsOf(text: String): List<String> = text.split(',', '،', ';', '|', '\n').map { it.trim() }.filter { it.isNotEmpty() }
+
     /** A generated question, or null if there aren't enough distinct distractors. */
     fun generated(item: MemoEntry, pool: List<String>, rnd: Random): QuizQuestion? {
         val prepQ = if (item.kind == EntryKind.PREP) prepositionQuestion(item) else null
-        val right = prepQ?.second ?: item.answer.trim()
+        // শব্দের উৎস: "আরবি → কলম, কিতাব": the right option is one of the origin's words, the wrong ones are other origins' words
+        val originWords = if (item.kind == EntryKind.BN_ORIGIN) wordsOf(item.answer) else emptyList()
+        val right = prepQ?.second ?: originWords.randomOrNull(rnd) ?: item.answer.trim()
         if (right.isBlank()) return null
         val candidates: List<String> = when {
             prepQ != null -> PREPOSITIONS.shuffled(rnd)
+            originWords.isNotEmpty() -> pool.flatMap { wordsOf(it) }.filter { it !in originWords }.shuffled(rnd)
             item.kind == EntryKind.PREP -> pool.shuffled(rnd)
             item.kind == EntryKind.BN_SHUDDHI -> {
                 val one = spellingVariants(right).shuffled(rnd)

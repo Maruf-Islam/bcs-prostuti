@@ -61,6 +61,9 @@ data class MistakeUi(
     val subjects: List<Pair<String, Int>>,
     val filter: String?,
     val due: Int,
+    val todayReview: Int = 0,
+    val perDay: Int = 0,
+    val learning: Int = 0,
     val mastered: Int,
     val fresh: Int,
     val reviewTaskId: Long,
@@ -84,9 +87,15 @@ class MistakeViewModel(private val c: AppContainer) : ViewModel() {
     val message = MutableStateFlow<String?>(null)
 
     val ui: StateFlow<MistakeUi?> = combine(
-        c.db.mistakes().observeAll(), filter, c.db.dayPlans().observeAll(), c.graduation.observeCount(),
-    ) { all, f, _, graduated ->
+        c.db.mistakes().observeAll(),
+        filter,
+        c.db.dayPlans().observeAll(),
+        c.graduation.observeCount(),
+        combine(c.settings.knobs, c.db.exams().observeFinished()) { k, attempts -> k to attempts },
+    ) { all, f, _, graduated, (k, attempts) ->
         val now = Instant.ofEpochMilli(c.clock.millis())
+        val today = c.plan.today()
+        val doneBatchToday = attempts.any { it.kind == com.maruf.bcsprostuti.exam.QuizMode.REVIEW && it.refId == today.toString() }
         val sorted = all.sortedWith(compareByDescending<MistakeItem> { Srs.isDue(it, now) }.thenByDescending { it.wrongCount }.thenByDescending { it.addedAt })
         MistakeUi(
             all = sorted,
@@ -94,6 +103,9 @@ class MistakeViewModel(private val c: AppContainer) : ViewModel() {
             subjects = sorted.groupingBy { it.subject }.eachCount().toList().sortedByDescending { it.second },
             filter = f,
             due = all.count { it.options.size >= 2 && Srs.isDue(it, now) },
+            todayReview = Srs.todayReviewRemaining(all, k.mistakeReviewPerDay, today, now, k.zone(), completedBatchToday = doneBatchToday),
+            perDay = k.mistakeReviewPerDay,
+            learning = all.count { Srs.status(it) == Srs.STATUS_LEARNING },
             mastered = all.count { Srs.status(it) == Srs.STATUS_MASTERED },
             fresh = all.count { Srs.status(it) == Srs.STATUS_NEW },
             reviewTaskId = c.db.tasks().openForTrack(Tracks.REVIEW)?.id ?: 0L,
@@ -156,7 +168,7 @@ fun MistakeScreen(vm: MistakeViewModel, onStartReview: (taskId: Long) -> Unit, o
             item {
                 StitchCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                     Text(
-                        "Due today ${Bn.num(ui.due)} · new ${Bn.num(ui.fresh)} · mastered ${Bn.num(ui.mastered)}",
+                        "New ${Bn.num(ui.fresh)} · learning ${Bn.num(ui.learning)} · mastered ${Bn.num(ui.mastered)}",
                         style = MaterialTheme.typography.titleMedium,
                     )
                     Text(
@@ -164,7 +176,16 @@ fun MistakeScreen(vm: MistakeViewModel, onStartReview: (taskId: Long) -> Unit, o
                         style = MaterialTheme.typography.labelLarge, color = com.maruf.bcsprostuti.ui.theme.BcsTheme.colors.success,
                     )
                     Text(
-                        "Intervals: 1, 1, 3, 7, 21d · 3 right on 3 different days → moves to Exam Bank\nSame-day repeats count once; a later wrong answer brings it back.",
+                        when {
+                            ui.todayReview > 0 -> "Optional review today: up to ${Bn.num(ui.todayReview)} (won't stack if skipped)"
+                            ui.due > 0 && ui.perDay > 0 -> "Today's optional review done — tap Start review anytime for more"
+                            ui.due > 0 -> "Optional review anytime — won't stack across days"
+                            else -> "No mistakes ready for review right now."
+                        },
+                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    Text(
+                        "3 right on 3 different days → moves to Exam Bank · same-day repeats count once",
                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                     Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -175,14 +196,13 @@ fun MistakeScreen(vm: MistakeViewModel, onStartReview: (taskId: Long) -> Unit, o
                 }
             }
             if (ui.all.isEmpty()) item { EmptyState("No mistakes", "Import the web mistake bank JSON, or wrong answers will collect here.") }
-            val now = java.time.Instant.ofEpochMilli(System.currentTimeMillis())
             when {
                 subject == null -> {
                     item { SectionTitle("Weakest Subjects") }
                     val bySubject = ui.all.groupBy { it.subject }.toList().sortedByDescending { it.second.size }
                     val max = bySubject.maxOfOrNull { it.second.size } ?: 1
                     items(bySubject, key = { "s-" + it.first }) { (name, list) ->
-                        GroupRow(name, list.size, max, list.count { it.options.size >= 2 && Srs.isDue(it, now) }) { subject = name }
+                        GroupRow(name, list.size, max) { subject = name }
                     }
                 }
                 topic == null -> {
@@ -191,7 +211,7 @@ fun MistakeScreen(vm: MistakeViewModel, onStartReview: (taskId: Long) -> Unit, o
                     val byTopic = inSubject.groupBy { it.topic.ifBlank { "Other" } }.toList().sortedByDescending { it.second.size }
                     val max = byTopic.maxOfOrNull { it.second.size } ?: 1
                     items(byTopic, key = { "t-" + it.first }) { (name, list) ->
-                        GroupRow(name, list.size, max, list.count { it.options.size >= 2 && Srs.isDue(it, now) }) { topic = name }
+                        GroupRow(name, list.size, max) { topic = name }
                     }
                 }
                 else -> {
@@ -226,9 +246,9 @@ private fun BackRow(title: String, onBack: () -> Unit) {
     }
 }
 
-/** One subject/topic with its mistake count, a bar relative to the worst one, and how many are due today. */
+/** One subject/topic with its mistake count and a bar relative to the worst one. */
 @Composable
-private fun GroupRow(name: String, count: Int, max: Int, due: Int, onClick: () -> Unit) {
+private fun GroupRow(name: String, count: Int, max: Int, onClick: () -> Unit) {
     Column(Modifier.fillMaxWidth().clickable(onClick = onClick).padding(horizontal = 20.dp, vertical = 10.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text(com.maruf.bcsprostuti.content.SubjectNames.en(name), style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
@@ -238,7 +258,6 @@ private fun GroupRow(name: String, count: Int, max: Int, due: Int, onClick: () -
             progress = { count.toFloat() / max }, color = BcsTheme.colors.red,
             modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp),
         )
-        if (due > 0) Text("${Bn.num(due)} due today", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
     }
 }
 

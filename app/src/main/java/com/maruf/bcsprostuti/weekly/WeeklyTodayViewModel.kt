@@ -65,6 +65,7 @@ data class WeeklyUi(
     val others: List<WRow>,
     val total: Int,
     val done: Int,
+    val mandatoryComplete: Boolean = false,
     val counters: Counters,
     val promptsTotal: Int,
     val promptsOpen: Int,
@@ -75,9 +76,9 @@ data class WeeklyUi(
     val subjectNoteCounts: Map<String, Int> = emptyMap(),
 ) {
     val weekStart: Long get() = Week.start(day)
-    val allDone: Boolean get() = total > 0 && done >= total && backlog.isEmpty()
+    val allDone: Boolean get() = mandatoryComplete && backlog.isEmpty()
     fun readNoteCount(task: TaskEntity): Int {
-        val stream = task.trackKey.removePrefix("w:read:")
+        val stream = WTracks.streamOf(task.trackKey)
         val subjectId = Reading.STREAM_SUBJECT[stream] ?: stream
         return subjectNoteCounts[subjectId] ?: 0
     }
@@ -90,6 +91,9 @@ sealed interface WSheet {
     data class Questions(val title: String, val questions: List<QuizQuestion>) : WSheet
     data class Prompts(val items: List<MistakeItem>, val answered: Set<String>) : WSheet
     data class ReadNote(val task: TaskEntity, val subjectId: String, val stream: String, val chapterTitle: String) : WSheet
+    /** A counter chip tapped: everything memorized of that kind. */
+    data class Learned(val key: String, val title: String, val items: List<MemoEntry>) : WSheet
+    data class AddIdioms(val pool: IdiomPoolInfo, val lastAdded: Int = 0, val lastSkipped: List<String> = emptyList()) : WSheet
 }
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -178,7 +182,7 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
         return WeeklyUi(
             day = day, date = LocalDate.ofEpochDay(day), phase = Week.phase(day), waiting = c.plan.routineWaiting(),
             backlog = backlog, memorize = memorize, reading = reading, hero = hero, others = others,
-            total = record.total, done = record.done, counters = c.weekly.counters(streak),
+            total = record.total, done = record.done, mandatoryComplete = record.complete, counters = c.weekly.counters(streak),
             promptsTotal = prompts.size, promptsOpen = prompts.count { it.id !in answered },
             examDaysLeft = k.exam()?.let { it.toEpochDay() - day }, examOpen = examOpen,
             consistency = Stats.consistency(records, day, firstDay),
@@ -203,6 +207,16 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
     fun complete(taskId: Long) = act { c.plan.setDone(taskId, true); sheet.value = null }
 
     fun openInput(t: TaskEntity) { sheet.value = WSheet.Input(t) }
+    fun openLearned(key: String, title: String) = act { sheet.value = WSheet.Learned(key, title, c.weekly.learned(key)) }
+    fun showCards(title: String, items: List<MemoEntry>) { cards.value = title to items }
+    fun openAddIdioms() = act { sheet.value = WSheet.AddIdioms(c.weekly.idiomPool()) }
+    fun addIdioms(lines: List<EntryParser.Line>) = act {
+        val r = c.weekly.addIdioms(lines)
+        sheet.value = WSheet.AddIdioms(c.weekly.idiomPool(), r.added, r.skipped)
+        message.value = com.maruf.bcsprostuti.core.Bn.show(
+            "${com.maruf.bcsprostuti.core.Bn.num(r.added)} added" + if (r.skipped.isNotEmpty()) " · ${com.maruf.bcsprostuti.core.Bn.num(r.skipped.size)} already existed" else "",
+        )
+    }
     fun openStack(t: TaskEntity) = act { sheet.value = WSheet.Stack(t, c.weekly.stack(t.id)) }
     fun openQuestions(t: TaskEntity) = act {
         val qs = c.weekly.questionsFor(t.id)
@@ -215,9 +229,9 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
         else sheet.value = WSheet.Prompts(p, c.weekly.promptsAnswered())
     }
     fun openReadNote(t: TaskEntity) = act {
-        val stream = t.trackKey.removePrefix("w:read:")
+        val stream = WTracks.streamOf(t.trackKey)
         val subjectId = Reading.STREAM_SUBJECT[stream] ?: stream
-        val chapterTitle = c.db.content().chapter(t.ref)?.title
+        val chapterTitle = c.db.content().chapter(t.ref.substringBefore(','))?.title
             ?: t.subtitle.substringAfter(": ", "").substringBefore(" · p.").trim()
         sheet.value = WSheet.ReadNote(t, subjectId, stream, chapterTitle)
     }
@@ -280,6 +294,7 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
     /** The stack drawer holds a snapshot: rebuild it after an edit so the change shows at once. */
     private suspend fun reloadStack() {
         (sheet.value as? WSheet.Stack)?.let { s -> sheet.value = WSheet.Stack(s.task, c.weekly.stack(s.task.id)) }
+        (sheet.value as? WSheet.Learned)?.let { s -> sheet.value = s.copy(items = c.weekly.learned(s.key)) }
     }
     fun deleteEntry(id: Long) = act { c.weekly.deleteEntry(id) }
     fun swap(task: TaskEntity, kind: String) = act {
@@ -316,13 +331,10 @@ class WeeklyTodayViewModel(private val c: AppContainer) : ViewModel() {
     private fun planFor(day: Long): List<String> = when (Week.phase(day)) {
         Phase.REVISION -> listOf("Thursday Revision Hub — revise the whole week with matching MCQs", "Clear any unfinished tasks")
         Phase.FRIDAY -> listOf("Clear unfinished tasks by day", "Memorizing exam opens at 6 PM (−0.5 per wrong)")
-        Phase.STUDY -> listOf(
-            "5 new Word Smart words + stack",
-            "20 idioms & phrases + stack",
-            "10 appropriate prepositions (write them)",
-            "10 one-word substitutions (write them)",
-        ) + EntryKind.banglaFor(Week.studyIndex(day), Week.number(day)).map { "Bangla: " + EntryKind.def(it).name } +
-            listOf("Morning: Math / Mental · Night: English Grammar", "Rotating reading group (next chapters)")
+        Phase.STUDY -> listOf("5 new Word Smart words + stack", "15 idioms & phrases + stack") +
+            EntryKind.DAILY.map { "${EntryKind.def(it).perDay} × ${EntryKind.def(it).name} (write them)" } +
+            listOfNotNull(EntryKind.extraFor(Week.studyIndex(day), Week.number(day))?.let { "Extra: ${EntryKind.def(it).perDay} × ${EntryKind.def(it).name}" }) +
+            listOf("Reading: this week's subject — the day's sub-indexes")
     }
 
     companion object {

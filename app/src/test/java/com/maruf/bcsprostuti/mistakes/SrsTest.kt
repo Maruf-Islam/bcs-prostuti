@@ -119,6 +119,21 @@ class SrsTest {
     }
 
     @Test
+    fun todayReviewRemainingNeverStacksAbovePerDay() {
+        val today = t0.atZone(Srs.DHAKA).toLocalDate().toEpochDay()
+        val many = (1..100).map { i -> item().copy(id = "m-$i") }
+        // 100 due mistakes, perDay = 5 -> capped at 5, never stacks to 100
+        assertEquals(5, Srs.todayReviewRemaining(many, perDay = 5, today = today, now = t0))
+        // 2 already reviewed today -> 3 left
+        val twoDone = many.mapIndexed { idx, m -> if (idx < 2) m.copy(lastReviewed = t0.toString(), reviews = 1, streak = 1) else m }
+        assertEquals(3, Srs.todayReviewRemaining(twoDone, perDay = 5, today = today, now = t0))
+        // completed batch today -> 0 left even if 95 due items remain in the bank
+        assertEquals(0, Srs.todayReviewRemaining(many, perDay = 5, today = today, now = t0, completedBatchToday = true))
+        // perDay = 0 -> 0
+        assertEquals(0, Srs.todayReviewRemaining(many, perDay = 0, today = today, now = t0))
+    }
+
+    @Test
     fun normKeyIgnoresSpacesAndPunctuation() {
         assertEquals(Srs.normKey("কোনটি অব্যয়ীভাব সমাস?"), Srs.normKey("  কোনটি  অব্যয়ীভাব সমাস ।"))
     }

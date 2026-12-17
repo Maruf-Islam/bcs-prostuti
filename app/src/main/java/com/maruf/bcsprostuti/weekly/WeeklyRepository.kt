@@ -5,10 +5,12 @@ import com.maruf.bcsprostuti.core.DayClock
 import com.maruf.bcsprostuti.data.AppDatabase
 import com.maruf.bcsprostuti.data.EntryItem
 import com.maruf.bcsprostuti.data.KvEntry
+import com.maruf.bcsprostuti.data.MemoItem
 import com.maruf.bcsprostuti.data.MistakeItem
 import com.maruf.bcsprostuti.data.Question
 import com.maruf.bcsprostuti.data.TaskEntity
 import com.maruf.bcsprostuti.data.TaskStatus
+import com.maruf.bcsprostuti.data.VocabWord
 import com.maruf.bcsprostuti.exam.QuizBuilder
 import com.maruf.bcsprostuti.exam.QuizQuestion
 import com.maruf.bcsprostuti.mistakes.Srs
@@ -18,12 +20,13 @@ import kotlinx.serialization.builtins.ListSerializer
 import kotlinx.serialization.builtins.serializer
 import kotlinx.serialization.json.Json
 import java.time.Instant
+import java.util.Locale
 import kotlin.random.Random
 
 /** Cumulative counters for the status bar and progress panel. */
 data class Counters(
     val vocab: Int = 0, val idioms: Int = 0, val prepositions: Int = 0, val ows: Int = 0, val bangla: Int = 0,
-    val chapters: Int = 0, val streak: Int = 0,
+    val chapters: Int = 0, val streak: Int = 0, val byKind: Map<String, Int> = emptyMap(),
 )
 
 /** One day's slice of a stacked track (Saturday → today), newest last. */
@@ -148,43 +151,104 @@ class WeeklyRepository(
     }
 
     /**
-     * "বদলান": give today's Bangla বিরচন slot another category. Only while nothing was typed for it and that category's
-     * track is free (not in the অসমাপ্ত queue).
+     * "বদলান": give today's extra slot another topic from [EntryKind.EXTRAS]. Only while nothing was typed for it and that
+     * topic's track is free (not in the অসমাপ্ত queue).
      */
     suspend fun swapBangla(taskId: Long, kind: String): Boolean = db.withTransaction {
         val t = db.tasks().get(taskId) ?: return@withTransaction false
-        if (t.type != WType.INPUT || t.status != TaskStatus.OPEN || kind !in EntryKind.BANGLA || t.ref == kind) return@withTransaction false
+        if (t.type != WType.INPUT || t.status != TaskStatus.OPEN || t.ref !in EntryKind.EXTRAS || kind !in EntryKind.EXTRAS || t.ref == kind) return@withTransaction false
         if (db.entries().forTask(taskId).isNotEmpty() || db.tasks().openForTrack(WTracks.input(kind)) != null) return@withTransaction false
-        val d = EntryKind.def(kind)
-        db.tasks().update(t.copy(ref = kind, trackKey = WTracks.input(kind), title = "Bangla: ${d.name} (${com.maruf.bcsprostuti.core.Bn.bnCount(d.perDay)})"))
+        db.tasks().update(t.copy(ref = kind, trackKey = WTracks.input(kind), title = EntryKind.taskTitle(kind, extra = true)))
         val st = db.tracks().get(WTracks.input(kind)) ?: com.maruf.bcsprostuti.data.TrackState(WTracks.input(kind))
         db.tracks().upsert(st.copy(lastAssignedDay = t.createdDay))
         true
     }
 
+    // ---------------- idioms typed in by hand ----------------
+
+    /** Current idiom pool (built-in + user-added) for duplicate checking and progress counts in the Add-idioms sheet. */
+    suspend fun idiomPool(): IdiomPoolInfo {
+        edits.applyAddedIdioms(PlanRepository.WEEKLY_IDIOM_TOPIC)
+        val all = db.content().memoForTopic(PlanRepository.WEEKLY_IDIOM_TOPIC)
+        val keys = all.map { IdiomPool.key(it.item) }.filter { it.isNotEmpty() }.toSet()
+        val doneIds = db.tasks().parentsOfTypeBetween(WType.IDIOM, 0, plan.today())
+            .filter { it.status == TaskStatus.DONE }
+            .flatMap { it.items }
+            .toSet()
+        return IdiomPoolInfo(keys = keys, total = all.size, memorized = all.count { it.id in doneIds })
+    }
+
+    /** Append fresh idioms after the built-in ones (saved in kv so content imports keep them); duplicates are skipped. */
+    suspend fun addIdioms(lines: List<EntryParser.Line>): IdiomAddResult {
+        edits.applyAddedIdioms(PlanRepository.WEEKLY_IDIOM_TOPIC)
+        val existing = db.content().memoForTopic(PlanRepository.WEEKLY_IDIOM_TOPIC)
+            .map { IdiomPool.key(it.item) }.filter { it.isNotEmpty() }.toSet()
+        val split = IdiomPool.split(existing, lines)
+        if (split.fresh.isNotEmpty()) {
+            val prev = edits.addedIdioms()
+            val nextNum = (prev.mapNotNull { it.id.removePrefix("idiom-user-").toIntOrNull() }.maxOrNull() ?: prev.size) + 1
+            val toAdd = split.fresh.mapIndexed { i, l ->
+                AddedIdiom(
+                    id = "idiom-user-%04d".format(Locale.US, nextNum + i),
+                    item = l.term.trim(),
+                    answer = l.answer.trim(),
+                    extra = l.note.trim(),
+                )
+            }
+            edits.addIdioms(toAdd, PlanRepository.WEEKLY_IDIOM_TOPIC)
+        }
+        return IdiomAddResult(added = split.fresh.size, skipped = split.duplicates.map { it.term })
+    }
+
     // ---------------- items & stacks ----------------
+
+    private fun toVocabEntry(w: VocabWord, day: Long, taskId: Long) = MemoEntry(
+        "vocab", w.word, VocabText.short(w.meaningBn), VocabText.extra(w), day, "vocab:${w.id}@$taskId",
+        details = VocabText.more(w), rows = VocabText.rows(w),
+        tag = w.pos.takeIf { it.isNotBlank() }?.let(VocabText::posName).orEmpty(),
+    )
+
+    private fun toIdiomEntry(m: MemoItem, day: Long, taskId: Long) = MemoEntry(
+        "idiom", m.item, m.answer, m.extra.orEmpty(), day, "memo:${m.id}@$taskId",
+        rows = IdiomText.rows(m.answer, m.extra.orEmpty()),
+    )
 
     private suspend fun vocabItems(idList: List<String>, day: Long, taskId: Long): List<MemoEntry> {
         val words = db.content().vocabWords(idList).associateBy { it.id }
         // a card: word + one row each for meaning, বাংলা, synonyms, antonyms, example; a tap shows the rest (VocabText.more)
-        return idList.mapNotNull { words[it] }.map { w ->
-            MemoEntry(
-                "vocab", w.word, VocabText.short(w.meaningBn), VocabText.extra(w), day, "vocab:${w.id}@$taskId",
-                details = VocabText.more(w), rows = VocabText.rows(w),
-                tag = w.pos.takeIf { it.isNotBlank() }?.let(VocabText::posName).orEmpty(),
-            )
-        }
+        return idList.mapNotNull { words[it] }.map { toVocabEntry(it, day, taskId) }
     }
 
     private suspend fun idiomItems(idList: List<String>, day: Long, taskId: Long): List<MemoEntry> {
         val items = db.content().memoItems(idList).associateBy { it.id }
         // same card as a word: Meaning / বাংলা / Note / Example rows (IdiomText)
-        return idList.mapNotNull { items[it] }.map {
-            MemoEntry("idiom", it.item, it.answer, it.extra.orEmpty(), day, "memo:${it.id}@$taskId", rows = IdiomText.rows(it.answer, it.extra.orEmpty()))
-        }
+        return idList.mapNotNull { items[it] }.map { toIdiomEntry(it, day, taskId) }
     }
 
     private fun entryItem(e: EntryItem) = MemoEntry(e.kind, e.term, e.answer, e.note, e.day, "entry:${e.id}")
+
+    /** Everything memorized of [key] ("vocab", "idiom", or an [EntryKind]), newest first, for the counter-chip drawer. */
+    suspend fun learned(key: String): List<MemoEntry> = when (key) {
+        "vocab" -> {
+            val tasks = db.tasks().parentsOfTypeBetween(WType.VOCAB, 0, plan.today())
+                .filter { it.status == TaskStatus.DONE }
+                .sortedWith(compareByDescending<TaskEntity> { it.createdDay }.thenByDescending { it.id })
+            val words = tasks.flatMap { it.items }.distinct().chunked(500)
+                .flatMap { db.content().vocabWords(it) }.associateBy { it.id }
+            val seen = HashSet<String>()
+            tasks.flatMap { t -> t.items.filter { seen.add(it) }.mapNotNull { words[it] }.map { toVocabEntry(it, t.createdDay, t.id) } }
+        }
+        "idiom" -> {
+            val tasks = db.tasks().parentsOfTypeBetween(WType.IDIOM, 0, plan.today())
+                .filter { it.status == TaskStatus.DONE }
+                .sortedWith(compareByDescending<TaskEntity> { it.createdDay }.thenByDescending { it.id })
+            val items = tasks.flatMap { it.items }.distinct().chunked(500)
+                .flatMap { db.content().memoItems(it) }.associateBy { it.id }
+            val seen = HashSet<String>()
+            tasks.flatMap { t -> t.items.filter { seen.add(it) }.mapNotNull { items[it] }.map { toIdiomEntry(it, t.createdDay, t.id) } }
+        }
+        else -> db.entries().ofKind(key).asReversed().map(::entryItem)
+    }
 
     /** The items a task covers (today's slice). */
     suspend fun itemsOf(t: TaskEntity): List<MemoEntry> = when (t.type) {
@@ -292,16 +356,19 @@ class WeeklyRepository(
             val items = if (t.type in setOf(WType.VOCAB, WType.IDIOM, WType.INPUT)) stack(taskId).flatMap { it.items } else weekItems(t.ref.toLongOrNull() ?: Week.start(t.createdDay))
             return practiceFor(items).take(60)
         }
-        val ch = db.content().chapter(t.ref) ?: return emptyList()
-        val stream = ch.topicId?.removePrefix("toc:") ?: return emptyList()
+        val chapters = t.ref.split(',').map { it.trim() }.filter { it.isNotEmpty() }.mapNotNull { db.content().chapter(it) }
+        if (chapters.isEmpty()) return emptyList()
+        val stream = chapters.first().topicId?.removePrefix("toc:") ?: WTracks.streamOf(t.trackKey)
         val subjectId = Reading.STREAM_SUBJECT[stream] ?: return emptyList()
         val subjectName = db.content().subjects().firstOrNull { it.id == subjectId }?.name ?: return emptyList()
         val metas = db.content().questionMeta().filter { it.subject == subjectName && it.confidence == "high" }
-        val tokens = ch.title.split(Regex("[\\s,/()&:;।—–-]+")).map { MemoQuiz.norm(it) }.filter { it.length >= 3 && it !in STOP }
-        val title = MemoQuiz.norm(ch.title)
+        val titles = chapters.map { MemoQuiz.norm(it.title) }.filter { it.isNotEmpty() }
+        val tokens = chapters.flatMap { it.title.split(Regex("[\\s,/()&:;।—–-]+")) }
+            .map { MemoQuiz.norm(it) }.filter { it.length >= 3 && it !in STOP }.distinct()
         val topics = metas.map { it.topic }.distinct().filter { topic ->
             val tn = MemoQuiz.norm(topic.substringAfter(": "))
-            tn.length >= 2 && (title.contains(tn) || tn.contains(title) || tokens.any { tok -> tn.split(" ").any { it == tok || (tok.length >= 5 && it.startsWith(tok.take(5))) } })
+            tn.length >= 2 && (titles.any { it.contains(tn) || tn.contains(it) } ||
+                tokens.any { tok -> tn.split(" ").any { it == tok || (tok.length >= 5 && it.startsWith(tok.take(5))) } })
         }.toSet()
         val chosen = metas.filter { it.topic in topics }.map { it.id }
         val qs = chosen.chunked(500).flatMap { db.content().questionsByIds(it) }.filter { it.options.size >= 2 }
@@ -321,6 +388,7 @@ class WeeklyRepository(
         return Counters(
             vocab = vocab, idioms = idioms, prepositions = entries[EntryKind.PREP] ?: 0, ows = entries[EntryKind.OWS] ?: 0,
             bangla = EntryKind.BANGLA.sumOf { entries[it] ?: 0 }, chapters = chapters, streak = streak,
+            byKind = entries,
         )
     }
 

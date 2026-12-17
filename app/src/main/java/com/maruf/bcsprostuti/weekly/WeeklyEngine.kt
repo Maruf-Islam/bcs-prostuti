@@ -25,12 +25,13 @@ object WType {
 object WTracks {
     const val VOCAB = "w:vocab"
     const val IDIOM = "w:idiom"
-    const val GROUP = "w:group"
-    const val MATH_MENTAL = "w:mathmental"
     const val REVISION = "w:revision"
     const val EXAM = "w:exam"
     fun input(kind: String) = "w:in:$kind"
-    fun read(stream: String) = "w:read:$stream"
+    /** Reading track of one subject; its cursor = how many of that subject's reading days were ticked (all cycles). */
+    fun read(stream: String) = "w:rd:$stream"
+    /** Subject stream of a reading task's trackKey (new "w:rd:" and older "w:read:" keys). */
+    fun streamOf(trackKey: String) = trackKey.removePrefix("w:rd:").removePrefix("w:read:")
 }
 
 data class WeeklyInput(
@@ -46,7 +47,7 @@ data class WeeklyInput(
     /** stream → chapters in book order (content/toc). */
     val streams: Map<String, List<ChapterRef>>,
     val vocabPerDay: Int = 5,
-    val idiomsPerDay: Int = 20,
+    val idiomsPerDay: Int = 15,
 )
 
 /**
@@ -94,37 +95,33 @@ object WeeklyEngine {
                         updates[WTracks.IDIOM] = st.copy(cursor = start + ids.size, lastAssignedDay = today)
                     }
                 }
-                // ---- Typed memorizing: prepositions, one-word substitutions, 3 Bangla বিরচন categories ----
-                val kinds = listOf(EntryKind.PREP, EntryKind.OWS) + EntryKind.banglaFor(si, Week.number(today))
-                for (kind in kinds) {
+                // ---- Typed memorizing: the daily kinds (EntryKind.DAILY) + ONE extra topic of the day (EntryKind.EXTRAS) ----
+                val extraKind = EntryKind.extraFor(si, Week.number(today))
+                for (kind in EntryKind.DAILY + listOfNotNull(extraKind)) {
                     val key = WTracks.input(kind)
                     if (!free(key)) continue
-                    val d = EntryKind.def(kind)
-                    val title = if (d.subject == "bangla") "Bangla: ${d.name} (${Bn.bnCount(d.perDay)})" else "${d.name}: ${Bn.bnCount(d.perDay)}"
-                    out += PlannedTask(WType.INPUT, key, kind, emptyList(), title, "Read from the book and write them down", mandatory = true, cursorValue = null)
+                    out += PlannedTask(
+                        WType.INPUT, key, kind, emptyList(), EntryKind.taskTitle(kind, kind == extraKind),
+                        "Read from the book and write them down", mandatory = true, cursorValue = null,
+                    )
                     updates[key] = state(key).copy(lastAssignedDay = today, cursor = state(key).cursor + 1)
                 }
-                // ---- Reading slots: today's rotating group + daily Math/Mental and English Grammar ----
-                val groupSt = state(WTracks.GROUP)
-                val groupToday = groupSt.lastAssignedDay == today
-                val groupIndex = if (groupToday) Math.floorMod(groupSt.cursor - 1, Reading.GROUPS.size) else Math.floorMod(groupSt.cursor, Reading.GROUPS.size)
-                if (!groupToday) updates[WTracks.GROUP] = groupSt.copy(cursor = groupSt.cursor + 1, lastAssignedDay = today)
-                val mmSt = state(WTracks.MATH_MENTAL)
-                val mmToday = mmSt.lastAssignedDay == today
-                val mmTurn = if (mmToday) mmSt.cursor - 1 else mmSt.cursor
-                if (!mmToday) updates[WTracks.MATH_MENTAL] = mmSt.copy(cursor = mmSt.cursor + 1, lastAssignedDay = today)
-                for (slot in Reading.GROUPS[groupIndex] + Reading.daily(mmTurn)) {
-                    val key = WTracks.read(slot.stream)
-                    if (!free(key)) continue
-                    val chapters = input.streams[slot.stream].orEmpty()
-                    if (chapters.isEmpty()) continue
+                // ---- Reading: ONE subject per week (Reading.WEEK_ORDER), one task per study day listing that day's sub-indexes ----
+                // Progress = ticked reading days over all subjects; day d of subject k = progress % 5, k = progress / 5 (mod 12).
+                // Nothing is skipped: the cursor moves only when a day is ticked (WeeklyEngine.cursorAfterStatusChange).
+                val order = Reading.WEEK_ORDER
+                val progress = order.sumOf { state(WTracks.read(it)).cursor }
+                val stream = order[Math.floorMod(progress / Reading.DAYS, order.size)]
+                val readDay = progress % Reading.DAYS + 1
+                val key = WTracks.read(stream)
+                val parts = input.streams[stream].orEmpty().filter { it.day == readDay }.sortedBy { it.id }
+                if (free(key) && parts.isNotEmpty()) {
                     val st = state(key)
-                    val idx = Math.floorMod(st.cursor, chapters.size)
-                    val ch = chapters[idx]
-                    val pages = if (ch.pageStart != null) " · p. ${Bn.bnNum(ch.pageStart)}" + (ch.pageEnd?.takeIf { it != ch.pageStart }?.let { "–${Bn.bnNum(it)}" } ?: "") else ""
+                    val subtitle = parts.joinToString(" · ") { ch -> ch.title + (ch.pageStart?.let { " (p. ${Bn.bnNum(it)})" } ?: "") }
                     out += PlannedTask(
-                        WType.READ, key, ch.id, emptyList(), "${slot.time}: ${Reading.STREAM_NAMES[slot.stream] ?: slot.stream}",
-                        "Chapter ${Bn.bnNum(idx + 1)}/${Bn.bnNum(chapters.size)}: ${ch.title}$pages", mandatory = true, cursorValue = st.cursor,
+                        WType.READ, key, parts.joinToString(",") { it.id }, emptyList(),
+                        "${Reading.STREAM_NAMES[stream] ?: stream}: Day ${Bn.bnNum(readDay)}/${Bn.bnNum(Reading.DAYS)}",
+                        subtitle, mandatory = true, cursorValue = st.cursor,
                     )
                     updates[key] = st.copy(lastAssignedDay = today)
                 }

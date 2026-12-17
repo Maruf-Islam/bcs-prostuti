@@ -102,7 +102,7 @@ fun WeeklyTodayScreen(
 
     Box {
         LazyColumn(contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            item { StatusBar(u, onPrompts = vm::openPrompts) }
+            item { StatusBar(u, onPrompts = vm::openPrompts, onCounter = vm::openLearned) }
             item { WeekStrip(u, preview?.day, onDay = vm::previewDay, onMonth = { calendar = true }) }
             preview?.let { pv ->
                 item { DayPreviewCard(pv, onBack = vm::backToToday) }
@@ -122,13 +122,16 @@ fun WeeklyTodayScreen(
                 item {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Column(Modifier.weight(1f)) { SectionTitle("Memorize", "Today's new items — stacked with earlier days until Wednesday") }
-                        SmallAction("My entries", onOpenEntries)
+                        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                            SmallAction("Add idioms") { vm.openAddIdioms() }
+                            SmallAction("My entries", onOpenEntries)
+                        }
                     }
                 }
                 u.memorize.forEach { r -> item(key = r.task.id) { TaskCard(r, vm, onOpenRevision, onStartExam, onStartReview) } }
             }
             if (u.reading.isNotEmpty()) {
-                item { SectionTitle("Reading", "Morning & night slots, chapter by chapter") }
+                item { SectionTitle("Reading", "This week's subject — today's sub-indexes") }
                 u.reading.forEach { r -> item(key = r.task.id) { TaskCard(r, vm, onOpenRevision, onStartExam, onStartReview, noteCount = u.readNoteCount(r.task)) } }
             }
             if (u.others.isNotEmpty()) {
@@ -151,7 +154,7 @@ fun WeeklyTodayScreen(
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun StatusBar(u: WeeklyUi, onPrompts: () -> Unit) {
+private fun StatusBar(u: WeeklyUi, onPrompts: () -> Unit, onCounter: (String, String) -> Unit) {
     val cs = MaterialTheme.colorScheme
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
@@ -178,8 +181,14 @@ private fun StatusBar(u: WeeklyUi, onPrompts: () -> Unit) {
         }
         Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
             val k = u.counters
-            Stamp("Words ${k.vocab}"); Stamp("Idioms ${k.idioms}"); Stamp("Prep ${k.prepositions}"); Stamp("One-word ${k.ows}")
-            Stamp("Bangla ${k.bangla}"); Stamp("Chapters ${k.chapters}")
+            // every counter opens the list of what you memorized
+            Stamp("Words ${k.vocab}", onClick = { onCounter("vocab", "Words") })
+            Stamp("Idioms ${k.idioms}", onClick = { onCounter("idiom", "Idioms") })
+            EntryKind.ALL.forEach { d ->
+                val n = k.byKind[d.kind] ?: 0
+                if (n > 0 || d.kind in EntryKind.DAILY) Stamp("${d.chip.ifBlank { d.name }} $n", onClick = { onCounter(d.kind, d.name) })
+            }
+            Stamp("Chapters ${k.chapters}")
         }
     }
 }
@@ -267,7 +276,7 @@ private fun CycleInfoSheet(onDismiss: () -> Unit) {
     androidx.compose.material3.ModalBottomSheet(onDismissRequest = onDismiss, containerColor = MaterialTheme.colorScheme.surfaceContainerLowest) {
         Column(Modifier.padding(horizontal = 20.dp).padding(bottom = 28.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Text("How the week works", style = MaterialTheme.typography.titleLarge)
-            Text("Sat–Wed · Stack: each day's new words, idioms, prepositions, one-word substitutions and 3 Bangla topics are added to the earlier days' pile until Wednesday.")
+            Text("Sat–Wed · Stack: each day's new words, idioms, prepositions, one-word substitutions, synonyms, antonyms, technical terms and one extra topic are added to the earlier days' pile until Wednesday.")
             Text("Thu · Revise: the Revision Hub groups the whole week by subject, with Flashcards and matching MCQs.")
             Text("Fri night · Exam: one MCQ per memorized item, −0.5 per wrong. Saturday's tasks unlock after it.")
             Text("Unfinished tasks always come first — today's tasks unlock once they are cleared.", color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -393,8 +402,8 @@ private fun StartCard(onToday: () -> Unit, onSaturday: () -> Unit) {
     Surface(shape = RoundedCornerShape(20.dp), color = cs.surfaceContainerLowest, border = BorderStroke(1.dp, cs.outlineVariant)) {
         Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Text("Weekly routine", style = MaterialTheme.typography.titleLarge)
-            Text("Sat–Wed: 5 words, 20 idioms, 10 prepositions, 10 one-word substitutions and 3 Bangla topics a day — stacked until Wednesday. " +
-                "Thursday revision, Friday night memorizing exam. Plus morning/night reading.", style = MaterialTheme.typography.bodyMedium, color = cs.onSurfaceVariant)
+            Text("Sat–Wed: 5 words, 15 idioms, 10 prepositions, 10 one-word substitutions, synonyms, antonyms and technical terms a day plus one extra topic — stacked until Wednesday. " +
+                "Thursday revision, Friday night memorizing exam. Plus one subject's reading each week.", style = MaterialTheme.typography.bodyMedium, color = cs.onSurfaceVariant)
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 Button(onClick = onToday) { Text("Start today") }
                 OutlinedButton(onClick = onSaturday) { Text("From Saturday") }
@@ -493,4 +502,3 @@ internal fun SmallAction(text: String, onClick: () -> Unit) {
         Text(text, style = MaterialTheme.typography.labelMedium)
     }
 }
-

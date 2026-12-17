@@ -7,6 +7,7 @@ import com.maruf.bcsprostuti.content.RoutineRepository
 import com.maruf.bcsprostuti.data.TrackState
 import com.maruf.bcsprostuti.mistakes.Srs
 import com.maruf.bcsprostuti.settings.Knobs
+import com.maruf.bcsprostuti.weekly.UserEdits
 import com.maruf.bcsprostuti.weekly.Week
 import com.maruf.bcsprostuti.weekly.WeeklyEngine
 import com.maruf.bcsprostuti.weekly.WeeklyInput
@@ -47,6 +48,8 @@ class PlanRepository(
     suspend fun ensureToday(): Long = mutex.withLock {
         val today = today()
         db.withTransaction {
+            // Optional mistake review never stacks across days: expire any skipped one from earlier days.
+            tasks.archiveOpenBefore(TaskType.REVIEW, today)
             if (db.dayPlans().get(today) == null) {
                 finalizeBefore(today)
                 tasks.refreshCarried(today)
@@ -154,7 +157,7 @@ class PlanRepository(
             val n = minOf(due, knobs.mistakeReviewPerDay)
             insertPlanned(today, listOf(PlannedTask(
                 TaskType.REVIEW, Tracks.REVIEW, "", emptyList(), "Mistake review: ${com.maruf.bcsprostuti.core.Bn.bnCount(n)}",
-                "Earlier mistakes again — a right answer pushes the next review back", mandatory = false, cursorValue = null,
+                "Optional · won't stack if skipped", mandatory = false, cursorValue = null,
             )), startOrder = 900)
         }
         db.dayPlans().upsert(DayPlan(day = today, generatedAt = clock.millis()))
@@ -164,9 +167,12 @@ class PlanRepository(
     private suspend fun assignWeekly(today: Long) {
         val c = db.content()
         val vocab = c.vocabList(WEEKLY_VOCAB_LIST).filter { !it.sample }
+        UserEdits(db.kv(), c).applyAddedIdioms(WEEKLY_IDIOM_TOPIC) // idioms typed in by hand survive content imports
         val idioms = c.memoForTopic(WEEKLY_IDIOM_TOPIC)
-        val streams = c.tocChapters().groupBy { it.topicId!!.removePrefix("toc:") }
-            .mapValues { (_, list) -> list.map { ChapterRef(it.id, it.title, it.pageStart, it.pageEnd) } }
+        // Weekly reading uses only the "wk-" toc rows (one subject per week, each row carries its reading day in notes = "day=N").
+        val dayRe = Regex("day=(\\d+)")
+        val streams = c.tocChapters().filter { it.id.startsWith("wk-") }.groupBy { it.topicId!!.removePrefix("toc:") }
+            .mapValues { (_, list) -> list.map { ChapterRef(it.id, it.title, it.pageStart, it.pageEnd, dayRe.find(it.notes)?.groupValues?.get(1)?.toIntOrNull()) } }
         val out = WeeklyEngine.plan(
             WeeklyInput(
                 today = today, openTrackKeys = tasks.openParents().map { it.trackKey }.toSet(),

@@ -102,9 +102,16 @@ highlight and a tap opens the dialog; long-press always does (`MemoItemView(edit
   `w:vocab` 5 Word Smart words/day (content/vocab/wordsmart.json = the Word Smart I hub, 833 words in the hub's order,
   groups of 20; cursor moves at assignment),
   `w:idiom` 20/day (memo topic `idioms`, content/memo/idioms-vm.json), `w:in:<kind>` typed entries (prep 10, ows 10 + 3 of the
-  7 Bangla বিরচন kinds via `EntryKind.banglaFor(studyIndex, Week.number)` — all 7 covered every week; "বদলান" swaps one),
-  reading `w:read:<stream>` (content/toc/*.json = "Topic of each chapters.pdf"; cursor moves on tick) — rotating group
-  (`Reading.GROUPS`, cursor `w:group`) + daily Math/Mental (alternating, `w:mathmental`) + English Grammar;
+  v1.36: daily `EntryKind.DAILY` = prep 10 · one-word 10 · সমার্থক 10 · বিপরীত 25 · পারিভাষিক 15, plus ONE extra of the day from `EntryKind.EXTRAS`
+  (বাগধারা 10 · এক কথায় 15 · শব্দের উৎস 1 "দেশ : শব্দ" · Analogy 10 · Literary Terms 3 · শব্দজোড় 10 · শুদ্ধি 10) via `EntryKind.extraFor(studyIndex, Week.number)`,
+  rotation continues across weeks; "বদলান" swaps the extra. Vocab 5, idioms 15/day. Idioms typed by hand: kv `edits.idioms.added` → memo rows
+  `idiom-user-NNNN` (topic idioms, sortOrder 100000+) re-created before planning (`UserEdits.applyAddedIdioms`); duplicates skipped via `IdiomPool.key`.
+  Counter chips on আজ are buttons → `WSheet.Learned` (everything memorized of that kind),
+  reading `w:rd:<stream>` (v1.35: ONE subject per week, order `Reading.WEEK_ORDER`, 12-week cycle; one W_READ task per study day,
+  title "<subject>: Day N/5", subtitle = that day's sub-indexes with start pages, `task.ref` = their chapter ids comma-separated).
+  Rows come from content/toc/<stream>.json, built from `table_of_contents.md` (only `wk-*` ids are used; each row's notes = "day=N",
+  start page only — no end pages; a sub-index longer than a day is split into "অংশ a/b" rows without a page). Progress = sum of the
+  streams' cursors (cursor moves on tick, per stream): subject = (progress / 5) % 12, day = progress % 5 + 1;
   Thu `w:revision` (W_REVISION, ref = weekStart), Fri `w:exam` (W_EXAM, ref = weekStart, opens 18:00).
 - **অসমাপ্ত queue**: open mandatory parents with createdDay < today (`PlanRepository.backlog`). While non-empty, today's tasks
   are shown locked; ticking a backlog task runs `assignWeekly` again (top-up) so its track gets today's task. Saturday is
@@ -181,8 +188,8 @@ is absolute, day = `cursor % 112`, and from round 2 the subtitle says "রাউ
 - **Weekly exam**: every `weeklyExamDay` (5 = Friday) a mandatory `EXAM` task (track `exam:weekly`); it opens the quiz
   built from the last 7 days' subjects (routine week subjects / rotation chapters): ~70% question bank + ~30% mistake
   bank, −0.5 per wrong answer, results in `exam_attempt`, wrong answers go to the mistake bank.
-- **Mistake review**: when items are due, an optional `REVIEW` task "ভুল প্রশ্ন রিভিশন: Nটি" (cap `mistakeReviewPerDay`).
-- **ভুল প্রশ্ন screen** (since v1.25 opened from the "Mistakes" card at the top of Exams, route `mistakes`, back arrow): subjects sorted by mistake count (bar + due today) → topics → questions; tells where to focus.
+- **Mistake review**: when items are due, an optional `REVIEW` task "Mistake review: N" (cap `mistakeReviewPerDay`, `mandatory = false`). It never stacks across days: `PlanRepository.ensureToday()` archives any open `REVIEW` task with `createdDay < today` (`TaskDao.archiveOpenBefore`), `WeeklyUi.allDone` checks `mandatoryComplete && backlog.isEmpty()`, and `Reminders` ignores optional tasks for overdue alerts.
+- **ভুল প্রশ্ন screen** (since v1.25 opened from the "Mistakes" card at the top of Exams, route `mistakes`, back arrow): subjects sorted by mistake count → topics → questions; shows non-stacking today's optional review (`Srs.todayReviewRemaining`, capped at `mistakeReviewPerDay`, 0 once done today) instead of an accumulating "due today" backlog.
 - **Graduation** (`mistakes/Graduation.kt`, since v1.17): `Srs.onAnswer(…, zone)` grows the streak only on a correct
   answer on a LATER calendar day (knobs timezone) than `lastReviewed`. At streak ≥ 3 with ≥ 2 options
   (`Srs.shouldGraduate`) the mistake is upserted into `question` as `grad-<id>` (`Srs.toQuestion`; skipped if the bank

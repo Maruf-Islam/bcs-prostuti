@@ -6,6 +6,7 @@ import com.maruf.bcsprostuti.data.KvEntry
 import com.maruf.bcsprostuti.data.MemoItem
 import com.maruf.bcsprostuti.data.VocabWord
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.builtins.ListSerializer
 import kotlinx.serialization.builtins.MapSerializer
 import kotlinx.serialization.builtins.serializer
 import kotlinx.serialization.json.Json
@@ -15,6 +16,10 @@ data class VocabEdit(val word: String, val meaningBn: String, val synonyms: List
 
 @Serializable
 data class MemoEdit(val item: String, val answer: String, val extra: String = "")
+
+/** An idiom the user typed in by hand; it becomes a memo_item row of the idioms topic (after the built-in ones). */
+@Serializable
+data class AddedIdiom(val id: String, val item: String, val answer: String, val extra: String = "")
 
 /**
  * The user's edits of content items shown in daily tasks (Word Smart words, idioms). Stored in kv["edits.vocab"] /
@@ -26,12 +31,33 @@ class UserEdits(private val kv: KvDao, private val content: ContentDao) {
     private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true }
     private val vocabSer = MapSerializer(String.serializer(), VocabEdit.serializer())
     private val memoSer = MapSerializer(String.serializer(), MemoEdit.serializer())
+    private val addedSer = ListSerializer(AddedIdiom.serializer())
 
     suspend fun vocab(): Map<String, VocabEdit> =
         kv.get(KEY_VOCAB)?.value?.let { runCatching { json.decodeFromString(vocabSer, it) }.getOrNull() } ?: emptyMap()
 
     suspend fun memo(): Map<String, MemoEdit> =
         kv.get(KEY_MEMO)?.value?.let { runCatching { json.decodeFromString(memoSer, it) }.getOrNull() } ?: emptyMap()
+
+    suspend fun addedIdioms(): List<AddedIdiom> =
+        kv.get(KEY_IDIOMS_ADDED)?.value?.let { runCatching { json.decodeFromString(addedSer, it) }.getOrNull() } ?: emptyList()
+
+    /** Remember [items] (kv, so they are backed up) and put them into the memo table. */
+    suspend fun addIdioms(items: List<AddedIdiom>, topicId: String) {
+        kv.put(KvEntry(KEY_IDIOMS_ADDED, json.encodeToString(addedSer, addedIdioms() + items)))
+        applyAddedIdioms(topicId)
+    }
+
+    /** Idempotent: (re)creates the typed-in idioms as memo rows, then puts the user's later edits of them back. Call before planning. */
+    suspend fun applyAddedIdioms(topicId: String) {
+        val added = addedIdioms()
+        if (added.isEmpty()) return
+        content.upsertMemo(added.mapIndexed { i, a ->
+            MemoItem(id = a.id, topicId = topicId, sortOrder = ADDED_ORDER_BASE + i, item = a.item, answer = a.answer,
+                extra = a.extra.ifBlank { null }, sourcePage = "Added by me", confidence = "high", sample = false)
+        })
+        applyMemo(added.map { it.id })
+    }
 
     suspend fun editVocab(id: String, e: VocabEdit) {
         kv.put(KvEntry(KEY_VOCAB, json.encodeToString(vocabSer, vocab() + (id to e))))
@@ -59,6 +85,9 @@ class UserEdits(private val kv: KvDao, private val content: ContentDao) {
     companion object {
         const val KEY_VOCAB = "edits.vocab"
         const val KEY_MEMO = "edits.memo"
+        const val KEY_IDIOMS_ADDED = "edits.idioms.added"
+        /** Typed-in idioms sort after every built-in one, in the order they were added. */
+        const val ADDED_ORDER_BASE = 100_000
 
         fun fixed(w: VocabWord, e: VocabEdit) = w.copy(
             word = e.word.ifBlank { w.word }, meaningBn = e.meaningBn.ifBlank { w.meaningBn }, synonyms = e.synonyms, antonyms = e.antonyms,

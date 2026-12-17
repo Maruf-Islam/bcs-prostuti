@@ -41,7 +41,8 @@ object Tracks {
     fun subject(subjectId: String) = "subject:$subjectId"
 }
 
-data class ChapterRef(val id: String, val title: String, val pageStart: Int?, val pageEnd: Int?)
+/** [day] = reading day 1..5 of the weekly routine (toc row notes "day=N"); null for other toc rows. */
+data class ChapterRef(val id: String, val title: String, val pageStart: Int?, val pageEnd: Int?, val day: Int? = null)
 
 /** Memo item ids for a topic: real items win; samples are only used while no real item exists. */
 data class MemoPool(val real: List<String>, val sample: List<String>) {
@@ -324,7 +325,7 @@ object PlanEngine {
             out += PlannedTask(
                 type = TaskType.REVIEW, trackKey = Tracks.REVIEW, ref = "", items = emptyList(),
                 title = "Mistake review: ${Bn.bnCount(n)}",
-                subtitle = "Earlier mistakes again — a right answer pushes the next review back",
+                subtitle = "Optional · won't stack if skipped",
                 mandatory = false, cursorValue = null,
             )
         }

@@ -67,6 +67,8 @@ fun WeeklySheet(sheet: WSheet, vm: WeeklyTodayViewModel) {
             is WSheet.Questions -> QuestionsList(sheet.title, sheet.questions, onAnswer = vm::answer)
             is WSheet.Prompts -> PromptsSheet(sheet, vm)
             is WSheet.ReadNote -> ReadNoteSheet(sheet, vm)
+            is WSheet.Learned -> LearnedSheet(sheet, vm)
+            is WSheet.AddIdioms -> AddIdiomsSheet(sheet, vm)
         }
     }
     val editing by vm.editing.collectAsState()
@@ -306,7 +308,7 @@ private fun InputSheet(s: WSheet.Input, vm: WeeklyTodayViewModel) {
     var bulk by rememberSaveable { mutableStateOf(false) }
     var editing by rememberSaveable { mutableStateOf(false) }
     var bulkText by rememberSaveable { mutableStateOf("") }
-    val parsed = remember(bulkText) { EntryParser.parse(bulkText) }
+    val parsed = remember(bulkText, d.kind) { EntryParser.parse(bulkText, d.kind) }
     var confirmShort by remember { mutableStateOf(false) }
     val termFocus = remember { FocusRequester() }
     val open = t.status == TaskStatus.OPEN
@@ -328,11 +330,11 @@ private fun InputSheet(s: WSheet.Input, vm: WeeklyTodayViewModel) {
                 if (entries.isNotEmpty()) EditToggle(editing) { editing = !editing }
             }
         }
-        if (open && d.subject == "bangla" && entries.isEmpty()) item {
+        if (open && t.ref in EntryKind.EXTRAS && entries.isEmpty()) item {
             Column(Modifier.padding(horizontal = 20.dp)) {
-                Text("Swap today's topic?", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text("Swap today's extra topic?", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    EntryKind.BANGLA.filter { it != t.ref }.forEach { k ->
+                    EntryKind.EXTRAS.filter { it != t.ref }.forEach { k ->
                         TextButton(onClick = { vm.swap(t, k) }, contentPadding = PaddingValues(horizontal = 8.dp)) { Text(EntryKind.def(k).name) }
                     }
                 }
@@ -357,7 +359,11 @@ private fun InputSheet(s: WSheet.Input, vm: WeeklyTodayViewModel) {
                 } else {
                     Text(
                         "One per line: ${d.termLabel} | ${d.answerLabel} | ${d.noteLabel.substringBefore(" (")}" +
-                            (d.termHint.takeIf { it.isNotBlank() }?.let { "\n" + "e.g. " + (if (d.kind == EntryKind.PREP) "Abide by | মেনে চলা | We must abide by the rules." else "term | answer | note") } ?: ""),
+                            (d.termHint.takeIf { it.isNotBlank() }?.let { "\n" + "e.g. " + (when (d.kind) {
+                                EntryKind.PREP -> "Abide by | মেনে চলা | We must abide by the rules."
+                                EntryKind.BN_ORIGIN -> "আরবি : কলম, কিতাব, দুনিয়া"
+                                else -> "term | answer | note"
+                            }) } ?: ""),
                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                     OutlinedTextField(bulkText, { bulkText = it }, label = { Text("Paste here") }, minLines = 4, modifier = Modifier.fillMaxWidth())
@@ -738,3 +744,109 @@ fun WeekPdfDialog(
     )
 }
 
+
+
+// ---------------- memorized list behind a counter chip ----------------
+
+/** Tap a counter chip (Words 40, Idioms 108, Prep 68 …): everything memorized of that kind, searchable. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun LearnedSheet(s: WSheet.Learned, vm: WeeklyTodayViewModel) {
+    var query by rememberSaveable { mutableStateOf("") }
+    var editing by rememberSaveable { mutableStateOf(false) }
+    var covered by rememberSaveable { mutableStateOf(false) }
+    var deck by remember { mutableStateOf<Pair<String, List<MemoEntry>>?>(null) }
+    deck?.let { (title, items) -> FlashcardDialog(title, items, onClose = { deck = null }) }
+    val shown = remember(s.items, query) {
+        val q = query.trim().lowercase()
+        if (q.isEmpty()) s.items
+        else s.items.filter { m -> (listOf(m.term, m.answer, m.extra) + m.rows.map { it.text }).any { it.lowercase().contains(q) } }
+    }
+    LazyColumn(Modifier.imePadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
+        item {
+            SheetHeader(s.title, "${Bn.num(s.items.size)} memorized · newest first · tap an item for details") {
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                    if (shown.isNotEmpty()) com.maruf.bcsprostuti.ui.components.Stamp("Cards", onClick = { deck = s.title to shown })
+                    if (s.items.isNotEmpty()) EditToggle(editing) { editing = !editing }
+                }
+            }
+        }
+        item {
+            Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                OutlinedTextField(query, { query = it }, singleLine = true, label = { Text("Search") }, modifier = Modifier.fillMaxWidth())
+                androidx.compose.material3.FilterChip(
+                    selected = covered, onClick = { covered = !covered },
+                    label = { Text(if (covered) "Meanings hidden · tap a row to check" else "Hide meanings (test yourself)") },
+                )
+            }
+        }
+        if (shown.isEmpty()) item {
+            Text(if (s.items.isEmpty()) "Nothing here yet — items appear once you finish their task." else "No matches.",
+                color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(20.dp))
+        }
+        items(shown, key = { it.ref }) { m ->
+            MemoItemView(m, Modifier.padding(horizontal = 14.dp), editing = editing, covered = covered,
+                onEdit = m.ref.takeIf { it.isNotBlank() }?.let { r -> { vm.openEdit(r) } })
+        }
+    }
+}
+
+// ---------------- idioms typed in by hand ----------------
+
+/** Add the remaining idioms yourself: one by one or pasted; repeats (of the built-in list, earlier additions or inside the paste) are skipped. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun AddIdiomsSheet(s: WSheet.AddIdioms, vm: WeeklyTodayViewModel) {
+    var bulk by rememberSaveable { mutableStateOf(true) }
+    var idiom by rememberSaveable { mutableStateOf("") }
+    var bn by rememberSaveable { mutableStateOf("") }
+    var en by rememberSaveable { mutableStateOf("") }
+    var text by rememberSaveable { mutableStateOf("") }
+    val parsed = remember(text) { EntryParser.parse(text) }
+    val lines = if (bulk) parsed.items
+    else if (idiom.isBlank() || bn.isBlank()) emptyList() else listOf(EntryParser.Line(idiom.trim(), bn.trim(), en.trim()))
+    val split = remember(lines, s.pool.keys) { IdiomPool.split(s.pool.keys, lines) }
+    val cs = MaterialTheme.colorScheme
+    LazyColumn(Modifier.imePadding(), contentPadding = PaddingValues(bottom = 24.dp)) {
+        item {
+            SheetHeader(
+                "Add idioms",
+                "${Bn.num(s.pool.total)} in your list · ${Bn.num(s.pool.memorized)} memorized · ${Bn.num(s.pool.total - s.pool.memorized)} still to learn",
+            )
+        }
+        item {
+            Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    androidx.compose.material3.FilterChip(selected = bulk, onClick = { bulk = true }, label = { Text("Paste many") })
+                    androidx.compose.material3.FilterChip(selected = !bulk, onClick = { bulk = false }, label = { Text("One by one") })
+                }
+                if (bulk) {
+                    Text("One per line: idiom | বাংলা অর্থ | English meaning · Ex: example\ne.g. A bed of roses | সুখ-স্বাচ্ছন্দ্যপূর্ণ জীবন। | A life of joy · Ex: Life is not a bed of roses.",
+                        style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant)
+                    OutlinedTextField(text, { text = it }, label = { Text("Paste here") }, minLines = 6, modifier = Modifier.fillMaxWidth())
+                    if (parsed.bad.isNotEmpty()) Text("${Bn.num(parsed.bad.size)} lines not understood (need idiom | meaning): ${parsed.bad.first().take(40)}",
+                        style = MaterialTheme.typography.labelSmall, color = cs.error)
+                } else {
+                    OutlinedTextField(idiom, { idiom = it }, label = { Text("Idiom / phrase *") }, singleLine = true, modifier = Modifier.fillMaxWidth())
+                    OutlinedTextField(bn, { bn = it }, label = { Text("বাংলা অর্থ *") }, singleLine = true, modifier = Modifier.fillMaxWidth())
+                    OutlinedTextField(en, { en = it }, label = { Text("English meaning · Ex: example (optional)") }, modifier = Modifier.fillMaxWidth())
+                }
+                if (lines.isNotEmpty()) {
+                    Text("${Bn.num(split.fresh.size)} new · ${Bn.num(split.duplicates.size)} already in your list",
+                        style = MaterialTheme.typography.labelLarge, color = if (split.fresh.isNotEmpty()) BcsTheme.colors.success else cs.error)
+                    if (split.duplicates.isNotEmpty()) Text("Skipped: " + split.duplicates.take(6).joinToString(", ") { it.term } + if (split.duplicates.size > 6) " …" else "",
+                        style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
+                }
+                Button(
+                    onClick = { vm.addIdioms(lines); text = ""; idiom = ""; bn = ""; en = "" },
+                    enabled = split.fresh.isNotEmpty(), modifier = Modifier.fillMaxWidth(),
+                ) { Text("Add ${Bn.num(split.fresh.size)} idioms") }
+                if (s.lastAdded > 0 || s.lastSkipped.isNotEmpty()) Text(
+                    "Last time: ${Bn.num(s.lastAdded)} added" + if (s.lastSkipped.isNotEmpty()) " · skipped ${Bn.num(s.lastSkipped.size)}: " + s.lastSkipped.take(6).joinToString(", ") else "",
+                    style = MaterialTheme.typography.labelMedium, color = cs.onSurfaceVariant,
+                )
+                Text("New idioms are added after the existing ones, so the daily 15 carries on where it stopped.", style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
+            }
+        }
+    }
+}

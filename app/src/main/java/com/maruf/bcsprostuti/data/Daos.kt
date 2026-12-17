@@ -146,6 +146,10 @@ interface TaskDao {
     @Query("UPDATE task SET status = 'ARCHIVED' WHERE status = 'OPEN' AND type IN (:types)")
     suspend fun archiveOpen(types: List<String>)
 
+    /** Expire earlier days' open tasks of [type] so non-stacking optional tasks (e.g. mistake review) never carry over. */
+    @Query("UPDATE task SET status = 'ARCHIVED' WHERE status = 'OPEN' AND type = :type AND createdDay < :today")
+    suspend fun archiveOpenBefore(type: String, today: Long)
+
     @Query("SELECT * FROM task WHERE parentId IS NULL AND type = :type AND createdDay BETWEEN :from AND :to")
     suspend fun parentsOfTypeBetween(type: String, from: Long, to: Long): List<TaskEntity>
 

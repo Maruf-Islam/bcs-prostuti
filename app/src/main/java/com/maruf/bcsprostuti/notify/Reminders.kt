@@ -37,7 +37,7 @@ class Reminders(
         val (today, list) = todayList()
         val open = list.filter { it.status == TaskStatus.OPEN }
         if (open.isEmpty()) return
-        val overdue = open.count { it.createdDay < today }
+        val overdue = open.count { it.mandatory && it.createdDay < today }
         val cfg = configRepo.config.value
         notifier.show(
             Notifier.ID_MORNING, Notifier.CH_ROUTINE,
@@ -83,7 +83,7 @@ class Reminders(
     suspend fun refreshOverdue() {
         val k = settings.current()
         val today = plan.today()
-        val red = db.tasks().openParents().filter { today - it.createdDay >= k.overdueRedDays }
+        val red = db.tasks().openParents().filter { it.mandatory && today - it.createdDay >= k.overdueRedDays }
             .sortedBy { it.createdDay }
         if (red.isEmpty()) {
             notifier.cancel(Notifier.ID_OVERDUE)

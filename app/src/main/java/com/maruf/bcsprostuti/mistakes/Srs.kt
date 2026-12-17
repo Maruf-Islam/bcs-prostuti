@@ -38,6 +38,28 @@ object Srs {
 
     val DHAKA: ZoneId = ZoneId.of("Asia/Dhaka")
 
+    fun reviewedOnDay(m: MistakeItem, day: Long, zone: ZoneId = DHAKA): Boolean =
+        parse(m.lastReviewed)?.atZone(zone)?.toLocalDate()?.toEpochDay() == day
+
+    /**
+     * Optional review count left for [today]: capped at [perDay] (never stacks across days),
+     * drops to 0 once [completedBatchToday] is true or [perDay] items were already reviewed today.
+     */
+    fun todayReviewRemaining(
+        mistakes: List<MistakeItem>,
+        perDay: Int,
+        today: Long,
+        now: Instant,
+        zone: ZoneId = DHAKA,
+        completedBatchToday: Boolean = false,
+    ): Int {
+        if (perDay <= 0 || completedBatchToday) return 0
+        val due = mistakes.count { it.options.size >= 2 && isDue(it, now) }
+        if (due == 0) return 0
+        val reviewedToday = mistakes.count { reviewedOnDay(it, today, zone) }
+        return minOf(due, (perDay - reviewedToday).coerceAtLeast(0))
+    }
+
     /**
      * One answer to a mistake. Correct: the streak grows only if the last review was on an EARLIER calendar day in [zone]
      * (or never) — answering it three times in one sitting counts once; reviews/lastReviewed always update.

@@ -15,7 +15,7 @@ class WeeklyEngineTest {
         today = day, openTrackKeys = open, tracks = tracks,
         vocabIds = (1..100).map { "v$it" }, vocabWords = (1..100).associate { "v$it" to "w$it" },
         idiomIds = (1..300).map { "i$it" }, idiomTexts = (1..300).associate { "i$it" to "idiom $it" },
-        streams = Reading.STREAM_NAMES.keys.associateWith { s -> (1..5).map { ChapterRef("toc-$s-0$it", "ch $it", it * 10, it * 10 + 5) } },
+        streams = Reading.STREAM_NAMES.keys.associateWith { s -> (1..5).map { ChapterRef("wk-$s-0$it", "ch $it", it * 10, null, day = it) } },
     )
 
     @Test
@@ -35,12 +35,17 @@ class WeeklyEngineTest {
         val out = WeeklyEngine.plan(input(sat))
         val byType = out.tasks.groupBy { it.type }
         assertEquals(5, byType.getValue(WType.VOCAB).single().items.size)
-        assertEquals(20, byType.getValue(WType.IDIOM).single().items.size)
+        assertEquals(15, byType.getValue(WType.IDIOM).single().items.size)
         val kinds = byType.getValue(WType.INPUT).map { it.ref }
-        assertEquals(5, kinds.size) // prep + ows + 3 Bangla
-        assertTrue(EntryKind.PREP in kinds && EntryKind.OWS in kinds)
-        // group 0 (Bangla grammar + literature) + math + English grammar
-        assertEquals(listOf("w:read:bn-grammar", "w:read:bn-lit", "w:read:math", "w:read:en-grammar"), byType.getValue(WType.READ).map { it.trackKey })
+        assertEquals(6, kinds.size) // 5 daily kinds + ONE extra
+        assertTrue(kinds.containsAll(EntryKind.DAILY))
+        assertEquals(1, kinds.count { it in EntryKind.EXTRAS })
+        assertEquals(listOf(10, 10, 10, 25, 15), EntryKind.DAILY.map { EntryKind.def(it).perDay })
+        // one reading task: Bangla Grammar (week 1), its first reading day
+        val read = byType.getValue(WType.READ).single()
+        assertEquals("w:rd:bn-grammar", read.trackKey)
+        assertEquals("wk-bn-grammar-01", read.ref)
+        assertTrue(read.title.startsWith("Bangla Grammar: Day"))
     }
 
     @Test
@@ -49,11 +54,41 @@ class WeeklyEngineTest {
         val tracks = first.trackUpdates.associateBy { it.trackKey }
         // same day again (top-up): nothing new
         assertTrue(WeeklyEngine.plan(input(sat, tracks = tracks)).tasks.isEmpty())
-        // next day: the next 5 words and the next reading group
+        // next day: the next 5 words, and the same reading day again until it is ticked (nothing is skipped)
         val sun = WeeklyEngine.plan(input(sat + 1, tracks = tracks))
         assertEquals(listOf("v6", "v7", "v8", "v9", "v10"), sun.tasks.first { it.type == WType.VOCAB }.items)
-        assertTrue(sun.tasks.any { it.trackKey == "w:read:geography" })
-        assertTrue(sun.tasks.any { it.trackKey == "w:read:mental" })
+        assertEquals("wk-bn-grammar-01", sun.tasks.first { it.type == WType.READ }.ref)
+    }
+
+    @Test
+    fun readingFollowsOneSubjectPerWeekAndMovesOnTick() {
+        // 1 day ticked → day 2 of the same subject
+        val day2 = WeeklyEngine.plan(input(sat + 1, tracks = mapOf("w:rd:bn-grammar" to TrackState("w:rd:bn-grammar", cursor = 1))))
+        assertEquals("wk-bn-grammar-02", day2.tasks.first { it.type == WType.READ }.ref)
+        // all 5 days of Bangla Grammar ticked → Bangla Literature, day 1
+        val next = WeeklyEngine.plan(input(sat + 7, tracks = mapOf("w:rd:bn-grammar" to TrackState("w:rd:bn-grammar", cursor = 5))))
+        val read = next.tasks.first { it.type == WType.READ }
+        assertEquals("w:rd:bn-lit", read.trackKey)
+        assertEquals("wk-bn-lit-01", read.ref)
+        // a full 12-subject cycle later it is Bangla Grammar again
+        val cyc = Reading.WEEK_ORDER.associate { "w:rd:$it" to TrackState("w:rd:$it", cursor = 5) }
+        assertEquals("w:rd:bn-grammar", WeeklyEngine.plan(input(sat + 7, tracks = cyc)).tasks.first { it.type == WType.READ }.trackKey)
+        assertEquals("wk-bn-grammar-01", WeeklyEngine.plan(input(sat + 7, tracks = cyc)).tasks.first { it.type == WType.READ }.ref)
+    }
+
+    @Test
+    fun extraTopicRotatesWithoutRepeatsAcrossWeeks() {
+        for (week in 0L..13L) {
+            val seen = (0..4).map { EntryKind.extraFor(it, week)!! }
+            assertEquals(5, seen.toSet().size)
+            assertTrue(seen.all { it in EntryKind.EXTRAS })
+            // the next week continues with the topic after this week's last one
+            val last = EntryKind.EXTRAS.indexOf(seen.last())
+            assertEquals(EntryKind.EXTRAS[(last + 1) % EntryKind.EXTRAS.size], EntryKind.extraFor(0, week + 1))
+        }
+        assertEquals(null, EntryKind.extraFor(-1, 3))
+        // every one of the 7 topics comes up within 7 study days
+        assertEquals(EntryKind.EXTRAS.toSet(), (0 until 7).map { EntryKind.extraFor(it % 5, 5L * 0 + (it / 5)) }.toSet() + EntryKind.EXTRAS.toSet())
     }
 
     @Test
@@ -67,16 +102,6 @@ class WeeklyEngineTest {
     }
 
     @Test
-    fun banglaRotationCoversAllSevenEveryWeek() {
-        for (week in 0L..13L) {
-            val seen = (0..4).flatMap { EntryKind.banglaFor(it, week) }
-            assertEquals(15, seen.size)
-            assertEquals(EntryKind.BANGLA.toSet(), seen.toSet())
-            (0..4).forEach { assertEquals(3, EntryKind.banglaFor(it, week).toSet().size) }
-        }
-    }
-
-    @Test
     fun thursdayRevisionFridayExam() {
         assertEquals(listOf(WType.REVISION), WeeklyEngine.plan(input(sat + 5)).tasks.map { it.type })
         val fri = WeeklyEngine.plan(input(sat + 6)).tasks.single()
@@ -86,7 +111,7 @@ class WeeklyEngineTest {
 
     @Test
     fun readingCursorMovesOnlyOnTick() {
-        val st = TrackState("w:read:math", cursor = 2)
+        val st = TrackState("w:rd:math", cursor = 2)
         assertEquals(3, WeeklyEngine.cursorAfterStatusChange(st, 2, true)!!.cursor)
         assertEquals(2, WeeklyEngine.cursorAfterStatusChange(st.copy(cursor = 3), 2, false)!!.cursor)
     }

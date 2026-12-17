@@ -37,6 +37,18 @@ class MemoQuizTest {
     }
 
     @Test
+    fun wordOriginQuestionAsksForAWordOfThatOrigin() {
+        val item = MemoEntry(EntryKind.BN_ORIGIN, "আরবি", "কলম, কিতাব")
+        val pool = listOf("খুন, বাগান", "চাকর, বিবি", "চশমা, দারোগা")
+        val g = MemoQuiz.generated(item, pool, Random(3))
+        assertNotNull(g)
+        assertTrue(g!!.answer in listOf("কলম", "কিতাব"))
+        assertEquals(4, g.options.toSet().size)
+        assertTrue(g.question.contains("আরবি"))
+        assertEquals(MemoQuiz.ENGLISH, MemoQuiz.subjectOf(EntryKind.LITERARY))
+    }
+
+    @Test
     fun spellingDistractors() {
         val g = MemoQuiz.generated(MemoEntry(EntryKind.BN_SHUDDHI, "মুহুর্ত", "মুহূর্ত"), emptyList(), Random(2))
         assertNotNull(g)

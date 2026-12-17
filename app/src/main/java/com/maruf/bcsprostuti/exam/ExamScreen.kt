@@ -51,9 +51,11 @@ data class ExamUi(
     val attempts: List<ExamAttempt>,
     /** (exam id, label, question count) for the প্রশ্নব্যাংক buttons. */
     val banks: List<Triple<String, String, Int>> = emptyList(),
-    /** Mistake bank: all questions / due for review today (the Mistakes button). */
+    /** Mistake bank: all questions, non-stacking optional review quota left today, and whether any are reviewable. */
     val mistakes: Int = 0,
-    val mistakesDue: Int = 0,
+    val mistakesReviewToday: Int = 0,
+    val mistakesReviewable: Int = 0,
+    val mistakesPerDay: Int = 0,
 )
 
 class ExamViewModel(private val c: AppContainer) : ViewModel() {
@@ -88,8 +90,12 @@ class ExamViewModel(private val c: AppContainer) : ViewModel() {
         c.db.mistakes().observeAll(),
         c.questionIndex.version,
     ) { counts, attempts, k, mistakes, _ ->
-        val today = LocalDate.ofEpochDay(c.plan.today())
+        val todayEpoch = c.plan.today()
+        val today = LocalDate.ofEpochDay(todayEpoch)
         val examDay = DayOfWeek.of(k.weeklyExamDay)
+        val now = Instant.ofEpochMilli(c.clock.millis())
+        val doneBatchToday = attempts.any { it.kind == QuizMode.REVIEW && it.refId == todayEpoch.toString() }
+        val reviewable = mistakes.count { it.options.size >= 2 && com.maruf.bcsprostuti.mistakes.Srs.isDue(it, now) }
         ExamUi(
             openWeekly = c.db.tasks().openForTrack(Tracks.WEEKLY_EXAM),
             nextWeekly = today.with(TemporalAdjusters.nextOrSame(examDay)),
@@ -104,10 +110,11 @@ class ExamViewModel(private val c: AppContainer) : ViewModel() {
                     .filter { it.first != com.maruf.bcsprostuti.bank.ExamFilter.FIX || it.third > 0 }
             },
             mistakes = mistakes.size,
-            mistakesDue = run {
-                val now = Instant.ofEpochMilli(c.clock.millis())
-                mistakes.count { it.options.size >= 2 && com.maruf.bcsprostuti.mistakes.Srs.isDue(it, now) }
-            },
+            mistakesReviewToday = com.maruf.bcsprostuti.mistakes.Srs.todayReviewRemaining(
+                mistakes, k.mistakeReviewPerDay, todayEpoch, now, k.zone(), completedBatchToday = doneBatchToday,
+            ),
+            mistakesReviewable = reviewable,
+            mistakesPerDay = k.mistakeReviewPerDay,
         )
     }.flowOn(Dispatchers.IO).stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
 }
@@ -196,7 +203,7 @@ fun ExamScreen(
     }
 }
 
-/** Mistakes (moved here from the bottom bar): one line with the count, what's due today and Open. */
+/** Mistakes (moved here from the bottom bar): optional non-stacking review count + Open/Review. */
 @Composable
 private fun MistakesCard(ui: ExamUi, onOpen: () -> Unit) {
     val cs = MaterialTheme.colorScheme
@@ -204,14 +211,15 @@ private fun MistakesCard(ui: ExamUi, onOpen: () -> Unit) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             androidx.compose.foundation.layout.Column(Modifier.weight(1f)) {
                 Text("Mistakes", style = MaterialTheme.typography.titleLarge, color = cs.primary)
-                Text(
-                    if (ui.mistakes == 0) "Wrong answers are collected here for review"
-                    else "${Bn.num(ui.mistakes)} questions · ${Bn.num(ui.mistakesDue)} due today",
-                    style = MaterialTheme.typography.bodySmall,
-                    color = if (ui.mistakesDue > 0) cs.error else cs.onSurfaceVariant,
-                )
+                val sub = when {
+                    ui.mistakes == 0 -> "Wrong answers are collected here for optional review"
+                    ui.mistakesReviewToday > 0 -> "${Bn.num(ui.mistakes)} questions · optional review: ${Bn.num(ui.mistakesReviewToday)} today"
+                    ui.mistakesReviewable > 0 && ui.mistakesPerDay > 0 -> "${Bn.num(ui.mistakes)} questions · optional review done today"
+                    else -> "${Bn.num(ui.mistakes)} questions · optional review anytime"
+                }
+                Text(sub, style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant)
             }
-            if (ui.mistakesDue > 0) Button(onClick = onOpen) { Text("Review") }
+            if (ui.mistakesReviewToday > 0) FilledTonalButton(onClick = onOpen) { Text("Review") }
             else androidx.compose.material3.OutlinedButton(onClick = onOpen) { Text("Open") }
         }
     }

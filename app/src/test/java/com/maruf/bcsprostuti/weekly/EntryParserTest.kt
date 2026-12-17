@@ -31,6 +31,22 @@ class EntryParserTest {
     }
 
     @Test
+    fun wordOriginLayoutUsesAColon() {
+        val r = EntryParser.parse("১. আরবি : কলম, কিতাব, দুনিয়া\nফারসি: খুন, বাগান\nbad line", EntryKind.BN_ORIGIN)
+        assertEquals(EntryParser.Line("আরবি", "কলম, কিতাব, দুনিয়া"), r.items[0])
+        assertEquals(EntryParser.Line("ফারসি", "খুন, বাগান"), r.items[1])
+        assertEquals(listOf("bad line"), r.bad)
+        // the pipe layout still works for every kind
+        assertEquals("তুর্কি", EntryParser.parse("তুর্কি | চাকর", EntryKind.BN_ORIGIN).items.single().term)
+    }
+
+    @Test
+    fun idiomLinesKeepTheEnglishMeaningAndExampleInTheThirdField() {
+        val r = EntryParser.parse("A bed of roses | সুখ-স্বাচ্ছন্দ্যপূর্ণ জীবন। | A life of joy · Ex: Life is not a bed of roses.")
+        assertEquals("A life of joy · Ex: Life is not a bed of roses.", r.items.single().note)
+    }
+
+    @Test
     fun prepositionQuestionBlanksTheExampleSentence() {
         val item = MemoEntry(EntryKind.PREP, "Abide by", "মেনে চলা", "We must abide by the rules.")
         assertEquals("Fill in the blank with the appropriate preposition: We must abide ___ the rules." to "by", MemoQuiz.prepositionQuestion(item))
